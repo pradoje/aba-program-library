@@ -59,6 +59,19 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/26792578/"
   role: Primary study
   summary: "Three children with autism (ages 5 to 7) learned picture names under two prompt types. One was an echoic prompt (the full word, then the first syllable). The other was a three-choice prompt (\"Is it a ___, a ___ or a ___?\"), first with choices the child already knew and then with unknown ones. Both taught every target in about the same time with few errors. Maintenance was slightly higher for the choice prompt."
+- authors: LaLonde, K. B., Dueñas, A. D., Neil, N., Wawrzonek, A., & Plavnick, J. B.
+  year: 2020
+  title: An evaluation of two tact-training procedures on acquired tacts and tacting during play
+  journal: The Analysis of Verbal Behavior
+  volume: "36"
+  issue: "2"
+  pages: 180–192
+  doi: 10.1007/s40616-020-00131-4
+  pmid: "33381379"
+  pmcid: PMC7736390
+  url: "https://pubmed.ncbi.nlm.nih.gov/33381379/"
+  role: Replication
+  summary: "Three children with autism (about 3.5 years) were taught 24 object names, half with the object alone and half with the object plus \"What is it?\", in 12-trial sessions with a growing echoic prompt delay. Two children learned faster with the question in most comparisons, and all three named more objects with the question at a 4-week check. After each set was learned, short play sessions checked naming without prompts: all three named objects there, though one child did so only from the second set on."
 status: draft
 reviewedBy: "[PLACEHOLDER]"
 reviewedDate: "[PLACEHOLDER]"
@@ -76,7 +89,7 @@ The learner will say (or sign) the name of common objects, pictures and familiar
 1. **Pick a small target set.** Start with about 3 items the learner sees often and that sound different from each other (e.g., *ball*, *shoe*, *apple*). Marchese et al. (2012) taught sets of 3 and accepted close approximations (e.g., "ook" for *book*) for a child with limited speech ⚑.
 2. **Baseline probe.** Hold up each item and wait 3 s, with no question and no prompts. Praise a correct name; otherwise remove the item and move on. Run 9-trial sessions (each item 3 times, mixed).
 3. **Find a reinforcer.** Run a short preference assessment. At the start of each session, let the learner pick one of their top 2–3 items to work for.
-4. **Decide whether to add a question.** Marchese et al. (2012) found that presenting the object alone vs. the object plus "What is this?" worked better for different children. Pick one for each learner and watch for the learner repeating the question ("What is this? Hat"); if that happens, drop or reduce the question ⚑. Test mastery with the object alone so naming does not depend on the question.
+4. **Decide whether to add a question.** Marchese et al. (2012) found that presenting the object alone vs. the object plus "What is this?" worked better for different children. Pick one for each learner and watch for the learner repeating the question ("What is this? Hat"); if that happens, drop or reduce the question ⚑. Test mastery with the object alone so naming does not depend on the question. A replication (LaLonde et al., 2020) found the question helped two of three younger learners and helped all three keep the names a month later. If you have no reason to choose either, starting with the question is reasonable ⚑.
 5. **Present the item.** Hold up the object or picture, wait for attention, and give the learner 3 s to name it.
 6. **Prompt as needed** (see Prompting strategy).
 7. **Reinforce** correct naming right away (see Reinforcement).
@@ -114,6 +127,7 @@ Two prompt types worked equally well in Leaf et al. (2016). Pick one for each le
 - Different settings (home, classroom, park, store)
 - Naming items in books and on screens
 - Naming without the question "What is this?" (e.g., commenting during play)
+- Play check after each set is learned (LaLonde et al., 2020) ⚑: play together for a few minutes, copying and describing what the learner does. About once a minute, hold up a target item for 6 s without prompting. If the learner names it, put the item out of sight briefly so naming isn't treated as asking for it. Some learners only name items in play after a few sets, so keep checking.
 - Check mastery with probes at the start of the session, before teaching: mix the targets, give 5 s, and say only a neutral "Thanks" whether the answer is right or wrong (Leaf et al., 2016).
 - Maintenance probes at [PLACEHOLDER: intervals; Leaf et al. (2016) probed 3 days to 1 week after mastery] ⚑
 
@@ -122,5 +136,5 @@ Two prompt types worked equally well in Leaf et al. (2016). Pick one for each le
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
-- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Marchese et al. (2012) full text read 2026-12-08 (open access on PMC, PMC3469293):** set size, 9-trial sessions, 3-s wait, single echoic prompt with neutral acknowledgment, reinforcement schedule and mastery suggestion come from it. **Leaf et al. (2016) full text read 2026-12-08 through lalo's BACB journal access (nothing saved):** the prompt levels, the rules for moving between levels, the probe format and the mastery alternative come from it. Correction: the earlier draft said the choices get "closer in sound or meaning". The paper actually moves from known to unknown distractor names.
+- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Marchese et al. (2012) full text read 2026-12-08 (open access on PMC, PMC3469293):** set size, 9-trial sessions, 3-s wait, single echoic prompt with neutral acknowledgment, reinforcement schedule and mastery suggestion come from it. **Leaf et al. (2016) full text read 2026-12-08 through lalo's BACB journal access (nothing saved):** the prompt levels, the rules for moving between levels, the probe format and the mastery alternative come from it. **Added for lalo's OK ⚑:** LaLonde et al. (2020, The Analysis of Verbal Behavior, open access on PMC, PMC7736390), read in full 2026-12-08. It supplies the "start with the question" tip and the play check. Correction: the earlier draft said the choices get "closer in sound or meaning". The paper actually moves from known to unknown distractor names.
 - "Familiar people" tacts may need photos of real people in the learner's life; the app should not ship photos of real people.

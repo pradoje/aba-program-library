@@ -100,6 +100,19 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/20190927/"
   role: Primary study
   summary: "Two boys with autism (ages 5 and 6) who already requested with PECS were taught by their mothers at home. When the picture of a wanted item was missing, they learned to ask with describing cards instead (its color, then shape, then use, such as \"brown\" or \"eat\" for a cracker). The mothers learned the steps through explanation, modeling, practice and feedback. Both boys used describing cards on most tries and with new items, and the mothers found it easy to do."
+- authors: Kodak, T., Paden, A., & Dickes, N.
+  year: 2012
+  title: Training and generalization of peer-directed mands with non-vocal children with autism
+  journal: The Analysis of Verbal Behavior
+  volume: "28"
+  issue: "1"
+  pages: 119–124
+  doi: 10.1007/BF03393112
+  pmid: "22754109"
+  pmcid: PMC3363405
+  url: "https://pubmed.ncbi.nlm.nih.gov/22754109/"
+  role: Primary study
+  summary: "Two non-vocal boys with autism (5 and 9) who already used PECS Phases 1–3 with adults were taught to hand picture cards to a peer who had the items. During teaching, the adult ignored cards handed to them and silently guided the child to the peer. Both boys then requested from peers on their own. One carried this to a new peer right away and the other after brief teaching with that peer, and both later walked up to 7 m to a new peer playing with his back turned."
 status: draft
 reviewedBy: "[PLACEHOLDER]"
 reviewedDate: "[PLACEHOLDER]"
@@ -157,6 +170,7 @@ After 3 to 4 errors in a row, simplify (fewer pictures or move pictures farther 
 - Practice in multiple settings (home, school, community, snack time, play).
 - Rotate items and pictures often; add new vocabulary as preferences change.
 - Have the communication book available all day, not only during sessions.
+- **Requesting from peers (Kodak et al., 2012) ⚑.** Once the learner exchanges with adults (Phase III), give a peer the wanted items. Teach the peer to take the card and hand over the item. If the learner hands the card to an adult, the adult waits 5 s without responding, then guides the learner to the peer silently. Give 10 s with the item, then return it to the peer. Then move the peer farther away, try a new peer, and finally a peer who is playing with their back turned.
 - Train caregivers to respond consistently to exchanges at home. Ben Chaabane et al. (2009) taught mothers with written steps, explanation, modeling, practice and feedback. Mothers ran sessions once they were 90% accurate on 3 practice trials in a row, and were retrained if accuracy fell below 80%.
 - **Extension: asking when the picture is missing (Ben Chaabane et al., 2009) ⚑.** Once the learner can pick among pictures (Phase III), teach them to ask with describing cards: color first, then shape, then what it's for.
   - **Setup:** put a wanted item and a neutral item out, each with its describing card.
@@ -183,4 +197,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - **Manual.** The phases above are described in my own words at a summary level. The official manual's scripts, data sheets and specific criteria are not reproduced.
 - **Clinical wording to approve:** the Goal, the "formal PECS training is recommended" prerequisite, the prompting rules, the error-correction threshold, mastery criteria, and maintenance probe timing.
 - **Evidence note:** speech outcomes are mixed in the literature; the app should not claim PECS increases speech. Flippin et al. (2010) found speech rose mainly in Phase IV for the children who began talking, and suggest that weaker motor imitation and joint attention may predict a better response to PECS than to sign. Consider whether to add a short "who this tends to suit" line to the Goal ⚑.
-- **Verification note:** Charlop-Christy et al. (2002) full text read 2026-12-08 (open access on PMC, PMC1284381). Session size, materials, the 80%/10-trial phase criterion, the Phase IV delay and the time-to-criterion now come from it. Flippin et al. (2010) full text read 2026-12-08 through BACB ProQuest access; its summary, the maintenance and generalization probes and the speech note now come from it. Forbes et al. (2024) has no full text on ProQuest (abstract only), so its summary is still from the abstract. **Added for lalo's OK ⚑:** Ben Chaabane et al. (2009, JABA, open access, PMC2741078), read in full 2026-12-08. It supplies the caregiver-training standard and the "missing picture" extension.
+- **Verification note:** Charlop-Christy et al. (2002) full text read 2026-12-08 (open access on PMC, PMC1284381). Session size, materials, the 80%/10-trial phase criterion, the Phase IV delay and the time-to-criterion now come from it. Flippin et al. (2010) full text read 2026-12-08 through BACB ProQuest access; its summary, the maintenance and generalization probes and the speech note now come from it. Forbes et al. (2024) has no full text on ProQuest (abstract only), so its summary is still from the abstract. **Added for lalo's OK ⚑:** Kodak et al. (2012, The Analysis of Verbal Behavior, open access, PMC3363405), read in full 2026-12-08, for the peer-requesting step. Ben Chaabane et al. (2009, JABA, open access, PMC2741078), read in full 2026-12-08. It supplies the caregiver-training standard and the "missing picture" extension.
