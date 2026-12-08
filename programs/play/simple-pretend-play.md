@@ -19,14 +19,14 @@ disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Plays with some toys as intended (e.g., rolls a car, stacks blocks)
 - Imitates actions with objects when shown ⚑
-- "For video modeling: watches a short video on a screen for 30–60 s ⚑"
+- "For video modeling: watches a short video on a screen for 30–60 s and already imitates actions from video or live models ⚑ (both learners in MacDonald et al., 2009 had a history of learning play from video)"
 materials:
 - Pretend-play sets (e.g., doll and bottle, toy kitchen and food, toy phone, cars and garage, doctor kit)
 - Duplicate toys, so the adult and learner each have a set for modeling
-- "Optional: short videos of an adult or peer doing the play actions (made by the team)"
+- "Optional: short videos of an adult or peer doing the play actions (made by the team), showing each action with a matching phrase"
 - Data sheet (trial-by-trial and probe), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: does the target play actions without prompts on 80% of opportunities across 3 consecutive sessions, with at least one untaught toy set and one other adult."
+masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: does the target play actions without prompts on 80% of opportunities across 3 consecutive sessions, with at least one untaught toy set and one other adult. For scripted video-model sequences, MacDonald et al. (2009) used about 85% of the script's actions and phrases in 2 consecutive play sessions without the video."
 targets:
 - Feeds a doll or stuffed animal with a spoon or bottle
 - Puts a doll to bed and covers it
@@ -58,9 +58,10 @@ sources:
   pages: 43–55
   doi: 10.1901/jaba.2009.42-43
   pmid: "19721729"
+  pmcid: PMC2649844
   url: "https://pubmed.ncbi.nlm.nih.gov/19721729/"
   role: Primary study
-  summary: Children with autism watched videos of adults acting out scripted play scenes and quickly learned the play actions and phrases with a peer; unscripted talk and cooperative play also increased.
+  summary: Two children with autism (5 and 7 years), each paired with a typically developing peer, watched a video of two adults acting out a 14–17-step play script twice, then played for 4 minutes with no prompts or rewards. Both learned their part of three scripts (airport, zoo, grill), kept them about a month later, and cooperative play and back-and-forth talk rose sharply; new unscripted play stayed limited. Both children already had strong imitation and prior video-modeling experience.
 status: draft
 reviewedBy: "[PLACEHOLDER]"
 reviewedDate: "[PLACEHOLDER]"
@@ -82,7 +83,12 @@ The learner will do simple pretend actions with toys during free play, without p
 5. **Give the learner a chance** to do the same, waiting about 5 s ⚑.
 6. **Prompt as needed** (see Prompting strategy).
 7. **Reinforce** attempts and correct actions with natural, playful follow-up (see Reinforcement).
-8. **Video option.** For learners who attend well to screens, show a short video of the play scene before the session, then give the same toys (MacDonald et al., 2009) ⚑.
+8. **Video option** (MacDonald et al., 2009) ⚑. For learners who attend well to screens and already imitate:
+   - Make a short video of an adult acting out the play scene with the same toys, with an action and a short phrase at each step (e.g., "Time to feed the baby," then the spoon goes to the doll's mouth). Base the phrases on what children that age actually say while playing.
+   - Set up the toys on the floor the same way each time. Show the video twice, then say "It's time to play" and give about 4 minutes of play.
+   - Do not prompt or add rewards during this play time; count which modeled actions and phrases happen.
+   - When the learner does most of the script for 2 sessions without the video, move to a new toy set and check the old one about a month later.
+   - For pretend play with a peer, the same video can show two roles; see "Role play" and "Cooperative play".
 9. **Vary and expand.** Once an action is solid, model a slight variation (feed a different animal, use a different spoon), then link actions into short sequences.
 10. **Fade the adult model** over time so the learner plays on their own.
 
@@ -90,7 +96,7 @@ The learner will do simple pretend actions with toys during free play, without p
 
 - Model (adult does the action with a matching toy) → gestural (point to the toy) → partial physical → full physical ⚑, faded as soon as possible.
 - Use a short time delay before modeling as the learner gets more independent ⚑.
-- Video model: shown before play, then faded by showing it less often ⚑.
+- Video model: shown twice right before play, then removed once the learner does most of the script without it ⚑. In MacDonald et al. (2009) the video was the only prompt.
 Reinforce reasonable attempts, not just perfect copies, to keep play fun (a PRT element) ⚑.
 
 ## Error correction
@@ -112,7 +118,7 @@ Pretend play should stay fun, so error correction is light:
 - New toy sets not used in teaching
 - Different play partners (caregivers, siblings, peers)
 - Different settings (home, classroom, playground)
-- Untaught pretend actions (new ideas the learner makes up)
+- Untaught pretend actions (new ideas the learner makes up). Scripted video teaching produced only a little new, unscripted play in MacDonald et al. (2009), so plan extra steps for variety (e.g., model a variation, use several videos per theme) ⚑
 - Pretending with peers (see "Role play" and "Cooperative play")
 - Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑
 
@@ -121,5 +127,5 @@ Pretend play should stay fun, so error correction is light:
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
-- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. Summaries are from the abstracts only. MacDonald et al. (2009) teaches reciprocal play with a peer (closer to "Role play"); it is cited here for the video-modeling option.
+- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **MacDonald et al. (2009) full text read 2026-12-08 (open access on PMC, PMC2649844):** the video-modeling steps, session length, mastery suggestion and limits on new play come from it. It teaches reciprocal play with a peer (closer to "Role play"); it is cited here for the video-modeling option. Stahmer (1995) is paywalled with no open copy found; its summary and the PRT elements are still from the abstract.
 - "Pivotal response training" is the name of a specific approach; mentioning it is descriptive. Please confirm you're comfortable with that.
