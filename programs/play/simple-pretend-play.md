@@ -22,6 +22,7 @@ prerequisites:
 - "For video modeling: watches a short video on a screen for 30–60 s and already imitates actions from video or live models ⚑ (both learners in MacDonald et al., 2009 had a history of learning play from video)"
 materials:
 - Pretend-play sets (e.g., doll and bottle, toy kitchen and food, toy phone, cars and garage, doctor kit)
+- "Optional: the real objects that match a toy set (e.g., real flowers and a vase), plus 2 to 3 toy versions that look more or less like the real thing (Agana et al., 2025)"
 - Duplicate toys, so the adult and learner each have a set for modeling
 - "Optional: short videos of an adult or peer doing the play actions (made by the team), showing each action with a matching phrase"
 - Data sheet (trial-by-trial and probe), pen or app
@@ -62,6 +63,19 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/19721729/"
   role: Primary study
   summary: Two children with autism (5 and 7 years), each paired with a typically developing peer, watched a video of two adults acting out a 14–17-step play script twice, then played for 4 minutes with no prompts or rewards. Both learned their part of three scripts (airport, zoo, grill), kept them about a month later, and cooperative play and back-and-forth talk rose sharply; new unscripted play stayed limited. Both children already had strong imitation and prior video-modeling experience.
+- authors: Agana, T. R. T., Sidener, T. M., Rodriguez, N. M., Reeve, S. A., & Pane, H. M.
+  year: 2025
+  title: An analysis of the generalization of pretend play from real objects to toys
+  journal: Journal of Applied Behavior Analysis
+  volume: "58"
+  issue: "3"
+  pages: 478–489
+  doi: 10.1002/jaba.70017
+  pmid: "40493445"
+  pmcid: PMC12302316
+  url: "https://pubmed.ncbi.nlm.nih.gov/40493445/"
+  role: Primary study
+  summary: "Three children with autism (ages 7 to 8) were taught two-step everyday actions with real objects, such as smelling a real flower and putting it in a vase, or building a snack. They were then tested with toy versions that looked more or less like the real thing. Teaching used least-to-most prompts, with the item only after unprompted actions. All three ended up doing the actions with the toys, without rewards for toy play. Some targets also needed a prompt: \"Can you show me what else you can do with the toys?\""
 status: draft
 reviewedBy: "[PLACEHOLDER]"
 reviewedDate: "[PLACEHOLDER]"
@@ -89,8 +103,14 @@ The learner will do simple pretend actions with toys during free play, without p
    - Do not prompt or add rewards during this play time; count which modeled actions and phrases happen.
    - When the learner does most of the script for 2 sessions without the video, move to a new toy set and check the old one about a month later.
    - For pretend play with a peer, the same video can show two roles; see "Role play" and "Cooperative play".
-9. **Vary and expand.** Once an action is solid, model a slight variation (feed a different animal, use a different spoon), then link actions into short sequences.
-10. **Fade the adult model** over time so the learner plays on their own.
+9. **Real-object option (Agana et al., 2025) ⚑.** Use this for actions the learner sees in daily life but doesn't do in play:
+   - **Pick the actions with the family.** Choose two-step actions the learner has seen at home (smell a flower then put it in a vase, feed a pet fish, iron a shirt).
+   - **Teach them with the real objects first.** Hand the objects over ("Here are flowers for you") and wait 10 s. Then prompt least-to-most, 3 s apart: model with "Copy me", partial physical, full physical. Give praise and a preferred item for unprompted actions, and praise only for prompted ones. Move on after 3 sessions in a row at 100%.
+   - **Then test with toy versions** ("Here are toys to play with") for up to 60 s, with no prompts or rewards. Use three toy versions per set, from very realistic to less so, and mix them across trials.
+   - **If toy play stays low**, wait 5 s, then ask once: "Can you show me what else you can do with the toys?"
+   - **Start with ordered routines.** Actions with a fixed order and a finished result (building a snack) carried over to toys more easily than unordered ones (smelling, then putting in a vase).
+10. **Vary and expand.** Once an action is solid, model a slight variation (feed a different animal, use a different spoon), then link actions into short sequences.
+11. **Fade the adult model** over time so the learner plays on their own.
 
 ## Prompting strategy
 
@@ -115,7 +135,8 @@ Pretend play should stay fun, so error correction is light:
 
 ## Generalization
 
-- New toy sets not used in teaching
+- New toy sets not used in teaching, including toys that look less like the real object (Agana et al., 2025)
+- Toy play about things the learner does with real objects at home (e.g., brushing teeth), checked without teaching (Agana et al., 2025)
 - Different play partners (caregivers, siblings, peers)
 - Different settings (home, classroom, playground)
 - Untaught pretend actions (new ideas the learner makes up). Scripted video teaching produced only a little new, unscripted play in MacDonald et al. (2009), so plan extra steps for variety (e.g., model a variation, use several videos per theme) ⚑
@@ -127,5 +148,5 @@ Pretend play should stay fun, so error correction is light:
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
-- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **MacDonald et al. (2009) full text read 2026-12-08 (open access on PMC, PMC2649844):** the video-modeling steps, session length, mastery suggestion and limits on new play come from it. It teaches reciprocal play with a peer (closer to "Role play"); it is cited here for the video-modeling option. Stahmer (1995) is paywalled with no open copy found; its summary and the PRT elements are still from the abstract.
+- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **MacDonald et al. (2009) full text read 2026-12-08 (open access on PMC, PMC2649844):** the video-modeling steps, session length, mastery suggestion and limits on new play come from it. It teaches reciprocal play with a peer (closer to "Role play"); it is cited here for the video-modeling option. Stahmer (1995) is in a journal outside BACB coverage, with no open copy found. Its summary and the PRT elements are still from the abstract. It is kept as the only source for the PRT approach. **Added for lalo's OK ⚑:** Agana et al. (2025, JABA, open access, PMC12302316), read in full 2026-12-08. It supplies the real-object option, the prompt order and the toy-test format. Its participants were 7 to 8 years old and already did single pretend actions.
 - "Pivotal response training" is the name of a specific approach; mentioning it is descriptive. Please confirm you're comfortable with that.

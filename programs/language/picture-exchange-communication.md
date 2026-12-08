@@ -87,6 +87,19 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/38300727/"
   role: Review
   summary: Most participants in single-case PECS studies mastered only Phases I and II; Phases I, II and IV took longest; mastery definitions varied; Phase III arrays averaged about three pictures.
+- authors: Ben Chaabane, D. B., Alber-Morgan, S. R., & DeBar, R. M.
+  year: 2009
+  title: The effects of parent-implemented PECS training on improvisation of mands by children with autism
+  journal: Journal of Applied Behavior Analysis
+  volume: "42"
+  issue: "3"
+  pages: 671–677
+  doi: 10.1901/jaba.2009.42-671
+  pmid: "20190927"
+  pmcid: PMC2741078
+  url: "https://pubmed.ncbi.nlm.nih.gov/20190927/"
+  role: Primary study
+  summary: "Two boys with autism (ages 5 and 6) who already requested with PECS were taught by their mothers at home. When the picture of a wanted item was missing, they learned to ask with describing cards instead (its color, then shape, then use, such as \"brown\" or \"eat\" for a cracker). The mothers learned the steps through explanation, modeling, practice and feedback. Both boys used describing cards on most tries and with new items, and the mothers found it easy to do."
 status: draft
 reviewedBy: "[PLACEHOLDER]"
 reviewedDate: "[PLACEHOLDER]"
@@ -144,7 +157,15 @@ After 3 to 4 errors in a row, simplify (fewer pictures or move pictures farther 
 - Practice in multiple settings (home, school, community, snack time, play).
 - Rotate items and pictures often; add new vocabulary as preferences change.
 - Have the communication book available all day, not only during sessions.
-- Train caregivers to respond consistently to exchanges at home.
+- Train caregivers to respond consistently to exchanges at home. Ben Chaabane et al. (2009) taught mothers with written steps, explanation, modeling, practice and feedback. Mothers ran sessions once they were 90% accurate on 3 practice trials in a row, and were retrained if accuracy fell below 80%.
+- **Extension: asking when the picture is missing (Ben Chaabane et al., 2009) ⚑.** Once the learner can pick among pictures (Phase III), teach them to ask with describing cards: color first, then shape, then what it's for.
+  - **Setup:** put a wanted item and a neutral item out, each with its describing card.
+  - **Right card:** give a small piece or short access to the item, and name the feature ("You asked with brown!").
+  - **Reaches without a card:** guide the learner's hand to the right card, then give the item.
+  - **Neutral card:** hand over the neutral item, then guide the right card.
+  - **Two errors in a row:** guide the right card on the next try.
+  - **Move on** to the next card type after 3 probe sessions in a row at 85% or more.
+  - **Avoid overuse:** if the learner keeps using the same card for the same item, remove that card for a while.
 - Probe maintenance at 2 and 4 weeks after mastery `[PLACEHOLDER]`. The PECS meta-analysis raised concerns about maintenance and generalization, so plan for these explicitly (Flippin et al., 2010).
 
 ## Notes for reviewers
@@ -161,4 +182,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - **Manual.** The phases above are described in my own words at a summary level. The official manual's scripts, data sheets and specific criteria are not reproduced.
 - **Clinical wording to approve:** the Goal, the "formal PECS training is recommended" prerequisite, the prompting rules, the error-correction threshold, mastery criteria, and maintenance probe timing.
 - **Evidence note:** speech outcomes are mixed in the literature; the app should not claim PECS increases speech.
-- **Verification note:** Charlop-Christy et al. (2002) full text read 2026-12-08 (open access on PMC, PMC1284381). Session size, materials, the 80%/10-trial phase criterion, the Phase IV delay and the time-to-criterion now come from it. Flippin et al. (2010) and Forbes et al. (2024) are paywalled with no open copy found; their summaries are still from the abstracts.
+- **Verification note:** Charlop-Christy et al. (2002) full text read 2026-12-08 (open access on PMC, PMC1284381). Session size, materials, the 80%/10-trial phase criterion, the Phase IV delay and the time-to-criterion now come from it. Flippin et al. (2010) and Forbes et al. (2024) are reviews in journals outside BACB coverage, with no open copy found. Their summaries are still from the abstracts, which give the review findings used here, and they are kept. **Added for lalo's OK ⚑:** Ben Chaabane et al. (2009, JABA, open access, PMC2741078), read in full 2026-12-08. It supplies the caregiver-training standard and the "missing picture" extension.

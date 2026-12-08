@@ -50,18 +50,18 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/8473261/"
   role: Primary study
   summary: Four boys with autism (9–14 years) in a group home learned to follow a six-photo binder of leisure and homework activities during an hour of free time. Staff gave no spoken prompts; they guided from behind, then faded to following nearby and finally left. All four stayed on task and on schedule over 90% of the time, and kept doing so with photos reordered and new activities swapped in.
-- authors: Bryan, L. C., & Gast, D. L.
-  year: 2000
-  title: Teaching on-task and on-schedule behaviors to high-functioning children with autism via picture activity schedules
-  journal: Journal of Autism and Developmental Disorders
-  volume: "30"
-  issue: "6"
-  pages: 553–567
-  doi: 10.1023/a:1005687310346
-  pmid: "11261467"
-  url: "https://pubmed.ncbi.nlm.nih.gov/11261467/"
+- authors: Brodhead, M. T., Courtney, W. T., & Thaxton, J. R.
+  year: 2018
+  title: Using activity schedules to promote varied application use in children with autism
+  journal: Journal of Applied Behavior Analysis
+  volume: "51"
+  issue: "1"
+  pages: 80–86
+  doi: 10.1002/jaba.435
+  pmid: "29359369"
+  url: "https://pubmed.ncbi.nlm.nih.gov/29359369/"
   role: Replication
-  summary: Graduated guidance plus picture activity schedules increased on-task and on-schedule behavior for four students in a public school classroom; performance dropped when the schedule book was removed and generalized to new activities.
+  summary: "Three children with autism (ages 4 to 9) who played with only one tablet app learned to follow a picture schedule built into the tablet. Each step was: open the schedule, look at the picture, start a 2-minute timer, play the pictured app, close it when the timer ends, and go to the next page, with a favorite video app last. Teaching used physical guidance and no praise. All three moved through four apps per session, kept going with new apps, and fell back to one app when the schedule was removed."
 status: draft
 reviewedBy: "[PLACEHOLDER]"
 reviewedDate: "[PLACEHOLDER]"
@@ -84,6 +84,14 @@ The learner will use an activity schedule to move through several play or leisur
 6. **Fade adult presence.** Once the learner stays on task with shadowing, step back gradually and finally leave the room. In MacDuff et al. (1993) the adult had faded completely within each setting (living room, then bedrooms).
 7. **Reorder and replace photos** once the learner is independent, so they follow the schedule rather than memorizing the order.
 8. **Lengthen the schedule** and the time spent on each activity in steps.
+9. **Tablet version (Brodhead et al., 2018) ⚑.** For a learner who uses a tablet, the schedule can be pages in a slides app, one picture per page. Each step is:
+   1. Open the schedule.
+   2. Look at the next picture.
+   3. Start a short timer (2 minutes in the study).
+   4. Open and use the pictured app until the timer ends.
+   5. Close it and return to the schedule.
+
+   Put a favorite app (e.g., videos) last. Shuffle the app order and icon positions every session. Before starting, pre-teach two skills to 80% over 2 sessions: opening the app that matches a picture, and closing an app when the timer sounds. Then teach the whole chain with physical guidance.
 
 ## Prompting strategy
 
@@ -93,13 +101,13 @@ The learner will use an activity schedule to move through several play or leisur
 
 ## Error correction
 
-1. If the learner stops, skips a page, or picks the wrong materials, step in from behind with the least physical guidance needed to get back on track.
+1. If the learner stops, skips a page, or picks the wrong materials, step in from behind with the least physical guidance needed to get back on track. Brodhead et al. (2018) guided the learner back one step, guided that step and the next one, then let go so the learner could try alone.
 2. Do not add verbal corrections ⚑.
 3. If one step is missed often, give more guidance for that step and fade more slowly ⚑.
 
 ## Reinforcement
 
-- Place preferred activities in the schedule itself; MacDuff et al. (1993) put a snack, a favorite game and TV in the second half of each schedule and gave no other rewards from the adult.
+- Place preferred activities in the schedule itself. Brodhead et al. (2018) also gave no praise or rewards from the adult, only a favorite video app at the end. MacDuff et al. (1993) put a snack, a favorite game and TV in the second half of each schedule and gave no other rewards from the adult.
 - Optional ⚑: early on, add brief reinforcement within the schedule (e.g., a small treat after a page) and fade it out.
 - Give praise after the learner finishes, not during, to avoid adult attention becoming a prompt ⚑.
 - Thin end-of-schedule reinforcement as the schedule becomes routine.
@@ -110,6 +118,7 @@ The learner will use an activity schedule to move through several play or leisur
 - New activities and new photos (two of six swapped for new leisure activities in that study)
 - Different settings (home, classroom, after-school program)
 - Written word schedules or checklists for learners who read ⚑
+- Tablet schedules and new apps (Brodhead et al., 2018). In that study, performance dropped when the schedule was removed, and the schedule itself was never faded. Plan for fading separately ⚑
 - Different adults setting up the schedule
 - Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑
 
@@ -118,7 +127,6 @@ The learner will use an activity schedule to move through several play or leisur
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
-- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **MacDuff et al. (1993) full text read 2026-12-08 (open access on PMC, PMC1297722, scanned PDF):** binder set-up, the single instruction and 10-s wait, guidance from behind with no spoken prompts, the fading steps, the 80% / 5-session criterion and the reorder and new-photo tests now come from it. Bryan & Gast (2000) is paywalled with no open copy found; its summary is still from the abstract.
+- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **MacDuff et al. (1993) full text read 2026-12-08 (open access on PMC, PMC1297722, scanned PDF):** binder set-up, the single instruction and 10-s wait, guidance from behind with no spoken prompts, the fading steps, the 80% / 5-session criterion and the reorder and new-photo tests now come from it. **Source swap for lalo's OK ⚑:** Bryan & Gast (2000, J Autism Dev Disord) was replaced by Brodhead et al. (2018, JABA), read in full 2026-12-08 through lalo's BACB access (nothing saved). Bryan & Gast was paywalled and not covered by BACB. It was a classroom replication of the same graduated-guidance method already covered by MacDuff et al. Brodhead et al. adds a tablet version and an error-correction detail.
 - MacDuff et al. worked with boys aged 9–14 in a group home, in 60-minute sessions; adjust schedule length for younger learners ⚑.
-- Bryan & Gast (2000) uses "high-functioning" in its title; kept as published.
 - Overlap: "Following a schedule" in Daily Living could reuse this procedure for chores and routines.

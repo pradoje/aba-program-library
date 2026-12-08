@@ -47,18 +47,18 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/18816976/"
   role: Primary study
   summary: Three children (3–8 years) learned to look where an adult pointed, comment on the item and look back at the adult, using least-to-most prompts and only social consequences (enthusiastic comments, tickles). Looking back stayed the least consistent part. Learning to respond did not lead to starting bids, which needed its own teaching with a growing prompt delay.
-- authors: Whalen, C., & Schreibman, L.
-  year: 2003
-  title: Joint attention training for children with autism using behavior modification procedures
-  journal: Journal of Child Psychology and Psychiatry
-  volume: "44"
+- authors: Kryzak, L. A., Bauer, S., Jones, E. A., & Sturmey, P.
+  year: 2013
+  title: Increasing responding to others' joint attention directives using circumscribed interests
+  journal: Journal of Applied Behavior Analysis
+  volume: "46"
   issue: "3"
-  pages: 456–468
-  doi: 10.1111/1469-7610.00135
-  pmid: "12635974"
-  url: "https://pubmed.ncbi.nlm.nih.gov/12635974/"
+  pages: 674–679
+  doi: 10.1002/jaba.73
+  pmid: "24114231"
+  url: "https://pubmed.ncbi.nlm.nih.gov/24114231/"
   role: Primary study
-  summary: Children were taught to respond to an adult's showing, pointing and gaze shifts, then to coordinate gaze and point to share; the skills generalized to new settings and to parents, and naive observers rated the changes positively.
+  summary: "Three learners with autism (ages 3, 13 and 14) learned to follow an adult's point and look: shift gaze from their own activity, look at the adult, then look back at the item. Teaching happened during each learner's strongest interest (books, cars, trains). The prompt was the learner's name or \"look\", faded from the full word to its first sound, then given after a 4-s wait. All three met mastery in 19 to 29 ten-minute sessions, and the skill carried over to other preferred activities."
 status: draft
 reviewedBy: "[PLACEHOLDER]"
 reviewedDate: "[PLACEHOLDER]"
@@ -81,10 +81,11 @@ When an adult points to or looks at something and says "Look!", the learner will
    - look at the item,
    - say something about it (for learners who talk, e.g., "It's upside down!") ⚑,
    - look back at the adult.
-6. **Reinforce the whole sequence** with shared fun from the adult: an enthusiastic reply ("Yes, the doll is hanging upside down, that's so silly!") plus a playful touch such as tickles, if the learner enjoys it ⚑.
-7. **Increase difficulty in steps:** farther objects → objects to the side or behind → point without a spoken cue → head turn and eye gaze alone.
-8. **Embed in daily routines** once responding is consistent; Taylor and Hoch (2008) found skills carried over to new places only partly, so practise in many places early.
-9. **Teach starting bids as a separate program.** Learning to follow bids did not lead children to start their own in Taylor and Hoch (2008). See "Showing and sharing interest".
+6. **Use the learner's strongest interest.** Kryzak et al. (2013) taught during each learner's favorite topic (trains, cars, books) in 10-bid, 10-minute sessions. The learner was already busy with the item, and the adult made bids about it. Offer a choice of two interest activities at the start of each session. Then check that the skill carries over to other preferred activities ⚑.
+7. **Reinforce the whole sequence** with shared fun from the adult: an enthusiastic reply ("Yes, the doll is hanging upside down, that's so silly!") plus a playful touch such as tickles, if the learner enjoys it ⚑.
+8. **Increase difficulty in steps:** farther objects → objects to the side or behind → point without a spoken cue → head turn and eye gaze alone.
+9. **Embed in daily routines** once responding is consistent; Taylor and Hoch (2008) found skills carried over to new places only partly, so practise in many places early.
+10. **Teach starting bids as a separate program.** Learning to follow bids did not lead children to start their own in Taylor and Hoch (2008). See "Showing and sharing interest".
 
 ## Prompting strategy
 
@@ -92,6 +93,12 @@ Least-to-most prompting, as in Taylor and Hoch (2008) ⚑:
 - **Look at the item.** Wait 5 s after the bid. If no look, make an exaggerated point that sweeps from the learner's line of sight to the item. If still no look within about 2 s, gently guide the learner's head toward the item (a light touch at the cheek) ⚑.
 - **Comment.** Right after the look, model a short comment for the learner to repeat (echoic prompt). Fade to a partial model, then a pause.
 - **Look back.** Wait about 2 s. If no look back, move your finger in a big arc from the item up to your own eyes. If still no look, say "Look at the [item], then look back at me."
+**Alternative for the look back (Kryzak et al., 2013):** first find the cue the learner reliably answers with eye contact (their name, or "Look"). Check this before teaching: 80% over 2 sessions with 5 tries each. Then fade in three stages:
+1. Say the full cue within 1 s of the bid.
+2. Say only its first sound ("Gr…", "Lo…").
+3. Wait 4 s, and give the first sound only if needed.
+
+Move to the next stage after 80% correct over 2 sessions on different days. The authors never removed the prompt fully, so the learner practices the right response on every bid ⚑.
 Fade prompts as soon as the learner responds correctly across consecutive bids ⚑. Note the prompt level for each part on every bid.
 
 ## Error correction
@@ -104,7 +111,7 @@ Avoid repeated bids in a row that turn the activity into a demand.
 ## Reinforcement
 
 - Social consequences were enough in Taylor and Hoch (2008): an enthusiastic, specific reply about the item and playful physical interaction. Start there before adding tangible items ⚑.
-- Use the learner's own interests for targets, so looking pays off.
+- Use the learner's own interests for targets, so looking pays off. In Kryzak et al. (2013), the only consequences were natural ones: a smile, praise and a comment about the item. After an error, the adult simply stopped commenting but kept playing.
 - Looking back happened more often with slightly startling items (e.g., a scary mask) in that study. Items that give the learner a reason to check the adult's reaction may help this step ⚑.
 - Differential reinforcement: the most exciting reactions follow independent responses ⚑.
 - Thin to the natural social consequences of shared attention over time ⚑.
@@ -123,7 +130,8 @@ Avoid repeated bids in a row that turn the activity into a demand.
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
-- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Taylor & Hoch (2008) full text read 2026-12-08 (open access on PMC, PMC2521872)**: bid set-up, 5 s / 2 s waits, prompt order, echoic comment prompt, social-only reinforcement and the mastery suggestion now come from that paper. Whalen & Schreibman (2003) is paywalled with no open copy found; its summary is still from the abstract.
+- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Taylor & Hoch (2008) full text read 2026-12-08 (open access on PMC, PMC2521872)**: bid set-up, 5 s / 2 s waits, prompt order, echoic comment prompt, social-only reinforcement and the mastery suggestion now come from that paper. **Source swap for lalo's OK ⚑:** Whalen & Schreibman (2003, J Child Psychol Psychiatry) was replaced by Kryzak et al. (2013, JABA), read in full 2026-12-08 through lalo's BACB access (nothing saved). Whalen & Schreibman was paywalled and not covered by BACB. Kryzak et al. teaches exactly this skill (responding to a point and look) and adds the interest-based setup and the name-prompt fading. Whalen & Schreibman also covered starting bids, which belongs in "Showing and sharing interest".
+- In Kryzak et al., one parent rated the child's special interest as slightly stronger afterward. Watch for this when using special interests ⚑.
 - In Taylor & Hoch, one learner only started bids after a written checklist and a tangible reward were added; that belongs in the "Showing and sharing interest" program.
 - Physical prompting to the head is from the study (light touch at the cheek) but is still flagged; some reviewers may prefer to drop it.
 - Eye-contact wording: the goal-list note says "as fits the family's culture". Please confirm the phrasing.

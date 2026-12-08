@@ -57,6 +57,18 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/16568355/"
   role: Primary study
   summary: A naturalistic, play-based approach (reciprocal imitation training) increased object imitation in five young children with autism, with generalization to new settings and gains in language, pretend play and joint attention.
+- authors: Miller, S. A., Rodriguez, N. M., & Rourke, A. J.
+  year: 2015
+  title: Do mirrors facilitate acquisition of motor imitation in children diagnosed with autism?
+  journal: Journal of Applied Behavior Analysis
+  volume: "48"
+  issue: "1"
+  pages: 194–198
+  doi: 10.1002/jaba.187
+  pmid: "25684255"
+  url: "https://pubmed.ncbi.nlm.nih.gov/25684255/"
+  role: Primary study
+  summary: "A 2-year-old with autism who had not learned motor imitation was taught body movements he could not see himself do, such as touching his ear. He sat facing a mirror, with the adult behind him modeling and a second adult giving physical prompts. Prompts were faded from full guidance to a 2-s delay. Movements taught with the mirror reached mastery in about half the sessions of those taught face to face, and stayed accurate when the mirror was removed."
 status: draft
 reviewedBy: "[PLACEHOLDER]"
 reviewedDate: "[PLACEHOLDER]"
@@ -87,6 +99,8 @@ The learner will copy an adult's actions with objects and body movements within 
 Young et al. (1994) used no physical prompts: if the learner did not copy within 6 s, the adult simply went on to the next model, and reinforcement alone built imitation. For one child who copied little, the adult first gave two easy, known instructions (e.g., "Clap hands", "Say hi") and praised them before each model, which helped (a "high-probability" sequence).
 For learners who do not start copying this way, a prompt plan is a common next step ⚑:
 - Full physical guidance → partial physical (e.g., at the elbow) → independent.
+- **Prompt-delay steps (Miller et al., 2015):** 0-s full physical → 2-s delay to full physical → 0-s partial physical (two fingers under the forearm, guiding halfway), then full physical after 2 s if needed → 2-s delay to full physical. Move on after 2 sessions in a row at 90% or more. A second adult behind the learner gives the physical prompts, so the model and the prompt come from different people.
+- **Mirror option for body movements the learner can't see (Miller et al., 2015) ⚑:** seat the learner facing a large mirror, with the adult behind and to one side. Get eye contact in the mirror, then model. This roughly halved sessions to mastery for one 2-year-old, and the movements held without the mirror. Use 10-trial sessions mixing two movements, with the same movement no more than twice in a row. Mastery was 3 sessions in a row at 90% or more independent.
 - In naturalistic play, prompt only after a second model, and use the lightest physical prompt that works ⚑.
 Fade prompts as soon as the learner responds correctly across consecutive trials ⚑. Note the prompt level on every trial.
 
@@ -119,6 +133,6 @@ Fade prompts as soon as the learner responds correctly across consecutive trials
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
-- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Young et al. (1994) full text read 2026-12-08 (open access on PMC, PMC1297853, scanned PDF):** attending routine, 6-s wait, match scoring, session structure, unreinforced probes and the no-prompt approach now come from it. Ingersoll & Schreibman (2006) is paywalled with no open copy found; its summary and the reciprocal imitation steps are still from the abstract. The prompt hierarchy and object-before-motor ordering are from common practice ⚑.
+- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Young et al. (1994) full text read 2026-12-08 (open access on PMC, PMC1297853, scanned PDF):** attending routine, 6-s wait, match scoring, session structure, unreinforced probes and the no-prompt approach now come from it. Ingersoll & Schreibman (2006) is in a journal outside BACB coverage, with no open copy found. Its summary and the reciprocal imitation steps are still from the abstract. It is kept because it is the only source for the play-based approach. **Added for lalo's OK ⚑:** Miller et al. (2015, JABA), read in full 2026-12-08 through lalo's BACB access (nothing saved). It supplies the prompt-delay steps and the mirror option. It is a single-child study. The prompt hierarchy and object-before-motor ordering are from common practice ⚑.
 - Vineland tag: Gross Motor is approximate; imitation is not a Vineland subdomain. Consider dropping the Vineland tag.
 - Domain fit: imitation sits in Academic > Copying actions per the goal list, though it is often thought of as an early learning skill.
