@@ -74,7 +74,7 @@ sources:
   pmid: "20181849"
   url: "https://pubmed.ncbi.nlm.nih.gov/20181849/"
   role: Review
-  summary: "Pooled 8 single-case and 3 group studies: PECS was promising for communication with small to moderate gains; speech gains were small or absent; maintenance and generalization were weak spots."
+  summary: "Meta-analysis of 8 single-case studies (18 children) and 3 group studies of standard PECS for children with autism aged 1–11. Gains in requesting and initiating were small to moderate, so PECS was judged promising but not yet established. Speech gains were negligible on average and varied widely between children. Few studies checked maintenance or generalization, and one group study found communication gains faded at follow-up. Speech rose mostly in Phase IV, where the sentence strip and a short pause first appear. Children with little joint attention, weaker motor imitation and more toy exploration seemed to do best, though this rests on very few studies."
 - authors: Forbes, H. J., Travers, J. C., & Vickers Johnson, J.
   year: 2024
   title: A systematic review of acquisition and mastery of skills taught using the Picture Exchange Communication System
@@ -166,7 +166,8 @@ After 3 to 4 errors in a row, simplify (fewer pictures or move pictures farther 
   - **Two errors in a row:** guide the right card on the next try.
   - **Move on** to the next card type after 3 probe sessions in a row at 85% or more.
   - **Avoid overuse:** if the learner keeps using the same card for the same item, remove that card for a while.
-- Probe maintenance at 2 and 4 weeks after mastery `[PLACEHOLDER]`. The PECS meta-analysis raised concerns about maintenance and generalization, so plan for these explicitly (Flippin et al., 2010).
+- Probe maintenance at 2 and 4 weeks after mastery `[PLACEHOLDER]`. The PECS meta-analysis found that only about half of the single-case studies checked maintenance or generalization, and one large study saw gains fade after teaching stopped, so plan for both explicitly (Flippin et al., 2010).
+- Run at least one probe with a new partner (for example a teacher or caregiver) and one in a new setting, without extra prompts. In the studies that tested a new partner, learners kept exchanging at near-training levels, while a home probe after school-only teaching showed very few requests (Flippin et al., 2010) ⚑.
 
 ## Notes for reviewers
 
@@ -181,5 +182,5 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - **Trademark / naming.** "PECS" and "Picture Exchange Communication System" are trademarks of Pyramid Educational Consultants. Draft title uses "Picture Exchange Communication (PECS-based mand training)". Consider whether to use the name in the app title, add a trademark notice, or use a generic title such as "Picture exchange requesting".
 - **Manual.** The phases above are described in my own words at a summary level. The official manual's scripts, data sheets and specific criteria are not reproduced.
 - **Clinical wording to approve:** the Goal, the "formal PECS training is recommended" prerequisite, the prompting rules, the error-correction threshold, mastery criteria, and maintenance probe timing.
-- **Evidence note:** speech outcomes are mixed in the literature; the app should not claim PECS increases speech.
-- **Verification note:** Charlop-Christy et al. (2002) full text read 2026-12-08 (open access on PMC, PMC1284381). Session size, materials, the 80%/10-trial phase criterion, the Phase IV delay and the time-to-criterion now come from it. Flippin et al. (2010) and Forbes et al. (2024) are reviews in journals outside BACB coverage, with no open copy found. Their summaries are still from the abstracts, which give the review findings used here, and they are kept. **Added for lalo's OK ⚑:** Ben Chaabane et al. (2009, JABA, open access, PMC2741078), read in full 2026-12-08. It supplies the caregiver-training standard and the "missing picture" extension.
+- **Evidence note:** speech outcomes are mixed in the literature; the app should not claim PECS increases speech. Flippin et al. (2010) found speech rose mainly in Phase IV for the children who began talking, and suggest that weaker motor imitation and joint attention may predict a better response to PECS than to sign. Consider whether to add a short "who this tends to suit" line to the Goal ⚑.
+- **Verification note:** Charlop-Christy et al. (2002) full text read 2026-12-08 (open access on PMC, PMC1284381). Session size, materials, the 80%/10-trial phase criterion, the Phase IV delay and the time-to-criterion now come from it. Flippin et al. (2010) full text read 2026-12-08 through BACB ProQuest access; its summary, the maintenance and generalization probes and the speech note now come from it. Forbes et al. (2024) has no full text on ProQuest (abstract only), so its summary is still from the abstract. **Added for lalo's OK ⚑:** Ben Chaabane et al. (2009, JABA, open access, PMC2741078), read in full 2026-12-08. It supplies the caregiver-training standard and the "missing picture" extension.

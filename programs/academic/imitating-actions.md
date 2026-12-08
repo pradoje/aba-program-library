@@ -56,7 +56,7 @@ sources:
   pmid: "16568355"
   url: "https://pubmed.ncbi.nlm.nih.gov/16568355/"
   role: Primary study
-  summary: A naturalistic, play-based approach (reciprocal imitation training) increased object imitation in five young children with autism, with generalization to new settings and gains in language, pretend play and joint attention.
+  summary: "Five children with autism (ages 2 to 4, some nonverbal) got 10 weeks of play-based reciprocal imitation training, eight 20-minute floor sessions a week with duplicate toys. The adult first copied everything the child did and narrated it. Then, about once a minute, the adult modeled an action with a short phrase, up to three times. The child got praise and kept playing after copying, or was physically guided after the third model. Toy imitation rose for all five, carried over to new toys, rooms and adults, and lasted a month. Language, pretend play and joint attention also improved."
 - authors: Miller, S. A., Rodriguez, N. M., & Rourke, A. J.
   year: 2015
   title: Do mirrors facilitate acquisition of motor imitation in children diagnosed with autism?
@@ -91,7 +91,14 @@ The learner will copy an adult's actions with objects and body movements within 
 6. **Reinforce** correct imitation right away.
 7. **Mix trials.** Rotate targets and types in a set order that never shows the same type more than twice in a row, and intersperse mastered actions so the learner must watch each model. Young et al. (1994) used about 27 models per session, 9 of each type.
 8. **Probe new actions** within every session without reinforcement (about a third of models in that study) to check for generalized imitation ⚑.
-9. **Naturalistic practice (reciprocal imitation training, Ingersoll & Schreibman, 2006).** During play, first copy the learner's own actions, then model a related action with a matching toy and a short description ("Car goes fast!"), give a chance to imitate, prompt if needed, and let the learner continue playing ⚑.
+9. **Naturalistic practice (reciprocal imitation training, Ingersoll & Schreibman, 2006) ⚑.** Play on the floor with two of each toy, using toys the learner picks and changing them often. Build it up in phases (2 weeks each in the study):
+   - **Phase 1:** only copy the learner's own actions, gestures and sounds, and narrate what you're both doing ("Push, push!").
+   - **Phase 2:** keep copying, but about once a minute model an action the learner already knows, using the same toy they're holding. Pair it with a short phrase, and model it up to three times.
+   - **Phase 3:** add new actions with the same toy.
+   - **Phase 4:** add known actions with a different toy.
+   - **Phase 5:** add new actions with a different toy.
+
+   If the learner copies, praise and let them keep playing. If not after the third model, gently guide the action and praise. That is about 20 models per 20-minute session.
 10. **Build up** to two-step actions and imitation during songs and group games.
 
 ## Prompting strategy
@@ -101,7 +108,7 @@ For learners who do not start copying this way, a prompt plan is a common next s
 - Full physical guidance → partial physical (e.g., at the elbow) → independent.
 - **Prompt-delay steps (Miller et al., 2015):** 0-s full physical → 2-s delay to full physical → 0-s partial physical (two fingers under the forearm, guiding halfway), then full physical after 2 s if needed → 2-s delay to full physical. Move on after 2 sessions in a row at 90% or more. A second adult behind the learner gives the physical prompts, so the model and the prompt come from different people.
 - **Mirror option for body movements the learner can't see (Miller et al., 2015) ⚑:** seat the learner facing a large mirror, with the adult behind and to one side. Get eye contact in the mirror, then model. This roughly halved sessions to mastery for one 2-year-old, and the movements held without the mirror. Use 10-trial sessions mixing two movements, with the same movement no more than twice in a row. Mastery was 3 sessions in a row at 90% or more independent.
-- In naturalistic play, prompt only after a second model, and use the lightest physical prompt that works ⚑.
+- In naturalistic play, model up to three times before guiding the action physically (Ingersoll & Schreibman, 2006) ⚑.
 Fade prompts as soon as the learner responds correctly across consecutive trials ⚑. Note the prompt level on every trial.
 
 ## Error correction
@@ -133,6 +140,6 @@ Fade prompts as soon as the learner responds correctly across consecutive trials
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
-- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Young et al. (1994) full text read 2026-12-08 (open access on PMC, PMC1297853, scanned PDF):** attending routine, 6-s wait, match scoring, session structure, unreinforced probes and the no-prompt approach now come from it. Ingersoll & Schreibman (2006) is in a journal outside BACB coverage, with no open copy found. Its summary and the reciprocal imitation steps are still from the abstract. It is kept because it is the only source for the play-based approach. **Added for lalo's OK ⚑:** Miller et al. (2015, JABA), read in full 2026-12-08 through lalo's BACB access (nothing saved). It supplies the prompt-delay steps and the mirror option. It is a single-child study. The prompt hierarchy and object-before-motor ordering are from common practice ⚑.
+- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Young et al. (1994) full text read 2026-12-08 (open access on PMC, PMC1297853, scanned PDF):** attending routine, 6-s wait, match scoring, session structure, unreinforced probes and the no-prompt approach now come from it. Ingersoll & Schreibman (2006) full text read 2026-12-08 through ProQuest via lalo's BACB access (nothing saved). The reciprocal imitation phases, model rate, three-model rule and physical prompt now come from it. **Added for lalo's OK ⚑:** Miller et al. (2015, JABA), read in full 2026-12-08 through lalo's BACB access (nothing saved). It supplies the prompt-delay steps and the mirror option. It is a single-child study. The prompt hierarchy and object-before-motor ordering are from common practice ⚑.
 - Vineland tag: Gross Motor is approximate; imitation is not a Vineland subdomain. Consider dropping the Vineland tag.
 - Domain fit: imitation sits in Academic > Copying actions per the goal list, though it is often thought of as an early learning skill.
