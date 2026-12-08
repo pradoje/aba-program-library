@@ -1,0 +1,515 @@
+#!/usr/bin/env node
+// Builds the public website into dist/site/ from programs/<domain>/*.md.
+//
+//   node scripts/build-site.js                    all programs, drafts marked "BCBA review pending"
+//   node scripts/build-site.js --reviewed-only    leave drafts out
+//   node scripts/build-site.js --out <dir>        write somewhere else
+//
+// No framework and no new dependencies: plain HTML pages, one stylesheet and one small script
+// (website/assets/). The layout copies the iOS app: Search (Programs), Browse, Saved and About
+// tabs, and a program page with Protocol / Sources. All links are relative, so the site works
+// at https://<user>.github.io/aba-program-library/ and when opened from disk.
+//
+// The site also publishes programs.json (same format as the app's bundled copy) so the app
+// can check it for updates later.
+
+import { writeFileSync, mkdirSync, rmSync, cpSync } from "node:fs";
+import { join } from "node:path";
+import { createHash } from "node:crypto";
+import { ROOT, DOMAIN_ORDER, loadPrograms } from "./lib/programs.js";
+
+const args = process.argv.slice(2);
+const REVIEWED_ONLY = args.includes("--reviewed-only");
+const outIndex = args.indexOf("--out");
+const OUT = outIndex >= 0 ? join(process.cwd(), args[outIndex + 1]) : join(ROOT, "dist/site");
+
+const REPO = process.env.GITHUB_REPOSITORY || "pradoje/aba-program-library";
+const REPO_URL = `https://github.com/${REPO}`;
+const SITE_NAME = "ABA Program Library";
+
+// Planned subsections per domain, shown as "Coming: …" on Browse.
+// Keep in sync with ios/ProgramKit/Sources/ProgramKit/BrowseGroups.swift (from content-drafts/goal-list.md).
+const PLANNED = {
+  Language: ["Asking for things", "Naming things", "Understanding & following directions", "Copying sounds & words",
+    "Answering & conversation", "Grammar & sentences", "Picture & device communication"],
+  Social: ["Greetings & shared attention", "Playing with others", "Conversation", "Understanding others",
+    "Coping & flexibility", "Group & classroom"],
+  "Daily Living": ["Toileting", "Hygiene", "Dressing", "Mealtime", "Chores & routines", "Safety", "Out in the community"],
+  Play: ["Playing alone", "Pretend play", "Playing with others"],
+  Academic: ["Matching & sorting", "Copying actions", "Reading", "Writing & fine motor", "Math", "Learning readiness"],
+};
+
+// ---------- text helpers ----------
+
+const esc = (s) =>
+  String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+
+/// Inline Markdown (`code`, [links](https://…), **bold**, *italic*) plus the yellow highlight
+/// on review markers ("[PLACEHOLDER…]", "[REVIEW…]"), like the app's MarkdownText.
+function inline(md) {
+  let s = esc(md);
+  const codes = [];
+  s = s.replace(/`([^`]+)`/g, (_, c) => `\u0000${codes.push(c) - 1}\u0000`);
+  s = s.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2">$1</a>');
+  s = s.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+  s = s.replace(/(^|[^*\w])\*(?!\s)(.+?)\*(?!\w)/g, "$1<em>$2</em>");
+  s = s.replace(/\u0000(\d+)\u0000/g, (_, i) => `<code>${codes[i]}</code>`);
+  s = s.replace(/\[(?:PLACEHOLDER|REVIEW)[^\]]*\]?/g, (m) => `<mark class="placeholder">${m}</mark>`);
+  return s;
+}
+
+/// Port of MarkdownBlocks.parse (ProgramKit): paragraphs, "- " bullets and "1. " steps.
+function blocks(markdown) {
+  const out = [];
+  let para = [], bullets = [], steps = [];
+  const flush = () => {
+    if (para.length) out.push({ type: "p", text: para.join(" ") }), (para = []);
+    if (bullets.length) out.push({ type: "ul", items: bullets }), (bullets = []);
+    if (steps.length) out.push({ type: "ol", items: steps }), (steps = []);
+  };
+  for (const raw of markdown.replace(/\r\n/g, "\n").split("\n")) {
+    const line = raw.trim();
+    const indented = raw.startsWith(" ") || raw.startsWith("\t");
+    if (!line) { flush(); continue; }
+    const b = line.match(/^[-*•] (.*)$/);
+    const n = line.match(/^(\d{1,3})[.)] (.*)$/);
+    if (b) { if (!bullets.length) flush(); bullets.push(b[1].trim()); }
+    else if (n) { if (!steps.length) flush(); steps.push({ number: Number(n[1]), text: n[2].trim() }); }
+    else if (bullets.length && indented) bullets[bullets.length - 1] += " " + line;
+    else if (steps.length && indented) steps[steps.length - 1].text += " " + line;
+    else { if (bullets.length || steps.length) flush(); para.push(line); }
+  }
+  flush();
+  return out;
+}
+
+const bulletList = (items) => `<ul class="bullets">${items.map((i) => `<li><span>${inline(i)}</span></li>`).join("")}</ul>`;
+
+function blocksHTML(markdown) {
+  return blocks(markdown)
+    .map((b) => {
+      if (b.type === "p") return `<p>${inline(b.text)}</p>`;
+      if (b.type === "ul") return bulletList(b.items);
+      return `<ol class="steps">${b.items
+        .map((i) => `<li><span class="step-num" aria-hidden="true">${i.number}</span><span>${inline(i.text)}</span></li>`)
+        .join("")}</ol>`;
+    })
+    .join("");
+}
+
+// ---------- program helpers (same wording as the app) ----------
+
+const skillsLabel = (p) => p.skillType.join(", ");
+const metaLine = (p) => [p.domain, p.subsection, skillsLabel(p)].filter(Boolean).join(" · ");
+const studiesLabel = (p) => (p.sources.length === 1 ? "1 study cited" : `${p.sources.length} studies cited`);
+const isReviewed = (p) => p.status === "reviewed";
+const domainSlug = (d) => d.toLowerCase().replace(/\s+/g, "-");
+const tagLabel = (t) =>
+  [t.tool, t.area, t.level && `Level ${t.level}`, t.domain, t.subdomain].filter(Boolean).join(" · ");
+
+const hasDOI = (s) => typeof s.doi === "string" && s.doi.startsWith("10.");
+const publisherURL = (s) => (hasDOI(s) ? `https://doi.org/${s.doi}` : s.url || null);
+function pubMedURL(s) {
+  let link = null;
+  if (s.url && s.url.includes("pubmed.ncbi.nlm.nih.gov")) link = s.url;
+  else if (s.pmid) link = `https://pubmed.ncbi.nlm.nih.gov/${s.pmid}/`;
+  return link === publisherURL(s) ? null : link;
+}
+const withPeriod = (t) => (/[.?!]$/.test(t.trim()) ? t.trim() : t.trim() + ".");
+/// APA 7, as Source.apaParts in ProgramKit. Returns plain text and HTML (journal and volume italic).
+function apa(s) {
+  const lead = `${s.authors.trim()} (${s.year}). ${withPeriod(s.title)} `;
+  let vol = "", tail = "";
+  if (s.volume) { vol = `, ${s.volume}`; if (s.issue) tail += `(${s.issue})`; }
+  if (s.pages) tail += `, ${s.pages}`;
+  tail += ".";
+  if (hasDOI(s)) tail += ` https://doi.org/${s.doi}`;
+  else if (s.url) tail += ` ${s.url}`;
+  return {
+    text: lead + s.journal + vol + tail,
+    html: `${inline(lead)}<i>${esc(s.journal)}${esc(vol)}</i>${inline(tail)}`,
+  };
+}
+
+// ---------- icons (SF Symbols look-alikes, stroke = currentColor) ----------
+
+const svg = (body, cls = "icon") =>
+  `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${body}</svg>`;
+const ICON = {
+  search: svg('<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/>'),
+  grid: svg('<rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/>'),
+  bookmark: svg('<path d="M6.5 3.5h11v17l-5.5-4-5.5 4z"/>'),
+  info: svg('<circle cx="12" cy="12" r="9"/><path d="M12 11v6"/><path d="M12 7.5h.01"/>'),
+  clock: svg('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>'),
+  seal: svg('<path d="M12 2.5l2.4 1.8 3-.1.9 2.9 2.4 1.8-1 2.8 1 2.8-2.4 1.8-.9 2.9-3-.1L12 21.5l-2.4-1.8-3 .1-.9-2.9-2.4-1.8 1-2.8-1-2.8 2.4-1.8.9-2.9 3 .1z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>'),
+  shield: svg('<path d="M12 3l7.5 3v5.5c0 4.5-3.2 8.2-7.5 9.5-4.3-1.3-7.5-5-7.5-9.5V6z"/><path d="M12 8v4.5"/><path d="M12 15.5h.01"/>'),
+  book: svg('<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/>'),
+  external: svg('<path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>'),
+  copy: svg('<rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h2"/>'),
+  share: svg('<path d="M12 3v12"/><path d="M8 7l4-4 4 4"/><path d="M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1"/>'),
+  chevronRight: svg('<path d="M9 5l7 7-7 7"/>', "icon chevron"),
+  chevronLeft: svg('<path d="M15 5l-7 7 7 7"/>'),
+  pencil: svg('<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>'),
+  flag: svg('<path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/>'),
+};
+
+// ---------- shared pieces ----------
+
+const reviewBadge = (p) =>
+  isReviewed(p)
+    ? `<span class="badge badge-reviewed">${ICON.seal}BCBA reviewed</span>`
+    : `<span class="badge badge-pending">${ICON.clock}BCBA review pending</span>`;
+
+const studies = (p) => `<span class="studies">${ICON.book}${studiesLabel(p)}</span>`;
+
+const bookmarkButton = (p) =>
+  `<button class="bookmark" type="button" data-bookmark="${esc(p.slug)}" aria-pressed="false" aria-label="Save program" title="Save program">${ICON.bookmark}</button>`;
+
+const programHref = (p, base) => `${base}programs/${p.slug}.html`;
+
+function searchText(p) {
+  return [p.title, p.summary, p.domain, p.subsection, ...p.skillType, ...p.targets].join(" \n ");
+}
+
+/// Result card used on Search and Saved (ProgramCard in the app).
+function card(p, base) {
+  return `<article class="card program-card" data-slug="${esc(p.slug)}" data-domain="${esc(p.domain)}" data-title="${esc(p.title)}" data-search="${esc(searchText(p))}">
+  <a class="card-link" href="${programHref(p, base)}">
+    <h3>${esc(p.title)}</h3>
+    <p class="meta">${esc(metaLine(p))}</p>
+    <p class="summary clamp">${inline(p.summary)}</p>
+    <p class="card-foot">${studies(p)}${reviewBadge(p)}</p>
+  </a>
+  ${bookmarkButton(p)}
+</article>`;
+}
+
+const TABS = [
+  { id: "search", href: "index.html", label: "Search", icon: ICON.search },
+  { id: "browse", href: "browse.html", label: "Browse", icon: ICON.grid },
+  { id: "saved", href: "saved.html", label: "Saved", icon: ICON.bookmark },
+  { id: "about", href: "about.html", label: "About", icon: ICON.info },
+];
+
+function page({ title, description, base = "", tab, body, navBar = "", largeTitle }) {
+  const tabs = TABS.map(
+    (t) =>
+      `<a href="${base}${t.href}" class="tab${t.id === tab ? " selected" : ""}"${t.id === tab ? ' aria-current="page"' : ""}>${t.icon}<span>${t.label}</span></a>`
+  ).join("");
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(description)}">
+<meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="${base}assets/style.css">
+<link rel="icon" href="${base}assets/icon.svg" type="image/svg+xml">
+<script>try{if(localStorage.getItem("aba.showTags")==="1")document.documentElement.classList.add("show-tags")}catch(e){}</script>
+<script src="${base}assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="${base}index.html">${esc(SITE_NAME)}</a>
+  <nav class="tabbar" aria-label="Sections">${tabs}</nav>
+</header>
+${navBar}
+<main id="main" class="content">
+${largeTitle ? `<h1 class="large-title">${esc(largeTitle)}</h1>` : ""}
+${body}
+</main>
+<footer class="site-footer">
+  <p class="footer-disclaimer">${ICON.shield}Run under the supervision of a BCBA.</p>
+  <p>Content <a href="${REPO_URL}/blob/main/LICENSE-CONTENT">CC BY 4.0</a> · Code <a href="${REPO_URL}/blob/main/LICENSE">MIT</a> · <a href="${REPO_URL}">Contribute on GitHub</a></p>
+</footer>
+</body>
+</html>
+`;
+}
+
+// ---------- pages ----------
+
+function searchPage(programs) {
+  const sorted = [...programs].sort((a, b) => a.title.localeCompare(b.title, "en"));
+  const chips = ["All", ...DOMAIN_ORDER]
+    .map(
+      (d, i) =>
+        `<button type="button" class="chip${i === 0 ? " selected" : ""}" data-domain="${i === 0 ? "" : esc(d)}" aria-pressed="${i === 0}">${esc(d)}</button>`
+    )
+    .join("");
+  const body = `
+<form class="search" role="search" action="index.html" onsubmit="return false">
+  <label class="search-field">${ICON.search}<span class="sr-only">Search</span>
+    <input id="q" name="q" type="search" placeholder="Search programs, targets, skills" autocomplete="off" spellcheck="false">
+  </label>
+</form>
+<div class="chips" role="group" aria-label="Filter by domain">${chips}</div>
+<p class="result-label" id="result-label" aria-live="polite">${programs.length === 1 ? "1 program" : `${programs.length} programs`}</p>
+<div class="card-list" id="results">
+${sorted.map((p) => card(p, "")).join("\n")}
+</div>
+<p class="empty" id="empty" hidden></p>`;
+  return page({
+    title: `${SITE_NAME} · Programs`,
+    description: "Free, open ABA skill-acquisition programs with step-by-step protocols and real citations.",
+    tab: "search",
+    largeTitle: "Programs",
+    body,
+  });
+}
+
+function browsePage(programs) {
+  const sections = DOMAIN_ORDER.map((domain) => {
+    const planned = PLANNED[domain] || [];
+    const inDomain = programs.filter((p) => p.domain === domain);
+    const bySub = new Map();
+    for (const p of inDomain) bySub.set(p.subsection, [...(bySub.get(p.subsection) || []), p]);
+    const names = [...bySub.keys()].sort((a, b) => {
+      const ia = planned.includes(a) ? planned.indexOf(a) : Infinity;
+      const ib = planned.includes(b) ? planned.indexOf(b) : Infinity;
+      return ia !== ib ? ia - ib : a.localeCompare(b, "en");
+    });
+    const subs = names
+      .map((name) => {
+        const rows = bySub
+          .get(name)
+          .sort((a, b) => a.title.localeCompare(b.title, "en"))
+          .map(
+            (p) => `<li><a class="row" href="${programHref(p, "")}">
+  <span class="row-text"><span class="row-title">${esc(p.title)}</span><span class="row-sub">${esc(skillsLabel(p))}</span></span>
+  ${isReviewed(p) ? "" : `<span class="pending-icon" title="BCBA review pending">${ICON.clock}<span class="sr-only">BCBA review pending</span></span>`}
+  ${ICON.chevronRight}
+</a></li>`
+          )
+          .join("");
+        return `<h3 class="group-header">${esc(name)}</h3><ul class="grouped">${rows}</ul>`;
+      })
+      .join("");
+    const coming = planned.filter((s) => !bySub.has(s));
+    return `<section class="domain" id="${domainSlug(domain)}">
+<h2 class="domain-title">${esc(domain)} · ${inDomain.length}</h2>
+${subs || `<p class="card muted">No programs yet</p>`}
+${coming.length ? `<p class="coming">Coming: ${esc(coming.join(", "))}</p>` : ""}
+</section>`;
+  }).join("\n");
+  return page({
+    title: `${SITE_NAME} · Browse`,
+    description: "Browse ABA programs by domain and subsection.",
+    tab: "browse",
+    largeTitle: "Browse",
+    body: sections,
+  });
+}
+
+function savedPage(programs) {
+  const sorted = [...programs].sort((a, b) => a.title.localeCompare(b.title, "en"));
+  const body = `
+<div class="unavailable" id="saved-empty">
+  ${ICON.bookmark}
+  <h2>No saved programs</h2>
+  <p>Tap the bookmark on any program to keep it here.</p>
+  <p class="fine">Saved programs stay in this browser only.</p>
+</div>
+<div class="card-list" id="saved-list" data-saved-list>
+${sorted.map((p) => card(p, "")).join("\n")}
+</div>`;
+  return page({
+    title: `${SITE_NAME} · Saved`,
+    description: "Programs you saved in this browser.",
+    tab: "saved",
+    largeTitle: "Saved",
+    body,
+  });
+}
+
+function aboutPage(programs, contentVersion) {
+  const body = `
+<div class="grouped-card accent-row">${ICON.shield}<strong>Run under the supervision of a BCBA.</strong></div>
+
+<h2 class="group-header">Disclaimer</h2>
+<div class="grouped-card"><p>Protocols summarize published research for trained practitioners. They are a starting point, not a substitute for individualized assessment and clinical judgment.</p></div>
+
+<h2 class="group-header">How content is written</h2>
+<div class="grouped-card">${bulletList([
+    "Every protocol is an original, plain-language summary. No journal articles or passages are included on this site.",
+    "Every source links to its DOI, PubMed or publisher page.",
+    "A BCBA reviews each protocol before it is published; the reviewer and date appear on the protocol.",
+    "Programs marked **BCBA review pending** are drafts. Their wording can still change.",
+  ])}</div>
+
+<h2 class="group-header">For BCBAs</h2>
+<div class="grouped-card">
+  <label class="toggle-row">
+    <span><span class="toggle-title">Show assessment tags</span>
+    <span class="toggle-sub">Adds VB-MAPP area and level and Vineland-3 subdomain to each protocol</span></span>
+    <input type="checkbox" class="switch" id="show-tags" role="switch">
+  </label>
+</div>
+<p class="group-footer">VB-MAPP and Vineland are trademarks of their respective owners. This site is not affiliated with or endorsed by them.</p>
+
+<h2 class="group-header">Contribute</h2>
+<div class="grouped-card">${bulletList([
+    `Every program is a Markdown file on GitHub. Use **Suggest an edit** on any program, or read the [contributing guide](${REPO_URL}/blob/main/CONTRIBUTING.md).`,
+    `Found a mistake? [Report a correction](${REPO_URL}/issues/new?template=correction.md).`,
+  ])}</div>
+
+<h2 class="group-header">Contact</h2>
+<div class="grouped-card"><p>${inline("[PLACEHOLDER] contact email")}</p></div>
+
+<p class="group-footer center">${programs.length} programs · content ${esc(contentVersion)} · <a href="programs.json">programs.json</a></p>`;
+  return page({
+    title: `${SITE_NAME} · About`,
+    description: "About the ABA Program Library.",
+    tab: "about",
+    largeTitle: "About",
+    body,
+  });
+}
+
+function protocolSection(title, html) {
+  return `<section class="card section"><h3>${esc(title)}</h3>${html}</section>`;
+}
+
+function programPage(p) {
+  const base = "../";
+  const editURL = `${REPO_URL}/edit/main/${p.file}`;
+  const fileURL = `${REPO_URL}/blob/main/${p.file}`;
+  const correctionURL = `${REPO_URL}/issues/new?template=correction.md&title=${encodeURIComponent(`Correction: ${p.title}`)}`;
+
+  const tags = p.assessmentTags.length
+    ? `<div class="card tags-card assessment-tags"><p class="small-heading">Assessment tags</p><div class="chip-flow">${p.assessmentTags
+        .map((t) => `<span class="pill">${esc(tagLabel(t))}</span>`)
+        .join("")}</div></div>`
+    : "";
+
+  const draftBanner = isReviewed(p)
+    ? ""
+    : `<div class="draft-banner" role="note">${ICON.clock}<div><strong>Draft · BCBA review pending</strong><br>This protocol has not been reviewed by a BCBA yet. Highlighted items are still open. Wording may change.</div></div>`;
+
+  const protocol = [
+    protocolSection("Goal", blocksHTML(p.goal)),
+    protocolSection("Prerequisites", bulletList(p.prerequisites)),
+    protocolSection("Materials", bulletList(p.materials)),
+    protocolSection("Teaching procedure", blocksHTML(p.teachingProcedure)),
+    protocolSection("Prompting strategy", blocksHTML(p.promptingStrategy)),
+    protocolSection("Error correction", blocksHTML(p.errorCorrection)),
+    protocolSection("Reinforcement", blocksHTML(p.reinforcement)),
+    protocolSection("Mastery criteria", `<p>${inline(p.masteryCriteria)}</p>`),
+    protocolSection("Generalization", blocksHTML(p.generalization)),
+    protocolSection("Example targets", `<div class="chip-flow">${p.targets.map((t) => `<span class="pill">${esc(t)}</span>`).join("")}</div>`),
+  ].join("\n");
+
+  const sources = p.sources
+    .map((s) => {
+      const c = apa(s);
+      const pub = publisherURL(s);
+      const pm = pubMedURL(s);
+      const review = s.role === "Review";
+      return `<article class="card source">
+  <div class="source-top"><span class="badge ${review ? "badge-review-role" : "badge-reviewed"}">${esc(s.role)}</span><span class="year">${inline(s.year)}</span></div>
+  <h3>${esc(s.title)}</h3>
+  <p class="citation">${c.html}</p>
+  <p>${inline(s.summary)}</p>
+  <p class="source-actions">
+    ${pub ? `<a href="${esc(pub)}" rel="noopener">${ICON.external}View on publisher site</a>` : ""}
+    <button type="button" class="link-button" data-copy="${esc(c.text)}">${ICON.copy}<span>Copy citation</span></button>
+  </p>
+  ${pm ? `<p class="also"><a href="${esc(pm)}" rel="noopener">Also on PubMed ›</a></p>` : ""}
+</article>`;
+    })
+    .join("\n");
+
+  const reviewed = `<p class="reviewed-line">${inline(`Reviewed by ${p.reviewedBy} · Date ${p.reviewedDate} · Version ${p.version}`)}</p>`;
+
+  const navBar = `<div class="nav-bar">
+  <a class="back" href="${base}index.html">${ICON.chevronLeft}<span>Programs</span></a>
+  <span class="nav-title">${esc(p.title)}</span>
+  <span class="nav-actions">
+    <button type="button" class="icon-button" data-print aria-label="Print or save as PDF" title="Print or save as PDF">${ICON.share}</button>
+    ${bookmarkButton(p)}
+  </span>
+</div>`;
+
+  const body = `
+<header class="program-header">
+  <h1>${esc(p.title)}</h1>
+  <p class="meta">${esc(metaLine(p))}</p>
+  ${tags}
+  <p class="badges">${reviewBadge(p)}<span class="version">v${esc(p.version)}</span>${studies(p)}</p>
+  ${draftBanner}
+  <p class="summary">${inline(p.summary)}</p>
+  <p class="disclaimer">${ICON.shield}<span>${esc(p.disclaimer)}</span></p>
+</header>
+
+<div class="segmented" role="tablist" aria-label="Section">
+  <button type="button" role="tab" id="tab-protocol" aria-controls="protocol" aria-selected="true">Protocol</button>
+  <button type="button" role="tab" id="tab-sources" aria-controls="sources" aria-selected="false">Sources</button>
+</div>
+
+<div id="protocol" role="tabpanel" aria-labelledby="tab-protocol" class="panel">
+${protocol}
+${reviewed}
+</div>
+
+<div id="sources" role="tabpanel" aria-labelledby="tab-sources" class="panel">
+<h2 class="print-only">Sources</h2>
+${sources}
+<p class="fine pad">Summaries are original. Read the full articles on the publisher's site.</p>
+</div>
+
+<div class="contribute">
+  <a href="${editURL}">${ICON.pencil}Suggest an edit</a>
+  <a href="${correctionURL}">${ICON.flag}Report a problem</a>
+  <a href="${fileURL}">View source file</a>
+</div>`;
+
+  return page({
+    title: `${p.title} · ${SITE_NAME}`,
+    description: p.summary,
+    base,
+    tab: "search",
+    navBar,
+    body,
+  });
+}
+
+// ---------- build ----------
+
+const programs = loadPrograms({ includeDrafts: !REVIEWED_ONLY, withFile: true });
+const indexPrograms = programs.map(({ file, ...p }) => p);
+const contentVersion = createHash("sha256").update(JSON.stringify(indexPrograms)).digest("hex").slice(0, 12);
+
+rmSync(OUT, { recursive: true, force: true });
+mkdirSync(join(OUT, "programs"), { recursive: true });
+cpSync(join(ROOT, "website/assets"), join(OUT, "assets"), { recursive: true });
+writeFileSync(join(OUT, ".nojekyll"), "");
+
+writeFileSync(join(OUT, "index.html"), searchPage(programs));
+writeFileSync(join(OUT, "browse.html"), browsePage(programs));
+writeFileSync(join(OUT, "saved.html"), savedPage(programs));
+writeFileSync(join(OUT, "about.html"), aboutPage(programs, contentVersion));
+for (const p of programs) writeFileSync(join(OUT, "programs", `${p.slug}.html`), programPage(p));
+writeFileSync(
+  join(OUT, "programs.json"),
+  JSON.stringify({ formatVersion: 1, contentVersion, programs: indexPrograms }, null, 2) + "\n"
+);
+writeFileSync(
+  join(OUT, "404.html"),
+  page({
+    title: `${SITE_NAME} · Not found`,
+    description: "Page not found.",
+    // GitHub Pages serves 404.html at any missing path, so it links from the site root.
+    base: `/${REPO.split("/")[1]}/`,
+    tab: "",
+    largeTitle: "Not found",
+    body: `<div class="unavailable">${ICON.search}<h2>This page doesn't exist</h2><p><a href="/${REPO.split("/")[1]}/index.html">Search all programs</a></p></div>`,
+  })
+);
+
+const drafts = programs.filter((p) => !isReviewed(p)).length;
+console.log(
+  `Built ${programs.length} program page(s)` + (drafts ? ` (${drafts} draft)` : "") + ` into ${OUT.replace(ROOT + "/", "")}/`
+);

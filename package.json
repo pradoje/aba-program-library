@@ -12,7 +12,9 @@
     "validate:offline": "node scripts/validate.js --offline",
     "build:index": "node scripts/build-index.js",
     "build:index:ios": "node scripts/build-index.js --include-drafts --out ios/ABAProgramLibrary/Resources/programs.json",
-    "check:index:ios": "node scripts/build-index.js --include-drafts --out ios/ABAProgramLibrary/Resources/programs.json --check"
+    "check:index:ios": "node scripts/build-index.js --include-drafts --out ios/ABAProgramLibrary/Resources/programs.json --check",
+    "build:site": "node scripts/build-site.js",
+    "preview:site": "node scripts/build-site.js && echo \"Open dist/site/index.html in a browser\""
   },
   "devDependencies": {
     "ajv": "8.20.0",
