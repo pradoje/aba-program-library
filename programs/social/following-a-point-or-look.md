@@ -43,6 +43,7 @@ sources:
   pages: 377–391
   doi: 10.1901/jaba.2008.41-377
   pmid: "18816976"
+  pmcid: PMC2521872
   url: "https://pubmed.ncbi.nlm.nih.gov/18816976/"
   role: Primary study
   summary: Three children (3–8 years) learned to look where an adult pointed, comment on the item and look back at the adult, using least-to-most prompts and only social consequences (enthusiastic comments, tickles). Looking back stayed the least consistent part. Learning to respond did not lead to starting bids, which needed its own teaching with a growing prompt delay.

@@ -55,6 +55,7 @@ sources:
   pages: 793–819
   doi: 10.1007/s10882-023-09937-1
   pmid: "39280780"
+  pmcid: PMC11399164
   url: "https://pubmed.ncbi.nlm.nih.gov/39280780/"
   role: Primary study
   summary: Four RBTs taught an 11-step handwashing routine to 5–6-year-olds with autism at natural times (1–4 times a day) using total task chaining, a 3-s wait and least-to-most prompts. A tablet job aid raised staff accuracy to over 90%, but only one child mastered the routine; the authors point to missing prerequisite skills, too few practice opportunities, unplanned reinforcement and not switching prompts when progress stalled.
