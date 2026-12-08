@@ -14,14 +14,14 @@
 // can check it for updates later.
 
 import { writeFileSync, mkdirSync, rmSync, cpSync } from "node:fs";
-import { join } from "node:path";
+import { join, resolve } from "node:path";
 import { createHash } from "node:crypto";
 import { ROOT, DOMAIN_ORDER, loadPrograms } from "./lib/programs.js";
 
 const args = process.argv.slice(2);
 const INCLUDE_DRAFTS = args.includes("--include-drafts");
 const outIndex = args.indexOf("--out");
-const OUT = outIndex >= 0 ? join(process.cwd(), args[outIndex + 1]) : join(ROOT, "dist/site");
+const OUT = outIndex >= 0 ? resolve(args[outIndex + 1]) : join(ROOT, "dist/site");
 
 const REPO = process.env.GITHUB_REPOSITORY || "pradoje/aba-program-library";
 const REPO_URL = `https://github.com/${REPO}`;
