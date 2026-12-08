@@ -94,12 +94,12 @@ The learner will urinate in the toilet and stay dry during the day, then request
    - If the learner stays dry, keep going at 90 minutes.
    - If accidents return (fewer than half of voids in the toilet), go back to 30 minutes. Then add 5 minutes every 3 accident-free days, and retry 90 minutes after each 15-minute gain.
 8. **Thin the extra rewards (Perez et al., 2020).** After 5 accident-free days at 90 minutes, make these changes in order, each after 5 more accident-free days:
-   1. Drop the extra dry checks.
-   2. Reward toilet use only.
-   3. Give praise only.
+   - First, drop the extra dry checks.
+   - Next, reward toilet use only.
+   - Last, give praise only.
 9. **Last step:** drop the schedule if the learner asks reliably. Otherwise keep about four sits a day at natural times: arrival, lunch, snack and before leaving. One learner in Perez et al. (2020) needed to keep a schedule.
 10. **Teach requesting.** Prompt the request before each trip (step 3). Use least-to-most prompting for asking on their own, and reward every self-started trip that ends in toilet use (Perez et al., 2020).
-12. **Teach the full routine** (pants, flush, handwashing) with chaining once voiding in the toilet is consistent ⚑. See the Handwashing program.
+11. **Teach the full routine** (pants, flush, handwashing) with chaining once voiding in the toilet is consistent ⚑. See the Handwashing program.
 
 ## Prompting strategy
 

@@ -85,11 +85,11 @@ The learner will use an activity schedule to move through several play or leisur
 7. **Reorder and replace photos** once the learner is independent, so they follow the schedule rather than memorizing the order.
 8. **Lengthen the schedule** and the time spent on each activity in steps.
 9. **Tablet version (Brodhead et al., 2018) ⚑.** For a learner who uses a tablet, the schedule can be pages in a slides app, one picture per page. Each step is:
-   1. Open the schedule.
-   2. Look at the next picture.
-   3. Start a short timer (2 minutes in the study).
-   4. Open and use the pictured app until the timer ends.
-   5. Close it and return to the schedule.
+   - Open the schedule.
+   - Look at the next picture.
+   - Start a short timer (2 minutes in the study).
+   - Open and use the pictured app until the timer ends.
+   - Close it and return to the schedule.
 
    Put a favorite app (e.g., videos) last. Shuffle the app order and icon positions every session. Before starting, pre-teach two skills to 80% over 2 sessions: opening the app that matches a picture, and closing an app when the timer sounds. Then teach the whole chain with physical guidance.
 
