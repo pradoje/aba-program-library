@@ -1,0 +1,25 @@
+name: iOS logic tests
+
+on:
+  pull_request:
+    paths: ["ios/**", "programs/**", ".github/workflows/ios.yml"]
+  push:
+    branches: [main]
+    paths: ["ios/**", "programs/**", ".github/workflows/ios.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  programkit:
+    # ProgramKit (models, decoding, search, citations, PDF text, update check) has no UI code,
+    # so it builds and tests on Linux. The SwiftUI app itself is built on a Mac with Xcode.
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - run: swift --version
+      - name: Run ProgramKit tests
+        working-directory: ios/ProgramKit
+        run: swift test

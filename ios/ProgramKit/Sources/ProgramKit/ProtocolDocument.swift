@@ -1,0 +1,146 @@
+import Foundation
+
+/// Minimal inline Markdown -> HTML for the PDF: escapes HTML, then **bold**, *italic* / _italic_ and `code`.
+public enum InlineMarkdown {
+    public static func html(_ text: String, highlightMarkers: Bool = true) -> String {
+        var out = escape(text)
+        out = replace(out, open: "**", close: "**", tag: "strong")
+        out = replace(out, open: "`", close: "`", tag: "code")
+        out = replace(out, open: "*", close: "*", tag: "em")
+        out = replace(out, open: "_", close: "_", tag: "em", wordBoundary: true)
+        if highlightMarkers {
+            for prefix in ReviewMarkers.prefixes {
+                out = out.replacingOccurrences(of: prefix, with: "<mark>\(prefix)")
+            }
+            // Close each <mark> at the next "]".
+            var result = ""
+            var open = false
+            var i = out.startIndex
+            while i < out.endIndex {
+                if out[i...].hasPrefix("<mark>") { open = true; result += "<mark>"; i = out.index(i, offsetBy: 6); continue }
+                result.append(out[i])
+                if open && out[i] == "]" { result += "</mark>"; open = false }
+                i = out.index(after: i)
+            }
+            if open { result += "</mark>" }
+            out = result
+        }
+        return out
+    }
+
+    public static func escape(_ s: String) -> String {
+        s.replacingOccurrences(of: "&", with: "&amp;")
+            .replacingOccurrences(of: "<", with: "&lt;")
+            .replacingOccurrences(of: ">", with: "&gt;")
+            .replacingOccurrences(of: "\"", with: "&quot;")
+    }
+
+    /// Replaces matched pairs of `open`…`close` with <tag>…</tag>. Unmatched markers stay as text.
+    private static func replace(_ s: String, open: String, close: String, tag: String, wordBoundary: Bool = false) -> String {
+        var out = ""
+        var rest = Substring(s)
+        while let start = rest.range(of: open) {
+            if wordBoundary, start.lowerBound > rest.startIndex,
+               rest[rest.index(before: start.lowerBound)].isLetter || rest[rest.index(before: start.lowerBound)].isNumber {
+                out += rest[..<start.upperBound]
+                rest = rest[start.upperBound...]
+                continue
+            }
+            guard let end = rest.range(of: close, range: start.upperBound..<rest.endIndex), end.lowerBound > start.upperBound else { break }
+            out += rest[..<start.lowerBound]
+            out += "<\(tag)>" + rest[start.upperBound..<end.lowerBound] + "</\(tag)>"
+            rest = rest[end.upperBound...]
+        }
+        return out + rest
+    }
+}
+
+/// The exported protocol, as HTML. The app lays it out on US Letter pages and saves it as a PDF.
+/// Contents follow content-drafts/data-model.md ("Export protocol as PDF"); assessment tags are left out.
+public enum ProtocolDocument {
+    public static func html(for p: Program, exportDate: Date, appName: String = "ABA Program Library") -> String {
+        let date = exportDateString(exportDate)
+        var body = ""
+        body += "<p class=\"top\">\(e(appName)) · Version \(e(p.version))</p>"
+        body += "<h1>\(InlineMarkdown.html(p.title))</h1>"
+        body += "<p class=\"meta\">\(e(p.metaLine))</p>"
+        if !p.isReviewed {
+            body += "<p class=\"pending\">BCBA review pending. This protocol is a draft and has not been approved for clinical use.</p>"
+        }
+        body += "<p class=\"disclaimer\">\(e(p.disclaimer))</p>"
+
+        body += section("Summary", paragraph(p.summary))
+        body += section("Goal", blocks(p.goal))
+        body += section("Prerequisites", list(p.prerequisites))
+        body += section("Materials", list(p.materials))
+        body += section("Teaching procedure", blocks(p.teachingProcedure))
+        body += section("Prompting strategy", blocks(p.promptingStrategy))
+        body += section("Error correction", blocks(p.errorCorrection))
+        body += section("Reinforcement", blocks(p.reinforcement))
+        body += section("Mastery criteria", paragraph(p.masteryCriteria))
+        body += section("Generalization", blocks(p.generalization))
+
+        let refs = p.sources.map { s -> String in
+            let a = s.apaParts
+            return "<p class=\"ref\">\(e(a.lead))<em>\(e(a.journal))\(e(a.volume))</em>\(e(a.tail))</p>"
+        }.joined()
+        body += section("Sources", refs)
+
+        body += "<p class=\"footer\">Reviewed by \(InlineMarkdown.html(p.reviewedBy)) · Date \(InlineMarkdown.html(p.reviewedDate)) · Version \(e(p.version)) · Exported \(e(date))<br>"
+        body += "Original summary of published research. No article text is reproduced. \(e(Program.supervisionDisclaimer))</p>"
+
+        return """
+        <!doctype html><html><head><meta charset="utf-8"><style>\(css)</style></head><body>\(body)</body></html>
+        """
+    }
+
+    public static func exportDateString(_ date: Date) -> String {
+        let f = DateFormatter()
+        f.locale = Locale(identifier: "en_US_POSIX")
+        f.timeZone = .current
+        f.dateFormat = "MMM d, yyyy"
+        return f.string(from: date)
+    }
+
+    private static func e(_ s: String) -> String { InlineMarkdown.escape(s) }
+
+    private static func section(_ title: String, _ content: String) -> String {
+        "<h2>\(e(title))</h2>\(content)"
+    }
+
+    private static func paragraph(_ s: String) -> String { "<p>\(InlineMarkdown.html(s))</p>" }
+
+    private static func list(_ items: [String]) -> String {
+        "<ul>" + items.map { "<li>\(InlineMarkdown.html($0))</li>" }.joined() + "</ul>"
+    }
+
+    private static func blocks(_ markdown: String) -> String {
+        MarkdownBlocks.parse(markdown).map { block in
+            switch block {
+            case .paragraph(let t): return paragraph(t)
+            case .bullets(let items): return list(items)
+            case .numbered(let items):
+                let start = items.first?.number ?? 1
+                return "<ol start=\"\(start)\">" + items.map { "<li>\(InlineMarkdown.html($0.text))</li>" }.joined() + "</ol>"
+            }
+        }.joined()
+    }
+
+    static let css = """
+    body { font-family: -apple-system, Helvetica, Arial, sans-serif; font-size: 10.5pt; line-height: 1.4; color: #111; }
+    .top { font-size: 8.5pt; color: #0B6B70; font-weight: 600; text-transform: uppercase; letter-spacing: .04em;
+           border-bottom: 1px solid #0B6B70; padding-bottom: 4pt; }
+    h1 { font-size: 19pt; margin: 10pt 0 2pt; }
+    h2 { font-size: 11.5pt; color: #0B6B70; margin: 12pt 0 3pt; page-break-after: avoid; }
+    .meta { color: #555; margin: 0 0 8pt; }
+    .disclaimer { font-weight: 600; border: 1px solid #0B6B70; border-radius: 4pt; padding: 5pt 8pt; background: #E4F1F1; }
+    .pending { font-weight: 600; color: #7A4B00; background: #FFF4D6; border-radius: 4pt; padding: 5pt 8pt; }
+    p { margin: 0 0 5pt; }
+    ul, ol { margin: 0 0 5pt; padding-left: 16pt; }
+    li { margin-bottom: 2pt; }
+    code { font-family: Menlo, monospace; font-size: 9pt; }
+    mark { background: #FFF3B0; }
+    .ref { padding-left: 18pt; text-indent: -18pt; }
+    .footer { margin-top: 14pt; padding-top: 6pt; border-top: 1px solid #ccc; font-size: 8.5pt; color: #555; }
+    """
+}

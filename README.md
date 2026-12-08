@@ -35,6 +35,8 @@ templates/
   program-template.md     blank program to copy
 scripts/
   validate.js             automatic checks (run with: npm run validate)
+  build-index.js          builds programs.json for the app (npm run build:index)
+ios/                      SwiftUI iPhone app (see ios/README.md)
 website/                  static site (coming later)
 ```
 

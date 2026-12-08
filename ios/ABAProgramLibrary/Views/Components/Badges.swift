@@ -1,0 +1,112 @@
+import SwiftUI
+import ProgramKit
+
+/// "BCBA review pending" for drafts, "BCBA reviewed" once approved.
+struct ReviewBadge: View {
+    let status: ReviewStatus
+
+    var body: some View {
+        let reviewed = status == .reviewed
+        Label(reviewed ? "BCBA reviewed" : "BCBA review pending",
+              systemImage: reviewed ? "checkmark.seal.fill" : "clock")
+            .font(.caption.weight(.semibold))
+            .padding(.horizontal, 8)
+            .padding(.vertical, 3)
+            .foregroundStyle(reviewed ? Theme.reviewedForeground : Theme.pendingForeground)
+            .background(reviewed ? Theme.reviewedBackground : Theme.pendingBackground, in: Capsule())
+    }
+}
+
+struct StudiesLabel: View {
+    let program: Program
+
+    var body: some View {
+        Label(program.studiesCitedLabel, systemImage: "book.closed")
+            .font(.caption)
+            .foregroundStyle(.secondary)
+    }
+}
+
+struct BookmarkButton: View {
+    @Environment(ProgramStore.self) private var store
+    let program: Program
+
+    var body: some View {
+        let saved = store.isSaved(program)
+        Button {
+            store.toggleSaved(program)
+        } label: {
+            Image(systemName: saved ? "bookmark.fill" : "bookmark")
+                .imageScale(.large)
+                .frame(minWidth: 44, minHeight: 44)
+                .contentShape(Rectangle())
+        }
+        .buttonStyle(.borderless)
+        .accessibilityLabel(saved ? "Remove from saved" : "Save program")
+        .sensoryFeedback(.selection, trigger: saved)
+    }
+}
+
+/// Lays out small chips left to right, wrapping to new lines (targets, assessment tags).
+struct FlowLayout: Layout {
+    var spacing: CGFloat = 8
+
+    func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) -> CGSize {
+        let rows = arrange(width: proposal.width ?? .infinity, subviews: subviews)
+        let height = rows.last.map { $0.y + $0.height } ?? 0
+        let width = rows.map(\.width).max() ?? 0
+        return CGSize(width: proposal.width ?? width, height: height)
+    }
+
+    func placeSubviews(in bounds: CGRect, proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) {
+        for row in arrange(width: bounds.width, subviews: subviews) {
+            var x = bounds.minX
+            for index in row.indices {
+                let size = subviews[index].sizeThatFits(.unspecified)
+                subviews[index].place(at: CGPoint(x: x, y: bounds.minY + row.y), proposal: ProposedViewSize(size))
+                x += size.width + spacing
+            }
+        }
+    }
+
+    private struct Row { var indices: [Int] = []; var y: CGFloat = 0; var width: CGFloat = 0; var height: CGFloat = 0 }
+
+    private func arrange(width: CGFloat, subviews: Subviews) -> [Row] {
+        var rows: [Row] = []
+        var row = Row()
+        for index in subviews.indices {
+            let size = subviews[index].sizeThatFits(.unspecified)
+            if !row.indices.isEmpty, row.width + spacing + size.width > width {
+                rows.append(row)
+                row = Row(y: row.y + row.height + spacing)
+            }
+            row.width += (row.indices.isEmpty ? 0 : spacing) + size.width
+            row.height = max(row.height, size.height)
+            row.indices.append(index)
+        }
+        if !row.indices.isEmpty { rows.append(row) }
+        return rows
+    }
+}
+
+struct Chip: View {
+    let text: String
+
+    var body: some View {
+        Text(text)
+            .font(.subheadline)
+            .padding(.horizontal, 10)
+            .padding(.vertical, 5)
+            .background(Color(.tertiarySystemFill), in: Capsule())
+    }
+}
+
+#Preview {
+    VStack(alignment: .leading, spacing: 12) {
+        ReviewBadge(status: .draft)
+        ReviewBadge(status: .reviewed)
+        StudiesLabel(program: ProgramStore.previewProgram)
+        FlowLayout { ForEach(ProgramStore.previewProgram.targets, id: \.self) { Chip(text: $0) } }
+    }
+    .padding()
+}

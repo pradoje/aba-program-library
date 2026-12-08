@@ -22,3 +22,5 @@ jobs:
       - run: npm ci
       - name: Check schema, sections, PDFs and DOIs
         run: npm run validate
+      - name: Check the app's bundled programs.json is up to date
+        run: npm run check:index:ios

@@ -1,0 +1,356 @@
+{
+  "formatVersion": 1,
+  "contentVersion": "b12de8641fcb",
+  "programs": [
+    {
+      "id": "pecs-picture-exchange",
+      "title": "Picture Exchange Communication (PECS-based mand training)",
+      "slug": "picture-exchange-communication",
+      "domain": "Language",
+      "subsection": "Picture & device communication",
+      "skillType": [
+        "Mand"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Mand",
+          "level": "1-2"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "The learner hands a picture of a preferred item to a communication partner to request it, then builds toward finding the right picture, traveling to a partner, building short sentences, and answering or commenting.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Identified set of strong preferences (a recent preference assessment is available).",
+        "Learner can pick up and release a small flat object (card) with at least one hand.",
+        "Two adults are available for the first phase (one communication partner, one physical prompter).",
+        "No vocal speech or matching skills are required to start. `[REVIEW: confirm for this app's audience]`",
+        "Team has reviewed the published PECS training protocol; formal PECS training is recommended before implementation. `[REVIEW: clinical recommendation]`"
+      ],
+      "materials": [
+        "Picture symbols (photos, line drawings, or printed symbols) of preferred items, about 2 in x 2 in, laminated with hook-and-loop backing.",
+        "A communication book or binder with a detachable sentence strip.",
+        "\"I want\" sentence-starter card (and later \"I see\", \"I have\" cards).",
+        "Highly preferred items and activities, kept in view but out of reach.",
+        "Data sheet (trial-by-trial), pen or app."
+      ],
+      "masteryCriteria": "`[PLACEHOLDER: lalo to set.]` Published studies use different mastery rules, and a recent review found that what counts as \"mastery\" varies a lot across PECS studies (Forbes et al., 2024). Suggested starting point for review: Each phase: 80% or more independent correct exchanges across 3 consecutive sessions `[PLACEHOLDER]`, with at least 2 partners and 2 settings `[PLACEHOLDER]`. Phase III: correct picture choice with correspondence checks from an array of at least `[PLACEHOLDER]` pictures.",
+      "targets": [
+        "cracker",
+        "juice",
+        "chip",
+        "cookie",
+        "fruit snack",
+        "bubbles",
+        "ball",
+        "car",
+        "tablet",
+        "puzzle",
+        "swing",
+        "tickles",
+        "music",
+        "outside",
+        "book",
+        "\"I want\" (sentence starter)",
+        "\"I see\" (sentence starter)",
+        "\"I have\" (sentence starter)",
+        "\"I hear\" (sentence starter)",
+        "big / little, colors (Phase IV+ expansion) [REVIEW]"
+      ],
+      "sources": [
+        {
+          "authors": "Charlop-Christy, M. H., Carpenter, M., Le, L., LeBlanc, L. A., & Kellet, K.",
+          "year": "2002",
+          "title": "Using the picture exchange communication system (PECS) with children with autism: Assessment of PECS acquisition, speech, social-communicative behavior, and problem behavior",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "35",
+          "issue": "3",
+          "pages": "213-231",
+          "doi": "10.1901/jaba.2002.35-213",
+          "pmid": "12365736",
+          "pmcid": "PMC1284381",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12365736/",
+          "role": "Primary study",
+          "summary": "Multiple-baseline study with 3 children with autism: all learned PECS to criterion, speech increased alongside training, social-communicative behavior rose and problem behavior fell."
+        },
+        {
+          "authors": "Flippin, M., Reszka, S., & Watson, L. R.",
+          "year": "2010",
+          "title": "Effectiveness of the Picture Exchange Communication System (PECS) on communication and speech for children with autism spectrum disorders: A meta-analysis",
+          "journal": "American Journal of Speech-Language Pathology",
+          "volume": "19",
+          "issue": "2",
+          "pages": "178-195",
+          "doi": "10.1044/1058-0360(2010/09-0022)",
+          "pmid": "20181849",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20181849/",
+          "role": "Review",
+          "summary": "Pooled 8 single-case and 3 group studies: PECS was promising for communication with small to moderate gains; speech gains were small or absent; maintenance and generalization were weak spots."
+        },
+        {
+          "authors": "Forbes, H. J., Travers, J. C., & Vickers Johnson, J.",
+          "year": "2024",
+          "title": "A systematic review of acquisition and mastery of skills taught using the Picture Exchange Communication System",
+          "journal": "Augmentative and Alternative Communication",
+          "volume": "40",
+          "issue": "2",
+          "pages": "100-114",
+          "doi": "10.1080/07434618.2024.2302154",
+          "pmid": "38300727",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38300727/",
+          "role": "Review",
+          "summary": "Most participants in single-case PECS studies mastered only Phases I and II; Phases I, II and IV took longest; mastery definitions varied; Phase III arrays averaged about three pictures."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will independently and spontaneously request preferred items and activities by giving picture symbols (single pictures, then a sentence strip) to a variety of communication partners across settings. `[REVIEW: goal wording is clinical; confirm]`",
+      "teachingProcedure": "The published PECS approach is taught in six sequential phases. The steps below are an original, simplified summary. They are not a substitute for the official training manual.\n\n1. **Set up motivation.** Before each session, confirm what the learner wants right now (brief preference check). Hold the item in view but out of reach. Do not ask \"What do you want?\" in early phases; the learner should start the exchange.\n2. **Phase I: The physical exchange.** One picture in front of the learner. When the learner reaches for the item, the prompter (behind the learner) physically guides them to pick up the picture, reach toward the partner, and release it into the partner's open hand. The partner gives the item immediately and names it. Fade the prompter's help step by step (backward chaining), then fade the partner's open-hand cue.\n3. **Phase II: Distance and persistence.** Move the communication book and the partner farther away, a little at a time, so the learner must go get the picture, walk to the partner, and get the partner's attention to complete the exchange. Practice with different partners, rooms, and items.\n4. **Phase III: Picking the right picture.** Teach the learner to choose between pictures. Start with one preferred and one non-preferred (or blank) picture, then move to two or more preferred pictures, checking that the item they take matches the picture they gave (correspondence check). Gradually increase the number of pictures on the page.\n5. **Phase IV: Sentence structure.** Teach the learner to put an \"I want\" card and the item picture on a sentence strip and hand over the whole strip. The partner reads the sentence aloud while pointing to each card, pausing briefly before the item word to give the learner a chance to say it. Then deliver the item.\n6. **Phase V: Answering \"What do you want?\"** Begin asking \"What do you want?\" while pointing to the \"I want\" card, then gradually delay the point so the learner answers the question with the sentence strip. Keep plenty of spontaneous (unasked) requests too.\n7. **Phase VI: Commenting.** Introduce new sentence starters (\"I see\", \"I have\", \"I hear\") and questions (\"What do you see?\"). Mix these with \"What do you want?\" so the learner must pick the right starter. Reinforce comments socially (praise, shared attention) rather than giving the item.\n8. **Advance phases only when the current phase meets mastery** (see Mastery criteria). If performance drops, return to the last mastered phase.",
+      "promptingStrategy": "- **Phases I–II:** Two-person prompting. The physical prompter stands behind the learner and gives the least help needed to complete the exchange, fading from the end of the chain backward. The partner does not give verbal prompts (\"Give me the picture\") so that the learner doesn't wait for a cue.\n- **Phase III and up:** Use the error-correction sequence below instead of physical guidance for wrong picture choices.\n- **Phase V:** Use a time-delay fade on the point to the \"I want\" card.\n- Avoid verbal prompts in Phases I–IV. `[REVIEW: confirm prompt hierarchy for app]`",
+      "errorCorrection": "Used mainly from Phase III onward, when the learner gives the wrong picture or chooses incorrectly:\n1. Show or point to the correct picture (model).\n2. Prompt the learner to give it (point or light physical prompt).\n3. Give praise for the prompted response, but not the item.\n4. Have the learner switch to a brief, unrelated task (a \"switch\" step), then give a new opportunity right away for an independent exchange.\n5. Deliver the item and praise when the learner exchanges independently.\nAfter 3 to 4 errors in a row, simplify (fewer pictures or move pictures farther apart) `[PLACEHOLDER: confirm threshold]`.",
+      "reinforcement": "- Deliver the requested item **immediately** (within about 1 to 2 seconds) after each exchange, paired with naming the item (\"Ball!\").\n- Keep reinforcement natural to the request: the learner gets what they asked for.\n- Use small portions or short access so that many learning opportunities fit into a session.\n- In Phase VI (comments), use social reinforcement (praise, shared excitement) instead of tangible items.\n- If the learner says the word vocally at any point, provide the item enthusiastically (vocal speech is welcome but not required).",
+      "generalization": "- Practice with multiple communication partners (therapists, caregivers, teachers, peers).\n- Practice in multiple settings (home, school, community, snack time, play).\n- Rotate items and pictures often; add new vocabulary as preferences change.\n- Have the communication book available all day, not only during sessions.\n- Train caregivers to respond consistently to exchanges at home.\n- Probe maintenance at 2 and 4 weeks after mastery `[PLACEHOLDER]`. The PECS meta-analysis raised concerns about maintenance and generalization, so plan for these explicitly (Flippin et al., 2010)."
+    },
+    {
+      "id": "prog-prepositions-001",
+      "title": "Prepositions (Spatial Relations)",
+      "slug": "prepositions",
+      "domain": "Language",
+      "subsection": "Naming things",
+      "skillType": [
+        "Listener",
+        "Tact"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Tact",
+          "level": "3"
+        },
+        {
+          "tool": "VB-MAPP",
+          "area": "Listener Responding",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Receptive"
+        }
+      ],
+      "summary": "Teaches the learner to place objects where asked and to describe where things are, using matrix training so a few taught object–preposition pairs can lead to untaught combinations.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Attends to materials and the instructor for short teaching trials",
+        "Follows simple one-step directions with objects (e.g., \"Give me the cup\")",
+        "Listener identification of the objects used (selects \"cup\", \"box\", \"car\" from an array)",
+        "For the tact component: tacts the objects used, and emits two- to three-word phrases ⚑",
+        "Generalized motor imitation (helpful for modeling placement) ⚑"
+      ],
+      "materials": [
+        "3–4 familiar, preferred small objects (e.g., car, ball, block, figurine)",
+        "2–3 reference objects that allow all target relations (e.g., box, cup, chair, table)",
+        "Matrix grid (objects × prepositions) for planning taught and probe combinations",
+        "Data sheet (trial-by-trial and probe), pen or app",
+        "Reinforcers identified by a recent preference assessment",
+        "Optional: photos or picture scenes of each relation for later generalization"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 80–90% independent correct across 2–3 consecutive sessions, with at least two different instructors, for each taught relation; untaught matrix cells probed at mastery.",
+      "targets": [
+        "in",
+        "on",
+        "under",
+        "next to",
+        "behind",
+        "in front of",
+        "between",
+        "over / above",
+        "out of / off (contrast with in/on)"
+      ],
+      "sources": [
+        {
+          "authors": "McGee, G. G., Krantz, P. J., & McClannahan, L. E.",
+          "year": "1985",
+          "title": "The facilitative effects of incidental teaching on preposition use by autistic children",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "18",
+          "issue": "1",
+          "pages": "17–31",
+          "doi": "10.1901/jaba.1985.18-17",
+          "pmid": "3997695",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3997695/",
+          "role": "Primary study",
+          "summary": "Incidental teaching was compared with structured table teaching for preposition use; incidental teaching produced more generalization and spontaneous use during free play."
+        },
+        {
+          "authors": "Pauwels, A. A., Ahearn, W. H., & Cohen, S. J.",
+          "year": "2015",
+          "title": "Recombinative generalization of tacts through matrix training with individuals with autism spectrum disorder",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "31",
+          "issue": "2",
+          "pages": "200–214",
+          "doi": "10.1007/s40616-015-0038-y",
+          "pmid": "27606212",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27606212/",
+          "role": "Primary study",
+          "summary": "Matrix training of object–preposition tacts led participants to describe many untaught combinations correctly."
+        },
+        {
+          "authors": "Kodak, T., Campbell, V., Bergmann, S., LeBlanc, B., Kurtz-Nelson, E., Cariveau, T., Haq, S., Zemantic, P., & Mahon, J.",
+          "year": "2016",
+          "title": "Examination of efficacious, efficient, and socially valid error-correction procedures to teach sight words and prepositions to children with autism spectrum disorder",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "49",
+          "issue": "3",
+          "pages": "532–547",
+          "doi": "10.1002/jaba.310",
+          "pmid": "27150389",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27150389/",
+          "role": "Primary study",
+          "summary": "A brief assessment comparing five error-correction procedures identified an effective, efficient procedure for each child, supporting individualized error correction."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will (a) follow spoken directions that name a spatial relation and (b) say a phrase or sentence that names the spatial relation between two objects, across new objects, people and settings. ⚑ Exact target response form (single word vs. full sentence) set by the supervising BCBA.",
+      "teachingProcedure": "1. **Pick targets and build the matrix.** List objects down one side and prepositions across the top (start with 2–3 contrasting relations such as *in*, *on*, *under*). Mark a small set of cells to teach (a diagonal, non-overlapping set) and leave the rest as untaught probe cells.\n2. **Baseline probe.** Before teaching, probe every cell for both listener (\"Put the ball on the box\") and tact (\"Where is the ball?\") responses with no prompts and no differential reinforcement. Record correct/incorrect.\n3. **Set up a trial.** Gain attention, present the objects, and give the instruction once.\n4. **Listener trial.** Say \"Put the [object] [preposition] the [reference].\" Wait about 3–5 s ⚑ for the learner to place the object.\n5. **Tact trial.** Place the object yourself (or after the learner places it), then ask \"Where is the [object]?\" Wait about 3–5 s ⚑ for the learner to answer.\n6. **Prompt as needed** following the prompting strategy below, fading over sessions.\n7. **Reinforce** correct responses right away, with stronger reinforcement for independent responses than prompted ones ⚑.\n8. **Correct errors** using the error-correction procedure below.\n9. **Mix trials.** Rotate prepositions, objects and listener/tact trials so the same answer never repeats in a predictable pattern; intersperse mastered tasks.\n10. **Probe untaught cells** after the taught set reaches mastery. If untaught combinations are correct, recombinative generalization has occurred. If not, teach additional cells (an overlapping set) and probe again.\n11. **Add relations** one at a time (e.g., *next to*, *behind*, *in front of*, *between*) once the first set is mastered.\n12. **Move into the natural environment.** Embed opportunities during play and routines (see Generalization).",
+      "promptingStrategy": "Use most-to-least prompting for new relations, then a progressive time delay (0 s → 2 s → 4 s) ⚑ as accuracy improves:\n- Listener: full physical guidance → partial physical → model (instructor places a matching object) → gestural (point to the location) → independent.\n- Tact: full echoic model (\"Under the cup\") → partial echoic (\"Un…\") → independent.\nFade prompts as soon as the learner responds correctly over consecutive trials ⚑. Note the prompt level on every trial.",
+      "errorCorrection": "Research on prepositions (Kodak et al., 2016) found learners differ in which error-correction procedure works best, so the procedure should be chosen per learner ⚑. Default draft procedure:\n1. Remove materials briefly or block the incorrect response, with no reinforcement.\n2. Re-present the same instruction and give an immediate (0 s) prompt to the correct response.\n3. Give a brief transfer trial: present the same instruction again with no prompt.\n4. Move on with a mixed trial, then return to the missed target later in the session.\nIf errors persist across sessions, run a brief assessment comparing error-correction options for this learner ⚑ [PLACEHOLDER: which options to compare — BCBA to specify].",
+      "reinforcement": "- Deliver praise plus an item or activity from a current preference assessment right after correct responses.\n- Differential reinforcement: richer reinforcement for independent responses than for prompted ones ⚑.\n- Start on a continuous schedule for new targets and thin toward intermittent once responding is accurate ⚑.\n- In natural-environment trials, the reinforcer can be access to the item named (e.g., the toy \"in the box\").",
+      "generalization": "- Probe untaught object–preposition combinations from the matrix (recombinative generalization)\n- Use new objects and reference objects not used in teaching\n- Use different people (caregivers, other staff) and settings (home, classroom, playground)\n- Include body-relative relations (e.g., \"Stand behind the chair\")\n- Natural-environment and incidental teaching during play and routines (McGee et al., 1985)\n- Picture scenes and books once 3-D relations are mastered\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑"
+    },
+    {
+      "id": "prog-pronouns-001",
+      "title": "Pronouns (Personal and Possessive)",
+      "slug": "pronouns",
+      "domain": "Language",
+      "subsection": "Naming things",
+      "skillType": [
+        "Listener",
+        "Tact",
+        "Intraverbal"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Tact",
+          "level": "3"
+        },
+        {
+          "tool": "VB-MAPP",
+          "area": "Listener Responding",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Receptive"
+        }
+      ],
+      "summary": "Teaches the learner to understand and use pronoun pairs that switch depending on who is talking (my/your, mine/yours, I/you, me/you), first as a listener and then as a speaker, one pair at a time.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Attends to the instructor and materials for short teaching trials",
+        "Follows one-step directions involving body parts and objects (\"Touch nose,\" \"Give me the cup\")",
+        "Listener identification and tacts of the body parts, objects and actions used as carriers",
+        "Imitates two- to three-word phrases (echoic) ⚑",
+        "For I/you with actions: tacts common actions (jumping, clapping, eating) ⚑",
+        "Tolerates the instructor sitting close and touching shared materials"
+      ],
+      "materials": [
+        "Pairs of matching objects, one for the learner and one for the instructor (e.g., two cups, two shoes, two hats) ⚑",
+        "Body parts (no materials needed) for early my/your trials",
+        "Photos or short videos of the learner and others doing actions (for later I/you and he/she extensions)",
+        "Data sheet (trial-by-trial and probe), pen or app",
+        "Reinforcers identified by a recent preference assessment"
+      ],
+      "masteryCriteria": "[PLACEHOLDER] Draft for BCBA review: 80–90% independent correct across 2–3 consecutive sessions, with at least two instructors, for both pronouns of a pair as listener and as speaker, before moving to the next pair. ⚑",
+      "targets": [
+        "my / your",
+        "mine / yours",
+        "I / you",
+        "me / you",
+        "he / she (extension) ⚑",
+        "his / her (extension) ⚑",
+        "we / they (extension) ⚑",
+        "myself / yourself (extension) ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Morgenstern, B. D., Causin, K. G., & Weinlein, J. L.",
+          "year": "2019",
+          "title": "Teaching pronouns to individuals with autism",
+          "journal": "Behavioral Interventions",
+          "volume": "34",
+          "issue": "4",
+          "pages": "525–533",
+          "doi": "10.1002/bin.1685",
+          "url": "https://doi.org/10.1002/bin.1685",
+          "role": "Primary study",
+          "summary": "One learner with autism was taught four pronoun pairs (mine/yours, I/you, me/you, my/your) as listener and speaker; correct use increased as each pair was taught and generalized to new instructors, places and materials."
+        },
+        {
+          "authors": "Hegde, M. N., & Gierut, J.",
+          "year": "1979",
+          "title": "The operant training and generalization of pronouns and a verb form in a language delayed child",
+          "journal": "Journal of Communication Disorders",
+          "volume": "12",
+          "issue": "1",
+          "pages": "23–34",
+          "doi": "10.1016/0021-9924(79)90018-2",
+          "pmid": "422745",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/422745/",
+          "role": "Primary study",
+          "summary": "A child with a language delay was taught three pronouns and the verb \"are\" one at a time with modeling and reinforcement; trained responses generalized to untrained stimuli. Specific pronouns: [PLACEHOLDER]."
+        },
+        {
+          "authors": "Finnegan, E. G., Asaro-Saddler, K., & Zajic, M. C.",
+          "year": "2021",
+          "title": "Production and comprehension of pronouns in individuals with autism: A meta-analysis and systematic review",
+          "journal": "Autism",
+          "volume": "25",
+          "issue": "1",
+          "pages": "3–17",
+          "doi": "10.1177/1362361320949103",
+          "pmid": "32838535",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32838535/",
+          "role": "Review",
+          "summary": "Across 20 studies, autistic and typically developing groups differed in overall pronoun use but not significantly in personal or possessive pronouns; skills varied widely, so assessment should consider each person's language level and first language."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will (a) respond correctly as a listener to instructions and questions containing first- and second-person pronouns (e.g., \"Touch **your** nose\" vs. \"Touch **my** nose\") and (b) use the correct pronoun as a speaker to describe who owns or is doing something (e.g., \"**My** shoe,\" \"**You** are jumping\"), across new people, materials and settings. ⚑ Which pairs are included and the response form (word, phrase or sentence) are set by the supervising BCBA.",
+      "teachingProcedure": "1. **Pick the first pair.** Start with one pair (often *my/your* with body parts or owned objects, because ownership is easy to show) ⚑. Teach the remaining pairs one at a time. Morgenstern et al. (2019) taught four pairs (*mine/yours, I/you, me/you, my/your*) in sequence; the order they used is [PLACEHOLDER].\n2. **Baseline probe.** Before teaching, probe each pair as a listener and as a speaker with no prompts and no differential reinforcement. Record correct/incorrect.\n3. **Listener trials.** Sit facing the learner. Give an instruction that contains the target pronoun, such as \"Touch **your** head\" or \"Touch **my** head,\" or with matching objects, \"Give me **your** cup\" / \"Give me **my** cup.\" Wait about 3–5 s ⚑.\n4. **Speaker trials.** Point to or hold up an item or body part and ask a question that requires the shift in perspective, for example, touching the learner's shoe and asking \"Whose shoe?\" (correct: \"**My** shoe\" or \"Mine\"), then touching your own shoe (correct: \"**Your** shoe\" or \"Yours\"). For *I/you*, do or prompt an action and ask \"Who is jumping?\" (correct: \"**I** am\" when the learner jumps, \"**You** are\" when the instructor jumps). Wait about 3–5 s ⚑.\n5. **Mix trials.** Alternate both pronouns of the pair in an unpredictable order so the learner must attend to who owns or is doing the action, not just repeat the last answer. Mix listener and speaker trials once both are going well, and intersperse mastered tasks.\n6. **Prompt as needed** following the prompting strategy below, fading over sessions.\n7. **Reinforce** correct responses right away, with richer reinforcement for independent responses than prompted ones ⚑.\n8. **Correct errors** using the error-correction procedure below.\n9. **Move to the next pair** after the current pair meets mastery, then mix mastered pairs together in maintenance trials.\n10. **Probe generalization** with new instructors, places and materials (Morgenstern et al., 2019, reported generalization across these). Then embed opportunities in play, snack and routines.",
+      "promptingStrategy": "Pronoun teaching has a known trap: an echoic prompt repeats the instructor's pronoun, which is the wrong one for the learner (if you say \"your shoe,\" the learner should say \"my shoe\"). ⚑ Suggested draft:\n- **Speaker:** Model the learner's correct response from the learner's perspective, for example by having a second instructor stand behind the learner and whisper or say \"My shoe\" as if they were the learner. If only one instructor is available, give the correct model (\" 'My shoe' \") with a clear gesture toward the learner, then fade to a partial model (\"My…\") and then to time delay (0 s → 2 s → 4 s) ⚑.\n- **Listener:** Gestural prompt (point to the correct person or item) or partial physical guidance, faded to independent.\n- Record the prompt level on every trial. The exact prompting hierarchy used in Morgenstern et al. (2019) is [PLACEHOLDER].",
+      "errorCorrection": "⚑ Default draft procedure: remove materials or briefly pause without reinforcement, re-present the same trial with an immediate prompt, give an unprompted transfer trial, then present one or two other trials and return to the missed item. If errors persist on one pronoun of the pair, check for a position or \"last answer\" pattern and increase the mix of the two pronouns. The error-correction procedure used in Morgenstern et al. (2019) is [PLACEHOLDER].\n\nHegde and Gierut (1979) included a punishment procedure for incorrect responses. This draft does **not** include one; it relies on prompting, differential reinforcement and error correction instead. ⚑",
+      "reinforcement": "Praise plus a preferred item or activity right after correct responses; richer reinforcement for independent responses; continuous schedule for new targets, thinning to intermittent once accurate ⚑. In natural routines, ownership can serve as the reinforcer (e.g., correctly saying \"My cookie\" results in receiving the cookie).",
+      "generalization": "- Novel instructors (Morgenstern et al., 2019)\n- Novel places/settings (Morgenstern et al., 2019)\n- Novel stimuli: new objects, body parts and actions (Morgenstern et al., 2019)\n- Third person: include a third person so *your* refers to more than one adult, and later extend to *his/her, he/she, they* ⚑\n- Photos and videos of the learner and others\n- Natural-environment opportunities during play, snack, dressing and peer play\n- Maintenance probes at [PLACEHOLDER]"
+    }
+  ]
+}
