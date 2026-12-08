@@ -36,7 +36,7 @@ targets:
 - Drives a car and makes car sounds
 - Stirs a pot and "serves" food
 - Links 2–3 actions in order (e.g., cook, serve, eat) ⚑
-- Uses one object as another (e.g., block as a phone) ⚑
+- Uses one object as another and names it (e.g., a bowl as a hat, a block as a phone) (Lee et al., 2019) ⚑
 sources:
 - authors: Stahmer, A. C.
   year: 1995
@@ -76,6 +76,18 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/40493445/"
   role: Primary study
   summary: "Three children with autism (ages 7 to 8) were taught two-step everyday actions with real objects, such as smelling a real flower and putting it in a vase, or building a snack. They were then tested with toy versions that looked more or less like the real thing. Teaching used least-to-most prompts, with the item only after unprompted actions. All three ended up doing the actions with the toys, without rewards for toy play. Some targets also needed a prompt: \"Can you show me what else you can do with the toys?\""
+- authors: Lee, G. T., Feng, H., Xu, S., & Jin, S.-J.
+  year: 2019
+  title: "Increasing \"object-substitution\" symbolic play in young children with autism spectrum disorders"
+  journal: Behavior Modification
+  volume: "43"
+  issue: "1"
+  pages: 82–114
+  doi: 10.1177/0145445517739276
+  pmid: "29090595"
+  url: "https://pubmed.ncbi.nlm.nih.gov/29090595/"
+  role: Primary study
+  summary: "Five children with autism (ages 3 to 6) who could talk, imitate and play with toys as intended, but never used one object as another, were taught to do so. The adult held up an everyday object (a bowl), asked what it could be, and prompted with pictures of look-alike things (a hat), then with a spoken model and action. Each object had 5 practiced ideas. All five children reached 5 or more ideas per object, came up with some untaught ones, and kept them a week later. Two children checked 10 months later offered mostly new ideas. Few carried the skill to untaught objects."
 status: draft
 reviewedBy: "[PLACEHOLDER]"
 reviewedDate: "[PLACEHOLDER]"
@@ -109,8 +121,16 @@ The learner will do simple pretend actions with toys during free play, without p
    - **Then test with toy versions** ("Here are toys to play with") for up to 60 s, with no prompts or rewards. Use three toy versions per set, from very realistic to less so, and mix them across trials.
    - **If toy play stays low**, wait 5 s, then ask once: "Can you show me what else you can do with the toys?"
    - **Start with ordered routines.** Actions with a fixed order and a finished result (building a snack) carried over to toys more easily than unordered ones (smelling, then putting in a vase).
-10. **Vary and expand.** Once an action is solid, model a slight variation (feed a different animal, use a different spoon), then link actions into short sequences.
-11. **Fade the adult model** over time so the learner plays on their own.
+10. **Object-substitution option (Lee et al., 2019) ⚑.** For learners who talk in sentences and already play with toys as intended:
+    - **Pick 4–5 everyday objects** the learner can name and say the use of (bowl, cup, block). For each, choose 5 look-alike things the learner can name (a bowl could be a hat, a boat, a turtle shell). Make a small picture card for each.
+    - **Ask the question.** Hold up the object: "What is this? What do you do with it?" Then: "What can you pretend this is? Show me as many as you can." Wait 3 s.
+    - **Prompt with a picture.** If the learner stops before 5 ideas, show one picture card they haven't used. Wait 3 s.
+    - **Then model.** If the picture doesn't work, say and show it ("You can pretend the bowl is a hat," and put it on your head), then "Now you do it." Go through all 5 cards this way, one at a time, in a random order.
+    - **Drop a card** once the learner says and acts out that idea without help on 2 checks in a row.
+    - **Break up rote lists.** If the learner gives the same ideas in the same order twice, cut in after the question ("A hat, and what else?").
+    - **Check before teaching each day** with no prompts. Start the next object once the learner gives 1 idea on the current one, and do 3 short rounds per object per day.
+11. **Vary and expand.** Once an action is solid, model a slight variation (feed a different animal, use a different spoon), then link actions into short sequences.
+12. **Fade the adult model** over time so the learner plays on their own.
 
 ## Prompting strategy
 
@@ -141,6 +161,7 @@ Pretend play should stay fun, so error correction is light:
 - Different settings (home, classroom, playground)
 - Untaught pretend actions (new ideas the learner makes up). Scripted video teaching produced only a little new, unscripted play in MacDonald et al. (2009), so plan extra steps for variety (e.g., model a variation, use several videos per theme) ⚑
 - Pretending with peers (see "Role play" and "Cooperative play")
+- Object substitution with untaught objects. In Lee et al. (2019), only 3 of 5 children did this, and only with 1–2 ideas, after several objects were mastered. Teach several objects and check new ones, and check whether the learner starts this play on their own in free play (the study only tested answers to the adult's question) ⚑
 - Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑
 
 ## Notes for reviewers
@@ -149,4 +170,5 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
 - **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **MacDonald et al. (2009) full text read 2026-12-08 (open access on PMC, PMC2649844):** the video-modeling steps, session length, mastery suggestion and limits on new play come from it. It teaches reciprocal play with a peer (closer to "Role play"); it is cited here for the video-modeling option. Stahmer (1995) is in a journal outside BACB coverage; ProQuest (checked 2026-12-08) has the abstract only. Its summary and the PRT elements are still from the abstract. It is kept as the only source for the PRT approach. **Added for lalo's OK ⚑:** Agana et al. (2025, JABA, open access, PMC12302316), read in full 2026-12-08. It supplies the real-object option, the prompt order and the toy-test format. Its participants were 7 to 8 years old and already did single pretend actions.
+- **Added for lalo's OK ⚑:** Lee et al. (2019, Behavior Modification), read in full 2026-12-08 through BACB journal access (Sage). It supplies the object-substitution option (step 10). Suggested mastery for that option, from the study: 5 or more different ideas, each named and acted out, on 3 checks in a row, for each object. Its learners already spoke in sentences, so the option is not for early learners.
 - "Pivotal response training" is the name of a specific approach; mentioning it is descriptive. Please confirm you're comfortable with that.
