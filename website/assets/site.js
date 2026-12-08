@@ -148,6 +148,18 @@
     });
     select(location.hash === "#sources" ? "sources" : "protocol");
 
+    // Sidebar links ("On this page") switch to the right tab first, then scroll.
+    document.querySelectorAll("[data-tab]").forEach(function (link) {
+      link.addEventListener("click", function (e) {
+        e.preventDefault();
+        select(link.dataset.tab);
+        var target = document.querySelector(link.getAttribute("href"));
+        var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        if (link.dataset.tab === "sources") target = document.querySelector(".segmented");
+        if (target) target.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+      });
+    });
+
     // Show the title in the nav bar once the big title scrolls away (like an iOS inline title).
     var h1 = document.querySelector(".program-header h1");
     if (h1 && "IntersectionObserver" in window) {

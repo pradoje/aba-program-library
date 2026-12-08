@@ -191,7 +191,7 @@ const TABS = [
   { id: "about", href: "about.html", label: "About", icon: ICON.info },
 ];
 
-function page({ title, description, base = "", tab, body, navBar = "", largeTitle }) {
+function page({ title, description, base = "", tab, body, navBar = "", largeTitle, kind = tab || "plain" }) {
   const tabs = TABS.map(
     (t) =>
       `<a href="${base}${t.href}" class="tab${t.id === tab ? " selected" : ""}"${t.id === tab ? ' aria-current="page"' : ""}>${t.icon}<span>${t.label}</span></a>`
@@ -210,7 +210,7 @@ function page({ title, description, base = "", tab, body, navBar = "", largeTitl
 <script>try{if(localStorage.getItem("aba.showTags")==="1")document.documentElement.classList.add("show-tags")}catch(e){}</script>
 <script src="${base}assets/site.js" defer></script>
 </head>
-<body>
+<body class="page-${kind}">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <a class="brand" href="${base}index.html">${esc(SITE_NAME)}</a>
@@ -287,13 +287,13 @@ function browsePage(programs) {
 </a></li>`
           )
           .join("");
-        return `<h3 class="group-header">${esc(name)}</h3><ul class="grouped">${rows}</ul>`;
+        return `<div class="sub"><h3 class="group-header">${esc(name)}</h3><ul class="grouped">${rows}</ul></div>`;
       })
       .join("");
     const coming = planned.filter((s) => !bySub.has(s));
     return `<section class="domain" id="${domainSlug(domain)}">
 <h2 class="domain-title">${esc(domain)} · ${inDomain.length}</h2>
-${subs || `<p class="card muted">No programs yet</p>`}
+${subs ? `<div class="subs">${subs}</div>` : `<p class="card muted">No programs yet</p>`}
 ${coming.length ? `<p class="coming">Coming: ${esc(coming.join(", "))}</p>` : ""}
 </section>`;
   }).join("\n");
@@ -302,7 +302,12 @@ ${coming.length ? `<p class="coming">Coming: ${esc(coming.join(", "))}</p>` : ""
     description: "Browse ABA programs by domain and subsection.",
     tab: "browse",
     largeTitle: "Browse",
-    body: sections,
+    body: `<div class="browse-layout">
+<nav class="domain-nav" aria-label="Domains">${DOMAIN_ORDER.map(
+      (d) => `<a href="#${domainSlug(d)}"><span>${esc(d)}</span><span class="count">${programs.filter((p) => p.domain === d).length}</span></a>`
+    ).join("")}</nav>
+<div class="browse-main">${sections}</div>
+</div>`,
   });
 }
 
@@ -371,8 +376,9 @@ function aboutPage(programs, contentVersion) {
   });
 }
 
+const sectionId = (title) => "s-" + title.toLowerCase().replace(/[^a-z]+/g, "-");
 function protocolSection(title, html) {
-  return `<section class="card section"><h3>${esc(title)}</h3>${html}</section>`;
+  return `<section class="card section" id="${sectionId(title)}"><h3>${esc(title)}</h3>${html}</section>`;
 }
 
 function programPage(p) {
@@ -391,6 +397,8 @@ function programPage(p) {
     ? ""
     : `<div class="draft-banner" role="note">${ICON.clock}<div><strong>Draft · BCBA review pending</strong><br>This protocol has not been reviewed by a BCBA yet. Highlighted items are still open. Wording may change.</div></div>`;
 
+  const sectionTitles = ["Goal", "Prerequisites", "Materials", "Teaching procedure", "Prompting strategy",
+    "Error correction", "Reinforcement", "Mastery criteria", "Generalization", "Example targets"];
   const protocol = [
     protocolSection("Goal", blocksHTML(p.goal)),
     protocolSection("Prerequisites", bulletList(p.prerequisites)),
@@ -435,7 +443,21 @@ function programPage(p) {
   </span>
 </div>`;
 
-  const body = `
+  const aside = `<aside class="program-aside" aria-label="On this page">
+  <div class="card aside-card">
+    <p class="small-heading">Protocol</p>
+    <ul class="toc">${sectionTitles.map((t) => `<li><a href="#${sectionId(t)}" data-tab="protocol">${esc(t)}</a></li>`).join("")}</ul>
+    <p class="small-heading toc-gap">Sources</p>
+    <ul class="toc"><li><a href="#sources" data-tab="sources">${esc(studiesLabel(p))}</a></li></ul>
+  </div>
+  <div class="card aside-card aside-actions">
+    <button type="button" class="link-button" data-print>${ICON.share}<span>Print or save as PDF</span></button>
+    <a href="${editURL}">${ICON.pencil}Suggest an edit</a>
+    <a href="${correctionURL}">${ICON.flag}Report a problem</a>
+  </div>
+</aside>`;
+
+  const body = `<div class="program-layout"><div class="program-main">
 <header class="program-header">
   <h1>${esc(p.title)}</h1>
   <p class="meta">${esc(metaLine(p))}</p>
@@ -466,6 +488,9 @@ ${sources}
   <a href="${editURL}">${ICON.pencil}Suggest an edit</a>
   <a href="${correctionURL}">${ICON.flag}Report a problem</a>
   <a href="${fileURL}">View source file</a>
+</div>
+</div>
+${aside}
 </div>`;
 
   return page({
@@ -473,6 +498,7 @@ ${sources}
     description: p.summary,
     base,
     tab: "search",
+    kind: "program",
     navBar,
     body,
   });
