@@ -24,7 +24,7 @@ materials:
 - Open space for gross motor actions
 - Data sheet (trial-by-trial and probe), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 80–90% independent correct across 2–3 consecutive sessions with two instructors for each target, and correct imitation of new, untaught actions on first presentation (generalized imitation probes)."
+masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 80–90% independent correct (within about 6 s of the model) across 2–3 consecutive sessions with two instructors for each target, and, for each imitation type taught (toy actions, gestures, sounds/words), correct imitation of new, untaught actions of that type on first presentation (generalized imitation probes)."
 targets:
 - "Actions with objects: push a car, bang a drum, shake a shaker, put a block in a cup"
 - "Gross motor: clap hands, wave, stomp feet, arms up, touch head"
@@ -41,9 +41,10 @@ sources:
   pages: 685–697
   doi: 10.1901/jaba.1994.27-685
   pmid: "7844057"
+  pmcid: PMC1297853
   url: "https://pubmed.ncbi.nlm.nih.gov/7844057/"
   role: Primary study
-  summary: Four children with autism learned to imitate vocal, toy-play and pantomime models; imitation spread to new, untaught models of the same type but not across types, so each type needs its own teaching.
+  summary: Four children with autism (about 3–4 years) saw mixed vocal, toy-play and pantomime models, with praise and a small treat or tickle for copying within 6 s and no physical prompts; one third of models were never reinforced (probes). Copying spread to the unreinforced models of the same type once that type was taught, but not to the other types, so each type needs its own teaching.
 - authors: Ingersoll, B., & Schreibman, L.
   year: 2006
   title: "Teaching reciprocal imitation skills to young children with autism using a naturalistic behavioral approach: Effects on language, pretend play, and joint attention"
@@ -70,34 +71,36 @@ The learner will copy an adult's actions with objects and body movements within 
 
 ## Teaching procedure
 
-1. **Pick targets across types.** Young et al. (1994) found imitation spread within a type (toy actions, gestures) but not between types, so include targets from each type you want the learner to imitate ⚑.
+1. **Pick targets across types.** Young et al. (1994) found imitation spread within a type (toy actions, gestures/pantomime, sounds and words) but not between types, so include targets from each type you want the learner to imitate. Toy actions in that study used 2–3 movements with one toy (e.g., put a person in a car, push it up a ramp, roll it down); gestures included things like "eating" with a pretend scoop or a "telescope" with the hands.
 2. **Start with object imitation** using duplicate toys, since these are often easier than body movements ⚑.
-3. **Baseline.** Say "Do this" and model each action once. Wait about 3–5 s ⚑ and record whether the learner copies it.
-4. **Structured trials.** Get attention, say "Do this", model the action, and wait.
+3. **Baseline.** Model each action once and wait about 6 s (Young et al., 1994). Record whether the learner copies it (all, or all but one, of the movements counts as a match), with no prompts or praise.
+4. **Structured trials.** Get attention first: in Young et al. (1994) the adult said "Look at me," raised a hand, waited about 2 s for the learner to sit quietly and look, then said "Ready" and modeled the action. Wait about 6 s for a response. Some programs add "Do this" ⚑.
 5. **Prompt as needed** (see Prompting strategy).
 6. **Reinforce** correct imitation right away.
-7. **Mix trials.** Rotate targets and intersperse mastered actions so the learner must watch each model.
-8. **Probe new actions** regularly without reinforcement to check for generalized imitation ⚑.
+7. **Mix trials.** Rotate targets and types in a set order that never shows the same type more than twice in a row, and intersperse mastered actions so the learner must watch each model. Young et al. (1994) used about 27 models per session, 9 of each type.
+8. **Probe new actions** within every session without reinforcement (about a third of models in that study) to check for generalized imitation ⚑.
 9. **Naturalistic practice (reciprocal imitation training, Ingersoll & Schreibman, 2006).** During play, first copy the learner's own actions, then model a related action with a matching toy and a short description ("Car goes fast!"), give a chance to imitate, prompt if needed, and let the learner continue playing ⚑.
 10. **Build up** to two-step actions and imitation during songs and group games.
 
 ## Prompting strategy
 
-Use most-to-least prompting for new actions, then a progressive time delay ⚑:
+Young et al. (1994) used no physical prompts: if the learner did not copy within 6 s, the adult simply went on to the next model, and reinforcement alone built imitation. For one child who copied little, the adult first gave two easy, known instructions (e.g., "Clap hands", "Say hi") and praised them before each model, which helped (a "high-probability" sequence).
+For learners who do not start copying this way, a prompt plan is a common next step ⚑:
 - Full physical guidance → partial physical (e.g., at the elbow) → independent.
 - In naturalistic play, prompt only after a second model, and use the lightest physical prompt that works ⚑.
 Fade prompts as soon as the learner responds correctly across consecutive trials ⚑. Note the prompt level on every trial.
 
 ## Error correction
 
-1. After an incorrect response or no response, model the action again and immediately give a prompt to the correct action.
-2. Present a transfer trial (same model, no prompt).
-3. Move on with a mixed trial; return to the missed action later.
-4. In play, keep corrections brief and return to following the learner's lead ⚑.
+1. Simplest option (Young et al., 1994): give no feedback and move on to the next model.
+2. Common alternative ⚑: after an incorrect response or no response, model the action again and immediately give a prompt to the correct action.
+3. Present a transfer trial (same model, no prompt).
+4. Move on with a mixed trial; return to the missed action later.
+5. In play, keep corrections brief and return to following the learner's lead ⚑.
 
 ## Reinforcement
 
-- Praise plus a preferred item or activity right after correct imitation in structured trials.
+- Praise plus a small edible, sip of a drink, or physical fun (pat, tickle, hug) within about 2 s of a correct imitation in structured trials (Young et al., 1994).
 - In play, natural reinforcement (continuing the fun activity, the adult's excitement, the toy's effect).
 - Richer reinforcement for independent than for prompted imitation ⚑.
 - Thin to intermittent reinforcement once imitation is accurate; leave new-action probes unreinforced ⚑.
@@ -116,6 +119,6 @@ Fade prompts as soon as the learner responds correctly across consecutive trials
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
-- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. Summaries are from the abstracts only. Prompt hierarchy and ordering of object before motor imitation come from common practice.
+- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Young et al. (1994) full text read 2026-12-08 (open access on PMC, PMC1297853, scanned PDF):** attending routine, 6-s wait, match scoring, session structure, unreinforced probes and the no-prompt approach now come from it. Ingersoll & Schreibman (2006) is paywalled with no open copy found; its summary and the reciprocal imitation steps are still from the abstract. The prompt hierarchy and object-before-motor ordering are from common practice ⚑.
 - Vineland tag: Gross Motor is approximate; imitation is not a Vineland subdomain. Consider dropping the Vineland tag.
 - Domain fit: imitation sits in Academic > Copying actions per the goal list, though it is often thought of as an early learning skill.
