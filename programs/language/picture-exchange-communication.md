@@ -27,7 +27,7 @@ materials:
 - "\"I want\" sentence-starter card (and later \"I see\", \"I have\" cards)."
 - Highly preferred items and activities, kept in view but out of reach.
 - Data sheet (trial-by-trial), pen or app.
-masteryCriteria: "`[PLACEHOLDER: lalo to set.]` Published studies use different mastery rules, and a recent review found that what counts as \"mastery\" varies a lot across PECS studies (Forbes et al., 2024). Suggested starting point for review: Each phase: 80% or more independent correct exchanges across 3 consecutive sessions `[PLACEHOLDER]`, with at least 2 partners and 2 settings `[PLACEHOLDER]`. Phase III: correct picture choice with correspondence checks from an array of at least `[PLACEHOLDER]` pictures."
+masteryCriteria: "`[PLACEHOLDER: lalo to set.]` Published studies use different mastery rules, and a recent review found that what counts as \"mastery\" varies a lot across PECS studies (Forbes et al., 2024). Charlop-Christy et al. (2002) moved to the next phase after 80% correct unprompted exchanges in one 10-trial block. Suggested starting point for review: Each phase: 80% or more independent correct exchanges across 3 consecutive sessions `[PLACEHOLDER]`, with at least 2 partners and 2 settings `[PLACEHOLDER]`. Phase III: correct picture choice with correspondence checks from an array of at least `[PLACEHOLDER]` pictures."
 targets:
 - cracker
 - juice
@@ -62,7 +62,7 @@ sources:
   pmcid: PMC1284381
   url: "https://pubmed.ncbi.nlm.nih.gov/12365736/"
   role: Primary study
-  summary: "Multiple-baseline study with 3 children with autism: all learned PECS to criterion, speech increased alongside training, social-communicative behavior rose and problem behavior fell."
+  summary: "Multiple-baseline study with 3 boys with autism (about 3–12 years): in 15-minute sessions 2–3 times a week, all three reached the 80% criterion in every phase after about 170 minutes (about 250 trials) in total. Phases II and IV took the most trials. Spontaneous and imitated speech rose in play and table sessions, social-communicative behavior rose and problem behavior fell."
 - authors: Flippin, M., Reszka, S., & Watson, L. R.
   year: 2010
   title: "Effectiveness of the Picture Exchange Communication System (PECS) on communication and speech for children with autism spectrum disorders: A meta-analysis"
@@ -107,10 +107,11 @@ The published PECS approach is taught in six sequential phases. The steps below 
 2. **Phase I: The physical exchange.** One picture in front of the learner. When the learner reaches for the item, the prompter (behind the learner) physically guides them to pick up the picture, reach toward the partner, and release it into the partner's open hand. The partner gives the item immediately and names it. Fade the prompter's help step by step (backward chaining), then fade the partner's open-hand cue.
 3. **Phase II: Distance and persistence.** Move the communication book and the partner farther away, a little at a time, so the learner must go get the picture, walk to the partner, and get the partner's attention to complete the exchange. Practice with different partners, rooms, and items.
 4. **Phase III: Picking the right picture.** Teach the learner to choose between pictures. Start with one preferred and one non-preferred (or blank) picture, then move to two or more preferred pictures, checking that the item they take matches the picture they gave (correspondence check). Gradually increase the number of pictures on the page.
-5. **Phase IV: Sentence structure.** Teach the learner to put an "I want" card and the item picture on a sentence strip and hand over the whole strip. The partner reads the sentence aloud while pointing to each card, pausing briefly before the item word to give the learner a chance to say it. Then deliver the item.
+5. **Phase IV: Sentence structure.** Teach the learner to put an "I want" card and the item picture on a sentence strip and hand over the whole strip. The partner reads the sentence aloud while pointing to each card, pausing briefly before the item word to give the learner a chance to say it, then names the item and delivers it. Add extra praise if the learner says the word during the pause (Charlop-Christy et al., 2002 used a time delay like the one in "Requesting favorite items").
 6. **Phase V: Answering "What do you want?"** Begin asking "What do you want?" while pointing to the "I want" card, then gradually delay the point so the learner answers the question with the sentence strip. Keep plenty of spontaneous (unasked) requests too.
 7. **Phase VI: Commenting.** Introduce new sentence starters ("I see", "I have", "I hear") and questions ("What do you see?"). Mix these with "What do you want?" so the learner must pick the right starter. Reinforce comments socially (praise, shared attention) rather than giving the item.
 8. **Advance phases only when the current phase meets mastery** (see Mastery criteria). If performance drops, return to the last mastered phase.
+9. **Session size and materials.** Charlop-Christy et al. (2002) used short sessions (about 15 minutes, 2–3 times a week), a small binder with Velcro strips, "I want" and "I see" cards, and black-and-white picture cards that started at about 5 cm and were later shrunk to about 2.5 cm. They chose items with a multiple-stimulus preference assessment and rechecked preference with a quick 3–5 item choice before sessions. Expect Phases II and IV to take the most practice.
 
 ## Prompting strategy
 
@@ -160,3 +161,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - **Manual.** The phases above are described in my own words at a summary level. The official manual's scripts, data sheets and specific criteria are not reproduced.
 - **Clinical wording to approve:** the Goal, the "formal PECS training is recommended" prerequisite, the prompting rules, the error-correction threshold, mastery criteria, and maintenance probe timing.
 - **Evidence note:** speech outcomes are mixed in the literature; the app should not claim PECS increases speech.
+- **Verification note:** Charlop-Christy et al. (2002) full text read 2026-12-08 (open access on PMC, PMC1284381). Session size, materials, the 80%/10-trial phase criterion, the Phase IV delay and the time-to-criterion now come from it. Flippin et al. (2010) and Forbes et al. (2024) are paywalled with no open copy found; their summaries are still from the abstracts.
