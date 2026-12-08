@@ -14,7 +14,7 @@
     "build:index:ios": "node scripts/build-index.js --include-drafts --out ios/ABAProgramLibrary/Resources/programs.json",
     "check:index:ios": "node scripts/build-index.js --include-drafts --out ios/ABAProgramLibrary/Resources/programs.json --check",
     "build:site": "node scripts/build-site.js",
-    "preview:site": "node scripts/build-site.js && echo \"Open dist/site/index.html in a browser\""
+    "build:site:preview": "node scripts/build-site.js --include-drafts --out dist/site-preview"
   },
   "devDependencies": {
     "ajv": "8.20.0",

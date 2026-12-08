@@ -2,6 +2,8 @@ name: Website
 
 # Builds the public website from programs/ and deploys it to GitHub Pages.
 # Pull requests only build it (so a broken page is caught before merge); pushes to main also deploy.
+# The live site shows reviewed programs only (lalo's decision, 2026-12-08). Drafts are built
+# into a separate preview artifact on every run so they can be checked before review.
 #
 # GitHub Pages on the free plan needs a PUBLIC repository. While this repo is private the
 # deploy job is skipped. After making the repo public, turn Pages on once:
@@ -34,7 +36,14 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - name: Build the site
+      - name: Build the preview with drafts
+        run: npm run build:site:preview
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site-preview-with-drafts
+          path: dist/site-preview
+          retention-days: 14
+      - name: Build the site (reviewed programs only)
         run: npm run build:site
       - name: Upload the site
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && !github.event.repository.private

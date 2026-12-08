@@ -62,7 +62,9 @@
       label.textContent = (n === 1 ? "1 program" : n + " programs") + (domain ? " in " + domain : "");
       var q = input.value.trim();
       empty.hidden = n > 0;
-      empty.textContent = q
+      empty.textContent = empty.dataset.none
+        ? "No programs are published yet. Programs appear here after a BCBA reviews them."
+        : q
         ? "No programs match “" + q + "” yet."
         : "No programs in " + (domain || "this domain") + " yet. More are being drafted.";
       chips.forEach(function (c) {

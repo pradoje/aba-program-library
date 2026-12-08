@@ -7,12 +7,14 @@ page with Protocol / Sources).
 
 ```sh
 npm ci
-npm run build:site          # writes dist/site/
-open dist/site/index.html   # links are relative, so it works straight from disk
+npm run build:site            # reviewed programs only -> dist/site/ (what goes live)
+npm run build:site:preview    # also drafts -> dist/site-preview/
+open dist/site-preview/index.html   # links are relative, so it works straight from disk
 ```
 
-`node scripts/build-site.js --reviewed-only` leaves draft programs out. By default drafts are
-included and marked **BCBA review pending**, with a draft banner on the program page.
+The live site publishes **reviewed programs only**. Drafts appear only in the preview build,
+marked **BCBA review pending** with a draft banner on the program page. The workflow uploads
+the preview as a downloadable `site-preview-with-drafts` artifact on every run.
 
 What the site includes:
 

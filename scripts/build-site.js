@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 // Builds the public website into dist/site/ from programs/<domain>/*.md.
 //
-//   node scripts/build-site.js                    all programs, drafts marked "BCBA review pending"
-//   node scripts/build-site.js --reviewed-only    leave drafts out
+//   node scripts/build-site.js                     reviewed programs only (what the live site publishes)
+//   node scripts/build-site.js --include-drafts    also drafts, marked "BCBA review pending" (previews)
 //   node scripts/build-site.js --out <dir>        write somewhere else
 //
 // No framework and no new dependencies: plain HTML pages, one stylesheet and one small script
@@ -19,7 +19,7 @@ import { createHash } from "node:crypto";
 import { ROOT, DOMAIN_ORDER, loadPrograms } from "./lib/programs.js";
 
 const args = process.argv.slice(2);
-const REVIEWED_ONLY = args.includes("--reviewed-only");
+const INCLUDE_DRAFTS = args.includes("--include-drafts");
 const outIndex = args.indexOf("--out");
 const OUT = outIndex >= 0 ? join(process.cwd(), args[outIndex + 1]) : join(ROOT, "dist/site");
 
@@ -232,6 +232,8 @@ ${body}
 
 // ---------- pages ----------
 
+const NONE_YET = "No programs are published yet. Programs appear here after a BCBA reviews them.";
+
 function searchPage(programs) {
   const sorted = [...programs].sort((a, b) => a.title.localeCompare(b.title, "en"));
   const chips = ["All", ...DOMAIN_ORDER]
@@ -251,7 +253,7 @@ function searchPage(programs) {
 <div class="card-list" id="results">
 ${sorted.map((p) => card(p, "")).join("\n")}
 </div>
-<p class="empty" id="empty" hidden></p>`;
+<p class="empty" id="empty"${programs.length ? " hidden" : ""} data-none="${programs.length ? "" : "1"}">${programs.length ? "" : NONE_YET}</p>`;
   return page({
     title: `${SITE_NAME} · Programs`,
     description: "Free, open ABA skill-acquisition programs with step-by-step protocols and real citations.",
@@ -478,7 +480,7 @@ ${sources}
 
 // ---------- build ----------
 
-const programs = loadPrograms({ includeDrafts: !REVIEWED_ONLY, withFile: true });
+const programs = loadPrograms({ includeDrafts: INCLUDE_DRAFTS, withFile: true });
 const indexPrograms = programs.map(({ file, ...p }) => p);
 const contentVersion = createHash("sha256").update(JSON.stringify(indexPrograms)).digest("hex").slice(0, 12);
 

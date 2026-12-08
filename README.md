@@ -55,7 +55,7 @@ Start from [`templates/program-template.md`](templates/program-template.md).
 - **Own words only.** Summarize procedures in plain language. Never copy passages from an article, a manual or an assessment.
 - **No article PDFs.** Add citations, DOIs and links only. Open-access articles are linked, not copied.
 - **Real citations.** Every source needs a DOI or a PubMed/publisher link that resolves. If a detail isn't confirmed, write `[PLACEHOLDER]`; never invent one.
-- **BCBA review before publishing.** Only programs with `status: reviewed`, a named BCBA reviewer and a review date are published to the website and the app as reviewed. While the library is being set up, drafts are shown too, clearly marked **BCBA review pending**.
+- **BCBA review before publishing.** Only programs with `status: reviewed`, a named BCBA reviewer and a review date are published to the website and the app.
 - **Assessment tags are names only.** Optional VB-MAPP and Vineland-3 tags store public area and subdomain names only, never milestone, task or item text. Levels are approximate.
 
 ## Contributing
