@@ -25,7 +25,7 @@ materials:
 - 2–3 different examples of each item (different colors, sizes, brands) for generalization
 - Data sheet (trial-by-trial and probe), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 80–90% independent correct on first-trial probes across 2–3 consecutive sessions, with at least two instructors and at least two untaught examples of each item."
+masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: all trials correct and independent within 3 s in 2 consecutive 9-trial sessions (3 targets × 3 trials), as in Marchese et al. (2012), then confirmed on first-trial probes with the object alone (no question), with a second instructor and with at least two untaught examples of each item."
 targets:
 - Familiar foods and drinks (e.g., apple, milk, cookie)
 - Toys (e.g., ball, car, blocks, bubbles)
@@ -43,9 +43,10 @@ sources:
   pages: 539–547
   doi: 10.1901/jaba.2012.45-539
   pmid: "23060667"
+  pmcid: PMC3469293
   url: "https://pubmed.ncbi.nlm.nih.gov/23060667/"
   role: Primary study
-  summary: Tact training with the object alone was compared with the object plus the question "What is this?"; which was faster differed by child, and all children kept naming items without the question during maintenance.
+  summary: Four children (6–8 years) learned to name objects with the object alone or the object plus "What is this?". The question sped learning for two children and slowed it for two (one began repeating the question before answering). Naming stayed at end-of-training levels when tested with the object alone and praise only.
 - authors: Leaf, J. B., Townley-Cochran, D., Mitchell, E., Milne, C., Alcalay, A., Leaf, J., Leaf, R., Taubman, M., McEachin, J., & Oppenheim-Leaf, M. L.
   year: 2016
   title: Evaluation of multiple-alternative prompts during tact training
@@ -72,16 +73,17 @@ The learner will say (or sign) the name of common objects, pictures and familiar
 
 ## Teaching procedure
 
-1. **Pick a small target set.** Start with 3–5 items the learner sees often and that sound different from each other (e.g., *ball*, *shoe*, *apple*) ⚑.
-2. **Baseline probe.** Show each item and wait about 3–5 s ⚑. Record correct, incorrect or no response, with no prompts and no differential reinforcement.
-3. **Decide whether to add a question.** Marchese et al. (2012) found that presenting the object alone vs. the object plus "What is this?" worked better for different children. Pick one for each learner and fade any question so naming does not depend on it ⚑.
-4. **Present the item.** Hold up the object or picture, wait for attention, and give the learner a chance to name it.
-5. **Prompt as needed** (see Prompting strategy).
-6. **Reinforce** correct naming right away (see Reinforcement).
-7. **Mix trials.** Rotate targets and intersperse mastered items so the answer is not predictable.
-8. **Use multiple examples.** Once an item is named correctly with one example, teach with 2–3 different examples so naming isn't tied to one picture.
-9. **Add new targets** as items reach mastery; keep mastered items in a maintenance rotation.
-10. **Practice in everyday settings.** Name items during play, meals, walks and books (see Generalization).
+1. **Pick a small target set.** Start with about 3 items the learner sees often and that sound different from each other (e.g., *ball*, *shoe*, *apple*). Marchese et al. (2012) taught sets of 3 and accepted close approximations (e.g., "ook" for *book*) for a child with limited speech ⚑.
+2. **Baseline probe.** Hold up each item and wait 3 s, with no question and no prompts. Praise a correct name; otherwise remove the item and move on. Run 9-trial sessions (each item 3 times, mixed).
+3. **Find a reinforcer.** Run a short preference assessment. At the start of each session, let the learner pick one of their top 2–3 items to work for.
+4. **Decide whether to add a question.** Marchese et al. (2012) found that presenting the object alone vs. the object plus "What is this?" worked better for different children. Pick one for each learner and watch for the learner repeating the question ("What is this? Hat"); if that happens, drop or reduce the question ⚑. Test mastery with the object alone so naming does not depend on the question.
+5. **Present the item.** Hold up the object or picture, wait for attention, and give the learner 3 s to name it.
+6. **Prompt as needed** (see Prompting strategy).
+7. **Reinforce** correct naming right away (see Reinforcement).
+8. **Mix trials.** Rotate targets and intersperse mastered items so the answer is not predictable.
+9. **Use multiple examples.** Once an item is named correctly with one example, teach with 2–3 different examples so naming isn't tied to one picture.
+10. **Add new targets** as items reach mastery; keep mastered items in a maintenance rotation.
+11. **Practice in everyday settings.** Name items during play, meals, walks and books (see Generalization).
 
 ## Prompting strategy
 
@@ -92,14 +94,14 @@ Fade prompts as soon as the learner responds correctly over consecutive trials �
 
 ## Error correction
 
-1. After an error or no response, model the correct name right away.
-2. Wait for the learner to repeat it; give brief praise (smaller reinforcement than for independent answers ⚑).
-3. Present a transfer trial: show the same item again without a prompt.
+1. After an error or no response within 3 s, model the full name right away ("Say 'bear'").
+2. Wait up to 3 s for the learner to repeat it. If they do, acknowledge it neutrally ("That's right, it's a bear") with no preferred item, as in Marchese et al. (2012). If not, end the trial after that one prompt.
+3. Optional ⚑: present a transfer trial (the same item again without a prompt). Marchese et al. (2012) did not use one.
 4. Move on with a mixed trial and return to the missed item later in the session.
 
 ## Reinforcement
 
-- Praise plus a preferred item or activity right after correct independent answers.
+- Enthusiastic praise after every correct independent answer, plus the chosen preferred item after about every third correct answer (a small bite of food, or a toy for about 15 s), as in Marchese et al. (2012) ⚑.
 - Differential reinforcement: richer reinforcement for independent than for prompted answers ⚑.
 - Start every correct answer reinforced for new targets; thin to intermittent once naming is accurate ⚑.
 - In everyday settings, use social reinforcement and natural follow-up ("Yes, a dog! Let's pet it").
@@ -118,5 +120,5 @@ Fade prompts as soon as the learner responds correctly over consecutive trials �
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
-- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. Summaries come from the abstracts only; target-set size, time delays and mastery criteria come from common practice and are flagged ⚑.
+- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Marchese et al. (2012) full text read 2026-12-08 (open access on PMC, PMC3469293):** set size, 9-trial sessions, 3-s wait, single echoic prompt with neutral acknowledgment, reinforcement schedule and mastery suggestion come from it. Leaf et al. (2016) is paywalled with no open copy found; its summary is still from the abstract.
 - "Familiar people" tacts may need photos of real people in the learner's life; the app should not ship photos of real people.
