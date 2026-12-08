@@ -84,7 +84,7 @@ sources:
   pmid: "27150389"
   url: "https://pubmed.ncbi.nlm.nih.gov/27150389/"
   role: Primary study
-  summary: A brief assessment comparing five error-correction procedures identified an effective, efficient procedure for each child, supporting individualized error correction.
+  summary: "Five children with autism (ages 4 to 10) were taught with five ways of handling errors. Only one child (age 4) worked on prepositions in pictures, such as a toy under a table. No feedback alone never led to mastery. Showing the answer without asking for a repeat worked for most children, but not for the prepositions learner, who rarely repeated it. He learned fastest when he had to repeat the model (once, or three times). Children's preferred method was often not the fastest one."
 status: draft
 reviewedBy: "[PLACEHOLDER]"
 reviewedDate: "[PLACEHOLDER]"
@@ -126,17 +126,26 @@ Note the prompt level on every trial.
 
 ## Error correction
 
-Research on prepositions (Kodak et al., 2016) found learners differ in which error-correction procedure works best, so the procedure should be chosen per learner ⚑. Default draft procedure:
-1. Remove materials briefly or block the incorrect response, with no reinforcement.
-2. Re-present the same instruction with the most supportive prompt (immediate full model or physical guidance), as Pauwels et al. (2015) did.
-3. Optional: a brief transfer trial with no prompt ⚑.
-4. Move on with a mixed trial, then return to the missed target later in the session.
-If errors persist across sessions, run a brief assessment comparing error-correction options for this learner ⚑ [PLACEHOLDER: which options to compare — BCBA to specify].
+Kodak et al. (2016) found that the best way to correct errors differs from learner to learner, so choose it for each learner ⚑. Default draft procedure, for an error or no answer within 5 s:
+1. Give no reinforcement for the error.
+2. Model the correct answer right away ("The car is under the box") and wait up to 5 s for the learner to repeat it. Re-present the same instruction with the most supportive prompt, as Pauwels et al. (2015) did.
+3. **Make sure the learner repeats the model.** For the one learner in Kodak et al. (2016) who worked on prepositions, just hearing the answer did not work, because he rarely repeated it. Having him repeat the model worked, either once or with the trial presented 3 more times in a row ⚑.
+4. Optional: a brief transfer trial with no prompt ⚑.
+5. Move on with a mixed trial, then return to the missed target later in the session.
+6. Do not rely on "no feedback" (simply moving on after errors). In Kodak et al. (2016) it never led to mastery.
+
+If errors persist across sessions, the BCBA can compare a few options with this learner, using a different set of targets for each and counting sessions or minutes to mastery ⚑. Kodak et al. (2016) compared five:
+- **Demonstration:** say the answer, with no repeat required.
+- **Model and repeat:** the learner says it back once.
+- **Model and repeat, plus one more practice trial**
+- **Model and repeat, plus three more practice trials**
+- **No feedback at all**
 
 ## Reinforcement
 
 - Deliver specific praise ("You said the bubbles are on the box!") plus an item or activity from a current preference assessment right after correct responses. In desk teaching, McGee et al. (1985) gave about 5 s with a toy or a bite of food; Pauwels et al. (2015) used small bites of a top-ranked food.
 - Differential reinforcement: richer reinforcement for independent responses than for prompted ones ⚑.
+  Kodak et al. (2016) gave the item for prompted answers at first. They switched to praise only for prompted answers once unprompted answers reached 40% for 2 sessions in a row.
 - Start on a continuous schedule for new targets and thin toward intermittent once responding is accurate ⚑.
 - In incidental teaching, the reinforcer is the item the learner asked for (e.g., the toy "under the box").
 - Check maintenance of taught combinations about every third session; reteach any item missed twice (Pauwels et al., 2015).
@@ -156,6 +165,6 @@ If errors persist across sessions, run a brief assessment comparing error-correc
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
-- **Verification note:** All authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Full text read 2026-12-08 (open access on PMC):** McGee et al. (1985, PMC1307984, scanned PDF) and Pauwels et al. (2015, PMC4883563). The tact prompt steps, block rules, mastery suggestion, matrix sequence and incidental-teaching steps now come from those papers. Kodak et al. (2016) is paywalled with no open copy found; its summary is still from the abstract. Listener prompting is still from common practice ⚑.
+- **Verification note:** All authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Full text read 2026-12-08 (open access on PMC):** McGee et al. (1985, PMC1307984, scanned PDF) and Pauwels et al. (2015, PMC4883563). The tact prompt steps, block rules, mastery suggestion, matrix sequence and incidental-teaching steps now come from those papers. **Kodak et al. (2016) full text read 2026-12-08 through lalo's BACB journal access (nothing saved):** only 1 of its 5 participants worked on prepositions, so this program uses it for error correction only. Its other details (9-trial sessions, 20-s reinforcer access, mastery at 2 sessions ≥89%, and switching to praise only for prompted answers once unprompted answers reached 40% for 2 sessions) match the Pauwels mastery rule already used here. Listener prompting is still from common practice ⚑.
 - Pauwels et al. worked with teens and young adults; McGee et al. with children 6–11. Neither tested listener (placing) responses.
 - **Additional reading, not cited in the protocol (candidate replication):** Lee, G. T., Sun, Y., Xu, S., & Kang, K. (2025). Using matrix training to promote recombinative generalization by children on the autism spectrum in China. *Journal of Applied Behavior Analysis, 58*(4), 794–804. https://doi.org/10.1002/jaba.70025

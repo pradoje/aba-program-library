@@ -25,7 +25,7 @@ materials:
 - 2–3 different examples of each item (different colors, sizes, brands) for generalization
 - Data sheet (trial-by-trial and probe), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: all trials correct and independent within 3 s in 2 consecutive 9-trial sessions (3 targets × 3 trials), as in Marchese et al. (2012), then confirmed on first-trial probes with the object alone (no question), with a second instructor and with at least two untaught examples of each item."
+masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: all trials correct and independent within 3 s in 2 consecutive 9-trial sessions (3 targets × 3 trials), as in Marchese et al. (2012), or 100% on mixed probes with neutral feedback across 3 consecutive days, as in Leaf et al. (2016). Then confirm on first-trial probes with the object alone (no question), with a second instructor and with at least two untaught examples of each item."
 targets:
 - Familiar foods and drinks (e.g., apple, milk, cookie)
 - Toys (e.g., ball, car, blocks, bubbles)
@@ -58,7 +58,7 @@ sources:
   pmid: "26792578"
   url: "https://pubmed.ncbi.nlm.nih.gov/26792578/"
   role: Primary study
-  summary: Echoic prompts with prompt fading and a multiple-choice prompt ("Is it a cat or a dog?") were both effective for teaching tacts; the multiple-choice prompt showed better maintenance and did not add errors or teaching time.
+  summary: "Three children with autism (ages 5 to 7) learned picture names under two prompt types. One was an echoic prompt (the full word, then the first syllable). The other was a three-choice prompt (\"Is it a ___, a ___ or a ___?\"), first with choices the child already knew and then with unknown ones. Both taught every target in about the same time with few errors. Maintenance was slightly higher for the choice prompt."
 status: draft
 reviewedBy: "[PLACEHOLDER]"
 reviewedDate: "[PLACEHOLDER]"
@@ -87,10 +87,11 @@ The learner will say (or sign) the name of common objects, pictures and familiar
 
 ## Prompting strategy
 
-Default draft: echoic prompt with fading, moving to a constant or progressive time delay (0 s → 2–3 s ⚑).
-- Echoic: full model ("Shoe") → partial model ("Sh…") → independent.
-- Alternative (Leaf et al., 2016): a multiple-choice prompt ("Is it a shoe or a cup?"), made harder over time by using choices that are closer in sound or meaning ⚑.
-Fade prompts as soon as the learner responds correctly over consecutive trials ⚑. Note the prompt level on every trial.
+Two prompt types worked equally well in Leaf et al. (2016). Pick one for each learner ⚑. Both use three levels: the most help, less help, then the question alone.
+- **Echoic:** full word ("Statue") → first syllable ("Sta…") → no prompt.
+- **Multiple choice:** right after the question, offer three spoken choices in a different order each time. First use two names the learner already knows plus the right one ("Is it a mountain, an island or the ocean?"). Then use two names the learner doesn't know yet plus the right one. Then give no prompt. This option may help a learner who has come to rely on echoic prompts ⚑.
+- **Moving between levels (Leaf et al., 2016):** step down to less help after 2 correct trials in a row. Step back up one level after a single error.
+- In Leaf et al. (2016), teaching blocks were 12 trials per set of targets with a 5-s wait. Note the prompt level on every trial.
 
 ## Error correction
 
@@ -113,12 +114,13 @@ Fade prompts as soon as the learner responds correctly over consecutive trials �
 - Different settings (home, classroom, park, store)
 - Naming items in books and on screens
 - Naming without the question "What is this?" (e.g., commenting during play)
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑
+- Check mastery with probes at the start of the session, before teaching: mix the targets, give 5 s, and say only a neutral "Thanks" whether the answer is right or wrong (Leaf et al., 2016).
+- Maintenance probes at [PLACEHOLDER: intervals; Leaf et al. (2016) probed 3 days to 1 week after mastery] ⚑
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
-- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Marchese et al. (2012) full text read 2026-12-08 (open access on PMC, PMC3469293):** set size, 9-trial sessions, 3-s wait, single echoic prompt with neutral acknowledgment, reinforcement schedule and mastery suggestion come from it. Leaf et al. (2016) is paywalled with no open copy found; its summary is still from the abstract.
+- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Marchese et al. (2012) full text read 2026-12-08 (open access on PMC, PMC3469293):** set size, 9-trial sessions, 3-s wait, single echoic prompt with neutral acknowledgment, reinforcement schedule and mastery suggestion come from it. **Leaf et al. (2016) full text read 2026-12-08 through lalo's BACB journal access (nothing saved):** the prompt levels, the rules for moving between levels, the probe format and the mastery alternative come from it. Correction: the earlier draft said the choices get "closer in sound or meaning". The paper actually moves from known to unknown distractor names.
 - "Familiar people" tacts may need photos of real people in the learner's life; the app should not ship photos of real people.
