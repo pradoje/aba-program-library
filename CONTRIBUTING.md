@@ -38,6 +38,7 @@ If you have Node.js 20 or later installed:
 npm ci
 npm run validate          # schema, sections, PDFs and DOI checks
 npm run validate:offline  # same, without checking DOIs online
+npm run build:index:ios   # after changing a program: refresh the app's bundled programs.json
 ```
 
 The same checks run automatically on every pull request, so you can skip this step.

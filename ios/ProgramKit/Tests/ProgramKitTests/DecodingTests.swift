@@ -1,0 +1,76 @@
+import XCTest
+@testable import ProgramKit
+
+final class DecodingTests: XCTestCase {
+    func testBundledFileDecodes() throws {
+        let index = try ProgramIndexDecoder.decode(TestData.bundledData())
+        XCTAssertEqual(index.formatVersion, 1)
+        XCTAssertFalse(index.contentVersion.isEmpty)
+        XCTAssertGreaterThanOrEqual(index.programs.count, 3)
+        XCTAssertEqual(Set(index.programs.map(\.id)).count, index.programs.count, "ids must be unique")
+    }
+
+    func testEveryBundledProgramIsComplete() throws {
+        let index = try ProgramIndexDecoder.decode(TestData.bundledData())
+        for p in index.programs {
+            XCTAssertEqual(p.disclaimer, "Run under the supervision of a BCBA.", p.id)
+            XCTAssertFalse(p.sources.isEmpty, p.id)
+            XCTAssertFalse(p.reviewedBy.isEmpty, p.id)
+            XCTAssertFalse(p.reviewedDate.isEmpty, p.id)
+            for section in [p.goal, p.teachingProcedure, p.promptingStrategy, p.errorCorrection, p.reinforcement, p.generalization] {
+                XCTAssertFalse(section.isEmpty, p.id)
+            }
+            XCTAssertFalse(p.teachingProcedure.contains("Notes for reviewers"), p.id)
+            XCTAssertFalse(p.generalization.contains("Not published"), "reviewer notes must not ship: \(p.id)")
+            for s in p.sources { XCTAssertNotNil(s.publisherURL, "\(p.id): \(s.title)") }
+            if p.isReviewed { XCTAssertTrue(p.reviewedBy.contains("BCBA"), p.id) }
+        }
+    }
+
+    func testKnownProgramFields() throws {
+        let index = try ProgramIndexDecoder.decode(TestData.bundledData())
+        let p = try XCTUnwrap(index.programs.first { $0.id == "prog-prepositions-001" })
+        XCTAssertEqual(p.domain, .language)
+        XCTAssertEqual(p.subsection, "Naming things")
+        XCTAssertEqual(p.skillType, ["Listener", "Tact"])
+        XCTAssertEqual(p.assessmentTags.first?.label, "VB-MAPP · Tact · Level 3")
+        XCTAssertTrue(p.targets.contains("next to"))
+        XCTAssertEqual(p.sources.first?.year, "1985")
+    }
+
+    func testOptionalFieldsAndOldShapes() throws {
+        // skillType as a single string, year as a number, no assessmentTags or contributors.
+        let data = TestData.indexJSON(programs: TestData.programJSON(skillType: "\"Mand\"", year: "2002"))
+        let p = try XCTUnwrap(ProgramIndexDecoder.decode(data).programs.first)
+        XCTAssertEqual(p.skillType, ["Mand"])
+        XCTAssertEqual(p.sources.first?.year, "2002")
+        XCTAssertEqual(p.assessmentTags, [])
+        XCTAssertEqual(p.contributors, [])
+    }
+
+    func testUnknownDomainSkipsOnlyThatProgram() throws {
+        let data = TestData.indexJSON(programs: TestData.programJSON(id: "ok") + "," + TestData.programJSON(id: "new", domain: "Motor"))
+        let index = try ProgramIndexDecoder.decode(data)
+        XCTAssertEqual(index.programs.map(\.id), ["ok"])
+    }
+
+    func testNewerFormatIsRejected() {
+        let data = TestData.indexJSON(formatVersion: 2, programs: TestData.programJSON())
+        XCTAssertThrowsError(try ProgramIndexDecoder.decode(data)) { error in
+            XCTAssertEqual(error as? ProgramIndexError, .unsupportedFormat(2))
+        }
+    }
+
+    func testEmptyIndexIsRejected() {
+        XCTAssertThrowsError(try ProgramIndexDecoder.decode(TestData.indexJSON(programs: "")))
+    }
+
+    func testMetaLabels() {
+        let p = TestData.program(skillType: ["Listener", "Tact"])
+        XCTAssertEqual(p.metaLine, "Language · Naming things · Listener, Tact")
+        XCTAssertEqual(p.studiesCitedLabel, "1 study cited")
+        XCTAssertEqual(p.pdfFileName, "p1-protocol.pdf")
+        XCTAssertEqual(AssessmentTag(tool: "Vineland-3", domain: "Communication", subdomain: "Expressive").label,
+                       "Vineland-3 · Communication · Expressive")
+    }
+}
