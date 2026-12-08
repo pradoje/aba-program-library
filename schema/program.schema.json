@@ -1,0 +1,204 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/[PLACEHOLDER-owner]/aba-program-library/schema/program.schema.json",
+  "title": "ABA program (front matter)",
+  "description": "Rules for the YAML front matter at the top of every file in programs/<domain>/. The Markdown body below the front matter must contain the sections listed in templates/program-template.md. Data model v1.1 (approved 2026-12-08): adds subsection and optional assessmentTags, skillType is always a list, no dataCollection field.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "slug",
+    "domain",
+    "subsection",
+    "skillType",
+    "summary",
+    "disclaimer",
+    "prerequisites",
+    "materials",
+    "masteryCriteria",
+    "targets",
+    "sources",
+    "status",
+    "reviewedBy",
+    "reviewedDate",
+    "version"
+  ],
+  "properties": {
+    "id": {
+      "description": "Stable unique id. Never change it once published; the app uses it to track favorites.",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "title": { "type": "string", "minLength": 3, "maxLength": 120 },
+    "slug": {
+      "description": "Must match the file name without .md.",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "domain": {
+      "description": "Must also match the folder: Language -> language, Daily Living -> daily-living, and so on.",
+      "enum": ["Language", "Social", "Daily Living", "Play", "Academic"]
+    },
+    "subsection": {
+      "description": "Plain-language group within the domain, e.g. \"Naming things\", \"Asking for things\", \"Safety\".",
+      "type": "string",
+      "minLength": 2
+    },
+    "skillType": {
+      "description": "Always a list, even with one item.",
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "examples": ["Listener", "Tact", "Mand", "Intraverbal", "Echoic", "Imitation", "Matching", "Textual", "Social", "Self-care"]
+      }
+    },
+    "assessmentTags": {
+      "description": "Optional, for BCBAs only; hidden by default in the app and website. Store public area/subdomain names only: never milestone numbers with their wording, task text or item text. Levels are approximate.",
+      "type": "array",
+      "items": { "$ref": "#/$defs/assessmentTag" }
+    },
+    "summary": {
+      "description": "One or two sentences, in your own words.",
+      "type": "string",
+      "minLength": 20,
+      "maxLength": 400
+    },
+    "disclaimer": { "const": "Run under the supervision of a BCBA." },
+    "prerequisites": { "$ref": "#/$defs/stringList" },
+    "materials": {
+      "description": "\"Data sheet\" may be listed here as a material. There is no separate data-collection field.",
+      "$ref": "#/$defs/stringList"
+    },
+    "masteryCriteria": { "type": "string", "minLength": 5 },
+    "targets": {
+      "description": "Example target list.",
+      "$ref": "#/$defs/stringList"
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/source" }
+    },
+    "contributors": {
+      "description": "Optional. People who wrote or edited this program, credited on the website.",
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "status": {
+      "description": "draft = not yet BCBA-reviewed (reviewedBy/reviewedDate may be [PLACEHOLDER]); reviewed = approved by a BCBA reviewer. Only reviewed programs are published to the website and the app.",
+      "enum": ["draft", "reviewed"]
+    },
+    "reviewedBy": { "type": "string", "minLength": 3 },
+    "reviewedDate": { "type": "string" },
+    "version": {
+      "description": "Content version, e.g. \"0.1\" for a draft, \"1.0\" for the first reviewed release.",
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+$"
+    }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "status": { "const": "reviewed" } } },
+      "then": {
+        "properties": {
+          "reviewedBy": {
+            "description": "Reviewer's name and credential, e.g. \"Jane Doe, BCBA\".",
+            "pattern": "BCBA",
+            "not": { "pattern": "PLACEHOLDER" }
+          },
+          "reviewedDate": { "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "status": { "const": "draft" } } },
+      "then": {
+        "properties": {
+          "reviewedDate": {
+            "anyOf": [
+              { "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+              { "pattern": "^\\[PLACEHOLDER" }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "placeholder": {
+      "type": "string",
+      "pattern": "^\\[PLACEHOLDER"
+    },
+    "stringList": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "assessmentTag": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tool"],
+      "properties": {
+        "tool": {
+          "type": "string",
+          "examples": ["VB-MAPP", "Vineland-3"]
+        },
+        "area": { "type": "string", "description": "VB-MAPP area name, e.g. \"Mand\", \"Listener Responding\"." },
+        "level": {
+          "type": "string",
+          "description": "Approximate VB-MAPP level: \"1\", \"2\", \"3\" or a range like \"1-2\".",
+          "pattern": "^[1-3](-[1-3])?$"
+        },
+        "domain": { "type": "string", "description": "Vineland-3 domain, e.g. \"Communication\"." },
+        "subdomain": { "type": "string", "description": "Vineland-3 subdomain, e.g. \"Expressive\"." }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["authors", "year", "title", "journal", "role", "summary"],
+      "anyOf": [
+        { "required": ["doi"] },
+        { "required": ["url"] }
+      ],
+      "properties": {
+        "authors": { "type": "string", "minLength": 2 },
+        "year": {
+          "anyOf": [
+            { "type": "integer", "minimum": 1900, "maximum": 2100 },
+            { "$ref": "#/$defs/placeholder" }
+          ]
+        },
+        "title": { "type": "string", "minLength": 2 },
+        "journal": { "type": "string", "minLength": 2 },
+        "volume": { "type": "string" },
+        "issue": { "type": "string" },
+        "pages": { "type": "string" },
+        "doi": {
+          "description": "Bare DOI without https://doi.org/, e.g. 10.1901/jaba.1985.18-17. Checked to resolve by scripts/validate.js.",
+          "anyOf": [
+            { "type": "string", "pattern": "^10\\.[0-9]{4,9}/\\S+$" },
+            { "$ref": "#/$defs/placeholder" }
+          ]
+        },
+        "pmid": { "type": "string", "pattern": "^[0-9]{1,9}$" },
+        "pmcid": { "type": "string", "pattern": "^PMC[0-9]+$" },
+        "url": {
+          "description": "Publisher, DOI or PubMed link. Never a link to a copied PDF.",
+          "type": "string",
+          "pattern": "^https://\\S+$",
+          "not": { "pattern": "\\.pdf($|\\?)" }
+        },
+        "role": { "enum": ["Primary study", "Replication", "Review"] },
+        "summary": {
+          "description": "What the study found, in your own words. Never copy the abstract.",
+          "type": "string",
+          "minLength": 20
+        }
+      }
+    }
+  }
+}

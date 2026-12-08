@@ -1,0 +1,81 @@
+---
+# Copy this file to programs/<domain-folder>/<slug>.md and fill in every field.
+# Folders: language, social, daily-living, play, academic.
+# Write everything in your own words. Never paste text from an article or an assessment manual.
+# Leave "[PLACEHOLDER]" wherever a detail is not confirmed. Never invent a citation.
+id: my-program-slug                # lowercase-with-hyphens; never changes once published
+title: "[PLACEHOLDER] Program title"
+slug: my-program-slug              # must match the file name
+domain: Language                   # Language | Social | Daily Living | Play | Academic
+subsection: "[PLACEHOLDER] e.g. Naming things"
+skillType:                         # always a list
+  - "[PLACEHOLDER] e.g. Tact"
+assessmentTags: []                 # optional, for BCBAs. Public area names only, never item or milestone text. e.g.
+#  - tool: VB-MAPP
+#    area: Tact
+#    level: "2"                    # approximate: "1", "2", "3" or "1-2"
+#  - tool: Vineland-3
+#    domain: Communication
+#    subdomain: Expressive
+summary: "[PLACEHOLDER] One or two sentences on what the learner will learn to do."
+disclaimer: Run under the supervision of a BCBA.   # do not change
+prerequisites:
+  - "[PLACEHOLDER]"
+materials:
+  - "[PLACEHOLDER]"
+  - Data sheet (trial-by-trial and probe), pen or app
+masteryCriteria: "[PLACEHOLDER]"
+targets:
+  - "[PLACEHOLDER]"
+sources:                           # at least one; each needs a DOI or a link
+  - authors: "[PLACEHOLDER] Last, F. M., & Last, F. M."
+    year: "[PLACEHOLDER]"          # e.g. 2019 (no quotes once filled in)
+    title: "[PLACEHOLDER]"
+    journal: "[PLACEHOLDER]"
+    volume: "[PLACEHOLDER]"
+    issue: "[PLACEHOLDER]"
+    pages: "[PLACEHOLDER]"
+    doi: "[PLACEHOLDER]"           # bare DOI, e.g. 10.1901/jaba.1985.18-17
+    # pmid: "3997695"              # optional PubMed id
+    # url: https://pubmed.ncbi.nlm.nih.gov/3997695/   # publisher or PubMed page, never a PDF copy
+    role: Primary study            # Primary study | Replication | Review
+    summary: "[PLACEHOLDER] What the study found, in your own words."
+contributors: []                   # optional: names to credit
+status: draft                      # a BCBA reviewer changes this to "reviewed"
+reviewedBy: "[PLACEHOLDER]"        # filled in by the reviewer, e.g. "Jane Doe, BCBA"
+reviewedDate: "[PLACEHOLDER]"      # filled in by the reviewer, YYYY-MM-DD
+version: "0.1"
+---
+
+> **Run under the supervision of a BCBA.**
+
+## Goal
+
+[PLACEHOLDER] What the learner will do, under what conditions, across which people, materials and settings.
+
+## Teaching procedure
+
+1. [PLACEHOLDER] First step.
+2. [PLACEHOLDER] Next step.
+
+## Prompting strategy
+
+[PLACEHOLDER] Prompt types, the order they are used in, and how they are faded.
+
+## Error correction
+
+[PLACEHOLDER] What the instructor does after an incorrect response or no response.
+
+## Reinforcement
+
+[PLACEHOLDER] What is delivered, when, and how the schedule is thinned.
+
+## Generalization
+
+- [PLACEHOLDER] New people
+- [PLACEHOLDER] New materials and settings
+- [PLACEHOLDER] Maintenance probes
+
+## Notes for reviewers
+
+_Optional. Not published. Use this for open questions, anything you could not verify, and wording that reads like a clinical recommendation (mark those lines with ⚑)._

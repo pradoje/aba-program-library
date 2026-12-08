@@ -1,0 +1,162 @@
+---
+id: pecs-picture-exchange
+title: Picture Exchange Communication (PECS-based mand training)
+slug: picture-exchange-communication
+domain: Language
+subsection: Picture & device communication
+skillType:
+- Mand
+assessmentTags:
+- tool: VB-MAPP
+  area: Mand
+  level: "1-2"
+- tool: Vineland-3
+  domain: Communication
+  subdomain: Expressive
+summary: The learner hands a picture of a preferred item to a communication partner to request it, then builds toward finding the right picture, traveling to a partner, building short sentences, and answering or commenting.
+disclaimer: Run under the supervision of a BCBA.
+prerequisites:
+- Identified set of strong preferences (a recent preference assessment is available).
+- Learner can pick up and release a small flat object (card) with at least one hand.
+- Two adults are available for the first phase (one communication partner, one physical prompter).
+- "No vocal speech or matching skills are required to start. `[REVIEW: confirm for this app's audience]`"
+- "Team has reviewed the published PECS training protocol; formal PECS training is recommended before implementation. `[REVIEW: clinical recommendation]`"
+materials:
+- Picture symbols (photos, line drawings, or printed symbols) of preferred items, about 2 in x 2 in, laminated with hook-and-loop backing.
+- A communication book or binder with a detachable sentence strip.
+- "\"I want\" sentence-starter card (and later \"I see\", \"I have\" cards)."
+- Highly preferred items and activities, kept in view but out of reach.
+- Data sheet (trial-by-trial), pen or app.
+masteryCriteria: "`[PLACEHOLDER: lalo to set.]` Published studies use different mastery rules, and a recent review found that what counts as \"mastery\" varies a lot across PECS studies (Forbes et al., 2024). Suggested starting point for review: Each phase: 80% or more independent correct exchanges across 3 consecutive sessions `[PLACEHOLDER]`, with at least 2 partners and 2 settings `[PLACEHOLDER]`. Phase III: correct picture choice with correspondence checks from an array of at least `[PLACEHOLDER]` pictures."
+targets:
+- cracker
+- juice
+- chip
+- cookie
+- fruit snack
+- bubbles
+- ball
+- car
+- tablet
+- puzzle
+- swing
+- tickles
+- music
+- outside
+- book
+- "\"I want\" (sentence starter)"
+- "\"I see\" (sentence starter)"
+- "\"I have\" (sentence starter)"
+- "\"I hear\" (sentence starter)"
+- big / little, colors (Phase IV+ expansion) [REVIEW]
+sources:
+- authors: Charlop-Christy, M. H., Carpenter, M., Le, L., LeBlanc, L. A., & Kellet, K.
+  year: 2002
+  title: "Using the picture exchange communication system (PECS) with children with autism: Assessment of PECS acquisition, speech, social-communicative behavior, and problem behavior"
+  journal: Journal of Applied Behavior Analysis
+  volume: "35"
+  issue: "3"
+  pages: "213-231"
+  doi: 10.1901/jaba.2002.35-213
+  pmid: "12365736"
+  pmcid: PMC1284381
+  url: "https://pubmed.ncbi.nlm.nih.gov/12365736/"
+  role: Primary study
+  summary: "Multiple-baseline study with 3 children with autism: all learned PECS to criterion, speech increased alongside training, social-communicative behavior rose and problem behavior fell."
+- authors: Flippin, M., Reszka, S., & Watson, L. R.
+  year: 2010
+  title: "Effectiveness of the Picture Exchange Communication System (PECS) on communication and speech for children with autism spectrum disorders: A meta-analysis"
+  journal: American Journal of Speech-Language Pathology
+  volume: "19"
+  issue: "2"
+  pages: "178-195"
+  doi: 10.1044/1058-0360(2010/09-0022)
+  pmid: "20181849"
+  url: "https://pubmed.ncbi.nlm.nih.gov/20181849/"
+  role: Review
+  summary: "Pooled 8 single-case and 3 group studies: PECS was promising for communication with small to moderate gains; speech gains were small or absent; maintenance and generalization were weak spots."
+- authors: Forbes, H. J., Travers, J. C., & Vickers Johnson, J.
+  year: 2024
+  title: A systematic review of acquisition and mastery of skills taught using the Picture Exchange Communication System
+  journal: Augmentative and Alternative Communication
+  volume: "40"
+  issue: "2"
+  pages: "100-114"
+  doi: 10.1080/07434618.2024.2302154
+  pmid: "38300727"
+  url: "https://pubmed.ncbi.nlm.nih.gov/38300727/"
+  role: Review
+  summary: Most participants in single-case PECS studies mastered only Phases I and II; Phases I, II and IV took longest; mastery definitions varied; Phase III arrays averaged about three pictures.
+status: draft
+reviewedBy: "[PLACEHOLDER]"
+reviewedDate: "[PLACEHOLDER]"
+version: "0.1"
+---
+
+> **Run under the supervision of a BCBA.**
+
+## Goal
+
+The learner will independently and spontaneously request preferred items and activities by giving picture symbols (single pictures, then a sentence strip) to a variety of communication partners across settings. `[REVIEW: goal wording is clinical; confirm]`
+
+## Teaching procedure
+
+The published PECS approach is taught in six sequential phases. The steps below are an original, simplified summary. They are not a substitute for the official training manual.
+
+1. **Set up motivation.** Before each session, confirm what the learner wants right now (brief preference check). Hold the item in view but out of reach. Do not ask "What do you want?" in early phases; the learner should start the exchange.
+2. **Phase I: The physical exchange.** One picture in front of the learner. When the learner reaches for the item, the prompter (behind the learner) physically guides them to pick up the picture, reach toward the partner, and release it into the partner's open hand. The partner gives the item immediately and names it. Fade the prompter's help step by step (backward chaining), then fade the partner's open-hand cue.
+3. **Phase II: Distance and persistence.** Move the communication book and the partner farther away, a little at a time, so the learner must go get the picture, walk to the partner, and get the partner's attention to complete the exchange. Practice with different partners, rooms, and items.
+4. **Phase III: Picking the right picture.** Teach the learner to choose between pictures. Start with one preferred and one non-preferred (or blank) picture, then move to two or more preferred pictures, checking that the item they take matches the picture they gave (correspondence check). Gradually increase the number of pictures on the page.
+5. **Phase IV: Sentence structure.** Teach the learner to put an "I want" card and the item picture on a sentence strip and hand over the whole strip. The partner reads the sentence aloud while pointing to each card, pausing briefly before the item word to give the learner a chance to say it. Then deliver the item.
+6. **Phase V: Answering "What do you want?"** Begin asking "What do you want?" while pointing to the "I want" card, then gradually delay the point so the learner answers the question with the sentence strip. Keep plenty of spontaneous (unasked) requests too.
+7. **Phase VI: Commenting.** Introduce new sentence starters ("I see", "I have", "I hear") and questions ("What do you see?"). Mix these with "What do you want?" so the learner must pick the right starter. Reinforce comments socially (praise, shared attention) rather than giving the item.
+8. **Advance phases only when the current phase meets mastery** (see Mastery criteria). If performance drops, return to the last mastered phase.
+
+## Prompting strategy
+
+- **Phases I–II:** Two-person prompting. The physical prompter stands behind the learner and gives the least help needed to complete the exchange, fading from the end of the chain backward. The partner does not give verbal prompts ("Give me the picture") so that the learner doesn't wait for a cue.
+- **Phase III and up:** Use the error-correction sequence below instead of physical guidance for wrong picture choices.
+- **Phase V:** Use a time-delay fade on the point to the "I want" card.
+- Avoid verbal prompts in Phases I–IV. `[REVIEW: confirm prompt hierarchy for app]`
+
+## Error correction
+
+Used mainly from Phase III onward, when the learner gives the wrong picture or chooses incorrectly:
+1. Show or point to the correct picture (model).
+2. Prompt the learner to give it (point or light physical prompt).
+3. Give praise for the prompted response, but not the item.
+4. Have the learner switch to a brief, unrelated task (a "switch" step), then give a new opportunity right away for an independent exchange.
+5. Deliver the item and praise when the learner exchanges independently.
+After 3 to 4 errors in a row, simplify (fewer pictures or move pictures farther apart) `[PLACEHOLDER: confirm threshold]`.
+
+## Reinforcement
+
+- Deliver the requested item **immediately** (within about 1 to 2 seconds) after each exchange, paired with naming the item ("Ball!").
+- Keep reinforcement natural to the request: the learner gets what they asked for.
+- Use small portions or short access so that many learning opportunities fit into a session.
+- In Phase VI (comments), use social reinforcement (praise, shared excitement) instead of tangible items.
+- If the learner says the word vocally at any point, provide the item enthusiastically (vocal speech is welcome but not required).
+
+## Generalization
+
+- Practice with multiple communication partners (therapists, caregivers, teachers, peers).
+- Practice in multiple settings (home, school, community, snack time, play).
+- Rotate items and pictures often; add new vocabulary as preferences change.
+- Have the communication book available all day, not only during sessions.
+- Train caregivers to respond consistently to exchanges at home.
+- Probe maintenance at 2 and 4 weeks after mastery `[PLACEHOLDER]`. The PECS meta-analysis raised concerns about maintenance and generalization, so plan for these explicitly (Flippin et al., 2010).
+
+## Notes for reviewers
+
+_Not published. Remove or resolve these before the program is marked reviewed._
+
+- **DRAFT for BCBA review.** Not for clinical use until reviewed and approved.
+- **Title** carries `[REVIEW: naming/trademark]`: see the trademark note below.
+- **Prerequisites to confirm:** "No vocal speech or matching skills are required to start" `[REVIEW: confirm for this app's audience]`; "formal PECS training is recommended" `[REVIEW: clinical recommendation]`.
+- **Goal wording** is clinical `[REVIEW: confirm]`.
+- **Target attribute expansion** (big / little, colors) is beyond the six core phases `[REVIEW]`.
+- **Background (not a cited source yet):** PECS was first described by Bondy & Frost (1994) in *Focus on Autistic Behavior*. DOI: [PLACEHOLDER: not verified].
+- **Trademark / naming.** "PECS" and "Picture Exchange Communication System" are trademarks of Pyramid Educational Consultants. Draft title uses "Picture Exchange Communication (PECS-based mand training)". Consider whether to use the name in the app title, add a trademark notice, or use a generic title such as "Picture exchange requesting".
+- **Manual.** The phases above are described in my own words at a summary level. The official manual's scripts, data sheets and specific criteria are not reproduced.
+- **Clinical wording to approve:** the Goal, the "formal PECS training is recommended" prerequisite, the prompting rules, the error-correction threshold, mastery criteria, and maintenance probe timing.
+- **Evidence note:** speech outcomes are mixed in the literature; the app should not claim PECS increases speech.
