@@ -1,7 +1,93 @@
 {
   "formatVersion": 1,
-  "contentVersion": "b12de8641fcb",
+  "contentVersion": "055e027c8360",
   "programs": [
+    {
+      "id": "prog-naming-objects-and-pictures-001",
+      "title": "Naming Objects and Pictures (Early Tacts)",
+      "slug": "naming-objects-and-pictures",
+      "domain": "Language",
+      "subsection": "Naming things",
+      "skillType": [
+        "Tact"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Tact",
+          "level": "1-2"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to name common objects, pictures and familiar people when they see them, first with objects and pictures at the table and then in everyday settings.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Attends to the instructor and materials for short teaching trials",
+        "Repeats single words or close approximations when asked (echoic) ⚑",
+        "Requests some items independently (helpful, not required) ⚑"
+      ],
+      "materials": [
+        "Real objects the learner sees every day (e.g., cup, shoe, ball, spoon)",
+        "Photos or picture cards of the same items, plus photos of familiar people",
+        "2–3 different examples of each item (different colors, sizes, brands) for generalization",
+        "Data sheet (trial-by-trial and probe), pen or app",
+        "Reinforcers identified by a recent preference assessment"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 80–90% independent correct on first-trial probes across 2–3 consecutive sessions, with at least two instructors and at least two untaught examples of each item.",
+      "targets": [
+        "Familiar foods and drinks (e.g., apple, milk, cookie)",
+        "Toys (e.g., ball, car, blocks, bubbles)",
+        "Clothing (e.g., shoe, sock, hat)",
+        "Household items (e.g., cup, spoon, chair, bed)",
+        "Animals (e.g., dog, cat, fish)",
+        "Familiar people (e.g., mom, dad, sibling, teacher)"
+      ],
+      "sources": [
+        {
+          "authors": "Marchese, N. V., Carr, J. E., LeBlanc, L. A., Rosati, T. C., & Conroy, S. A.",
+          "year": "2012",
+          "title": "The effects of the question \"What is this?\" on tact-training outcomes of children with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "45",
+          "issue": "3",
+          "pages": "539–547",
+          "doi": "10.1901/jaba.2012.45-539",
+          "pmid": "23060667",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23060667/",
+          "role": "Primary study",
+          "summary": "Tact training with the object alone was compared with the object plus the question \"What is this?\"; which was faster differed by child, and all children kept naming items without the question during maintenance."
+        },
+        {
+          "authors": "Leaf, J. B., Townley-Cochran, D., Mitchell, E., Milne, C., Alcalay, A., Leaf, J., Leaf, R., Taubman, M., McEachin, J., & Oppenheim-Leaf, M. L.",
+          "year": "2016",
+          "title": "Evaluation of multiple-alternative prompts during tact training",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "49",
+          "issue": "2",
+          "pages": "399–404",
+          "doi": "10.1002/jaba.289",
+          "pmid": "26792578",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26792578/",
+          "role": "Primary study",
+          "summary": "Echoic prompts with prompt fading and a multiple-choice prompt (\"Is it a cat or a dog?\") were both effective for teaching tacts; the multiple-choice prompt showed better maintenance and did not add errors or teaching time."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will say (or sign) the name of common objects, pictures and familiar people when they are shown or come into view, without a model, across different examples, people and settings.",
+      "teachingProcedure": "1. **Pick a small target set.** Start with 3–5 items the learner sees often and that sound different from each other (e.g., *ball*, *shoe*, *apple*) ⚑.\n2. **Baseline probe.** Show each item and wait about 3–5 s ⚑. Record correct, incorrect or no response, with no prompts and no differential reinforcement.\n3. **Decide whether to add a question.** Marchese et al. (2012) found that presenting the object alone vs. the object plus \"What is this?\" worked better for different children. Pick one for each learner and fade any question so naming does not depend on it ⚑.\n4. **Present the item.** Hold up the object or picture, wait for attention, and give the learner a chance to name it.\n5. **Prompt as needed** (see Prompting strategy).\n6. **Reinforce** correct naming right away (see Reinforcement).\n7. **Mix trials.** Rotate targets and intersperse mastered items so the answer is not predictable.\n8. **Use multiple examples.** Once an item is named correctly with one example, teach with 2–3 different examples so naming isn't tied to one picture.\n9. **Add new targets** as items reach mastery; keep mastered items in a maintenance rotation.\n10. **Practice in everyday settings.** Name items during play, meals, walks and books (see Generalization).",
+      "promptingStrategy": "Default draft: echoic prompt with fading, moving to a constant or progressive time delay (0 s → 2–3 s ⚑).\n- Echoic: full model (\"Shoe\") → partial model (\"Sh…\") → independent.\n- Alternative (Leaf et al., 2016): a multiple-choice prompt (\"Is it a shoe or a cup?\"), made harder over time by using choices that are closer in sound or meaning ⚑.\nFade prompts as soon as the learner responds correctly over consecutive trials ⚑. Note the prompt level on every trial.",
+      "errorCorrection": "1. After an error or no response, model the correct name right away.\n2. Wait for the learner to repeat it; give brief praise (smaller reinforcement than for independent answers ⚑).\n3. Present a transfer trial: show the same item again without a prompt.\n4. Move on with a mixed trial and return to the missed item later in the session.",
+      "reinforcement": "- Praise plus a preferred item or activity right after correct independent answers.\n- Differential reinforcement: richer reinforcement for independent than for prompted answers ⚑.\n- Start every correct answer reinforced for new targets; thin to intermittent once naming is accurate ⚑.\n- In everyday settings, use social reinforcement and natural follow-up (\"Yes, a dog! Let's pet it\").",
+      "generalization": "- New examples of each item (different pictures, colors, sizes, real objects vs. photos)\n- Different instructors and caregivers\n- Different settings (home, classroom, park, store)\n- Naming items in books and on screens\n- Naming without the question \"What is this?\" (e.g., commenting during play)\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑"
+    },
     {
       "id": "pecs-picture-exchange",
       "title": "Picture Exchange Communication (PECS-based mand training)",
@@ -351,6 +437,769 @@
       "errorCorrection": "⚑ Default draft procedure: remove materials or briefly pause without reinforcement, re-present the same trial with an immediate prompt, give an unprompted transfer trial, then present one or two other trials and return to the missed item. If errors persist on one pronoun of the pair, check for a position or \"last answer\" pattern and increase the mix of the two pronouns. The error-correction procedure used in Morgenstern et al. (2019) is [PLACEHOLDER].\n\nHegde and Gierut (1979) included a punishment procedure for incorrect responses. This draft does **not** include one; it relies on prompting, differential reinforcement and error correction instead. ⚑",
       "reinforcement": "Praise plus a preferred item or activity right after correct responses; richer reinforcement for independent responses; continuous schedule for new targets, thinning to intermittent once accurate ⚑. In natural routines, ownership can serve as the reinforcer (e.g., correctly saying \"My cookie\" results in receiving the cookie).",
       "generalization": "- Novel instructors (Morgenstern et al., 2019)\n- Novel places/settings (Morgenstern et al., 2019)\n- Novel stimuli: new objects, body parts and actions (Morgenstern et al., 2019)\n- Third person: include a third person so *your* refers to more than one adult, and later extend to *his/her, he/she, they* ⚑\n- Photos and videos of the learner and others\n- Natural-environment opportunities during play, snack, dressing and peer play\n- Maintenance probes at [PLACEHOLDER]"
+    },
+    {
+      "id": "prog-requesting-favorite-items-001",
+      "title": "Requesting Favorite Items (Early Mands)",
+      "slug": "requesting-favorite-items",
+      "domain": "Language",
+      "subsection": "Asking for things",
+      "skillType": [
+        "Mand"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Mand",
+          "level": "1"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to ask for items and activities they want, using words, signs or pictures, and to do so without waiting for an adult's question or model.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Shows clear preferences for some items, snacks or activities",
+        "Tolerates an adult holding or controlling access to a preferred item for a few seconds",
+        "For vocal mands: some echoic or vocal imitation (whole or partial words) ⚑",
+        "For sign or picture mands: no vocal prerequisite; chosen response form set by the BCBA ⚑"
+      ],
+      "materials": [
+        "5–10 highly preferred items, snacks or activities from a recent preference assessment",
+        "Clear containers or a high shelf so items are visible but out of reach",
+        "Picture cards or a sign reference, if a non-vocal response form is used",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: independent (unprompted) requests for each target item on 80% or more of opportunities across 2–3 consecutive sessions, with at least two adults, before adding new targets.",
+      "targets": [
+        "Favorite snack (e.g., cracker, juice)",
+        "Favorite toy (e.g., ball, bubbles, car)",
+        "Favorite activity (e.g., swing, tickles, song)",
+        "Screen or device time, if used as a reinforcer",
+        "Generalized words: more, again ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Bourret, J., Vollmer, T. R., & Rapp, J. T.",
+          "year": "2004",
+          "title": "Evaluation of a vocal mand assessment and vocal mand training procedures",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "37",
+          "issue": "2",
+          "pages": "129–144",
+          "doi": "10.1901/jaba.2004.37-129",
+          "pmid": "15293633",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15293633/",
+          "role": "Primary study",
+          "summary": "A brief assessment showed how each learner's vocal requesting broke down (no mands, partial words, or mands only when prompted), and a teaching approach matched to that pattern improved requesting for all three participants."
+        },
+        {
+          "authors": "Charlop, M. H., Schreibman, L., & Thibodeau, M. G.",
+          "year": "1985",
+          "title": "Increasing spontaneous verbal responding in autistic children using a time delay procedure",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "18",
+          "issue": "2",
+          "pages": "155–166",
+          "doi": "10.1901/jaba.1985.18-155",
+          "pmid": "4019351",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4019351/",
+          "role": "Primary study",
+          "summary": "Children were first given an immediate model of the request when a wanted item was shown, then the model was delayed a little more each time; all seven children learned to request spontaneously and generalized to new people, settings and items."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will ask for wanted items and activities (by word, sign or picture, as chosen by the BCBA) when the item is present and wanted, without an adult first asking \"What do you want?\" or modeling the word, across different adults, settings and items. ⚑ Response form (vocal, sign, picture or device) set by the supervising BCBA for each learner.",
+      "teachingProcedure": "1. **Find what the learner wants right now.** Run a quick preference check before each session and let the learner sample items. Teaching only works when the learner is motivated for the item.\n2. **Baseline.** Hold up or place a wanted item in view and wait about 5 s ⚑. Record whether the learner asks independently, asks with a partial word, needs a model, or does not ask.\n3. **Pick the response form and target word.** Choose a short word, approximation, sign or picture the learner can produce. Bourret et al. (2004) suggest matching the teaching approach to how requesting breaks down for that learner ⚑.\n4. **Set up the opportunity.** Show or hold the item, or place it in sight but out of reach. Do not ask \"What do you want?\" as part of the routine, so the request stays under the control of wanting the item ⚑.\n5. **Prompt as needed** (see Prompting strategy), starting with an immediate model.\n6. **Deliver the item right away** after the request (a small piece or brief access), then take it back gently to create the next opportunity.\n7. **Run many short opportunities** through play, snacks and routines rather than long blocks at a table.\n8. **Shape the response.** Over time, require a clearer word or full sign before delivering the item ⚑.\n9. **Add new targets** once current ones are independent, and rotate items so requests stay tied to what the learner wants at that moment.",
+      "promptingStrategy": "Use a progressive time delay (Charlop et al., 1985): begin by modeling the target word, sign or picture exchange at 0 s, then increase the wait before the model (e.g., 0 s → 2 s → 4 s → 6 s ⚑) as the learner copies correctly. Accept and reinforce independent requests that occur before the model.\n- Vocal: full model (\"Ball\") → partial model (\"Ba…\") → time delay → independent.\n- Sign: full physical guidance → partial physical → model → independent.\n- Picture: see the PECS program for picture exchange.\nNote the prompt level on every opportunity.",
+      "errorCorrection": "1. If the learner grabs, says the wrong word or does not respond, keep the item in view but do not deliver it.\n2. Give an immediate model of the correct request.\n3. When the learner copies the model, deliver the item (possibly a smaller amount than for independent requests ⚑).\n4. On the next opportunity, use a slightly shorter delay before the model.\nIf the learner shows problem behavior while waiting, consult the BCBA about a function-based plan ⚑.",
+      "reinforcement": "- The reinforcer is the item or activity requested. Deliver it within about 1–2 s ⚑, along with brief praise.\n- Differential reinforcement: give more of the item or longer access for independent requests than for prompted ones ⚑.\n- Keep amounts small so motivation stays high across many opportunities.\n- Every correct request is reinforced while the skill is new; do not thin this schedule early ⚑.",
+      "generalization": "- Different adults (caregivers, siblings, other staff) holding the items\n- Different settings (kitchen, playground, car)\n- Untaught examples of the same item (different brands, colors, sizes)\n- Requests across a room or after getting an adult's attention\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑"
+    },
+    {
+      "id": "prog-accepting-no-and-waiting-001",
+      "title": "Accepting \"No\" and Waiting (Delay and Denial Tolerance)",
+      "slug": "accepting-no-and-waiting",
+      "domain": "Social",
+      "subsection": "Coping & flexibility",
+      "skillType": [
+        "Tolerance",
+        "Mand"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Coping Skills"
+        }
+      ],
+      "summary": "Teaches the learner to respond calmly when told \"wait\", \"not now\" or \"no\", by saying a short tolerance phrase and doing something else, with waits that grow longer over time.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Requests preferred items or attention in some form (vocal, sign, picture or device)",
+        "If the learner has problem behavior when told no or wait: a functional assessment and a function-based plan approved by the BCBA ⚑",
+        "Can do at least one simple alternative activity or task for a short time"
+      ],
+      "materials": [
+        "Preferred items and activities identified by a recent preference assessment",
+        "Simple alternative activities or easy tasks to do while waiting",
+        "Visual timer or \"wait\" card (optional) ⚑",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: on 80% or more of opportunities across 3 consecutive sessions, the learner says the tolerance response and waits calmly for the target delay, with no problem behavior, across at least two adults.",
+      "targets": [
+        "Says \"Okay\" (or signs or uses a card) when told \"Wait\"",
+        "Waits calmly for a short delay, then a longer one",
+        "Accepts \"Not now\" and picks another activity",
+        "Accepts \"No\" for an item that is not available",
+        "Completes a short task during the wait (e.g., puts away a toy) ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Ghaemmaghami, M., Hanley, G. P., & Jessel, J.",
+          "year": "2016",
+          "title": "Contingencies promote delay tolerance",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "49",
+          "issue": "3",
+          "pages": "548–575",
+          "doi": "10.1002/jaba.333",
+          "pmid": "27449401",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27449401/",
+          "role": "Primary study",
+          "summary": "Lengthening waits based on the learner calmly waiting or doing an activity (contingency-based) produced less problem behavior than simply lengthening waits over time (time-based), across four participants."
+        },
+        {
+          "authors": "Hanley, G. P., Jin, C. S., Vanselow, N. R., & Hanratty, L. A.",
+          "year": "2014",
+          "title": "Producing meaningful improvements in problem behavior of children with autism via synthesized analyses and treatments",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "47",
+          "issue": "1",
+          "pages": "16–36",
+          "doi": "10.1002/jaba.106",
+          "pmid": "24615474",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24615474/",
+          "role": "Primary study",
+          "summary": "A function-based assessment and treatment process for three children with autism ended problem behavior in clinic and home; communication, delay and denial tolerance, and following instructions became routine."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "When the learner asks for something and an adult says \"Wait\", \"Not now\" or \"No\", the learner will give a calm tolerance response (e.g., \"Okay\") and wait or do something else, without problem behavior, across different adults, items and settings.",
+      "teachingProcedure": "1. **Check the plan first.** If the learner has problem behavior when told no or wait, this program should be part of a function-based plan written by the BCBA ⚑.\n2. **Teach the request first.** Make sure the learner has a reliable way to ask for the item or activity.\n3. **Baseline.** After a request, say \"Wait\" and observe what happens over a short delay. Record the response and any problem behavior.\n4. **Teach the tolerance response.** After the learner asks, say \"Wait\" and prompt a short response (\"Okay\") right away. At first, give the item almost immediately after \"Okay\" (about 1–2 s ⚑).\n5. **Lengthen the wait based on behavior, not just time.** Following Ghaemmaghami et al. (2016), the item comes back when the learner has waited calmly (or done a short activity) for the current delay, not simply when time runs out ⚑.\n6. **Grow the delay in small steps** (e.g., 2 s → 5 s → 10 s → 30 s → 1 min → several minutes ⚑) only after success at the current step.\n7. **Add activities during the wait.** Give the learner something to do (an easy task, another toy) so waiting is active ⚑.\n8. **Vary the \"wait\" outcome.** Mix trials where the item is delivered right away, after a wait, or not available (with an alternative offered) so the learner meets all three in daily life ⚑.\n9. **Teach \"No\" with alternatives.** When an item truly isn't available, say so, prompt \"Okay\", and offer two other choices.\n10. **Move into everyday routines** at home, school and in the community.",
+      "promptingStrategy": "- Tolerance response: immediate echoic or visual prompt (\"Say okay\" / point to the card), then progressive delay so the learner says it on their own ⚑.\n- Waiting: brief verbal or visual cue (timer, \"wait\" card) at first, faded over time ⚑.\n- Alternative activity: gestural prompt to the activity, faded as the learner starts it on their own.\nNote the prompt level on every opportunity.",
+      "errorCorrection": "1. If problem behavior occurs, follow the learner's behavior plan written by the BCBA ⚑.\n2. If the learner does not say the tolerance response, prompt it and reset the wait. Deliver the item only after calm waiting for the current step.\n3. If errors happen repeatedly at a step, go back to the last delay where the learner was successful ⚑.",
+      "reinforcement": "- The main reinforcer is the item or activity the learner asked for, delivered after calm waiting.\n- Add specific praise (\"Great waiting!\") when the item is delivered.\n- Do not deliver the item during problem behavior ⚑.\n- As waits get longer, the alternative activity and adult attention during the wait help keep waiting easier ⚑.",
+      "generalization": "- Different adults (caregivers, siblings, teachers) saying \"wait\" and \"no\"\n- Different items and activities, including highly preferred ones\n- Different settings (home, school, stores, restaurants)\n- Natural waits (lines, turn-taking, getting ready to leave)\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑"
+    },
+    {
+      "id": "prog-following-a-point-or-look-001",
+      "title": "Following a Point or Look (Responding to Joint Attention)",
+      "slug": "following-a-point-or-look",
+      "domain": "Social",
+      "subsection": "Greetings & shared attention",
+      "skillType": [
+        "Listener",
+        "Social"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Social Behavior & Social Play",
+          "level": "1"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Interpersonal Relationships"
+        }
+      ],
+      "summary": "Teaches the learner to look where another person points or looks, and then to look back at that person, so they can share attention to things in the world.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Attends to a familiar adult for a few seconds at a time",
+        "Tracks a moving object with their eyes",
+        "Tolerates an adult sitting or standing nearby during play"
+      ],
+      "materials": [
+        "Interesting toys or objects that can be placed around the room (e.g., light-up toys, bubbles, a favorite figure)",
+        "Pictures or posters on walls for later, at-a-distance targets",
+        "Data sheet (trial-by-trial and probe), pen or app",
+        "Reinforcers identified by a recent preference assessment"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: looks to the target within about 3–5 s on 80% of bids, across 2–3 consecutive sessions and at least two adults, for each bid type (point + look, look only) before moving on.",
+      "targets": [
+        "Follows a point plus spoken cue (\"Look!\") to a nearby object",
+        "Follows a point to an object across the room",
+        "Follows an adult's head turn and eye gaze alone, with no point",
+        "Looks back at the adult after looking at the object",
+        "Comments on the object after looking (e.g., \"Car!\") ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Taylor, B. A., & Hoch, H.",
+          "year": "2008",
+          "title": "Teaching children with autism to respond to and initiate bids for joint attention",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "41",
+          "issue": "3",
+          "pages": "377–391",
+          "doi": "10.1901/jaba.2008.41-377",
+          "pmid": "18816976",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18816976/",
+          "role": "Primary study",
+          "summary": "Prompting and social reinforcement taught three children to look where an adult pointed, comment on the object and look back at the adult; extra teaching was needed before they started their own bids for shared attention."
+        },
+        {
+          "authors": "Whalen, C., & Schreibman, L.",
+          "year": "2003",
+          "title": "Joint attention training for children with autism using behavior modification procedures",
+          "journal": "Journal of Child Psychology and Psychiatry",
+          "volume": "44",
+          "issue": "3",
+          "pages": "456–468",
+          "doi": "10.1111/1469-7610.00135",
+          "pmid": "12635974",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12635974/",
+          "role": "Primary study",
+          "summary": "Children were taught to respond to an adult's showing, pointing and gaze shifts, then to coordinate gaze and point to share; the skills generalized to new settings and to parents, and naive observers rated the changes positively."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "When an adult points to or looks at something and says \"Look!\", the learner will look at the object and then look back at the adult, across different people, objects, distances and settings. ⚑ Looking back at the adult should be taught in a way that respects the family's culture and the learner's comfort with eye contact.",
+      "teachingProcedure": "1. **Set up the room.** Place 2–3 interesting objects around the learner, first close by and in front, later farther away and to the side or behind.\n2. **Baseline.** During play, make a bid (say \"Look!\" and point at an object) and wait about 3–5 s ⚑. Record whether the learner looks at the object and whether they look back.\n3. **Start easy.** Begin with a point that nearly touches a close object, paired with \"Look!\" and an animated voice.\n4. **Make a bid.** Get the learner's attention, then point and look at the object.\n5. **Prompt as needed** (see Prompting strategy).\n6. **Reinforce** looking with something fun about the object itself (it lights up, moves, or the adult plays with it) plus brief social praise ⚑.\n7. **Add the look back.** Once the learner reliably looks at the object, wait for a look back at the adult before the fun part happens ⚑.\n8. **Increase difficulty in steps:** farther objects → objects to the side or behind → point without a spoken cue → head turn and eye gaze alone.\n9. **Add a comment** (e.g., naming the object) for learners who can tact, as in Taylor and Hoch (2008) ⚑.\n10. **Embed in daily routines** once table or play-room responding is consistent.",
+      "promptingStrategy": "Use least-to-most prompting with a short wait between levels ⚑:\n- Independent opportunity (point + \"Look!\") → gestural (move the point closer or tap the object) → physical (gently guide the learner's chin or body toward the object) ⚑.\n- For the look back: hold the object near your face or make a playful sound to draw the learner's gaze back, then fade.\nFade prompts as soon as the learner responds correctly across consecutive bids ⚑. Note the prompt level on every bid.",
+      "errorCorrection": "1. If the learner does not look within about 3–5 s ⚑, repeat the bid once with the next prompt level.\n2. When the learner looks after the prompt, give brief social praise but keep the most exciting part for independent looks ⚑.\n3. Present the next bid with a different object, then return to the missed type of bid.\nAvoid repeated bids in a row that turn the activity into a demand.",
+      "reinforcement": "- Natural reinforcement from the object (it does something interesting) plus enthusiastic shared enjoyment from the adult.\n- Use the learner's own interests for targets, so looking pays off.\n- Differential reinforcement: the most exciting outcomes follow independent looks ⚑.\n- Thin to the natural social consequences of shared attention over time ⚑.",
+      "generalization": "- Different adults (parents, siblings, teachers) making bids\n- Different settings (home, park, store, classroom)\n- Real-world targets (airplanes, animals, pictures in books)\n- Bids from peers\n- Move on to the learner starting their own bids (\"Showing and sharing interest\")\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑"
+    },
+    {
+      "id": "prog-handwashing-001",
+      "title": "Handwashing",
+      "slug": "handwashing",
+      "domain": "Daily Living",
+      "subsection": "Hygiene",
+      "skillType": [
+        "Self-care"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Personal"
+        }
+      ],
+      "summary": "Teaches the learner to wash and dry their hands on their own, using a step-by-step task analysis, prompts that fade, and optional video or picture models.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Can stand at a sink (with a step stool if needed) for a minute or two",
+        "Tolerates water and soap on hands ⚑",
+        "Basic hand use (grasp, rub hands together); imitates simple actions (helpful) ⚑"
+      ],
+      "materials": [
+        "Sink reachable by the learner (step stool if needed)",
+        "Soap (pump or bar) and towel or paper towels",
+        "Written task analysis for this learner",
+        "Optional: picture sequence of the steps or a short video model on a tablet",
+        "Data sheet (step-by-step task analysis), pen or app",
+        "Reinforcers identified by a recent preference assessment"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 100% of steps done independently on 3 consecutive opportunities, across at least two sinks and two adults.",
+      "targets": [
+        "Turn on the water",
+        "Wet hands",
+        "Get soap",
+        "Rub hands together (front, back, between fingers) for about 20 s ⚑",
+        "Rinse hands",
+        "Turn off the water",
+        "Dry hands with a towel",
+        "Throw paper towel away or hang up towel"
+      ],
+      "sources": [
+        {
+          "authors": "Campbell, J. E., Morgan, M., Barnett, V., & Spreat, S.",
+          "year": "2015",
+          "title": "Handheld devices and video modeling to enhance the learning of self-help skills in adolescents with autism spectrum disorder",
+          "journal": "OTJR: Occupation, Participation and Health",
+          "volume": "35",
+          "issue": "2",
+          "pages": "95–100",
+          "doi": "10.1177/1539449215570040",
+          "pmid": "26460472",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26460472/",
+          "role": "Primary study",
+          "summary": "Three adolescents with autism watched a handwashing video model on a handheld player; the results suggested video modeling improved their learning of the handwashing routine."
+        },
+        {
+          "authors": "Griffen, B., Lorah, E. R., Caldwell, N., Hantula, D. A., Nosek, J., Tincani, M., & Lemley, S.",
+          "year": "2024",
+          "title": "The effects of artificial intelligence on implementors' fidelity of instructional strategies during handwashing acquisition in children with autism",
+          "journal": "Journal of Developmental and Physical Disabilities",
+          "volume": "36",
+          "issue": "5",
+          "pages": "793–819",
+          "doi": "10.1007/s10882-023-09937-1",
+          "pmid": "39280780",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39280780/",
+          "role": "Primary study",
+          "summary": "Behavior technicians taught handwashing to young children with autism using a task analysis, total task chaining, least-to-most prompting and time delay; a tablet app improved how accurately staff ran these steps, and child outcomes were mixed."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will wash and dry their hands on their own at natural times (after toileting, before meals, when hands are dirty), across different sinks, people and settings.",
+      "teachingProcedure": "1. **Write a task analysis** for this learner (see Targets), adjusted to the sinks they use most.\n2. **Baseline.** Give the instruction (\"Wash hands\") at a natural time and let the learner do as much as they can. Record each step as independent or not; step in to finish any skipped steps without teaching ⚑.\n3. **Choose a chaining method.** Default draft: total task chaining (teach every step each time), as in Griffen et al. (2024). Backward chaining (adult does early steps, learner finishes the last step, then the last two, and so on) is an option for learners who need it ⚑.\n4. **Optional model.** Show a short video or picture sequence of the steps right before washing (Campbell et al., 2015) ⚑.\n5. **Run the routine** at natural times, several times a day, rather than as repeated practice trials ⚑.\n6. **Prompt each step** as needed (see Prompting strategy) and record the prompt level for each step.\n7. **Reinforce** at the end of the routine, and give brief praise for independent steps along the way.\n8. **Fade supports.** Remove the picture sequence or video once steps are independent ⚑.",
+      "promptingStrategy": "Default draft: least-to-most prompting with a short time delay (about 3–5 s ⚑) at each step:\n- Independent → gestural (point to the faucet, soap) → model (adult shows the step) → partial physical → full physical.\nFor learners who make many errors, most-to-least prompting may be better ⚑. Fade prompts as the learner does steps on their own.",
+      "errorCorrection": "1. If the learner skips a step or does it wrong, interrupt gently before the next step.\n2. Give the next prompt level for that step.\n3. Continue the routine from that step.\n4. If the same step is missed often, teach it separately or use a more intrusive prompt first for that step ⚑.",
+      "reinforcement": "- Praise each independent step briefly during the routine.\n- Give a preferred item or activity (or let the learner move to the next fun activity) after the full routine.\n- Use richer reinforcement for routines with more independent steps ⚑.\n- Thin reinforcement to natural consequences (eating, going to play) as the skill becomes fluent ⚑.",
+      "generalization": "- Different sinks (home, school, public restrooms, kitchen sink)\n- Different faucets (handles, levers, motion-sensor), soap types and dryers (towel, paper, air dryer)\n- Different adults giving the instruction, then no instruction (washing at natural times)\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑"
+    },
+    {
+      "id": "prog-toilet-training-001",
+      "title": "Toilet Training (Urination, Daytime)",
+      "slug": "toilet-training",
+      "domain": "Daily Living",
+      "subsection": "Toileting",
+      "skillType": [
+        "Self-care",
+        "Mand"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Personal"
+        }
+      ],
+      "summary": "Teaches the learner to urinate in the toilet during the day, first on a schedule and then by asking or going on their own, using scheduled sits, reinforcement for success and practice after accidents.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Medical issues affecting continence ruled out by the learner's doctor ⚑",
+        "Stays dry for at least about 1 hour at a time on some occasions ⚑",
+        "Can sit on a toilet (with a seat insert or step if needed) for a few minutes",
+        "Caregivers and staff are available to follow the schedule consistently across the day"
+      ],
+      "materials": [
+        "Toilet with child seat insert and step stool, if needed",
+        "Underwear (instead of diapers or pull-ups during training hours) ⚑",
+        "Extra drinks the learner likes, to increase opportunities ⚑",
+        "Highly preferred reinforcers kept only for toilet successes",
+        "Timer or app for the sitting schedule",
+        "Picture or sign for \"bathroom\", if the learner will request that way",
+        "Data sheet (scheduled sits, successes, accidents, self-initiations), pen or app",
+        "Cleaning supplies for accidents"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: no more than one accident per day and at least one self-initiated toilet trip per day, for 5 consecutive school or home days, across at least two settings.",
+      "targets": [
+        "Sits on the toilet when taken on schedule",
+        "Urinates in the toilet during a scheduled sit",
+        "Stays dry between sits",
+        "Requests the bathroom (word, sign, picture or device)",
+        "Goes to the bathroom on their own without an adult prompt",
+        "Completes the full routine (pants down/up, flush, wash hands) ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Azrin, N. H., & Foxx, R. M.",
+          "year": "1971",
+          "title": "A rapid method of toilet training the institutionalized retarded",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "4",
+          "issue": "2",
+          "pages": "89–99",
+          "doi": "10.1901/jaba.1971.4-89",
+          "pmid": "16795291",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16795291/",
+          "role": "Primary study",
+          "summary": "An intensive package (extra drinks, reinforcement for correct toileting, shaping independent toileting and staff reinforcement) reduced daytime accidents by about 90% within days for nine adults with profound intellectual disability. (The 1971 title uses outdated language.)"
+        },
+        {
+          "authors": "Cicero, F. R., & Pfadt, A.",
+          "year": "2002",
+          "title": "Investigation of a reinforcement-based toilet training procedure for children with autism",
+          "journal": "Research in Developmental Disabilities",
+          "volume": "23",
+          "issue": "5",
+          "pages": "319–331",
+          "doi": "10.1016/s0891-4222(02)00136-1",
+          "pmid": "12401483",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12401483/",
+          "role": "Primary study",
+          "summary": "Positive reinforcement, scheduled sits, graduated guidance and practice trials after accidents brought accidents to zero for three children with autism within 7–11 days; the children learned to ask for the bathroom and gains held at 6-month and 1-year follow-ups."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will urinate in the toilet and stay dry during the day, then request the bathroom or go on their own, across home, school and community settings. ⚑ Bowel training and nighttime dryness are separate goals and are not covered here.",
+      "teachingProcedure": "1. **Check readiness and get medical clearance** before starting ⚑.\n2. **Baseline.** For 3–5 days, check the learner every 30 minutes ⚑ and record wet/dry and any toilet voids. Look for typical void times.\n3. **Pick a start day** when caregivers can follow the plan for several full days. Switch to underwear during training hours ⚑.\n4. **Increase drinks** in the morning to create more chances to practice ⚑.\n5. **Scheduled sits.** Take the learner to the toilet on a fixed schedule (e.g., every 15–30 minutes at first ⚑). Use the same short cue each time (\"Time for potty\") and the learner's request form (word, sign, picture).\n6. **Sit for a short time** (e.g., up to 3–5 minutes ⚑) with calm, low-key attention. If the learner voids, reinforce immediately (see Reinforcement). If not, end the sit calmly and return to activities.\n7. **Dry checks.** Between sits, check the learner's pants every few minutes ⚑ and praise being dry.\n8. **Accidents.** Respond calmly (see Error correction).\n9. **Lengthen the interval** between sits as the learner has successes and few accidents (e.g., 15 → 30 → 60 → 90 minutes ⚑).\n10. **Teach requesting.** Before each scheduled trip, prompt the learner's request (\"Bathroom\") and fade this prompt so the learner starts asking on their own.\n11. **Teach the full routine** (pants, flush, handwashing) with chaining once voiding in the toilet is consistent ⚑. See the Handwashing program.",
+      "promptingStrategy": "- Walking to the bathroom and sitting: graduated guidance, faded to gestures and then to the learner going alone (Cicero & Pfadt, 2002).\n- Requesting: an immediate model of the request before each scheduled trip, then a time delay so the learner says it on their own ⚑.\n- Undressing and dressing: least-to-most prompting, faded across days ⚑.\nNote prompt levels on the data sheet.",
+      "errorCorrection": "1. If an accident happens, interrupt calmly with a neutral statement (e.g., \"Pee goes in the potty\").\n2. Take the learner to the toilet right away to finish, if possible.\n3. Have the learner help with changing and cleanup as much as they can, without scolding ⚑.\n4. Some procedures add several practice trips from the accident spot to the toilet; whether to use this is the BCBA's call ⚑.\n5. Shorten the sit interval for the rest of the day if accidents cluster ⚑.",
+      "reinforcement": "- Give a powerful reinforcer, saved only for toilet use, within seconds of voiding in the toilet ⚑.\n- Praise dry checks briefly.\n- Give extra reinforcement for self-initiated requests or trips.\n- Thin reinforcement for toilet voids gradually once accidents are rare, moving toward praise and natural consequences ⚑.",
+      "generalization": "- Different bathrooms (school, relatives' homes, public restrooms) ⚑\n- Different adults taking the learner and responding to requests\n- Different clothing (pants with buttons, shorts, dresses)\n- Outings with fading of the schedule\n- Maintenance check at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑"
+    },
+    {
+      "id": "prog-playing-independently-with-activity-schedules-001",
+      "title": "Playing on Their Own Longer (Activity Schedules)",
+      "slug": "playing-independently-with-activity-schedules",
+      "domain": "Play",
+      "subsection": "Playing alone",
+      "skillType": [
+        "Play",
+        "Self-management"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Independent Play",
+          "level": "2-3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Play and Leisure"
+        }
+      ],
+      "summary": "Teaches the learner to follow a photo or picture activity schedule to move through several play activities on their own, staying busy for longer without adult prompts.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Completes at least a few play activities or simple tasks with help",
+        "Matches pictures to objects (helpful) ⚑",
+        "Turns pages in a book or swipes on a tablet"
+      ],
+      "materials": [
+        "Activity schedule (a small binder with one photo per page, or a tablet app)",
+        "Photos of each activity and its materials",
+        "Activity materials stored in labeled bins or shelves that match the photos",
+        "Timer, if some activities have a set length ⚑",
+        "Data sheet (on-task and on-schedule, prompts per step), pen or app",
+        "Reinforcers identified by a recent preference assessment, including one shown at the end of the schedule"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: completes the whole schedule with no adult prompts and is on task for at least 80% of observed intervals across 3 consecutive sessions, then again with the photos reordered and with new photos.",
+      "targets": [
+        "Opens the schedule and looks at the first photo",
+        "Gets the matching materials",
+        "Completes the activity (e.g., puzzle, shape sorter, coloring page, Lego model)",
+        "Puts materials away",
+        "Turns to the next page and repeats",
+        "Completes a 3-activity schedule, then 5, then 7 or more ⚑",
+        "Plays for longer periods (e.g., 5, 10, 15+ minutes) ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "MacDuff, G. S., Krantz, P. J., & McClannahan, L. E.",
+          "year": "1993",
+          "title": "Teaching children with autism to use photographic activity schedules: Maintenance and generalization of complex response chains",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "26",
+          "issue": "1",
+          "pages": "89–97",
+          "doi": "10.1901/jaba.1993.26-89",
+          "pmid": "8473261",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8473261/",
+          "role": "Primary study",
+          "summary": "Graduated guidance taught four boys with autism to follow photo activity schedules; they stayed engaged and changed activities on their own, even with photos reordered or new photos."
+        },
+        {
+          "authors": "Bryan, L. C., & Gast, D. L.",
+          "year": "2000",
+          "title": "Teaching on-task and on-schedule behaviors to high-functioning children with autism via picture activity schedules",
+          "journal": "Journal of Autism and Developmental Disorders",
+          "volume": "30",
+          "issue": "6",
+          "pages": "553–567",
+          "doi": "10.1023/a:1005687310346",
+          "pmid": "11261467",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11261467/",
+          "role": "Replication",
+          "summary": "Graduated guidance plus picture activity schedules increased on-task and on-schedule behavior for four students in a public school classroom; performance dropped when the schedule book was removed and generalized to new activities."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will use an activity schedule to move through several play or leisure activities on their own, from start to finish, without adult prompts, across different activity orders, new activities and settings.",
+      "teachingProcedure": "1. **Choose activities** the learner can already finish with some help and that have a clear end (puzzles, shape sorters, simple crafts) ⚑. Put a preferred activity or item at the end of the schedule.\n2. **Build the schedule.** One photo per page, in a binder or app, with materials stored where the learner can get them.\n3. **Baseline.** Give a general instruction (\"Time to play\") with the schedule present and observe. Record steps done without help and on-task behavior.\n4. **Teach with graduated guidance from behind** (MacDuff et al., 1993): stand behind the learner and guide their hands through each step (open book, look at photo, get materials, do activity, put away, turn page) without talking ⚑. Talking or face-to-face prompts may make the learner rely on the adult ⚑.\n5. **Fade physical guidance** from full guidance → lighter touch → shadowing (hands close but not touching) → moving farther away ⚑.\n6. **Fade adult presence.** Step farther back and leave the area for longer periods as the learner works on their own.\n7. **Reorder and replace photos** once the learner is independent, so they follow the schedule rather than memorizing the order.\n8. **Lengthen the schedule** and the time spent on each activity in steps.",
+      "promptingStrategy": "- Graduated guidance from behind, faded to shadowing, then to proximity, then to no adult nearby ⚑.\n- Avoid verbal prompts during the schedule, so the photos (not the adult's voice) guide behavior ⚑.\n- Record which steps needed prompts so fading can focus on those steps.",
+      "errorCorrection": "1. If the learner stops, skips a page, or picks the wrong materials, step in from behind with the least physical guidance needed to get back on track.\n2. Do not add verbal corrections ⚑.\n3. If one step is missed often, give more guidance for that step and fade more slowly ⚑.",
+      "reinforcement": "- Give a preferred item or activity at the end of the schedule (shown as the last photo).\n- Early on, add brief reinforcement within the schedule (e.g., a small treat after a page) and fade it out ⚑.\n- Give praise after the learner finishes, not during, to avoid adult attention becoming a prompt ⚑.\n- Thin end-of-schedule reinforcement as the schedule becomes routine.",
+      "generalization": "- New activity order (shuffle the photos)\n- New activities and new photos\n- Different settings (home, classroom, after-school program)\n- Written word schedules or checklists for learners who read ⚑\n- Different adults setting up the schedule\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑"
+    },
+    {
+      "id": "prog-simple-pretend-play-001",
+      "title": "Simple Pretend Play",
+      "slug": "simple-pretend-play",
+      "domain": "Play",
+      "subsection": "Pretend play",
+      "skillType": [
+        "Play",
+        "Imitation"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Independent Play",
+          "level": "2"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Play and Leisure"
+        }
+      ],
+      "summary": "Teaches the learner to pretend with toys (feed a doll, talk on a toy phone, drive a car to the \"store\"), using modeling or video models and following the learner's interests, then linking actions into short play sequences.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Plays with some toys as intended (e.g., rolls a car, stacks blocks)",
+        "Imitates actions with objects when shown ⚑",
+        "For video modeling: watches a short video on a screen for 30–60 s ⚑"
+      ],
+      "materials": [
+        "Pretend-play sets (e.g., doll and bottle, toy kitchen and food, toy phone, cars and garage, doctor kit)",
+        "Duplicate toys, so the adult and learner each have a set for modeling",
+        "Optional: short videos of an adult or peer doing the play actions (made by the team)",
+        "Data sheet (trial-by-trial and probe), pen or app",
+        "Reinforcers identified by a recent preference assessment"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: does the target play actions without prompts on 80% of opportunities across 3 consecutive sessions, with at least one untaught toy set and one other adult.",
+      "targets": [
+        "Feeds a doll or stuffed animal with a spoon or bottle",
+        "Puts a doll to bed and covers it",
+        "Talks on a toy phone",
+        "Pretends to eat or drink from toy food or cups",
+        "Drives a car and makes car sounds",
+        "Stirs a pot and \"serves\" food",
+        "Links 2–3 actions in order (e.g., cook, serve, eat) ⚑",
+        "Uses one object as another (e.g., block as a phone) ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Stahmer, A. C.",
+          "year": "1995",
+          "title": "Teaching symbolic play skills to children with autism using pivotal response training",
+          "journal": "Journal of Autism and Developmental Disorders",
+          "volume": "25",
+          "issue": "2",
+          "pages": "123–141",
+          "doi": "10.1007/BF02178500",
+          "pmid": "7559281",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7559281/",
+          "role": "Primary study",
+          "summary": "Using pivotal response training, seven children with autism learned complex and creative pretend play at levels similar to language-matched typically developing peers; most generalized to new toys, places and play partners and kept the skills 3 months later."
+        },
+        {
+          "authors": "MacDonald, R., Sacramone, S., Mansfield, R., Wiltz, K., & Ahearn, W. H.",
+          "year": "2009",
+          "title": "Using video modeling to teach reciprocal pretend play to children with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "42",
+          "issue": "1",
+          "pages": "43–55",
+          "doi": "10.1901/jaba.2009.42-43",
+          "pmid": "19721729",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19721729/",
+          "role": "Primary study",
+          "summary": "Children with autism watched videos of adults acting out scripted play scenes and quickly learned the play actions and phrases with a peer; unscripted talk and cooperative play also increased."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will do simple pretend actions with toys during free play, without prompts, and begin to link actions into short sequences, across different toys, people and settings.",
+      "teachingProcedure": "1. **Pick toy sets the learner likes** and that fit their interests. Let the learner choose between sets when possible (a core part of pivotal response training, Stahmer 1995) ⚑.\n2. **Baseline.** Give the learner the toy set for a few minutes of free play. Record which pretend actions happen without help.\n3. **Choose 2–3 target actions** per toy set.\n4. **Model the action** with your own matching toys (e.g., you feed your doll), with simple words (\"Baby's hungry. Yum!\").\n5. **Give the learner a chance** to do the same, waiting about 5 s ⚑.\n6. **Prompt as needed** (see Prompting strategy).\n7. **Reinforce** attempts and correct actions with natural, playful follow-up (see Reinforcement).\n8. **Video option.** For learners who attend well to screens, show a short video of the play scene before the session, then give the same toys (MacDonald et al., 2009) ⚑.\n9. **Vary and expand.** Once an action is solid, model a slight variation (feed a different animal, use a different spoon), then link actions into short sequences.\n10. **Fade the adult model** over time so the learner plays on their own.",
+      "promptingStrategy": "- Model (adult does the action with a matching toy) → gestural (point to the toy) → partial physical → full physical ⚑, faded as soon as possible.\n- Use a short time delay before modeling as the learner gets more independent ⚑.\n- Video model: shown before play, then faded by showing it less often ⚑.\nReinforce reasonable attempts, not just perfect copies, to keep play fun (a PRT element) ⚑.",
+      "errorCorrection": "Pretend play should stay fun, so error correction is light:\n1. If the learner does not respond or uses the toy in a repetitive non-play way, model the action again.\n2. Give one more prompt level and reinforce when the learner does the action.\n3. If the learner seems uninterested, switch to a different toy set they choose ⚑.",
+      "reinforcement": "- Natural reinforcement in play: excitement, silly sound effects, continuing the play story, access to more of the toy set.\n- Reinforce attempts as well as correct actions (PRT) ⚑.\n- Add other preferred items only if natural reinforcement is not enough ⚑.\n- Fade added reinforcers as play becomes reinforcing on its own.",
+      "generalization": "- New toy sets not used in teaching\n- Different play partners (caregivers, siblings, peers)\n- Different settings (home, classroom, playground)\n- Untaught pretend actions (new ideas the learner makes up)\n- Pretending with peers (see \"Role play\" and \"Cooperative play\")\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑"
+    },
+    {
+      "id": "prog-imitating-actions-001",
+      "title": "Imitating Actions (Motor and Object Imitation)",
+      "slug": "imitating-actions",
+      "domain": "Academic",
+      "subsection": "Copying actions",
+      "skillType": [
+        "Imitation"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Motor Imitation",
+          "level": "1"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Motor Skills",
+          "subdomain": "Gross Motor"
+        }
+      ],
+      "summary": "Teaches the learner to copy body movements and actions with toys right after seeing them, first in structured trials and then during play, so they can learn new skills by watching others.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Attends to the instructor for a few seconds when the instructor gets their attention",
+        "Tolerates gentle physical guidance of hands and arms ⚑",
+        "Sits or stands near the instructor for short teaching trials"
+      ],
+      "materials": [
+        "Pairs of matching toys, one for the instructor and one for the learner (e.g., two cars, two drums, two shakers, two blocks)",
+        "Open space for gross motor actions",
+        "Data sheet (trial-by-trial and probe), pen or app",
+        "Reinforcers identified by a recent preference assessment"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 80–90% independent correct across 2–3 consecutive sessions with two instructors for each target, and correct imitation of new, untaught actions on first presentation (generalized imitation probes).",
+      "targets": [
+        "Actions with objects: push a car, bang a drum, shake a shaker, put a block in a cup",
+        "Gross motor: clap hands, wave, stomp feet, arms up, touch head",
+        "Fine motor: open and close hands, point, thumbs up ⚑",
+        "Two-step actions (e.g., clap then arms up) ⚑",
+        "Imitating during play and songs, without \"Do this\""
+      ],
+      "sources": [
+        {
+          "authors": "Young, J. M., Krantz, P. J., McClannahan, L. E., & Poulson, C. L.",
+          "year": "1994",
+          "title": "Generalized imitation and response-class formation in children with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "27",
+          "issue": "4",
+          "pages": "685–697",
+          "doi": "10.1901/jaba.1994.27-685",
+          "pmid": "7844057",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7844057/",
+          "role": "Primary study",
+          "summary": "Four children with autism learned to imitate vocal, toy-play and pantomime models; imitation spread to new, untaught models of the same type but not across types, so each type needs its own teaching."
+        },
+        {
+          "authors": "Ingersoll, B., & Schreibman, L.",
+          "year": "2006",
+          "title": "Teaching reciprocal imitation skills to young children with autism using a naturalistic behavioral approach: Effects on language, pretend play, and joint attention",
+          "journal": "Journal of Autism and Developmental Disorders",
+          "volume": "36",
+          "issue": "4",
+          "pages": "487–505",
+          "doi": "10.1007/s10803-006-0089-y",
+          "pmid": "16568355",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16568355/",
+          "role": "Primary study",
+          "summary": "A naturalistic, play-based approach (reciprocal imitation training) increased object imitation in five young children with autism, with generalization to new settings and gains in language, pretend play and joint attention."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will copy an adult's actions with objects and body movements within a few seconds of seeing them, including new actions not directly taught, in structured trials and during play, across different people and settings.",
+      "teachingProcedure": "1. **Pick targets across types.** Young et al. (1994) found imitation spread within a type (toy actions, gestures) but not between types, so include targets from each type you want the learner to imitate ⚑.\n2. **Start with object imitation** using duplicate toys, since these are often easier than body movements ⚑.\n3. **Baseline.** Say \"Do this\" and model each action once. Wait about 3–5 s ⚑ and record whether the learner copies it.\n4. **Structured trials.** Get attention, say \"Do this\", model the action, and wait.\n5. **Prompt as needed** (see Prompting strategy).\n6. **Reinforce** correct imitation right away.\n7. **Mix trials.** Rotate targets and intersperse mastered actions so the learner must watch each model.\n8. **Probe new actions** regularly without reinforcement to check for generalized imitation ⚑.\n9. **Naturalistic practice (reciprocal imitation training, Ingersoll & Schreibman, 2006).** During play, first copy the learner's own actions, then model a related action with a matching toy and a short description (\"Car goes fast!\"), give a chance to imitate, prompt if needed, and let the learner continue playing ⚑.\n10. **Build up** to two-step actions and imitation during songs and group games.",
+      "promptingStrategy": "Use most-to-least prompting for new actions, then a progressive time delay ⚑:\n- Full physical guidance → partial physical (e.g., at the elbow) → independent.\n- In naturalistic play, prompt only after a second model, and use the lightest physical prompt that works ⚑.\nFade prompts as soon as the learner responds correctly across consecutive trials ⚑. Note the prompt level on every trial.",
+      "errorCorrection": "1. After an incorrect response or no response, model the action again and immediately give a prompt to the correct action.\n2. Present a transfer trial (same model, no prompt).\n3. Move on with a mixed trial; return to the missed action later.\n4. In play, keep corrections brief and return to following the learner's lead ⚑.",
+      "reinforcement": "- Praise plus a preferred item or activity right after correct imitation in structured trials.\n- In play, natural reinforcement (continuing the fun activity, the adult's excitement, the toy's effect).\n- Richer reinforcement for independent than for prompted imitation ⚑.\n- Thin to intermittent reinforcement once imitation is accurate; leave new-action probes unreinforced ⚑.",
+      "generalization": "- New, untaught actions on the first try (generalized imitation)\n- Different instructors, caregivers and peers as models\n- Different settings (home, classroom, playground)\n- Imitation in songs, circle time and games (e.g., \"Simon says\")\n- Imitating peers (see \"Copying peers\")\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑"
+    },
+    {
+      "id": "prog-matching-001",
+      "title": "Matching (Identical Objects and Pictures)",
+      "slug": "matching",
+      "domain": "Academic",
+      "subsection": "Matching & sorting",
+      "skillType": [
+        "Matching"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "VP-MTS",
+          "level": "1-2"
+        }
+      ],
+      "summary": "Teaches the learner to match identical objects and pictures by placing an item with the one that is the same, starting with few choices and moving to larger arrays, then to similar (not identical) items.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Sits at a table and attends to materials for short teaching trials",
+        "Picks up and places objects or cards on a target spot",
+        "Scans two or more items on a table (helpful) ⚑"
+      ],
+      "materials": [
+        "Pairs of identical objects (e.g., two cups, two spoons, two blocks)",
+        "Pairs of identical picture cards",
+        "Later, sets of similar but not identical items (e.g., two different cups) ⚑",
+        "Mat or tray to hold the comparison items",
+        "Data sheet (trial-by-trial and probe), pen or app",
+        "Reinforcers identified by a recent preference assessment"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 80–90% independent correct across 2–3 consecutive sessions with an array of at least 3 items and randomized positions, with at least two instructors.",
+      "targets": [
+        "Object to identical object",
+        "Picture to identical picture",
+        "Object to picture, and picture to object ⚑",
+        "Similar (non-identical) objects and pictures ⚑",
+        "Matching in a larger array (3, then 5 or more items) ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Slocum, S. K., Miller, S. J., & Tiger, J. H.",
+          "year": "2012",
+          "title": "Using a blocked-trials procedure to teach identity matching to a child with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "45",
+          "issue": "3",
+          "pages": "619–624",
+          "doi": "10.1901/jaba.2012.45-619",
+          "pmid": "23060677",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23060677/",
+          "role": "Primary study",
+          "summary": "Presenting the same sample several times in a row (blocked trials) before mixing helped a child with autism learn identity matching; fading the block size was not needed to keep accurate matching."
+        },
+        {
+          "authors": "Kelly, S., Green, G., & Sidman, M.",
+          "year": "1998",
+          "title": "Visual identity matching and auditory-visual matching: A procedural note",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "31",
+          "issue": "2",
+          "pages": "237–243",
+          "doi": "10.1901/jaba.1998.31-237",
+          "pmid": "9652102",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9652102/",
+          "role": "Primary study",
+          "summary": "A child with autism who could match spoken names to pictures still struggled with picture-to-picture matching until the number of choices was increased and the tabletop layout was made like the computer task, showing that small setup details matter."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will match an object or picture to the identical one in an array of several choices, and later match similar items, across new materials, instructors and settings.",
+      "teachingProcedure": "1. **Set up the array.** Place comparison items in a row on the mat, spaced apart. Change their positions on every trial so the learner cannot use position.\n2. **Baseline.** Hand the learner a sample item, say \"Match\" ⚑, and wait about 3–5 s ⚑. Record correct, incorrect or no response.\n3. **Start simple.** Begin with very different items (e.g., a cup vs. a block) and a small array ⚑.\n4. **Use blocked trials if needed.** If the learner has trouble, present the same sample several times in a row before switching, then mix samples (Slocum et al., 2012) ⚑.\n5. **Present a trial.** Give the sample, say \"Match\", and wait for the learner to place it on or next to the identical item.\n6. **Prompt as needed** (see Prompting strategy).\n7. **Reinforce** correct matches right away.\n8. **Increase difficulty in steps:** more items in the array, more similar-looking items, objects to pictures, then non-identical matching ⚑.\n9. **Check setup details.** Kelly et al. (1998) found that the number of choices and the layout affected accuracy; if accuracy drops when moving from one format to another, keep the layout consistent and change one thing at a time ⚑.",
+      "promptingStrategy": "Use most-to-least prompting for new sets, then a progressive time delay (0 s → 2 s → 4 s ⚑):\n- Full physical guidance → partial physical → gestural (point to the correct item) → independent.\n- Optional: start with only the correct item, then add distractors (fading in an array) ⚑.\nFade prompts as soon as the learner responds correctly across consecutive trials ⚑. Note the prompt level on every trial.",
+      "errorCorrection": "1. After an incorrect match, remove the item without reinforcement.\n2. Re-present the same trial with an immediate prompt to the correct item.\n3. Present a transfer trial with no prompt.\n4. Move on with a mixed trial; return to the missed sample later in the session.\n5. If errors continue, go back to a smaller array or blocked trials ⚑.",
+      "reinforcement": "- Praise plus a preferred item or token right after correct matches.\n- Richer reinforcement for independent than for prompted matches ⚑.\n- Start every correct match reinforced; thin toward intermittent as accuracy improves ⚑.",
+      "generalization": "- New items and pictures not used in teaching\n- Different instructors and settings (table, floor, other rooms)\n- Functional matching (socks, shoes, putting dishes away, matching items to a picture list)\n- Different array layouts and sizes\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑"
     }
   ]
 }
