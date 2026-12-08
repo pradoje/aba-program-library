@@ -438,7 +438,14 @@ function programPage(p) {
   <a class="back" href="${base}index.html">${ICON.chevronLeft}<span>Programs</span></a>
   <span class="nav-title">${esc(p.title)}</span>
   <span class="nav-actions">
-    <button type="button" class="icon-button" data-print aria-label="Print or save as PDF" title="Print or save as PDF">${ICON.share}</button>
+    <span class="share-wrap">
+      <button type="button" class="icon-button" data-share-toggle aria-haspopup="true" aria-expanded="false" aria-label="Share" title="Share">${ICON.share}</button>
+      <span class="share-menu" role="menu" hidden>
+        <button type="button" role="menuitem" data-share-native hidden>${ICON.share}<span>Share…</span></button>
+        <button type="button" role="menuitem" data-copy-link>${ICON.copy}<span>Copy link</span></button>
+        <button type="button" role="menuitem" data-print>${ICON.book}<span>Print or save as PDF</span></button>
+      </span>
+    </span>
     ${bookmarkButton(p)}
   </span>
 </div>`;

@@ -180,8 +180,18 @@
     });
   }
 
-  // ---------- Copy citation, Print ----------
+  // ---------- Copy citation, Share, Print ----------
+  function closeShare() {
+    var menu = document.querySelector(".share-menu");
+    var toggle = document.querySelector("[data-share-toggle]");
+    if (menu) menu.hidden = true;
+    if (toggle) toggle.setAttribute("aria-expanded", "false");
+  }
+
   function setupActions() {
+    var native = document.querySelector("[data-share-native]");
+    if (native && navigator.share) native.hidden = false;
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeShare(); });
     document.addEventListener("click", function (e) {
       var copy = e.target.closest("[data-copy]");
       if (copy) {
@@ -194,7 +204,39 @@
         if (navigator.clipboard) navigator.clipboard.writeText(text).then(done, function () {});
         return;
       }
-      if (e.target.closest("[data-print]")) window.print();
+      if (e.target.closest("[data-print]")) {
+        closeShare();
+        window.print();
+        return;
+      }
+
+      // Share menu: Share… (phones and browsers that support it), Copy link, Print.
+      var toggle = e.target.closest("[data-share-toggle]");
+      var menu = document.querySelector(".share-menu");
+      if (toggle && menu) {
+        var open = menu.hidden;
+        menu.hidden = !open;
+        toggle.setAttribute("aria-expanded", open ? "true" : "false");
+        return;
+      }
+      if (e.target.closest("[data-share-native]")) {
+        closeShare();
+        navigator.share({ title: document.title, url: location.href.split("#")[0] }).catch(function () {});
+        return;
+      }
+      var copyLink = e.target.closest("[data-copy-link]");
+      if (copyLink) {
+        var label = copyLink.querySelector("span");
+        var url = location.href.split("#")[0];
+        var show = function (t) {
+          label.textContent = t;
+          setTimeout(function () { label.textContent = "Copy link"; closeShare(); }, 1500);
+        };
+        if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { show("Link copied"); }, function () { show("Couldn't copy"); });
+        else show("Couldn't copy");
+        return;
+      }
+      if (menu && !menu.hidden && !e.target.closest(".share-menu")) closeShare();
     });
   }
 
