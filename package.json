@@ -1,0 +1,16 @@
+{
+  "name": "aba-program-library",
+  "private": true,
+  "description": "Checks for the ABA Program Library content",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "validate": "node scripts/validate.js",
+    "validate:offline": "node scripts/validate.js --offline"
+  },
+  "devDependencies": {
+    "ajv": "8.20.0",
+    "js-yaml": "5.5.1"
+  }
+}

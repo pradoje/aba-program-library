@@ -1,0 +1,198 @@
+#!/usr/bin/env node
+// Checks every program file against the project rules.
+//
+//   node scripts/validate.js            all checks, including DOIs online
+//   node scripts/validate.js --offline  skip the online DOI check
+//
+// Checks:
+//   1. YAML front matter matches schema/program.schema.json
+//   2. slug matches the file name, domain matches the folder, ids and slugs are unique
+//   3. body has the required sections, in order, and the supervision disclaimer
+//   4. a program marked "reviewed" has no [PLACEHOLDER], ⚑ or [REVIEW] markers left
+//   5. no PDF files anywhere in the repository
+//   6. every DOI resolves at doi.org
+
+import { readFileSync, readdirSync, statSync } from "node:fs";
+import { join, relative, basename, dirname, extname } from "node:path";
+import { fileURLToPath } from "node:url";
+import { load as yamlLoad } from "js-yaml";
+import Ajv2020 from "ajv/dist/2020.js";
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
+const OFFLINE = process.argv.includes("--offline");
+
+const DISCLAIMER = "Run under the supervision of a BCBA.";
+const SECTIONS = [
+  "Goal",
+  "Teaching procedure",
+  "Prompting strategy",
+  "Error correction",
+  "Reinforcement",
+  "Generalization",
+];
+const OPTIONAL_LAST_SECTION = "Notes for reviewers";
+const FOLDERS = {
+  Language: "language",
+  Social: "social",
+  "Daily Living": "daily-living",
+  Play: "play",
+  Academic: "academic",
+};
+const SKIP_DIRS = new Set([".git", "node_modules", "dist", "_site"]);
+
+const errors = [];
+const fail = (file, msg) => errors.push(`${file}: ${msg}`);
+
+function walk(dir, out = []) {
+  for (const name of readdirSync(dir)) {
+    if (SKIP_DIRS.has(name)) continue;
+    const p = join(dir, name);
+    if (statSync(p).isDirectory()) walk(p, out);
+    else out.push(p);
+  }
+  return out;
+}
+
+function splitFrontMatter(text) {
+  const m = text.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/);
+  return m ? { header: m[1], body: m[2] } : null;
+}
+
+const schema = JSON.parse(readFileSync(join(ROOT, "schema/program.schema.json"), "utf8"));
+const ajv = new Ajv2020({ allErrors: true, strict: false });
+const validateSchema = ajv.compile(schema);
+
+const allFiles = walk(ROOT);
+
+// 5. No PDFs anywhere.
+for (const f of allFiles) {
+  if (extname(f).toLowerCase() === ".pdf") {
+    fail(relative(ROOT, f), "PDF files are not allowed. Link to the article instead.");
+  }
+}
+
+const programFiles = allFiles.filter(
+  (f) => f.startsWith(join(ROOT, "programs") + "/") && f.endsWith(".md")
+);
+const templateFile = join(ROOT, "templates/program-template.md");
+const seenIds = new Map();
+const seenSlugs = new Map();
+const dois = new Map(); // doi -> [files]
+
+for (const file of [...programFiles, templateFile]) {
+  const rel = relative(ROOT, file);
+  const isTemplate = file === templateFile;
+  const parts = splitFrontMatter(readFileSync(file, "utf8"));
+  if (!parts) {
+    fail(rel, "missing YAML front matter (the file must start with --- and a closing ---)");
+    continue;
+  }
+
+  let data;
+  try {
+    data = yamlLoad(parts.header);
+  } catch (e) {
+    fail(rel, `front matter is not valid YAML: ${e.message.split("\n")[0]}`);
+    continue;
+  }
+  if (!data || typeof data !== "object") {
+    fail(rel, "front matter is empty");
+    continue;
+  }
+
+  // 1. Schema.
+  if (!validateSchema(data)) {
+    for (const e of validateSchema.errors) {
+      const where = e.instancePath || "(top level)";
+      const extra = e.params?.additionalProperty ? ` "${e.params.additionalProperty}"` : "";
+      fail(rel, `${where} ${e.message}${extra}`);
+    }
+  }
+
+  // 2. File name, folder, uniqueness.
+  if (!isTemplate) {
+    if (data.slug && data.slug !== basename(file, ".md")) {
+      fail(rel, `slug "${data.slug}" must match the file name "${basename(file, ".md")}"`);
+    }
+    const folder = basename(dirname(file));
+    if (data.domain && FOLDERS[data.domain] && FOLDERS[data.domain] !== folder) {
+      fail(rel, `domain "${data.domain}" belongs in programs/${FOLDERS[data.domain]}/, not programs/${folder}/`);
+    }
+    for (const [key, seen] of [["id", seenIds], ["slug", seenSlugs]]) {
+      if (!data[key]) continue;
+      if (seen.has(data[key])) fail(rel, `${key} "${data[key]}" is already used by ${seen.get(data[key])}`);
+      else seen.set(data[key], rel);
+    }
+  }
+
+  // 3. Body sections and disclaimer.
+  const headings = [...parts.body.matchAll(/^## (.+?)\s*$/gm)].map((m) => m[1]);
+  const required = headings.filter((h) => h !== OPTIONAL_LAST_SECTION);
+  const missing = SECTIONS.filter((s) => !headings.includes(s));
+  if (missing.length) fail(rel, `missing body section(s): ${missing.join(", ")}`);
+  else if (required.join("|") !== SECTIONS.join("|")) {
+    fail(rel, `body sections must be exactly, in this order: ${SECTIONS.join(", ")} (optionally followed by ${OPTIONAL_LAST_SECTION}). Found: ${headings.join(", ")}`);
+  }
+  if (headings.includes(OPTIONAL_LAST_SECTION) && headings.at(-1) !== OPTIONAL_LAST_SECTION) {
+    fail(rel, `"${OPTIONAL_LAST_SECTION}" must be the last section`);
+  }
+  if (!parts.body.includes(DISCLAIMER)) {
+    fail(rel, `body must include the disclaimer "${DISCLAIMER}"`);
+  }
+
+  // 4. Reviewed programs must be clean.
+  if (data.status === "reviewed") {
+    const whole = parts.header + "\n" + parts.body;
+    for (const [marker, label] of [["[PLACEHOLDER", "[PLACEHOLDER]"], ["⚑", "⚑"], ["[REVIEW", "[REVIEW]"]]) {
+      if (whole.includes(marker)) fail(rel, `marked reviewed but still contains ${label}`);
+    }
+  }
+
+  // Collect DOIs for the online check.
+  if (!isTemplate && Array.isArray(data.sources)) {
+    for (const s of data.sources) {
+      if (typeof s?.doi === "string" && s.doi.startsWith("10.")) {
+        if (!dois.has(s.doi)) dois.set(s.doi, []);
+        dois.get(s.doi).push(rel);
+      }
+    }
+  }
+}
+
+// 6. DOIs resolve (doi.org handle API: responseCode 1 = found, 100 = not found).
+async function checkDoi(doi) {
+  const url = `https://doi.org/api/handles/${encodeURIComponent(doi)}`;
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    try {
+      const res = await fetch(url, { signal: AbortSignal.timeout(15000) });
+      if (res.status === 404) return "not found";
+      if (res.ok) {
+        const body = await res.json();
+        return body.responseCode === 1 ? null : `not found (responseCode ${body.responseCode})`;
+      }
+      if (res.status < 500 && res.status !== 429) return `doi.org answered HTTP ${res.status}`;
+    } catch (e) {
+      if (attempt === 3) return `could not reach doi.org (${e.message})`;
+    }
+    await new Promise((r) => setTimeout(r, 1000 * attempt));
+  }
+  return "doi.org kept failing";
+}
+
+if (OFFLINE) {
+  console.log(`Skipped online DOI check for ${dois.size} DOI(s) (--offline).`);
+} else {
+  for (const [doi, files] of dois) {
+    const problem = await checkDoi(doi);
+    if (problem) for (const f of files) fail(f, `DOI ${doi} does not resolve: ${problem}`);
+  }
+  console.log(`Checked ${dois.size} DOI(s) online.`);
+}
+
+console.log(`Checked ${programFiles.length} program file(s) and the template.`);
+if (errors.length) {
+  console.error(`\n${errors.length} problem(s) found:\n`);
+  for (const e of errors) console.error(`  ✗ ${e}`);
+  process.exit(1);
+}
+console.log("All checks passed.");

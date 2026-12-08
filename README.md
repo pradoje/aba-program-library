@@ -33,7 +33,8 @@ schema/
   program.schema.json     rules every program's data header must follow
 templates/
   program-template.md     blank program to copy
-scripts/                  validation and index build (coming next)
+scripts/
+  validate.js             automatic checks (run with: npm run validate)
 website/                  static site (coming later)
 ```
 
@@ -56,7 +57,7 @@ Start from [`templates/program-template.md`](templates/program-template.md).
 
 ## Contributing
 
-A full contributing guide, pull request checklist and issue templates are coming in the next setup step. Until then, please open an issue to suggest a program or a correction. All participants are expected to follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to suggest, write and submit a program, and what BCBA reviewers check. All participants are expected to follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 By contributing program content, you agree it is licensed under CC BY 4.0.
 
