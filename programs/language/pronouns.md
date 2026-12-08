@@ -101,7 +101,7 @@ The learner will (a) respond correctly as a listener to instructions with first-
 
 ## Teaching procedure
 
-1. **Pick the first pair.** Teach one pair at a time. Morgenstern et al. (2019) taught *mine/yours*, *I/you*, *me/you* and *my/your*, starting each new pair while the others stayed in baseline. The order they taught them in is [PLACEHOLDER]. Their learner knew *mine/yours* best and *my/your* least before teaching, so a quick baseline helps choose where to start ⚑.
+1. **Pick the first pair.** Teach one pair at a time. Morgenstern et al. (2019) taught *mine/yours*, *I/you*, *me/you* and *my/your*, starting each new pair while the others stayed in baseline. They taught them in that order, from the pair their learner knew best before teaching (*mine/yours*) to the one she knew least (*my/your*). Read from the study's graph, each pair reached mastery within about 4 to 12 sessions after the 2 errorless sessions, and the later pairs went faster. Scores on the later pairs crept up while earlier pairs were taught, which suggests some carry-over. A quick baseline helps choose where to start, and starting with the strongest pair is a reasonable default ⚑.
 2. **Set up each pair so ownership is obvious** (based on Morgenstern et al., 2019):
    - **mine/yours:** sit side by side with one of the learner's own things and one of yours on the table, in random left/right positions.
    - **I/you:** sit side by side with two pictures in the middle. Each of you holds a picture that matches one of them, so "the one I get" and "the one you get" differ.
@@ -158,7 +158,7 @@ Hegde and Gierut (1979) included a punishment procedure for incorrect responses.
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
-- **Verification note:** Morgenstern et al. (2019) full text read 2026-12-08 through lalo's BACB journal access (Behavioral Interventions; nothing saved). The setups, session structure, errorless start, 3-s delay, textual speaker prompts, error correction, mastery and generalization steps come from it, in original wording. The instructions are paraphrased, not copied from the paper's table.
+- **Verification note:** Morgenstern et al. (2019) full text read 2026-12-08 through lalo's BACB journal access (Behavioral Interventions; nothing saved). Teaching order and sessions to mastery confirmed from the graph in the copy lalo uploaded 2026-12-08 (not added to the repo). The setups, session structure, errorless start, 3-s delay, textual speaker prompts, error correction, mastery and generalization steps come from it, in original wording. The instructions are paraphrased, not copied from the paper's table.
 - **Evidence base:** still thin. The study had one 16-year-old participant with strong language (sentences of 4+ words, reading). The authors call for replication, and for testing whether mixing listener and speaker trials actually helps. Hegde and Gierut (1979) and Finnegan et al. (2021) are still from abstracts only: not in BACB journal access, and ProQuest (checked 2026-12-08) lists both but has no full text.
 - Hegde and Gierut (1979) taught three pronouns. Which ones is [PLACEHOLDER].
 - Targets marked "(extension)" are not covered by the cited intervention study. ⚑
