@@ -67,7 +67,7 @@ sources:
   doi: 10.1002/jaba.388
   pmid: "28500642"
   url: "https://pubmed.ncbi.nlm.nih.gov/28500642/"
-  role: Replication
+  role: Primary study
   summary: Two teenagers and one 8-year-old with autism were taught greeting and conversation skills with behavioral skills training and printed cue cards. Looking at the partner while listening was measured but not taught; it improved for two participants after other conversation skills were taught.
 status: draft
 reviewedBy: "[PLACEHOLDER]"

@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": "32b35229507b",
+  "contentVersion": "e9c50e8c17d6",
   "programs": [
     {
       "id": "prog-answering-wh-questions-001",
@@ -4421,6 +4421,180 @@
       "generalization": "- Rotate wait and denial phrases and activities from the start, and use the phrases the family already says (both studies).\n- Different adults, including parents and teachers, coached in the teaching room first and then at home.\n- Different items and settings. In Ghaemmaghami et al. (2016), \"Okay\" and calmer waiting carried over to a second setting even before it was taught there. Problem behavior in that setting still ended the wait, but it still helps to teach directly in each setting ⚑.\n- Natural waits: lines, turn-taking, getting ready to leave, a parent on the phone or cooking.\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑"
     },
     {
+      "id": "prog-asking-peers-for-things-001",
+      "title": "Asking peers for things",
+      "slug": "asking-peers-for-things",
+      "domain": "Social",
+      "subsection": "Playing with others",
+      "skillType": [
+        "Social",
+        "Mand"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Social Behavior & Social Play",
+          "level": "2-3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Interpersonal Relationships"
+        }
+      ],
+      "summary": "Teaches the learner to ask a peer (not an adult) for a toy or snack the peer has, using the same way they already ask adults (picture card, device, sign or words), and teaches peers to answer.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Already asks adults for preferred items on their own (picture card, device, sign or words); see Requesting Favorite Items or PECS",
+        "Sits or stands near a peer for a few minutes"
+      ],
+      "materials": [
+        "Highly preferred toys and snacks, held back for about 20 minutes before sessions",
+        "The learner's communication system (picture book, device) or nothing for vocal learners",
+        "A few less preferred items as distractors",
+        "A peer partner (with or without disabilities) who will be taught to answer",
+        "Data sheet or app, timer"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: asks the peer without prompts on at least 90% of 10 chances in 2 sessions in a row (Doherty et al., 2018, used 90% over 2 sessions to fade prompts), then asks a new peer and asks in the classroom.",
+      "targets": [
+        "Hands a picture card or shows the device to a peer next to them",
+        "Asks a peer for an item instead of reaching for it or asking an adult",
+        "Vocal learners: \"Can I have the ___?\" or \"My turn with ___, please\" to a peer ⚑",
+        "Walks over to a peer across the room to ask ⚑",
+        "Answers a peer's request by handing the right item (peer listener skill)"
+      ],
+      "sources": [
+        {
+          "authors": "Paden, A. R., Kodak, T., Fisher, W. W., Gawley-Bullington, E. M., & Bouxsein, K. J.",
+          "year": "2012",
+          "title": "Teaching children with autism to engage in peer-directed mands using a picture exchange communication system",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "45",
+          "issue": "2",
+          "pages": "425–429",
+          "doi": "10.1901/jaba.2012.45-425",
+          "pmid": "22844150",
+          "pmcid": "PMC3405938",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22844150/",
+          "role": "Primary study",
+          "summary": "Two boys with autism (7 and 9) who used picture cards asked adults often but never asked each other. In 5-minute sessions, the preferred toy or snack sat near the peer. Requests handed to adults were not honored for 5 s, and the adult gave the least help needed to hand the card to the peer instead. The peer was helped to take the card and give the item. Asking the peer rose quickly, dropped when the old rules came back, and rose again with teaching. About two thirds of requests for toys led to brief play together."
+        },
+        {
+          "authors": "Doherty, A., Bracken, M., & Gormley, L.",
+          "year": "2018",
+          "title": "Teaching children with autism to initiate and respond to peer mands using picture exchange communication system (PECS)",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "11",
+          "issue": "4",
+          "pages": "279–288",
+          "doi": "10.1007/s40617-018-00311-8",
+          "pmid": "30538902",
+          "pmcid": "PMC6269386",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30538902/",
+          "role": "Replication",
+          "summary": "Three preschoolers with autism who used picture cards learned to hand their cards to a peer, and three peers with autism learned to take a card and give the right item out of three. Help for the asker started with least-to-most prompts. Two children needed more support, including most-to-least help, a 5-second wait, and an extra treat for asking the peer on their own, which was then thinned out. Listeners were taught with full help that was faded. Most children kept the skill with new peers and at 1 month. One asker kept going to adults in the classroom when adults were there to honor requests."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will ask peers for items and turns using their usual way of communicating, instead of grabbing or going to an adult, with different peers and in everyday settings.",
+      "teachingProcedure": "1. **Pick items and set up.** Choose about 5 items the learner asks for most, plus 2 to 4 less preferred items. Hold the preferred items back for about 20 minutes before sessions. Seat the learner and a peer side by side, within about 1 m, and put 3 items (1 target and 2 others) next to the peer (Doherty et al., 2018; Paden et al., 2012).\n2. **Baseline.** Run 10 chances with no prompts. Note whether the learner asks the peer, asks an adult or grabs. In both studies children asked adults but never peers.\n3. **Teach the peer to answer first, or alongside.** Teach the peer to take the card or hear the request and hand over the right item. Start with full help and fade it after 2 sessions at 90% or better. Praise the peer and give a short reward (Doherty et al., 2018). If the peer is a typical classmate, a short explanation and practice may be enough ⚑.\n4. **Redirect requests from adults to the peer.** When the learner asks an adult, the adult waits about 5 s without giving the item. Then the adult gives the least help needed (point to the peer, guide at the elbow, guide the hand) so the request goes to the peer (Paden et al., 2012).\n5. **If least-to-most help doesn't work after about 4 sessions,** try a 5-second wait before helping. Or switch to most-to-least help: full guidance right away, then fade to partial, then pointing, then none after 2 sessions at 90% (Doherty et al., 2018).\n6. **Add an extra reward for asking the peer on their own.** If the learner still goes to adults, give a small extra treat (from the adult) each time they ask the peer without help. Thin it gradually (every time, then every few times) until only the requested item remains (Doherty et al., 2018).\n7. **Vocal learners.** Use the same steps with a spoken request (\"Can I have the ___?\"), using an echoic model whispered from behind as the prompt and fading it to the first sound ⚑.\n8. **Move to real play.** Practise with longer activities (board games, building) and in the classroom, with the peer further away, so the learner walks over to ask (Paden et al., 2012, suggested this) ⚑.",
+      "promptingStrategy": "- Least-to-most: point to the peer, then guide at the elbow, then full guidance, about 2 to 3 s apart (Doherty et al., 2018).\n- Most-to-least, with a 5-second wait, for learners who don't progress or who pull the card back (Doherty et al., 2018).\n- Prompt from behind or beside the learner so the adult is not the person being asked ⚑.",
+      "errorCorrection": "- Asks an adult: the adult does not give the item, waits about 5 s, then prompts a request to the peer (Paden et al., 2012).\n- Grabs from the peer: block, return the item to the peer, and prompt the request ⚑.\n- The peer doesn't answer: prompt the peer to take the request and hand over the item (Paden et al., 2012).",
+      "reinforcement": "- The requested item, delivered by the peer, is the main reinforcer (about 10 to 30 s with a toy, or a small piece of a snack).\n- An extra treat from the adult for asking a peer without help, thinned over time (Doherty et al., 2018).\n- Praise and a short reward for peers who answer, thinned to every few answers (Doherty et al., 2018).",
+      "generalization": "- New peers, including untrained classmates (Doherty et al., 2018)\n- The classroom and other rooms with other adults around (Doherty et al., 2018)\n- Items needed during play (a turn on the swing, a missing piece) ⚑\n- Maintenance probes at [PLACEHOLDER: intervals] (Doherty et al. checked at 1 month)"
+    },
+    {
+      "id": "prog-copying-peers-001",
+      "title": "Copying peers",
+      "slug": "copying-peers",
+      "domain": "Social",
+      "subsection": "Playing with others",
+      "skillType": [
+        "Social",
+        "Imitation",
+        "Play"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Social Behavior & Social Play",
+          "level": "2"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Play and Leisure"
+        }
+      ],
+      "summary": "Teaches the learner to watch another child and copy what that child does with toys, first with an adult cue and prompt, then on their own during play.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Copies an adult's actions with objects (see Imitating Actions); both studies only included children who copied adults but not peers",
+        "Sits at a small table with another child for a few minutes",
+        "A preferred item or activity that works as a reinforcer"
+      ],
+      "materials": [
+        "Two matching sets of play materials (play dough with rolling pins, cutters, stamps; blocks; cars; animal or people figures), one in front of each child",
+        "Preferred items for reinforcement (small snacks, stickers, tokens toward a short video)",
+        "Optional picture cards showing the peer which action to do",
+        "One or more peers who follow simple directions and play with the materials",
+        "Data sheet or app, timer"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: in 10-minute play sessions, copies the peer without a prompt more often than with a prompt, at a steady level clearly above baseline, for 3 sessions in a row (Francis et al., 2020); then keeps copying with a new peer, new toys and a new adult.",
+      "targets": [
+        "Copies a peer's action with the same toy (rolls the dough, stacks a block, pushes a car)",
+        "Copies a peer's action after looking at the peer when told \"Do what (name) is doing\"",
+        "Copies a peer without being told",
+        "Copies different peers, with new toys, in the classroom",
+        "Group games built on copying (Follow-the-Leader) ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Sweeney, E., Barton, E. E., & Ledford, J. R.",
+          "year": "2023",
+          "title": "Using progressive time delay to increase levels of peer imitation during sculpting play",
+          "journal": "Journal of Autism and Developmental Disorders",
+          "volume": "53",
+          "issue": "2",
+          "pages": "516–524",
+          "doi": "10.1007/s10803-018-3638-2",
+          "pmid": "29876700",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29876700/",
+          "role": "Primary study",
+          "summary": "Four preschoolers (2 to 5 years; two with autism, one with Down syndrome, one with speech apraxia) who copied adults but rarely copied peers sat across a small table from a peer, each with play dough and tools. About once a minute the adult said \"Look at your friend, do what they're doing\". The adult then physically guided the copy right away, and later waited 3 and then 6 seconds before helping. Every copy earned praise and a preferred snack. All four children copied peers much more often. Copying dropped when the teaching stopped and came back when it restarted, and it held when snacks were given for every second or third copy. Some children also needed picture cards telling the peer what to do, the same peer each time, more reward for unprompted copies, or a token board."
+        },
+        {
+          "authors": "Francis, R., Winchester, C., Barton, E. E., Ledford, J. R., & Velez, M.",
+          "year": "2020",
+          "title": "Using progressive time delay to increase levels of peer imitation during play with preschoolers with disabilities",
+          "journal": "American Journal on Intellectual and Developmental Disabilities",
+          "volume": "125",
+          "issue": "3",
+          "pages": "186–199",
+          "doi": "10.1352/1944-7558-125.3.186",
+          "pmid": "32357101",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32357101/",
+          "role": "Replication",
+          "summary": "Four toddlers and preschoolers (28 to 44 months) with developmental delays copied adults but not peers. They were taught to copy a peer during table play with matching toys using the same approach, with the delay before help growing from 0 to 3 to 6 seconds. Copying rose for all four and stayed up once help was faded while rewards continued. It took more sessions than in older children. Two children needed more reward for unprompted copies plus a token board, and one needed a change of reward. Copying in other classroom activities, with different peers, toys and adults and no rewards, stayed low, so carryover needs to be planned."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will watch a peer and copy what the peer does with toys during play, first after an adult cue and then on their own, with different peers and materials.",
+      "teachingProcedure": "1. **Check the starting point.** Both studies chose children who copied adult actions with toys but seldom copied peers. Check adult imitation first. If it is not there yet, teach Imitating Actions before this program ⚑.\n2. **Baseline.** Seat the learner across a small table from a peer, each with the same set of toys. Run a 10-minute play session. About once a minute, say the learner's name, \"Look at (peer)\", \"Do what (peer) is doing\", and give no help. Count copies: the same action with the same kind of toy, lasting at least 1 second, starting within about 6 seconds of the peer's action, with the learner looking at the peer (Sweeney et al., 2023; Francis et al., 2020).\n3. **Teach with help right away (0-second delay).** Give the same cue, then right away physically guide the learner to copy the peer's action. Praise and give the reinforcer for every copy. Run at least 5, and about 10, cues per 10-minute session.\n4. **Wait a little longer before helping.** After about 3 sessions of guided copies with no errors, wait 3 seconds after the cue before helping. After more good sessions, wait 6 seconds. Reinforce any copy, whether prompted or not, and any copy the learner makes on their own between cues.\n5. **Make the peer easy to copy.** If progress is slow, give the peer a picture card of a clear action to do. Use the same peer for a while, and pick peers who play in a clear, lively way (Sweeney et al., 2023).\n6. **Reward copying on their own more.** If the learner waits for help or reaches for the adult's hands, reinforce only copies made before the prompt. Or give a token for each one, cashed in for a short video (Sweeney et al., 2023; Francis et al., 2020).\n7. **Thin the rewards, don't stop them.** Once copying is steady, reward every second copy and then every third. Copying held this way, but it dropped when rewards stopped altogether (Sweeney et al., 2023).\n8. **Plan carryover.** Run short sessions in other play areas with new peers, new toys and other adults, and keep some reward there. In Francis et al. (2020), copying taught at one table did not carry over on its own ⚑.",
+      "promptingStrategy": "- Progressive time delay: the cue plus the peer's action comes first, then full physical help after 0, then 3, then 6 seconds (Sweeney et al., 2023; Francis et al., 2020).\n- Learners who push back against hand-over-hand help: switch to a gesture prompt (pointing to the peer's toy and then to the learner's). Go back to physical help if errors climb (Francis et al., 2020).\n- Picture cards for the peer, so the model is clear and easy to see (Sweeney et al., 2023).",
+      "errorCorrection": "- No copy, or a different action, before the prompt: give the prompt at the current delay, then reinforce the guided copy.\n- Errors after the prompt as well: go back to a shorter delay for a session or two ⚑.\n- Learner keeps waiting for help: reinforce only unprompted copies and check that the reinforcer is still wanted (Sweeney et al., 2023; Francis et al., 2020).",
+      "reinforcement": "- Praise that names the action (\"You rolled it like Sam!\") plus a preferred snack, sticker or token right after each copy (Sweeney et al., 2023).\n- Check preferences often. In both studies, children stalled until the reward was changed.\n- Thin to every second and then every third copy instead of stopping (Sweeney et al., 2023).",
+      "generalization": "- Several different peers, picked at random or rotated (Francis et al., 2020)\n- New toys and activities (play dough, blocks, pretend food, construction toys)\n- Other adults and other areas of the classroom or home\n- Free play without the \"Do what (name) is doing\" cue ⚑\n- Maintenance probes at [PLACEHOLDER: intervals] ⚑"
+    },
+    {
       "id": "prog-following-a-point-or-look-001",
       "title": "Following a Point or Look (Responding to Joint Attention)",
       "slug": "following-a-point-or-look",
@@ -4596,6 +4770,109 @@
       "generalization": "- Many adults: teach with two or more, then check with people who never taught it (Stokes et al., 1974)\n- New adults and peers, in a new room (Hood et al., 2017)\n- Different times of day and places (hallway, playroom, outdoors, shops)\n- Goodbyes at the end of visits and sessions ⚑\n- Maintenance probes at [PLACEHOLDER: intervals] ⚑"
     },
     {
+      "id": "prog-joining-and-inviting-play-001",
+      "title": "Joining and inviting play",
+      "slug": "joining-and-inviting-play",
+      "domain": "Social",
+      "subsection": "Playing with others",
+      "skillType": [
+        "Social",
+        "Mand",
+        "Play"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Social Behavior & Social Play",
+          "level": "2-3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Play and Leisure"
+        }
+      ],
+      "summary": "Teaches the learner to start play with a peer (\"Let's play\", \"Want to ...?\", handing a toy) and to say yes to a peer's invitation, using shared-interest activities, written scripts that are faded, and quiet prompts.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Plays with at least a few toys or activities on their own",
+        "For spoken invitations: speaks in short phrases; for written scripts or text prompts: reads the words in the script",
+        "Stays near a peer for a few minutes"
+      ],
+      "materials": [
+        "Play activities built around the learner's strong interests that peers also like (cars and road tape, building bricks, stacking games, crafts)",
+        "One or two peers who follow directions and like to help",
+        "Optional: a written script card with 5–10 invitations and comments, a pencil for check marks",
+        "Optional: a smart watch or vibrating device for quiet prompts (learners who read)",
+        "Data sheet or app, timer"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: starts play or other social bids with a peer without adult prompts at a rate within the range of typical classmates in the same activity (Watkins et al., 2019, measured this), and says yes to peer invitations within 5 s on most chances, across 3 sessions and with a new peer.",
+      "targets": [
+        "Accepts an invitation: goes with, takes the toy, or says \"OK\" within 5 s when a peer says \"Let's play\"",
+        "Hands a peer a toy or leads a peer to the activity",
+        "Says \"Let's play (activity)\" or \"Want to play?\"",
+        "Offers a part of the game (\"Do you want the red car?\", \"Your turn\")",
+        "Asks to join a game peers are already playing ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Watkins, L., O'Reilly, M., Kuhn, M., & Ledbetter-Cho, K.",
+          "year": "2019",
+          "title": "An interest-based intervention package to increase peer social interaction in young children with autism spectrum disorder",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "52",
+          "issue": "1",
+          "pages": "132–149",
+          "doi": "10.1002/jaba.514",
+          "pmid": "30270427",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30270427/",
+          "role": "Primary study",
+          "summary": "Four preschoolers with autism, from fluent talkers to children with no functional speech, played for 10 minutes with a typical classmate in an inclusive classroom. In the intervention, an adult set up a structured activity built on the child's strong interest (road tape and cars, building bricks, stacking games, crafts) that the peer also liked. The adult showed and explained it once, then stepped back and only answered questions. There were no prompts or rewards for social behavior. Starting interactions, answering the peer and time in shared play all rose sharply, carried over to new peers and held at 6 weeks. Two children started interactions as often as typical classmates. Gains were smallest for the child with the most support needs."
+        },
+        {
+          "authors": "Krantz, P. J., & McClannahan, L. E.",
+          "year": "1993",
+          "title": "Teaching children with autism to initiate to peers: effects of a script-fading procedure",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "26",
+          "issue": "1",
+          "pages": "121–132",
+          "doi": "10.1901/jaba.1993.26-121",
+          "pmid": "8473251",
+          "pmcid": "PMC1297725",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8473251/",
+          "role": "Primary study",
+          "summary": "Four children with autism (9 to 12 years) who could read but almost never spoke to peers sat together doing art. Each had a written script of 10 offers, questions and comments to classmates (for example, asking a named peer if they wanted to borrow a crayon, or talking about a coming outing). An adult guided from behind to point to each line, then faded that help. The script was then faded from the end of each line to the beginning in five steps, down to just quotation marks. Peer initiations rose to the range of typical children, more and more of them were the children's own new sentences, peers' replies rose too, and gains held at 2 months for three children. In a new room they needed the faded script on the table to keep going."
+        },
+        {
+          "authors": "Lopez, A. R., & Wiskow, K. M.",
+          "year": "2020",
+          "title": "Teaching children with autism to initiate social interactions using textual prompts delivered via Apple Watches®",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "13",
+          "issue": "3",
+          "pages": "641–647",
+          "doi": "10.1007/s40617-019-00385-y",
+          "pmid": "32953392",
+          "pmcid": "PMC7471218",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32953392/",
+          "role": "Primary study",
+          "summary": "Two 6-year-old boys with autism who could read played pretend with a peer for 15 minutes. They were first taught, in short sessions, to check a smart watch when it buzzed and say the text out loud (\"Do you want this?\", \"I have the apples\", \"Here you go\"). Then, if 30 s passed with no social bid, the adult sent a text that fit the play. Independent initiations went up a lot and came sooner in the session. One boy kept them up a month later with no prompts. Answers to the peer did not change much."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will start play with peers (by words, gestures or handing a toy) and accept peers' invitations to play, without adult prompts, with familiar and new peers.",
+      "teachingProcedure": "1. **Find shared interests.** Ask caregivers and staff, and watch what the learner plays with most. Pick activities from those that peers will also enjoy, and build a short structured game around each (Watkins et al., 2019).\n2. **Baseline.** Run 10-minute free-play sessions with a peer and the usual toys, with no prompts. Count the learner's bids to the peer (words like \"Let's play\", handing a toy, leading the peer to an activity) and answers within 5 s to the peer's bids (Watkins et al., 2019).\n3. **Set up the shared-interest game.** Bring the learner and peer to the play area and name the game. The first time, show and explain it for 2 to 3 minutes. Then step back. Only answer questions, clarify a rule or say the next step. Don't prompt or praise social behavior during this step (Watkins et al., 2019).\n4. **Add a written script for readers who still don't start.** Give a card with 5 to 10 invitations and offers that use peers' names and fit the activity (\"(Name), do you want a turn?\", \"(Name), let's build a tower\", \"(Name), want the blue one?\"). Stand behind the learner and guide them to point to a line, look at the peer and say it, then make a check mark. Fade that physical help as fast as possible (Krantz & McClannahan, 1993).\n5. **Fade the script from the end.** Once the learner uses the script on their own, remove words from the end of each line in steps (\"(Name), do you want a...\" → \"(Name), do you...\" → \"(Name)...\" → first letter → quotation marks only) (Krantz & McClannahan, 1993).\n6. **Or use a quiet prompt for readers.** Teach the learner to check a vibrating watch and say the text out loud. During play, if 30 s pass with no bid or answer, send a short invitation or offer that fits the play (Lopez & Wiskow, 2020).\n7. **Teach saying yes.** When a peer invites (\"Let's play cars\"), the learner goes with them, takes the toy or says \"OK\" within 5 s. Practise in the shared-interest game, where peers invite more often ⚑.\n8. **Add new peers and games.** Rotate games within the learner's interests, then add activities that aren't built on them. Use a new peer partner in some sessions (Watkins et al., 2019).",
+      "promptingStrategy": "- Structured, interest-based activity as the main support, with the adult out of the interaction (Watkins et al., 2019).\n- Written script, then end-to-beginning fading, delivered from behind so the adult does not become the conversation partner (Krantz & McClannahan, 1993).\n- Vibrating watch with a text prompt after 30 s with no bid (Lopez & Wiskow, 2020).\n- Non-readers: picture cue cards or an adult model whispered from behind ⚑.",
+      "errorCorrection": "- No bid for 30 s: give the planned quiet prompt (text or script point), not a spoken instruction from the front (Lopez & Wiskow, 2020).\n- Grabbing a toy instead of asking: remind them to ask the friend for a turn or to wait (Watkins et al., 2019). See Asking peers for things.\n- Bids stop in a new place: put the faded script back on the table (Krantz & McClannahan, 1993).",
+      "reinforcement": "- The main reinforcer is the shared, preferred game and the peer's response. Watkins et al. (2019) gave no extra rewards for social behavior.\n- With scripts, the activity itself (for example offering snacks) gives natural results. Krantz & McClannahan (1993) gave no adult praise for initiations.\n- Coach peers to answer and play along, because bids that get no answer may stop ⚑.",
+      "generalization": "- New peers, including peers who weren't trained (Watkins et al., 2019)\n- New rooms, adults, times of day and activities (Krantz & McClannahan, 1993)\n- Recess and free play without a set-up game ⚑\n- Maintenance probes at [PLACEHOLDER: intervals] (Watkins et al. checked at 6 weeks; Krantz & McClannahan at 2 months)"
+    },
+    {
       "id": "prog-looking-at-the-speaker-001",
       "title": "Looking at the Speaker",
       "slug": "looking-at-the-speaker",
@@ -4678,7 +4955,7 @@
           "doi": "10.1002/jaba.388",
           "pmid": "28500642",
           "url": "https://pubmed.ncbi.nlm.nih.gov/28500642/",
-          "role": "Replication",
+          "role": "Primary study",
           "summary": "Two teenagers and one 8-year-old with autism were taught greeting and conversation skills with behavioral skills training and printed cue cards. Looking at the partner while listening was measured but not taught; it improved for two participants after other conversation skills were taught."
         }
       ],
@@ -4693,6 +4970,96 @@
       "errorCorrection": "- No look: do not give the item yet; wait for the learner to try again with a look (Jeffries et al., 2016).\n- Shaping: if the step comes late (after 5 s), give the item back only briefly and with no snack, then try again (Fonger & Malott, 2019).\n- If skills drop after a break from teaching (a vacation), step back to an earlier level and move up again; this happened for two children in Fonger and Malott (2019).",
       "reinforcement": "- The requested item plus praise for looking while asking (Jeffries et al., 2016).\n- A small snack plus 15 s with the favorite item for an on-time look while shaping (Fonger & Malott, 2019). Plan to keep some snack reinforcement; trying to drop it failed for one child.\n- Thin by adding easy tasks between looks (Fonger & Malott, 2019).",
       "generalization": "- New adults, then new places (Fonger & Malott, 2019)\n- A playroom and an hour later (Jeffries et al., 2016)\n- Everyday moments: asking for help, greetings, listening to a story ⚑\n- Maintenance probes at [PLACEHOLDER: intervals]; Fonger and Malott (2019) checked weekly for 3 to 4 weeks ⚑"
+    },
+    {
+      "id": "prog-sharing-001",
+      "title": "Sharing",
+      "slug": "sharing",
+      "domain": "Social",
+      "subsection": "Playing with others",
+      "skillType": [
+        "Social",
+        "Play"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Social Behavior & Social Play",
+          "level": "2-3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Play and Leisure"
+        }
+      ],
+      "summary": "Teaches the learner to share toys, snacks and materials, first when someone asks and then on their own, by holding the item out and saying something like \"Want to try it?\", and to accept when others share with them.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Hands over an item when asked (see Accepting no and waiting)",
+        "Plays with or uses an item on their own for a short time",
+        "Says short phrases or repeats them (for the spoken offer)",
+        "Accepts a token or praise as a reward"
+      ],
+      "materials": [
+        "Items from several groups the learner likes (art supplies, snacks, toys, gym or outdoor equipment), 3 or more of each",
+        "A short peer video model of offering an item, for error correction (Marzullo-Kerth et al., 2011) ⚑",
+        "Token board and backup rewards",
+        "One or more peers for later steps",
+        "Data sheet or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: offers to share on 89% or more of share opportunities for 4 sessions in a row (Marzullo-Kerth et al., 2011), with items from at least one untrained group, then shares with peers in free play.",
+      "targets": [
+        "Hands an item to an adult or peer who asks for it",
+        "Holds the item out and offers it (\"Want to try it?\", \"Do you want some?\", \"You can use it\")",
+        "Offers snacks, toys, art materials and gym equipment",
+        "Shares materials during group or art time",
+        "Accepts an offer (\"Yes, thanks\") and politely declines (\"No, thanks\")",
+        "Does not offer when sharing does not fit (for example, a personal item or a peer who is busy) ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Marzullo-Kerth, D., Reeve, S. A., Reeve, K. F., & Townsend, D. B.",
+          "year": "2011",
+          "title": "Using multiple-exemplar training to teach a generalized repertoire of sharing to children with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "44",
+          "issue": "2",
+          "pages": "279–294",
+          "doi": "10.1901/jaba.2011.44-279",
+          "pmid": "21709784",
+          "pmcid": "PMC3120064",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3120064/",
+          "role": "Primary study",
+          "summary": "Four boys with autism (7 and 8 years) were taught to share by holding an item out to an adult and making a spoken offer. Training used three exemplars from each of three item groups (art, snacks, toys, gym) and three rotating phrases, mixed with trials where sharing did not fit. Correct offers earned a token and praise, and the adult used the item. Errors were corrected with a peer video model, then with physical guidance and a recorded voice prompt. All four learned to share. Sharing carried over to new items in trained groups much more than to the untrained group. Three boys also shared with peers, some used new phrases of their own, and sharing lasted."
+        },
+        {
+          "authors": "Barton, E. J., & Ascione, F. R.",
+          "year": "1979",
+          "title": "Sharing in preschool children: facilitation, stimulus generalization, response generalization, and maintenance",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "12",
+          "issue": "3",
+          "pages": "417–430",
+          "doi": "10.1901/jaba.1979.12-417",
+          "pmid": "16795606",
+          "pmcid": "PMC1311427",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1311427/",
+          "role": "Primary study",
+          "summary": "Thirty-two typical preschoolers were taught spoken sharing (asking a peer to share or offering to share), physical sharing (handing over or using items together), both, or nothing. Teaching used a reason for sharing, instructions, a child model and rehearsal, then prompts and praise during free play. Teaching spoken sharing raised physical sharing too, and these gains lasted and carried over to art time. Teaching physical sharing alone did not last. Refusals did not rise. The authors note that offers work best when other children are also taught to accept them."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will share toys, snacks and materials with adults and peers, both when asked and on their own, by holding the item out and making a spoken offer, and will accept offers from others.",
+      "teachingProcedure": "1. **Choose items and phrases.** Pick at least 3 items from each of several groups (art, snacks, toys, gym) and 2 or 3 offer phrases (\"Want to try it?\", \"Do you want some?\"). Keep one group untaught to test generalization (Marzullo-Kerth et al., 2011).\n2. **Baseline.** Give the learner an item, let them use it, then have the adult come within arm's reach and show interest without asking. Record whether the learner offers. Probe peers and untaught items too (Marzullo-Kerth et al., 2011).\n3. **Teach sharing when asked.** If the learner does not yet hand items over, start with the adult asking (\"Can I have a turn?\") and reinforce handing it over. Teach the spoken part as well, since spoken sharing taught physical sharing too, but not the other way round (Barton & Ascione, 1979).\n4. **Teach offering on their own.** While the learner is busy with an item, the adult approaches and waits. A correct response is holding the item toward the adult and saying an offer phrase. Rotate items and phrases across trials (Marzullo-Kerth et al., 2011).\n5. **Mix in non-share trials.** Include trials where sharing does not fit (for example, the adult is busy or the item is the learner's own snack that is nearly gone ⚑), so the learner does not offer on every approach (Marzullo-Kerth et al., 2011).\n6. **Add a reason, a model and rehearsal for groups.** For a group or class, give a short reason for sharing, show a child model and have learners rehearse offering and accepting (Barton & Ascione, 1979).\n7. **Teach accepting.** Teach the adult's or peer's side too: saying \"Yes, thanks\" and using the item, or \"No, thanks\". Offers that are ignored or refused may stop (Barton & Ascione, 1979).\n8. **Move to peers and free play.** Once the learner meets mastery with adults, probe with peers, then prompt and praise sharing during real free play and art time (Barton & Ascione, 1979; Marzullo-Kerth et al., 2011).\n9. **Thin the rewards.** Move from a token for every offer to a token for every second offer, then every fifth on average, while sharing stays high (Marzullo-Kerth et al., 2011).",
+      "promptingStrategy": "- First error: show a short video of a peer offering the same kind of item (Marzullo-Kerth et al., 2011).\n- If the video does not work: guide the learner's hand to hold the item out while a recorded voice says the offer phrase, then fade it (Marzullo-Kerth et al., 2011).\n- In free play: up to a few spoken reminders per session (\"Remember to share\"), with praise when the learner shares (Barton & Ascione, 1979).",
+      "errorCorrection": "- No offer when one fits: run the video model, then repeat the trial. If still no offer, use physical guidance and the recorded phrase (Marzullo-Kerth et al., 2011).\n- Offers when sharing does not fit: no reward, and move to the next trial ⚑.\n- Grabs or refuses a peer who asks: block gently, prompt \"Can (name) have a turn?\", then reinforce handing over ⚑.",
+      "reinforcement": "- A token and \"Thanks!\" for each correct offer, and the adult uses the item (Marzullo-Kerth et al., 2011).\n- Praise during free play for spoken and physical sharing (Barton & Ascione, 1979).\n- Getting the item back quickly helps early learners keep sharing. Keep early turns short ⚑.",
+      "generalization": "- New items within trained groups, and at least one untrained group (Marzullo-Kerth et al., 2011). Generalization to new groups was weak, so plan to teach exemplars from every group the learner needs.\n- Peers instead of adults (Marzullo-Kerth et al., 2011)\n- Art time, snack time and recess (Barton & Ascione, 1979)\n- New, unscripted offer phrases: reinforce them when they appear (Marzullo-Kerth et al., 2011)\n- Maintenance probes at [PLACEHOLDER: intervals]"
     },
     {
       "id": "prog-showing-and-sharing-interest-001",
@@ -4778,6 +5145,92 @@
       "errorCorrection": "- Walked past without a bid: prompt the full sequence, lead the learner away and back, and repeat until they bid without help (Gomes et al., 2020).\n- Stopped after a script step was faded: play the full comment once, then return to the shorter one (Gomes et al., 2020).",
       "reinforcement": "- Answer every bid the way people naturally do: smile, comment on the item and look at it with the learner (Gomes et al., 2020; Taylor & Hoch, 2008).\n- If social reactions are not yet enough, add a small snack right after the social reaction, then thin it (every 2nd bid, every 4th, every 8th, end of session, none). One child in Gomes et al. (2020) needed slower steps.\n- For toys, let the learner play with the item after the bid if they want to ⚑.",
       "generalization": "- Untaught items and a whole untaught kind of item (Gomes et al., 2020)\n- Hallways and new rooms; a classroom the learner has not used for teaching\n- Different adults, then peers ⚑\n- Real-life moments at home and outside (airplanes, animals, a sibling's drawing) ⚑\n- Maintenance probes at [PLACEHOLDER: intervals]; Gomes et al. (2020) checked at 3 weeks and 1, 2, 4 and 6 months ⚑"
+    },
+    {
+      "id": "prog-taking-turns-and-waiting-001",
+      "title": "Taking turns and waiting",
+      "slug": "taking-turns-and-waiting",
+      "domain": "Social",
+      "subsection": "Playing with others",
+      "skillType": [
+        "Social",
+        "Play"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Social Behavior & Social Play",
+          "level": "2-3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Play and Leisure"
+        }
+      ],
+      "summary": "Teaches the learner to take turns in games and play, first with an adult and then with peers, including waiting and watching while the other person has a turn and saying \"Your turn\".",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Plays with the game or toy for a short time on their own",
+        "Hands over an item when asked (see Accepting no and waiting)",
+        "For the spoken parts: says short phrases such as \"My turn\" or repeats them"
+      ],
+      "materials": [
+        "Turn-taking games and toys the learner likes (ball, ring toss, beanbag toss, train track, simple board game)",
+        "Visual supports: a written or picture list of the steps of the game; a \"my turn / your turn\" card ⚑",
+        "Classroom or home rewards (praise, points, tokens)",
+        "One or more peers; for older children, typical classmates who can be coached",
+        "Data sheet or app, timer"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: completes 90% or more of the steps of a turn-taking game without prompts, including giving the turn and waiting, for 3 sessions in a row (Liber et al., 2008, used a 90–100% target), then takes turns with untrained peers at recess or free play.",
+      "targets": [
+        "Takes a turn with an adult in a back-and-forth game (rolling a ball)",
+        "Waits and watches while the other person has a turn",
+        "Says \"Your turn\" and hands over the item",
+        "Says \"My turn\" or reaches/asks when it is their turn",
+        "Takes turns with a peer in a structured game, then at recess (catch, basketball, waiting in line for handball)"
+      ],
+      "sources": [
+        {
+          "authors": "Liber, D. B., Frea, W. D., & Symon, J. B. G.",
+          "year": "2008",
+          "title": "Using time-delay to improve social play skills with peers for children with autism",
+          "journal": "Journal of Autism and Developmental Disorders",
+          "volume": "38",
+          "issue": "2",
+          "pages": "312–323",
+          "doi": "10.1007/s10803-007-0395-z",
+          "pmid": "17546488",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17546488/",
+          "role": "Primary study",
+          "summary": "Three boys with autism (6 to 9 years) chose a play set (a zoo or a circus train) and were taught a 10- or 11-step play routine with a classmate. Steps included asking the peer to play, asking for pieces, sharing and saying \"Your turn\" while letting go of the train. Each step was first taught with an adult, using a picture-and-word list of the steps. With the peer, the adult gave the prompt right away, then waited 2 s longer after every few good sessions. Praise and classroom points followed each step. Two boys completed 90 to 100% of the steps on their own and used them in free play with other peers. The third, often absent, reached 40 to 70%."
+        },
+        {
+          "authors": "Harper, C. B., Symon, J. B. G., & Frea, W. D.",
+          "year": "2008",
+          "title": "Recess is time-in: using peers to improve social skills of children with autism",
+          "journal": "Journal of Autism and Developmental Disorders",
+          "volume": "38",
+          "issue": "5",
+          "pages": "815–826",
+          "doi": "10.1007/s10803-007-0449-2",
+          "pmid": "17874290",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17874290/",
+          "role": "Primary study",
+          "summary": "Two third-graders with autism, fully included in a general education class, spent recess alone and never took turns with peers. Six typical classmates were trained over 7 short sessions, using cue cards and role play, to get the child's attention, offer choices of activities, narrate their own play, praise attempts and offer turns. Two trained peers then played with each child at recess. Turns rose from none to about 12 per 10 minutes for one boy and to 1 to 2.5 for the other, and both started more interactions. Gains held when peers stopped using the strategies on purpose. One boy began waiting in line for handball on his own."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will take turns in games and play with adults and peers, giving up the turn, waiting and watching during the other person's turn, and taking their own turn without prompts.",
+      "teachingProcedure": "1. **Pick a game and write the steps.** Choose a game the learner likes and break it into steps that include turns (for example \"Roll the ball\", \"Say 'Your turn'\", \"Let go\", \"Watch (name) roll\", \"Take your turn\") (Liber et al., 2008).\n2. **Baseline.** Set up the game with a peer and say \"Let's play (game)\". For 5 minutes, give no prompts and note which steps happen. In Harper et al. (2008) the children took no turns with peers at baseline.\n3. **Teach with an adult first.** Play the game with an adult as the partner, using the picture-and-word list of steps and spoken prompts, until the learner does each step with help (Liber et al., 2008).\n4. **Move to a peer with time delay.** With the peer, give the prompt for each step right away (0-s delay: say what to do, model what to say, or point) for at least 2 sessions. Then wait 2 s before prompting. Add 2 s more after 3 good sessions, until the learner does 90% or more of the steps before the prompt (Liber et al., 2008).\n5. **Teach waiting as a step.** Count \"waits and watches while the peer has a turn\" as a correct step (Harper et al., 2008). Start with short turns and lengthen them ⚑.\n6. **Coach peers.** For school-age learners, teach 2 or 3 classmates in short sessions, with role play and cue cards, to get the learner's attention, offer choices of games, narrate their own play, praise attempts and offer turns (Harper et al., 2008).\n7. **Take it to recess or free play.** Have the coached peers play with the learner during real recess or free play, with an adult nearby but not leading (Harper et al., 2008).\n8. **Fade the supports.** Remove the picture list and the adult prompts, and leave the game in the shared toy area for free play with other peers (Liber et al., 2008).",
+      "promptingStrategy": "- Graduated time delay: 0 s, then 2, 4, 6, 8, 10 s, raised after 3 good sessions (Liber et al., 2008).\n- Prompt types: tell the step (\"Give Sam a turn\"), model the words (\"Your turn\"), point to the next item, or a picture-and-word list of steps (Liber et al., 2008).\n- Peer cue cards for each strategy (Harper et al., 2008).",
+      "errorCorrection": "- No response within 4 s of the prompt: record no response, then help the learner through the step (Liber et al., 2008).\n- Grabs during the peer's turn: block gently, point to the peer and say \"(Name)'s turn, wait\", then give the turn back quickly ⚑.\n- Gets upset or aggressive: peers step back and ask an adult for help (Harper et al., 2008).",
+      "reinforcement": "- Praise and classroom points for each correct step (Liber et al., 2008).\n- Peers praise attempts enthusiastically (\"Great shot!\", high five) (Harper et al., 2008).\n- Getting the next turn quickly is a natural reinforcer for waiting. Keep early waits short ⚑.",
+      "generalization": "- New peers and larger groups (Harper et al., 2008; Liber et al., 2008)\n- A different area of the classroom and the playground\n- Popular games at the learner's school (handball, kickball, basketball) (Harper et al., 2008)\n- Board games and group games (see Board and group games) ⚑\n- Maintenance probes at [PLACEHOLDER: intervals]"
     },
     {
       "id": "prog-handwashing-001",

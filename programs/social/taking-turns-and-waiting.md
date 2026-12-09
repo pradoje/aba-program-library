@@ -1,0 +1,118 @@
+---
+id: prog-taking-turns-and-waiting-001
+title: Taking turns and waiting
+slug: taking-turns-and-waiting
+domain: Social
+subsection: Playing with others
+skillType:
+- Social
+- Play
+assessmentTags:
+- tool: VB-MAPP
+  area: Social Behavior & Social Play
+  level: "2-3"
+- tool: Vineland-3
+  domain: Socialization
+  subdomain: Play and Leisure
+summary: Teaches the learner to take turns in games and play, first with an adult and then with peers, including waiting and watching while the other person has a turn and saying "Your turn".
+disclaimer: Run under the supervision of a BCBA.
+prerequisites:
+- Plays with the game or toy for a short time on their own
+- Hands over an item when asked (see Accepting no and waiting)
+- "For the spoken parts: says short phrases such as \"My turn\" or repeats them"
+materials:
+- Turn-taking games and toys the learner likes (ball, ring toss, beanbag toss, train track, simple board game)
+- "Visual supports: a written or picture list of the steps of the game; a \"my turn / your turn\" card ⚑"
+- Classroom or home rewards (praise, points, tokens)
+- One or more peers; for older children, typical classmates who can be coached
+- Data sheet or app, timer
+masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: completes 90% or more of the steps of a turn-taking game without prompts, including giving the turn and waiting, for 3 sessions in a row (Liber et al., 2008, used a 90–100% target), then takes turns with untrained peers at recess or free play."
+targets:
+- Takes a turn with an adult in a back-and-forth game (rolling a ball)
+- Waits and watches while the other person has a turn
+- "Says \"Your turn\" and hands over the item"
+- "Says \"My turn\" or reaches/asks when it is their turn"
+- Takes turns with a peer in a structured game, then at recess (catch, basketball, waiting in line for handball)
+sources:
+- authors: Liber, D. B., Frea, W. D., & Symon, J. B. G.
+  year: 2008
+  title: Using time-delay to improve social play skills with peers for children with autism
+  journal: Journal of Autism and Developmental Disorders
+  volume: "38"
+  issue: "2"
+  pages: 312–323
+  doi: 10.1007/s10803-007-0395-z
+  pmid: "17546488"
+  url: "https://pubmed.ncbi.nlm.nih.gov/17546488/"
+  role: Primary study
+  summary: Three boys with autism (6 to 9 years) chose a play set (a zoo or a circus train) and were taught a 10- or 11-step play routine with a classmate. Steps included asking the peer to play, asking for pieces, sharing and saying "Your turn" while letting go of the train. Each step was first taught with an adult, using a picture-and-word list of the steps. With the peer, the adult gave the prompt right away, then waited 2 s longer after every few good sessions. Praise and classroom points followed each step. Two boys completed 90 to 100% of the steps on their own and used them in free play with other peers. The third, often absent, reached 40 to 70%.
+- authors: Harper, C. B., Symon, J. B. G., & Frea, W. D.
+  year: 2008
+  title: "Recess is time-in: using peers to improve social skills of children with autism"
+  journal: Journal of Autism and Developmental Disorders
+  volume: "38"
+  issue: "5"
+  pages: 815–826
+  doi: 10.1007/s10803-007-0449-2
+  pmid: "17874290"
+  url: "https://pubmed.ncbi.nlm.nih.gov/17874290/"
+  role: Primary study
+  summary: Two third-graders with autism, fully included in a general education class, spent recess alone and never took turns with peers. Six typical classmates were trained over 7 short sessions, using cue cards and role play, to get the child's attention, offer choices of activities, narrate their own play, praise attempts and offer turns. Two trained peers then played with each child at recess. Turns rose from none to about 12 per 10 minutes for one boy and to 1 to 2.5 for the other, and both started more interactions. Gains held when peers stopped using the strategies on purpose. One boy began waiting in line for handball on his own.
+status: draft
+reviewedBy: "[PLACEHOLDER]"
+reviewedDate: "[PLACEHOLDER]"
+version: "0.1"
+---
+
+> **Run under the supervision of a BCBA.**
+
+## Goal
+
+The learner will take turns in games and play with adults and peers, giving up the turn, waiting and watching during the other person's turn, and taking their own turn without prompts.
+
+## Teaching procedure
+
+1. **Pick a game and write the steps.** Choose a game the learner likes and break it into steps that include turns (for example "Roll the ball", "Say 'Your turn'", "Let go", "Watch (name) roll", "Take your turn") (Liber et al., 2008).
+2. **Baseline.** Set up the game with a peer and say "Let's play (game)". For 5 minutes, give no prompts and note which steps happen. In Harper et al. (2008) the children took no turns with peers at baseline.
+3. **Teach with an adult first.** Play the game with an adult as the partner, using the picture-and-word list of steps and spoken prompts, until the learner does each step with help (Liber et al., 2008).
+4. **Move to a peer with time delay.** With the peer, give the prompt for each step right away (0-s delay: say what to do, model what to say, or point) for at least 2 sessions. Then wait 2 s before prompting. Add 2 s more after 3 good sessions, until the learner does 90% or more of the steps before the prompt (Liber et al., 2008).
+5. **Teach waiting as a step.** Count "waits and watches while the peer has a turn" as a correct step (Harper et al., 2008). Start with short turns and lengthen them ⚑.
+6. **Coach peers.** For school-age learners, teach 2 or 3 classmates in short sessions, with role play and cue cards, to get the learner's attention, offer choices of games, narrate their own play, praise attempts and offer turns (Harper et al., 2008).
+7. **Take it to recess or free play.** Have the coached peers play with the learner during real recess or free play, with an adult nearby but not leading (Harper et al., 2008).
+8. **Fade the supports.** Remove the picture list and the adult prompts, and leave the game in the shared toy area for free play with other peers (Liber et al., 2008).
+
+## Prompting strategy
+
+- Graduated time delay: 0 s, then 2, 4, 6, 8, 10 s, raised after 3 good sessions (Liber et al., 2008).
+- Prompt types: tell the step ("Give Sam a turn"), model the words ("Your turn"), point to the next item, or a picture-and-word list of steps (Liber et al., 2008).
+- Peer cue cards for each strategy (Harper et al., 2008).
+
+## Error correction
+
+- No response within 4 s of the prompt: record no response, then help the learner through the step (Liber et al., 2008).
+- Grabs during the peer's turn: block gently, point to the peer and say "(Name)'s turn, wait", then give the turn back quickly ⚑.
+- Gets upset or aggressive: peers step back and ask an adult for help (Harper et al., 2008).
+
+## Reinforcement
+
+- Praise and classroom points for each correct step (Liber et al., 2008).
+- Peers praise attempts enthusiastically ("Great shot!", high five) (Harper et al., 2008).
+- Getting the next turn quickly is a natural reinforcer for waiting. Keep early waits short ⚑.
+
+## Generalization
+
+- New peers and larger groups (Harper et al., 2008; Liber et al., 2008)
+- A different area of the classroom and the playground
+- Popular games at the learner's school (handball, kickball, basketball) (Harper et al., 2008)
+- Board games and group games (see Board and group games) ⚑
+- Maintenance probes at [PLACEHOLDER: intervals]
+
+## Notes for reviewers
+
+_Not published. Remove or resolve these before the program is marked reviewed._
+
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Liber et al. (2008) and Harper et al. (2008), both via BACB ProQuest.
+- Neither study isolated turn-taking. Liber taught a whole play routine that included turns; Harper measured turns and initiations after peer training. Both had 2 or 3 participants. Searches of JABA, BAP, Behav Interv and Behav Modif found no study that targeted turn-taking alone.
+- Waiting for an item an adult controls is already covered in "Accepting no and waiting" (Ghaemmaghami 2016, Hanley 2014).
+- Candidate not read: Lee & Schertz (2020, JADD, doi 10.1007/s10803-019-03979-1), a brief report on turn-taking and joint attention in toddlers (descriptive, not teaching).
