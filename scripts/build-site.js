@@ -26,6 +26,8 @@ const OUT = outIndex >= 0 ? resolve(args[outIndex + 1]) : join(ROOT, "dist/site"
 const REPO = process.env.GITHUB_REPOSITORY || "pradoje/aba-program-library";
 const REPO_URL = `https://github.com/${REPO}`;
 const SITE_NAME = "ABA Program Library";
+// Email shown on the Request page as an alternative to GitHub. Leave null until lalo picks an address.
+const CONTACT_EMAIL = process.env.SITE_CONTACT_EMAIL || null;
 
 // Planned subsections per domain, shown as "Coming: …" on Browse.
 // Keep in sync with ios/ProgramKit/Sources/ProgramKit/BrowseGroups.swift (from content-drafts/goal-list.md).
@@ -50,7 +52,7 @@ function inline(md) {
   let s = esc(md);
   const codes = [];
   s = s.replace(/`([^`]+)`/g, (_, c) => `\u0000${codes.push(c) - 1}\u0000`);
-  s = s.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2">$1</a>');
+  s = s.replace(/\[([^\]]+)\]\(((?:https?:\/\/|[\w-]+\.html)[^\s)]*)\)/g, '<a href="$2">$1</a>');
   s = s.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
   s = s.replace(/(^|[^*\w])\*(?!\s)(.+?)\*(?!\w)/g, "$1<em>$2</em>");
   s = s.replace(/\u0000(\d+)\u0000/g, (_, i) => `<code>${codes[i]}</code>`);
@@ -150,6 +152,7 @@ const ICON = {
   chevronRight: svg('<path d="M9 5l7 7-7 7"/>', "icon chevron"),
   chevronLeft: svg('<path d="M15 5l-7 7 7 7"/>'),
   pencil: svg('<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>'),
+  plus: svg('<circle cx="12" cy="12" r="9"/><path d="M12 8v8"/><path d="M8 12h8"/>'),
   flag: svg('<path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/>'),
 };
 
@@ -188,6 +191,7 @@ const TABS = [
   { id: "search", href: "index.html", label: "Search", icon: ICON.search },
   { id: "browse", href: "browse.html", label: "Browse", icon: ICON.grid },
   { id: "saved", href: "saved.html", label: "Saved", icon: ICON.bookmark },
+  { id: "request", href: "request.html", label: "Request", icon: ICON.plus },
   { id: "about", href: "about.html", label: "About", icon: ICON.info },
 ];
 
@@ -253,7 +257,8 @@ function searchPage(programs) {
 <div class="card-list" id="results">
 ${sorted.map((p) => card(p, "")).join("\n")}
 </div>
-<p class="empty" id="empty"${programs.length ? " hidden" : ""} data-none="${programs.length ? "" : "1"}">${programs.length ? "" : NONE_YET}</p>`;
+<p class="empty" id="empty"${programs.length ? " hidden" : ""} data-none="${programs.length ? "" : "1"}">${programs.length ? "" : NONE_YET}</p>
+<p class="request-cta">Don't see what you need? <a href="request.html">Request a program ›</a></p>`;
   return page({
     title: `${SITE_NAME} · Programs`,
     description: "Free, open ABA skill-acquisition programs with step-by-step protocols and real citations.",
@@ -306,7 +311,8 @@ ${coming.length ? `<p class="coming">Coming: ${esc(coming.join(", "))}</p>` : ""
 <nav class="domain-nav" aria-label="Domains">${DOMAIN_ORDER.map(
       (d) => `<a href="#${domainSlug(d)}"><span>${esc(d)}</span><span class="count">${programs.filter((p) => p.domain === d).length}</span></a>`
     ).join("")}</nav>
-<div class="browse-main">${sections}</div>
+<div class="browse-main">${sections}
+<p class="request-cta">Don't see what you need? <a href="request.html">Request a program ›</a></p></div>
 </div>`,
   });
 }
@@ -360,6 +366,7 @@ function aboutPage(programs, contentVersion) {
 <h2 class="group-header">Contribute</h2>
 <div class="grouped-card">${bulletList([
     `Every program is a Markdown file on GitHub. Use **Suggest an edit** on any program, or read the [contributing guide](${REPO_URL}/blob/main/CONTRIBUTING.md).`,
+    "Need a program that isn't here? [Request a program](request.html).",
     `Found a mistake? [Report a correction](${REPO_URL}/issues/new?template=correction.md).`,
   ])}</div>
 
@@ -372,6 +379,57 @@ function aboutPage(programs, contentVersion) {
     description: "About the ABA Program Library.",
     tab: "about",
     largeTitle: "About",
+    body,
+  });
+}
+
+function requestPage() {
+  const domains = DOMAIN_ORDER.map((d) => `<option>${esc(d)}</option>`).join("");
+  const body = `
+<p class="lead">Is there a skill you'd like a program for? Tell us what learners need, and a BCBA will consider it for the library.</p>
+
+<form class="grouped-form" id="request-form" data-repo="${esc(REPO_URL)}" novalidate>
+  <h2 class="group-header">The program</h2>
+  <div class="grouped-card fields">
+    <label class="field"><span>Skill or goal <em class="req">required</em></span>
+      <input name="name" required maxlength="120" placeholder="For example: Answering yes/no questions"></label>
+    <label class="field"><span>Domain</span>
+      <select name="domain"><option value="">Not sure</option>${domains}</select></label>
+    <label class="field"><span>What should the learner be able to do? <em class="req">required</em></span>
+      <textarea name="what" required rows="4" maxlength="2000" placeholder="Describe the skill in everyday words."></textarea></label>
+    <label class="field"><span>Research you know of <em class="opt">optional</em></span>
+      <textarea name="research" rows="3" maxlength="2000" placeholder="Citations, DOIs or links. Please don't attach PDFs."></textarea></label>
+  </div>
+
+  <h2 class="group-header">About you</h2>
+  <div class="grouped-card fields">
+    <label class="field"><span>Your role <em class="opt">optional</em></span>
+      <select name="role"><option value="">Prefer not to say</option><option>BCBA or BCaBA</option><option>RBT</option><option>Parent or caregiver</option><option>Teacher</option><option>Speech or occupational therapist</option><option>Other</option></select></label>
+    <label class="field"><span>Anything else <em class="opt">optional</em></span>
+      <textarea name="other" rows="3" maxlength="2000"></textarea></label>
+  </div>
+
+  <div class="privacy" role="note">${ICON.shield}<p><strong>Requests are public.</strong> They are posted on GitHub where anyone can read them. Don't include names, photos or any details that could identify a learner or family.</p></div>
+
+  <p class="form-error" id="request-error" role="alert" hidden></p>
+  <button type="submit" class="primary-button">Continue on GitHub</button>
+  <p class="center" id="request-fallback" hidden><a id="request-link" href="#" target="_blank" rel="noopener">GitHub didn't open? Open your request ›</a></p>
+  <p class="fine center">Opens a pre-filled request on GitHub. You'll need a free GitHub account to send it.</p>
+</form>
+
+${CONTACT_EMAIL ? `<h2 class="group-header">Prefer email?</h2><div class="grouped-card"><p>Write to <a href="mailto:${esc(CONTACT_EMAIL)}">${esc(CONTACT_EMAIL)}</a>. Please don't include details that could identify a learner.</p></div>` : ""}
+
+<h2 class="group-header">Before you ask</h2>
+<div class="grouped-card">${bulletList([
+    "Check [Browse](browse.html): planned topics are listed under each domain as \"Coming\".",
+    `See [requests other people have made](${REPO_URL}/issues?q=label%3Anew-program) and add a 👍 to ones you'd use.`,
+    "Requests are reviewed by a BCBA. Not every request becomes a program.",
+  ])}</div>`;
+  return page({
+    title: `${SITE_NAME} · Request a program`,
+    description: "Ask for a new ABA program or goal to be added to the library.",
+    tab: "request",
+    largeTitle: "Request a program",
     body,
   });
 }
@@ -526,6 +584,7 @@ writeFileSync(join(OUT, "index.html"), searchPage(programs));
 writeFileSync(join(OUT, "browse.html"), browsePage(programs));
 writeFileSync(join(OUT, "saved.html"), savedPage(programs));
 writeFileSync(join(OUT, "about.html"), aboutPage(programs, contentVersion));
+writeFileSync(join(OUT, "request.html"), requestPage());
 for (const p of programs) writeFileSync(join(OUT, "programs", `${p.slug}.html`), programPage(p));
 writeFileSync(
   join(OUT, "programs.json"),

@@ -240,7 +240,45 @@
     });
   }
 
+  // ---------- Request a program: open a pre-filled GitHub issue ----------
+  function setupRequest() {
+    var form = document.getElementById("request-form");
+    if (!form) return;
+    var error = document.getElementById("request-error");
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var f = form.elements;
+      var name = f.name.value.trim();
+      var what = f.what.value.trim();
+      if (!name || !what) {
+        error.textContent = "Please fill in the skill or goal and what the learner should be able to do.";
+        error.hidden = false;
+        (name ? f.what : f.name).focus();
+        return;
+      }
+      error.hidden = true;
+      var none = "_Not given_";
+      var body = [
+        "**Program name**", name, "",
+        "**Domain**", f.domain.value || "Not sure", "",
+        "**What the learner would learn to do**", what, "",
+        "**Research you know of (optional)**", f.research.value.trim() || none, "",
+        "**Requester's role**", f.role.value || none, "",
+        "**Anything else**", f.other.value.trim() || none, "",
+        "_Sent from the website's Request a program page._",
+      ].join("\n");
+      var url = form.dataset.repo + "/issues/new?labels=new-program" +
+        "&title=" + encodeURIComponent("New program: " + name) +
+        "&body=" + encodeURIComponent(body);
+      var link = document.getElementById("request-link");
+      link.href = url;
+      document.getElementById("request-fallback").hidden = false;
+      try { window.open(url, "_blank", "noopener"); } catch (err) {}
+    });
+  }
+
   ready(function () {
+    setupRequest();
     setupSearch();
     setupBookmarks();
     setupTabs();

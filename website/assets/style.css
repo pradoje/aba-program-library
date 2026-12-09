@@ -575,3 +575,44 @@ html { scroll-padding-top: 64px; }
 .share-menu button + button { border-top: 0.5px solid var(--separator); }
 .share-menu button:hover { background: var(--fill); }
 .share-menu .icon { color: var(--accent); width: 18px; height: 18px; }
+
+/* Request a program */
+.lead { font-size: 17px; margin-bottom: 4px; }
+.fields { display: flex; flex-direction: column; gap: 14px; padding: 16px; }
+.field { display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 500; }
+.field em { font-style: normal; font-weight: 400; font-size: 13px; color: var(--secondary); margin-left: 4px; }
+.field input, .field select, .field textarea {
+  font: inherit;
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--label);
+  background: var(--fill);
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 12px;
+  width: 100%;
+  resize: vertical;
+}
+.field select { appearance: none; -webkit-appearance: none; background-image: linear-gradient(45deg, transparent 50%, var(--secondary) 50%), linear-gradient(135deg, var(--secondary) 50%, transparent 50%); background-position: calc(100% - 18px) 50%, calc(100% - 13px) 50%; background-size: 5px 5px; background-repeat: no-repeat; padding-right: 32px; }
+.field input:focus, .field select:focus, .field textarea:focus { outline: 3px solid var(--accent-soft); }
+.privacy { display: flex; gap: 10px; margin-top: 16px; padding: 12px; border-radius: 10px; background: var(--pending-bg); color: var(--pending-fg); font-size: 15px; }
+.privacy .icon { width: 20px; height: 20px; margin-top: 1px; }
+.form-error { color: #d70015; font-size: 15px; margin-top: 12px; }
+.primary-button {
+  display: block;
+  width: 100%;
+  margin: 16px 0 8px;
+  border: 0;
+  border-radius: 12px;
+  padding: 14px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.primary-button:hover { filter: brightness(1.08); }
+.request-cta { text-align: center; font-size: 15px; color: var(--secondary); margin: 20px 0 4px; }
+@media (min-width: 1000px) {
+  .page-request .content, .page-request .site-header, .page-request .site-footer { max-width: 860px; }
+}
