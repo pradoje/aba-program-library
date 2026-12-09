@@ -105,4 +105,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** LaLonde 2020 on PMC (open access); Leaf 2016 via BACB journal access (Wiley).
-- **Evidence gap:** no study found that taught part and feature names as the main skill. The sources support the general naming procedure only; part-specific steps are proposed practice.
+- **Evidence gap:** no study found that taught part and feature names as the main skill. The sources support the general naming procedure only; part-specific steps are proposed practice. Second search on 2026-12-09 (PubMed, PMC, Crossref, ERIC, and the BACB journals via Wiley) still found no study of part names. Closest: Madrid & Torres (1986, JABA) used toys with a part removed ("It doesn't have wheels"); it is cited in Negatives.

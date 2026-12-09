@@ -48,6 +48,32 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/18816976/"
   role: Primary study
   summary: Three children with autism were placed near surprising things in a room (a doll hanging from the ceiling, a scary mask) and taught to point, say a comment such as "Look!" or "Wow!", and look back at the adult. Training used most-to-least physical and gesture prompts plus a spoken model, with the wait before the prompt growing by 2 s from 5 s (to no more than 13 s). The adult answered every bid with an excited comment and play. All three children began making these bids on their own.
+- authors: Craft, M. A., Alber, S. R., & Heward, W. L.
+  year: 1998
+  title: "Teaching elementary students with developmental disabilities to recruit teacher attention in a general education classroom: Effects on teacher praise and academic productivity"
+  journal: Journal of Applied Behavior Analysis
+  volume: "31"
+  issue: "3"
+  pages: 399–415
+  doi: 10.1901/jaba.1998.31-399
+  pmid: "9757582"
+  pmcid: PMC1284130
+  url: "https://pubmed.ncbi.nlm.nih.gov/9757582/"
+  role: Primary study
+  summary: Four fourth graders with developmental disabilities had two 20-minute lessons on when, how and how often to get the class teacher's attention during seat work. They were taught to go up when the work was about half done and when it was finished, to wait until the teacher was free and noticed them, and then to say something about their work ("How am I doing?", "Look, I'm all finished!"), two or three times a period. Lessons used modeling, think-aloud, role play (including the teacher ignoring them or saying "wait") and praise, with a reminder and three check boxes on the worksheet each morning and a small prize at the end of the day, later given only some of the time. All four asked for attention more often, got more praise and finished more work.
+- authors: Plavnick, J. B., & Ferreri, S. J.
+  year: 2011
+  title: Establishing verbal repertoires in children with autism using function-based video modeling
+  journal: Journal of Applied Behavior Analysis
+  volume: "44"
+  issue: "4"
+  pages: 747–766
+  doi: 10.1901/jaba.2011.44-747
+  pmid: "22219527"
+  pmcid: PMC3251279
+  url: "https://pubmed.ncbi.nlm.nih.gov/22219527/"
+  role: Primary study
+  summary: Four children with autism (4.5 to 6.5 years) who did not yet talk first had a test of what their gestures were for; for one child the gestures got adult attention. Each child then watched short phone videos of a peer asking an adult for something and getting it, right before the same situation was set up (for attention, the adult sat about a meter away doing paperwork while the child had low-interest toys). Children learned the requests whose videos matched what their gestures were for, and used them in class with new materials, but mostly did not learn the unmatched requests. The child whose gestures were for attention learned picture-exchange requests rather than spoken ones.
 status: draft
 reviewedBy: "[PLACEHOLDER]"
 reviewedDate: "[PLACEHOLDER]"
@@ -70,6 +96,9 @@ When the learner wants an adult or peer to look at something, notice them, or li
 6. **Lengthen the wait.** After two responses in a row (prompted or independent), add 2 s to the wait before prompting. Taylor & Hoch (2008) never went past 13 s.
 7. **Teach "when not to."** If the learner points out something ordinary (a book on its shelf), say it's not something to talk about and guide them toward something that is (Taylor & Hoch, 2008) ⚑.
 8. **Add other attention forms** once "Look!" is independent: "Watch me" before a skill, saying a person's name and waiting for them to look, a gentle shoulder tap. Teach each the same way, with the adult turned slightly away or busy so the learner has to get their attention ⚑ (common practice; not tested in the source).
+9. **If the learner does not talk yet, try a short video model.** Set up the moment (you sit about a meter away doing paperwork while the learner has low-interest toys). Right before it, show a 15–30 s video of a peer getting an adult's attention and the adult responding. Then respond to the learner's request the same way. Plavnick and Ferreri (2011) found children learned the requests that matched what their own gestures were for; for the child whose gestures sought attention, a picture card worked when speech did not.
+10. **School-age learners: teach when, how and how often.** In two short lessons, explain why to ask (help, feedback, getting more done), then model with a think-aloud ("I'm half done. Is the teacher busy? No. I'll raise my hand."). Teach: ask when the work is about half done and when it is finished; check the adult is not busy; raise a hand or go to the desk, wait to be noticed, then say something about the work ("How am I doing?", "Look, I'm all finished!"); ask two or three times, not more. Role-play the adult praising, ignoring, or saying "wait" (Craft et al., 1998).
+11. **Prompt and check in.** Before the work period, remind the learner and draw three small boxes on the page to tick each time they ask. At the end of the day, ask how many times they asked; praise one time and give a small prize for two or three. Then give the prize only some days (a draw from cards), and finally stop the reminder and prize (Craft et al., 1998).
 
 ## Prompting strategy
 
@@ -88,6 +117,7 @@ When the learner wants an adult or peer to look at something, notice them, or li
 
 - Attention is the reinforcer: look, smile, comment enthusiastically and add physical play the learner likes.
 - Respond to every appropriate bid while the skill is new ⚑.
+- For school-age learners, a small prize at an end-of-day check for asking two or three times, later on only some days (Craft et al., 1998). In that study about half to four in five requests got praise; the rest got help with the work.
 - If attention alone is not motivating enough, pair it with preferred items and fade those out ⚑.
 
 ## Generalization
@@ -95,6 +125,8 @@ When the learner wants an adult or peer to look at something, notice them, or li
 - Different adults, siblings and peers
 - Different rooms and outings (park, store)
 - Natural moments (an airplane overhead, a finished drawing)
+- Classrooms: find out how that teacher expects to be approached (hand up vs. going to the desk) and teach that form; if you can't, teach several (Craft et al., 1998)
+- Videos that include the learner's own teacher as the adult (Plavnick & Ferreri, 2011)
 - Maintenance probes at [PLACEHOLDER: intervals] ⚑
 
 ## Notes for reviewers
@@ -103,5 +135,6 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Taylor & Hoch (2008) open access on PMC on 2026-12-09.
-- Evidence gap: Taylor & Hoch is a joint attention study ("Look!" bids about objects). No accessible study was found that teaches "Watch me," name-calling or shoulder taps as attention requests. Craft et al. (1998, JABA, doi 10.1901/jaba.1998.31-399, recruiting teacher attention) and Plavnick & Ferreri (2011, JABA, PMC3251279, function-based video modeling including attention requests) are candidates for a second source; Craft is a scanned PDF on PMC and was not read.
+- ADDED 2026-12-09 (needs lalo's OK): Craft et al. (1998, read in full via BACB/Wiley) for steps 10–11; Plavnick & Ferreri (2011, read on PMC) for step 9. Craft's learners were 10–11-year-olds with developmental disabilities, not autism specifically.
+- Evidence gap: no study found that teaches "Watch me," name-calling or shoulder taps as attention requests (step 8 stays ⚑).
 - Overlap: Showing and sharing interest (Social) covers joint attention more broadly; consider whether this program should focus on attention requests only.

@@ -57,6 +57,17 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/35719426/"
   role: Primary study
   summary: Three boys with autism learned color + object names (uncommon colors such as olive or moss) or animal + action names. Teaching the single words and the combinations together in the same session led to the most untaught combinations for two of three boys; teaching single words first needed more rounds. Teaching used an immediate model, then a 5-s wait, with richer rewards for unprompted answers once the learner was 40% correct.
+- authors: Ruffo, M. L., & Carroll, R. A.
+  year: 2025
+  title: Teaching tacts of tactile stimuli to children with autism spectrum disorder
+  journal: Behavioral Interventions
+  volume: "40"
+  issue: "3"
+  pages: e70023
+  doi: 10.1002/bin.70023
+  url: "https://onlinelibrary.wiley.com/doi/10.1002/bin.70023"
+  role: Primary study
+  summary: Three children with autism (3 to 4 years) learned 11 touch words (rough, smooth, bumpy, squishy, sticky, soft, warm, cold, pokey, grainy, hairy), two words per set with three objects each. They felt each object while seeing it, then heard "How does it feel?" with an immediate spoken model, later a 5-s wait. Correct answers earned praise and a preferred item. Regular checks with the object hidden in a box (felt but not seen) showed all three children named the feel without seeing it, without extra teaching, and kept the words for up to 4 weeks.
 status: draft
 reviewedBy: "[PLACEHOLDER]"
 reviewedDate: "[PLACEHOLDER]"
@@ -74,12 +85,13 @@ The learner will describe objects with describing words, alone and combined with
 1. **Teach in pairs of opposites** (big/little, wet/dry) using two objects that differ only in that feature, so the learner must attend to the feature ⚑.
 2. **Ask a feature question** ("What size?" "How does it feel?") or present the object and wait.
 3. **Touch words: let the learner feel it.** Rajagopal et al. (2021) taught words such as soft and prickly from touch alone, with the object out of view, so the answer depended on the feel rather than the look.
-4. **Combine with object names using a grid.** Set up a small grid (describing words × objects) and teach only some cells, then test the rest. Teaching single words and combinations in the same session produced the most untaught combinations for two of three learners in Bergmann et al. (2022), who used color words with objects ⚑.
-5. **Probe untaught combinations** without prompts before adding new words.
+4. **Touch words while seeing the object also work.** Ruffo and Carroll (2025) taught two touch words at a time (for example squishy and bumpy, three objects each): the learner felt the object for about 3 s while seeing it, then heard "How does it feel?". Check every few sessions with the object hidden in a box the learner reaches into; in that study the children named the feel without seeing it, with no extra teaching. Keep warm and cold objects in separate hot/cold bags.
+5. **Combine with object names using a grid.** Set up a small grid (describing words × objects) and teach only some cells, then test the rest. Teaching single words and combinations in the same session produced the most untaught combinations for two of three learners in Bergmann et al. (2022), who used color words with objects ⚑.
+6. **Probe untaught combinations** without prompts before adding new words.
 
 ## Prompting strategy
 
-- Spoken model, immediate at first, then a 5-s wait (Rajagopal et al., 2021; Bergmann et al., 2022).
+- Spoken model, immediate at first, then a 5-s wait (Rajagopal et al., 2021; Bergmann et al., 2022; Ruffo & Carroll, 2025, who moved to the 5-s wait after two sessions with at least 90% correct repeats).
 - For combinations, model the full phrase ("big ball").
 
 ## Error correction
@@ -104,4 +116,5 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Rajagopal 2021 via BACB journal access (Wiley); Bergmann 2022 on PMC (open access).
+- ADDED 2026-12-09 (needs lalo's OK): Ruffo & Carroll (2025, Behav Interv, read in full via BACB/Wiley) for step 4: 11 touch words, rough, smooth, bumpy, squishy, sticky, soft, warm, cold, pokey, grainy, hairy. Not in PubMed; DOI checked on Crossref.
 - **Evidence gap:** size and state words (big, broken, full) were not studied in the sources read. Rajagopal covers touch words; Bergmann covers color + object combinations. Opposite-pair teaching is proposed practice. Comparisons (bigger, biggest) are in the Grammar subsection.

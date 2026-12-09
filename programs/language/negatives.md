@@ -71,6 +71,19 @@ sources:
   url: "https://doi.org/10.1002/jaba.367"
   role: Review
   summary: This review notes that learning "same" does not guarantee learning "different," and that few applied studies teach difference. It suggests a sequence that starts with picking the odd one out (easier with many identical items and one different one, placed close together), then choosing or saying "same" or "different" for pairs, then saying how two things are the same or different by feature, use or group, using many examples and mixing the two cues.
+- authors: Madrid, D., & Torres, I.
+  year: 1986
+  title: "An experimental approach to language training in second language acquisition: Focus on negation"
+  journal: Journal of Applied Behavior Analysis
+  volume: "19"
+  issue: "2"
+  pages: 203–208
+  doi: 10.1901/jaba.1986.19-203
+  pmid: "16795694"
+  pmcid: PMC1308059
+  url: "https://pubmed.ncbi.nlm.nih.gov/16795694/"
+  role: Primary study
+  summary: "Twenty-four 4-year-olds from Spanish and English speaking homes were taught to say what a toy did not have. The adult showed a whole toy (\"This is a car with wheels\"), then the same toy with a part removed, and asked \"What is wrong with this car?\" If the child did not answer within 10 s, the adult modeled \"It does not have wheels\" for the child to repeat, and praised correct answers. Children answered correctly with new, untaught toys. Children with weaker English did better when both languages were taught together."
 status: draft
 reviewedBy: "[PLACEHOLDER]"
 reviewedDate: "[PLACEHOLDER]"
@@ -90,7 +103,8 @@ The learner will use "no", "not", "don't" and "isn't" correctly to refuse items 
 3. **Expand "no" to "not".** After a correct "no" to "Is this a dog?", ask "What is it not?" or model "Not a dog" ⚑.
 4. **Teach "don't want" for refusals.** When offering a non-preferred item, model "I don't want ___" and remove the item when the learner says it ⚑.
 5. **Teach "isn't" in sentences.** Show a picture and say a wrong label; model "That isn't a dog, it's a cat" ⚑.
-6. **Teach in several small sets.** Use a few items per set and test untaught items before adding another set; Speckman et al. (2012) found several sets were needed before a word form showed up in new examples ⚑.
+6. **Teach "doesn't have" with a missing part.** Show a whole toy and say "This is a car with wheels." Then show the same toy with a part removed and ask "What's wrong with this car?" If there is no answer in 10 s, model "It doesn't have wheels" for the learner to repeat, and praise. Test with different toys (Madrid & Torres, 1986).
+7. **Teach in several small sets.** Use a few items per set and test untaught items before adding another set; Speckman et al. (2012) found several sets were needed before a word form showed up in new examples ⚑.
 
 ## Prompting strategy
 
@@ -119,4 +133,5 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - ADDED 2026-12-09 (needs lalo's OK): Ming & Stewart (2017, JABA review, read in full via lalo's BACB access) for the listening-first "not" step.
+- ADDED 2026-12-09 (needs lalo's OK): Madrid & Torres (1986, JABA, read in full via BACB/Wiley) for step 6. Participants were typically developing bilingual 4-year-olds, not autistic learners.
 - **Evidence gap:** no behavioral study teaching "not", "don't" or "isn't" was found in PMC searches on 2026-12-09. Shillingsburg et al. (2009) supports "no" only; later steps apply the multiple-exemplar method of Speckman et al. (2012) and are marked ⚑.

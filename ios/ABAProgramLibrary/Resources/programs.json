@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": "6a9f4cfa306a",
+  "contentVersion": "553114086db4",
   "programs": [
     {
       "id": "prog-answering-wh-questions-001",
@@ -256,6 +256,36 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/18816976/",
           "role": "Primary study",
           "summary": "Three children with autism were placed near surprising things in a room (a doll hanging from the ceiling, a scary mask) and taught to point, say a comment such as \"Look!\" or \"Wow!\", and look back at the adult. Training used most-to-least physical and gesture prompts plus a spoken model, with the wait before the prompt growing by 2 s from 5 s (to no more than 13 s). The adult answered every bid with an excited comment and play. All three children began making these bids on their own."
+        },
+        {
+          "authors": "Craft, M. A., Alber, S. R., & Heward, W. L.",
+          "year": "1998",
+          "title": "Teaching elementary students with developmental disabilities to recruit teacher attention in a general education classroom: Effects on teacher praise and academic productivity",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "31",
+          "issue": "3",
+          "pages": "399–415",
+          "doi": "10.1901/jaba.1998.31-399",
+          "pmid": "9757582",
+          "pmcid": "PMC1284130",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9757582/",
+          "role": "Primary study",
+          "summary": "Four fourth graders with developmental disabilities had two 20-minute lessons on when, how and how often to get the class teacher's attention during seat work. They were taught to go up when the work was about half done and when it was finished, to wait until the teacher was free and noticed them, and then to say something about their work (\"How am I doing?\", \"Look, I'm all finished!\"), two or three times a period. Lessons used modeling, think-aloud, role play (including the teacher ignoring them or saying \"wait\") and praise, with a reminder and three check boxes on the worksheet each morning and a small prize at the end of the day, later given only some of the time. All four asked for attention more often, got more praise and finished more work."
+        },
+        {
+          "authors": "Plavnick, J. B., & Ferreri, S. J.",
+          "year": "2011",
+          "title": "Establishing verbal repertoires in children with autism using function-based video modeling",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "44",
+          "issue": "4",
+          "pages": "747–766",
+          "doi": "10.1901/jaba.2011.44-747",
+          "pmid": "22219527",
+          "pmcid": "PMC3251279",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22219527/",
+          "role": "Primary study",
+          "summary": "Four children with autism (4.5 to 6.5 years) who did not yet talk first had a test of what their gestures were for; for one child the gestures got adult attention. Each child then watched short phone videos of a peer asking an adult for something and getting it, right before the same situation was set up (for attention, the adult sat about a meter away doing paperwork while the child had low-interest toys). Children learned the requests whose videos matched what their gestures were for, and used them in class with new materials, but mostly did not learn the unmatched requests. The child whose gestures were for attention learned picture-exchange requests rather than spoken ones."
         }
       ],
       "contributors": [],
@@ -264,11 +294,11 @@
       "reviewedDate": "[PLACEHOLDER]",
       "version": "0.1",
       "goal": "When the learner wants an adult or peer to look at something, notice them, or listen, they will get that person's attention appropriately (a word such as \"Look!\" or the person's name, a gentle tap, pointing) and check that the person is looking, instead of grabbing, yelling or problem behavior. This happens across people, settings and situations.",
-      "teachingProcedure": "1. **Set up reasons to share.** Place interesting or unusual items around the room: things the learner has never seen, or familiar things in odd places (a bike upside down, a toy horse wearing a wig). Change them often so they stay interesting (Taylor & Hoch, 2008).\n2. **Baseline.** Bring the learner into the room and wait 1 minute. Respond with an excited social comment to any bid the learner makes about an interesting item. Record how many items the learner tries to show you (Taylor & Hoch, 2008).\n3. **Teach responding first if needed.** If the learner does not yet follow a point, teach that first (point, say \"Look!\", prompt the learner to look, then to look back at you).\n4. **Teach the learner to start the bid.** Walk with the learner to within about 50 cm of an item and wait 5 s. If no bid, use most-to-least prompts: guide the learner's hand to point, give a spoken model (\"Say 'Look!'\"), and prompt them to look back at you (Taylor & Hoch, 2008).\n5. **Respond warmly every time.** As soon as the learner bids (prompted or not), look where they point and answer with an enthusiastic comment plus play (\"Yes, the doll is upside down, that's so silly!\" and tickles).\n6. **Lengthen the wait.** After two responses in a row (prompted or independent), add 2 s to the wait before prompting. Taylor & Hoch (2008) never went past 13 s.\n7. **Teach \"when not to.\"** If the learner points out something ordinary (a book on its shelf), say it's not something to talk about and guide them toward something that is (Taylor & Hoch, 2008) ⚑.\n8. **Add other attention forms** once \"Look!\" is independent: \"Watch me\" before a skill, saying a person's name and waiting for them to look, a gentle shoulder tap. Teach each the same way, with the adult turned slightly away or busy so the learner has to get their attention ⚑ (common practice; not tested in the source).",
+      "teachingProcedure": "1. **Set up reasons to share.** Place interesting or unusual items around the room: things the learner has never seen, or familiar things in odd places (a bike upside down, a toy horse wearing a wig). Change them often so they stay interesting (Taylor & Hoch, 2008).\n2. **Baseline.** Bring the learner into the room and wait 1 minute. Respond with an excited social comment to any bid the learner makes about an interesting item. Record how many items the learner tries to show you (Taylor & Hoch, 2008).\n3. **Teach responding first if needed.** If the learner does not yet follow a point, teach that first (point, say \"Look!\", prompt the learner to look, then to look back at you).\n4. **Teach the learner to start the bid.** Walk with the learner to within about 50 cm of an item and wait 5 s. If no bid, use most-to-least prompts: guide the learner's hand to point, give a spoken model (\"Say 'Look!'\"), and prompt them to look back at you (Taylor & Hoch, 2008).\n5. **Respond warmly every time.** As soon as the learner bids (prompted or not), look where they point and answer with an enthusiastic comment plus play (\"Yes, the doll is upside down, that's so silly!\" and tickles).\n6. **Lengthen the wait.** After two responses in a row (prompted or independent), add 2 s to the wait before prompting. Taylor & Hoch (2008) never went past 13 s.\n7. **Teach \"when not to.\"** If the learner points out something ordinary (a book on its shelf), say it's not something to talk about and guide them toward something that is (Taylor & Hoch, 2008) ⚑.\n8. **Add other attention forms** once \"Look!\" is independent: \"Watch me\" before a skill, saying a person's name and waiting for them to look, a gentle shoulder tap. Teach each the same way, with the adult turned slightly away or busy so the learner has to get their attention ⚑ (common practice; not tested in the source).\n9. **If the learner does not talk yet, try a short video model.** Set up the moment (you sit about a meter away doing paperwork while the learner has low-interest toys). Right before it, show a 15–30 s video of a peer getting an adult's attention and the adult responding. Then respond to the learner's request the same way. Plavnick and Ferreri (2011) found children learned the requests that matched what their own gestures were for; for the child whose gestures sought attention, a picture card worked when speech did not.\n10. **School-age learners: teach when, how and how often.** In two short lessons, explain why to ask (help, feedback, getting more done), then model with a think-aloud (\"I'm half done. Is the teacher busy? No. I'll raise my hand.\"). Teach: ask when the work is about half done and when it is finished; check the adult is not busy; raise a hand or go to the desk, wait to be noticed, then say something about the work (\"How am I doing?\", \"Look, I'm all finished!\"); ask two or three times, not more. Role-play the adult praising, ignoring, or saying \"wait\" (Craft et al., 1998).\n11. **Prompt and check in.** Before the work period, remind the learner and draw three small boxes on the page to tick each time they ask. At the end of the day, ask how many times they asked; praise one time and give a small prize for two or three. Then give the prize only some days (a draw from cards), and finally stop the reminder and prize (Craft et al., 1998).",
       "promptingStrategy": "- Most-to-least: physical guidance to point → gesture → spoken model of the comment → independent (Taylor & Hoch, 2008).\n- Progressive delay: start at 5 s, add 2 s after two responses in a row.\n- If prompts do not work after about 3 days, try a written or picture cue card (\"Talk about what you see\") with boxes to check off and a preferred item at the end; Taylor & Hoch (2008) used this for one learner.\n- Prompt the look back to the adult with an exaggerated gesture from the item to your eyes.",
       "errorCorrection": "- **No bid within the delay:** prompt as above, then respond warmly.\n- **Inappropriate bids** (grabbing a face, yelling): do not respond to the inappropriate form; prompt the target form and respond to that ⚑.\n- **Bids about ordinary things over and over:** briefly redirect to something worth sharing (Taylor & Hoch, 2008).",
-      "reinforcement": "- Attention is the reinforcer: look, smile, comment enthusiastically and add physical play the learner likes.\n- Respond to every appropriate bid while the skill is new ⚑.\n- If attention alone is not motivating enough, pair it with preferred items and fade those out ⚑.",
-      "generalization": "- Different adults, siblings and peers\n- Different rooms and outings (park, store)\n- Natural moments (an airplane overhead, a finished drawing)\n- Maintenance probes at [PLACEHOLDER: intervals] ⚑"
+      "reinforcement": "- Attention is the reinforcer: look, smile, comment enthusiastically and add physical play the learner likes.\n- Respond to every appropriate bid while the skill is new ⚑.\n- For school-age learners, a small prize at an end-of-day check for asking two or three times, later on only some days (Craft et al., 1998). In that study about half to four in five requests got praise; the rest got help with the work.\n- If attention alone is not motivating enough, pair it with preferred items and fade those out ⚑.",
+      "generalization": "- Different adults, siblings and peers\n- Different rooms and outings (park, store)\n- Natural moments (an airplane overhead, a finished drawing)\n- Classrooms: find out how that teacher expects to be approached (hand up vs. going to the desk) and teach that form; if you can't, teach several (Craft et al., 1998)\n- Videos that include the learner's own teacher as the adult (Plavnick & Ferreri, 2011)\n- Maintenance probes at [PLACEHOLDER: intervals] ⚑"
     },
     {
       "id": "prog-asking-for-clarification-001",
@@ -901,6 +931,19 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/35719426/",
           "role": "Primary study",
           "summary": "Three boys with autism learned color + object names (uncommon colors such as olive or moss) or animal + action names. Teaching the single words and the combinations together in the same session led to the most untaught combinations for two of three boys; teaching single words first needed more rounds. Teaching used an immediate model, then a 5-s wait, with richer rewards for unprompted answers once the learner was 40% correct."
+        },
+        {
+          "authors": "Ruffo, M. L., & Carroll, R. A.",
+          "year": "2025",
+          "title": "Teaching tacts of tactile stimuli to children with autism spectrum disorder",
+          "journal": "Behavioral Interventions",
+          "volume": "40",
+          "issue": "3",
+          "pages": "e70023",
+          "doi": "10.1002/bin.70023",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/bin.70023",
+          "role": "Primary study",
+          "summary": "Three children with autism (3 to 4 years) learned 11 touch words (rough, smooth, bumpy, squishy, sticky, soft, warm, cold, pokey, grainy, hairy), two words per set with three objects each. They felt each object while seeing it, then heard \"How does it feel?\" with an immediate spoken model, later a 5-s wait. Correct answers earned praise and a preferred item. Regular checks with the object hidden in a box (felt but not seen) showed all three children named the feel without seeing it, without extra teaching, and kept the words for up to 4 weeks."
         }
       ],
       "contributors": [],
@@ -909,8 +952,8 @@
       "reviewedDate": "[PLACEHOLDER]",
       "version": "0.1",
       "goal": "The learner will describe objects with describing words, alone and combined with the object name, including combinations that were not directly taught.",
-      "teachingProcedure": "1. **Teach in pairs of opposites** (big/little, wet/dry) using two objects that differ only in that feature, so the learner must attend to the feature ⚑.\n2. **Ask a feature question** (\"What size?\" \"How does it feel?\") or present the object and wait.\n3. **Touch words: let the learner feel it.** Rajagopal et al. (2021) taught words such as soft and prickly from touch alone, with the object out of view, so the answer depended on the feel rather than the look.\n4. **Combine with object names using a grid.** Set up a small grid (describing words × objects) and teach only some cells, then test the rest. Teaching single words and combinations in the same session produced the most untaught combinations for two of three learners in Bergmann et al. (2022), who used color words with objects ⚑.\n5. **Probe untaught combinations** without prompts before adding new words.",
-      "promptingStrategy": "- Spoken model, immediate at first, then a 5-s wait (Rajagopal et al., 2021; Bergmann et al., 2022).\n- For combinations, model the full phrase (\"big ball\").",
+      "teachingProcedure": "1. **Teach in pairs of opposites** (big/little, wet/dry) using two objects that differ only in that feature, so the learner must attend to the feature ⚑.\n2. **Ask a feature question** (\"What size?\" \"How does it feel?\") or present the object and wait.\n3. **Touch words: let the learner feel it.** Rajagopal et al. (2021) taught words such as soft and prickly from touch alone, with the object out of view, so the answer depended on the feel rather than the look.\n4. **Touch words while seeing the object also work.** Ruffo and Carroll (2025) taught two touch words at a time (for example squishy and bumpy, three objects each): the learner felt the object for about 3 s while seeing it, then heard \"How does it feel?\". Check every few sessions with the object hidden in a box the learner reaches into; in that study the children named the feel without seeing it, with no extra teaching. Keep warm and cold objects in separate hot/cold bags.\n5. **Combine with object names using a grid.** Set up a small grid (describing words × objects) and teach only some cells, then test the rest. Teaching single words and combinations in the same session produced the most untaught combinations for two of three learners in Bergmann et al. (2022), who used color words with objects ⚑.\n6. **Probe untaught combinations** without prompts before adding new words.",
+      "promptingStrategy": "- Spoken model, immediate at first, then a 5-s wait (Rajagopal et al., 2021; Bergmann et al., 2022; Ruffo & Carroll, 2025, who moved to the 5-s wait after two sessions with at least 90% correct repeats).\n- For combinations, model the full phrase (\"big ball\").",
       "errorCorrection": "- Model the correct word or phrase and have the learner repeat it ⚑.\n- For touch words, briefly pause and restart the touch, then model (Rajagopal et al., 2021).",
       "reinforcement": "- Praise and a preferred item for correct unprompted answers; praise for prompted answers (Bergmann et al., 2022, used this split once unprompted answers reached about 40%).",
       "generalization": "- New objects with the same feature (touch words generalized to new objects in Rajagopal et al., 2021)\n- New describing words generally need direct teaching (new sensations did not generalize in that study)\n- Everyday use: \"The soup is hot\", \"My shirt is wet\" ⚑\n- Maintenance probes at [PLACEHOLDER: intervals] ⚑"
@@ -2374,6 +2417,21 @@
           "url": "https://doi.org/10.1002/jaba.367",
           "role": "Review",
           "summary": "This review notes that learning \"same\" does not guarantee learning \"different,\" and that few applied studies teach difference. It suggests a sequence that starts with picking the odd one out (easier with many identical items and one different one, placed close together), then choosing or saying \"same\" or \"different\" for pairs, then saying how two things are the same or different by feature, use or group, using many examples and mixing the two cues."
+        },
+        {
+          "authors": "Madrid, D., & Torres, I.",
+          "year": "1986",
+          "title": "An experimental approach to language training in second language acquisition: Focus on negation",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "19",
+          "issue": "2",
+          "pages": "203–208",
+          "doi": "10.1901/jaba.1986.19-203",
+          "pmid": "16795694",
+          "pmcid": "PMC1308059",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16795694/",
+          "role": "Primary study",
+          "summary": "Twenty-four 4-year-olds from Spanish and English speaking homes were taught to say what a toy did not have. The adult showed a whole toy (\"This is a car with wheels\"), then the same toy with a part removed, and asked \"What is wrong with this car?\" If the child did not answer within 10 s, the adult modeled \"It does not have wheels\" for the child to repeat, and praised correct answers. Children answered correctly with new, untaught toys. Children with weaker English did better when both languages were taught together."
         }
       ],
       "contributors": [],
@@ -2382,7 +2440,7 @@
       "reviewedDate": "[PLACEHOLDER]",
       "version": "0.1",
       "goal": "The learner will use \"no\", \"not\", \"don't\" and \"isn't\" correctly to refuse items and to say what something is not, including with untaught items, with different adults.",
-      "teachingProcedure": "1. **Make sure \"no\" is solid.** The learner should say \"no\" when offered something they do not want and when shown a wrong label (\"Is this a dog?\" for a cat). Shillingsburg et al. (2009) found these must be taught separately; see the Yes and no program.\n2. **Teach \"not\" by listening first.** Put out several of one item and one different item and ask \"Find the one that is not a ___\". Start with many matching items and one odd one, then use fewer. Ming and Stewart (2017) describe picking the odd one out as an easier first step toward difference and \"not\" ⚑.\n3. **Expand \"no\" to \"not\".** After a correct \"no\" to \"Is this a dog?\", ask \"What is it not?\" or model \"Not a dog\" ⚑.\n4. **Teach \"don't want\" for refusals.** When offering a non-preferred item, model \"I don't want ___\" and remove the item when the learner says it ⚑.\n5. **Teach \"isn't\" in sentences.** Show a picture and say a wrong label; model \"That isn't a dog, it's a cat\" ⚑.\n6. **Teach in several small sets.** Use a few items per set and test untaught items before adding another set; Speckman et al. (2012) found several sets were needed before a word form showed up in new examples ⚑.",
+      "teachingProcedure": "1. **Make sure \"no\" is solid.** The learner should say \"no\" when offered something they do not want and when shown a wrong label (\"Is this a dog?\" for a cat). Shillingsburg et al. (2009) found these must be taught separately; see the Yes and no program.\n2. **Teach \"not\" by listening first.** Put out several of one item and one different item and ask \"Find the one that is not a ___\". Start with many matching items and one odd one, then use fewer. Ming and Stewart (2017) describe picking the odd one out as an easier first step toward difference and \"not\" ⚑.\n3. **Expand \"no\" to \"not\".** After a correct \"no\" to \"Is this a dog?\", ask \"What is it not?\" or model \"Not a dog\" ⚑.\n4. **Teach \"don't want\" for refusals.** When offering a non-preferred item, model \"I don't want ___\" and remove the item when the learner says it ⚑.\n5. **Teach \"isn't\" in sentences.** Show a picture and say a wrong label; model \"That isn't a dog, it's a cat\" ⚑.\n6. **Teach \"doesn't have\" with a missing part.** Show a whole toy and say \"This is a car with wheels.\" Then show the same toy with a part removed and ask \"What's wrong with this car?\" If there is no answer in 10 s, model \"It doesn't have wheels\" for the learner to repeat, and praise. Test with different toys (Madrid & Torres, 1986).\n7. **Teach in several small sets.** Use a few items per set and test untaught items before adding another set; Speckman et al. (2012) found several sets were needed before a word form showed up in new examples ⚑.",
       "promptingStrategy": "- Full spoken model of the answer, faded to the first sound, then no help (Shillingsburg et al., 2009).\n- Spoken model of the whole phrase to repeat (Speckman et al., 2012).",
       "errorCorrection": "- After an error, model the correct answer, have the learner repeat it, and present the trial again (Shillingsburg et al., 2009; Speckman et al., 2012) ⚑.",
       "reinforcement": "- For refusals, removing the unwanted item is the natural reinforcer (Shillingsburg et al., 2009, for \"no\" to offered items).\n- Praise and preferred items or tokens for correct answers on labeling trials (Speckman et al., 2012).",
