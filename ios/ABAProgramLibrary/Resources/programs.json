@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": "b5342eab7a0f",
+  "contentVersion": "3a0ef7f94b35",
   "programs": [
     {
       "id": "prog-answering-wh-questions-001",
@@ -6696,6 +6696,113 @@
       "generalization": "- New activities shown with new photos (Akers et al., 2016)\n- Other playgrounds and parks; recess with peers\n- Family games (Lambert et al., 2016 involved the father and brother)\n- Fade the schedule over time; Akers et al. (2016) did not, and activity dropped when it was removed ⚑\n- Maintenance checks at [PLACEHOLDER: intervals] ⚑"
     },
     {
+      "id": "prog-board-and-group-games-001",
+      "title": "Board and Group Games",
+      "slug": "board-and-group-games",
+      "domain": "Play",
+      "subsection": "Playing with others",
+      "skillType": [
+        "Play",
+        "Social"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Social Behavior & Social Play",
+          "level": "3"
+        },
+        {
+          "tool": "VB-MAPP",
+          "area": "Classroom Routines & Group Skills",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Play and Leisure"
+        }
+      ],
+      "summary": "Teaches the learner to play board games and group games with rules (hide-and-seek, circle and parachute games, follow-the-leader games), using step lists for each game, linked schedules, and \"cool versus not cool\" demonstrations with role-play.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Takes turns and waits with an adult (see \"Taking turns and waiting\") ⚑",
+        "For schedule options: follows a picture schedule, picks 1 of 2 choices, and matches photos to places (Brodhead et al., 2014)",
+        "For the cool versus not cool option: talks in sentences and can say why something is or isn't OK (Leaf et al., 2016)"
+      ],
+      "materials": [
+        "Board games with a clear start and end, and group games the learner's classmates play",
+        "A step list (task analysis) for each game",
+        "Optional: linked schedule binders for each player, with photos of places and short scripts on a wrist strip (Brodhead et al., 2014)",
+        "Optional: a points chart or \"behavior thermometer\" for group feedback (Leaf et al., 2016)",
+        "Data sheet (game steps done correctly without prompts)"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: does at least 80% of a game's steps without prompts on 3 checks in a row, with rules stated only at the start and no prompts or rewards during the check (Leaf et al., 2016 used 3 checks in a row; Brodhead et al., 2014 used 80%).",
+      "targets": [
+        "Plays a two-player board game from setup to cleanup (Betz et al., 2008)",
+        "Plays hide-and-seek as hider and seeker, saying the game lines (\"Go hide!\", \"I found you!\") (Brodhead et al., 2014)",
+        "Plays a circle or call-and-run game (runs to the middle when their group is called) (Leaf et al., 2016)",
+        "Plays a parachute game (runs under when their name is called) (Leaf et al., 2016)",
+        "Follows rules for winning and losing politely (see \"Losing a game\") ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Brodhead, M. T., Higbee, T. S., Pollard, J. S., Akers, J. S., & Gerencser, K. R.",
+          "year": "2014",
+          "title": "The use of linked activity schedules to teach children with autism to play hide-and-seek",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "47",
+          "issue": "3",
+          "pages": "645–650",
+          "doi": "10.1002/jaba.145",
+          "pmid": "24905481",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24905481/",
+          "role": "Primary study",
+          "summary": "Six autistic children (3 to 5) who already used schedules played hide-and-seek with linked binders: pages switched between hider and seeker, showing where to hide or which places to search, plus scripts (\"Go hide!\", \"I found you!\") on a wrist strip that were faded word by word. Correct play went from none to 80% or more in 7 to 10 sessions and held with new orders and hiding places, but dropped when the schedules were removed."
+        },
+        {
+          "authors": "Leaf, J. A., Leaf, J. B., Milne, C., Townley-Cochran, D., Oppenheim-Leaf, M. L., Cihon, J. H., Taubman, M., McEachin, J., & Leaf, R.",
+          "year": "2016",
+          "title": "The effects of the cool versus not cool procedure to teach social game play to individuals diagnosed with autism spectrum disorder",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "9",
+          "issue": "1",
+          "pages": "34–49",
+          "doi": "10.1007/s40617-016-0112-5",
+          "pmid": "27606237",
+          "pmcid": "PMC4788648",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27606237/",
+          "role": "Primary study",
+          "summary": "In a social skills group, eight autistic children who held conversations were taught three group games (a hide-the-toy game, a call-and-run fruit game, and a parachute game). The teacher showed the \"cool\" (correct) and \"not cool\" way, the children said which it was and why, then each child role-played with feedback. Checks gave only the rules, with no prompts or rewards. Seven of eight mastered all three games, and all kept what they learned."
+        },
+        {
+          "authors": "Betz, A., Higbee, T. S., & Reagon, K. A.",
+          "year": "2008",
+          "title": "Using joint activity schedules to promote peer engagement in preschoolers with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "41",
+          "issue": "2",
+          "pages": "237–241",
+          "doi": "10.1901/jaba.2008.41-237",
+          "pmid": "18595287",
+          "pmcid": "PMC2408340",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18595287/",
+          "role": "Primary study",
+          "summary": "Three pairs of autistic preschoolers were first taught six two-player board-style games alone (turns, rules, setup, cleanup), then played them together from a shared photo schedule. Engagement rose to over 80% and mostly held with new orders and games."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will play board games and group games with peers, following the rules from start to finish, with only the rules stated at the start.",
+      "teachingProcedure": "1. **Pick games the learner's peers actually play** at school, at home and at recess ⚑.\n2. **Write a step list for each game** (Leaf et al., 2016). For a call-and-run game: listen for your group, run to the middle, high-five, sit down within 5 s.\n3. **Check first.** State the rules only, play the game, and record each step done without prompts. Give no prompts or rewards during checks (Leaf et al., 2016).\n4. **Board games: teach alone, then with a peer.** Teach turns, rules, setup and cleanup one-on-one first, then play from a shared schedule with a peer (Betz et al., 2008). See \"Cooperative play\".\n5. **Cool versus not cool (Leaf et al., 2016) ⚑.** For learners who talk in sentences:\n   - Name the game and the skill.\n   - Show the \"cool\" way (all steps) and the \"not cool\" way (copy a real mistake seen in the check), 2–5 times.\n   - Ask the learner whether each was cool or not cool, and why.\n   - Have each learner role-play the game in front of the group, with feedback and points up or down.\n6. **Linked schedules for structured games (Brodhead et al., 2014) ⚑.** For hide-and-seek: give each child a binder whose pages switch between hider and seeker. The seeker page shows the lines and counting (\"Go hide!\", count to 20, search two pictured places, \"I found you!\"); the hider page shows where to hide (or a choice of 2). Pre-teach the lines and counting. Fade the scripts from the last word once read alone for 2 sessions.\n7. **Change the order, places and partners** once the learner plays well (Brodhead et al., 2014).\n8. **Check again** with rules only, no prompts or rewards.",
+      "promptingStrategy": "- Group role-play: flexible spoken prompts during role-play only, none during checks (Leaf et al., 2016).\n- Schedules: graduated guidance from behind plus spoken prompts for lines; script fading word by word (Brodhead et al., 2014).\n- Pre-teaching lines: echoic prompt with a 3-s delay (Brodhead et al., 2014).",
+      "errorCorrection": "1. In group teaching, copy the learner's mistake as the \"not cool\" demo next time and have them explain what to do instead (Leaf et al., 2016).\n2. In schedule play, guide the learner back to the page and the correct step ⚑.\n3. Avoid stopping the whole group for one learner's mistake; give feedback after the turn ⚑.",
+      "reinforcement": "- The game itself and playing with peers.\n- Points on a group chart during teaching, not during checks (Leaf et al., 2016).\n- Praise and a small treat after the session (Brodhead et al., 2014) ⚑.",
+      "generalization": "- New partners, places and game orders (Brodhead et al., 2014)\n- The classroom, recess and home (not tested in Leaf et al., 2016) ⚑\n- New games with similar rules ⚑\n- Fade schedules gradually; play dropped when they were removed (Brodhead et al., 2014) ⚑\n- Maintenance checks at [PLACEHOLDER: intervals] ⚑"
+    },
+    {
       "id": "prog-choosing-activities-001",
       "title": "Choosing Activities",
       "slug": "choosing-activities",
@@ -6791,6 +6898,109 @@
       "errorCorrection": "1. If the learner grabs both, block gently and say \"Pick one,\" then present again ⚑.\n2. If the learner picks one and then reaches for the other, give a short time with the first, then offer the choice again ⚑.\n3. If the learner doesn't pick within [PLACEHOLDER] s, offer the choice again with one more favorite option ⚑. Don't choose for them unless the learner needs to move on.",
       "reinforcement": "- Getting the chosen activity is the main reward.\n- Praise for starting on their own.\n- Ulke-Kurkcuoglu & Kircaali-Iftar (2010) kept other rewards the same and still saw more on-task behavior with choices.",
       "generalization": "- Different adults and settings (home free time, classroom centers, recess)\n- New activities added to the choices\n- Group settings and less structured times (not studied by Ulke-Kurkcuoglu & Kircaali-Iftar, 2010) ⚑\n- Saying or signing the choice (\"I want puzzle\") when the learner can (see Language programs) ⚑"
+    },
+    {
+      "id": "prog-cooperative-play-001",
+      "title": "Cooperative Play",
+      "slug": "cooperative-play",
+      "domain": "Play",
+      "subsection": "Playing with others",
+      "skillType": [
+        "Play",
+        "Social"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Social Behavior & Social Play",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Play and Leisure"
+        }
+      ],
+      "summary": "Teaches the learner to play with a peer toward a shared goal (finishing a game together, acting out a theme), using joint or linked activity schedules that cue each partner's turn and video models of two people playing.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Follows a picture activity schedule on their own (Betz et al., 2008; Campbell et al., 2026)",
+        "Picks 1 of 2 choices from pictures (Betz et al., 2008; Campbell et al., 2026)",
+        "Repeats short phrases (Campbell et al., 2026)",
+        "Knows how to play each game or theme alone first (Betz et al., 2008 pre-taught every game)"
+      ],
+      "materials": [
+        "Games with a clear start and end that need two players (e.g., ice-block, hungry-hippo or bean-stacking style games) (Betz et al., 2008)",
+        "Theme sets for pretend play (restaurant, firefighter, superhero) (Campbell et al., 2026)",
+        "A shared schedule binder with photos and the name of whose turn it is, or two linked tablets (Betz et al., 2008; Campbell et al., 2026)",
+        "Optional: video of two people playing the theme (MacDonald et al., 2009)",
+        "Data sheet (time engaged with the peer, games or steps finished)"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: the pair stays engaged together for at least 80% of the session with the adult at least 1.5 m away and no prompts, across 3 sessions, including a new order and a new game (Betz et al., 2008).",
+      "targets": [
+        "Invites the peer to play (\"Let's play ___!\") (Betz et al., 2008)",
+        "Takes turns in a shared game until it ends",
+        "Does their part of a shared play theme (chef cooks, customer orders) (Campbell et al., 2026)",
+        "Makes a choice that the partner follows, and follows the partner's choice (Campbell et al., 2026)",
+        "Helps clean up the game together (Betz et al., 2008)"
+      ],
+      "sources": [
+        {
+          "authors": "Betz, A., Higbee, T. S., & Reagon, K. A.",
+          "year": "2008",
+          "title": "Using joint activity schedules to promote peer engagement in preschoolers with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "41",
+          "issue": "2",
+          "pages": "237–241",
+          "doi": "10.1901/jaba.2008.41-237",
+          "pmid": "18595287",
+          "pmcid": "PMC2408340",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18595287/",
+          "role": "Primary study",
+          "summary": "Three pairs of autistic preschoolers (4 and 5) who already followed schedules learned six two-player games alone, then followed one shared photo schedule. Each page showed which child was in charge, and that child read a short script (\"Let's play ___\") that was faded one word at a time. Adults guided from behind and then stepped back. Engagement with each other went from low to over 80%. Two pairs kept going with a new order and new games; one needed guidance again. Removing the schedule dropped play to zero."
+        },
+        {
+          "authors": "Campbell, V. E., Higbee, T. S., Nichols, B., Lindgren, N. A., Wallace, K., Osos, J. A., & Reinert, K. S.",
+          "year": "2026",
+          "title": "Using linked digital activity schedules to promote cooperative thematic play",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "59",
+          "issue": "4",
+          "pages": "e70086",
+          "doi": "10.1002/jaba.70086",
+          "pmid": "42754243",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42754243/",
+          "role": "Primary study",
+          "summary": "Three pairs of autistic preschoolers used two linked tablets that showed each child's next pretend action or line in a theme, with colors for whose turn it was and choices that changed the partner's next step. Shared role-based play rose for all pairs and fell when schedules were removed. Fading the pictures partly worked; carry-over to siblings or peers at home was mixed. It took 21–26 sessions with 3 adults."
+        },
+        {
+          "authors": "MacDonald, R., Sacramone, S., Mansfield, R., Wiltz, K., & Ahearn, W. H.",
+          "year": "2009",
+          "title": "Using video modeling to teach reciprocal pretend play to children with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "42",
+          "issue": "1",
+          "pages": "43–55",
+          "doi": "10.1901/jaba.2009.42-43",
+          "pmid": "19721729",
+          "pmcid": "PMC2649844",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19721729/",
+          "role": "Primary study",
+          "summary": "Two autistic children, each paired with a typically developing peer, watched a video of two adults acting out a play theme twice, then played for 4 minutes with no prompts. Both learned their part of three themes, kept them about a month later, and played and talked back and forth more with the peer."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will play with a peer toward a shared goal, taking turns, doing their part and following the partner's lead, with little or no adult help.",
+      "teachingProcedure": "1. **Pre-teach each game alone.** Teach the learner to set up, take turns, follow the rules and clean up each game until they do it well (Betz et al., 2008).\n2. **Make a shared schedule (Betz et al., 2008).** One binder per pair. Each page has a photo of a game and the photo or name of the child in charge. Start with 4 pages: 2 set games and 2 choice pages where the child in charge picks from a choice board.\n3. **Add a starting line.** The child in charge says \"Let's play ___\" from a written or picture script. Fade it from the back, one word at a time.\n4. **Guide from behind.** Use graduated guidance from behind with no talking. Once the pair follows the schedule, step back at least 1.5 m and prompt only if no one starts within 5 s (Betz et al., 2008).\n5. **Linked-schedule option for pretend themes (Campbell et al., 2026) ⚑.** Two linked tablets (or binders) show each child's next action or line; a color shows whose turn it is. Add choice slides where one child's choice sets the partner's next step. Pre-teach saying the line shown in a speech bubble.\n6. **Video option (MacDonald et al., 2009).** Show a video of two people playing the theme twice before play; then play with no prompts.\n7. **Change the order and add new games** once the pair plays well, and check that play continues (Betz et al., 2008).\n8. **Plan schedule fading.** In both schedule studies, play dropped when the schedule was removed. Fade gradually (e.g., lighter pictures, fewer pages) instead of removing it all at once (Campbell et al., 2026 faded picture darkness to 25%) ⚑.",
+      "promptingStrategy": "- Graduated guidance from behind for actions, no spoken prompts (Betz et al., 2008; Campbell et al., 2026).\n- Spoken lines: echoic prompt with a delay growing from 0 to 6 s (Campbell et al., 2026).\n- Video model shown twice before play is the only prompt in the video option (MacDonald et al., 2009).",
+      "errorCorrection": "1. If a child skips a page or turn, guide them back to the schedule ⚑.\n2. With linked schedules, run a short correction then return to the schedule with a 0-s prompt (Campbell et al., 2026).\n3. If a pair stops playing after a change in order or a new game, bring back guidance for a few sessions (needed for one pair in Betz et al., 2008).",
+      "reinforcement": "- The games and play with the partner. Betz et al. (2008) used no added rewards.\n- Praise at the end of the session (Campbell et al., 2026).\n- Adding each child's photo to their own slides helped one pair (Campbell et al., 2026) ⚑.",
+      "generalization": "- New game order and new games (Betz et al., 2008)\n- New partners: other classmates, siblings (Campbell et al., 2026 saw mixed results)\n- Home and recess\n- Maintenance checks at [PLACEHOLDER: intervals] ⚑"
     },
     {
       "id": "prog-exploring-toys-001",
@@ -6893,6 +7103,93 @@
       "errorCorrection": "1. If the learner does a step out of order, gently guide them back and prompt the correct step.\n2. If the learner mouths, spins or bangs the toy, block calmly and prompt the next correct step (Edwards et al., 2018) ⚑.\n3. After two errors on a step, go back one prompt level for that step next time ⚑.",
       "reinforcement": "- The toy's own result (music, lights, pop-up) after each finished chain.\n- A preferred item or token after the final step during teaching (Edwards et al., 2018).\n- If stereotypy competes strongly with play, the team may give free access to it before the session (Lang et al., 2009, one child) or allow it during the reward break (Edwards et al., 2018) ⚑.\n- Fade added rewards. The free-play checks have none.",
       "generalization": "- Untaught toys with similar features, available in every free-play check (Edwards et al., 2018)\n- A different room and a different adult\n- Home play while a caregiver is busy (e.g., cooking), which the parents in Edwards et al. (2018) wanted\n- Maintenance checks at [PLACEHOLDER: intervals] ⚑ (not tested in Edwards et al., 2018)"
+    },
+    {
+      "id": "prog-parallel-play-001",
+      "title": "Parallel Play",
+      "slug": "parallel-play",
+      "domain": "Play",
+      "subsection": "Playing with others",
+      "skillType": [
+        "Play",
+        "Social"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Social Behavior & Social Play",
+          "level": "2"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Play and Leisure"
+        }
+      ],
+      "summary": "Teaches the learner to choose to play near a peer or sibling with similar toys, and to stay and play there, by pairing the peer's play area with better or longer access to favorite toys and having the partner comment on their own play.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Plays on their own with at least a few toys (see \"Using toys the right way\") ⚑",
+        "Can move to a play area when told \"Go play\" ⚑",
+        "A current preference assessment for toys"
+      ],
+      "materials": [
+        "Two play areas about 1 m apart, each marked (e.g., colored mats) (Hoch et al., 2002)",
+        "Duplicate sets of favorite toys (one per area) and some less-liked toys",
+        "A peer or sibling who plays well and can be coached",
+        "Timer and data sheet (area chosen, time near the peer)"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: chooses the area with the peer on 80% of chances across 3 sessions when both areas have equally good toys, then stays and plays near the peer for [PLACEHOLDER: minutes] during free play.",
+      "targets": [
+        "Goes to the play area where a peer or sibling is playing",
+        "Plays with similar toys next to a peer for a set time",
+        "Stays near the peer when the peer moves or changes toys ⚑",
+        "Looks at or watches the peer's play ⚑",
+        "Shares the same play space with 2 or more children ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Hoch, H., McComas, J. J., Johnson, L., Faranda, N., & Guenther, S. L.",
+          "year": "2002",
+          "title": "The effects of magnitude and quality of reinforcement on choice responding during play activities",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "35",
+          "issue": "2",
+          "pages": "171–181",
+          "doi": "10.1901/jaba.2002.35-171",
+          "pmid": "12102136",
+          "pmcid": "PMC1284373",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12102136/",
+          "role": "Primary study",
+          "summary": "Three autistic boys (9 to 11) who avoided peers or a baby brother chose, after \"Go play\", between two nearby play areas, one with a peer or sibling playing. When choosing the peer's area gave longer play time (90 s vs 10 s) or a better toy, all three began choosing it. Two kept choosing the peer's area after both areas were made equal again; for one boy it lasted only while the better toy stayed with the peer. Results held in a classroom with other peers. The study measured choice of area, not interaction."
+        },
+        {
+          "authors": "Akers, J. S., Higbee, T. S., Pollard, J. S., & Reinert, K. S.",
+          "year": "2018",
+          "title": "Sibling-implemented script fading to promote play-based statements of children with autism",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "11",
+          "issue": "4",
+          "pages": "395–399",
+          "doi": "10.1007/s40617-018-0257-5",
+          "pmid": "30538914",
+          "pmcid": "PMC6269385",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30538914/",
+          "role": "Primary study",
+          "summary": "Older siblings were trained in about 30 minutes to play next to their autistic brother or sister with matching toys, comment on their own play, answer everything the child said, and avoid questions and directions, while fading play scripts. The autistic children's play comments rose and lasted weeks later."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will choose to play near peers or siblings with similar toys and stay there playing, as a first step toward playing together.",
+      "teachingProcedure": "1. **Find favorite and less-liked toys** with a preference assessment, and pick a peer or sibling who plays calmly (Hoch et al., 2002 chose peers with similar abilities and interests).\n2. **Set up two play areas** about 1 m apart, each marked with a mat. Put the peer in one area playing with a toy. Switch which side the peer is on from session to session.\n3. **Show both options.** Before each session, have the learner play briefly in each area so they know what each one offers (Hoch et al., 2002).\n4. **Baseline.** Put the same favorite toy in both areas with equal play time. Lead the learner to the middle and say \"Go play.\" Record which area they choose over 5 chances.\n5. **Make the peer's area better (Hoch et al., 2002).** Use one of these:\n   - **Longer play:** choosing the peer's area gives a long turn (e.g., 90 s); the other area gives a short one (10 s).\n   - **Better toy:** the favorite toy is always in the peer's area; a less-liked toy is in the other.\n   After each turn, bring the learner back to the middle, wait 15 s, and say \"Go play\" again.\n6. **Even things out.** Once the learner chooses the peer's area almost every time, make both areas equal again and check if the choice holds. If it doesn't, go back to step 5 and try the other option (for one boy only the better-toy option worked).\n7. **Coach the partner** to play next to the learner with matching toys, comment on their own play (\"My tower is tall!\") and answer anything the learner says, without questions or directions (Akers et al., 2018).\n8. **Lengthen time together** and move to everyday play areas with more children ⚑.",
+      "promptingStrategy": "- If the learner doesn't move after \"Go play\", say it again, then gesture to both areas (Hoch et al., 2002). Don't prompt which area.\n- If the learner wanders off, say \"Sit down, please\" ⚑ (used in Hoch et al., 2002 to bring the learner back to an area).\n- No prompts to interact; that's taught in \"Cooperative play\".",
+      "errorCorrection": "1. Choosing the area without the peer is not an error: it gives the smaller reward and the next chance comes soon.\n2. If the learner leaves the play setup, bring them back to the middle and repeat \"Go play\" ⚑.\n3. If the learner is aggressive near the peer, stop the session and follow the behavior plan ⚑ (one boy in Hoch et al., 2002 had a history of aggression toward his brother).",
+      "reinforcement": "- Time with toys is the only reward for choosing an area (Hoch et al., 2002).\n- Longer time or better toys in the peer's area, faded once the learner keeps choosing it.\n- The partner's friendly comments and answers (Akers et al., 2018).",
+      "generalization": "- Different peers (Hoch et al., 2002 replicated with 3 peers for one boy)\n- The classroom and home (Hoch et al., 2002 checked both)\n- More than one child in the play area ⚑\n- Free play without the two-area setup ⚑\n- Maintenance checks at [PLACEHOLDER: intervals] ⚑"
     },
     {
       "id": "prog-playing-independently-with-activity-schedules-001",
