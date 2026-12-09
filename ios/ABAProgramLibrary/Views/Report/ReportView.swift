@@ -179,6 +179,25 @@ final class ReportSheets {
     var showingPaste = false
     var showingPDF = false
     var confirmingClear = false
+    var share: ShareFile?
+    var shareFailed = false
+}
+
+/// A file to hand to the system share sheet.
+struct ShareFile: Identifiable {
+    let url: URL
+    var id: URL { url }
+}
+
+/// The system share sheet (Mail, Messages, AirDrop, Files, Print…).
+struct ActivityView: UIViewControllerRepresentable {
+    let items: [Any]
+
+    func makeUIViewController(context: Context) -> UIActivityViewController {
+        UIActivityViewController(activityItems: items, applicationActivities: nil)
+    }
+
+    func updateUIViewController(_ controller: UIActivityViewController, context: Context) {}
 }
 
 /// Toolbar (Add, Paste, Export PDF, Clear) and the sheets behind it.
@@ -194,7 +213,7 @@ struct ReportActions: ViewModifier {
                 ToolbarItemGroup(placement: .topBarTrailing) {
                     Menu {
                         Button("Paste a list of program names", systemImage: "doc.on.clipboard") { sheets.showingPaste = true }
-                        Button("Export all as PDF", systemImage: "square.and.arrow.up") { sheets.showingPDF = true }
+                        Button("Preview PDF", systemImage: "doc.richtext") { sheets.showingPDF = true }
                             .disabled(store.reportPrograms.isEmpty)
                         Button("Clear report", systemImage: "trash", role: .destructive) { sheets.confirmingClear = true }
                             .disabled(store.reportPrograms.isEmpty)
@@ -202,6 +221,10 @@ struct ReportActions: ViewModifier {
                         Image(systemName: "ellipsis.circle")
                     }
                     .accessibilityLabel("More report options")
+                    Button { share() } label: { Image(systemName: "square.and.arrow.up") }
+                        .disabled(store.reportPrograms.isEmpty)
+                        .accessibilityLabel("Share report")
+                        .accessibilityHint("Shares every protocol in the report as one PDF")
                     Button { sheets.showingPicker = true } label: { Image(systemName: "plus") }
                         .accessibilityLabel("Add programs")
                 }
@@ -209,10 +232,32 @@ struct ReportActions: ViewModifier {
             .sheet(isPresented: $bound.showingPicker) { ReportPickerSheet() }
             .sheet(isPresented: $bound.showingPaste) { ReportPasteSheet() }
             .sheet(isPresented: $bound.showingPDF) { PDFExportSheet(programs: store.reportPrograms) }
+            .sheet(item: $bound.share) { file in
+                ActivityView(items: [file.url])
+                    .presentationDetents([.medium, .large])
+                    .ignoresSafeArea()
+            }
+            .alert("Couldn't make the PDF", isPresented: $bound.shareFailed) {
+                Button("OK", role: .cancel) {}
+            } message: {
+                Text("Please try again.")
+            }
             .confirmationDialog("Remove every program from this report?", isPresented: $bound.confirmingClear,
                                 titleVisibility: .visible) {
                 Button("Clear report", role: .destructive) { store.clearReport() }
             }
+    }
+}
+
+extension ReportActions {
+    /// Makes the combined PDF (same as Preview PDF) and opens the share sheet with it.
+    @MainActor
+    private func share() {
+        do {
+            sheets.share = ShareFile(url: try ProtocolPDFRenderer.render(store.reportPrograms))
+        } catch {
+            sheets.shareFailed = true
+        }
     }
 }
 
