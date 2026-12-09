@@ -11,6 +11,9 @@
   };
   var saved = function () { try { return JSON.parse(store.get("aba.saved", "[]")) || []; } catch (e) { return []; } };
 
+  // The link Share and Copy link use. The Report page swaps in a link that carries its list.
+  var shareURL = function () { return location.href.split("#")[0]; };
+
   function ready(fn) {
     if (document.readyState !== "loading") fn();
     else document.addEventListener("DOMContentLoaded", fn);
@@ -221,13 +224,13 @@
       }
       if (e.target.closest("[data-share-native]")) {
         closeShare();
-        navigator.share({ title: document.title, url: location.href.split("#")[0] }).catch(function () {});
+        navigator.share({ title: document.title, url: shareURL() }).catch(function () {});
         return;
       }
       var copyLink = e.target.closest("[data-copy-link]");
       if (copyLink) {
         var label = copyLink.querySelector("span");
-        var url = location.href.split("#")[0];
+        var url = shareURL();
         var show = function (t) {
           label.textContent = t;
           setTimeout(function () { label.textContent = "Copy link"; closeShare(); }, 1500);
@@ -277,7 +280,263 @@
     });
   }
 
+  // ---------- Report: many programs on one page ----------
+  function norm(s) {
+    return normalize(s)
+      .replace(/^\s*(?:\d+[.)]|[-*\u2022])\s+/, "")
+      .replace(/[^a-z0-9]+/g, " ")
+      .trim();
+  }
+
+  function setupReport() {
+    var holder = document.getElementById("report-programs");
+    if (!holder) return;
+    var KEY = "aba.report";
+    var boxes = Array.prototype.slice.call(document.querySelectorAll("#picker input[type=checkbox]"));
+    var bySlug = {};
+    boxes.forEach(function (b) { bySlug[b.value] = b; });
+    var articles = {};
+    holder.querySelectorAll(".report-program").forEach(function (a) { articles[a.dataset.slug] = a; });
+
+    var read = function () {
+      try { return (JSON.parse(store.get(KEY, "[]")) || []).filter(function (s) { return bySlug[s]; }); } catch (e) { return []; }
+    };
+    var list = read();
+    var save = function () { store.set(KEY, JSON.stringify(list)); };
+
+    var listEl = document.getElementById("report-list");
+    var linkFor = function (slugs) {
+      var base = location.href.split("#")[0].split("?")[0];
+      return slugs.length ? base + "?p=" + slugs.join(",") : base;
+    };
+    shareURL = function () { return linkFor(list); };
+
+    function iconButton(label, cls, svgPath) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "icon-button small " + cls;
+      b.setAttribute("aria-label", label);
+      b.title = label;
+      b.innerHTML = '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + svgPath + "</svg>";
+      return b;
+    }
+
+    function render() {
+      document.getElementById("report-empty").hidden = list.length > 0;
+      document.getElementById("report-contents").hidden = list.length === 0;
+      document.getElementById("report-count").textContent = list.length === 1 ? "1 program" : list.length + " programs";
+      listEl.innerHTML = "";
+      list.forEach(function (slug, i) {
+        var box = bySlug[slug];
+        var li = document.createElement("li");
+        var a = document.createElement("a");
+        a.className = "row";
+        a.href = "#r-" + slug;
+        var num = document.createElement("span");
+        num.className = "step-num";
+        num.textContent = i + 1;
+        var text = document.createElement("span");
+        text.className = "row-text";
+        var t = document.createElement("span");
+        t.className = "row-title";
+        t.textContent = box.dataset.title;
+        var sub = document.createElement("span");
+        sub.className = "row-sub";
+        sub.textContent = box.dataset.meta;
+        text.appendChild(t);
+        text.appendChild(sub);
+        a.appendChild(num);
+        a.appendChild(text);
+        li.appendChild(a);
+        var tools = document.createElement("span");
+        tools.className = "row-tools";
+        var up = iconButton("Move " + box.dataset.title + " up", "up", '<path d="M6 15l6-6 6 6"/>');
+        var down = iconButton("Move " + box.dataset.title + " down", "down", '<path d="M6 9l6 6 6-6"/>');
+        var rm = iconButton("Remove " + box.dataset.title, "remove", '<path d="M6 6l12 12"/><path d="M18 6L6 18"/>');
+        up.disabled = i === 0;
+        down.disabled = i === list.length - 1;
+        up.onclick = function () { move(i, -1, "up"); };
+        down.onclick = function () { move(i, 1, "down"); };
+        rm.onclick = function () { list.splice(i, 1); save(); render(); };
+        tools.appendChild(up);
+        tools.appendChild(down);
+        tools.appendChild(rm);
+        li.appendChild(tools);
+        listEl.appendChild(li);
+      });
+      Object.keys(articles).forEach(function (slug) { articles[slug].hidden = list.indexOf(slug) < 0; });
+      // Listed programs first, in list order, so :first-child is program 1.
+      Object.keys(articles).forEach(function (slug) { if (list.indexOf(slug) < 0) holder.appendChild(articles[slug]); });
+      list.slice().reverse().forEach(function (slug) { holder.insertBefore(articles[slug], holder.firstChild); });
+      list.forEach(function (slug, i) {
+        articles[slug].querySelector("[data-num]").textContent = (i + 1) + " of " + list.length;
+      });
+      boxes.forEach(function (b) { b.checked = list.indexOf(b.value) >= 0; });
+    }
+
+    function move(i, d, cls) {
+      var j = i + d;
+      var tmp = list[i];
+      list[i] = list[j];
+      list[j] = tmp;
+      save();
+      render();
+      var btn = listEl.children[j] && listEl.children[j].querySelector("." + cls);
+      if (btn && !btn.disabled) btn.focus();
+    }
+
+    // Picker: checking adds to the end of the list, unchecking removes.
+    boxes.forEach(function (b) {
+      b.addEventListener("change", function () {
+        var at = list.indexOf(b.value);
+        if (b.checked && at < 0) list.push(b.value);
+        if (!b.checked && at >= 0) list.splice(at, 1);
+        save();
+        render();
+      });
+    });
+    var pq = document.getElementById("picker-q");
+    pq.addEventListener("input", function () {
+      var words = normalize(pq.value).split(/\s+/).filter(Boolean);
+      var shown = 0;
+      document.querySelectorAll("#picker .pick").forEach(function (li) {
+        var hay = normalize(li.dataset.search);
+        var ok = words.every(function (w) { return hay.indexOf(w) >= 0; });
+        li.hidden = !ok;
+        if (ok) shown++;
+      });
+      document.querySelectorAll("#picker .grouped").forEach(function (ul) {
+        var any = ul.querySelector(".pick:not([hidden])");
+        ul.hidden = !any;
+        ul.previousElementSibling.hidden = !any;
+      });
+      document.getElementById("picker-empty").hidden = shown > 0;
+    });
+
+    // Sheets (Add programs, Paste a list)
+    var backdrop = document.getElementById("sheet-backdrop");
+    var opener = null;
+    function openSheet(id, from) {
+      opener = from;
+      var sheet = document.getElementById(id);
+      sheet.hidden = false;
+      backdrop.hidden = false;
+      document.body.classList.add("sheet-open");
+      (sheet.querySelector("input[type=search], textarea") || sheet).focus();
+    }
+    function closeSheets() {
+      document.querySelectorAll(".sheet").forEach(function (s) { s.hidden = true; });
+      backdrop.hidden = true;
+      document.body.classList.remove("sheet-open");
+      if (opener) opener.focus();
+    }
+    document.querySelectorAll("[data-open]").forEach(function (b) {
+      b.addEventListener("click", function () { openSheet(b.dataset.open, b); });
+    });
+    document.querySelectorAll(".sheet [data-close]").forEach(function (b) { b.addEventListener("click", closeSheets); });
+    backdrop.addEventListener("click", closeSheets);
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !backdrop.hidden) closeSheets(); });
+
+    // Paste a list: match each line to a program title.
+    var candidates = boxes.map(function (b) {
+      var title = b.dataset.title;
+      var names = [norm(title), norm(title.replace(/\([^)]*\)/g, "")), norm(b.value.replace(/-/g, " "))];
+      var paren = title.match(/\(([^)]*)\)/);
+      if (paren) names.push(norm(paren[1]));
+      return { slug: b.value, names: names.filter(Boolean) };
+    });
+    function match(line) {
+      var n = norm(line);
+      if (!n) return null;
+      var exact = candidates.filter(function (c) { return c.names.indexOf(n) >= 0; });
+      if (exact.length === 1) return exact[0].slug;
+      if (n.length < 4) return null;
+      var loose = candidates.filter(function (c) {
+        return c.names.some(function (x) { return x.indexOf(n) >= 0 || n.indexOf(x) >= 0; });
+      });
+      return loose.length === 1 ? loose[0].slug : null;
+    }
+    document.getElementById("paste-add").addEventListener("click", function () {
+      var ta = document.getElementById("paste-text");
+      var lines = ta.value.split(/\r?\n/).map(function (l) { return l.trim(); }).filter(Boolean);
+      var added = 0, already = 0, missed = [];
+      lines.forEach(function (l) {
+        var slug = match(l);
+        if (!slug) missed.push(l);
+        else if (list.indexOf(slug) >= 0) already++;
+        else { list.push(slug); added++; }
+      });
+      save();
+      render();
+      var out = document.getElementById("paste-result");
+      out.textContent = "";
+      var p = document.createElement("p");
+      p.textContent = "Added " + added + (added === 1 ? " program" : " programs") + (already ? " (" + already + " already in the report)" : "") + ".";
+      out.appendChild(p);
+      if (missed.length) {
+        var h = document.createElement("p");
+        h.className = "paste-missed-title";
+        h.textContent = "Not found (" + missed.length + "). Add these with Add programs, or request them:";
+        out.appendChild(h);
+        var ul = document.createElement("ul");
+        ul.className = "bullets";
+        missed.forEach(function (m) {
+          var li = document.createElement("li");
+          var span = document.createElement("span");
+          span.textContent = m;
+          li.appendChild(span);
+          ul.appendChild(li);
+        });
+        out.appendChild(ul);
+      }
+      ta.value = missed.join("\n");
+    });
+
+    document.getElementById("report-clear").addEventListener("click", function () {
+      list = [];
+      save();
+      render();
+    });
+
+    // A shared link (report.html?p=slug1,slug2) loads that list; ask before replacing a different one.
+    var params = new URLSearchParams(location.search);
+    if (params.get("p") !== null) {
+      var incoming = params.get("p").split(",").filter(function (s) { return bySlug[s]; });
+      var url = new URL(location.href);
+      url.searchParams.delete("p");
+      history.replaceState(null, "", url);
+      if (incoming.length && incoming.join(",") !== list.join(",")) {
+        if (!list.length) { list = incoming; save(); }
+        else {
+          var banner = document.getElementById("report-import");
+          document.getElementById("report-import-text").textContent =
+            "This link has a list of " + incoming.length + (incoming.length === 1 ? " program" : " programs") +
+            ". Replace your current list of " + list.length + "?";
+          banner.hidden = false;
+          banner.addEventListener("click", function (e) {
+            var b = e.target.closest("[data-import]");
+            if (!b) return;
+            if (b.dataset.import === "replace") { list = incoming; save(); render(); }
+            banner.hidden = true;
+          });
+        }
+      }
+    }
+
+    // Printing: show every program's sources too.
+    var opened = [];
+    window.addEventListener("beforeprint", function () {
+      opened = [];
+      holder.querySelectorAll("details:not([open])").forEach(function (d) { d.open = true; opened.push(d); });
+    });
+    window.addEventListener("afterprint", function () { opened.forEach(function (d) { d.open = false; }); });
+
+    window.addEventListener("storage", function (e) { if (e.key === KEY) { list = read(); render(); } });
+    render();
+  }
+
   ready(function () {
+    setupReport();
     setupRequest();
     setupSearch();
     setupBookmarks();

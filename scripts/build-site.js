@@ -152,11 +152,24 @@ const ICON = {
   chevronRight: svg('<path d="M9 5l7 7-7 7"/>', "icon chevron"),
   chevronLeft: svg('<path d="M15 5l-7 7 7 7"/>'),
   pencil: svg('<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>'),
+  clipboard: svg('<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="M9 10h6"/><path d="M9 14h6"/><path d="M9 18h3"/>'),
+  up: svg('<path d="M6 15l6-6 6 6"/>'),
+  down: svg('<path d="M6 9l6 6 6-6"/>'),
+  close: svg('<path d="M6 6l12 12"/><path d="M18 6L6 18"/>'),
   plus: svg('<circle cx="12" cy="12" r="9"/><path d="M12 8v8"/><path d="M8 12h8"/>'),
   flag: svg('<path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/>'),
 };
 
 // ---------- shared pieces ----------
+
+const shareMenu = () => `<span class="share-wrap">
+  <button type="button" class="icon-button" data-share-toggle aria-haspopup="true" aria-expanded="false" aria-label="Share" title="Share">${ICON.share}</button>
+  <span class="share-menu" role="menu" hidden>
+    <button type="button" role="menuitem" data-share-native hidden>${ICON.share}<span>Share…</span></button>
+    <button type="button" role="menuitem" data-copy-link>${ICON.copy}<span>Copy link</span></button>
+    <button type="button" role="menuitem" data-print>${ICON.book}<span>Print or save as PDF</span></button>
+  </span>
+</span>`;
 
 const reviewBadge = (p) =>
   isReviewed(p)
@@ -190,6 +203,7 @@ function card(p, base) {
 const TABS = [
   { id: "search", href: "index.html", label: "Search", icon: ICON.search },
   { id: "browse", href: "browse.html", label: "Browse", icon: ICON.grid },
+  { id: "report", href: "report.html", label: "Report", icon: ICON.clipboard },
   { id: "saved", href: "saved.html", label: "Saved", icon: ICON.bookmark },
   { id: "request", href: "request.html", label: "Request", icon: ICON.plus },
   { id: "about", href: "about.html", label: "About", icon: ICON.info },
@@ -435,16 +449,13 @@ ${CONTACT_EMAIL ? `<h2 class="group-header">Prefer email?</h2><div class="groupe
 }
 
 const sectionId = (title) => "s-" + title.toLowerCase().replace(/[^a-z]+/g, "-");
-function protocolSection(title, html) {
-  return `<section class="card section" id="${sectionId(title)}"><h3>${esc(title)}</h3>${html}</section>`;
+function protocolSection(title, html, prefix = "") {
+  return `<section class="card section" id="${prefix}${sectionId(title)}"><h3>${esc(title)}</h3>${html}</section>`;
 }
 
-function programPage(p) {
-  const base = "../";
-  const editURL = `${REPO_URL}/edit/main/${p.file}`;
-  const fileURL = `${REPO_URL}/blob/main/${p.file}`;
-  const correctionURL = `${REPO_URL}/issues/new?template=correction.md&title=${encodeURIComponent(`Correction: ${p.title}`)}`;
-
+/// Pieces of a program page, shared by the program page and the Report page.
+/// `prefix` keeps section ids unique when several programs share one page.
+function programParts(p, prefix = "") {
   const tags = p.assessmentTags.length
     ? `<div class="card tags-card assessment-tags"><p class="small-heading">Assessment tags</p><div class="chip-flow">${p.assessmentTags
         .map((t) => `<span class="pill">${esc(tagLabel(t))}</span>`)
@@ -458,16 +469,16 @@ function programPage(p) {
   const sectionTitles = ["Goal", "Prerequisites", "Materials", "Teaching procedure", "Prompting strategy",
     "Error correction", "Reinforcement", "Mastery criteria", "Generalization", "Example targets"];
   const protocol = [
-    protocolSection("Goal", blocksHTML(p.goal)),
-    protocolSection("Prerequisites", bulletList(p.prerequisites)),
-    protocolSection("Materials", bulletList(p.materials)),
-    protocolSection("Teaching procedure", blocksHTML(p.teachingProcedure)),
-    protocolSection("Prompting strategy", blocksHTML(p.promptingStrategy)),
-    protocolSection("Error correction", blocksHTML(p.errorCorrection)),
-    protocolSection("Reinforcement", blocksHTML(p.reinforcement)),
-    protocolSection("Mastery criteria", `<p>${inline(p.masteryCriteria)}</p>`),
-    protocolSection("Generalization", blocksHTML(p.generalization)),
-    protocolSection("Example targets", `<div class="chip-flow">${p.targets.map((t) => `<span class="pill">${esc(t)}</span>`).join("")}</div>`),
+    protocolSection("Goal", blocksHTML(p.goal), prefix),
+    protocolSection("Prerequisites", bulletList(p.prerequisites), prefix),
+    protocolSection("Materials", bulletList(p.materials), prefix),
+    protocolSection("Teaching procedure", blocksHTML(p.teachingProcedure), prefix),
+    protocolSection("Prompting strategy", blocksHTML(p.promptingStrategy), prefix),
+    protocolSection("Error correction", blocksHTML(p.errorCorrection), prefix),
+    protocolSection("Reinforcement", blocksHTML(p.reinforcement), prefix),
+    protocolSection("Mastery criteria", `<p>${inline(p.masteryCriteria)}</p>`, prefix),
+    protocolSection("Generalization", blocksHTML(p.generalization), prefix),
+    protocolSection("Example targets", `<div class="chip-flow">${p.targets.map((t) => `<span class="pill">${esc(t)}</span>`).join("")}</div>`, prefix),
   ].join("\n");
 
   const sources = p.sources
@@ -490,19 +501,116 @@ function programPage(p) {
     })
     .join("\n");
 
+  return { tags, draftBanner, sectionTitles, protocol, sources };
+}
+
+function reportPage(programs) {
+  const sorted = [...programs].sort((a, b) => a.title.localeCompare(b.title, "en"));
+  const picker = DOMAIN_ORDER.map((domain) => {
+    const inDomain = sorted.filter((p) => p.domain === domain);
+    if (!inDomain.length) return "";
+    return `<h3 class="group-header">${esc(domain)}</h3><ul class="grouped">${inDomain
+      .map(
+        (p) => `<li class="pick" data-search="${esc(searchText(p))}"><label class="check-row">
+  <input type="checkbox" value="${esc(p.slug)}" data-title="${esc(p.title)}" data-meta="${esc([p.subsection, skillsLabel(p)].filter(Boolean).join(" · "))}">
+  <span class="row-text"><span class="row-title">${esc(p.title)}</span><span class="row-sub">${esc(metaLine(p))}</span></span>
+</label></li>`
+      )
+      .join("")}</ul>`;
+  }).join("");
+
+  const articles = sorted
+    .map((p) => {
+      const { tags, draftBanner, protocol, sources } = programParts(p, `r-${p.slug}-`);
+      return `<article class="report-program" id="r-${esc(p.slug)}" data-slug="${esc(p.slug)}" hidden>
+<header class="program-header">
+  <p class="report-num">Program <span data-num></span></p>
+  <h2>${esc(p.title)}</h2>
+  <p class="meta">${esc(metaLine(p))}</p>
+  ${tags}
+  <p class="badges">${reviewBadge(p)}<span class="version">v${esc(p.version)}</span>${studies(p)}</p>
+  ${draftBanner}
+  <p class="summary">${inline(p.summary)}</p>
+  <p class="disclaimer">${ICON.shield}<span>${esc(p.disclaimer)}</span></p>
+</header>
+<div class="panel">
+${protocol}
+<p class="reviewed-line">${inline(`Reviewed by ${p.reviewedBy} · Date ${p.reviewedDate} · Version ${p.version}`)}</p>
+</div>
+<details class="report-sources"><summary>Sources · ${esc(studiesLabel(p))}</summary><div class="panel">${sources}</div></details>
+<p class="report-open"><a href="${programHref(p, "")}">Open the program page ›</a></p>
+</article>`;
+    })
+    .join("\n");
+
+  const body = `
+<p class="lead">Add every program in a client's progress report to see all their protocols on one page.</p>
+<div class="report-toolbar">
+  <button type="button" class="pill-button" data-open="picker">${ICON.plus}<span>Add programs</span></button>
+  <button type="button" class="pill-button" data-open="paste">${ICON.copy}<span>Paste a list</span></button>
+  <span class="toolbar-spacer"></span>
+  ${shareMenu()}
+</div>
+<p class="fine report-note">Only program names are kept, in this browser. Don't add client names or details.</p>
+
+<div class="import-banner" id="report-import" role="alert" hidden>
+  <p id="report-import-text"></p>
+  <p class="import-actions"><button type="button" class="pill-button primary" data-import="replace">Replace my list</button><button type="button" class="pill-button" data-import="keep">Keep my list</button></p>
+</div>
+
+<div class="unavailable" id="report-empty">
+  ${ICON.clipboard}
+  <h2>No programs yet</h2>
+  <p>Tap <strong>Add programs</strong> or <strong>Paste a list</strong> to build a report.</p>
+</div>
+
+<section id="report-contents" hidden>
+  <h2 class="group-header">In this report · <span id="report-count"></span></h2>
+  <ol class="grouped report-list" id="report-list"></ol>
+  <p class="report-clear"><button type="button" class="link-button danger" id="report-clear">Clear list</button></p>
+</section>
+
+<div id="report-programs">
+${articles}
+</div>
+
+<div class="sheet-backdrop" id="sheet-backdrop" hidden></div>
+<div class="sheet" id="picker" role="dialog" aria-modal="true" aria-labelledby="picker-title" hidden>
+  <div class="sheet-head"><h2 id="picker-title">Add programs</h2><button type="button" class="link-button strong" data-close>Done</button></div>
+  <label class="search-field">${ICON.search}<span class="sr-only">Search</span><input type="search" id="picker-q" placeholder="Search programs" autocomplete="off"></label>
+  <div class="sheet-body">${picker}<p class="empty" id="picker-empty" hidden>No programs match.</p></div>
+</div>
+<div class="sheet" id="paste" role="dialog" aria-modal="true" aria-labelledby="paste-title" hidden>
+  <div class="sheet-head"><h2 id="paste-title">Paste a list</h2><button type="button" class="link-button strong" data-close>Done</button></div>
+  <p class="fine">One program per line, for example copied from a progress report. Numbers and bullets are fine.</p>
+  <label class="field"><span class="sr-only">Program names</span><textarea id="paste-text" rows="8" placeholder="Requesting favorite items&#10;Handwashing&#10;Matching"></textarea></label>
+  <button type="button" class="primary-button" id="paste-add">Add to report</button>
+  <p id="paste-result" aria-live="polite"></p>
+</div>`;
+  return page({
+    title: `${SITE_NAME} · Report`,
+    description: "See the protocols for every program in a progress report on one page.",
+    tab: "report",
+    largeTitle: "Report",
+    body,
+  });
+}
+
+function programPage(p) {
+  const base = "../";
+  const editURL = `${REPO_URL}/edit/main/${p.file}`;
+  const fileURL = `${REPO_URL}/blob/main/${p.file}`;
+  const correctionURL = `${REPO_URL}/issues/new?template=correction.md&title=${encodeURIComponent(`Correction: ${p.title}`)}`;
+
+  const { tags, draftBanner, sectionTitles, protocol, sources } = programParts(p);
+
   const reviewed = `<p class="reviewed-line">${inline(`Reviewed by ${p.reviewedBy} · Date ${p.reviewedDate} · Version ${p.version}`)}</p>`;
 
   const navBar = `<div class="nav-bar">
   <a class="back" href="${base}index.html">${ICON.chevronLeft}<span>Programs</span></a>
   <span class="nav-title">${esc(p.title)}</span>
   <span class="nav-actions">
-    <span class="share-wrap">
-      <button type="button" class="icon-button" data-share-toggle aria-haspopup="true" aria-expanded="false" aria-label="Share" title="Share">${ICON.share}</button>
-      <span class="share-menu" role="menu" hidden>
-        <button type="button" role="menuitem" data-share-native hidden>${ICON.share}<span>Share…</span></button>
-        <button type="button" role="menuitem" data-copy-link>${ICON.copy}<span>Copy link</span></button>
-        <button type="button" role="menuitem" data-print>${ICON.book}<span>Print or save as PDF</span></button>
-      </span>
+    ${shareMenu()}
     </span>
     ${bookmarkButton(p)}
   </span>
@@ -583,6 +691,7 @@ writeFileSync(join(OUT, ".nojekyll"), "");
 writeFileSync(join(OUT, "index.html"), searchPage(programs));
 writeFileSync(join(OUT, "browse.html"), browsePage(programs));
 writeFileSync(join(OUT, "saved.html"), savedPage(programs));
+writeFileSync(join(OUT, "report.html"), reportPage(programs));
 writeFileSync(join(OUT, "about.html"), aboutPage(programs, contentVersion));
 writeFileSync(join(OUT, "request.html"), requestPage());
 for (const p of programs) writeFileSync(join(OUT, "programs", `${p.slug}.html`), programPage(p));
