@@ -15,7 +15,7 @@ summary: Teaches the learner a short, observable calm-down routine (relaxed body
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Follows one-step directions and imitates simple body movements (see Copying actions)
-- Names body parts, or can learn them first as part of this program (see Body parts)
+- Names body parts, or can learn them first as part of this program (see Naming body parts)
 - "If the learner has problem behavior when upset: a functional assessment and a function-based plan approved by the BCBA ⚑"
 materials:
 - "Picture cards of each relaxed body part or action, such as head, shoulders, hands, feet, mouth, eyes, quiet and breathing (Jiang et al., 2025)"
