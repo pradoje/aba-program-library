@@ -1,0 +1,118 @@
+---
+id: prog-requesting-actions-001
+title: Requesting Actions
+slug: requesting-actions
+domain: Language
+subsection: Asking for things
+skillType:
+- Mand
+assessmentTags:
+- tool: VB-MAPP
+  area: Mand
+  level: "1-2"
+- tool: Vineland-3
+  domain: Communication
+  subdomain: Expressive
+summary: Teaches the learner to ask another person to do something (open, unlock, move, push, again) when that action is what stands between them and something they want.
+disclaimer: Run under the supervision of a BCBA.
+prerequisites:
+- Asks for at least 10–15 wanted items (see Requesting Favorite Items)
+- Has a reliable response form (vocal words, sign, picture exchange or speech-generating device) chosen by the BCBA ⚑
+- Can complete a short, preferred routine (e.g., getting out a tablet and turning it on) with little help
+materials:
+- 3–5 preferred activities that need an adult's action to continue (tablet with lock screen, video, music player, toy in a tight container, swing)
+- Objects that can block a view or path (folder, clipboard, a person standing in front of the TV)
+- Communication board, device page or pictures for action words, if non-vocal
+- Data sheet (trial-by-trial and probe), pen or app
+masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: independent action requests on at least 9 of 10 consecutive opportunities when help is needed, with no requests on most trials where nothing is blocked (Shillingsburg et al., 2013), then the same with a new adult, setting and untaught item."
+targets:
+- '"Open" (container, door, bag)'
+- '"Unlock" or "Turn on" (tablet, computer, toy)'
+- '"Move, please" or "Excuse me" (someone blocking the view or path)'
+- '"Push" (swing), "Tickle", "Again"'
+- '"Help me ___" combinations once single action words are solid ⚑'
+sources:
+- authors: Carnett, A., Bravo, A., & Waddington, H.
+  year: 2017
+  title: Teaching mands for actions to children with autism spectrum disorder using systematic instruction, behavior chain interruption, and a speech-generating device
+  journal: International Journal of Developmental Disabilities
+  volume: "65"
+  issue: "2"
+  pages: 98–107
+  doi: 10.1080/20473869.2017.1412561
+  pmid: "34141329"
+  pmcid: PMC8115575
+  url: "https://pubmed.ncbi.nlm.nih.gov/34141329/"
+  role: Primary study
+  summary: Three non-speaking learners (5–13 years) first learned a favorite routine (getting out a tablet or laptop to play a game or watch a video). Then the device was locked at one step. After a 5-second wait, an adult used least-to-most prompts (gesture, spoken, partial physical, full physical) so the learner pressed "Unlock iPad" or "Unlock computer" on their speech device. Unprompted requests got enthusiastic praise and prompted ones got neutral praise; both got the device unlocked. All three learned the request; only one used it with an untaught device, and two needed a few errorless warm-up trials before each session.
+- authors: Shillingsburg, M. A., Powell, N. M., & Bowen, C. N.
+  year: 2013
+  title: Teaching children with autism spectrum disorders to mand for the removal of stimuli that prevent access to preferred items
+  journal: The Analysis of Verbal Behavior
+  volume: "29"
+  issue: "1"
+  pages: 51–57
+  doi: 10.1007/BF03393123
+  pmid: "23814366"
+  pmcid: PMC3659490
+  url: "https://pubmed.ncbi.nlm.nih.gov/23814366/"
+  role: Primary study
+  summary: Five children with autism were watching or playing with something they liked when an adult "accidentally" blocked it (e.g., a folder dropped in front of the TV). Using a constant time delay (an immediate model of "Excuse me" or "Move please," then a 5-second wait after 8 of 10 correct), all five learned to ask for the obstruction to be moved. Requests happened when something was blocking and not when the same adult stood nearby without blocking.
+status: draft
+reviewedBy: "[PLACEHOLDER]"
+reviewedDate: "[PLACEHOLDER]"
+version: "0.1"
+---
+
+> **Run under the supervision of a BCBA.**
+
+## Goal
+
+When something the learner wants is out of reach because an action is needed (a locked screen, a closed container, a person in the way, a swing that has stopped), the learner will ask the nearby person to do that action, using the form chosen by the BCBA, without being asked "What do you want?", across different people, settings and activities. The learner will not use the request when nothing needs doing.
+
+## Teaching procedure
+
+1. **Pick activities the learner already wants.** Use a short caregiver interview plus a paired-choice preference check (Carnett et al., 2017). Choose activities where an adult's action is a natural step (open, unlock, turn on, push, move).
+2. **Teach the routine first.** Before teaching the request, teach the learner to complete the routine with nothing missing (e.g., take the tablet out of the bin, open the cover, select the game), using least-to-most prompting and praise for each step. Carnett et al. (2017) did this until the routine was independent (within 12 sessions).
+3. **Plan the "need" point.** Choose one step where the learner cannot go on without help: the screen is locked, the lid is tight, the swing stops, or an adult "accidentally" blocks the TV with a folder (Shillingsburg et al., 2013).
+4. **Mix in "no need" trials.** On about half of opportunities, set up the same activity with nothing blocked (the adult stands in the same place holding the folder but does not block). These trials check that the learner asks only when help is needed (Shillingsburg et al., 2013) ⚑.
+5. **Run the trial.** Start the routine ("Let's play a game on the iPad"). At the blocked step, wait briefly (see Prompting). When the learner asks, do the action right away ("Sure, I'll unlock it") so the routine continues.
+6. **Keep sessions short and natural.** One routine is one opportunity (about 5 minutes in Carnett et al., 2017). Shillingsburg et al. (2013) ran 7–12 opportunities a day, at least 30 s apart, mixed into regular activities.
+7. **Add new actions and items** once the first action is independent. Rotate which activity is blocked so the request stays tied to the need, not to one object.
+
+## Prompting strategy
+
+Two tested options; choose one per learner ⚑:
+- **Least-to-most** (Carnett et al., 2017): wait 5 s at the blocked step. If no request, prompt in this order: gesture (point to the device or symbol) → spoken ("Press unlock") → partial physical → full physical. For learners who make many errors, add up to 5 errorless warm-up trials before each session and stop them after 3 independent requests in a row.
+- **Constant time delay** (Shillingsburg et al., 2013): block, then give the full model right away ("Move, please"). After 8 of 10 correct with the last 3 correct, wait 5 s before modeling.
+Record the prompt level on every opportunity.
+
+## Error correction
+
+- If the learner asks for the item instead of the action ("TV!"), do not act; keep the block in place and give the action model on the next step of the prompt sequence (Shillingsburg et al., 2013 recorded and ignored item requests).
+- If no correct request occurs within the prompt sequence, end the block after a short interval (5–10 s in the sources) so the activity continues and the learner stays motivated ⚑.
+- If the learner uses the request on a "no need" trial, record it and give no action (Shillingsburg et al., 2013).
+- If problem behavior occurs during blocks, wait at least a few seconds of calm before prompting, and consult the BCBA ⚑.
+
+## Reinforcement
+
+- The reinforcer is the action itself (unlocking, opening, moving) and getting back to the activity: give it immediately.
+- Shillingsburg et al. (2013) gave at least 30 s of access after a correct request.
+- Use differential praise: enthusiastic for independent requests ("Nice asking all by yourself!"), neutral for prompted ones (Carnett et al., 2017).
+- Keep the block short; the routine itself is what keeps the learner engaged.
+
+## Generalization
+
+- New items that need the same action (Carnett et al., 2017 tested an untaught device; only one of three learners generalized without teaching, so plan to teach several examples ⚑)
+- New adults, siblings and peers doing the blocking or locking
+- Natural moments at home and school (stuck zipper, closed door, paused video)
+- Maintenance probes at about 1–2 months without prompts, as in Carnett et al. (2017) ⚑
+
+## Notes for reviewers
+
+_Not published. Remove or resolve these before the program is marked reviewed._
+
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
+- Carnett et al. used speech-generating devices with non-speaking learners aged 5–13; Shillingsburg et al. taught vocal "Move please" / "Excuse me". Both are small single-case studies.
+- Overlap: Asking for help covers the general "Help" request; Asking for missing items uses the same interrupted-routine setup.

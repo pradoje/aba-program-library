@@ -1,7 +1,494 @@
 {
   "formatVersion": 1,
-  "contentVersion": "61c14e6dc721",
+  "contentVersion": "b25b9156d1ff",
   "programs": [
+    {
+      "id": "prog-asking-for-a-break-or-saying-no-001",
+      "title": "Asking for a Break or Saying No",
+      "slug": "asking-for-a-break-or-saying-no",
+      "domain": "Language",
+      "subsection": "Asking for things",
+      "skillType": [
+        "Mand"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Mand",
+          "level": "2"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Coping Skills"
+        }
+      ],
+      "summary": "Teaches the learner to ask for a break (\"Break, please\", \"All done\") or to say \"No thanks\" or \"Stop\" instead of using problem behavior to get out of hard or unwanted tasks, and then to do more work before the break.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "A functional assessment by the BCBA shows that problem behavior gets the learner out of tasks or activities (escape) ⚑",
+        "Can copy a short word or phrase, or use a picture card, sign or device",
+        "Some instructions the learner can do with prompting"
+      ],
+      "materials": [
+        "Task materials that the learner usually tries to avoid (identified by the BCBA)",
+        "Moderately preferred toys for the break area",
+        "Break card or device button, if non-vocal (Gerow et al., 2020 used colored picture cards)",
+        "Timer",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: independent break requests on at least 80% of opportunities across 2 consecutive sessions (the prompt-fading criterion in Gerow et al., 2020), with problem behavior at least 80% below baseline, then the work requirement raised step by step to the level the caregiver and BCBA set.",
+      "targets": [
+        "\"Break, please\"",
+        "\"All done\"",
+        "\"No thanks\" (refusing an offered item or activity) ⚑",
+        "\"Stop\" (ending an activity someone else is doing to them, e.g., tickles) ⚑",
+        "Break card, sign or device button for non-vocal learners"
+      ],
+      "sources": [
+        {
+          "authors": "Gerow, S., Radhakrishnan, S., Davis, T. N., Hodges, A., & Feind, A.",
+          "year": "2020",
+          "title": "A comparison of demand fading and a dense schedule of reinforcement during functional communication training",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "13",
+          "issue": "1",
+          "pages": "90–103",
+          "doi": "10.1007/s40617-019-00403-z",
+          "pmid": "32231970",
+          "pmcid": "PMC7070126",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32231970/",
+          "role": "Primary study",
+          "summary": "Two boys with autism (5 and 6 years) whose aggression helped them escape work were taught to say \"All done\" or \"Break please\" after finishing one task, earning a 20-second break with play. The prompt was faded with a growing delay (0 s, then +3 s after 3 calm trials, up to 12 s). For one request, the number of tasks required before the break grew from 1 to 2, 4, then 8. Aggression dropped with both requests; raising the work requirement also kept task completion high, which an every-time break did not."
+        },
+        {
+          "authors": "Hanley, G. P., Jin, C. S., Vanselow, N. R., & Hanratty, L. A.",
+          "year": "2014",
+          "title": "Producing meaningful improvements in problem behavior of children with autism via synthesized analyses and treatments",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "47",
+          "issue": "1",
+          "pages": "16–36",
+          "doi": "10.1002/jaba.106",
+          "pmid": "24615474",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24615474/",
+          "role": "Primary study",
+          "summary": "Three children with autism (ages 3 to 11) learned a simple request (e.g., \"my way, please\"), then a polite one, then to accept \"no\" or \"wait\", while the adult slowly raised what the child had to do before the request was honored. Problem behavior reached zero at home with parents, even though requests were honored only 20% to 50% of the time."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "When the learner wants out of a task or activity, they will ask for a break, say \"All done\", \"No thanks\" or \"Stop\" (or use a card, sign or device), instead of problem behavior. Over time, the learner will finish an increasing amount of work before a break is given, across teachers, caregivers and settings.",
+      "teachingProcedure": "1. **Start from the assessment.** This program replaces problem behavior that gets the learner out of tasks. The BCBA confirms that function first (Gerow et al., 2020 ran a functional analysis; Hanley et al., 2014 used an interview-informed analysis) ⚑.\n2. **Choose the request and the break.** Pick one short request the learner can say or press (\"Break, please\" or \"All done\"). Decide what the break looks like: Gerow et al. (2020) gave a 20-second break with the adult playing with moderately preferred toys.\n3. **Baseline.** Present the usual tasks about every 10 s with least-to-most prompts (spoken, spoken + model, spoken + physical) and note what happens.\n4. **Teach the request with an easy requirement.** Present one task. After the learner finishes it (without needing the highest prompt), prompt the request and give the break right away (Gerow et al., 2020).\n5. **Fade the prompt.** Start with an immediate model (0-s delay). After 3 trials in a row with no problem behavior, wait 3 s longer before prompting, up to 12 s. Stop prompting once the learner asks on their own on at least 80% of trials in 2 sessions in a row (Gerow et al., 2020).\n6. **Raise the work requirement (demand fading).** Once the request is independent and problem behavior is down at least 80% from baseline for 2 sessions, require more tasks before the break: 1 → 2 → 4 → 8 tasks (Gerow et al., 2020). Continue in steps to the level the team sets ⚑.\n7. **If the learner asks too early,** praise the asking, restate the deal (\"You can have a break after 2 more\"), and say how many tasks are left (Gerow et al., 2020).\n8. **Saying \"No thanks\" and \"Stop.\"** Use the same steps for offered items or activities the learner does not want (offer, prompt \"No thanks\", remove the offer) and for activities done to the learner (tickles, hair brushing in play), honoring the request. Decide with the caregiver which refusals are always honored and which are not negotiable (e.g., safety, medical care) ⚑. This variation is common practice; the sources did not test it directly.\n9. **Hand over to caregivers** and teachers once the request is independent (Hanley et al., 2014 moved from the clinic to parents at home).",
+      "promptingStrategy": "- Vocal learners: full verbal model (\"Say 'break please'\") with a progressive delay as above.\n- Non-vocal learners: full physical guidance to touch or hand over the card, plus a spoken model, faded with the same delay (Gerow et al., 2020).\n- Only prompt the request after the required work is done; do not prompt it while problem behavior is happening. Gerow et al. (2020) waited at least 3 s after problem behavior stopped before prompting.",
+      "errorCorrection": "- **Problem behavior:** do not give the break for it ⚑ (extinction is a BCBA decision and needs a safety plan). Wait for at least 3 s of calm, then continue the task or prompt the request.\n- **No request when the requirement is met:** prompt at the current delay level.\n- **Request before the requirement is met:** acknowledge it, restate the requirement and remaining tasks, and continue (Gerow et al., 2020).",
+      "reinforcement": "- The break itself is the reinforcer. Give it right after a correct request once the requirement is met.\n- Gerow et al. (2020) used 20-s breaks with play and attention; set the break length with the BCBA ⚑.\n- As the work requirement grows, keep the break high quality so the learner keeps asking instead of escaping through problem behavior.\n- Hanley et al. (2014) found requests could be honored only 20% to 50% of the time once the learner also had a tolerance response; see Accepting \"No\" and Waiting.",
+      "generalization": "- Different tasks and settings (class, home, therapy room)\n- Different adults, including parents and teachers\n- Cards or devices available everywhere the learner works\n- Maintenance probes at [PLACEHOLDER: intervals] ⚑"
+    },
+    {
+      "id": "prog-asking-for-attention-001",
+      "title": "Asking for Attention",
+      "slug": "asking-for-attention",
+      "domain": "Language",
+      "subsection": "Asking for things",
+      "skillType": [
+        "Mand",
+        "Social"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Mand",
+          "level": "2"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Interpersonal Relationships"
+        }
+      ],
+      "summary": "Teaches the learner to get someone's attention in an appropriate way (\"Look!\", \"Watch me\", saying the person's name, tapping a shoulder) and to check that the person is looking before going on.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Looks toward an object when an adult points to it (see Following a Point or Look)",
+        "Copies short words or phrases (\"Look!\", \"Wow!\") or has another response form",
+        "Enjoys adult attention, praise or physical play (tickles, high fives) ⚑"
+      ],
+      "materials": [
+        "Surprising or interesting things placed around the room (a toy in an odd place, an oversized balloon, a stuffed animal wearing a hat)",
+        "Preferred activities the learner can show off (building, drawing, jumping)",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: in a 1-minute probe with interesting items set out, the learner gets the adult's attention (word plus point or look back) for at least 5 of 6 items across 2 sessions, without prompts, then with a new adult and in a new room.",
+      "targets": [
+        "\"Look!\" plus pointing to something interesting",
+        "\"Watch me!\" before showing a skill",
+        "Saying the person's name (\"Mom!\") and waiting for them to look",
+        "Tapping a shoulder or arm gently, then speaking",
+        "Comments that recruit attention (\"Wow!\", \"Uh oh!\", \"That's silly!\")"
+      ],
+      "sources": [
+        {
+          "authors": "Taylor, B. A., & Hoch, H.",
+          "year": "2008",
+          "title": "Teaching children with autism to respond to and initiate bids for joint attention",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "41",
+          "issue": "3",
+          "pages": "377–391",
+          "doi": "10.1901/jaba.2008.41-377",
+          "pmid": "18816976",
+          "pmcid": "PMC2521872",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18816976/",
+          "role": "Primary study",
+          "summary": "Three children with autism were placed near surprising things in a room (a doll hanging from the ceiling, a scary mask) and taught to point, say a comment such as \"Look!\" or \"Wow!\", and look back at the adult. Training used most-to-least physical and gesture prompts plus a spoken model, with the wait before the prompt growing by 2 s from 5 s (to no more than 13 s). The adult answered every bid with an excited comment and play. All three children began making these bids on their own."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "When the learner wants an adult or peer to look at something, notice them, or listen, they will get that person's attention appropriately (a word such as \"Look!\" or the person's name, a gentle tap, pointing) and check that the person is looking, instead of grabbing, yelling or problem behavior. This happens across people, settings and situations.",
+      "teachingProcedure": "1. **Set up reasons to share.** Place interesting or unusual items around the room: things the learner has never seen, or familiar things in odd places (a bike upside down, a toy horse wearing a wig). Change them often so they stay interesting (Taylor & Hoch, 2008).\n2. **Baseline.** Bring the learner into the room and wait 1 minute. Respond with an excited social comment to any bid the learner makes about an interesting item. Record how many items the learner tries to show you (Taylor & Hoch, 2008).\n3. **Teach responding first if needed.** If the learner does not yet follow a point, teach that first (point, say \"Look!\", prompt the learner to look, then to look back at you).\n4. **Teach the learner to start the bid.** Walk with the learner to within about 50 cm of an item and wait 5 s. If no bid, use most-to-least prompts: guide the learner's hand to point, give a spoken model (\"Say 'Look!'\"), and prompt them to look back at you (Taylor & Hoch, 2008).\n5. **Respond warmly every time.** As soon as the learner bids (prompted or not), look where they point and answer with an enthusiastic comment plus play (\"Yes, the doll is upside down, that's so silly!\" and tickles).\n6. **Lengthen the wait.** After two responses in a row (prompted or independent), add 2 s to the wait before prompting. Taylor & Hoch (2008) never went past 13 s.\n7. **Teach \"when not to.\"** If the learner points out something ordinary (a book on its shelf), say it's not something to talk about and guide them toward something that is (Taylor & Hoch, 2008) ⚑.\n8. **Add other attention forms** once \"Look!\" is independent: \"Watch me\" before a skill, saying a person's name and waiting for them to look, a gentle shoulder tap. Teach each the same way, with the adult turned slightly away or busy so the learner has to get their attention ⚑ (common practice; not tested in the source).",
+      "promptingStrategy": "- Most-to-least: physical guidance to point → gesture → spoken model of the comment → independent (Taylor & Hoch, 2008).\n- Progressive delay: start at 5 s, add 2 s after two responses in a row.\n- If prompts do not work after about 3 days, try a written or picture cue card (\"Talk about what you see\") with boxes to check off and a preferred item at the end; Taylor & Hoch (2008) used this for one learner.\n- Prompt the look back to the adult with an exaggerated gesture from the item to your eyes.",
+      "errorCorrection": "- **No bid within the delay:** prompt as above, then respond warmly.\n- **Inappropriate bids** (grabbing a face, yelling): do not respond to the inappropriate form; prompt the target form and respond to that ⚑.\n- **Bids about ordinary things over and over:** briefly redirect to something worth sharing (Taylor & Hoch, 2008).",
+      "reinforcement": "- Attention is the reinforcer: look, smile, comment enthusiastically and add physical play the learner likes.\n- Respond to every appropriate bid while the skill is new ⚑.\n- If attention alone is not motivating enough, pair it with preferred items and fade those out ⚑.",
+      "generalization": "- Different adults, siblings and peers\n- Different rooms and outings (park, store)\n- Natural moments (an airplane overhead, a finished drawing)\n- Maintenance probes at [PLACEHOLDER: intervals] ⚑"
+    },
+    {
+      "id": "prog-asking-for-clarification-001",
+      "title": "Asking for Clarification (\"I don't know, please tell me\")",
+      "slug": "asking-for-clarification",
+      "domain": "Language",
+      "subsection": "Asking for things",
+      "skillType": [
+        "Mand",
+        "Intraverbal"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Mand",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Receptive"
+        }
+      ],
+      "summary": "Teaches the learner to say \"I don't know, please tell me\" (or \"What?\", \"I don't understand\") when they do not know an answer or did not understand, instead of guessing or repeating the question, and then to learn the answer.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Answers some simple questions (see Answering WH questions and Personal information)",
+        "Copies phrases of 4–5 words",
+        "Repeats a short answer after hearing it"
+      ],
+      "materials": [
+        "A list of questions, sorted by pretest into known (always answered correctly) and unknown (never answered correctly)",
+        "Optional preferred items for correct answers (Ingvarsson & Hollobaugh, 2010 added edibles for one learner)",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: says the phrase after at least 80% of unknown questions and correctly answers known questions across 2 consecutive sessions; uses it with untaught unknown questions and with the classroom teacher (Ingvarsson & Hollobaugh, 2010).",
+      "targets": [
+        "\"I don't know, please tell me\" (unknown questions)",
+        "\"What?\" or \"Can you say that again?\" (did not hear) ⚑",
+        "\"I don't understand\" (unclear instruction) ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Ingvarsson, E. T., & Hollobaugh, T.",
+          "year": "2010",
+          "title": "Acquisition of intraverbal behavior: Teaching children with autism to mand for answers to questions",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "43",
+          "issue": "1",
+          "pages": "1–17",
+          "doi": "10.1901/jaba.2010.43-1",
+          "pmid": "20808492",
+          "pmcid": "PMC2831436",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20808492/",
+          "role": "Primary study",
+          "summary": "Four boys with autism were asked a mix of questions they knew and did not know (personal, general knowledge, school). After unknown questions, the adult prompted \"I don't know, please tell me\", then gave the answer for the boy to repeat, with praise. The prompt moved from immediate to a 5-s delay after two correct copies in a row. All four learned the phrase; for most it spread to untaught unknown questions and they learned the answers. One boy also needed edible rewards for correct answers, and another needed direct teaching of answers."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "When asked a question the learner does not know, or given an instruction they did not hear or understand, the learner will say \"I don't know, please tell me\" (or another clarification request), listen to the answer, and use it. The learner will still answer questions they do know. This happens with different adults, questions and settings.",
+      "teachingProcedure": "1. **Pretest the questions.** Ask a pool of questions (personal information, general knowledge, school facts) three times each, with no prompts, praising correct answers. Sort them: **known** = always right, **unknown** = never right. Drop questions that were sometimes right (Ingvarsson & Hollobaugh, 2010).\n2. **Make sets of 5.** One known set and two unknown sets for teaching; keep other unknown sets for generalization checks with other adults (Ingvarsson & Hollobaugh, 2010).\n3. **Baseline.** Ask 15 questions (5 known, 10 unknown), allowing 5 s per answer. Praise correct answers; move on after wrong or no answers.\n4. **Teach with one unknown set.** After an unknown question, prompt right away: \"How much is a dime? Say 'I don't know, please tell me.'\" When the learner says it, give the answer (\"A dime is 10 cents\"), have them repeat it (\"10 cents\"), and praise (Ingvarsson & Hollobaugh, 2010).\n5. **Delay the prompt.** After two correct copies in a row, wait 5 s before prompting. Go back to an immediate prompt if the learner gives neither the phrase nor the answer twice in a row (Ingvarsson & Hollobaugh, 2010).\n6. **Keep known questions in every session** and do not prompt the phrase for them, so the learner keeps answering what they know.\n7. **Watch for answers being learned.** As answers are given, the learner should start answering previously unknown questions correctly. If not, add a stronger reward for correct answers or teach those answers directly (Ingvarsson & Hollobaugh, 2010) ⚑.\n8. **Extend to other clarification requests** (\"What?\" when they did not hear, \"I don't understand\" for unclear instructions) using the same prompt and delay steps ⚑ (common practice; not tested in the source).",
+      "promptingStrategy": "- Echoic prompt of the full phrase, immediately after the question at first.\n- Constant 5-s delay after two correct in a row; return to an immediate prompt after two misses.\n- If the phrase occurs on its own, skip straight to giving the answer and prompting the learner to repeat it.",
+      "errorCorrection": "- **Wrong guess on an unknown question:** say nothing about it, move on (baseline rule), and prompt the phrase on the next teaching trial ⚑.\n- **Says the phrase for a known question:** give the answer anyway but watch for this pattern; if it grows, the BCBA may need to change consequences ⚑ (Ingvarsson & Hollobaugh, 2010 mention this risk).\n- **Does not repeat the given answer:** prompt \"Say '10 cents.'\"",
+      "reinforcement": "- Praise correct answers to any question, describing what was right (\"That's right, a cow says moo\").\n- The answer itself reinforces \"please tell me\"; then praise the learner for repeating it.\n- If correct answers stay low, add preferred items for correct answers and thin the schedule after a while (Ingvarsson & Hollobaugh, 2010 did this for one learner) ⚑.",
+      "generalization": "- Untaught unknown questions\n- Other adults (a second instructor and the classroom teacher asked separate question sets in the study)\n- Real classroom and home moments (unfamiliar words, unclear directions)\n- Maintenance probes at [PLACEHOLDER: intervals] ⚑"
+    },
+    {
+      "id": "prog-asking-for-help-001",
+      "title": "Asking for Help",
+      "slug": "asking-for-help",
+      "domain": "Language",
+      "subsection": "Asking for things",
+      "skillType": [
+        "Mand"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Mand",
+          "level": "2"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Coping Skills"
+        }
+      ],
+      "summary": "Teaches the learner to try a task first and, only when it truly cannot be done alone, ask for help (\"Help, please\") instead of giving up, crying or waiting.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Asks for wanted items, ideally with 2–3 word phrases (all learners in Rodriguez et al., 2017 used three- to five-word requests) ⚑",
+        "Copies words or short phrases when prompted, or has another reliable response form (sign, picture, device or call button)",
+        "Follows simple instructions and can do the motor part of each task (open a loose lid, cut with working scissors)"
+      ],
+      "materials": [
+        "Pairs of identical items, one that works and one that does not (e.g., a jar with a tight vs. loose lid, a marker with the cap glued on vs. not, scissors glued shut vs. working, a toy with and without batteries)",
+        "A heavy and a light box; a high shelf with and without a step stool",
+        "Small preferred items or activities for finishing the task",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 100% correct across two sessions of 12 mixed trials (tries and then asks on 'can't do it' trials; tries and does not ask on 'can do it' trials), then the same with a set of tasks never taught (Rodriguez et al., 2017).",
+      "targets": [
+        "Opening tight containers (jar, water bottle, glue stick)",
+        "Using a broken or empty tool (marker, pencil with no lead, scissors)",
+        "Turning on a toy that has no batteries",
+        "Reaching something too high or lifting something too heavy",
+        "Response forms: \"Help\", \"Help, please\", \"I need help, please\" ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Rodriguez, N. M., Levesque, M. A., Cohrs, V. L., & Niemeier, J. J.",
+          "year": "2017",
+          "title": "Teaching children with autism to request help with difficult tasks",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "50",
+          "issue": "4",
+          "pages": "717–732",
+          "doi": "10.1002/jaba.420",
+          "pmid": "28952144",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28952144/",
+          "role": "Primary study",
+          "summary": "Three children with autism (4–8 years) were given short tasks (e.g., color a shape) where one step was either impossible (a jar lid screwed on tight) or possible (lid loose), mixed at random. They were prompted to try first and then say \"Help, please\" only on impossible trials, with help, praise and a small reward. At first two children began asking on possible tasks too, but with continued mixed practice all three asked only when they truly could not do it, and this carried over to a set of tasks never taught."
+        },
+        {
+          "authors": "Thompson, H. E., & Hanson, R. J.",
+          "year": "2024",
+          "title": "The use of a behavior chain interruption strategy to teach mands for help with an adult with intellectual disability and deaf-blindness",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "40",
+          "issue": "1",
+          "pages": "88–98",
+          "doi": "10.1007/s40616-024-00204-8",
+          "pmid": "38962522",
+          "pmcid": "PMC11217214",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38962522/",
+          "role": "Primary study",
+          "summary": "A 65-year-old man with severe intellectual disability and deaf-blindness was taught to press a pager button to call for help during his own daily routines when something was missing or not working (bidet switched off, no utensils at a meal, empty shirt drawer). Staff used most-to-least prompting, then a 1–3 s prompt delay, and mixed in trials where nothing was wrong. He learned to call for help on every \"need help\" trial and never when help wasn't needed, including in new problem situations."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "When the learner tries a task and cannot finish it alone, they will ask a nearby adult for help (vocally, or with a sign, picture, device or call button chosen by the BCBA). When the learner can do the task, they will finish it without asking. This holds across different tasks, adults and settings, including tasks never taught.",
+      "teachingProcedure": "1. **Check the basics.** Make sure the learner can do each task when the materials work, can follow the task instructions, and can copy or read the help phrase (Rodriguez et al., 2017).\n2. **Build matched pairs of tasks.** For each task, prepare a \"can't do it\" version and a \"can do it\" version that look the same (tight vs. loose lid, glued vs. working scissors, heavy vs. light box). Set them up out of the learner's sight so nothing gives away which one it is.\n3. **Plan 12-trial sessions.** Use 3 tasks, each presented 4 times: 2 \"can't\" and 2 \"can\" trials, in random order, spread through the learner's day (Rodriguez et al., 2017). Thompson & Hanson (2024) used the learner's real routines (meals, dressing, bathroom) the same way.\n4. **Give the task instruction** (\"Color the circle\", \"Put the box on the table\") and allow 5 s for the learner to start trying.\n5. **Require a real try first.** A try is at least two attempts or about 2 s of effort (two twists of the lid). If the learner does not try, prompt the try with partial physical guidance (Rodriguez et al., 2017).\n6. **\"Can't do it\" trials:** after a try, prompt the help request (see Prompting). When the learner asks, help right away by doing the stuck step (open the jar, swap in working scissors out of sight), then let them finish and get the reward.\n7. **\"Can do it\" trials:** the learner finishes alone. Give praise and the reward for finishing without asking. If they ask for help, end the trial and remove the materials (Rodriguez et al., 2017) ⚑.\n8. **Expect some extra \"help\" at first.** Two of three children in Rodriguez et al. (2017) began asking on tasks they could do; continued mixed practice fixed this without extra procedures. Keep the mix even.\n9. **Test untaught tasks.** Once one set is mastered, check a new set of tasks with no prompting before teaching it.",
+      "promptingStrategy": "- **Step 1:** prompt the help phrase immediately after a try on \"can't do it\" trials (0-s delay), using an echoic model (\"Say 'help, please'\") or a written card for readers (Rodriguez et al., 2017).\n- **Step 2:** once correct, wait 2 s after the try before prompting, and prompt right away if the learner says something else.\n- For a non-vocal learner: most-to-least physical guidance to the device or button, then a progressive delay of 1, 2, then 3 s, lengthened after 10 trials without resistance (Thompson & Hanson, 2024).\n- Never prompt \"help\" before the learner has tried.",
+      "errorCorrection": "- **Asks without trying:** do not help; prompt a try first, then prompt the request if still stuck.\n- **Asks on a \"can do it\" trial:** end the trial with no help and no reward; present a new trial later (Rodriguez et al., 2017) ⚑.\n- **Does not ask on a \"can't do it\" trial:** prompt at the next level; deliver help after the prompted request.\n- **Problem behavior while stuck:** wait for a few seconds of calm before prompting so problem behavior is not followed by help ⚑.",
+      "reinforcement": "- The main reinforcer is the help itself, followed by finishing the task.\n- During teaching, also give descriptive praise for asking (\"Good job asking for help!\") and a small preferred item for finishing the task, on both trial types (Rodriguez et al., 2017).\n- After mastery, fade to help alone for requests and plain praise for finishing; Rodriguez et al. (2017) found correct use held up under these everyday conditions.",
+      "generalization": "- New \"stuck\" situations never taught (different action, different room); Rodriguez et al. (2017) and Thompson & Hanson (2024) both tested this\n- Different adults, including caregivers and classroom staff\n- Real routines: snack containers, coats and zippers, homework, toys with dead batteries\n- Later, teach the learner to say what they need help with (\"Open, please\", \"I need the stool\"), because \"help\" alone does not tell the listener what to do (Rodriguez et al., 2017 discussion) ⚑\n- Maintenance probes at [PLACEHOLDER: e.g., 2, 4 and 8 weeks] ⚑"
+    },
+    {
+      "id": "prog-asking-for-missing-items-001",
+      "title": "Asking for Missing Items",
+      "slug": "asking-for-missing-items",
+      "domain": "Language",
+      "subsection": "Asking for things",
+      "skillType": [
+        "Mand"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Mand",
+          "level": "2"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to notice that something needed to finish a favorite activity is missing (the spoon, the CD, the toaster) and to ask for it by name, even though it is out of sight.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Asks for many wanted items when they are in view (see Requesting Favorite Items)",
+        "Can name or copy the names of the items that will go missing",
+        "Can learn a short routine of several steps"
+      ],
+      "materials": [
+        "3 preferred routines that end in something the learner wants (e.g., making a sandwich, listening to music, pouring juice)",
+        "All materials for each routine, plus a hiding place for the item that will go missing",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: unprompted requests for the missing item within 10 s on [PLACEHOLDER: e.g., 3 consecutive sessions] for each routine, then in routines with a new adult, new room and new materials (Albert et al., 2012).",
+      "targets": [
+        "Utensils and dishes (spoon, cup, plate, knife)",
+        "Parts of a game or toy (puzzle piece, batteries, CD, headphones)",
+        "Art supplies (crayons, glue, paper)",
+        "Appliances and tools in a routine (toaster, straw, key)"
+      ],
+      "sources": [
+        {
+          "authors": "Albert, K. M., Carbone, V. J., Murray, D. D., Hagerty, M., & Sweeney-Kerwin, E. J.",
+          "year": "2012",
+          "title": "Increasing the mand repertoire of children with autism through the use of an interrupted chain procedure",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "5",
+          "issue": "2",
+          "pages": "65–76",
+          "doi": "10.1007/BF03391825",
+          "pmid": "23730468",
+          "pmcid": "PMC3592491",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23730468/",
+          "role": "Primary study",
+          "summary": "Three children with autism (5–8 years) who asked for things in view but not for things out of sight first learned three favorite routines (e.g., making a sandwich). Then one needed item was left out. When the child reached that step, the adult waited 10 s, then said the item's name for the child to copy, and handed it over. All three began asking for missing items on their own, did so with new adults, rooms and materials, and could also name the items afterward without being taught."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "When an item needed to finish an activity the learner wants is missing and out of sight, the learner will ask for that item by name (vocal, sign, picture or device) without being prompted, across different routines, adults, rooms and materials.",
+      "teachingProcedure": "1. **Pick three routines the learner loves** and already asks for (Albert et al., 2012 used making a sandwich, listening to music and drinking juice). Each routine should end in something the learner wants.\n2. **Teach each routine first, with nothing missing.** Lay out all the materials, give the start instruction (\"Make a sandwich\"), and teach the steps using whole-routine practice with physical guidance that fades. Move on when at least 80% of steps are independent across 3 sessions (Albert et al., 2012). One practice per routine per day is enough.\n3. **Baseline: leave one item out.** Set up the routine with one item missing and hidden (e.g., the toaster). When the learner reaches that step and pauses, wait 10 s. If they ask for it, hand it over and let them finish. If not, end the routine and move to the next activity (Albert et al., 2012).\n4. **Teach one routine at a time.** Set up as in baseline. If the learner has not asked within 10 s, say the item's name (\"Toaster\") and hand it over as soon as they copy it. Let them finish the routine and enjoy the result (Albert et al., 2012).\n5. **Fade the prompt.** Albert et al. (2012) used a prompt and prompt-fading approach; a practical way is to shorten the model to the first sound, then wait longer before modeling ⚑.\n6. **Move to the next routine** once unprompted requests are steady in the first.\n7. **Probe new versions.** Change one thing at a time: a new adult, a new room, or new materials (an English muffin instead of bread) (Albert et al., 2012).\n8. **Then check naming.** Show the missing items and ask \"What is it?\" to see whether the learner can now name them; all three learners in Albert et al. (2012) could, without extra teaching.",
+      "promptingStrategy": "- Wait 10 s at the step where the item is needed, then give a vocal model of the item name (Albert et al., 2012).\n- For signs, pictures or devices: model the sign or guide to the picture after the wait.\n- Fade by shortening the model (whole word → first sound) and by waiting before modeling ⚑.\n- Do not show or point to the item; it must stay out of sight so the request is under the control of needing it.",
+      "errorCorrection": "- If the learner says something other than the item's name, wait out the 10 s and then model the name (Albert et al., 2012).\n- If the learner does not copy the model, repeat it once; if still no response, give the item and finish the routine ⚑ (the study ended the routine in baseline only).\n- If the learner tries to get up and search, that is fine, but keep the item hidden; asking is the target.",
+      "reinforcement": "- The item itself (which lets the routine continue) and the routine's end result (eating the sandwich, hearing the music) are the reinforcers.\n- Hand over the item right away after the request.\n- Keep the routines highly preferred; rotate them so motivation stays high.",
+      "generalization": "- New adults, new rooms and new materials, one change at a time (Albert et al., 2012)\n- Real routines at home and school (no spoon at lunch, no crayons for coloring)\n- Later: combine with \"Where is the ___?\" (see Asking questions)\n- Maintenance probes at [PLACEHOLDER: intervals] ⚑"
+    },
+    {
+      "id": "prog-asking-questions-001",
+      "title": "Asking Questions",
+      "slug": "asking-questions",
+      "domain": "Language",
+      "subsection": "Asking for things",
+      "skillType": [
+        "Mand"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Mand",
+          "level": "2-3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to ask what, where, who, which and why questions to get information they want, such as where a missing item is or why something unusual happened.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Asks for items and missing items with phrases (see Asking for missing items)",
+        "Copies short questions (\"Where is spoon?\")",
+        "Follows simple directions to find things when told where they are"
+      ],
+      "materials": [
+        "Favorite routines with an item that can be hidden (e.g., making a volcano with a spoon, chocolate milk with a spoon)",
+        "Hiding places (colored boxes, drawers)",
+        "For \"who\": 2–3 adults, each wearing a different colored shirt (Lechago et al., 2010)",
+        "For \"why\": simple surprise setups (a chair on the table, the adult wearing a silly hat) (Valentino et al., 2019)",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: independent questions within 10 s on 5 consecutive chances across 2 days (Lechago et al., 2010), with no questions on trials where the answer is already known (Valentino et al., 2019 required 100% across 2 sessions), then in untaught situations.",
+      "targets": [
+        "\"Where is ___?\" (missing item)",
+        "\"Who has ___?\" (someone has the item)",
+        "\"What is that?\" / \"What's in there?\" ⚑",
+        "\"Which one?\" ⚑",
+        "\"Why?\" / \"Why did you do that?\" (unusual event)"
+      ],
+      "sources": [
+        {
+          "authors": "Lechago, S. A., Carr, J. E., Grow, L. L., Love, J. R., & Almason, S. M.",
+          "year": "2010",
+          "title": "Mands for information generalize across establishing operations",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "43",
+          "issue": "3",
+          "pages": "381–395",
+          "doi": "10.1901/jaba.2010.43-381",
+          "pmid": "21358900",
+          "pmcid": "PMC2938936",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21358900/",
+          "role": "Primary study",
+          "summary": "Three children with autism learned favorite routines that needed a spoon (making a volcano, chocolate milk, a doll game). The spoon was hidden, and at that step the adult prompted \"Where is spoon?\" (or, after \"One of your teachers has it\", \"Who has spoon?\") and answered with the location or the person (\"Blue has the spoon\"). A prompt delay of 2 s was always enough. After learning in one routine, the children asked in the other routines too, but not in a routine that did not need the spoon."
+        },
+        {
+          "authors": "Valentino, A. L., Fu, S. B., & Padover, J. L.",
+          "year": "2019",
+          "title": "Teaching mands for information using \"why\" to children with autism",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "35",
+          "issue": "2",
+          "pages": "245–257",
+          "doi": "10.1007/s40616-019-00113-1",
+          "pmid": "31976233",
+          "pmcid": "PMC6877683",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31976233/",
+          "role": "Primary study",
+          "summary": "Three boys with autism saw something odd (the adult put a chair on the table or wore a silly hat). On half of trials the adult explained right away; on the other half the adult said nothing, and the boy was prompted to ask \"Why?\" (immediately, then after 3 s). Asking always got an interesting answer and often a fun activity. All three learned to ask \"Why?\" only when no reason had been given and used it in new situations."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "When the learner wants information they do not have (where something is, who has it, why something happened, what something is), they will ask a matching question, and will not ask when the information has already been given. This happens across people, routines and settings.",
+      "teachingProcedure": "1. **Teach one question word at a time.** \"Where\" and \"who\" fit missing-item routines; \"why\" fits surprising events (Lechago et al., 2010; Valentino et al., 2019) ⚑ order to be set by the BCBA.\n2. **\"Where?\" and \"Who?\" with a hidden item.**\n   - Teach routines the learner enjoys that need one item (e.g., a spoon).\n   - Hide the item. When the learner reaches that step, the target is \"Where is spoon?\". Answer with the location (\"It's in the green drawer\") and let them get it and finish (Lechago et al., 2010).\n   - For \"Who?\": when the learner asks \"Where?\", answer \"One of your teachers has it.\" The target is then \"Who has spoon?\" Answer with the person (\"Blue has the spoon\") (Lechago et al., 2010).\n   - Mix in completed routines with nothing missing, so the learner keeps enjoying the routines (Lechago et al., 2010).\n   - Add a control routine that does not need the item. If the learner asks about the spoon there, the question is not yet tied to needing it.\n3. **\"Why?\" with surprising events.**\n   - Create 6 scenarios with an odd event (work materials in a strange place, the adult in a silly hat). Each time, have a different interesting reason ready (\"Because I lost my keys and need to find them!\") (Valentino et al., 2019).\n   - Run sessions of 12 trials: on 6, give the reason right away (no need to ask); on 6, say nothing (Valentino et al., 2019).\n   - When the learner asks \"Why?\", give the reason and, where it fits, a fun activity linked to it.\n   - Mix these trials with other learning targets; never run two in a row.\n4. **Teach one scenario or routine at a time**, then test the others without teaching.",
+      "promptingStrategy": "- Echoic prompt of the full question at the moment the information is needed (0-s delay), then a short prompt delay: 2 s in Lechago et al. (2010), 3 s in Valentino et al. (2019) after the first two sessions.\n- Accept the key word as correct (\"Why?\") even if the full question was modeled (Valentino et al., 2019).\n- Do not praise the question itself; the answer is the reinforcer (Valentino et al., 2019) ⚑.",
+      "errorCorrection": "- **No question within the delay:** model the question and answer once the learner copies it.\n- **Asks when the information was already given:** end the trial without answering (Valentino et al., 2019) or point back to what was said ⚑.\n- **Wrong question word** (\"Where?\" when \"Who?\" is needed): repeat the prior answer (\"One of your teachers has it\") and model the correct question.",
+      "reinforcement": "- The answer and what it leads to (finding the spoon, finishing the routine, a fun activity) are the reinforcers.\n- Make the information genuinely useful or interesting; questions are only maintained when answers matter to the learner.",
+      "generalization": "- Untaught routines and scenarios (both studies tested this)\n- Different adults and settings; in Lechago et al. (2010), questions generalized across different reasons for needing the item\n- Natural opportunities (a closed box, a new person, a lost shoe)\n- Maintenance probes (Valentino et al., 2019 ran them) at [PLACEHOLDER: intervals] ⚑"
+    },
     {
       "id": "prog-naming-objects-and-pictures-001",
       "title": "Naming Objects and Pictures (Early Tacts)",
@@ -492,6 +979,92 @@
       "generalization": "- New materials for each pair (Morgenstern et al., 2019: different owned items, pictures and body parts)\n- A different adult and a different room (Morgenstern et al., 2019)\n- Third person: include a third person so *your* refers to more than one adult. Later extend to *his/her, he/she, they* ⚑\n- Sentences with two pronouns (e.g., \"Give me my ___\") need direct teaching (Morgenstern et al., 2019) ⚑\n- Pronouns in requests (mands) as well as comments\n- Photos and videos of the learner and others\n- Everyday chances during play, snack, dressing and peer play\n- Maintenance probes at [PLACEHOLDER: intervals; Morgenstern et al. (2019) probed mastered pairs throughout the study] ⚑"
     },
     {
+      "id": "prog-requesting-actions-001",
+      "title": "Requesting Actions",
+      "slug": "requesting-actions",
+      "domain": "Language",
+      "subsection": "Asking for things",
+      "skillType": [
+        "Mand"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Mand",
+          "level": "1-2"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to ask another person to do something (open, unlock, move, push, again) when that action is what stands between them and something they want.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Asks for at least 10–15 wanted items (see Requesting Favorite Items)",
+        "Has a reliable response form (vocal words, sign, picture exchange or speech-generating device) chosen by the BCBA ⚑",
+        "Can complete a short, preferred routine (e.g., getting out a tablet and turning it on) with little help"
+      ],
+      "materials": [
+        "3–5 preferred activities that need an adult's action to continue (tablet with lock screen, video, music player, toy in a tight container, swing)",
+        "Objects that can block a view or path (folder, clipboard, a person standing in front of the TV)",
+        "Communication board, device page or pictures for action words, if non-vocal",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: independent action requests on at least 9 of 10 consecutive opportunities when help is needed, with no requests on most trials where nothing is blocked (Shillingsburg et al., 2013), then the same with a new adult, setting and untaught item.",
+      "targets": [
+        "\"Open\" (container, door, bag)",
+        "\"Unlock\" or \"Turn on\" (tablet, computer, toy)",
+        "\"Move, please\" or \"Excuse me\" (someone blocking the view or path)",
+        "\"Push\" (swing), \"Tickle\", \"Again\"",
+        "\"Help me ___\" combinations once single action words are solid ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Carnett, A., Bravo, A., & Waddington, H.",
+          "year": "2017",
+          "title": "Teaching mands for actions to children with autism spectrum disorder using systematic instruction, behavior chain interruption, and a speech-generating device",
+          "journal": "International Journal of Developmental Disabilities",
+          "volume": "65",
+          "issue": "2",
+          "pages": "98–107",
+          "doi": "10.1080/20473869.2017.1412561",
+          "pmid": "34141329",
+          "pmcid": "PMC8115575",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34141329/",
+          "role": "Primary study",
+          "summary": "Three non-speaking learners (5–13 years) first learned a favorite routine (getting out a tablet or laptop to play a game or watch a video). Then the device was locked at one step. After a 5-second wait, an adult used least-to-most prompts (gesture, spoken, partial physical, full physical) so the learner pressed \"Unlock iPad\" or \"Unlock computer\" on their speech device. Unprompted requests got enthusiastic praise and prompted ones got neutral praise; both got the device unlocked. All three learned the request; only one used it with an untaught device, and two needed a few errorless warm-up trials before each session."
+        },
+        {
+          "authors": "Shillingsburg, M. A., Powell, N. M., & Bowen, C. N.",
+          "year": "2013",
+          "title": "Teaching children with autism spectrum disorders to mand for the removal of stimuli that prevent access to preferred items",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "29",
+          "issue": "1",
+          "pages": "51–57",
+          "doi": "10.1007/BF03393123",
+          "pmid": "23814366",
+          "pmcid": "PMC3659490",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23814366/",
+          "role": "Primary study",
+          "summary": "Five children with autism were watching or playing with something they liked when an adult \"accidentally\" blocked it (e.g., a folder dropped in front of the TV). Using a constant time delay (an immediate model of \"Excuse me\" or \"Move please,\" then a 5-second wait after 8 of 10 correct), all five learned to ask for the obstruction to be moved. Requests happened when something was blocking and not when the same adult stood nearby without blocking."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "When something the learner wants is out of reach because an action is needed (a locked screen, a closed container, a person in the way, a swing that has stopped), the learner will ask the nearby person to do that action, using the form chosen by the BCBA, without being asked \"What do you want?\", across different people, settings and activities. The learner will not use the request when nothing needs doing.",
+      "teachingProcedure": "1. **Pick activities the learner already wants.** Use a short caregiver interview plus a paired-choice preference check (Carnett et al., 2017). Choose activities where an adult's action is a natural step (open, unlock, turn on, push, move).\n2. **Teach the routine first.** Before teaching the request, teach the learner to complete the routine with nothing missing (e.g., take the tablet out of the bin, open the cover, select the game), using least-to-most prompting and praise for each step. Carnett et al. (2017) did this until the routine was independent (within 12 sessions).\n3. **Plan the \"need\" point.** Choose one step where the learner cannot go on without help: the screen is locked, the lid is tight, the swing stops, or an adult \"accidentally\" blocks the TV with a folder (Shillingsburg et al., 2013).\n4. **Mix in \"no need\" trials.** On about half of opportunities, set up the same activity with nothing blocked (the adult stands in the same place holding the folder but does not block). These trials check that the learner asks only when help is needed (Shillingsburg et al., 2013) ⚑.\n5. **Run the trial.** Start the routine (\"Let's play a game on the iPad\"). At the blocked step, wait briefly (see Prompting). When the learner asks, do the action right away (\"Sure, I'll unlock it\") so the routine continues.\n6. **Keep sessions short and natural.** One routine is one opportunity (about 5 minutes in Carnett et al., 2017). Shillingsburg et al. (2013) ran 7–12 opportunities a day, at least 30 s apart, mixed into regular activities.\n7. **Add new actions and items** once the first action is independent. Rotate which activity is blocked so the request stays tied to the need, not to one object.",
+      "promptingStrategy": "Two tested options; choose one per learner ⚑:\n- **Least-to-most** (Carnett et al., 2017): wait 5 s at the blocked step. If no request, prompt in this order: gesture (point to the device or symbol) → spoken (\"Press unlock\") → partial physical → full physical. For learners who make many errors, add up to 5 errorless warm-up trials before each session and stop them after 3 independent requests in a row.\n- **Constant time delay** (Shillingsburg et al., 2013): block, then give the full model right away (\"Move, please\"). After 8 of 10 correct with the last 3 correct, wait 5 s before modeling.\nRecord the prompt level on every opportunity.",
+      "errorCorrection": "- If the learner asks for the item instead of the action (\"TV!\"), do not act; keep the block in place and give the action model on the next step of the prompt sequence (Shillingsburg et al., 2013 recorded and ignored item requests).\n- If no correct request occurs within the prompt sequence, end the block after a short interval (5–10 s in the sources) so the activity continues and the learner stays motivated ⚑.\n- If the learner uses the request on a \"no need\" trial, record it and give no action (Shillingsburg et al., 2013).\n- If problem behavior occurs during blocks, wait at least a few seconds of calm before prompting, and consult the BCBA ⚑.",
+      "reinforcement": "- The reinforcer is the action itself (unlocking, opening, moving) and getting back to the activity: give it immediately.\n- Shillingsburg et al. (2013) gave at least 30 s of access after a correct request.\n- Use differential praise: enthusiastic for independent requests (\"Nice asking all by yourself!\"), neutral for prompted ones (Carnett et al., 2017).\n- Keep the block short; the routine itself is what keeps the learner engaged.",
+      "generalization": "- New items that need the same action (Carnett et al., 2017 tested an untaught device; only one of three learners generalized without teaching, so plan to teach several examples ⚑)\n- New adults, siblings and peers doing the blocking or locking\n- Natural moments at home and school (stuck zipper, closed door, paused video)\n- Maintenance probes at about 1–2 months without prompts, as in Carnett et al. (2017) ⚑"
+    },
+    {
       "id": "prog-requesting-favorite-items-001",
       "title": "Requesting Favorite Items (Early Mands)",
       "slug": "requesting-favorite-items",
@@ -577,6 +1150,91 @@
       "errorCorrection": "Two options, flagged for your choice ⚑:\n- **End the trial** (Charlop et al., 1985): if the learner does not respond or says something else after the model, say \"No,\" put the item away and start the next trial.\n- **Model and deliver** (common practice): keep the item in view, give an immediate model of the correct request, and deliver the item when the learner copies it (possibly a smaller amount than for independent requests). On the next opportunity, use a slightly shorter delay before the model.\nIf the learner shows problem behavior while waiting, consult the BCBA about a function-based plan ⚑.",
       "reinforcement": "- The reinforcer is the item or activity requested. Deliver it within about 1–2 s ⚑, along with brief praise.\n- Differential reinforcement: give more of the item or longer access for independent requests than for prompted ones ⚑.\n- Keep amounts small so motivation stays high across many opportunities.\n- Every correct request is reinforced while the skill is new; do not thin this schedule early ⚑.",
       "generalization": "- Different adults (caregivers, siblings, other staff) holding the items\n- Different settings (kitchen, playground, car)\n- Untaught examples of the same item (different brands, colors, sizes)\n- Requests across a room or after getting an adult's attention\n- Check that the request is tied to the item, not to the adult's questions: Charlop et al. (1985) asked unrelated questions (e.g., \"What do you want?\" and an off-topic phrase) and made sure the learner did not answer with a request\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑"
+    },
+    {
+      "id": "prog-requesting-with-sentences-and-describing-words-001",
+      "title": "Requesting with Sentences and Describing Words",
+      "slug": "requesting-with-sentences-and-describing-words",
+      "domain": "Language",
+      "subsection": "Asking for things",
+      "skillType": [
+        "Mand"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Mand",
+          "level": "2-3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to ask with full phrases (\"I want the cars, please\", \"Can I have...\") and to vary how they ask, then to add describing words (\"the big red car\") when more than one choice is available.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Asks for many items with single words (see Requesting Favorite Items)",
+        "Can copy 3–4 word phrases",
+        "Can name the items and the describing features to be used (colors, sizes) ⚑"
+      ],
+      "materials": [
+        "Preferred toys or snacks grouped into small sets, out of reach but visible",
+        "For describing words: two or more versions of the same item that differ by one feature (big/small car, red/blue cup)",
+        "Optional voice-recorder button or written card for scripts (Betz et al., 2011)",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: framed requests on at least 80% of requests across 3 consecutive sessions, with framed requests also appearing for items never taught (Hernandez et al., 2007); for variety, at least 3 different frames used in a session without prompts (Betz et al., 2011).",
+      "targets": [
+        "\"I want ___, please\"",
+        "\"Can I have ___?\" / \"May I have ___?\"",
+        "\"I would like ___\" / \"I need ___\"",
+        "Describing words in requests: \"the big one\", \"the red car\", \"more juice\" ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Hernandez, E., Hanley, G. P., Ingvarsson, E. T., & Tiger, J. H.",
+          "year": "2007",
+          "title": "A preliminary evaluation of the emergence of novel mand forms",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "40",
+          "issue": "1",
+          "pages": "137–156",
+          "doi": "10.1901/jaba.2007.96-05",
+          "pmid": "17471798",
+          "pmcid": "PMC1868824",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17471798/",
+          "role": "Primary study",
+          "summary": "Three preschoolers at risk for language delay first had their usual way of asking identified (often grabbing or whining). Items were then given for 30 s only after a single-word or framed request (\"I want the cars, please\"), with a spoken model that was faded by a delay that grew 1 s after each correct request. Teaching one or two framed requests led to framed requests for other toy sets that were never taught, for all three children."
+        },
+        {
+          "authors": "Betz, A. M., Higbee, T. S., Kelley, K. N., Sellers, T. P., & Pollard, J. S.",
+          "year": "2011",
+          "title": "Increasing response variability of mand frames with script training and extinction",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "44",
+          "issue": "2",
+          "pages": "357–362",
+          "doi": "10.1901/jaba.2011.44-357",
+          "pmid": "21709793",
+          "pmcid": "PMC3120073",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21709793/",
+          "role": "Primary study",
+          "summary": "Three preschoolers with autism (3–4 years) who always asked for snacks the same way (\"I want ___\") were taught new frames (\"Can I please have ___?\", \"I would like ___\") with a recorded script on a button that was faded word by word. When each frame was rewarded only the first time it was used in a session, the children began using more different ways of asking."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will ask for wanted items and activities with full phrases (subject + verb + item, e.g., \"I want the puzzle, please\"), will use several different polite forms rather than one fixed phrase, and will add a describing word when it is needed to say which one they want, across people and settings.",
+      "teachingProcedure": "1. **Find out how the learner asks now.** Set out preferred items and record every way the learner asks for 3-minute periods: grabbing or whining, single words, or phrases (Hernandez et al., 2007).\n2. **Set up the opportunity.** Place a set of preferred items on the table, in view but out of reach. Hernandez et al. (2007) gave 30 s of access after each accepted request; Betz et al. (2011) used 5-minute snack sessions with 3 snacks chosen from a quick preference check.\n3. **Require a phrase.** Give access only after a framed request, starting with the single frame the learner is closest to (e.g., \"I want ___, please\"). Grabbing, whining or single words do not get the item (Hernandez et al., 2007) ⚑.\n4. **Model and fade.** If the learner does not use the frame within 5 s, model it (\"I want the cars, please\"). Fade the model with a delay that grows 1 s after each correct request and shrinks 1 s after an incorrect one; stop modeling after 3 sessions with no models needed (Hernandez et al., 2007).\n5. **Check for spread.** After one or two frames are taught, check whether the learner uses framed requests for other items without teaching. All three children in Hernandez et al. (2007) did.\n6. **Build variety.** If the learner only ever uses one frame, teach new frames with a script (a recorded button or written card that says \"Can I please have\"). Guide the learner to use the script if they ask in another way twice in a row. Fade the script one word at a time from the end (\"I would like\" → \"I would\" → \"I\" → button only → colored sticker only), moving on after 90% correct in a session (Betz et al., 2011).\n7. **Reward new frames** ⚑. In Betz et al. (2011) each frame earned the snack only the first time it was used in a session, which increased the number of different frames. Use this only with learners who already have several frames, and keep sessions short.\n8. **Add describing words.** Offer two or more versions of an item that differ in one way (big/small, red/blue). Give the one the learner names; if they say only \"car\", ask \"Which one?\" or model \"the big car\" ⚑ (common practice; not tested in these sources).",
+      "promptingStrategy": "- Spoken model of the full frame, faded with a progressive delay of 1 s steps (Hernandez et al., 2007).\n- Script prompts (recorded or written), faded from the end of the phrase (Betz et al., 2011).\n- Manual guidance to press the script button if the learner does not use it.",
+      "errorCorrection": "- **Short or unclear request:** wait, then model the full frame; give the item after the learner copies it.\n- **Same frame repeated** (variety phase only): give a gentle cue (\"Ask a different way\") or prompt the next script ⚑.\n- Ignore incomplete frames and problem behavior; prompt again after a pause (Betz et al., 2011).",
+      "reinforcement": "- The requested item, given right away after an accepted request.\n- Praise is optional; the item is the main reinforcer.\n- Keep extinction of old forms (grabbing, single words) brief and paired with quick prompts so the learner does not get frustrated ⚑.",
+      "generalization": "- Untaught items and toy sets (Hernandez et al., 2007 tested this directly)\n- Natural snack time with other children and family members present (Betz et al., 2011)\n- Different adults and settings\n- Follow-up probes 1 and 2 weeks later (Betz et al., 2011) ⚑"
     },
     {
       "id": "prog-accepting-no-and-waiting-001",
