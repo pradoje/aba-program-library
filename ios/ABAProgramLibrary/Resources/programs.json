@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": "a8fa2bc92604",
+  "contentVersion": "640ea9f6533e",
   "programs": [
     {
       "id": "prog-answering-wh-questions-001",
@@ -4788,6 +4788,85 @@
       "generalization": "- Different places, chairs and positions (sitting, standing) ⚑\n- Teachers and caregivers run short sessions at school and home (Jiang et al., 2025 suggest this) ⚑\n- Real and unplanned upsetting events; skills were weaker with surprise events in Wilson et al. (2015)\n- Maintenance probes at [PLACEHOLDER: intervals]; Jiang et al. (2025) checked at 1, 2 and 4 weeks"
     },
     {
+      "id": "prog-classroom-routines-001",
+      "title": "Classroom Routines",
+      "slug": "classroom-routines",
+      "domain": "Social",
+      "subsection": "Group & classroom",
+      "skillType": [
+        "Group"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Classroom Routines & Group Skills",
+          "level": "2-3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Interpersonal Relationships"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Community"
+        }
+      ],
+      "summary": "Teaches the learner common classroom routines, starting with raising a hand only when they have or know the answer, then lining up and walking with the group.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Takes part in short small-group lessons (see Group participation)",
+        "Answers simple questions and names pictures (see Answering WH questions, Naming objects and pictures)",
+        "Follows one-step directions (see Following one-step directions)"
+      ],
+      "materials": [
+        "Opaque bags with one item each, for \"Who has the...?\" practice (Charania et al., 2010)",
+        "Short words to whisper as a \"secret word\" (Charania et al., 2010)",
+        "Questions from the learner's curriculum that only one child in the group can answer (Charania et al., 2010)",
+        "A written rule card, such as \"If you know it or have it, raise your hand; if not, wait\" (Charania et al., 2010)",
+        "Floor markers or a picture of the line order for lining up ⚑",
+        "Data sheet or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 100% correct hand-up and hands-down responses for 3 sessions in a row on each hand-raising task (the criterion in Charania et al., 2010); lines up and walks with the group without prompts on 90% or more of transitions for 3 days in a row.",
+      "targets": [
+        "Raises one hand to shoulder height when holding the item asked about, and keeps hands down when not (Charania et al., 2010)",
+        "Raises a hand only after hearing the secret word (Charania et al., 2010)",
+        "Raises a hand only when they know the answer to a question asked to the group (Charania et al., 2010)",
+        "Waits to be called on before answering ⚑",
+        "Lines up when the group is told to line up ⚑",
+        "Walks with the group in line to another room ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Charania, S. M., LeBlanc, L. A., Sabanathan, N., Ktaech, I. A., Carr, J. E., & Gunby, K.",
+          "year": "2010",
+          "title": "Teaching effective hand raising to children with autism during group instruction",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "43",
+          "issue": "3",
+          "pages": "493–497",
+          "doi": "10.1901/jaba.2010.43-493",
+          "pmid": "21358908",
+          "pmcid": "PMC2938940",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2938940/",
+          "role": "Primary study",
+          "summary": "Three autistic boys (8 to 10 years) preparing for general education almost never raised a hand in group lessons. In a group of three, they were taught to raise one hand only when they had the asked-for item, had heard a whispered secret word, or knew the answer to a question, and to keep hands down otherwise. The group said a rule together before each session; correct responses were praised, and the child who raised a hand showed the item or gave the answer. Errors got the rule, a model and one practice. All three met mastery on all three tasks."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will follow common classroom routines: raise a hand only when they can answer, wait to be called on, line up, and walk with the group.",
+      "teachingProcedure": "1. **Find questions only one child can answer.** Before teaching, test each child 1:1 on questions from their curriculum, and pick questions that only one child in the group answers correctly, so each trial has one hand-up child and the rest hands down. Re-test every 2 weeks (Charania et al., 2010).\n2. **Baseline.** Ask the group questions and respond neutrally (\"That was fun, let's do another\"). Do not call on anyone who raises a hand (Charania et al., 2010).\n3. **Say the rule together.** Before each session, read the rule twice and have the group say it together (Charania et al., 2010).\n4. **Task 1, \"Who has it?\"** Give each child a bag with one item. Have them look inside, then ask \"Who has the (item)?\" Wait 5 s. Praise both correct hand raises and correct hands down. The child with the item stands and shows it (Charania et al., 2010).\n5. **Task 2, secret word.** Whisper a target word to one child and a greeting to the others, then ask the group to raise a hand if they heard the secret word (Charania et al., 2010).\n6. **Task 3, \"Raise your hand if you know.\"** Ask a curriculum question and have children raise a hand only if they know the answer. The child who raises a hand gives the answer to the group (Charania et al., 2010).\n7. **Teach both hand up and hands down.** Keep about two hands-down chances for every hand-up chance per child. Do not praise hand raising on every question (Charania et al., 2010).\n8. **Add waiting to be called on.** Once hand raising is accurate, call on a child after a short wait, and praise hands that stay up quietly ⚑.\n9. **Teach lining up and walking with the group.** Use the same rule, model and practice approach: say the routine, model it, practice with feedback, and praise children who line up and walk with the group ⚑.",
+      "promptingStrategy": "- Group rule said aloud before each session (Charania et al., 2010).\n- After an error, state the rule, model the right response, and give one practice with feedback (Charania et al., 2010).\n- For lining up, use floor markers or a line-order picture and fade them ⚑.",
+      "errorCorrection": "- First praise the children who responded correctly, then correct errors (Charania et al., 2010).\n- Rule, model and one practice for each error. If two children make different errors on the same trial, fix a missed hand raise first (Charania et al., 2010).",
+      "reinforcement": "- Enthusiastic praise for correct hand-up and hands-down responses (Charania et al., 2010).\n- The hand-raising child gets to show the item or give the answer to the group (Charania et al., 2010).\n- Praise or tokens for lining up and walking with the group ⚑.",
+      "generalization": "- Real classroom lessons with a teacher and more peers ⚑\n- More kinds of questions; one task improved before it was taught, after the earlier tasks (Charania et al., 2010)\n- Routines across the school day (arrival, lunch, recess) ⚑\n- Maintenance probes at [PLACEHOLDER: intervals]"
+    },
+    {
       "id": "prog-copying-peers-001",
       "title": "Copying peers",
       "slug": "copying-peers",
@@ -5139,6 +5218,96 @@
       "generalization": "- Many adults: teach with two or more, then check with people who never taught it (Stokes et al., 1974)\n- New adults and peers, in a new room (Hood et al., 2017)\n- Different times of day and places (hallway, playroom, outdoors, shops)\n- Goodbyes at the end of visits and sessions ⚑\n- Maintenance probes at [PLACEHOLDER: intervals] ⚑"
     },
     {
+      "id": "prog-group-participation-001",
+      "title": "Group Participation",
+      "slug": "group-participation",
+      "domain": "Social",
+      "subsection": "Group & classroom",
+      "skillType": [
+        "Group",
+        "Social"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Classroom Routines & Group Skills",
+          "level": "2-3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Coping Skills"
+        }
+      ],
+      "summary": "Teaches the learner to sit with a small group, wait for their name, answer when called on, and learn from what is taught to the other children, using short, fast group lessons with praise and brief feedback.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Sits at a table and attends to an adult for a few minutes in 1:1 teaching",
+        "Responds to their name (see Responding to name)",
+        "Names objects and pictures (see Naming objects and pictures)",
+        "Follows one-step directions (see Following one-step directions)"
+      ],
+      "materials": [
+        "Chairs in a semicircle facing the teacher, for 2 to 3 learners (Leaf et al., 2017)",
+        "Picture cards of new targets that fit the learners' interests, such as superheroes or sports players, different for each child (Leaf et al., 2017)",
+        "A short fact to add after each target (Leaf et al., 2017)",
+        "Praise and each child's usual token or reward system ⚑",
+        "Data sheet or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: in group probes, answers 100% of their own targets for 3 sessions in a row (Leaf et al., 2017), stays seated and attending for the whole lesson, and answers some peers' targets without direct teaching.",
+      "targets": [
+        "Sits with 1 to 2 peers and attends for a short group lesson",
+        "Waits while the teacher works with another child ⚑",
+        "Answers when their own name is called (Leaf et al., 2017)",
+        "Learns an added fact given with feedback (Leaf et al., 2017)",
+        "Learns targets taught to other children in the group (Leaf et al., 2017)",
+        "Raises a hand to answer a question asked to the whole group (Charania et al., 2010)",
+        "Follows a direction given to the whole group (\"Everybody, stand up\") ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Leaf, J. B., Cihon, J. H., Alcalay, A., Mitchell, E., Townley-Cochran, D., Miller, K., Leaf, R., Taubman, M., & McEachin, J.",
+          "year": "2017",
+          "title": "Instructive feedback embedded within group instruction for children diagnosed with autism spectrum disorder",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "50",
+          "issue": "2",
+          "pages": "304–316",
+          "doi": "10.1002/jaba.375",
+          "pmid": "28211940",
+          "url": "https://doi.org/10.1002/jaba.375",
+          "role": "Primary study",
+          "summary": "Nine autistic children with conversational language were taught in groups of three, seated in a semicircle. The teacher said one child's name, showed a picture and asked who it was; correct answers got praise plus a short added fact (such as the character's power), and errors got the correct name plus the same fact. Each child had their own targets. All nine learned their own names quickly, and also learned the added facts and the other children's targets and facts just by being in the group, with gains holding at follow-up."
+        },
+        {
+          "authors": "Charania, S. M., LeBlanc, L. A., Sabanathan, N., Ktaech, I. A., Carr, J. E., & Gunby, K.",
+          "year": "2010",
+          "title": "Teaching effective hand raising to children with autism during group instruction",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "43",
+          "issue": "3",
+          "pages": "493–497",
+          "doi": "10.1901/jaba.2010.43-493",
+          "pmid": "21358908",
+          "pmcid": "PMC2938940",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2938940/",
+          "role": "Primary study",
+          "summary": "Three autistic boys (8 to 10 years) preparing for general education almost never raised a hand in group lessons. In a group of three, they were taught to raise one hand only when they had the asked-for item, had heard a whispered secret word, or knew the answer to a question, and to keep hands down otherwise. The group said a rule together before each session; correct responses were praised, and the child who raised a hand showed the item or gave the answer. Errors got the rule, a model and one practice. All three met mastery on all three tasks."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will take part in small-group lessons: sit with peers, attend, answer when called on or when the question is for everyone, and learn from what is taught to others.",
+      "teachingProcedure": "1. **Form a small group.** Start with 2 to 3 learners who have similar skills. Seat them in a semicircle facing the teacher (Leaf et al., 2017) ⚑.\n2. **Pick targets for each child.** Choose new pictures each child does not know, from topics the group likes. Give each child different targets so they can learn from each other (Leaf et al., 2017).\n3. **Probe first.** Before each lesson, ask each child separately about their own targets, the added facts, and the other children's targets, with neutral feedback only (Leaf et al., 2017).\n4. **Get the group ready.** Start with a group cue such as \"Is everybody ready?\" (Leaf et al., 2017).\n5. **Teach in fast, mixed turns.** Say a child's name, show their picture and ask. Wait up to 5 s. After a correct answer, praise and add one short fact (\"Yes, and he plays for the Clippers\"). After an error or no answer, say the correct answer and the fact. Mix turns across children in random order (Leaf et al., 2017).\n6. **Keep everyone attending.** If a child looks away or is off-task, give a short reminder (\"Sit nicely,\" \"Pay attention\") and praise attending ⚑.\n7. **Add group questions.** Once turn-taking lessons go smoothly, teach hand raising for questions asked to everyone (see Classroom routines) (Charania et al., 2010).\n8. **Add group directions.** Give directions to the whole group (\"Everybody, touch your head\") and praise children who follow without their name being called ⚑.\n9. **Grow the group and the setting.** Move to larger groups and real classroom lessons with peers ⚑.",
+      "promptingStrategy": "- Group ready cue before the lesson, and the child's name before each turn (Leaf et al., 2017).\n- Correct answer and fact given right after an error, with no repeat required (Leaf et al., 2017).\n- Fade name-calling for group directions over time ⚑.",
+      "errorCorrection": "- Wrong or no answer within 5 s: say the correct answer and the added fact; ignore a late repeat (Leaf et al., 2017).\n- Off-task during another child's turn: brief reminder, then return to the lesson (Leaf et al., 2017).",
+      "reinforcement": "- Praise for correct answers (Leaf et al., 2017).\n- Praise for staying seated and attending during probes (Leaf et al., 2017).\n- Group or individual token systems for attending and taking part ⚑.",
+      "generalization": "- Real classroom lessons with peers and teachers ⚑\n- New topics and kinds of questions ⚑\n- Larger groups; Leaf et al. (2017) note results with more than three children are unknown\n- Maintenance probes at [PLACEHOLDER: intervals]; Leaf et al. (2017) checked up to about 3 weeks"
+    },
+    {
       "id": "prog-joining-and-inviting-play-001",
       "title": "Joining and inviting play",
       "slug": "joining-and-inviting-play",
@@ -5240,6 +5409,105 @@
       "errorCorrection": "- No bid for 30 s: give the planned quiet prompt (text or script point), not a spoken instruction from the front (Lopez & Wiskow, 2020).\n- Grabbing a toy instead of asking: remind them to ask the friend for a turn or to wait (Watkins et al., 2019). See Asking peers for things.\n- Bids stop in a new place: put the faded script back on the table (Krantz & McClannahan, 1993).",
       "reinforcement": "- The main reinforcer is the shared, preferred game and the peer's response. Watkins et al. (2019) gave no extra rewards for social behavior.\n- With scripts, the activity itself (for example offering snacks) gives natural results. Krantz & McClannahan (1993) gave no adult praise for initiations.\n- Coach peers to answer and play along, because bids that get no answer may stop ⚑.",
       "generalization": "- New peers, including peers who weren't trained (Watkins et al., 2019)\n- New rooms, adults, times of day and activities (Krantz & McClannahan, 1993)\n- Recess and free play without a set-up game ⚑\n- Maintenance probes at [PLACEHOLDER: intervals] (Watkins et al. checked at 6 weeks; Krantz & McClannahan at 2 months)"
+    },
+    {
+      "id": "prog-learning-by-watching-001",
+      "title": "Learning by Watching",
+      "slug": "learning-by-watching",
+      "domain": "Social",
+      "subsection": "Group & classroom",
+      "skillType": [
+        "Group",
+        "Imitation"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Classroom Routines & Group Skills",
+          "level": "3"
+        }
+      ],
+      "summary": "Teaches the learner to learn new answers by watching another person being taught, first by repeating and matching what a peer just said, then by copying answers that were praised and saying \"I don't know\" for answers that were marked wrong.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Repeats words (see Repeating words and phrases)",
+        "Matches pictures and words (see Matching)",
+        "Names objects and pictures (see Naming objects and pictures)",
+        "Says \"I don't know\" for things they do not know ⚑"
+      ],
+      "materials": [
+        "Sets of 5 to 6 new items (sight words or pictures) the learner does not know but the model does (Taylor et al., 2012; DeQuinzio & Taylor, 2015)",
+        "A matching board with the target words and plastic chips (Taylor et al., 2012)",
+        "A peer or adult model",
+        "Rewards to give the model and the learner, kept in view (DeQuinzio & Taylor, 2015)",
+        "Token board",
+        "Data sheet or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: in tests 10 minutes after the session, with no model, prompts or rewards, names 80% or more of the items the model was praised for and says \"I don't know\" for items the model got wrong, for 3 sessions in a row, then with a new set of items.",
+      "targets": [
+        "Repeats what a peer just said when asked \"What did he say?\" (Taylor et al., 2012)",
+        "Points to or marks the item the peer just named (Taylor et al., 2012)",
+        "Names items later that were only taught to a peer (Taylor et al., 2012)",
+        "Copies answers the model was praised for (DeQuinzio & Taylor, 2015)",
+        "Says \"I don't know\" for items the model got wrong (DeQuinzio & Taylor, 2015)",
+        "Learns peers' targets in group lessons (Leaf et al., 2017)"
+      ],
+      "sources": [
+        {
+          "authors": "Taylor, B. A., DeQuinzio, J. A., & Stine, J.",
+          "year": "2012",
+          "title": "Increasing observational learning of children with autism: A preliminary analysis",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "45",
+          "issue": "4",
+          "pages": "815–820",
+          "doi": "10.1901/jaba.2012.45-815",
+          "pmid": "23322935",
+          "pmcid": "PMC3545504",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3545504/",
+          "role": "Primary study",
+          "summary": "Three autistic preschoolers sat beside a peer who read sight words for a teacher. In one condition, after each word the teacher asked the learner \"What did he say?\" and then had them put a chip under that word on a board, with praise and tokens for both. In the other condition, the learner only watched. Tests 10 minutes later showed faster learning of the words taught with these watching responses. Two children later learned the watch-only words too; the third did so only after the watching responses were added."
+        },
+        {
+          "authors": "DeQuinzio, J. A., & Taylor, B. A.",
+          "year": "2015",
+          "title": "Teaching children with autism to discriminate the reinforced and nonreinforced responses of others: Implications for observational learning",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "48",
+          "issue": "1",
+          "pages": "38–51",
+          "doi": "10.1002/jaba.192",
+          "pmid": "25689037",
+          "url": "https://doi.org/10.1002/jaba.192",
+          "role": "Primary study",
+          "summary": "Four autistic children (6 to 12 years) watched an adult model name unknown pictures. Correct names were praised and earned the model a reward; wrong names got \"That's wrong\" and the reward was removed. After each trial, the learner was asked to name the picture and was rewarded for copying praised answers and for saying \"I don't know\" after wrong ones, with a rule stated after errors. All four later showed this pattern in tests without the model. Only one did so with new pictures before those pictures were also taught."
+        },
+        {
+          "authors": "Leaf, J. B., Cihon, J. H., Alcalay, A., Mitchell, E., Townley-Cochran, D., Miller, K., Leaf, R., Taubman, M., & McEachin, J.",
+          "year": "2017",
+          "title": "Instructive feedback embedded within group instruction for children diagnosed with autism spectrum disorder",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "50",
+          "issue": "2",
+          "pages": "304–316",
+          "doi": "10.1002/jaba.375",
+          "pmid": "28211940",
+          "url": "https://doi.org/10.1002/jaba.375",
+          "role": "Primary study",
+          "summary": "Nine autistic children with conversational language were taught in groups of three, each with their own picture targets and an added fact after each answer. All nine also learned the other children's targets and facts just by being in the group, without being taught them directly."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will learn new information by watching others being taught, copying what was right and not copying what was wrong, in 1:1 and group settings.",
+      "teachingProcedure": "1. **Find items to teach.** Test a set of items (sight words or pictures) 3 times each. Use items the learner gets wrong every time and the model knows (Taylor et al., 2012; DeQuinzio & Taylor, 2015).\n2. **Set up the watching arrangement.** Seat the learner beside the model, with the teacher across from both. Keep a reward in view (DeQuinzio & Taylor, 2015).\n3. **Teach \"What did he say?\"** The teacher shows an item to the peer and says \"Read\" without saying the word. After the peer answers and is praised, remove the item and ask the learner \"What did he say?\" If the learner says the word, praise (Taylor et al., 2012).\n4. **Add a matching response.** Show the item again and have the learner put a chip under the same word on their matching board. Give a token for a correct repeat plus match (Taylor et al., 2012).\n5. **Test later, without the model.** About 10 minutes after the session, show each item and ask, with no prompts or feedback. If the learner cannot do it at 10 minutes, test at 1 minute first and lengthen the delay later (Taylor et al., 2012; DeQuinzio & Taylor, 2015).\n6. **Add right and wrong answers.** Have an adult model give right answers on some items (praised, gets the reward) and wrong answers on others (\"That's wrong,\" reward removed). After each, ask the learner \"What's this?\" Reward copying a praised answer and saying \"I don't know\" after a wrong one (DeQuinzio & Taylor, 2015).\n7. **Use a rule after errors.** If the learner errs, say \"Say what she says when she gets it right\" or \"Say 'I don't know' when she gets it wrong,\" have the model answer again, and ask the learner again (DeQuinzio & Taylor, 2015).\n8. **Check new items.** Run sessions with a new set of items and no teaching. If the learner does not show the pattern, teach with that set too, and consider mixing more items into training (DeQuinzio & Taylor, 2015).\n9. **Use it in group lessons.** In small-group teaching, test whether the learner picks up targets taught to peers (Leaf et al., 2017).",
+      "promptingStrategy": "- Ask \"What did he say?\" right after the model answers, then a matching response (Taylor et al., 2012).\n- If the learner cannot repeat, have the peer answer again and ask again (Taylor et al., 2012).\n- Least-to-most physical guidance for the matching response (Taylor et al., 2012).\n- Rule statements after errors in the right-and-wrong phase (DeQuinzio & Taylor, 2015).",
+      "errorCorrection": "- Cannot repeat after the second model: skip the matching step and move to the next trial (Taylor et al., 2012).\n- Matching needs a prompt: guide it and give no token (Taylor et al., 2012).\n- Wrong answer in the right-and-wrong phase: state the rule, repeat the model, ask again; praise but no reward for a corrected answer (DeQuinzio & Taylor, 2015).\n- Learner keeps an old wrong name for an item: have the model use that same wrong name on a \"wrong\" trial (DeQuinzio & Taylor, 2015) ⚑.",
+      "reinforcement": "- Praise and a token for correct repeat-and-match responses (Taylor et al., 2012).\n- Praise and the reward for correctly copying or saying \"I don't know\" (DeQuinzio & Taylor, 2015).\n- Tokens every 30 s for sitting quietly during sessions and tests (Taylor et al., 2012; DeQuinzio & Taylor, 2015).",
+      "generalization": "- New item sets; generalization to new pictures was limited in DeQuinzio & Taylor (2015)\n- Peer models, adult models and group lessons (Leaf et al., 2017)\n- Other kinds of tasks (motor, social) ⚑\n- Maintenance probes at [PLACEHOLDER: intervals]; Taylor et al. (2012) checked up to 2 months"
     },
     {
       "id": "prog-looking-at-the-speaker-001",
@@ -6045,6 +6313,94 @@
       "errorCorrection": "- Problem behavior during a transition: keep calm, continue the three-step prompt, and finish the transition. No reward for that transition (Waters et al., 2009) ⚑.\n- Problem behavior that is unsafe: follow the learner's behavior plan ⚑.\n- Stops moving partway: repeat the spoken prompt, then model, then guide (Waters et al., 2009).",
       "reinforcement": "- Praise and a preferred snack for each transition with no problem behavior (Waters et al., 2009).\n- Access to the liked activity again after a short, calm work period (Waters et al., 2009).\n- Thin the schedule over time ⚑.",
       "generalization": "- Different activities, rooms and adults ⚑\n- Real routines at home and school (leaving the park, ending screen time, lining up) ⚑\n- Unplanned changes once planned ones are calm ⚑\n- Maintenance probes at [PLACEHOLDER: intervals]"
+    },
+    {
+      "id": "prog-working-on-their-own-001",
+      "title": "Working on Their Own",
+      "slug": "working-on-their-own",
+      "domain": "Social",
+      "subsection": "Group & classroom",
+      "skillType": [
+        "Group",
+        "Self-management"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Classroom Routines & Group Skills",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Coping Skills"
+        }
+      ],
+      "summary": "Teaches the learner to keep working on known tasks at a table without an adult nearby, by slowly moving the adult away and spacing out check-ins, or by having a picture schedule or watch tell the learner what to do next.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Does the chosen tasks correctly with an adult present (mastered tasks only)",
+        "Matches pictures to objects or activities (for schedule routes)",
+        "Follows one-step directions (see Following one-step directions)"
+      ],
+      "materials": [
+        "Tasks the learner already does well, such as sorting, putting caps on pens, worksheets or play sets (El-Boghdedy et al., 2023)",
+        "A cup or token board where earned rewards are collected and kept in view (El-Boghdedy et al., 2023)",
+        "A picture schedule, or a watch or device that shows a picture for each activity and vibrates (Jimenez-Gomez et al., 2021)",
+        "Timer",
+        "Data sheet or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: on task for 80% or more of a 10-minute session with 100% accuracy and no adult in the room (the step criterion in El-Boghdedy et al., 2023), for 3 sessions in a row, then with a new adult.",
+      "targets": [
+        "Works for 10 minutes with the adult close by",
+        "Keeps working as the adult moves farther away (El-Boghdedy et al., 2023)",
+        "Keeps working with the adult out of the room and checking in less often (El-Boghdedy et al., 2023)",
+        "Moves through 3 activities by following a picture schedule or watch (Jimenez-Gomez et al., 2021)",
+        "Works for longer periods ⚑",
+        "Works on their own during real class seatwork ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "El-Boghdedy, A., Sidener, T. M., Reeve, S. A., White, E. R., & Quiroz, L.",
+          "year": "2023",
+          "title": "Maintaining on-task behavior of adolescents with autism spectrum disorder in the absence of an instructor",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "16",
+          "issue": "1",
+          "pages": "210–221",
+          "doi": "10.1007/s40617-022-00712-w",
+          "pmid": "37006429",
+          "pmcid": "PMC10050531",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10050531/",
+          "role": "Primary study",
+          "summary": "Three autistic teens (16 to 19 years) worked well on simple job tasks when their teacher stood behind them dropping snacks into a cup, but stopped working when the teacher simply left. The teacher's distance was increased step by step until she was out of the room, then she checked in less and less often, showing the snack cup at each check-in. Earned snacks were counted out at the end. With this gradual fading, all three stayed on task and accurate with no adult present, and kept it up with a new adult."
+        },
+        {
+          "authors": "Jimenez-Gomez, C., Haggerty, K., & Topçuoğlu, B.",
+          "year": "2021",
+          "title": "Wearable activity schedules to promote independence in young children",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "54",
+          "issue": "1",
+          "pages": "197–216",
+          "doi": "10.1002/jaba.756",
+          "pmid": "32767406",
+          "url": "https://doi.org/10.1002/jaba.756",
+          "role": "Primary study",
+          "summary": "A child's watch showed a picture for each activity at set times and vibrated every minute. In one experiment, two typically developing children used it for their morning routine. In a second, three autistic boys with VB-MAPP Level 2 skills used it to move through three 5-minute play activities and clean-up. With the watch, independent engagement was as high as or higher than with adult spoken prompts, and the children asked the adult for attention less often. Praise at the end was the only reward."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will work on known tasks at a table on their own, without an adult nearby, for at least the length of a typical seatwork period.",
+      "teachingProcedure": "1. **Choose known tasks.** Use tasks the learner already does accurately with an adult present. Measure on-task time and accuracy for 10-minute sessions with the adult present and with the adult absent (El-Boghdedy et al., 2023).\n2. **Set up a visible reward system.** The learner picks a reward before the session. Rewards earned for correct work go into a cup or token board that the learner can see; give the earned rewards at the end (El-Boghdedy et al., 2023).\n3. **Pick a route.** For seatwork with no natural next step, use adult fading (steps 4 to 6). For a series of activities, add a picture schedule or watch (step 7). The two can be combined ⚑.\n4. **Fade the adult's distance.** Start with the adult standing just behind the learner. After each session with 80% or more on task and 100% accuracy, move the adult a step farther away, until the adult is out of the room (El-Boghdedy et al., 2023).\n5. **Space out check-ins.** With the adult outside, check in many times per session at unpredictable times, holding up the reward cup for a few seconds. Lower the number of check-ins step by step until there are none (El-Boghdedy et al., 2023).\n6. **Skip ahead when ready.** After 3 steps passed in a row, try a step 3 steps ahead; if the learner meets the criterion, keep it (El-Boghdedy et al., 2023).\n7. **Use a schedule or watch for several activities.** Have the learner pick activities, check they can name each picture and find the materials, then let the schedule or watch show what to do next. The adult stays quiet except to restate \"Follow your watch\" if the learner leaves the area (Jimenez-Gomez et al., 2021).\n8. **Lengthen work time.** Increase session length toward the class seatwork period ⚑.\n9. **Move to the classroom.** Practice during real seatwork with the teacher across the room ⚑.",
+      "promptingStrategy": "- Fade the adult's presence by distance, then by check-ins (El-Boghdedy et al., 2023).\n- Visual prompts from a schedule or watch instead of spoken prompts (Jimenez-Gomez et al., 2021).\n- Avoid repeated spoken reminders; they may become the cue to work and add chances for adult attention (Jimenez-Gomez et al., 2021).",
+      "errorCorrection": "- Work done wrong: remove it, say \"This doesn't belong,\" model the right way, and let the learner redo it, with praise but no extra reward (El-Boghdedy et al., 2023).\n- Leaves the work area: restate the opening direction once and return to fading (Jimenez-Gomez et al., 2021).\n- Drop in on-task time: go back one fading step ⚑.",
+      "reinforcement": "- Rewards for correct work collected in view and given at the end of the session (El-Boghdedy et al., 2023).\n- Descriptive praise for working on their own at the end of the session (Jimenez-Gomez et al., 2021).",
+      "generalization": "- A new adult running sessions (El-Boghdedy et al., 2023)\n- New tasks, materials and rooms ⚑\n- Home, school and job settings ⚑\n- Maintenance probes at [PLACEHOLDER: intervals]; El-Boghdedy et al. (2023) checked one learner at 1 week"
     },
     {
       "id": "prog-handwashing-001",
