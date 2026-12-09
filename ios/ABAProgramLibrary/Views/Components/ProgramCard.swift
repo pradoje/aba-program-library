@@ -3,11 +3,12 @@ import ProgramKit
 
 /// Result card used on Search and Saved: title, domain line, summary, studies cited, review status, bookmark.
 struct ProgramCard: View {
+    @Environment(\.openProgram) private var openProgram
     let program: Program
 
     var body: some View {
         HStack(alignment: .top, spacing: 4) {
-            NavigationLink(value: program) {
+            ProgramLink(program: program) {
                 VStack(alignment: .leading, spacing: 6) {
                     Text(program.title)
                         .font(.headline)
@@ -38,6 +39,13 @@ struct ProgramCard: View {
                 .padding(.trailing, -10)
         }
         .card()
+        .overlay {
+            if openProgram?.isSelected(program) == true {
+                RoundedRectangle(cornerRadius: Theme.cardCorner, style: .continuous)
+                    .strokeBorder(Color.accentColor, lineWidth: 2)
+            }
+        }
+        .accessibilityAddTraits(openProgram?.isSelected(program) == true ? .isSelected : [])
     }
 }
 

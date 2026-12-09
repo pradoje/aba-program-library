@@ -29,6 +29,8 @@ struct ProgramDetailView: View {
                 }
             }
             .padding(16)
+            .frame(maxWidth: 760)   // readable line length on iPad; no effect on iPhone widths
+            .frame(maxWidth: .infinity)
         }
         .background(Color(.systemGroupedBackground))
         .navigationBarTitleDisplayMode(.inline)
@@ -40,6 +42,7 @@ struct ProgramDetailView: View {
                     Image(systemName: "square.and.arrow.up")
                 }
                 .accessibilityLabel("Export protocol as PDF")
+                ReportToggleButton(program: program)
                 BookmarkButton(program: program)
             }
         }
