@@ -111,6 +111,48 @@ The learner will choose to play near peers or siblings with similar toys and sta
 - Free play without the two-area setup ⚑
 - Maintenance checks at [PLACEHOLDER: intervals] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner chooses to play near a peer or sibling with similar toys and stays there, as a first step toward playing together.
+
+### Get ready
+
+- Two play areas about 1 meter apart, each marked with a mat
+- Two sets of favorite toys, plus some less-liked toys
+- A calm peer or sibling who can be coached
+- Timer, data sheet
+
+### Steps
+
+1. The peer plays in one area. Switch which side the peer is on each session.
+2. Before each session, let the learner play briefly in each area.
+3. Lead them to the middle. Say "Go play." Don't point to either side.
+4. Make the peer's area better, the way your BCBA picked:
+   - **Longer play:** peer's area = long turn (about 90 seconds), other area = short turn (10 seconds).
+   - **Better toy:** the favorite toy is always in the peer's area.
+5. After each turn, bring them back to the middle, wait 15 seconds, and say "Go play" again.
+6. Once they pick the peer's area almost every time, your BCBA will even out the areas to see if it holds.
+7. Coach the peer to play next to them with matching toys and talk about their own play ("My tower is tall!"), without questions or directions.
+8. Later, longer time together and real play areas with more children. ⚑
+
+### If they get it wrong or don't respond
+
+1. Choosing the other area isn't a mistake. It just gets the smaller reward.
+2. Doesn't move: say "Go play" again, then gesture to both areas.
+3. Wanders off: bring them back to the middle and say "Go play." ⚑
+4. Aggression near the peer: stop and follow the behavior plan. ⚑
+
+### Rewards
+
+- Time with toys, longer or better in the peer's area at first
+- The peer's friendly comments
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner picks the peer's area on about 80% of chances for 3 sessions with equal toys, then stays and plays near the peer in free play.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

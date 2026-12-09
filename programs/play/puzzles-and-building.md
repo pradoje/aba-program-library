@@ -113,6 +113,46 @@ The learner will finish puzzles and build structures with blocks or construction
 - Home, with puzzles or building sets the family owns
 - Maintenance checks at [PLACEHOLDER: intervals] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner finishes a puzzle or builds a toy structure, like a block tower or train track, on their own.
+
+### Get ready
+
+- One puzzle or building set
+- Only the pieces needed, set out in the same layout each time at first ⚑
+- A finished model or picture if they are copying one
+- Data sheet
+
+### Steps
+
+1. Start with one check try: say "Build it" (or "Do the puzzle") and watch without helping.
+2. Then run about 10 short teaching tries. ⚑
+3. Teach in the order your BCBA picked:
+   - **Start to end:** they do the first step, you help with the rest.
+   - **End first:** you do everything except the last step, and they finish it. Add earlier steps one at a time.
+4. For each step, wait 2 seconds. If they don't do it, help with your hands.
+5. Give less help after 2 correct tries in a row: hands, then a light touch, then pointing.
+6. Don't use spoken hints while they build. ⚑
+7. Later, mix the piece layout, add extra pieces they don't need, and use new puzzles. ⚑
+
+### If they get it wrong or don't respond
+
+1. Gently stop a wrong piece and help them place the right one.
+2. If they make 2 mistakes in a row, go back to more help.
+3. Tell your BCBA if a step stays hard.
+
+### Rewards
+
+- The finished puzzle or working toy. Let them play with it for a short time. ⚑
+- Praise when they finish
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner builds the whole thing with no help 2 times in a row, then again with a new adult or room.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

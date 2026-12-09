@@ -128,6 +128,50 @@ The learner will link pretend actions into short play stories, vary them, use on
 - Teach more examples if untaught items don't carry over (two of three children in Lee et al., 2019b needed this) ⚑
 - Maintenance checks at [PLACEHOLDER: intervals] ⚑ (Lee et al., 2019b checked at 1, 3 and 7 weeks)
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner plays out short pretend stories with toys and uses one object as another, like a block as a phone.
+
+### Get ready
+
+- The toy set for the play story (for example, a boat trip or a train ride) ⚑
+- A short video of an adult playing out the story, if your BCBA picked video
+- Everyday objects for pretend (block, bowl, stick) and picture cards if used
+- Tokens, if your BCBA uses them
+
+### Steps
+
+**Pretend stories (video)**
+
+1. Show the learner the short video twice, right before play.
+2. Give them the same toys and say "Let's play."
+3. Don't help or correct during play. Just watch and note what they say and do.
+4. Your BCBA will stop the video once the learner does most of the story without it. ⚑
+
+**Using one thing as another**
+
+5. Hold up an object and ask what it could be ("What can this be?").
+6. Wait a few seconds. If they don't answer, show a picture card of an idea, then later just model it ("It's a phone! Hello?").
+7. For pretend objects with nothing in your hand, model the idea, then wait about 3 seconds for them to try.
+8. Your BCBA will add new objects and stories when the learner is ready. ⚑
+
+### If they get it wrong or don't respond
+
+1. In video play, don't correct. If they aren't improving, tell your BCBA so they can check the video and the toy setup. ⚑
+2. In "What can this be?", show the next help (picture, then model) and let them copy.
+3. Accept any reasonable new idea. There is no single right answer.
+
+### Rewards
+
+- Praise and fun reactions to their pretend ideas
+- Tokens if your BCBA uses them, faded later so play keeps going on its own ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner plays out most of the story without the video, gives several pretend ideas for an object, or starts pretending in free play without being asked.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

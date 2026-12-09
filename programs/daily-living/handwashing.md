@@ -130,6 +130,50 @@ Griffen et al. (2024) found least-to-most worked for only one of four children a
 - Caregivers trained to run the same steps (live feedback or behavioral skills training both worked in Preas & Mathews, 2021)
 - Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner washes and dries their hands on their own at the right times (after the toilet, before meals, when dirty).
+
+### Get ready
+
+- A sink they can reach (step stool if needed), soap, towel or paper towels
+- Your BCBA's written step list for this learner
+- Picture sequence or short video, if used ⚑
+- Preferred items, data sheet (one line per step)
+- Your BCBA's choice of method and help plan. Everyone (home and school) uses the same one. ⚑
+
+### Steps
+
+The steps: turn on water, wet hands, get soap, rub hands (front, back, between fingers) for about 20 seconds ⚑, rinse, turn off water, dry hands, throw away or hang up the towel.
+
+1. At a natural time, wait until they look at you or the sink. Say "Wash your hands."
+2. If used, show the picture sequence or video first.
+3. Go through each step. Write down for each one: on their own, or what help you gave.
+4. Help the way your BCBA picked: ⚑
+   - **Little to more help:** wait 3 seconds. Point, then guide a little, then guide fully.
+   - **Or the "training step" way:** steps they know, they do alone. On the first step they can't do, wait 2 seconds, then guide hand over hand. Guide them through all later steps. When they do the training step alone 2 times in a row, the next step becomes the training step.
+5. Practice several times a day at natural times.
+6. Remove the pictures or video once steps are learned. ⚑
+
+### If they get it wrong or don't respond
+
+1. Skips a step, does it wrong or doesn't start: help right away at the next level, before they move on.
+2. Keep going from that step.
+3. If the training step needed help, finish with guidance but no praise or preferred item.
+4. Same step missed a lot, or no progress after 3–4 sessions: tell your BCBA. ⚑
+
+### Rewards
+
+- Short, specific praise right after doing the training step alone ("Nice rubbing with soap!")
+- At the end: praise plus a favorite toy or activity, only if the training step was done alone ⚑
+- Over time, the natural next thing (eating, playing) is the reward ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every step alone 3 times in a row, then at another sink and with another adult.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

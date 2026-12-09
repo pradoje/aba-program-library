@@ -128,6 +128,48 @@ The learner will play board games and group games with peers, following the rule
 - Fade schedules gradually; play dropped when they were removed (Brodhead et al., 2014) ⚑
 - Maintenance checks at [PLACEHOLDER: intervals] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner plays board games and group games with peers, following the rules from start to finish.
+
+### Get ready
+
+- Games the learner's peers actually play ⚑
+- Your BCBA's step list for each game
+- Schedule binders and script wrist strips (for games like hide-and-seek), if used
+- A points chart for group teaching, data sheet
+
+### Steps
+
+1. **Check:** say the rules only, play, and write down each step done without help. No help or rewards during checks.
+2. **Board games:** teach turns, rules, setup and cleanup one-on-one first. Then play with a peer from a shared schedule. See Cooperative Play.
+3. **Cool / not cool (learners who talk in sentences):** ⚑
+   - Name the game and the skill.
+   - Show the "cool" way (all steps) and the "not cool" way (copy a real mistake from the check).
+   - Ask "Cool or not cool? Why?"
+   - Each learner role-plays in front of the group. Give feedback and points.
+4. **Schedule binders (hide-and-seek):** pages switch between hider and seeker. The seeker page shows the lines ("Go hide!", count to 20, "I found you!"). Practice the lines first. Fade the scripts from the last word. ⚑
+5. Change the order, places and partners once they play well.
+6. Check again with rules only.
+
+### If they get it wrong or don't respond
+
+1. Group teaching: use their mistake as next time's "not cool" example and have them say what to do instead.
+2. Schedule play: guide them back to the page and the right step. ⚑
+3. Don't stop the whole group for one mistake; give feedback after the turn. ⚑
+
+### Rewards
+
+- The game and playing with peers
+- Points on a group chart during teaching (not during checks)
+- Praise and a small treat after the session ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does about 80% of a game's steps without help on 3 checks in a row.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

@@ -121,6 +121,46 @@ The learner will approach cause-and-effect toys and play with them as designed d
 - Home play while a caregiver is busy (e.g., cooking), which the parents in Edwards et al. (2018) wanted
 - Maintenance checks at [PLACEHOLDER: intervals] ⚑ (not tested in Edwards et al., 2018)
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner plays with cause-and-effect toys the way they're meant to be played with (press the button, drop the ball, make it pop up), on their own during free play.
+
+### Get ready
+
+- 4–6 toys with a clear result (light-up piano, pop-up toy, ball drop, car ramp, drum)
+- Duplicate toys for you, if possible
+- Other "test" toys that aren't taught
+- Your BCBA's short step list for each toy
+- Preferred items, timer, data sheet
+
+### Steps
+
+1. Teach the last step first. Do the earlier steps yourself, then say "Play with your toys" and let them do the last step that makes the toy work.
+2. Help as needed: full hand help, then light guidance, then a gesture, then none.
+3. When they do the last step alone a few times in a row, add the step before it. ⚑
+4. Keep each toy short (under 2 minutes). Mix short sessions into the day. ⚑
+5. For a toy they ignore: an adult they like plays with it in fun ways tied to their interests (make the pop-up animal "fly") while they watch. Then offer a choice. ⚑
+6. In play, sit with the duplicate toys, follow them to the toy they go to, and show the action with excitement.
+7. After each toy is learned, check free play: no help, no rewards. Include similar untaught toys.
+
+### If they get it wrong or don't respond
+
+1. Step out of order: gently guide them back and help with the right step.
+2. Mouthing, spinning or banging: block calmly and help the next right step. ⚑
+3. Two mistakes on a step: more help on that step next time. ⚑
+
+### Rewards
+
+- The toy's own result (music, lights, pop-up)
+- A preferred item or token after the last step during teaching
+- Fade the extra rewards; free-play checks have none
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when, in 5 minutes of free play with no help, the learner plays with toys the right way about half the time, with 2 or more toys, for 3 sessions.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

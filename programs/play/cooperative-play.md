@@ -121,6 +121,45 @@ The learner will play with a peer toward a shared goal, taking turns, doing thei
 - Home and recess
 - Maintenance checks at [PLACEHOLDER: intervals] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner plays with a peer toward a shared goal: invites them, takes turns, does their part, and follows the partner's lead.
+
+### Get ready
+
+- Two-player games with a clear start and end, and pretend-play theme sets (restaurant, firefighter)
+- A shared schedule binder (photo of each game + whose turn it is) or two linked tablets
+- Video of two people playing the theme, if used
+- Data sheet
+
+### Steps
+
+1. First teach each game alone: setup, turns, rules, cleanup.
+2. Give the pair one binder. Each page shows a game and the child in charge. Start with 4 pages: 2 set games and 2 choice pages.
+3. The child in charge says "Let's play ___" from a script. Fade the script from the end, one word at a time.
+4. Guide from behind without talking. Once they follow the binder, step back at least 1.5 meters. Help only if no one starts within 5 seconds.
+5. Pretend themes with linked tablets: each child's screen shows their next action or line; a color shows whose turn it is. Practice the lines first. ⚑
+6. Video option: show the video twice before play, then play with no help.
+7. Change the order and add new games once they play well.
+8. Fade the schedule slowly (lighter pictures, fewer pages). Removing it all at once made play drop. ⚑
+
+### If they get it wrong or don't respond
+
+1. Skips a page or turn: guide them back to the schedule. ⚑
+2. For spoken lines, say the line for them to copy, waiting a little longer each time (up to 6 seconds).
+3. Play stops after a change: tell your BCBA; you may bring guidance back for a few sessions.
+
+### Rewards
+
+- The game and playing together
+- Praise at the end of the session
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the pair plays together about 80% of the session with you 1.5 meters away and no help, for 3 sessions, including a new order and game.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

@@ -132,6 +132,50 @@ Note prompt levels on the data sheet.
 - Outings with fading of the schedule
 - Maintenance check at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner pees in the toilet and stays dry during the day, then asks to go or goes on their own. (Poop training and nighttime are separate goals.)
+
+### Get ready
+
+- Toilet with child seat and step stool if needed
+- Underwear (not pull-ups) during training hours ⚑
+- Favorite rewards used **only** for toilet successes
+- Timer for the sitting schedule
+- Picture or sign for "bathroom" if they use one
+- Cleaning supplies, data sheet (sits, successes, accidents, asking)
+- Your BCBA has confirmed medical clearance and gives you the current schedule ⚑
+
+### Steps
+
+1. Every 30 minutes (or the schedule your BCBA set): check their pants first. Dry = reward.
+2. Before each trip, help them ask ("Potty") their way (word, sign, picture, device).
+3. Walk to the bathroom. Help with pants as little as needed: point, then say it, then touch the pants, then guide their hands.
+4. Sit for up to 3 minutes. If they pee, end the sit and reward right away.
+5. If they ask or go on their own and pee in the toilet, reward and restart the timer from then.
+6. Your BCBA spreads the sits out as they stay dry (for example, to 90 minutes). ⚑
+7. Your BCBA then fades the extra rewards step by step, down to praise only. ⚑
+8. Don't add anything your BCBA hasn't set (extra drinks, longer sits, alarms). ⚑
+
+### If they get it wrong or don't respond
+
+1. Accident: stay calm. Say something neutral: "Pee goes in the potty."
+2. Take them to the toilet right away to finish, if possible.
+3. They help with changing and cleanup as much as they can. No scolding. ⚑
+4. Change them with little attention. Don't reset the timer; keep the next sit at its planned time.
+5. Write down when accidents happen so your BCBA can see patterns.
+
+### Rewards
+
+- Praise, one small snack and 30 seconds with a favorite toy for: dry pants at a check, peeing in the toilet, and asking then using the toilet
+- Keep these rewards just for toileting ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA after 3 days in a row with no accidents at the current schedule. The final goal is sits every 90–120 minutes (or none if they ask reliably) with praise only.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

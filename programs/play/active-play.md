@@ -125,6 +125,46 @@ The learner will use playground equipment and play active games on their own dur
 - Fade the schedule over time; Akers et al. (2016) did not, and activity dropped when it was removed ⚑
 - Maintenance checks at [PLACEHOLDER: intervals] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner uses playground equipment and plays active games on their own during free time, going from one activity to the next.
+
+### Get ready
+
+- A small binder with one photo per page of the learner's playground activities, and a snack picture last
+- Balls, goal, cones or floor markers, tricycle or scooter, trampoline as available
+- Only equipment the family says is safe ⚑
+- A small snack or favorite item for the end, token board if used, data sheet
+
+### Steps
+
+1. Each activity has a clear end: slide 3 times, kick 2 balls in the goal, ride to the cone and back.
+2. If needed, first teach matching a photo to a place: show the photo, say "Go here," and guide them there.
+3. Say "Go play." They open the binder, point to the photo, go there, do the activity, come back, turn the page.
+4. Stand behind them. If they don't start within 3 seconds, guide them without talking. Step away as soon as you can.
+5. At the end, they get the snack.
+6. Sports skills: practice each part in short blocks (pass, dribble, shoot), then link them. Use cones to show where to go, then remove them.
+7. If they rarely stay active, your BCBA may add tokens for short bursts (start at 3 seconds of jumping, build to 30). Counting out loud helps. ⚑
+8. Once they follow the binder alone, change the order and add new photos.
+
+### If they get it wrong or don't respond
+
+1. Skips or leaves an activity: guide them back to the photo and to the activity.
+2. Sports skill missed: give a little more help next try. ⚑
+3. Anything unsafe: stop and redirect right away. ⚑
+
+### Rewards
+
+- The activities themselves, and a snack at the end
+- Praise, cheers and tokens for game skills
+- Music while they're active can keep them going
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does several active activities without help during free time for 3 sessions, including one from a new photo.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

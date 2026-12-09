@@ -137,6 +137,46 @@ The learner will take a role in pretend play with an adult, sibling or peer, doi
 - Unscripted statements: track and praise them
 - Maintenance checks at [PLACEHOLDER: intervals] ⚑ (Akers et al., 2018 checked 4–11 weeks later)
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner plays a role (like the doctor or the shopkeeper) with a partner, saying and doing things that fit the play.
+
+### Get ready
+
+- A play theme and its toys (doctor kit, store, kitchen)
+- Short written or recorded lines on buttons or cards
+- A partner (adult, peer, or sibling) who knows the lines
+- Linked tablets or binders only if your BCBA picked them ⚑
+
+### Steps
+
+1. Set up the play area and say "Let's play doctor."
+2. Show the learner how to use the lines: press the button or read the card, then say the line and do the action.
+3. The partner answers with their own line and keeps the play going.
+4. If the learner says nothing for about 15 seconds, point to the next line.
+5. Fade the lines from the end: cut off the last word, then the last few words, until only a blank card or button is left.
+6. Coach the partner to answer and play back, not to give directions.
+7. For two children with linked tablets, each screen shows whose turn it is and what to do. ⚑
+8. Your BCBA will add a new theme once the lines are faded. ⚑
+
+### If they get it wrong or don't respond
+
+1. If they say nothing for about 15 seconds, point to the line again.
+2. If a line doesn't fit, model a line that does and let them try.
+3. With linked tablets, if a step is wrong, do a short practice, then go back to the play. ⚑
+4. Tell your BCBA if they get stuck on the same part.
+
+### Rewards
+
+- The fun of the play and the partner's answers
+- Praise for new lines they make up
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner, with no lines left, says and does several things that fit the play in a short session, including some new ones.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

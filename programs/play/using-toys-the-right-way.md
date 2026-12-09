@@ -124,6 +124,45 @@ The learner will play with common toys as they are meant to be used, with severa
 - Home with caregivers
 - Note that untaught-toy play was about half as frequent as taught-toy play in Pane et al. (2022); teach more sets if needed ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner plays with toys the way they are made to be used, like rolling a car or stacking blocks, instead of only spinning, lining up, or mouthing them.
+
+### Get ready
+
+- Toys at the learner's play level (your BCBA picks the actions to teach)
+- A matching toy for you
+- Untaught toys for check sessions
+
+### Steps
+
+1. Play near the learner with your own toy.
+2. Show one play action and say a short word ("Vroom!"). Don't tell them to copy.
+3. Wait about 3 seconds to see if they do it with their toy.
+4. Keep playing and showing actions. Follow their lead and interest.
+5. If they use the toy in a repetitive way (spinning, lining up), take it back gently, show the right action, and give it back.
+6. Add hands-on help only if your BCBA says so. Fade it quickly. ⚑
+7. Your BCBA may also add short play models after naming practice. ⚑
+8. Your BCBA will move up a level once they play at this one. ⚑
+
+### If they get it wrong or don't respond
+
+1. Show the action again with your toy.
+2. Don't correct new, reasonable ways of playing. That's good variety. ⚑
+3. Tell your BCBA if they keep doing the repetitive play.
+
+### Rewards
+
+- The fun of the toy and playing with you
+- Praise only if needed ⚑
+- Try not to use food during play ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does several different taught play actions with no help while you stay across the room, including with untaught toys.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

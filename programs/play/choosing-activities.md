@@ -118,6 +118,46 @@ The learner will pick a leisure activity from the choices available and start it
 - Group settings and less structured times (not studied by Ulke-Kurkcuoglu & Kircaali-Iftar, 2010) ⚑
 - Saying or signing the choice ("I want puzzle") when the learner can (see Language programs) ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner picks a play activity from the choices and starts it on their own during free time.
+
+### Get ready
+
+- 2–6 activities the learner can already do, each in a clear bin
+- Photo cards or a choice board (photos of the learner doing each activity)
+- Two kinds of materials for one activity (markers or crayons)
+- Data sheet
+
+### Steps
+
+1. Put two bins in front of them. Say "Pick one" or "What do you want to play?"
+2. Gesture to both and wait. Any choice counts. Don't steer them to one.
+3. Open the chosen bin right away and remove the other.
+4. If they don't start within the time your BCBA set, help with the first step, then fade your help. [PLACEHOLDER: wait time]
+5. Later, offer two kinds of materials for one activity ("Markers or crayons?").
+6. Then use photo cards, then a choice board with 3–6 photos.
+7. Add a choice page to their activity schedule.
+8. If they always pick the same thing, tell your BCBA; they and the family decide whether to change anything. ⚑
+9. Over time, say just "Free time," then let them go to the board on their own.
+
+### If they get it wrong or don't respond
+
+1. Grabs both: block gently, "Pick one," and offer again. ⚑
+2. Picks one then reaches for the other: a short time with the first, then offer the choice again. ⚑
+3. Doesn't pick: offer again with one more favorite added. Don't choose for them unless they need to move on. ⚑
+
+### Rewards
+
+- Getting the activity they chose
+- Praise for starting on their own
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner picks and starts an activity without help on about 80% of chances for 3 sessions, with 2 adults.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
