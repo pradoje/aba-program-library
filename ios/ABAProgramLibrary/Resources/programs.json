@@ -1,7 +1,108 @@
 {
   "formatVersion": 1,
-  "contentVersion": "7ca4deeb3496",
+  "contentVersion": "f0e7bece36b7",
   "programs": [
+    {
+      "id": "prog-answering-wh-questions-001",
+      "title": "Answering WH Questions",
+      "slug": "answering-wh-questions",
+      "domain": "Language",
+      "subsection": "Answering & conversation",
+      "skillType": [
+        "Intraverbal"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Intraverbal",
+          "level": "2-3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to answer what, where, who, when, why and how questions about everyday things without pictures.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Names common objects, actions and places",
+        "Repeats words and short phrases",
+        "Points to pictures when named"
+      ],
+      "materials": [
+        "Question sets grouped by type (what, where, when, then who, why, how)",
+        "Picture cards of the answers, or a question bingo board with answer pictures ⚑",
+        "Preferred items, tokens",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 8 of 9 answers correct without prompts in a probe (LaLonde et al., 2020), or 80% across 3 sessions in random order (Ingvarsson & Hollobaugh, 2011), then again at a 1-month check.",
+      "targets": [
+        "What questions (\"What do you wear on your head?\")",
+        "Where questions (\"Where do you sleep?\")",
+        "When questions (\"When do you eat breakfast?\")",
+        "Who questions ⚑",
+        "Why and how questions ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "LaLonde, K. B., Jones, S., West, L., & Santman, C.",
+          "year": "2020",
+          "title": "An evaluation of a game-based treatment package on intraverbals in young children with autism",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "13",
+          "issue": "1",
+          "pages": "152–157",
+          "doi": "10.1007/s40617-019-00397-8",
+          "pmid": "32231975",
+          "pmcid": "PMC7070125",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32231975/",
+          "role": "Primary study",
+          "summary": "Two 4-year-olds with autism who resisted table drills played a what/where/when question bingo game. They covered the picture that answered each question, and the adult praised with the full answer (\"You do wear a hat on your head!\") and acted it out in pretend play. After the game, both children answered the questions out loud without the board, and most answers held up 1 to 2 months later. Problem behavior did not occur during the game."
+        },
+        {
+          "authors": "Ingvarsson, E. T., & Hollobaugh, T.",
+          "year": "2011",
+          "title": "A comparison of prompting tactics to establish intraverbals in children with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "44",
+          "issue": "3",
+          "pages": "659–664",
+          "doi": "10.1901/jaba.2011.44-659",
+          "pmid": "21941400",
+          "pmcid": "PMC3177351",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21941400/",
+          "role": "Primary study",
+          "summary": "Three 4-year-old boys with autism learned to answer questions they could not answer before. When they did not answer within 5 seconds, the teacher either said the answer for them to repeat or showed a picture of the answer. Both worked, but the picture prompt took fewer trials for all three boys. All three answered most questions correctly in generalization tests after training."
+        },
+        {
+          "authors": "Kodak, T., Fuchtman, R., & Paden, A.",
+          "year": "2012",
+          "title": "A comparison of intraverbal training procedures for children with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "45",
+          "issue": "1",
+          "pages": "155–160",
+          "doi": "10.1901/jaba.2012.45-155",
+          "pmid": "22403459",
+          "pmcid": "PMC3297336",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22403459/",
+          "role": "Primary study",
+          "summary": "Two young boys with autism who often repeated parts of questions instead of answering them were taught to answer simple questions (such as \"What says moo?\"). Saying the answer for the child to repeat, with a prompt delay that grew over sessions and repeated practice after each miss, worked best and also reduced repeating the question. Showing a picture of the answer worked for one boy. A procedure that asked the child to stay quiet and then point to a picture did not help."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will answer what, where, when, who, why and how questions about everyday things, out loud and without pictures, with different people.",
+      "teachingProcedure": "1. **Test first.** Ask each question on a few days with no help. Pick missed questions whose answers the learner can already name or repeat (Ingvarsson & Hollobaugh, 2011).\n2. **Group questions by type.** Teach sets of about 3–5 questions of one type (for example, 3 \"where\" questions), then move to the next type (LaLonde et al., 2020).\n3. **Teach with prompts and a wait.** Ask the question, wait 5 seconds, and prompt if needed with a picture of the answer or a spoken model. Picture prompts were faster for all three children in Ingvarsson and Hollobaugh (2011).\n4. **Or teach through a game** for learners who resist table work. Play question bingo: the learner covers the picture that answers each question. Praise with the full answer (\"You do wear a hat on your head!\") and act it out briefly in pretend play. Then ask the questions without the board (LaLonde et al., 2020).\n5. **Probe without pictures.** Ask the questions with no board or pictures and no help. Return to teaching for any set that is not answered (LaLonde et al., 2020).\n6. **Mix question types** in random order once each type is steady ⚑.\n7. **Add who, why and how** once what, where and when are steady ⚑.",
+      "promptingStrategy": "- Picture of the answer, faded with a 5-second wait (Ingvarsson & Hollobaugh, 2011).\n- Spoken model of the answer, for questions without a picture (Ingvarsson & Hollobaugh, 2011).\n- Guiding the learner's hand to the answer on a game board, faded from hand to elbow to shoulder (LaLonde et al., 2020).\n- If the learner repeats the question instead of answering, use a spoken model with a growing wait and repeat the trial after errors (Kodak et al., 2012).",
+      "errorCorrection": "- Prompt, praise the prompted answer, then repeat the question until the learner answers before the prompt (up to 5 times) (Kodak et al., 2012).\n- Or run 2 extra teaching trials for that question right away (Ingvarsson & Hollobaugh, 2011).",
+      "reinforcement": "- Praise that repeats the question and answer (LaLonde et al., 2020; Ingvarsson & Hollobaugh, 2011).\n- Playful acting-out of the answer (LaLonde et al., 2020).\n- Preferred items or tokens, faded to praise ⚑.",
+      "generalization": "- Ask in small groups and other settings, as teachers would (LaLonde et al., 2020).\n- Check again 1–2 months later (LaLonde et al., 2020).\n- Different wording of the same question ⚑."
+    },
     {
       "id": "prog-asking-for-a-break-or-saying-no-001",
       "title": "Asking for a Break or Saying No",
@@ -490,6 +591,91 @@
       "generalization": "- Untaught routines and scenarios (both studies tested this)\n- Different adults and settings; in Lechago et al. (2010), questions generalized across different reasons for needing the item\n- Natural opportunities (a closed box, a new person, a lost shoe)\n- Maintenance probes (Valentino et al., 2019 ran them) at [PLACEHOLDER: intervals] ⚑"
     },
     {
+      "id": "prog-categories-without-pictures-001",
+      "title": "Categories Without Pictures",
+      "slug": "categories-without-pictures",
+      "domain": "Language",
+      "subsection": "Answering & conversation",
+      "skillType": [
+        "Intraverbal"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Intraverbal",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to name several different things in a group when asked (\"Tell me some animals\"), and to name the group a thing belongs to, without pictures.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Names pictures of items in the categories to be taught (see \"Naming categories\")",
+        "Answers simple questions"
+      ],
+      "materials": [
+        "List of categories with at least 10 familiar members each",
+        "Picture cards of category members (for a warm-up)",
+        "Token board and preferred items",
+        "Optional visual reminder of the rule (for example, a card showing how many different answers are needed) ⚑",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 8 different correct members named in a 10-trial session for 2 sessions in a row, and the group named correctly for 90% of items, across 3 categories.",
+      "targets": [
+        "Naming members (\"Tell me an animal / a fruit / a vehicle\")",
+        "Naming different members each time",
+        "Naming the group (\"A cup is a...\", \"Bananas and apples are...\") (Alzrayer, 2020)",
+        "Naming a member with a feature (\"Tell me a kitchen item with a handle\") (Alzrayer, 2020)"
+      ],
+      "sources": [
+        {
+          "authors": "Wiskow, K. M., Matter, A. L., & Donaldson, J. M.",
+          "year": "2018",
+          "title": "An evaluation of lag schedules and prompting methods to increase variability of naming category items in children with autism spectrum disorder",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "34",
+          "issue": "1-2",
+          "pages": "100–123",
+          "doi": "10.1007/s40616-018-0102-5",
+          "pmid": "31976217",
+          "pmcid": "PMC6702487",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31976217/",
+          "role": "Primary study",
+          "summary": "Two 6-year-olds with autism who named the same one or two items whenever asked to \"tell me a [category]\" were rewarded only for answers different from their earlier ones in the session. For one child this alone led to many new answers. The other child also needed to name a set of category pictures just before the session, after which her answers varied much more, even once the pictures were stopped. Simply asking for \"a different one\" did not help."
+        },
+        {
+          "authors": "Alzrayer, N. M.",
+          "year": "2020",
+          "title": "The impact of an intraverbal webbing procedure on the emergence of advanced intraverbal skills in children with autism spectrum disorder",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "13",
+          "issue": "4",
+          "pages": "914–923",
+          "doi": "10.1007/s40617-020-00410-5",
+          "pmid": "33269201",
+          "pmcid": "PMC7666239",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33269201/",
+          "role": "Primary study",
+          "summary": "Three children with autism (4 to 7 years) practiced linked fill-in statements about everyday items, such as \"Tell me a kitchen item with a handle\" (cup), \"A cup has a...\" (handle), \"A cup is something you...\" (drink) and \"A cup is a...\" (kitchen item). Teaching used a picture and spoken answer at first, then a growing delay before the prompt. All three learned the taught items, and some correct answers appeared for untaught categories (school items, clothes)."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will name several different members of a group, and name the group an item belongs to, when asked without pictures.",
+      "teachingProcedure": "1. **Check what the learner says now.** Run a 10-trial session of \"Tell me a [category]\" and reward any correct answer. Many learners give the same one or two answers every time (Wiskow et al., 2018).\n2. **Tell the rule at the start.** For example, \"Tell me different animals; you can't say the same one twice,\" with a visual reminder on the table (Wiskow et al., 2018).\n3. **Reward only new answers.** Give a token and praise when the answer is correct and different from the ones already said this session. If it repeats an earlier answer, say \"You already told me [item]. Tell me a different [category]\" (Wiskow et al., 2018).\n4. **Raise the requirement step by step.** Start by requiring an answer different from the last one, then the last 2, then 4, and so on. Starting with \"every answer must be new\" was faster for one child but upset him, so step up gradually if the learner gets frustrated (Wiskow et al., 2018).\n5. **If answers stay few, add a picture warm-up.** Before the session, have the learner name about 9 pictures from the category, then put the pictures away and begin. Fade the warm-up once answers stay varied (Wiskow et al., 2018).\n6. **Teach naming the group.** Use short linked statements about one item (\"Tell me a kitchen item with a handle\", \"A cup has a...\", \"A cup is something you...\", \"A cup is a...\") with a picture and spoken prompt at first, then a growing wait (Alzrayer, 2020).\n7. **Probe new categories** that were never taught (Alzrayer, 2020).",
+      "promptingStrategy": "- Picture warm-up before the session (Wiskow et al., 2018).\n- Picture cards of answers not said in a while, placed on the table and faded (Wiskow et al., 2018).\n- Spoken model of the answer plus a picture, faded with a growing wait (Alzrayer, 2020).\n- Simply asking \"Can you think of a different one?\" did not help in Wiskow et al. (2018).",
+      "errorCorrection": "- Repeated answer: \"You already told me [item]. Tell me a different [category],\" no token (Wiskow et al., 2018).\n- Wrong member: \"Nice try! [Item] is not a [category],\" then the next trial (Wiskow et al., 2018).",
+      "reinforcement": "- A token per rewarded answer, each worth a short time with a chosen activity after the session (Wiskow et al., 2018).\n- Watch for frustration when the requirement rises, and step back if needed (Wiskow et al., 2018).",
+      "generalization": "- New categories, never taught (Alzrayer, 2020).\n- Group games where each person names a different item ⚑.\n- Count new answers never said before as a sign of real variety (Wiskow et al., 2018)."
+    },
+    {
       "id": "prog-describing-pictures-001",
       "title": "Describing Pictures and Scenes",
       "slug": "describing-pictures",
@@ -743,6 +929,92 @@
       "errorCorrection": "- No correction or \"no.\" If the learner does not copy, keep playing and try again later in the turn-taking game.\n- During pairing, if the learner says the target sound while you are pairing, hold back the item for about 20 seconds so you do not accidentally reward a sound that just happened to occur (Oliveira et al., 2025).",
       "reinforcement": "- Immediate copying of the learner's sound, warm talk, smiles and play (Neimy et al., 2020).\n- A mix of social and tangible rewards picked through a preference assessment (Oliveira et al., 2025).\n- When the learner copies a modeled sound, give the most fun reaction ⚑.",
       "generalization": "- Have each caregiver play the copying game at home in short daily sessions (Neimy et al., 2020).\n- Practice during routines (bath, meals, diaper changes, swings) ⚑.\n- Once copying is steady, move to \"Repeating words and phrases.\""
+    },
+    {
+      "id": "prog-fill-ins-001",
+      "title": "Fill-ins",
+      "slug": "fill-ins",
+      "domain": "Language",
+      "subsection": "Answering & conversation",
+      "skillType": [
+        "Intraverbal"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Intraverbal",
+          "level": "2"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to finish familiar phrases, songs and simple statements when an adult pauses (\"Ready, set...\", \"A cow says...\", \"You wash with...\").",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Repeats words when asked (echoic)",
+        "Names the items or pictures that will be the answers",
+        "Sits for short adult-led activities"
+      ],
+      "materials": [
+        "List of target fill-ins (songs, routines, sounds, what things are used for)",
+        "Pictures of the answers (for prompting)",
+        "Preferred items or tokens",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 90% or more correct without prompts for 2 sessions in a row (Kodak & Paden, 2015), then correct with a new adult.",
+      "targets": [
+        "Familiar routines (\"Ready, set...\", \"1, 2...\") ⚑",
+        "Song lines (\"Twinkle, twinkle, little...\") ⚑",
+        "Animal sounds (\"A cow says...\")",
+        "What things are used for (\"You wash with...\") (Kodak & Paden, 2015)",
+        "Who does a job (\"The person who builds houses is a...\") (Kodak & Paden, 2015)"
+      ],
+      "sources": [
+        {
+          "authors": "Kodak, T., & Paden, A. R.",
+          "year": "2015",
+          "title": "A comparison of intraverbal and listener training for children with autism spectrum disorder",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "31",
+          "issue": "1",
+          "pages": "137–144",
+          "doi": "10.1007/s40616-015-0033-3",
+          "pmid": "27606207",
+          "pmcid": "PMC4883550",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27606207/",
+          "role": "Primary study",
+          "summary": "Two young children with autism learned fill-in statements about what things do or who does a job (such as \"You wash with...\" or \"The person who builds houses is a...\"). Teaching them to say the answer was as fast or faster than teaching them to point to the right picture, and saying the answer also led to pointing correctly without extra teaching. Pointing practice led to saying the answer for only one child."
+        },
+        {
+          "authors": "Alzrayer, N. M.",
+          "year": "2020",
+          "title": "The impact of an intraverbal webbing procedure on the emergence of advanced intraverbal skills in children with autism spectrum disorder",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "13",
+          "issue": "4",
+          "pages": "914–923",
+          "doi": "10.1007/s40617-020-00410-5",
+          "pmid": "33269201",
+          "pmcid": "PMC7666239",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33269201/",
+          "role": "Primary study",
+          "summary": "Three children with autism (4 to 7 years) practiced linked fill-in statements about everyday items, such as \"Tell me a kitchen item with a handle\" (cup), \"A cup has a...\" (handle), \"A cup is something you...\" (drink) and \"A cup is a...\" (kitchen item). Teaching used a picture and spoken answer at first, then a growing delay before the prompt. All three learned the taught items, and some correct answers appeared for untaught categories (school items, clothes)."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will finish familiar phrases, song lines and simple statements out loud when an adult pauses, without pictures or prompts, with different adults.",
+      "teachingProcedure": "1. **Test first.** Say each fill-in 3 times across sessions with no help. Pick ones the learner does not finish but can name or repeat the answer to (Kodak & Paden, 2015).\n2. **Teach a small set.** Use about 4–6 fill-ins at a time, mixed in random order, each said 2–3 times per session (Kodak & Paden, 2015).\n3. **Start with an immediate prompt.** Say the statement and right away say the answer for the learner to repeat (or show its picture with a spoken model) for the first sessions (Kodak & Paden, 2015; Alzrayer, 2020).\n4. **Add a delay.** Wait 1 second longer each session (up to about 6–10 seconds) before prompting, so the learner can answer first. If most errors are wrong answers rather than no answer, do not lengthen the wait yet (Kodak & Paden, 2015).\n5. **Reward unprompted answers more.** Once the learner answers on their own on half the trials, give praise plus a preferred item for unprompted answers and praise only for prompted ones (Kodak & Paden, 2015).\n6. **Check the listener side.** After the learner says the answers, check whether they can also point to the right picture for the same statements; it often comes without extra teaching (Kodak & Paden, 2015).\n7. **Link fill-ins together.** For known items, chain short statements about the same thing (\"A cup has a...\", \"A cup is something you...\", \"A cup is a...\") (Alzrayer, 2020).",
+      "promptingStrategy": "- Spoken model of the answer (\"wash with... soap\") (Kodak & Paden, 2015).\n- Picture of the answer plus a spoken model at first (Alzrayer, 2020).\n- Fade with a growing delay (Kodak & Paden, 2015; Alzrayer, 2020).\n- For songs and routines, pause and lean in, then fade the model to the first sound ⚑.",
+      "errorCorrection": "- After a wrong answer or no answer, repeat the statement, give the answer right away, do a short easy task (copy an action), then present the statement again (Alzrayer, 2020).",
+      "reinforcement": "- Praise and a preferred item, picked through a brief preference assessment each day (Kodak & Paden, 2015).\n- Tokens exchanged at the end of the session (Alzrayer, 2020).\n- For songs and routines, finishing the song or starting the activity right away ⚑.",
+      "generalization": "- Probe untaught fill-ins from the same kind (Alzrayer, 2020).\n- Different adults and natural times (songs at circle time, \"Ready, set...\" on the swing) ⚑."
     },
     {
       "id": "prog-finding-by-color-size-and-description-001",
@@ -1859,6 +2131,109 @@
       "generalization": "- Real-life sounds: the actual doorbell, a dog outside, sirens on a walk\n- Different recordings of the same sound (different dog breeds, different phone ringtones)\n- Comment-style use: \"I hear a plane!\" ⚑\n- Maintenance probes at [PLACEHOLDER: intervals] ⚑"
     },
     {
+      "id": "prog-personal-information-001",
+      "title": "Personal Information",
+      "slug": "personal-information",
+      "domain": "Language",
+      "subsection": "Answering & conversation",
+      "skillType": [
+        "Intraverbal"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Intraverbal",
+          "level": "2-3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to answer questions about themselves, such as their name, age, family members and where they live.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Repeats words and short phrases when asked",
+        "Names familiar people from photos",
+        "Answers a few simple questions ⚑"
+      ],
+      "materials": [
+        "List of personal questions and the family-approved answers",
+        "Family photos, written cards with answers (for learners who read) ⚑",
+        "Preferred items or tokens",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 80% of questions answered without prompts for 3 sessions in a row, in random order (Ingvarsson & Hollobaugh, 2011), and with an unfamiliar adult.",
+      "targets": [
+        "First and last name",
+        "Age",
+        "Names of parents and siblings",
+        "School or teacher's name",
+        "City, then street address ⚑",
+        "Birthday ⚑",
+        "Caregiver phone number (see \"Personal safety information\" in Daily Living) ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Ingvarsson, E. T., & Hollobaugh, T.",
+          "year": "2011",
+          "title": "A comparison of prompting tactics to establish intraverbals in children with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "44",
+          "issue": "3",
+          "pages": "659–664",
+          "doi": "10.1901/jaba.2011.44-659",
+          "pmid": "21941400",
+          "pmcid": "PMC3177351",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21941400/",
+          "role": "Primary study",
+          "summary": "Three 4-year-old boys with autism learned to answer questions they could not answer before. When they did not answer within 5 seconds, the teacher either said the answer for them to repeat or showed a picture of the answer. Both worked, but the picture prompt took fewer trials for all three boys. All three answered most questions correctly in generalization tests after training."
+        },
+        {
+          "authors": "Ingvarsson, E. T., & Le, D. D.",
+          "year": "2011",
+          "title": "Further evaluation of prompting tactics for establishing intraverbal responding in children with autism",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "27",
+          "issue": "1",
+          "pages": "75–93",
+          "doi": "10.1007/BF03393093",
+          "pmid": "22532756",
+          "pmcid": "PMC3139551",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22532756/",
+          "role": "Replication",
+          "summary": "Four boys with autism learned to answer questions using a 5-second prompt delay with spoken, picture or (for one boy who could read) written prompts. All prompts worked. Spoken prompts were fastest for all four at first, but results were mixed with a second set of questions, and one boy clearly preferred picture prompts when allowed to choose. The best prompt seems to depend on the learner, so it is worth testing."
+        },
+        {
+          "authors": "Kodak, T., Fuchtman, R., & Paden, A.",
+          "year": "2012",
+          "title": "A comparison of intraverbal training procedures for children with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "45",
+          "issue": "1",
+          "pages": "155–160",
+          "doi": "10.1901/jaba.2012.45-155",
+          "pmid": "22403459",
+          "pmcid": "PMC3297336",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22403459/",
+          "role": "Primary study",
+          "summary": "Two young boys with autism who often repeated parts of questions instead of answering them were taught to answer simple questions (such as \"What says moo?\"). Saying the answer for the child to repeat, with a prompt delay that grew over sessions and repeated practice after each miss, worked best and also reduced repeating the question. Showing a picture of the answer worked for one boy. A procedure that asked the child to stay quiet and then point to a picture did not help."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will answer questions about themselves (name, age, family, school, where they live) correctly and without help, when different people ask.",
+      "teachingProcedure": "1. **Agree on the answers with the family** and write them down, so every adult accepts the same answer ⚑.\n2. **Test first.** Ask each question on 3 different days with no help. Teach only questions the learner misses but whose answer they can already repeat, name from a photo, or read (Ingvarsson & Hollobaugh, 2011).\n3. **Teach about 5 questions at a time.** In the first session, ask each question 3 times with the prompt given right away (Ingvarsson & Hollobaugh, 2011).\n4. **Use a 5-second wait in later sessions.** Ask each question once. If the learner answers within 5 seconds, praise with the full answer (\"That's right, your name is Sam\"). If not, prompt, then do 2 extra teaching trials for that question: one with the prompt right away and one with the 5-second wait (Ingvarsson & Hollobaugh, 2011).\n5. **Ask in random order** once answers are steady, so the learner listens to the question and does not just follow a fixed list (Ingvarsson & Hollobaugh, 2011).\n6. **Thin rewards.** Move from tokens plus praise to praise alone as answers stay correct (Ingvarsson & Le, 2011).\n7. **Check in other places** before calling it mastered (Ingvarsson & Le, 2011), and with other people ⚑.",
+      "promptingStrategy": "- Try more than one prompt type and keep the one that works fastest for this learner. A spoken model (\"Say, 'Sam'\") was fastest in one study and a picture was fastest in another; written cards work for learners who read (Ingvarsson & Hollobaugh, 2011; Ingvarsson & Le, 2011).\n- For learners who repeat the question back, a spoken model with a growing wait and repeated practice after errors reduced repeating (Kodak et al., 2012).",
+      "errorCorrection": "- After a wrong answer or no answer, give the prompt, praise the prompted answer, and repeat the question until the learner answers before the prompt, up to 5 times (Kodak et al., 2012).",
+      "reinforcement": "- Specific praise that repeats the answer (Ingvarsson & Hollobaugh, 2011).\n- Tokens for preferred items early on, faded to praise (Ingvarsson & Le, 2011).",
+      "generalization": "- Places outside the teaching area, such as a hallway (Ingvarsson & Le, 2011).\n- Different adults, including unfamiliar ones ⚑.\n- Different wording (\"What's your name?\", \"Who are you?\") ⚑.\n- Check again weeks later (Ingvarsson & Le, 2011)."
+    },
+    {
       "id": "pecs-picture-exchange",
       "title": "Picture Exchange Communication (PECS-based mand training)",
       "slug": "picture-exchange-communication",
@@ -2343,7 +2718,7 @@
         {
           "tool": "VB-MAPP",
           "area": "Echoic",
-          "level": "2-3"
+          "level": "1-2"
         },
         {
           "tool": "Vineland-3",
@@ -2762,6 +3137,163 @@
       "generalization": "- Other adults, including caregivers ⚑\n- Calling from different positions and distances\n- Busy settings with other children present\n- Following the look with an instruction the learner can follow, so looking up leads to good things in everyday life ⚑\n- Maintenance probes at [PLACEHOLDER: intervals] ⚑"
     },
     {
+      "id": "prog-same-and-different-001",
+      "title": "Same and Different",
+      "slug": "same-and-different",
+      "domain": "Language",
+      "subsection": "Answering & conversation",
+      "skillType": [
+        "Listener",
+        "Intraverbal"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Intraverbal",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to find what is the same and what is different, sort by one feature, and then tell how two things are alike and how they are different.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Matches identical pictures and objects (see \"Matching\")",
+        "Names colors, sizes and common objects"
+      ],
+      "materials": [
+        "Pairs of picture cards (two sets, one to teach and one to test)",
+        "Objects that differ in color and size (blocks, counting bears, balls)",
+        "Preferred items or tokens",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 90% or more correct across 5 blocks of 10 trials in a row (Belisle et al., 2023), with correct responding on the untaught test set.",
+      "targets": [
+        "Find the different picture",
+        "Find same or different, mixed",
+        "Sort by color or by size to match two examples",
+        "Say how two things are the same (\"Both are red\") ⚑",
+        "Say how two things are different (\"This one is big, that one is small\") ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Belisle, J., Lang, L., Dixon, M. R., Harper, K., & Sellers, B.",
+          "year": "2023",
+          "title": "Establishing foundational nonarbitrary distinctive and categorical relational responding in children with autism",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "16",
+          "issue": "4",
+          "pages": "1163–1174",
+          "doi": "10.1007/s40617-023-00806-z",
+          "pmid": "38076744",
+          "pmcid": "PMC10700291",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38076744/",
+          "role": "Primary study",
+          "summary": "Three 4- and 5-year-old boys with autism could match identical pictures but picked the same picture even when told \"find different.\" Training in steps taught them to pick the different picture, then to switch between \"find same\" and \"find different,\" then to sort objects by color or by size to match two examples. Each skill carried over to new pictures and objects that were never taught."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will pick out what is the same and what is different, sort objects by a shared feature, and then say how two things are alike and how they differ.",
+      "teachingProcedure": "1. **Check matching first.** Show a picture and two choices (one identical) and say \"Find same.\" Learners who already match may still pick the identical picture when told \"find different\" (Belisle et al., 2023).\n2. **Keep two sets of materials:** one set to teach and one set only to test, with no prompts or rewards, to see whether the skill carries over (Belisle et al., 2023).\n3. **Teach \"find different.\"** Show a picture and two choices; say \"Find different.\" Reward choosing the picture that is not the same. Alternate teaching blocks with test blocks of 10 trials (Belisle et al., 2023).\n4. **Mix \"same\" and \"different.\"** In each 10-trial block, ask \"find same\" on half the trials and \"find different\" on the other half, in random order (Belisle et al., 2023).\n5. **Teach sorting by one feature.** Put two example objects apart that differ only in color or only in size, give 4 objects, and say \"Sort.\" The learner groups objects with the matching example (Belisle et al., 2023).\n6. **Move to talking about it.** Hold up two items and ask \"How are they the same?\" and \"How are they different?\" Model short answers using the features already sorted (color, size), then features like use or group ⚑.",
+      "promptingStrategy": "- Point to the correct choice; if that does not work, guide the learner's hand (Belisle et al., 2023).\n- For sorting, point to each object in a group and then to its example (Belisle et al., 2023).\n- For spoken answers, give a spoken model to repeat and fade it ⚑.",
+      "errorCorrection": "- Repeat the instruction with a point prompt, then a physical prompt if needed (Belisle et al., 2023).",
+      "reinforcement": "- Each learner's usual rewards: a short time with a preferred item per correct answer, or tokens exchanged for tablet time (Belisle et al., 2023).",
+      "generalization": "- Test with materials never used in teaching (Belisle et al., 2023).\n- Other features (shape, pattern, use) and real objects at home ⚑."
+    },
+    {
+      "id": "prog-telling-about-the-past-001",
+      "title": "Telling About the Past",
+      "slug": "telling-about-the-past",
+      "domain": "Language",
+      "subsection": "Answering & conversation",
+      "skillType": [
+        "Intraverbal",
+        "Tact"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Intraverbal",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to answer questions about what they did earlier (\"What did you play with?\") and to retell a short story in order.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Names toys, videos, people and actions",
+        "Answers simple \"what\" questions about things in view"
+      ],
+      "materials": [
+        "4 short videos or 4 toys the learner likes about the same amount (from a preference assessment)",
+        "Timer",
+        "Short picture books (for retelling)",
+        "Preferred items",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 75% correct on 30-minute questions for 3 sessions in a row (Gonzalez & Slocum, 2022); for retelling, at least 6 of 8 pages retold (Conine et al., 2023).",
+      "targets": [
+        "What they watched or played with earlier",
+        "Who they saw, where they went, what they ate ⚑",
+        "What happened at school today (with a caregiver check) ⚑",
+        "Retelling a short story in order"
+      ],
+      "sources": [
+        {
+          "authors": "Gonzalez, J. S., & Slocum, S. K.",
+          "year": "2022",
+          "title": "Teaching children to respond to questions about the past: A preliminary analysis",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "38",
+          "issue": "1",
+          "pages": "65–73",
+          "doi": "10.1007/s40616-022-00166-9",
+          "pmid": "35719425",
+          "pmcid": "PMC9170859",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35719425/",
+          "role": "Primary study",
+          "summary": "Two young children (one with autism, one with apraxia of speech) watched a short video or played with a toy for 30 seconds and later were asked \"What did you watch/play with earlier?\" At first the item stayed in view when asked; then the wait before the question was slowly lengthened (30 s, 1 min, 3 min and so on). Both children answered correctly after 30 minutes well before every planned step was needed, and still did 6 months later."
+        },
+        {
+          "authors": "Conine, D. E., Guerrero, L. A., Jones-Thomas, E., Frampton, S. E., Vollmer, T. R., & Smith-Bonahue, T.",
+          "year": "2023",
+          "title": "Verbal behavior analysis of teaching story recall to children with autism: A replication and extension",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "39",
+          "issue": "1",
+          "pages": "118–145",
+          "doi": "10.1007/s40616-023-00183-2",
+          "pmid": "37397137",
+          "pmcid": "PMC10313610",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37397137/",
+          "role": "Primary study",
+          "summary": "Three school-aged boys with autism heard short 8-page picture stories read aloud, took a 1-min break, retold the story and then answered 8 simple who/what/where questions. For one boy, repeated reading with a reward for retelling was enough. The other two also needed a bigger reward for retelling the targeted pages, plus correction using the book's pages. For one boy, asking each question right after its page was read helped. Better retelling went along with more correct answers to the questions."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will correctly tell what they did earlier when asked, and retell a short story in order, after longer and longer delays.",
+      "teachingProcedure": "1. **Test at the target delay.** Let the learner watch a video or play with a toy for 30 seconds, put it away, go on with other work, and 30 minutes later ask \"What did you watch earlier?\" Give a neutral reply (\"Thanks for telling me\") (Gonzalez & Slocum, 2022).\n2. **Start with the item in view.** Ask the question while the item is still visible. Reward correct answers (Gonzalez & Slocum, 2022).\n3. **Remove the item, then ask right away** (no delay) (Gonzalez & Slocum, 2022).\n4. **Lengthen the delay step by step:** 30 seconds, 1, 3, 6, 10, 15 and 30 minutes. Move up after 75% or more correct. After 3 sessions at 50% or less, cut the delay to halfway between the current and last mastered delay (Gonzalez & Slocum, 2022).\n5. **Check the 30-minute question after each mastered step.** Stop teaching once the learner answers correctly after 30 minutes for 3 sessions; both children got there after short delays of 30 seconds to 3 minutes (Gonzalez & Slocum, 2022).\n6. **Keep the delay clean.** During the wait, give other activities, but not other videos or toys of the same kind (Gonzalez & Slocum, 2022).\n7. **Teach each kind of event.** Learning to tell about videos did not carry over to toys for one child, so teach each type of event (Gonzalez & Slocum, 2022).\n8. **Retell stories.** Read a short story, take a 1-minute break, and ask the learner to tell it. Work backward from the last page if needed (Conine et al., 2023).",
+      "promptingStrategy": "- Spoken model plus a gesture toward where the item was (Gonzalez & Slocum, 2022).\n- For stories, show the page again, then cover it and lift the cover if needed (Conine et al., 2023).",
+      "errorCorrection": "- Show the item again, ask again, and give a spoken model and a gesture; reward the prompted answer with a smaller reward (Gonzalez & Slocum, 2022).\n- During 30-minute check questions, give no correction (Gonzalez & Slocum, 2022).",
+      "reinforcement": "- Praise plus 3 small edibles, or a 1-minute break with a favorite activity, for unprompted correct answers; 1 edible for prompted answers (Gonzalez & Slocum, 2022).\n- For retelling, praise each event told and a bigger reward for meeting the page goal (Conine et al., 2023).",
+      "generalization": "- Real events from the learner's day, checked with caregivers ⚑.\n- Different people asking ⚑.\n- Check again months later; both children were still correct after 6 months (Gonzalez & Slocum, 2022)."
+    },
+    {
       "id": "prog-telling-how-they-feel-001",
       "title": "Telling How They Feel (Body Sensations and Pain)",
       "slug": "telling-how-they-feel",
@@ -2932,6 +3464,162 @@
       "errorCorrection": "Conine et al. (2023), after a retelling that did not meet the goal:\n1. Go through the book with the pages showing and have the learner retell each page.\n2. Go through again with blank sheets covering the targeted pages; wait 5 s, and lift the sheet to prompt if needed, until the learner tells those pages without the book.",
       "reinforcement": "- Praise for each event told and each correct answer.\n- A preferred item when the learner retells at least one page (early on) or meets the current page goal (bigger amount); a smaller amount after correction (Conine et al., 2023).",
       "generalization": "- New stories, including real children's books (Henry et al., 2023)\n- Caregivers reading at home with planned stop-and-ask points (Henry et al., 2023)\n- Telling about their own day is covered in \"Telling about the past\" (Answering & conversation)\n- Delay probes (next day, a week later) (Conine et al., 2023)"
+    },
+    {
+      "id": "prog-what-things-do-and-have-001",
+      "title": "What Things Do and Have",
+      "slug": "what-things-do-and-have",
+      "domain": "Language",
+      "subsection": "Answering & conversation",
+      "skillType": [
+        "Intraverbal"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Intraverbal",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to answer questions about what things are used for, what parts they have, and who does a job, without pictures (\"You cut with...\", \"What has wheels?\").",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Names the items and parts to be used as answers",
+        "Finds items by function, part or group in pictures (see \"Finding by function, parts or group\") ⚑"
+      ],
+      "materials": [
+        "Lists of function, feature and job statements with their answers",
+        "Picture cards of the answers (for prompting)",
+        "Tokens and preferred items",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 90% or more correct without prompts for 2 sessions in a row (Kodak & Paden, 2015), and correct answers on statements about untaught items.",
+      "targets": [
+        "What things are used for (\"You wash with...\", \"What do you use to cut?\")",
+        "Parts and features (\"A cup has a...\", \"What has wheels?\")",
+        "Who does a job (\"The person who builds houses is a...\")",
+        "Several facts about one item (\"Tell me about a cup\") ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Kodak, T., & Paden, A. R.",
+          "year": "2015",
+          "title": "A comparison of intraverbal and listener training for children with autism spectrum disorder",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "31",
+          "issue": "1",
+          "pages": "137–144",
+          "doi": "10.1007/s40616-015-0033-3",
+          "pmid": "27606207",
+          "pmcid": "PMC4883550",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27606207/",
+          "role": "Primary study",
+          "summary": "Two young children with autism learned fill-in statements about what things do or who does a job (such as \"You wash with...\" or \"The person who builds houses is a...\"). Teaching them to say the answer was as fast or faster than teaching them to point to the right picture, and saying the answer also led to pointing correctly without extra teaching. Pointing practice led to saying the answer for only one child."
+        },
+        {
+          "authors": "Alzrayer, N. M.",
+          "year": "2020",
+          "title": "The impact of an intraverbal webbing procedure on the emergence of advanced intraverbal skills in children with autism spectrum disorder",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "13",
+          "issue": "4",
+          "pages": "914–923",
+          "doi": "10.1007/s40617-020-00410-5",
+          "pmid": "33269201",
+          "pmcid": "PMC7666239",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33269201/",
+          "role": "Primary study",
+          "summary": "Three children with autism (4 to 7 years) practiced linked fill-in statements about everyday items, such as \"Tell me a kitchen item with a handle\" (cup), \"A cup has a...\" (handle), \"A cup is something you...\" (drink) and \"A cup is a...\" (kitchen item). Teaching used a picture and spoken answer at first, then a growing delay before the prompt. All three learned the taught items, and some correct answers appeared for untaught categories (school items, clothes)."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will say what things are used for, what parts they have, and who does a job, when asked without pictures, including for items not directly taught.",
+      "teachingProcedure": "1. **Test first.** Present each statement or question 3 times with no help. Choose ones the learner misses but whose answers they can name (Kodak & Paden, 2015).\n2. **Teach the spoken answer first.** Teaching the learner to say the answer was as fast or faster than teaching them to point to it, and saying it also led to pointing correctly without extra teaching (Kodak & Paden, 2015).\n3. **Start with immediate prompts,** then lengthen the wait by about 1 second each session (Kodak & Paden, 2015; Alzrayer, 2020).\n4. **Link statements about one item:** the item from a feature, then its part, its use, and its group (Alzrayer, 2020).\n5. **Reward unprompted answers more** once the learner answers on their own on at least half the trials (Kodak & Paden, 2015).\n6. **Probe untaught items and categories** without differential feedback (Alzrayer, 2020).",
+      "promptingStrategy": "- Spoken model of the answer, faded with a growing wait (Kodak & Paden, 2015).\n- Picture showing the feature plus a spoken model at first (Alzrayer, 2020).",
+      "errorCorrection": "- After an error, repeat the statement with the answer given right away, do a short easy task, then present the statement again (Alzrayer, 2020).",
+      "reinforcement": "- Praise and a preferred item for unprompted answers; praise only for prompted ones after the early sessions (Kodak & Paden, 2015).\n- Tokens exchanged for preferred activities (Alzrayer, 2020).",
+      "generalization": "- Untaught items and categories (Alzrayer, 2020).\n- Check pointing to the right picture after teaching the spoken answer (Kodak & Paden, 2015).\n- Everyday talk (\"What do we need to cut paper?\") ⚑."
+    },
+    {
+      "id": "prog-yes-and-no-001",
+      "title": "Yes and No",
+      "slug": "yes-and-no",
+      "domain": "Language",
+      "subsection": "Answering & conversation",
+      "skillType": [
+        "Mand",
+        "Tact",
+        "Intraverbal"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Intraverbal",
+          "level": "2-3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to answer yes and no correctly when offered things (\"Want juice?\"), about what they see (\"Is this a dog?\"), and about facts (\"Does a dog say moo?\").",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Asks for items by name",
+        "Names common pictures",
+        "Answers simple questions (such as animal sounds)"
+      ],
+      "materials": [
+        "Preferred and non-preferred foods or items (from a preference assessment)",
+        "Picture cards",
+        "List of fact questions the learner can already answer (\"What does a cow say?\")",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: correct on the daily first-trial probe for 3 days in a row (Shillingsburg et al., 2009), then correct on untaught items of the same kind.",
+      "targets": [
+        "Yes/no to offers (\"Do you want a ___?\")",
+        "Yes/no about pictures (\"Is this a ___?\")",
+        "Yes/no about facts (\"Does a dog say moo?\")",
+        "Yes/no about real-life facts (\"Do you live in ___?\") ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Shillingsburg, M. A., Kelley, M. E., Roane, H. S., Kisamore, A., & Brown, M. R.",
+          "year": "2009",
+          "title": "Evaluation and training of yes–no responding across verbal operants",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "42",
+          "issue": "2",
+          "pages": "209–223",
+          "doi": "10.1901/jaba.2009.42-209",
+          "pmid": "19949510",
+          "pmcid": "PMC2695327",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19949510/",
+          "role": "Primary study",
+          "summary": "Three boys with autism (about 3 to 7 years old) were taught to say yes and no in three situations, when offered a food (\"Do you want...?\"), about a picture (\"Is this a dog?\") and about a fact (\"Does a dog say moo?\"). Teaching used a full spoken model of the answer, then just the first sound, then no help. Learning one item usually spread to other items of the same kind, but learning yes or no in one situation did not spread to the other situations. Each had to be taught, and fact questions needed the most teaching."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will answer yes and no correctly to offers, to questions about what they see, and to questions about facts, with items that were not taught.",
+      "teachingProcedure": "1. **Check each kind separately.** Test yes and no in all three kinds of questions (offers, pictures, facts), mixing yes and no items. A learner who says yes and no well for offers may not do so for pictures or facts (Shillingsburg et al., 2009).\n2. **Pick items the learner knows.** Use foods they clearly want and clearly don't want for offers; pictures they can name; and fact questions they already answer (\"What does a cow say?\" before \"Does a cow say moo?\") (Shillingsburg et al., 2009).\n3. **Teach one yes item and one no item at a time** in the kind that is missing (Shillingsburg et al., 2009).\n4. **Prompt and fade within the session.** In a 10-trial session, say the full answer (\"yes\") right away on the first 3 trials, then just the first sound (\"y...\") on the 4th, then no prompt. After any error, go back to the full prompt on the next trial (Shillingsburg et al., 2009).\n5. **Probe once a day before teaching** with one unprompted trial. Count the item as learned after 3 correct days in a row (Shillingsburg et al., 2009).\n6. **Test untaught items of the same kind.** If they do not come, teach a second item or re-teach the first, then test again (Shillingsburg et al., 2009).\n7. **Move to the next kind** (for example, from offers to pictures to facts). Fact questions usually need the most teaching (Shillingsburg et al., 2009).",
+      "promptingStrategy": "- Full spoken model (\"yes\"/\"no\"), then first-sound prompt, then no prompt (Shillingsburg et al., 2009).",
+      "errorCorrection": "- Go back to the full spoken model on the next trial and work through the prompt steps again (Shillingsburg et al., 2009).\n- For offers, a wrong \"yes\" to a non-preferred food means the food stays close for a few seconds; a wrong \"no\" to a preferred food means it is taken away (Shillingsburg et al., 2009).",
+      "reinforcement": "- Offers: a correct \"yes\" gets the item and praise; a correct \"no\" gets the item removed and praise (Shillingsburg et al., 2009).\n- Pictures and facts: about 10 seconds of praise (Shillingsburg et al., 2009).",
+      "generalization": "- Untaught items within each kind (Shillingsburg et al., 2009).\n- Real-life questions, other people and places, which the study did not test ⚑.\n- Head nod or shake, or a device, for learners who do not talk ⚑."
     },
     {
       "id": "prog-accepting-no-and-waiting-001",

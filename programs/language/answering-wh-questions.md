@@ -1,0 +1,127 @@
+---
+id: prog-answering-wh-questions-001
+title: Answering WH Questions
+slug: answering-wh-questions
+domain: Language
+subsection: Answering & conversation
+skillType:
+- Intraverbal
+assessmentTags:
+- tool: VB-MAPP
+  area: Intraverbal
+  level: "2-3"
+- tool: Vineland-3
+  domain: Communication
+  subdomain: Expressive
+summary: Teaches the learner to answer what, where, who, when, why and how questions about everyday things without pictures.
+disclaimer: Run under the supervision of a BCBA.
+prerequisites:
+- Names common objects, actions and places
+- Repeats words and short phrases
+- Points to pictures when named
+materials:
+- Question sets grouped by type (what, where, when, then who, why, how)
+- Picture cards of the answers, or a question bingo board with answer pictures ⚑
+- Preferred items, tokens
+- Data sheet (trial-by-trial and probe), pen or app
+masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 8 of 9 answers correct without prompts in a probe (LaLonde et al., 2020), or 80% across 3 sessions in random order (Ingvarsson & Hollobaugh, 2011), then again at a 1-month check."
+targets:
+- What questions ("What do you wear on your head?")
+- Where questions ("Where do you sleep?")
+- When questions ("When do you eat breakfast?")
+- Who questions ⚑
+- Why and how questions ⚑
+sources:
+- authors: LaLonde, K. B., Jones, S., West, L., & Santman, C.
+  year: 2020
+  title: "An evaluation of a game-based treatment package on intraverbals in young children with autism"
+  journal: Behavior Analysis in Practice
+  volume: "13"
+  issue: "1"
+  pages: 152–157
+  doi: 10.1007/s40617-019-00397-8
+  pmid: "32231975"
+  pmcid: PMC7070125
+  url: "https://pubmed.ncbi.nlm.nih.gov/32231975/"
+  role: Primary study
+  summary: Two 4-year-olds with autism who resisted table drills played a what/where/when question bingo game. They covered the picture that answered each question, and the adult praised with the full answer ("You do wear a hat on your head!") and acted it out in pretend play. After the game, both children answered the questions out loud without the board, and most answers held up 1 to 2 months later. Problem behavior did not occur during the game.
+- authors: Ingvarsson, E. T., & Hollobaugh, T.
+  year: 2011
+  title: "A comparison of prompting tactics to establish intraverbals in children with autism"
+  journal: Journal of Applied Behavior Analysis
+  volume: "44"
+  issue: "3"
+  pages: 659–664
+  doi: 10.1901/jaba.2011.44-659
+  pmid: "21941400"
+  pmcid: PMC3177351
+  url: "https://pubmed.ncbi.nlm.nih.gov/21941400/"
+  role: Primary study
+  summary: Three 4-year-old boys with autism learned to answer questions they could not answer before. When they did not answer within 5 seconds, the teacher either said the answer for them to repeat or showed a picture of the answer. Both worked, but the picture prompt took fewer trials for all three boys. All three answered most questions correctly in generalization tests after training.
+- authors: Kodak, T., Fuchtman, R., & Paden, A.
+  year: 2012
+  title: "A comparison of intraverbal training procedures for children with autism"
+  journal: Journal of Applied Behavior Analysis
+  volume: "45"
+  issue: "1"
+  pages: 155–160
+  doi: 10.1901/jaba.2012.45-155
+  pmid: "22403459"
+  pmcid: PMC3297336
+  url: "https://pubmed.ncbi.nlm.nih.gov/22403459/"
+  role: Primary study
+  summary: Two young boys with autism who often repeated parts of questions instead of answering them were taught to answer simple questions (such as "What says moo?"). Saying the answer for the child to repeat, with a prompt delay that grew over sessions and repeated practice after each miss, worked best and also reduced repeating the question. Showing a picture of the answer worked for one boy. A procedure that asked the child to stay quiet and then point to a picture did not help.
+status: draft
+reviewedBy: "[PLACEHOLDER]"
+reviewedDate: "[PLACEHOLDER]"
+version: "0.1"
+---
+
+> **Run under the supervision of a BCBA.**
+
+## Goal
+
+The learner will answer what, where, when, who, why and how questions about everyday things, out loud and without pictures, with different people.
+
+## Teaching procedure
+
+1. **Test first.** Ask each question on a few days with no help. Pick missed questions whose answers the learner can already name or repeat (Ingvarsson & Hollobaugh, 2011).
+2. **Group questions by type.** Teach sets of about 3–5 questions of one type (for example, 3 "where" questions), then move to the next type (LaLonde et al., 2020).
+3. **Teach with prompts and a wait.** Ask the question, wait 5 seconds, and prompt if needed with a picture of the answer or a spoken model. Picture prompts were faster for all three children in Ingvarsson and Hollobaugh (2011).
+4. **Or teach through a game** for learners who resist table work. Play question bingo: the learner covers the picture that answers each question. Praise with the full answer ("You do wear a hat on your head!") and act it out briefly in pretend play. Then ask the questions without the board (LaLonde et al., 2020).
+5. **Probe without pictures.** Ask the questions with no board or pictures and no help. Return to teaching for any set that is not answered (LaLonde et al., 2020).
+6. **Mix question types** in random order once each type is steady ⚑.
+7. **Add who, why and how** once what, where and when are steady ⚑.
+
+## Prompting strategy
+
+- Picture of the answer, faded with a 5-second wait (Ingvarsson & Hollobaugh, 2011).
+- Spoken model of the answer, for questions without a picture (Ingvarsson & Hollobaugh, 2011).
+- Guiding the learner's hand to the answer on a game board, faded from hand to elbow to shoulder (LaLonde et al., 2020).
+- If the learner repeats the question instead of answering, use a spoken model with a growing wait and repeat the trial after errors (Kodak et al., 2012).
+
+## Error correction
+
+- Prompt, praise the prompted answer, then repeat the question until the learner answers before the prompt (up to 5 times) (Kodak et al., 2012).
+- Or run 2 extra teaching trials for that question right away (Ingvarsson & Hollobaugh, 2011).
+
+## Reinforcement
+
+- Praise that repeats the question and answer (LaLonde et al., 2020; Ingvarsson & Hollobaugh, 2011).
+- Playful acting-out of the answer (LaLonde et al., 2020).
+- Preferred items or tokens, faded to praise ⚑.
+
+## Generalization
+
+- Ask in small groups and other settings, as teachers would (LaLonde et al., 2020).
+- Check again 1–2 months later (LaLonde et al., 2020).
+- Different wording of the same question ⚑.
+
+## Notes for reviewers
+
+_Not published. Remove or resolve these before the program is marked reviewed._
+
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of all three sources read on PMC (open access) on 2026-12-09.**
+- Small studies (2–3 children each). LaLonde et al. (2020) did not test which part of the game package mattered, and probes differed from baseline (imitation trials removed).
+- No source teaches who, why or how questions; those targets are ⚑.

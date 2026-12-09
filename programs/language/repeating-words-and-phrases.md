@@ -9,7 +9,7 @@ skillType:
 assessmentTags:
 - tool: VB-MAPP
   area: Echoic
-  level: "2-3"
+  level: "1-2"
 - tool: Vineland-3
   domain: Communication
   subdomain: Expressive
