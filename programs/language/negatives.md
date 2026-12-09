@@ -59,6 +59,18 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/22754106/"
   role: Primary study
   summary: Six preschoolers with and without language delays were taught to name a feature in a picture ("long") and then the "-er" form when shown a contrasting picture ("longer"). Teaching just one example did not lead to new "-er" words. Teaching several sets of examples, including irregular and made-up words, led to correct "-er" words for untaught pictures. Wrong answers got a spoken model to repeat; correct answers earned praise with tokens or snacks.
+- authors: Ming, S., & Stewart, I.
+  year: 2017
+  title: "When things are not the same: A review of research into relations of difference"
+  journal: Journal of Applied Behavior Analysis
+  volume: "50"
+  issue: "2"
+  pages: 429–455
+  doi: 10.1002/jaba.367
+  pmid: "28078688"
+  url: "https://doi.org/10.1002/jaba.367"
+  role: Review
+  summary: This review notes that learning "same" does not guarantee learning "different," and that few applied studies teach difference. It suggests a sequence that starts with picking the odd one out (easier with many identical items and one different one, placed close together), then choosing or saying "same" or "different" for pairs, then saying how two things are the same or different by feature, use or group, using many examples and mixing the two cues.
 status: draft
 reviewedBy: "[PLACEHOLDER]"
 reviewedDate: "[PLACEHOLDER]"
@@ -74,10 +86,11 @@ The learner will use "no", "not", "don't" and "isn't" correctly to refuse items 
 ## Teaching procedure
 
 1. **Make sure "no" is solid.** The learner should say "no" when offered something they do not want and when shown a wrong label ("Is this a dog?" for a cat). Shillingsburg et al. (2009) found these must be taught separately; see the Yes and no program.
-2. **Expand "no" to "not".** After a correct "no" to "Is this a dog?", ask "What is it not?" or model "Not a dog" ⚑.
-3. **Teach "don't want" for refusals.** When offering a non-preferred item, model "I don't want ___" and remove the item when the learner says it ⚑.
-4. **Teach "isn't" in sentences.** Show a picture and say a wrong label; model "That isn't a dog, it's a cat" ⚑.
-5. **Teach in several small sets.** Use a few items per set and test untaught items before adding another set; Speckman et al. (2012) found several sets were needed before a word form showed up in new examples ⚑.
+2. **Teach "not" by listening first.** Put out several of one item and one different item and ask "Find the one that is not a ___". Start with many matching items and one odd one, then use fewer. Ming and Stewart (2017) describe picking the odd one out as an easier first step toward difference and "not" ⚑.
+3. **Expand "no" to "not".** After a correct "no" to "Is this a dog?", ask "What is it not?" or model "Not a dog" ⚑.
+4. **Teach "don't want" for refusals.** When offering a non-preferred item, model "I don't want ___" and remove the item when the learner says it ⚑.
+5. **Teach "isn't" in sentences.** Show a picture and say a wrong label; model "That isn't a dog, it's a cat" ⚑.
+6. **Teach in several small sets.** Use a few items per set and test untaught items before adding another set; Speckman et al. (2012) found several sets were needed before a word form showed up in new examples ⚑.
 
 ## Prompting strategy
 
@@ -105,4 +118,5 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
+- ADDED 2026-12-09 (needs lalo's OK): Ming & Stewart (2017, JABA review, read in full via lalo's BACB access) for the listening-first "not" step.
 - **Evidence gap:** no behavioral study teaching "not", "don't" or "isn't" was found in PMC searches on 2026-12-09. Shillingsburg et al. (2009) supports "no" only; later steps apply the multiple-exemplar method of Speckman et al. (2012) and are marked ⚑.

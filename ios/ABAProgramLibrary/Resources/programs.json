@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": "bbf26abe6ef7",
+  "contentVersion": "6a9f4cfa306a",
   "programs": [
     {
       "id": "prog-answering-wh-questions-001",
@@ -2360,6 +2360,20 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/22754106/",
           "role": "Primary study",
           "summary": "Six preschoolers with and without language delays were taught to name a feature in a picture (\"long\") and then the \"-er\" form when shown a contrasting picture (\"longer\"). Teaching just one example did not lead to new \"-er\" words. Teaching several sets of examples, including irregular and made-up words, led to correct \"-er\" words for untaught pictures. Wrong answers got a spoken model to repeat; correct answers earned praise with tokens or snacks."
+        },
+        {
+          "authors": "Ming, S., & Stewart, I.",
+          "year": "2017",
+          "title": "When things are not the same: A review of research into relations of difference",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "50",
+          "issue": "2",
+          "pages": "429–455",
+          "doi": "10.1002/jaba.367",
+          "pmid": "28078688",
+          "url": "https://doi.org/10.1002/jaba.367",
+          "role": "Review",
+          "summary": "This review notes that learning \"same\" does not guarantee learning \"different,\" and that few applied studies teach difference. It suggests a sequence that starts with picking the odd one out (easier with many identical items and one different one, placed close together), then choosing or saying \"same\" or \"different\" for pairs, then saying how two things are the same or different by feature, use or group, using many examples and mixing the two cues."
         }
       ],
       "contributors": [],
@@ -2368,7 +2382,7 @@
       "reviewedDate": "[PLACEHOLDER]",
       "version": "0.1",
       "goal": "The learner will use \"no\", \"not\", \"don't\" and \"isn't\" correctly to refuse items and to say what something is not, including with untaught items, with different adults.",
-      "teachingProcedure": "1. **Make sure \"no\" is solid.** The learner should say \"no\" when offered something they do not want and when shown a wrong label (\"Is this a dog?\" for a cat). Shillingsburg et al. (2009) found these must be taught separately; see the Yes and no program.\n2. **Expand \"no\" to \"not\".** After a correct \"no\" to \"Is this a dog?\", ask \"What is it not?\" or model \"Not a dog\" ⚑.\n3. **Teach \"don't want\" for refusals.** When offering a non-preferred item, model \"I don't want ___\" and remove the item when the learner says it ⚑.\n4. **Teach \"isn't\" in sentences.** Show a picture and say a wrong label; model \"That isn't a dog, it's a cat\" ⚑.\n5. **Teach in several small sets.** Use a few items per set and test untaught items before adding another set; Speckman et al. (2012) found several sets were needed before a word form showed up in new examples ⚑.",
+      "teachingProcedure": "1. **Make sure \"no\" is solid.** The learner should say \"no\" when offered something they do not want and when shown a wrong label (\"Is this a dog?\" for a cat). Shillingsburg et al. (2009) found these must be taught separately; see the Yes and no program.\n2. **Teach \"not\" by listening first.** Put out several of one item and one different item and ask \"Find the one that is not a ___\". Start with many matching items and one odd one, then use fewer. Ming and Stewart (2017) describe picking the odd one out as an easier first step toward difference and \"not\" ⚑.\n3. **Expand \"no\" to \"not\".** After a correct \"no\" to \"Is this a dog?\", ask \"What is it not?\" or model \"Not a dog\" ⚑.\n4. **Teach \"don't want\" for refusals.** When offering a non-preferred item, model \"I don't want ___\" and remove the item when the learner says it ⚑.\n5. **Teach \"isn't\" in sentences.** Show a picture and say a wrong label; model \"That isn't a dog, it's a cat\" ⚑.\n6. **Teach in several small sets.** Use a few items per set and test untaught items before adding another set; Speckman et al. (2012) found several sets were needed before a word form showed up in new examples ⚑.",
       "promptingStrategy": "- Full spoken model of the answer, faded to the first sound, then no help (Shillingsburg et al., 2009).\n- Spoken model of the whole phrase to repeat (Speckman et al., 2012).",
       "errorCorrection": "- After an error, model the correct answer, have the learner repeat it, and present the trial again (Shillingsburg et al., 2009; Speckman et al., 2012) ⚑.",
       "reinforcement": "- For refusals, removing the unwanted item is the natural reinforcer (Shillingsburg et al., 2009, for \"no\" to offered items).\n- Praise and preferred items or tokens for correct answers on labeling trials (Speckman et al., 2012).",
