@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": "16bc32676609",
+  "contentVersion": "7ca4deeb3496",
   "programs": [
     {
       "id": "prog-asking-for-a-break-or-saying-no-001",
@@ -657,6 +657,92 @@
       "errorCorrection": "- Model the correct word or phrase and have the learner repeat it ⚑.\n- For touch words, briefly pause and restart the touch, then model (Rajagopal et al., 2021).",
       "reinforcement": "- Praise and a preferred item for correct unprompted answers; praise for prompted answers (Bergmann et al., 2022, used this split once unprompted answers reached about 40%).",
       "generalization": "- New objects with the same feature (touch words generalized to new objects in Rajagopal et al., 2021)\n- New describing words generally need direct teaching (new sensations did not generalize in that study)\n- Everyday use: \"The soup is hot\", \"My shirt is wet\" ⚑\n- Maintenance probes at [PLACEHOLDER: intervals] ⚑"
+    },
+    {
+      "id": "prog-early-sounds-and-babbling-001",
+      "title": "Early Sounds and Babbling",
+      "slug": "early-sounds-and-babbling",
+      "domain": "Language",
+      "subsection": "Copying sounds & words",
+      "skillType": [
+        "Echoic"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Echoic",
+          "level": "1"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Helps the learner make more sounds, more kinds of sounds, and begin copying simple sounds and syllables an adult says.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Makes at least some sounds on their own (cooing, babbling, single syllables)",
+        "Has a few preferred items, activities or kinds of attention",
+        "Hearing checked or screened ⚑"
+      ],
+      "materials": [
+        "Preferred toys, snacks or activities (from a preference assessment)",
+        "List of the sounds the learner already makes",
+        "Timer",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: the learner copies at least 8 of 10 modeled sounds or syllables from their own sound list, across 2 adults and 3 sessions in a row.",
+      "targets": [
+        "More sounds overall during play",
+        "Vowel sounds (ah, oo, ee)",
+        "Simple syllables (ba, ma, da, ga)",
+        "Repeated syllables (ba-ba, ma-ma)",
+        "Copying a sound right after the adult says it"
+      ],
+      "sources": [
+        {
+          "authors": "Neimy, H., Pelaez, M., Monlux, K., Carrow, J., Tarbox, J., & Weiss, M. J.",
+          "year": "2020",
+          "title": "Increasing vocalizations and echoics in infants at risk of autism spectrum disorder",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "13",
+          "issue": "2",
+          "pages": "467–472",
+          "doi": "10.1007/s40617-020-00413-2",
+          "pmid": "32647604",
+          "pmcid": "PMC7314873",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32647604/",
+          "role": "Primary study",
+          "summary": "Three infants (7 to 11 months old) considered at risk of autism played with their mothers at home in short sessions. When the mother answered each infant sound right away, either by copying the sound or by talking in a warm sing-song voice, all three infants made more sounds than when she talked on a timer regardless of what the baby did. Copying the infant's sound produced the most sound matches (early echoics)."
+        },
+        {
+          "authors": "Oliveira, J. S. C. D., Barall, R. J., Moeyaert, M., Khan, S. U., & Shillingsburg, M. A.",
+          "year": "2025",
+          "title": "Systematic review and meta-analysis of stimulus-stimulus pairings to increase vocalizations in children with language delays: 2015–2024",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "41",
+          "issue": "2",
+          "pages": "151–178",
+          "doi": "10.1007/s40616-025-00219-9",
+          "pmid": "41427073",
+          "pmcid": "PMC12712244",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41427073/",
+          "role": "Review",
+          "summary": "Reviewed 12 studies (2015 to 2024) in which an adult said a sound and then immediately gave the child something they liked, to make that sound more likely. Overall the procedure raised vocalizations, but results varied a lot between children. Features linked with better results included young children, sounds the child already made now and then, one sound per pairing, getting the child's attention first, preference assessments, and not delivering the item right after the child happened to say the sound."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will make sounds more often, use more different sounds, and copy simple sounds and syllables an adult says, with familiar adults and in everyday play.",
+      "teachingProcedure": "1. **Listen first.** Watch the learner play for a few short periods and write down every sound they make. Use this list to pick early targets: sounds the learner already says now and then are the best starting points (Oliveira et al., 2025).\n2. **Set up short, face-to-face play.** Sit at the learner's eye level with a few preferred items. Sessions in Neimy et al. (2020) lasted only 2 minutes, run by parents at home.\n3. **Answer every sound right away.** As soon as the learner makes a sound, copy it back (\"ba!\" → \"ba!\") with a warm, playful voice. Copying the learner's own sound produced the most sound matches in Neimy et al. (2020). Talking on a timer regardless of what the learner did, without answering their sounds, did not raise sounds.\n4. **Take turns.** Pause after copying, so the learner has a chance to make another sound. Keep the back-and-forth going.\n5. **Start saying the sound first.** Once the learner makes sounds often, say a sound from their list and wait a few seconds. Praise and play when the learner copies it, even roughly at first (Neimy et al., 2020) ⚑.\n6. **If the learner makes few sounds, add pairing.** Get the learner's attention, say one target sound 1–3 times, and then hand over a preferred item right away. Use one sound per pairing, and let the learner start trials when possible (for example by reaching for the item) (Oliveira et al., 2025).\n7. **Check after pairing.** Right after a block of pairings, watch for a few minutes without prompting and count how often the learner says the paired sound (Oliveira et al., 2025).\n8. **Shape closer copies.** Over time, praise only copies that sound more and more like the model, then move to new sounds and two-syllable strings (ba-ba) ⚑.",
+      "promptingStrategy": "- Exaggerate the sound and your mouth movements, and say it close to the learner's face ⚑.\n- Use sounds the learner already says on their own before trying new ones (Oliveira et al., 2025).\n- Do not physically prompt mouth movements. If no copies appear, return to steps 3–4 and pairing ⚑.",
+      "errorCorrection": "- No correction or \"no.\" If the learner does not copy, keep playing and try again later in the turn-taking game.\n- During pairing, if the learner says the target sound while you are pairing, hold back the item for about 20 seconds so you do not accidentally reward a sound that just happened to occur (Oliveira et al., 2025).",
+      "reinforcement": "- Immediate copying of the learner's sound, warm talk, smiles and play (Neimy et al., 2020).\n- A mix of social and tangible rewards picked through a preference assessment (Oliveira et al., 2025).\n- When the learner copies a modeled sound, give the most fun reaction ⚑.",
+      "generalization": "- Have each caregiver play the copying game at home in short daily sessions (Neimy et al., 2020).\n- Practice during routines (bath, meals, diaper changes, swings) ⚑.\n- Once copying is steady, move to \"Repeating words and phrases.\""
     },
     {
       "id": "prog-finding-by-color-size-and-description-001",
@@ -2158,6 +2244,178 @@
       "errorCorrection": "From Morgenstern et al. (2019). An error is a wrong, incomplete, prompted or self-corrected answer, or no answer within 3 s.\n1. Gently move the learner's hands away from the materials. Turn your head away and pause for 3 s with no interaction.\n2. Give the same instruction again with an immediate prompt (0-s delay).\n3. Give the instruction a third time and wait 3 s. Praise a correct answer.\n4. If the answer is still wrong, repeat steps 1 to 3 until the learner answers correctly.\n\nHegde and Gierut (1979) included a punishment procedure for incorrect responses. This draft does **not** include one. It relies on prompting, reinforcement and error correction instead. ⚑",
       "reinforcement": "- In Morgenstern et al. (2019), correct pronoun answers earned **praise** during sessions (with no pronouns in it). Outside the study, the learner also earned a preferred activity (her tablet or videos) and a break from work on a variable schedule ⚑.\n- For younger or less experienced learners, add a preferred item after correct answers, and give more for independent answers than for prompted ones ⚑.\n- In daily routines, ownership can be the reinforcer (e.g., saying \"My cookie\" gets the cookie).",
       "generalization": "- New materials for each pair (Morgenstern et al., 2019: different owned items, pictures and body parts)\n- A different adult and a different room (Morgenstern et al., 2019)\n- Third person: include a third person so *your* refers to more than one adult. Later extend to *his/her, he/she, they* ⚑\n- Sentences with two pronouns (e.g., \"Give me my ___\") need direct teaching (Morgenstern et al., 2019) ⚑\n- Pronouns in requests (mands) as well as comments\n- Photos and videos of the learner and others\n- Everyday chances during play, snack, dressing and peer play\n- Maintenance probes at [PLACEHOLDER: intervals; Morgenstern et al. (2019) probed mastered pairs throughout the study] ⚑"
+    },
+    {
+      "id": "prog-repeating-with-the-right-tone-001",
+      "title": "Repeating with the Right Tone",
+      "slug": "repeating-with-the-right-tone",
+      "domain": "Language",
+      "subsection": "Copying sounds & words",
+      "skillType": [
+        "Echoic"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Echoic",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to copy and use the right volume, pitch and speed when they talk, such as a conversational volume or an excited or sad voice.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Repeats words and short phrases clearly",
+        "Answers simple questions or names pictures"
+      ],
+      "materials": [
+        "Voice level meter app on a tablet or phone (optional) ⚑",
+        "Picture cards or simple questions",
+        "Short scenes for tone practice (a toy given, a toy taken away)",
+        "Preferred items for reinforcement",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 80% of answers in the target range (or rated as fitting the situation) for 3 sessions in a row, with the meter hidden and with fewer rewards.",
+      "targets": [
+        "Conversational volume (not too quiet, not too loud)",
+        "Excited voice (\"Cool!\") and sad or quiet voice ⚑",
+        "Question rise versus statement ⚑",
+        "Speaking speed ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Edgerton, L., & Wine, B.",
+          "year": "2017",
+          "title": "Speak up: Increasing conversational volume in a child with autism spectrum disorder",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "10",
+          "issue": "4",
+          "pages": "407–410",
+          "doi": "10.1007/s40617-016-0168-2",
+          "pmid": "29214137",
+          "pmcid": "PMC5711734",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29214137/",
+          "role": "Primary study",
+          "summary": "An 11-year-old boy with autism who usually spoke too quietly answered picture questions while a tablet app showed his voice level as a colored gauge. Praise and a small treat for answers in the conversational (green) range, plus specific feedback, raised the share of answers at the right volume. Gains held when treats were reduced, when he could no longer see the gauge, and in his classroom."
+        },
+        {
+          "authors": "Mann, C. C., & Karsten, A. M.",
+          "year": "2021",
+          "title": "Assessment and treatment of prosody behavior in individuals with level 1 autism: A review and call for research",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "37",
+          "issue": "2",
+          "pages": "171–193",
+          "doi": "10.1007/s40616-021-00154-5",
+          "pmid": "35141105",
+          "pmcid": "PMC8789987",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35141105/",
+          "role": "Review",
+          "summary": "Reviewed 15 behavioral studies that worked on how people with autism speak (volume, tone, intonation, speed, pauses, interrupting), mostly with verbal school-aged children and young adults. Modeling (including video modeling), behavioral skills training and differential reinforcement changed these features, and changes carried over to new people and places. Most studies relied on an observer's opinion of whether the voice sounded right, and few measured it directly. The authors recommend objective measures (such as voice apps), choosing targets with input from the person and speech-language pathologists, and teaching when each tone fits."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will copy and use a voice that fits the situation (volume, tone and speed) when talking with others, in practice and in everyday places.",
+      "teachingProcedure": "1. **Pick one feature to work on** (volume, tone, speed) and define it in a way two people can score the same. Use a measuring tool where you can, because most studies relied only on an observer's opinion (Mann & Karsten, 2021).\n2. **Check why first.** A very quiet or loud voice may be kept going by how people react (for example, adults stop asking questions). Consider this before treating it as a skill gap (Edgerton & Wine, 2017).\n3. **Set up a voice meter (for volume).** Place the device about 1 foot (30 cm) away and adjust it so ordinary adult talk in a quiet room shows in the middle (green) range (Edgerton & Wine, 2017).\n4. **Model the voices.** Show a quiet, a conversational and a loud voice, then say, \"Time to talk in the green\" (Edgerton & Wine, 2017). For tone, model the target phrase in the right tone for a short scene (an excited \"Cool!\" when a toy is given) and have the learner copy it (Mann & Karsten, 2021) ⚑.\n5. **Practice with questions.** Ask about 30 easy questions or picture names in a session. Most should need one-word answers (Edgerton & Wine, 2017).\n6. **Reinforce the right voice.** After each answer in the target range, give enthusiastic praise, specific feedback (\"That's right and you spoke in the green!\") and a small reward. After answers outside the range, give feedback only (\"That's right, but you didn't speak in the green\") (Edgerton & Wine, 2017).\n7. **Fade supports.** Give rewards less often (for example, 1 for every 4 correct answers) and turn the meter so only the adult can see it (Edgerton & Wine, 2017).\n8. **Move to real places** (classroom, home) and to talk with other people (Edgerton & Wine, 2017; Mann & Karsten, 2021).",
+      "promptingStrategy": "- Visual feedback from the meter (color gauge) while learning (Edgerton & Wine, 2017).\n- A model of the target voice before the learner answers ⚑.\n- A reminder object, such as a bright wristband, to signal when the right voice counts; Edgerton and Wine (2017) used one to help carry the skill over, but its effect was not tested on its own.",
+      "errorCorrection": "- Give specific feedback and no reward when the voice is outside the target range; correct a wrong answer by saying the right answer (Edgerton & Wine, 2017).\n- For tone, model the phrase again and have the learner copy it ⚑.",
+      "reinforcement": "- Praise plus small preferred items picked through a preference assessment (Edgerton & Wine, 2017).\n- Thin rewards toward what the learner normally gets in class (Edgerton & Wine, 2017).",
+      "generalization": "- Practice in the classroom and at home, with different people (Edgerton & Wine, 2017).\n- Teach when each voice fits. A copied excited voice can sound like mocking in the wrong moment, so teach tone with the situation, not just as copying (Mann & Karsten, 2021).\n- Ask the learner and familiar people whether the change matters to them (Mann & Karsten, 2021) ⚑."
+    },
+    {
+      "id": "prog-repeating-words-and-phrases-001",
+      "title": "Repeating Words and Phrases",
+      "slug": "repeating-words-and-phrases",
+      "domain": "Language",
+      "subsection": "Copying sounds & words",
+      "skillType": [
+        "Echoic"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Echoic",
+          "level": "2-3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to repeat words clearly right after an adult says them, then two- to three-word phrases.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Copies some sounds and syllables (see \"Early sounds and babbling\")",
+        "Attends to an adult's voice for a few seconds",
+        "Copies simple actions ⚑"
+      ],
+      "materials": [
+        "A probe list of common words (for example 20 two-syllable words)",
+        "Lists of target words and words the learner already says clearly",
+        "Tokens or preferred items",
+        "Optional sound-matching app or recorded sounds (for step 8)",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: each target word repeated clearly on at least 8 of 10 trials (Aravamudhan & Awasthi, 2020), and untrained words from the same set repeated clearly in probes.",
+      "targets": [
+        "One-syllable words",
+        "Two-syllable words",
+        "Words with hard sounds or blends (st, sp, sm)",
+        "Two-word phrases ⚑",
+        "Three-word phrases ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Aravamudhan, S., & Awasthi, S.",
+          "year": "2020",
+          "title": "Behavioral interventions to treat speech sound disorders in children with autism",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "13",
+          "issue": "1",
+          "pages": "174–185",
+          "doi": "10.1007/s40617-019-00362-5",
+          "pmid": "32231978",
+          "pmcid": "PMC7070137",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32231978/",
+          "role": "Primary study",
+          "summary": "Two children with autism (11 and 15 years old) were taught to say words starting with sound blends (such as st, sp, sm) clearly by repeating the teacher's model. One word was trained at a time, mixed with words they already said well. Prompts included stretching the hard sound and then fading it, showing lip, tongue and teeth position, and saying the word in parts with a shrinking pause. After a few words were trained, clear speech spread to untrained words with the same blend."
+        },
+        {
+          "authors": "Sun, Y., Sun, T., Farrell, C., & Nuzzolo, R.",
+          "year": "2024",
+          "title": "The effects of an accelerated auditory matching protocol for early intervention students",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "17",
+          "issue": "2",
+          "pages": "553–564",
+          "doi": "10.1007/s40617-023-00882-1",
+          "pmid": "38966269",
+          "pmcid": "PMC11219616",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38966269/",
+          "role": "Primary study",
+          "summary": "Five toddlers (27 to 36 months) whose repeated words were unclear practiced matching sounds on a tablet app, choosing which of two buttons made the same sound, word or phrase as a sample. Steps moved from very different sounds to words that differ only slightly. Each step was mastered after 3 correct in a row. Four of the five toddlers then repeated more of 20 two-syllable words clearly; one toddler who had only just started talking did not improve."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will repeat words, and then short phrases, clearly and right after an adult says them, including words that were never directly taught.",
+      "teachingProcedure": "1. **Probe first.** Say each word on the probe list once and wait 5 seconds. Give no feedback. Score each answer as full (every syllable matches), partial (some syllables match) or incorrect (Sun et al., 2024). Mix in easy tasks and praise for sitting and listening.\n2. **Pick targets.** Choose a small set of words the learner says partly or unclearly. Group words that share the same hard sound, so you can test whether clear speech spreads to untrained words (Aravamudhan & Awasthi, 2020).\n3. **Teach one word at a time,** mixed in with words the learner already says clearly (Aravamudhan & Awasthi, 2020).\n4. **Model and wait.** Say \"Say ___\" and the word, then wait a few seconds for the learner to repeat it ⚑.\n5. **Reinforce clear repeats** right away with praise and a token or preferred item.\n6. **Prompt hard parts** (see Prompting strategy) and fade the prompt as soon as possible.\n7. **Probe untrained words** from the same set after each word is mastered. In Aravamudhan and Awasthi (2020), clear speech spread to untrained words after one or more words were trained.\n8. **If repeats stay unclear even though the learner can make the sounds,** add sound-matching practice: the learner hears a sample and picks which of two buttons makes the same sound. Move from very different sounds to words that differ only slightly (rhymes, then phrases that differ by one word). Move on after 3 correct in a row (Sun et al., 2024).\n9. **Build to phrases.** When single words are clear, model two-word and then three-word phrases (\"big ball,\" \"I want juice\") ⚑.",
+      "promptingStrategy": "Aravamudhan and Awasthi (2020) used:\n- **Stretch the hard sound** (\"ssss-top\"), then shorten the stretch until you are saying the word normally.\n- **Show mouth position** (lips, tongue, teeth) for the hard sound.\n- **Say the word in parts** (\"stu\" … \"ck\") and shrink the pause between parts until the learner says it as one word.",
+      "errorCorrection": "- After an unclear repeat, give the model again (with a prompt if needed) and a second chance (Aravamudhan & Awasthi, 2020).\n- In sound-matching practice, show the correct choice, replay the sound, say \"This is the match,\" and give another chance. After 2 errors in a row, go back to prompted trials (Sun et al., 2024).",
+      "reinforcement": "- Praise and tokens for clear repeats (Aravamudhan & Awasthi, 2020).\n- Let the learner choose what they are working for before starting (Sun et al., 2024).\n- Give the bigger reward for clear, unprompted repeats ⚑.",
+      "generalization": "- Probe untrained words with the same sounds (Aravamudhan & Awasthi, 2020).\n- Check that clear words stay clear when the learner asks for things, names things and answers questions (Aravamudhan & Awasthi, 2020).\n- Different adults and settings; follow-up probes weeks later ⚑."
     },
     {
       "id": "prog-requesting-actions-001",
