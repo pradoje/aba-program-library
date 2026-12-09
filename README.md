@@ -36,8 +36,9 @@ templates/
 scripts/
   validate.js             automatic checks (run with: npm run validate)
   build-index.js          builds programs.json for the app (npm run build:index)
+  build-site.js           builds the website into dist/site (npm run build:site)
 ios/                      SwiftUI iPhone app (see ios/README.md)
-website/                  static site (coming later)
+website/                  website styles and script (see website/README.md)
 ```
 
 ## Program file format
