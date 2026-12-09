@@ -11,5 +11,3 @@ It has not had a trademark search; replace before launch if a final identity is 
 | `app-icon.svg` | Square, full-bleed tile (source of the iOS `AppIcon-1024.png`) |
 | `favicon.svg` | Rounded tile for browsers (website `assets/icon.svg`) |
 | `apple-touch-icon.png` | 180 px icon for iOS home-screen bookmarks of the website |
-
-Logo artwork is licensed under the same terms as the code (MIT).
