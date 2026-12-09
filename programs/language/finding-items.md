@@ -1,0 +1,115 @@
+---
+id: prog-finding-items-001
+title: Finding Items (Receptive Identification)
+slug: finding-items
+domain: Language
+subsection: Understanding & following directions
+skillType:
+- Listener
+assessmentTags:
+- tool: VB-MAPP
+  area: Listener Responding
+  level: "1-2"
+- tool: Vineland-3
+  domain: Communication
+  subdomain: Receptive
+summary: Teaches the learner to touch or hand over the item or picture an adult names, starting from a small group and building to many items, people and places.
+disclaimer: Run under the supervision of a BCBA.
+prerequisites:
+- Matches identical pictures (see Matching)
+- Copies some single words, or approximations ⚑
+- Sits and looks at a small group of pictures
+materials:
+- Pictures or objects (at least 3 per teaching set), with copies to use as matching prompts
+- Pre-planned arrays so the correct item rotates evenly through left, middle and right
+- Preferred items for reinforcement
+- Data sheet (trial-by-trial and probe), pen or app
+masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 8 of 9 (89%) unprompted correct for 2 sessions in a row on a 3-item set (Fisher et al., 2019)."
+targets:
+- Common objects and foods
+- Familiar people (photos)
+- Body parts (see also Naming Body Parts)
+- Animals, toys, clothing
+- Items in books and in the room ⚑
+sources:
+- authors: Fisher, W. W., Retzlaff, B. J., Akers, J. S., DeSouza, A. A., Kaminski, A. J., & Machado, M. A.
+  year: 2019
+  title: Establishing initial auditory-visual conditional discriminations and emergence of initial tacts in young children with autism spectrum disorder
+  journal: Journal of Applied Behavior Analysis
+  volume: "52"
+  issue: "4"
+  pages: 1089–1106
+  doi: 10.1002/jaba.586
+  pmid: "31168841"
+  pmcid: PMC6852289
+  url: "https://pubmed.ncbi.nlm.nih.gov/31168841/"
+  role: Primary study
+  summary: Four young children with autism who could not yet pick pictures by name learned to do so with a package. Three pictures were shown and their positions rotated, and the child repeated the spoken word before choosing. A matching picture was held up as the prompt, with a delay that grew from 0 to 20 s. After an error, the trial was repeated until the child answered without help. All children learned every target, though three needed small changes (requiring a scan of the pictures, fixing a middle-position bias, or saying two similar words more distinctly). Two children also began naming most of the pictures without being taught.
+- authors: Grow, L., & LeBlanc, L.
+  year: 2013
+  title: "Teaching receptive language skills: Recommendations for instructors"
+  journal: Behavior Analysis in Practice
+  volume: "6"
+  issue: "1"
+  pages: 56–75
+  doi: 10.1007/BF03391791
+  pmid: "25729507"
+  pmcid: PMC3680153
+  url: "https://pubmed.ncbi.nlm.nih.gov/25729507/"
+  role: Review
+  summary: A practice paper that draws on the research to give five recommendations for teaching listener skills. Make sure the learner is attending to the instruction and the materials. Remove accidental cues such as glances, hand position and voice tone. Teach several targets mixed together from the start (not one at a time), use short instructions, rotate positions evenly, and pick wrong choices that differ in the key feature. Choose a prompt that can be faded, and give better rewards for unprompted answers. Finally, check for and fix faulty stimulus control (such as position bias or answering before the instruction ends).
+status: draft
+reviewedBy: "[PLACEHOLDER]"
+reviewedDate: "[PLACEHOLDER]"
+version: "0.1"
+---
+
+> **Run under the supervision of a BCBA.**
+
+## Goal
+
+The learner will touch, point to or give the item or picture an adult names, from a group of at least 3, across materials, people and settings.
+
+## Teaching procedure
+
+1. **Teach 3 items together from the start.** Show all 3 on every trial and change which one you ask for. Do not teach one item alone first (Grow & LeBlanc, 2013; Fisher et al., 2019).
+2. **Plan the layout ahead.** Each item should be the target 3 times in a 9-trial session and sit in each position (left, middle, right) equally. Set up the pictures out of the learner's view or use a pre-made board (Grow & LeBlanc, 2013).
+3. **Keep the instruction short:** just the item name ("Cup"), not "Touch the cup" (Grow & LeBlanc, 2013).
+4. **Make sure the learner listens.** After you say the name, hold their hands gently and have them repeat the word before choosing. Fisher et al. (2019) used this for learners who could copy words.
+5. **Keep your eyes on the learner,** not the target, and keep your hands in the same place every trial (Grow & LeBlanc, 2013).
+6. **Add new sets** once a set is mastered, and mix in mastered items.
+7. **Check whether naming comes for free.** Show each learned picture and ask "What is it?". In Fisher et al. (2019), two children began naming most pictures without teaching.
+
+## Prompting strategy
+
+Matching-picture prompt with a growing delay (Fisher et al., 2019):
+- Hold up a picture identical to the correct one in a neutral spot (not next to it).
+- Start at 0 s for one session, then 2, 5, 10 and 20 s. Move up after each session with at least 8 of 9 correct (prompted or unprompted).
+- Avoid prompts that make the correct item stand out by position (e.g., placing it closer), which can teach the wrong thing (Grow & LeBlanc, 2013).
+
+## Error correction
+
+- Present the same trial again, with the prompt, until the learner picks the right item without help (up to 5 times) (Fisher et al., 2019).
+- If the learner keeps choosing one position, place the target elsewhere until they get 3 unprompted correct answers (Fisher et al., 2019).
+- If the learner does not look at all the pictures, wait for them to scan before saying the name (Fisher et al., 2019).
+- If two names sound alike, say them more distinctly or teach them in different sets (Fisher et al., 2019; Grow & LeBlanc, 2013).
+
+## Reinforcement
+
+- Descriptive praise and a preferred item (about 20 s) for correct choices.
+- Reward prompted correct choices only until the learner is about 44% unprompted, then reward only unprompted choices (Fisher et al., 2019).
+
+## Generalization
+
+- Different pictures and real objects for the same word ⚑
+- Different adults; test with someone new to rule out accidental cues (Grow & LeBlanc, 2013)
+- Larger groups and items around the room ("Get your shoes") ⚑
+- Maintenance probes about once a week (Fisher et al., 2019)
+
+## Notes for reviewers
+
+_Not published. Remove or resolve these before the program is marked reviewed._
+
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
+- Fisher et al. (2019) studied learners who had not yet learned any items by name but could copy words and match pictures; they recommend teaching those two skills first.

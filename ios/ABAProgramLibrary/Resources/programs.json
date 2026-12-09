@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": "2869fb17a323",
+  "contentVersion": "16bc32676609",
   "programs": [
     {
       "id": "prog-asking-for-a-break-or-saying-no-001",
@@ -657,6 +657,526 @@
       "errorCorrection": "- Model the correct word or phrase and have the learner repeat it ⚑.\n- For touch words, briefly pause and restart the touch, then model (Rajagopal et al., 2021).",
       "reinforcement": "- Praise and a preferred item for correct unprompted answers; praise for prompted answers (Bergmann et al., 2022, used this split once unprompted answers reached about 40%).",
       "generalization": "- New objects with the same feature (touch words generalized to new objects in Rajagopal et al., 2021)\n- New describing words generally need direct teaching (new sensations did not generalize in that study)\n- Everyday use: \"The soup is hot\", \"My shirt is wet\" ⚑\n- Maintenance probes at [PLACEHOLDER: intervals] ⚑"
+    },
+    {
+      "id": "prog-finding-by-color-size-and-description-001",
+      "title": "Finding by Color, Size and Description",
+      "slug": "finding-by-color-size-and-description",
+      "domain": "Language",
+      "subsection": "Understanding & following directions",
+      "skillType": [
+        "Listener"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Listener Responding",
+          "level": "2-3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Receptive"
+        }
+      ],
+      "summary": "Teaches the learner to find an item by its color, shape, size or a describing word (\"the red one\", \"the big ball\", \"the wet sock\", \"the empty cup\").",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Finds many items by name (see Finding Items)",
+        "Matches by color and shape (see Matching)"
+      ],
+      "materials": [
+        "Sets of items that are the same except for one feature (same cup in 3 colors; big and little ball; full and empty cup)",
+        "Pre-planned arrays that rotate the target's position",
+        "Preferred items for reinforcement",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 13 of 15 unprompted correct for 3 blocks in a row on a 3-item set (Bao et al., 2017), then correct with new items that have the same feature.",
+      "targets": [
+        "Colors and shapes",
+        "Size (big, little, long, short)",
+        "Describing words (wet, dry, full, empty, broken, clean, dirty, open, closed)",
+        "Feature + item (\"the big red ball\") (see Finding from Several Clues) ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Grow, L., & LeBlanc, L.",
+          "year": "2013",
+          "title": "Teaching receptive language skills: Recommendations for instructors",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "6",
+          "issue": "1",
+          "pages": "56–75",
+          "doi": "10.1007/BF03391791",
+          "pmid": "25729507",
+          "pmcid": "PMC3680153",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25729507/",
+          "role": "Review",
+          "summary": "A practice paper that draws on the research to give five recommendations for teaching listener skills. Make sure the learner is attending to the instruction and the materials. Remove accidental cues such as glances, hand position and voice tone. Teach several targets mixed together from the start (not one at a time), use short instructions, rotate positions evenly, and pick wrong choices that differ in the key feature. Choose a prompt that can be faded, and give better rewards for unprompted answers. Finally, check for and fix faulty stimulus control (such as position bias or answering before the instruction ends)."
+        },
+        {
+          "authors": "Bao, S., Sweatt, K. T., Lechago, S. A., & Antal, S.",
+          "year": "2017",
+          "title": "The effects of receptive and expressive instructional sequences on varied conditional discriminations",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "50",
+          "issue": "4",
+          "pages": "775–788",
+          "doi": "10.1002/jaba.404",
+          "pmid": "28833111",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28833111/",
+          "role": "Primary study",
+          "summary": "Three children with autism learned features (\"Point to the one that has wings\"), functions (\"Point to the one that you read\") or groups (\"Point to the one that is transportation\") of pictures they could already name, in 15-trial blocks with 3 pictures. Teaching the child to say the answer first, and then checking whether they could point to it, was fastest for all three. Pointing usually came without extra teaching (11 of 12 sets). Teaching pointing first rarely produced saying it without extra teaching."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will pick the item that matches a spoken color, shape, size or describing word from a group of at least 3, using many different items.",
+      "teachingProcedure": "1. **Pick items that differ only in the feature you are teaching.** For colors, use the same item in different colors. Make sure the wrong choices do not share the feature: teaching \"black\" with toys that all have black eyes makes the task confusing (Grow & LeBlanc, 2013).\n2. **Teach 3 targets together** (e.g., red, blue, yellow), mixed across trials, not one at a time (Grow & LeBlanc, 2013).\n3. **Keep the instruction short** (\"Red\", or \"Find big\") and rotate positions evenly (Grow & LeBlanc, 2013).\n4. **Consider teaching the learner to say it first.** In Bao et al. (2017), teaching children to say the feature first and then checking pointing was fastest; pointing usually came without extra teaching. See Describing Words and Naming Colors and Shapes ⚑.\n5. **Use 15-trial blocks** (each target 5 times) for feature targets (Bao et al., 2017).\n6. **Change the items often** so the learner responds to the feature, not a particular object ⚑.\n7. **For size words, teach with pairs or groups where size is the only difference,** then vary the items so \"big\" means bigger than the others, not one fixed size ⚑.",
+      "promptingStrategy": "- Point to the correct item right after the instruction; if needed, guide the learner's hand (Bao et al., 2017).\n- A matching prompt (holding up an identical item) is a good option for learners who match well (Grow & LeBlanc, 2013).\n- Fade with a growing delay; avoid placing the right item closer to the learner (Grow & LeBlanc, 2013).",
+      "errorCorrection": "- Have the learner put their hands in a ready position, repeat the instruction, and point to the correct item; guide if needed (Bao et al., 2017).\n- Watch for side bias and fix the layout if it appears (Grow & LeBlanc, 2013).",
+      "reinforcement": "- Enthusiastic praise and a preferred item for unprompted correct choices; calmer praise only for prompted choices (Bao et al., 2017; Grow & LeBlanc, 2013).",
+      "generalization": "- New items with the same feature, real objects and pictures\n- Everyday use: \"Get the blue cup\", \"Bring me the wet towel\" ⚑\n- Maintenance probes at [PLACEHOLDER: intervals] ⚑"
+    },
+    {
+      "id": "prog-finding-by-function-parts-or-group-001",
+      "title": "Finding by What It Does, Its Parts, or Its Group",
+      "slug": "finding-by-function-parts-or-group",
+      "domain": "Language",
+      "subsection": "Understanding & following directions",
+      "skillType": [
+        "Listener",
+        "Intraverbal"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "LRFFC",
+          "level": "2-3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Receptive"
+        }
+      ],
+      "summary": "Teaches the learner to find an item from a clue about what it does (\"what you drink with\"), what it has (\"has wheels\") or what group it belongs to (\"an animal\").",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Names the items used (see Naming Objects and Pictures)",
+        "Finds many items by name (see Finding Items)"
+      ],
+      "materials": [
+        "Pictures of items the learner can already name, in sets of 3",
+        "Arrays where no two pictures fit the same clue",
+        "Preferred items for reinforcement",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 13 of 15 unprompted correct for 3 blocks in a row, for both saying and pointing (Bao et al., 2017).",
+      "targets": [
+        "What it does or what you do with it (\"the one you read\", \"the one that flies\")",
+        "What it has (\"the one that has wings\", \"has wheels\")",
+        "What group it belongs to (\"the one that is an animal\", \"a food\")"
+      ],
+      "sources": [
+        {
+          "authors": "Bao, S., Sweatt, K. T., Lechago, S. A., & Antal, S.",
+          "year": "2017",
+          "title": "The effects of receptive and expressive instructional sequences on varied conditional discriminations",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "50",
+          "issue": "4",
+          "pages": "775–788",
+          "doi": "10.1002/jaba.404",
+          "pmid": "28833111",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28833111/",
+          "role": "Primary study",
+          "summary": "Three children with autism learned features (\"Point to the one that has wings\"), functions (\"Point to the one that you read\") or groups (\"Point to the one that is transportation\") of pictures they could already name, in 15-trial blocks with 3 pictures. Teaching the child to say the answer first, and then checking whether they could point to it, was fastest for all three. Pointing usually came without extra teaching (11 of 12 sets). Teaching pointing first rarely produced saying it without extra teaching."
+        },
+        {
+          "authors": "Grow, L., & LeBlanc, L.",
+          "year": "2013",
+          "title": "Teaching receptive language skills: Recommendations for instructors",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "6",
+          "issue": "1",
+          "pages": "56–75",
+          "doi": "10.1007/BF03391791",
+          "pmid": "25729507",
+          "pmcid": "PMC3680153",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25729507/",
+          "role": "Review",
+          "summary": "A practice paper that draws on the research to give five recommendations for teaching listener skills. Make sure the learner is attending to the instruction and the materials. Remove accidental cues such as glances, hand position and voice tone. Teach several targets mixed together from the start (not one at a time), use short instructions, rotate positions evenly, and pick wrong choices that differ in the key feature. Choose a prompt that can be faded, and give better rewards for unprompted answers. Finally, check for and fix faulty stimulus control (such as position bias or answering before the instruction ends)."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will pick the item that fits a clue about its function, a feature or its group from a set of at least 3, and will also say the answer when asked about the item.",
+      "teachingProcedure": "1. **Check that the learner can name every picture.** Bao et al. (2017) taught the missing names first.\n2. **Pre-test both ways.** Ask \"Point to the one that ___\" (3 pictures) and \"What does a ___ do?\" / \"Tell me something about a ___\" / \"What group does a ___ belong to?\" (one picture). Use items the learner misses both ways.\n3. **Build sets of 3** where no two pictures fit the same clue (no eagle and ladybug together for \"wings\") (Bao et al., 2017).\n4. **Teach the saying response first** in 15-trial blocks, each picture 5 times. Bao et al. (2017) found this fastest for all three children.\n5. **Then test pointing** without teaching. In the study, pointing reached mastery without extra teaching for 11 of 12 sets.\n6. **Teach pointing directly** only for the sets that did not carry over.\n7. **Rotate picture positions** so the same picture is never in one spot more than twice in a row (Bao et al., 2017).",
+      "promptingStrategy": "- Saying: repeat the question with a spoken model (\"What does a bird do? Fly.\") (Bao et al., 2017).\n- Pointing: hands in a ready position, repeat the instruction and point to the correct picture; guide physically if needed (Bao et al., 2017).",
+      "errorCorrection": "- Repeat the instruction with the prompt until the learner answers correctly (Bao et al., 2017).",
+      "reinforcement": "- Unprompted correct: enthusiastic praise that restates the answer plus a preferred item.\n- Prompted correct: calmer descriptive praise only (Bao et al., 2017; Grow & LeBlanc, 2013).",
+      "generalization": "- New pictures and real objects in the same group, with the same function or feature\n- Everyday clues: \"Get the thing we eat soup with\" ⚑\n- Answering without pictures is covered in \"What things do and have\" (Answering & conversation)\n- Maintenance probes at [PLACEHOLDER: intervals] ⚑"
+    },
+    {
+      "id": "prog-finding-from-several-clues-001",
+      "title": "Finding from Several Clues",
+      "slug": "finding-from-several-clues",
+      "domain": "Language",
+      "subsection": "Understanding & following directions",
+      "skillType": [
+        "Listener"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "LRFFC",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Receptive"
+        }
+      ],
+      "summary": "Teaches the learner to find an item from a description with two or more parts (\"the animal that has stripes\", \"the red one you drink from\"), using a grid so untaught combinations come for free.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Finds items by one clue (see Finding by Color, Size and Description; Finding by What It Does, Its Parts, or Its Group)",
+        "Names the items and features used"
+      ],
+      "materials": [
+        "Pictures or objects that share some features but not all (e.g., red cup, blue cup, red ball, blue ball)",
+        "A grid plan of clue combinations",
+        "Preferred items for reinforcement",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: taught combinations at least 80% unprompted for 2 sessions in a row, then at least 80% on untaught combinations.",
+      "targets": [
+        "Two features (\"the big red one\")",
+        "Group + feature (\"the animal with a long neck\")",
+        "Function + feature (\"the blue one you write with\")",
+        "Three clues ⚑",
+        "What doesn't belong ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Jimenez-Gomez, C., Rajagopal, S., Nastri, R., & Chong, I. M.",
+          "year": "2019",
+          "title": "Matrix training for expanding the communication of toddlers and preschoolers with autism spectrum disorder",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "12",
+          "issue": "2",
+          "pages": "375–386",
+          "doi": "10.1007/s40617-019-00346-5",
+          "pmid": "31976242",
+          "pmcid": "PMC6745588",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31976242/",
+          "role": "Replication",
+          "summary": "Three young boys with autism learned new play actions with toys they could already name, both to say them (\"baby walking\" when asked \"What is it doing?\") and to act them out on request (\"Show me baby walking\"). A 6 × 6 grid of toys and actions was used, teaching only the diagonal. Prompts were faded from 0 s to 2, 3 and 5 s. All three learned the taught pairs and used some untaught pairs, and later grids needed less teaching."
+        },
+        {
+          "authors": "Bao, S., Sweatt, K. T., Lechago, S. A., & Antal, S.",
+          "year": "2017",
+          "title": "The effects of receptive and expressive instructional sequences on varied conditional discriminations",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "50",
+          "issue": "4",
+          "pages": "775–788",
+          "doi": "10.1002/jaba.404",
+          "pmid": "28833111",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28833111/",
+          "role": "Primary study",
+          "summary": "Three children with autism learned features (\"Point to the one that has wings\"), functions (\"Point to the one that you read\") or groups (\"Point to the one that is transportation\") of pictures they could already name, in 15-trial blocks with 3 pictures. Teaching the child to say the answer first, and then checking whether they could point to it, was fastest for all three. Pointing usually came without extra teaching (11 of 12 sets). Teaching pointing first rarely produced saying it without extra teaching."
+        },
+        {
+          "authors": "Grow, L., & LeBlanc, L.",
+          "year": "2013",
+          "title": "Teaching receptive language skills: Recommendations for instructors",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "6",
+          "issue": "1",
+          "pages": "56–75",
+          "doi": "10.1007/BF03391791",
+          "pmid": "25729507",
+          "pmcid": "PMC3680153",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25729507/",
+          "role": "Review",
+          "summary": "A practice paper that draws on the research to give five recommendations for teaching listener skills. Make sure the learner is attending to the instruction and the materials. Remove accidental cues such as glances, hand position and voice tone. Teach several targets mixed together from the start (not one at a time), use short instructions, rotate positions evenly, and pick wrong choices that differ in the key feature. Choose a prompt that can be faded, and give better rewards for unprompted answers. Finally, check for and fix faulty stimulus control (such as position bias or answering before the instruction ends)."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will pick the item that fits a description with two or more parts, from a set where each wrong choice fits only part of the description, including combinations never taught.",
+      "teachingProcedure": "1. **Build the set so one clue is never enough.** If the clue is \"the red cup\", include a red ball and a blue cup, so the learner must use both parts (Grow & LeBlanc, 2013) ⚑.\n2. **Use a grid.** Put one clue type on each side (e.g., 3 colors × 3 objects). Teach only the diagonal cells; test the others (as in Jimenez-Gomez et al., 2019, who used toys × actions with \"Show me ___\") ⚑.\n3. **Baseline every cell** without feedback.\n4. **Teach the diagonal** in mixed sessions, with prompts faded over time.\n5. **Test untaught cells.** In Jimenez-Gomez et al. (2019), children responded to some untaught pairs, and later grids needed less teaching.\n6. **Add a third clue** or new grids once two-part clues are steady ⚑.\n7. **\"What doesn't belong\":** show 3–4 items where all but one share a group or feature, and ask which one does not fit ⚑.",
+      "promptingStrategy": "- Point to (or model) the correct choice, fading from 0 s to a 2–5 s delay (Jimenez-Gomez et al., 2019; Bao et al., 2017).\n- If the learner keeps choosing an item that fits only one clue, briefly practice each single clue in the same session ⚑.",
+      "errorCorrection": "- Repeat the instruction and point to the correct choice; have the learner choose again (Bao et al., 2017).",
+      "reinforcement": "- Praise and a preferred item for unprompted correct choices; praise only for prompted ones (Bao et al., 2017; Grow & LeBlanc, 2013).",
+      "generalization": "- Untaught combinations and new grids\n- Everyday searches (\"Find your blue jacket with the hood\") ⚑\n- Riddles and \"I spy\" games ⚑\n- Maintenance probes at [PLACEHOLDER: intervals] ⚑"
+    },
+    {
+      "id": "prog-finding-items-001",
+      "title": "Finding Items (Receptive Identification)",
+      "slug": "finding-items",
+      "domain": "Language",
+      "subsection": "Understanding & following directions",
+      "skillType": [
+        "Listener"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Listener Responding",
+          "level": "1-2"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Receptive"
+        }
+      ],
+      "summary": "Teaches the learner to touch or hand over the item or picture an adult names, starting from a small group and building to many items, people and places.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Matches identical pictures (see Matching)",
+        "Copies some single words, or approximations ⚑",
+        "Sits and looks at a small group of pictures"
+      ],
+      "materials": [
+        "Pictures or objects (at least 3 per teaching set), with copies to use as matching prompts",
+        "Pre-planned arrays so the correct item rotates evenly through left, middle and right",
+        "Preferred items for reinforcement",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 8 of 9 (89%) unprompted correct for 2 sessions in a row on a 3-item set (Fisher et al., 2019).",
+      "targets": [
+        "Common objects and foods",
+        "Familiar people (photos)",
+        "Body parts (see also Naming Body Parts)",
+        "Animals, toys, clothing",
+        "Items in books and in the room ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Fisher, W. W., Retzlaff, B. J., Akers, J. S., DeSouza, A. A., Kaminski, A. J., & Machado, M. A.",
+          "year": "2019",
+          "title": "Establishing initial auditory-visual conditional discriminations and emergence of initial tacts in young children with autism spectrum disorder",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "52",
+          "issue": "4",
+          "pages": "1089–1106",
+          "doi": "10.1002/jaba.586",
+          "pmid": "31168841",
+          "pmcid": "PMC6852289",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31168841/",
+          "role": "Primary study",
+          "summary": "Four young children with autism who could not yet pick pictures by name learned to do so with a package. Three pictures were shown and their positions rotated, and the child repeated the spoken word before choosing. A matching picture was held up as the prompt, with a delay that grew from 0 to 20 s. After an error, the trial was repeated until the child answered without help. All children learned every target, though three needed small changes (requiring a scan of the pictures, fixing a middle-position bias, or saying two similar words more distinctly). Two children also began naming most of the pictures without being taught."
+        },
+        {
+          "authors": "Grow, L., & LeBlanc, L.",
+          "year": "2013",
+          "title": "Teaching receptive language skills: Recommendations for instructors",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "6",
+          "issue": "1",
+          "pages": "56–75",
+          "doi": "10.1007/BF03391791",
+          "pmid": "25729507",
+          "pmcid": "PMC3680153",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25729507/",
+          "role": "Review",
+          "summary": "A practice paper that draws on the research to give five recommendations for teaching listener skills. Make sure the learner is attending to the instruction and the materials. Remove accidental cues such as glances, hand position and voice tone. Teach several targets mixed together from the start (not one at a time), use short instructions, rotate positions evenly, and pick wrong choices that differ in the key feature. Choose a prompt that can be faded, and give better rewards for unprompted answers. Finally, check for and fix faulty stimulus control (such as position bias or answering before the instruction ends)."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will touch, point to or give the item or picture an adult names, from a group of at least 3, across materials, people and settings.",
+      "teachingProcedure": "1. **Teach 3 items together from the start.** Show all 3 on every trial and change which one you ask for. Do not teach one item alone first (Grow & LeBlanc, 2013; Fisher et al., 2019).\n2. **Plan the layout ahead.** Each item should be the target 3 times in a 9-trial session and sit in each position (left, middle, right) equally. Set up the pictures out of the learner's view or use a pre-made board (Grow & LeBlanc, 2013).\n3. **Keep the instruction short:** just the item name (\"Cup\"), not \"Touch the cup\" (Grow & LeBlanc, 2013).\n4. **Make sure the learner listens.** After you say the name, hold their hands gently and have them repeat the word before choosing. Fisher et al. (2019) used this for learners who could copy words.\n5. **Keep your eyes on the learner,** not the target, and keep your hands in the same place every trial (Grow & LeBlanc, 2013).\n6. **Add new sets** once a set is mastered, and mix in mastered items.\n7. **Check whether naming comes for free.** Show each learned picture and ask \"What is it?\". In Fisher et al. (2019), two children began naming most pictures without teaching.",
+      "promptingStrategy": "Matching-picture prompt with a growing delay (Fisher et al., 2019):\n- Hold up a picture identical to the correct one in a neutral spot (not next to it).\n- Start at 0 s for one session, then 2, 5, 10 and 20 s. Move up after each session with at least 8 of 9 correct (prompted or unprompted).\n- Avoid prompts that make the correct item stand out by position (e.g., placing it closer), which can teach the wrong thing (Grow & LeBlanc, 2013).",
+      "errorCorrection": "- Present the same trial again, with the prompt, until the learner picks the right item without help (up to 5 times) (Fisher et al., 2019).\n- If the learner keeps choosing one position, place the target elsewhere until they get 3 unprompted correct answers (Fisher et al., 2019).\n- If the learner does not look at all the pictures, wait for them to scan before saying the name (Fisher et al., 2019).\n- If two names sound alike, say them more distinctly or teach them in different sets (Fisher et al., 2019; Grow & LeBlanc, 2013).",
+      "reinforcement": "- Descriptive praise and a preferred item (about 20 s) for correct choices.\n- Reward prompted correct choices only until the learner is about 44% unprompted, then reward only unprompted choices (Fisher et al., 2019).",
+      "generalization": "- Different pictures and real objects for the same word ⚑\n- Different adults; test with someone new to rule out accidental cues (Grow & LeBlanc, 2013)\n- Larger groups and items around the room (\"Get your shoes\") ⚑\n- Maintenance probes about once a week (Fisher et al., 2019)"
+    },
+    {
+      "id": "prog-following-multi-step-directions-001",
+      "title": "Following Multi-Step Directions",
+      "slug": "following-multi-step-directions",
+      "domain": "Language",
+      "subsection": "Understanding & following directions",
+      "skillType": [
+        "Listener",
+        "Echoic"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Listener Responding",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Receptive"
+        }
+      ],
+      "summary": "Teaches the learner to follow two- and three-step directions, by repeating the direction to themselves until each step is done, so they can follow directions they have never heard before.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Follows one-step directions (see Following One-Step Directions)",
+        "Names and finds the objects used (see Naming Objects and Pictures; Finding Items)",
+        "Repeats phrases of 4 or more words"
+      ],
+      "materials": [
+        "Known objects placed around a room, plus extra objects as distractors",
+        "A table with a cover (cloth or cardboard) for the early teaching steps",
+        "Preferred items for reinforcement",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: each teaching step, 6 of 6 directions correct with correct repeating for 2 sessions in a row; final skill, at least 80% of new two-step directions done right on the first try (Vosters & Luczynski, 2020).",
+      "targets": [
+        "Two related steps (\"Get your cup and put it in the sink\")",
+        "Two unrelated steps (\"Bring me the book; put the spoon in the bag\")",
+        "Three steps ⚑",
+        "Directions given in another room"
+      ],
+      "sources": [
+        {
+          "authors": "Vosters, M. E., & Luczynski, K. C.",
+          "year": "2020",
+          "title": "Emergent completion of multistep instructions via joint control",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "53",
+          "issue": "3",
+          "pages": "1432–1451",
+          "doi": "10.1002/jaba.670",
+          "pmid": "32027032",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32027032/",
+          "role": "Primary study",
+          "summary": "Three 5- and 6-year-old children with autism learned to repeat a direction to themselves out loud until they finished it. Teaching went in four steps, from \"hand me three things\" after a 10-s wait up to two-step directions with a wait before each step. Afterward, the children completed 85–97% of brand-new two-step directions in another room on the first try, including at home or at school. Repeating aloud and knowing the names of the objects were both needed; singing instead of repeating, or using objects they could not name, stopped success."
+        },
+        {
+          "authors": "Grow, L., & LeBlanc, L.",
+          "year": "2013",
+          "title": "Teaching receptive language skills: Recommendations for instructors",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "6",
+          "issue": "1",
+          "pages": "56–75",
+          "doi": "10.1007/BF03391791",
+          "pmid": "25729507",
+          "pmcid": "PMC3680153",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25729507/",
+          "role": "Review",
+          "summary": "A practice paper that draws on the research to give five recommendations for teaching listener skills. Make sure the learner is attending to the instruction and the materials. Remove accidental cues such as glances, hand position and voice tone. Teach several targets mixed together from the start (not one at a time), use short instructions, rotate positions evenly, and pick wrong choices that differ in the key feature. Choose a prompt that can be faded, and give better rewards for unprompted answers. Finally, check for and fix faulty stimulus control (such as position bias or answering before the instruction ends)."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will complete two- and three-step directions in the order given, including new combinations and directions given in another room.",
+      "teachingProcedure": "Teaching follows four steps from Vosters and Luczynski (2020). Use objects the learner can name and find. Use different objects in teaching than in testing. Sessions have 6 directions.\n\n1. **Test first.** Give new two-step directions (e.g., \"Pick up the crayon; put the grapes in the bag\") with objects in another room, and ask the learner to repeat the direction once before going. Record first-try success.\n2. **Step 1: one action, three objects.** At a table, cover the objects. Say \"Hand me ___, ___ and ___.\" Point to the learner throughout a 10-s wait to prompt them to keep repeating it out loud. Then uncover the objects.\n3. **Step 2: one action, two objects** (\"Put the doll under the bridge\"), same 10-s wait while repeating.\n4. **Step 3: two actions,** given together, with a 15-s wait while repeating. Teach the learner to keep repeating after the cover comes off.\n5. **Step 4: two actions done one at a time.** Repeat during a 15-s wait, do the first action, keep repeating through a second 15-s wait, then do the second action.\n6. **Test again with new two-step directions** in the other room, then at home or school. In the study, children completed 85–97% of new directions on the first try.\n7. **Optionally fade to whispering or silent repeating** once directions are steady. In the study, children still repeated aloud when they needed to ⚑.",
+      "promptingStrategy": "- Repeating prompt: point to the learner during the wait to keep them repeating (Vosters & Luczynski, 2020).\n- If the learner cannot repeat the whole direction, teach the parts first (\"Take out the ball\" … \"Put the marble in the cup\"), then the whole (Vosters & Luczynski, 2020).\n- Correct completion was never modeled in the study; the learner learns from their own repeating ⚑.",
+      "errorCorrection": "- If repeating stops for more than 3 s or the words are wrong, start the trial again with the same direction (up to 8 restarts) (Vosters & Luczynski, 2020).\n- If the repeating is right but the action is wrong, give no reward and go to the next direction.",
+      "reinforcement": "- Praise plus a preferred item (the learner picks one before each session) for each direction done correctly (Vosters & Luczynski, 2020).",
+      "generalization": "- New combinations of actions and objects (the goal of this procedure)\n- Another room, home or classroom, with caregivers or teachers (as in the study)\n- Learning the names of new objects lets the learner follow directions with them; directions with objects they could not name failed in the study\n- Maintenance probes at about 6 weeks (Vosters & Luczynski, 2020)"
+    },
+    {
+      "id": "prog-following-one-step-directions-001",
+      "title": "Following One-Step Directions",
+      "slug": "following-one-step-directions",
+      "domain": "Language",
+      "subsection": "Understanding & following directions",
+      "skillType": [
+        "Listener"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Listener Responding",
+          "level": "1-2"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Receptive"
+        }
+      ],
+      "summary": "Teaches the learner to follow simple spoken directions such as \"Clap\", \"Sit down\" and \"Give me the ball\", including directions they would rather not follow.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Copies some actions (see Imitating Actions)",
+        "Responds to name (see Responding to Name)",
+        "Preferred items identified with a preference assessment"
+      ],
+      "materials": [
+        "Objects needed for the directions (ball, cup, shoes)",
+        "Preferred items for reinforcement",
+        "A pre-planned list that rotates the directions evenly",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: each direction followed within 10 s without prompts on at least 80% of trials for 3 sessions in a row, with at least 2 adults.",
+      "targets": [
+        "Body actions (clap, stand up, sit down, wave, jump)",
+        "Directions with objects (give me ___, put it in, throw away)",
+        "Everyday directions (come here, wash hands, get your shoes)",
+        "Giving up a preferred item when asked (\"Give me the iPad\") ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Grow, L., & LeBlanc, L.",
+          "year": "2013",
+          "title": "Teaching receptive language skills: Recommendations for instructors",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "6",
+          "issue": "1",
+          "pages": "56–75",
+          "doi": "10.1007/BF03391791",
+          "pmid": "25729507",
+          "pmcid": "PMC3680153",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25729507/",
+          "role": "Review",
+          "summary": "A practice paper that draws on the research to give five recommendations for teaching listener skills. Make sure the learner is attending to the instruction and the materials. Remove accidental cues such as glances, hand position and voice tone. Teach several targets mixed together from the start (not one at a time), use short instructions, rotate positions evenly, and pick wrong choices that differ in the key feature. Choose a prompt that can be faded, and give better rewards for unprompted answers. Finally, check for and fix faulty stimulus control (such as position bias or answering before the instruction ends)."
+        },
+        {
+          "authors": "Wilder, D. A., Ertel, H., & Thomas, R.",
+          "year": "2020",
+          "title": "Further analysis of modifications to the three-step guided compliance procedure to enhance compliance among children with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "53",
+          "issue": "4",
+          "pages": "2339–2348",
+          "doi": "10.1002/jaba.721",
+          "pmid": "32383774",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32383774/",
+          "role": "Primary study",
+          "summary": "Two 5-year-old boys with autism did not follow a hard direction (\"Give me the iPad\"). Neither three-step guided compliance (say it, then say and show it, then say it and guide) nor a snack for following the direction worked alone. Combined, giving a snack only when the boy followed the first spoken direction, they worked for both boys. The snack was then thinned to about every third time with no loss of compliance."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will follow simple one-step directions within 10 s, with different adults and in different places.",
+      "teachingProcedure": "1. **Choose 3 directions that look and sound very different** for the first set (e.g., \"Clap\", \"Stand up\", \"Touch head\"), not similar ones like \"Stand up\" and \"Stomp feet\" (Grow & LeBlanc, 2013).\n2. **Mix the directions in every session** (each one about 3 times in 9 trials, in varied order) rather than repeating one direction many times in a row (Grow & LeBlanc, 2013).\n3. **Get the learner's attention first,** then give the direction once, in a normal tone.\n4. **Watch your own body.** Don't glance at the target, move your hands, or start the action as you speak (Grow & LeBlanc, 2013).\n5. **Don't tie directions to a position,** e.g., only teaching \"jump\" while standing. Practice from different starting positions (Grow & LeBlanc, 2013).\n6. **For directions the learner avoids,** use three-step guided compliance and reward following the first spoken direction (Wilder et al., 2020; see Prompting strategy).\n7. **Add new directions** once a set is mastered, and include some that are more alike as the learner progresses.",
+      "promptingStrategy": "Three-step guided compliance (Wilder et al., 2020):\n1. Say the direction. Wait 10 s.\n2. Say it again while showing the action. Wait 10 s.\n3. Say it again while gently guiding the learner through it.\n\nFade prompts quickly; time-delay or most-to-least prompting can be used for new body actions (Grow & LeBlanc, 2013) ⚑.",
+      "errorCorrection": "- Move to the next step of the three-step sequence after 10 s with no response (Wilder et al., 2020).\n- If the learner starts responding before you finish speaking, or does several actions in a row, the directions may be too similar: teach one of them in a new set with more different directions (Grow & LeBlanc, 2013).",
+      "reinforcement": "- Praise for every direction followed.\n- If praise is not enough, give a preferred snack or item only when the learner follows the first spoken direction. In Wilder et al. (2020) this, together with guided compliance, worked when neither worked alone.\n- Thin the item to about every 2nd, then every 3rd time (Wilder et al., 2020).\n- Reward unprompted responses more than prompted ones (Grow & LeBlanc, 2013).",
+      "generalization": "- Different adults (to check that your cues are not doing the work) (Grow & LeBlanc, 2013)\n- Different rooms and real routines\n- Directions given from across the room ⚑\n- Maintenance probes at [PLACEHOLDER: intervals] ⚑"
     },
     {
       "id": "prog-naming-actions-001",
@@ -1898,6 +2418,92 @@
       "generalization": "- Untaught items and toy sets (Hernandez et al., 2007 tested this directly)\n- Natural snack time with other children and family members present (Betz et al., 2011)\n- Different adults and settings\n- Follow-up probes 1 and 2 weeks later (Betz et al., 2011) ⚑"
     },
     {
+      "id": "prog-responding-to-name-001",
+      "title": "Responding to Name",
+      "slug": "responding-to-name",
+      "domain": "Language",
+      "subsection": "Understanding & following directions",
+      "skillType": [
+        "Listener",
+        "Social"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Listener Responding",
+          "level": "1"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Receptive"
+        }
+      ],
+      "summary": "Teaches the learner to look up at the person who calls their name, even while busy playing, and not to respond to other people's names.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Hearing checked (or a hearing screen requested) ⚑",
+        "Plays with at least a few toys",
+        "Preferred snacks or toys identified with a preference assessment"
+      ],
+      "materials": [
+        "4–5 toys the learner likes to play with (to keep them busy between trials)",
+        "A preferred snack or toy to give for looking up",
+        "A list of other names to call (not rhyming with the learner's name)",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 80% unprompted looks to own name for 3 sessions in a row, with no rise in looks to other names (Conine et al., 2020).",
+      "targets": [
+        "Looks to the caller's face within 5 s of hearing their name",
+        "Responds from a distance and from behind",
+        "Responds to different adults and in busy settings",
+        "Does not respond to other children's names",
+        "Comes when called ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Conine, D. E., Vollmer, T. R., & Bolívar, H. A.",
+          "year": "2020",
+          "title": "Response to name in children with autism: Treatment, generalization, and maintenance",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "53",
+          "issue": "2",
+          "pages": "744–766",
+          "doi": "10.1002/jaba.635",
+          "pmid": "31486075",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31486075/",
+          "role": "Primary study",
+          "summary": "Four children with autism were taught to look up when their name was called while they played, and other names were called too so that the children learned to respond only to their own. Everyday social replies alone, and social replies plus prompts, did not help. All four children needed a preferred snack or toy after looking up; two needed both, and one also needed bigger rewards for unprompted looks. Rewards were then thinned to about 1 in every 3 to 10 looks. Responding spread to other adults, other positions in the room and a busy playroom, though it was strongest once the treatment was used there too."
+        },
+        {
+          "authors": "Grow, L., & LeBlanc, L.",
+          "year": "2013",
+          "title": "Teaching receptive language skills: Recommendations for instructors",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "6",
+          "issue": "1",
+          "pages": "56–75",
+          "doi": "10.1007/BF03391791",
+          "pmid": "25729507",
+          "pmcid": "PMC3680153",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25729507/",
+          "role": "Review",
+          "summary": "A practice paper that draws on the research to give five recommendations for teaching listener skills. Make sure the learner is attending to the instruction and the materials. Remove accidental cues such as glances, hand position and voice tone. Teach several targets mixed together from the start (not one at a time), use short instructions, rotate positions evenly, and pick wrong choices that differ in the key feature. Choose a prompt that can be faded, and give better rewards for unprompted answers. Finally, check for and fix faulty stimulus control (such as position bias or answering before the instruction ends)."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will look at the person who says their name within 5 s, during play and other activities, with different people and in different places, and will not respond to other names.",
+      "teachingProcedure": "1. **Set up play.** Give the learner access to several toys. Sit nearby and do not interact between trials (about 20 s), so the learner is busy and not already looking at you (Conine et al., 2020).\n2. **Mix in other names.** In each session, say the learner's name on about two thirds of trials and another child's name on the rest, in random order. Respond only to looks after the learner's own name (Conine et al., 2020).\n3. **Start with a natural reply.** When the learner looks after their name, smile and give a short social reply (a greeting plus a comment, question or simple direction). Check whether looking increases.\n4. **Add a prompt if needed.** If the learner does not look within 5 s, say the name again with the least intrusive prompt that works for them (see Prompting strategy), up to a few times.\n5. **Add a tangible reward if social replies are not enough.** In the study, all four children needed a preferred snack or toy after looking up before responding increased. Some needed snack plus toy, or bigger rewards for unprompted looks (Conine et al., 2020).\n6. **Thin the tangible reward** once mastered, step by step (every 2nd, then about every 3rd, 5th and 10th look), and keep the social reply after every look (Conine et al., 2020).\n7. **Teach in new places and with new people** (another adult, calling from behind or across the room, a busy playroom). Responding was best once the same procedure was also used in those places (Conine et al., 2020).",
+      "promptingStrategy": "Test a few prompts briefly before teaching and pick the least intrusive one that gets a look (Conine et al., 2020). Options from least to most intrusive:\n- Spoken \"Look at me\"\n- Tap on the shoulder\n- Moving fingers from in front of the learner's eyes to your eyes\n- Moving the toy they are playing with up to your eyes\n- Moving a preferred snack up to your eyes\n\nAvoid always using the same tone of voice or the same position, so that the name itself, not the setup, signals the response (Grow & LeBlanc, 2013).",
+      "errorCorrection": "- If the learner does not look within 5 s, repeat the name with the chosen prompt (Conine et al., 2020).\n- If the learner looks after another child's name, look away briefly and start the next trial; give no reward (Conine et al., 2020).",
+      "reinforcement": "- Social reply after every look (greeting, comment, question or simple direction).\n- Preferred snack or toy after looking, if social replies alone do not work; consider bigger rewards for unprompted than prompted looks.\n- Thin tangibles to an intermittent schedule after mastery. In the study, looking did not stay at mastery levels when tangibles were stopped entirely, so plan for occasional tangibles in daily life ⚑.",
+      "generalization": "- Other adults, including caregivers ⚑\n- Calling from different positions and distances\n- Busy settings with other children present\n- Following the look with an instruction the learner can follow, so looking up leads to good things in everyday life ⚑\n- Maintenance probes at [PLACEHOLDER: intervals] ⚑"
+    },
+    {
       "id": "prog-telling-how-they-feel-001",
       "title": "Telling How They Feel (Body Sensations and Pain)",
       "slug": "telling-how-they-feel",
@@ -1981,6 +2587,93 @@
       "errorCorrection": "Rajagopal et al. (2021):\n- Stop the touch for about 1 s, then start it again.\n- Model the correct phrase, repeating the model every 2 s until the learner says it.",
       "reinforcement": "- Praise and a preferred item for correct unprompted phrases; praise only for prompted ones ⚑.\n- In real life, always respond to a report of hurt (comfort, check, help). That natural response is the reinforcer that keeps the skill going ⚑.",
       "generalization": "- New objects (generalized well in the study)\n- New body parts (partly generalized; teach directly if needed)\n- New sensations did not generalize in the study: teach each sensation word directly\n- Real events: cold drink, scratchy tag, a bump at the park ⚑\n- Caregivers should also watch nonverbal pain signs, since autistic children often show pain in ways that differ from other children (Johnson et al., 2023)"
+    },
+    {
+      "id": "prog-understanding-a-story-001",
+      "title": "Understanding a Story",
+      "slug": "understanding-a-story",
+      "domain": "Language",
+      "subsection": "Understanding & following directions",
+      "skillType": [
+        "Listener",
+        "Intraverbal"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Listener Responding",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Receptive"
+        }
+      ],
+      "summary": "Teaches the learner to listen to a short story and answer simple questions about it (who, what, where), and to retell the main events.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Sits for a short book read-aloud",
+        "Answers simple questions about pictures (who, what, where) ⚑",
+        "Names common people, animals, objects and actions"
+      ],
+      "materials": [
+        "Short picture books or made-up stories (about 8 pages, one event per page)",
+        "1 simple question per page (who, what, where, when, how; not \"why\" at first)",
+        "Optional picture supports or choice cards ⚑",
+        "Preferred items for reinforcement",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: all 8 questions answered correctly (from memory or retelling) and at least 6 of 8 pages retold, for 2–3 sessions in a row (Conine et al., 2023).",
+      "targets": [
+        "Answering literal who/what/where questions after a story",
+        "Retelling the main events",
+        "Answering during reading (\"What is Phil?\") ⚑",
+        "Later, questions about feelings and \"why\" ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Conine, D. E., Guerrero, L. A., Jones-Thomas, E., Frampton, S. E., Vollmer, T. R., & Smith-Bonahue, T.",
+          "year": "2023",
+          "title": "Verbal behavior analysis of teaching story recall to children with autism: A replication and extension",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "39",
+          "issue": "1",
+          "pages": "118–145",
+          "doi": "10.1007/s40616-023-00183-2",
+          "pmid": "37397137",
+          "pmcid": "PMC10313610",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37397137/",
+          "role": "Primary study",
+          "summary": "Three school-aged boys with autism heard short 8-page picture stories read aloud, took a 1-min break, retold the story and then answered 8 simple who/what/where questions. For one boy, repeated reading with a reward for retelling was enough. The other two also needed a bigger reward for retelling the targeted pages, plus correction using the book's pages. For one boy, asking each question right after its page was read helped. Better retelling went along with more correct answers to the questions."
+        },
+        {
+          "authors": "Henry, A. R., Conner, C., Zajic, M. C., & Solari, E. J.",
+          "year": "2023",
+          "title": "Feasibility and initial efficacy of an adapted telepractice listening comprehension intervention for school-aged children with autism",
+          "journal": "Journal of Autism and Developmental Disorders",
+          "volume": "53",
+          "issue": "5",
+          "pages": "1862–1872",
+          "doi": "10.1007/s10803-022-05474-6",
+          "pmid": "35181846",
+          "pmcid": "PMC8856876",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35181846/",
+          "role": "Primary study",
+          "summary": "Fourteen autistic children in grades 1–3 took part in an 11-week, twice-weekly listening comprehension program over video. Each session read a storybook aloud with a guiding question, stops for questions, new story words and a drawing or writing activity. When a child could not answer, the adult gave two choices, then a model to repeat. Scores on a standard listening comprehension test improved; vocabulary and retelling did not. Adding parent read-alouds at home was practical but did not change results. There was no control group."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will listen to a short story, answer simple questions about what happened, and retell the main events, with new stories and different readers.",
+      "teachingProcedure": "1. **Pick or write short stories** at the learner's level: about 8 pages, a character and a series of events, one event and one picture per page. Write one literal question per page whose answer is in the story (Conine et al., 2023).\n2. **Start with a purpose question** before reading (\"Who is this story about and what do they want?\"), and come back to it at the end (Henry et al., 2023).\n3. **Read the story aloud** while the learner sees the pictures (and text, if they read).\n4. **Take a 1-minute break,** then ask the learner to tell the story (\"Tell me the story about ___\"). Praise each new event they tell (Conine et al., 2023).\n5. **Ask the questions** one at a time, in order.\n6. **Repeat with the same story** across sessions. For one learner in Conine et al. (2023), repeated reading with a reward for retelling was enough.\n7. **If retelling stays low,** require the last page, then the last 2 pages, and so on (working backward), with a bigger reward when the learner tells all required pages (Conine et al., 2023).\n8. **If answers stay low,** ask each page's question right after reading that page, and model the answer if needed (Conine et al., 2023).",
+      "promptingStrategy": "- During questions: offer two choices (\"Was it Tom or Jerry?\"), then a model to repeat (\"Say, 'Tom was the main character'\") (Henry et al., 2023).\n- During retelling practice: show the page again; if needed, point to and read the next word (Conine et al., 2023).\n- Picture supports (choice cards, feelings cards) for learners who need them (Henry et al., 2023) ⚑.",
+      "errorCorrection": "Conine et al. (2023), after a retelling that did not meet the goal:\n1. Go through the book with the pages showing and have the learner retell each page.\n2. Go through again with blank sheets covering the targeted pages; wait 5 s, and lift the sheet to prompt if needed, until the learner tells those pages without the book.",
+      "reinforcement": "- Praise for each event told and each correct answer.\n- A preferred item when the learner retells at least one page (early on) or meets the current page goal (bigger amount); a smaller amount after correction (Conine et al., 2023).",
+      "generalization": "- New stories, including real children's books (Henry et al., 2023)\n- Caregivers reading at home with planned stop-and-ask points (Henry et al., 2023)\n- Telling about their own day is covered in \"Telling about the past\" (Answering & conversation)\n- Delay probes (next day, a week later) (Conine et al., 2023)"
     },
     {
       "id": "prog-accepting-no-and-waiting-001",
