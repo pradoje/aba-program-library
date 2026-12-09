@@ -16,7 +16,8 @@
 //     "formatVersion": 1,              bump only when the app must change to read the file
 //     "contentVersion": "3f2a9c...",   hash of the programs; changes whenever any content changes
 //     "programs": [ ...front matter fields..., goal, teachingProcedure, promptingStrategy,
-//                   errorCorrection, reinforcement, generalization ]
+//                   errorCorrection, reinforcement, generalization,
+//                   simplifiedProtocol (optional: plain-language version, "### " parts) ]
 //   }
 // Body sections are kept as Markdown strings so no wording is lost; the app splits them into
 // paragraphs, numbered steps and bullets. "Notes for reviewers" is never included.

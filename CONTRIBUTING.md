@@ -27,7 +27,7 @@ You don't need to be a BCBA to contribute. Every program is reviewed by a BCBA b
    - Folders: `language`, `social`, `daily-living`, `play`, `academic`.
    - `slug` must match the file name, and `domain` must match the folder.
 2. Fill in the data header at the top. Keep `status: draft`, and leave `reviewedBy` and `reviewedDate` as `[PLACEHOLDER]`. The reviewer fills those in.
-3. Write the body sections in this order: **Goal, Teaching procedure, Prompting strategy, Error correction, Reinforcement, Generalization.** Put open questions in an optional **Notes for reviewers** section at the end; it is never published.
+3. Write the body sections in this order: **Goal, Teaching procedure, Prompting strategy, Error correction, Reinforcement, Generalization.** Put open questions in an optional **Notes for reviewers** section at the end; it is never published. After Generalization you can add a **Simplified protocol**: the same protocol in plain language for behavior technicians, with the six `###` parts shown in the template (What you're teaching, Get ready, Steps, If they get it wrong or don't respond, Rewards, When it's learned). The app and website show it in a Simplified tab and can export it as a PDF.
 4. For each source, write a one- or two-sentence summary of what the study found, in your own words, and set its `role`: Primary study, Replication or Review.
 
 ### Check your file before you open a pull request (optional)

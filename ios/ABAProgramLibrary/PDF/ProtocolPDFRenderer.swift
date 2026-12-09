@@ -5,15 +5,16 @@ import ProgramKit
 /// and writes `<slug>-protocol.pdf` to a temporary folder. Uses only UIKit; no dependencies.
 @MainActor
 enum ProtocolPDFRenderer {
-    static func render(_ program: Program, exportDate: Date = .now) throws -> URL {
-        try render([program], exportDate: exportDate)
+    static func render(_ program: Program, version: ProtocolVersion = .regular, exportDate: Date = .now) throws -> URL {
+        try render([program], version: version, exportDate: exportDate)
     }
 
     /// One program -> `<slug>-protocol.pdf`; several -> one combined `progress-report-programs.pdf`.
-    static func render(_ programs: [Program], exportDate: Date = .now) throws -> URL {
+    /// `version` picks the regular protocol or the simplified one for behavior technicians.
+    static func render(_ programs: [Program], version: ProtocolVersion = .regular, exportDate: Date = .now) throws -> URL {
         let html = programs.count == 1
-            ? ProtocolDocument.html(for: programs[0], exportDate: exportDate, appName: AppConfig.appName)
-            : ProtocolDocument.combinedHTML(for: programs, exportDate: exportDate, appName: AppConfig.appName)
+            ? ProtocolDocument.html(for: programs[0], exportDate: exportDate, appName: AppConfig.appName, version: version)
+            : ProtocolDocument.combinedHTML(for: programs, exportDate: exportDate, appName: AppConfig.appName, version: version)
         let renderer = PageRenderer()
         renderer.addPrintFormatter(UIMarkupTextPrintFormatter(markupText: html), startingAtPageAt: 0)
 
@@ -29,13 +30,14 @@ enum ProtocolPDFRenderer {
 
         let folder = FileManager.default.temporaryDirectory.appendingPathComponent("Exports", isDirectory: true)
         try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
-        let url = folder.appendingPathComponent(fileName(for: programs))
+        let url = folder.appendingPathComponent(fileName(for: programs, version: version))
         try data.write(to: url, options: .atomic)
         return url
     }
 
-    static func fileName(for programs: [Program]) -> String {
-        programs.count == 1 ? programs[0].pdfFileName : "progress-report-programs.pdf"
+    static func fileName(for programs: [Program], version: ProtocolVersion = .regular) -> String {
+        if programs.count == 1 { return programs[0].pdfFileName(version) }
+        return version == .simplified ? "progress-report-simplified-protocols.pdf" : "progress-report-programs.pdf"
     }
 
     /// US Letter, 0.75 in margins, with a footer on every page.

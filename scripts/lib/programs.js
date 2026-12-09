@@ -17,6 +17,9 @@ export const SECTIONS = {
   Reinforcement: "reinforcement",
   Generalization: "generalization",
 };
+// Optional plain-language version for behavior technicians ("## Simplified protocol", with fixed
+// "### " parts). Kept as one Markdown string under `simplifiedProtocol`; left out when a program has none.
+export const SIMPLIFIED_HEADING = "Simplified protocol";
 export const DOMAIN_ORDER = ["Language", "Social", "Daily Living", "Play", "Academic"];
 
 function walk(dir, out = []) {
@@ -41,6 +44,7 @@ export function parseProgram(file) {
   for (let i = 1; i < parts.length; i += 2) {
     const key = SECTIONS[parts[i]];
     if (key) sections[key] = parts[i + 1].trim();
+    if (parts[i] === SIMPLIFIED_HEADING) sections.simplifiedProtocol = parts[i + 1].trim();
   }
   for (const [heading, key] of Object.entries(SECTIONS)) {
     if (!sections[key]) throw new Error(`${relative(ROOT, file)}: missing "## ${heading}" (run npm run validate)`);

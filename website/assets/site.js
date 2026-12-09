@@ -123,7 +123,7 @@
     paint();
   }
 
-  // ---------- Program page: Protocol / Sources ----------
+  // ---------- Program page: Protocol / Simplified / Sources ----------
   function setupTabs() {
     var tabs = Array.prototype.slice.call(document.querySelectorAll('.segmented [role="tab"]'));
     if (!tabs.length) return;
@@ -140,7 +140,7 @@
       t.addEventListener("click", function () {
         var id = t.getAttribute("aria-controls");
         select(id);
-        history.replaceState(null, "", id === "sources" ? "#sources" : location.pathname + location.search);
+        history.replaceState(null, "", id === "protocol" ? location.pathname + location.search : "#" + id);
       });
       t.addEventListener("keydown", function (e) {
         if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
@@ -149,7 +149,7 @@
         }
       });
     });
-    select(location.hash === "#sources" ? "sources" : "protocol");
+    select(location.hash === "#sources" || location.hash === "#simplified" ? location.hash.slice(1) : "protocol");
 
     // Sidebar links ("On this page") switch to the right tab first, then scroll.
     document.querySelectorAll("[data-tab]").forEach(function (link) {
@@ -207,8 +207,19 @@
         if (navigator.clipboard) navigator.clipboard.writeText(text).then(done, function () {});
         return;
       }
-      if (e.target.closest("[data-print]")) {
+      // Print or save as PDF: the regular protocol or the simplified one for behavior technicians.
+      var printButton = e.target.closest("[data-print]");
+      if (printButton) {
         closeShare();
+        var root = document.documentElement;
+        var simple = printButton.dataset.print === "simplified";
+        root.classList.toggle("print-simplified", simple);
+        var previousTitle = document.title;
+        if (simple) document.title = "Simplified · " + previousTitle; // suggested PDF file name
+        window.addEventListener("afterprint", function () {
+          root.classList.remove("print-simplified");
+          document.title = previousTitle;
+        }, { once: true });
         window.print();
         return;
       }

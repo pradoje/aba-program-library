@@ -7,7 +7,7 @@
 //
 // No framework and no new dependencies: plain HTML pages, one stylesheet and one small script
 // (website/assets/). The layout copies the iOS app: Search (Programs), Browse, Saved and About
-// tabs, and a program page with Protocol / Sources. All links are relative, so the site works
+// tabs, and a program page with Protocol / Simplified / Sources. All links are relative, so the site works
 // at https://<user>.github.io/aba-program-library/ and when opened from disk.
 //
 // The site also publishes programs.json (same format as the app's bundled copy) so the app
@@ -145,6 +145,7 @@ const ICON = {
   clock: svg('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>'),
   seal: svg('<path d="M12 2.5l2.4 1.8 3-.1.9 2.9 2.4 1.8-1 2.8 1 2.8-2.4 1.8-.9 2.9-3-.1L12 21.5l-2.4-1.8-3 .1-.9-2.9-2.4-1.8 1-2.8-1-2.8 2.4-1.8.9-2.9 3 .1z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>'),
   shield: svg('<path d="M12 3l7.5 3v5.5c0 4.5-3.2 8.2-7.5 9.5-4.3-1.3-7.5-5-7.5-9.5V6z"/><path d="M12 8v4.5"/><path d="M12 15.5h.01"/>'),
+  list: svg('<path d="M10 6h10"/><path d="M10 12h10"/><path d="M10 18h10"/><path d="M4 5h1v3"/><path d="M4 8h2"/><path d="M4 11.5a1 1 0 0 1 2 .5l-2 2h2"/><path d="M4 17h2v3H4"/><path d="M4 18.5h2"/>'),
   book: svg('<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/>'),
   external: svg('<path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>'),
   copy: svg('<rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h2"/>'),
@@ -166,12 +167,16 @@ const LOGO_MARK =
 
 // ---------- shared pieces ----------
 
+// Print / save as PDF comes in two versions: the regular protocol or the simplified one for
+// behavior technicians (site.js sets a class on <html> before printing; style.css hides the other one).
 const shareMenu = () => `<span class="share-wrap">
   <button type="button" class="icon-button" data-share-toggle aria-haspopup="true" aria-expanded="false" aria-label="Share" title="Share">${ICON.share}</button>
   <span class="share-menu" role="menu" hidden>
     <button type="button" role="menuitem" data-share-native hidden>${ICON.share}<span>Share…</span></button>
     <button type="button" role="menuitem" data-copy-link>${ICON.copy}<span>Copy link</span></button>
-    <button type="button" role="menuitem" data-print>${ICON.book}<span>Print or save as PDF</span></button>
+    <span class="menu-label" aria-hidden="true">Print or save as PDF</span>
+    <button type="button" role="menuitem" data-print="regular">${ICON.book}<span>Regular protocol</span></button>
+    <button type="button" role="menuitem" data-print="simplified">${ICON.list}<span>Simplified protocol</span></button>
   </span>
 </span>`;
 
@@ -458,6 +463,35 @@ function protocolSection(title, html, prefix = "") {
   return `<section class="card section" id="${prefix}${sectionId(title)}"><h3>${esc(title)}</h3>${html}</section>`;
 }
 
+/// Splits the simplified protocol on "### " headings (same rule as the app's SimplifiedProtocol.parts).
+function simplifiedParts(markdown) {
+  const parts = [];
+  let title = "";
+  let lines = [];
+  const flush = () => {
+    const body = lines.join("\n").trim();
+    if (body || title) parts.push({ title, markdown: body });
+    lines = [];
+  };
+  for (const line of (markdown || "").split("\n")) {
+    const m = line.trim().match(/^### (.+)$/);
+    if (m) { flush(); title = m[1].trim(); } else lines.push(line);
+  }
+  flush();
+  return parts;
+}
+
+/// The Simplified panel: plain-language steps for behavior technicians, or a "not yet" note.
+function simplifiedHTML(p, prefix = "") {
+  if (!p.simplifiedProtocol) {
+    return `<div class="card unavailable-card"><h3>No simplified version yet</h3><p>Use the Protocol tab for now. A plain-language version for behavior technicians is on the way.</p></div>`;
+  }
+  const intro = `<p class="simplified-intro">Plain-language steps for behavior technicians. Ask your BCBA before changing any step.</p>`;
+  return intro + simplifiedParts(p.simplifiedProtocol)
+    .map((part) => (part.title ? protocolSection(part.title, blocksHTML(part.markdown), `${prefix}simple-`) : `<div class="card section">${blocksHTML(part.markdown)}</div>`))
+    .join("\n");
+}
+
 /// Pieces of a program page, shared by the program page and the Report page.
 /// `prefix` keeps section ids unique when several programs share one page.
 function programParts(p, prefix = "") {
@@ -506,7 +540,10 @@ function programParts(p, prefix = "") {
     })
     .join("\n");
 
-  return { tags, draftBanner, sectionTitles, protocol, sources };
+  const simplified = simplifiedHTML(p, prefix);
+  const simplifiedTitles = simplifiedParts(p.simplifiedProtocol).map((x) => x.title).filter(Boolean);
+
+  return { tags, draftBanner, sectionTitles, protocol, simplified, simplifiedTitles, sources };
 }
 
 function reportPage(programs) {
@@ -526,7 +563,10 @@ function reportPage(programs) {
 
   const articles = sorted
     .map((p) => {
-      const { tags, draftBanner, protocol, sources } = programParts(p, `r-${p.slug}-`);
+      const { tags, draftBanner, protocol, simplified, sources } = programParts(p, `r-${p.slug}-`);
+      const fallback = p.simplifiedProtocol
+        ? ""
+        : `<p class="draft-banner print-simplified-only">No simplified version of this program yet. The regular protocol is shown.</p>`;
       return `<article class="report-program" id="r-${esc(p.slug)}" data-slug="${esc(p.slug)}" hidden>
 <header class="program-header">
   <p class="report-num">Program <span data-num></span></p>
@@ -538,10 +578,16 @@ function reportPage(programs) {
   <p class="summary">${inline(p.summary)}</p>
   <p class="disclaimer">${ICON.shield}<span>${esc(p.disclaimer)}</span></p>
 </header>
-<div class="panel">
+<div class="panel${p.simplifiedProtocol ? " version-regular" : ""}">
+${fallback}
 ${protocol}
 <p class="reviewed-line">${inline(`Reviewed by ${p.reviewedBy} · Date ${p.reviewedDate} · Version ${p.version}`)}</p>
 </div>
+${p.simplifiedProtocol ? `<div class="panel version-simplified">
+<h3 class="print-only">Simplified protocol</h3>
+${simplified}
+<p class="reviewed-line">${inline(`Reviewed by ${p.reviewedBy} · Date ${p.reviewedDate} · Version ${p.version}`)}</p>
+</div>` : ""}
 <details class="report-sources"><summary>Sources · ${esc(studiesLabel(p))}</summary><div class="panel">${sources}</div></details>
 <p class="report-open"><a href="${programHref(p, "")}">Open the program page ›</a></p>
 </article>`;
@@ -607,7 +653,7 @@ function programPage(p) {
   const fileURL = `${REPO_URL}/blob/main/${p.file}`;
   const correctionURL = `${REPO_URL}/issues/new?template=correction.md&title=${encodeURIComponent(`Correction: ${p.title}`)}`;
 
-  const { tags, draftBanner, sectionTitles, protocol, sources } = programParts(p);
+  const { tags, draftBanner, sectionTitles, protocol, simplified, simplifiedTitles, sources } = programParts(p);
 
   const reviewed = `<p class="reviewed-line">${inline(`Reviewed by ${p.reviewedBy} · Date ${p.reviewedDate} · Version ${p.version}`)}</p>`;
 
@@ -625,11 +671,18 @@ function programPage(p) {
   <div class="card aside-card">
     <p class="small-heading">Protocol</p>
     <ul class="toc">${sectionTitles.map((t) => `<li><a href="#${sectionId(t)}" data-tab="protocol">${esc(t)}</a></li>`).join("")}</ul>
+    <p class="small-heading toc-gap">Simplified</p>
+    <ul class="toc">${
+      simplifiedTitles.length
+        ? simplifiedTitles.map((t) => `<li><a href="#simple-${sectionId(t)}" data-tab="simplified">${esc(t)}</a></li>`).join("")
+        : `<li><a href="#simplified" data-tab="simplified">Not written yet</a></li>`
+    }</ul>
     <p class="small-heading toc-gap">Sources</p>
     <ul class="toc"><li><a href="#sources" data-tab="sources">${esc(studiesLabel(p))}</a></li></ul>
   </div>
   <div class="card aside-card aside-actions">
-    <button type="button" class="link-button" data-print>${ICON.share}<span>Print or save as PDF</span></button>
+    <button type="button" class="link-button" data-print="regular">${ICON.share}<span>Print regular protocol</span></button>
+    <button type="button" class="link-button" data-print="simplified">${ICON.list}<span>Print simplified protocol</span></button>
     <a href="${editURL}">${ICON.pencil}Suggest an edit</a>
     <a href="${correctionURL}">${ICON.flag}Report a problem</a>
   </div>
@@ -648,12 +701,20 @@ function programPage(p) {
 
 <div class="segmented" role="tablist" aria-label="Section">
   <button type="button" role="tab" id="tab-protocol" aria-controls="protocol" aria-selected="true">Protocol</button>
+  <button type="button" role="tab" id="tab-simplified" aria-controls="simplified" aria-selected="false">Simplified</button>
   <button type="button" role="tab" id="tab-sources" aria-controls="sources" aria-selected="false">Sources</button>
 </div>
 
-<div id="protocol" role="tabpanel" aria-labelledby="tab-protocol" class="panel">
+<div id="protocol" role="tabpanel" aria-labelledby="tab-protocol" class="panel${p.simplifiedProtocol ? " version-regular" : ""}">
 ${protocol}
 ${reviewed}
+</div>
+
+<div id="simplified" role="tabpanel" aria-labelledby="tab-simplified" class="panel${p.simplifiedProtocol ? "" : " no-simplified"}">
+<h2 class="print-only">Simplified protocol</h2>
+${p.simplifiedProtocol ? "" : `<p class="draft-banner print-simplified-only">No simplified version of this program yet. The regular protocol is shown.</p>`}
+${simplified}
+${p.simplifiedProtocol ? reviewed : ""}
 </div>
 
 <div id="sources" role="tabpanel" aria-labelledby="tab-sources" class="panel">

@@ -6,6 +6,7 @@ struct ProgramDetailView: View {
 
     enum Tab: String, CaseIterable, Identifiable {
         case protocolSteps = "Protocol"
+        case simplified = "Simplified"
         case sources = "Sources"
         var id: String { rawValue }
     }
@@ -25,6 +26,7 @@ struct ProgramDetailView: View {
 
                 switch tab {
                 case .protocolSteps: ProtocolView(program: program)
+                case .simplified: SimplifiedProtocolView(program: program)
                 case .sources: SourcesView(sources: program.sources)
                 }
             }
@@ -42,12 +44,13 @@ struct ProgramDetailView: View {
                     Image(systemName: "square.and.arrow.up")
                 }
                 .accessibilityLabel("Export protocol as PDF")
+                .accessibilityHint("Choose the regular or simplified protocol")
                 ReportToggleButton(program: program)
                 BookmarkButton(program: program)
             }
         }
         .sheet(isPresented: $showingPDF) {
-            PDFExportSheet(program: program)
+            PDFExportSheet(program: program, version: tab == .simplified ? .simplified : .regular)
         }
     }
 }
