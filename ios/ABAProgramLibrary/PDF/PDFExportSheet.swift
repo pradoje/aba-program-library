@@ -4,17 +4,23 @@ import ProgramKit
 
 /// Preview of the exported PDF with Done and Share (share sheet: Files, AirDrop, Mail, Print…).
 struct PDFExportSheet: View {
-    let program: Program
+    /// One program (program page) or several (Report tab, one combined PDF).
+    let programs: [Program]
     @Environment(\.dismiss) private var dismiss
     @State private var fileURL: URL?
     @State private var failed = false
+
+    init(program: Program) { programs = [program] }
+    init(programs: [Program]) { self.programs = programs }
+
+    private var fileName: String { ProtocolPDFRenderer.fileName(for: programs) }
 
     var body: some View {
         NavigationStack {
             Group {
                 if let fileURL {
                     PDFKitView(url: fileURL)
-                        .accessibilityLabel("Preview of \(program.pdfFileName)")
+                        .accessibilityLabel("Preview of \(fileName)")
                 } else if failed {
                     ContentUnavailableView("Couldn't make the PDF", systemImage: "exclamationmark.triangle",
                                            description: Text("Please try again."))
@@ -38,7 +44,7 @@ struct PDFExportSheet: View {
             }
         }
         .task {
-            do { fileURL = try ProtocolPDFRenderer.render(program) } catch { failed = true }
+            do { fileURL = try ProtocolPDFRenderer.render(programs) } catch { failed = true }
         }
     }
 }

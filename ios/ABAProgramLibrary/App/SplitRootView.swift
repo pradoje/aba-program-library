@@ -6,6 +6,7 @@ struct SplitRootView: View {
     @Binding var section: AppSection
     @Binding var selectedProgram: Program?
     @State private var columnVisibility: NavigationSplitViewVisibility = .all
+    @State private var reportJump: String?
 
     var body: some View {
         NavigationSplitView(columnVisibility: $columnVisibility) {
@@ -20,6 +21,7 @@ struct SplitRootView: View {
                 case .search: SearchScreen()
                 case .browse: BrowseScreen()
                 case .saved: SavedScreen()
+                case .report: ReportListPane { reportJump = $0.id }
                 case .about: AboutScreen()
                 }
             }
@@ -29,7 +31,9 @@ struct SplitRootView: View {
             })
         } detail: {
             NavigationStack {
-                if let selectedProgram {
+                if section == .report {
+                    ReportDetailPane(jumpTo: $reportJump)
+                } else if let selectedProgram {
                     ProgramDetailView(program: selectedProgram)
                         .id(selectedProgram.id)
                 } else {

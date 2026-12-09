@@ -59,6 +59,35 @@ public enum InlineMarkdown {
 /// Contents follow content-drafts/data-model.md ("Export protocol as PDF"); assessment tags are left out.
 public enum ProtocolDocument {
     public static func html(for p: Program, exportDate: Date, appName: String = "ABA Program Library") -> String {
+        page(body(for: p, exportDate: exportDate, appName: appName))
+    }
+
+    /// Several protocols in one document (the Report tab): a contents list, then each protocol
+    /// in full on its own pages, each with its own supervision disclaimer and reviewed line.
+    public static func combinedHTML(for programs: [Program], exportDate: Date,
+                                    appName: String = "ABA Program Library",
+                                    title: String = "Programs for progress report") -> String {
+        let date = exportDateString(exportDate)
+        var out = "<p class=\"top\">\(e(appName)) · Exported \(e(date))</p>"
+        out += "<h1>\(e(title))</h1>"
+        out += "<p class=\"meta\">\(programs.count == 1 ? "1 program" : "\(programs.count) programs")</p>"
+        out += "<p class=\"disclaimer\">\(e(Program.supervisionDisclaimer))</p>"
+        out += "<ol class=\"contents\">" + programs.map {
+            "<li>\(InlineMarkdown.html($0.title))<span class=\"meta\"> · \(e($0.metaLine))</span></li>"
+        }.joined() + "</ol>"
+        for p in programs {
+            out += "<div class=\"program\">\(body(for: p, exportDate: exportDate, appName: appName))</div>"
+        }
+        return page(out)
+    }
+
+    private static func page(_ body: String) -> String {
+        """
+        <!doctype html><html><head><meta charset="utf-8"><style>\(css)</style></head><body>\(body)</body></html>
+        """
+    }
+
+    private static func body(for p: Program, exportDate: Date, appName: String) -> String {
         let date = exportDateString(exportDate)
         var body = ""
         body += "<p class=\"top\">\(e(appName)) · Version \(e(p.version))</p>"
@@ -88,10 +117,7 @@ public enum ProtocolDocument {
 
         body += "<p class=\"footer\">Reviewed by \(InlineMarkdown.html(p.reviewedBy)) · Date \(InlineMarkdown.html(p.reviewedDate)) · Version \(e(p.version)) · Exported \(e(date))<br>"
         body += "Original summary of published research. No article text is reproduced. \(e(Program.supervisionDisclaimer))</p>"
-
-        return """
-        <!doctype html><html><head><meta charset="utf-8"><style>\(css)</style></head><body>\(body)</body></html>
-        """
+        return body
     }
 
     public static func exportDateString(_ date: Date) -> String {
@@ -141,6 +167,8 @@ public enum ProtocolDocument {
     code { font-family: Menlo, monospace; font-size: 9pt; }
     mark { background: #FFF3B0; }
     .ref { padding-left: 18pt; text-indent: -18pt; }
+    .program { page-break-before: always; }
+    .contents li { margin-bottom: 4pt; }
     .footer { margin-top: 14pt; padding-top: 6pt; border-top: 1px solid #ccc; font-size: 8.5pt; color: #555; }
     """
 }

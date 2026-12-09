@@ -14,8 +14,10 @@ final class ProgramStore {
     private(set) var origin: ProgramIndexOrigin = .bundled
     private(set) var loadError: String?
     private(set) var savedIDs: Set<String> = []
+    private(set) var reportIDs: [String] = []
 
     @ObservationIgnored private let favorites: FavoritesStore
+    @ObservationIgnored private let report: ReportListStore
     @ObservationIgnored private let cache: ProgramCache?
     @ObservationIgnored private let updater: ProgramUpdater?
     @ObservationIgnored private var bundledContentVersion = ""
@@ -25,9 +27,11 @@ final class ProgramStore {
          cache: ProgramCache? = ProgramCache.standard(),
          remoteURL: URL? = AppConfig.remoteIndexURL) {
         favorites = FavoritesStore(defaults: defaults)
+        report = ReportListStore(defaults: defaults)
         self.cache = cache
         updater = remoteURL.map { ProgramUpdater(remoteURL: $0, fetch: RemoteIndexFetcher.fetch) }
         savedIDs = favorites.ids
+        reportIDs = report.ids
         load(bundle: bundle)
     }
 
@@ -71,6 +75,42 @@ final class ProgramStore {
     var savedPrograms: [Program] {
         programs.filter { savedIDs.contains($0.id) }
             .sorted { $0.title.localizedStandardCompare($1.title) == .orderedAscending }
+    }
+
+    // MARK: Progress report list (Report tab)
+
+    /// The programs picked for the progress report, in the user's order.
+    var reportPrograms: [Program] { ReportListStore.programs(for: reportIDs, in: programs) }
+
+    func isInReport(_ program: Program) -> Bool { reportIDs.contains(program.id) }
+
+    func toggleInReport(_ program: Program) {
+        report.toggle(program.id)
+        reportIDs = report.ids
+    }
+
+    func addToReport(_ newPrograms: [Program]) {
+        report.add(newPrograms.map(\.id))
+        reportIDs = report.ids
+    }
+
+    func removeFromReport(atOffsets offsets: IndexSet) {
+        // Offsets refer to `reportPrograms`; map them back to ids so missing programs don't shift them.
+        let ids = Set(offsets.map { reportPrograms[$0].id })
+        report.set(reportIDs.filter { !ids.contains($0) })
+        reportIDs = report.ids
+    }
+
+    func moveInReport(fromOffsets source: IndexSet, toOffset destination: Int) {
+        // Drop ids no longer in the content first so offsets line up with `reportPrograms`.
+        report.set(reportPrograms.map(\.id))
+        report.move(fromOffsets: source, toOffset: destination)
+        reportIDs = report.ids
+    }
+
+    func clearReport() {
+        report.clear()
+        reportIDs = []
     }
 }
 
