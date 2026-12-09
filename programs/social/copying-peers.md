@@ -108,6 +108,47 @@ The learner will watch a peer and copy what the peer does with toys during play,
 - Free play without the "Do what (name) is doing" cue ⚑
 - Maintenance probes at [PLACEHOLDER: intervals] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner watches a peer and copies what the peer does with toys, first when told and then on their own.
+
+### Get ready
+
+- Two matching sets of toys (play dough tools, blocks, cars), one for each child
+- A peer who plays in a clear, lively way
+- Picture cards to show the peer what to do (optional)
+- Small snacks, stickers or tokens (check what the learner wants often)
+- Timer, data sheet
+
+### Steps
+
+1. Seat the learner across a small table from the peer, each with the same toys. Sessions are about 10 minutes.
+2. About once a minute: say the learner's name, "Look at Sam. Do what Sam is doing."
+3. At first, help right away: gently guide them to copy the peer's action. Praise and reward every copy.
+4. After about 3 sessions with no mistakes, wait 3 seconds before helping. Later, wait 6 seconds.
+5. Reward any copy, with or without help, and any copy they do on their own between cues.
+6. Make the peer easy to copy: give the peer a picture card of a clear action.
+7. If they wait for your help, reward only copies made before you help.
+8. Once copying is steady, reward every 2nd, then every 3rd copy. Don't stop rewards completely.
+9. Practice in other play areas with new peers, toys and adults. ⚑
+
+### If they get it wrong or don't respond
+
+1. No copy, or a different action: help at the current wait time, then reward the helped copy.
+2. Mistakes even with help: go back to a shorter wait for a session or two. ⚑
+3. Pushes back against hand help: point to the peer's toy, then theirs, instead.
+
+### Rewards
+
+- Praise that names the action ("You rolled it like Sam!") plus a snack, sticker or token
+- Change the reward if they stop working for it
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner copies on their own more than with help, for 3 sessions, then with a new peer, toys and adult.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

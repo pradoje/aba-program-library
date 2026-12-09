@@ -107,6 +107,47 @@ The learner will ask peers for items and turns using their usual way of communic
 - Items needed during play (a turn on the swing, a missing piece) ⚑
 - Maintenance probes at [PLACEHOLDER: intervals] (Doherty et al. checked at 1 month)
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner asks a peer (not an adult) for toys and turns, instead of grabbing.
+
+### Get ready
+
+- About 5 favorite items, held back for about 20 minutes before the session, plus a few less-liked items
+- The learner's picture book or device, if they use one
+- A peer partner who will be taught to answer
+- Timer, data sheet
+
+### Steps
+
+1. Seat the learner and the peer side by side. Put 3 items next to the peer (1 favorite, 2 others).
+2. Teach the peer first: take the card or hear the request, then hand over the right item. Praise the peer.
+3. When the learner asks **you**, don't give the item. Wait about 5 seconds.
+4. Then help them ask the peer, with as little help as works: point to the peer, then guide at the elbow, then guide the hand. Help from behind or beside them.
+5. The peer hands over the item.
+6. If this doesn't work after about 4 sessions, your BCBA may switch to full help right away, then less and less.
+7. If they still go to adults, give a small extra treat each time they ask the peer on their own. Give it less often over time.
+8. Talking learners: whisper the words from behind ("Can I have the car?"), then just the first sound. ⚑
+9. Later, practice in real play and in class, with the peer farther away. ⚑
+
+### If they get it wrong or don't respond
+
+1. Asks an adult: no item. Wait 5 seconds, then help them ask the peer.
+2. Grabs from the peer: block, give it back to the peer, and help them ask. ⚑
+3. Peer doesn't answer: help the peer take the request and hand it over.
+
+### Rewards
+
+- The item, from the peer (10–30 seconds with a toy, or a small piece of snack)
+- A small extra treat for asking the peer on their own, faded over time
+- Praise and a small reward for the peer for answering
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks the peer on their own on about 9 of 10 chances for 2 sessions, then with a new peer and in class.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

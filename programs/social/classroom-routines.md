@@ -99,6 +99,47 @@ The learner will follow common classroom routines: raise a hand only when they c
 - Routines across the school day (arrival, lunch, recess) ⚑
 - Maintenance probes at [PLACEHOLDER: intervals]
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner follows classroom routines: raises a hand only when they can answer, keeps hands down when they can't, waits to be called on, lines up and walks with the group.
+
+### Get ready
+
+- Bags with one item each (for "Who has the…?")
+- Short "secret words" to whisper
+- Questions only one child in the group can answer (your BCBA picks these)
+- Rule card: "If you know it or have it, raise your hand. If not, wait."
+- Floor markers or a picture of the line order ⚑
+- Data sheet
+
+### Steps
+
+1. Before each session, read the rule twice and have the group say it together.
+2. **"Who has it?":** each child looks in their bag. Ask "Who has the ball?" Wait 5 seconds. The child with it stands and shows it.
+3. **Secret word:** whisper the word to one child and "hi" to the others. "Raise your hand if you heard the secret word."
+4. **"Raise your hand if you know":** ask a question. The child who raises a hand answers for the group.
+5. Praise right hands up **and** right hands down. Give about 2 hands-down chances for every hands-up chance per child.
+6. Once hand raising is accurate, wait a moment before calling on someone, and praise hands that stay up quietly. ⚑
+7. Lining up: say the routine, show it, practice with feedback, praise children who line up and walk with the group. ⚑
+
+### If they get it wrong or don't respond
+
+1. First praise the children who did it right.
+2. Then for each mistake: say the rule, show the right way, and have them practice once.
+3. If two children make different mistakes, fix the missed hand raise first.
+
+### Rewards
+
+- Big praise for right hands up and right hands down
+- The child with the hand up gets to show the item or give the answer
+- Praise or tokens for lining up and walking with the group ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner is right on every hand-up and hand-down try for 3 sessions, and lines up and walks with the group without help on about 90% of transitions.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

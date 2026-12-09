@@ -109,6 +109,51 @@ The learner will tell what other people know and how they know it, and predict h
 - Real play with peers; plan direct teaching there (Persicke et al., 2023)
 - Maintenance probes at [PLACEHOLDER: intervals]
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner says what other people know and how they know it ("Yes, because she can hear it"), and predicts how someone will feel based on what they want.
+
+### Get ready
+
+- Everyday items for each sense (a song in headphones, a damp towel, a candle, a snack)
+- Your BCBA's short stories about someone who does or doesn't get what they want
+- Family, classmates or staff to be "the other person"
+- A reward the learner picks before each session, data sheet
+
+### Steps
+
+**Knowing:**
+1. Start each session with the rule: "People know things when they can see, taste, feel, hear or smell them. They don't know when they can't."
+2. Set it up so the other person senses something the learner can't (a song in headphones). Ask "Does Mom know the song?" then "How does she know?" (or "Why doesn't she know?").
+3. Use a new item every try. Give the reward only when both answers are right.
+4. After one session at about 80%, stop saying the rule at the start. Use it only to help after mistakes.
+
+**Feelings:**
+1. Read a short story (wants it and gets it, wants it and doesn't, and so on).
+2. Ask quick questions to check they followed the story.
+3. Ask "How will Sara feel?" and "Why?"
+4. First 3 sessions of each kind: say the rule first ("When someone wants something and gets it, they feel happy because they got what they wanted").
+5. After about 80% with two stories, add two new ones.
+6. If they don't use it in play, teach it during play.
+
+### If they get it wrong or don't respond
+
+1. Say the rule, help them to the right answer, and do the same try again.
+2. Help in steps: rule reminder, a leading question ("What did Sara want? Did she get it?"), the start of the answer, the full answer.
+3. Right on one question, wrong on the other: praise the right part, but no reward.
+4. Answers from their own view: make sure they really can't sense the item, then try again. ⚑
+
+### Rewards
+
+- The item they picked plus praise when both answers are right, later about every 3rd try
+- Tokens from their current plan
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when both answers are right on about 80% of tries with new items, stories and people, for 3 sessions.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

@@ -109,6 +109,45 @@ The learner will stay on the partner's topic with related turns, notice when a l
 - Peer conversations were not tested by Peters and Thompson (2015): probe them directly ⚑
 - Maintenance probes at [PLACEHOLDER: intervals]
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner stays on the other person's topic, notices when a listener looks bored, and then asks a question or changes the topic.
+
+### Get ready
+
+- A list of the learner's favorite topics (kept out of sight) and common topics
+- Reminder cards: "Ask a question", "Say something about that", "Change the topic"
+- A sheet of example questions and comments ⚑
+- Token board and rewards, new adults and peers, data sheet
+
+### Steps
+
+1. Agree on what "bored" looks like: looking away, turning away, head on hand, sighing, yawning, checking a phone.
+2. If they can't tell interested from bored, practice naming it first. (Naming alone isn't enough; keep going.)
+3. **Ask a question when bored:** give a reason ("Asking gives the other person a turn"). Show it 4 times while they act bored. Then you act bored and they practice. When they ask, become interested again and give praise and a token.
+4. **Change the topic:** teach it the same way, for when the topic itself is the problem.
+5. **Follow the partner's topic:** when you start a new topic, they make at least 2 related comments or questions. Give the example sheet if they don't know what to say.
+6. In real conversation, mix these moments in. After a miss, hold up the card until they do it, without stopping the talk.
+7. Sometimes stay bored after their first try, and teach them to try the other way.
+8. Practice with new people and rooms, without cards or tokens.
+
+### If they get it wrong or don't respond
+
+1. Role play: say what you noticed ("I'm not interested. You should ask me a question"). Help in steps: a hint, the start of an answer, the full answer. Then try again.
+2. Real conversation: show the card until they respond.
+3. Same favorite topic again and again: first mention is fine, then show "Change the topic." ⚑
+
+### Rewards
+
+- You become interested again (the natural reward)
+- Praise and tokens in role play, break time if needed
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner responds to 4 of 5 bored moments within 10 seconds and makes 2 related turns after most topic changes, with a new partner and no cards, for 3 sessions.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

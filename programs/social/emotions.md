@@ -109,6 +109,46 @@ The learner will name how others might feel from what they can see and from the 
 - Real people and real events at home and school ⚑
 - Maintenance probes at [PLACEHOLDER: intervals]; Schmick et al. (2018) checked at 2 weeks
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner names how others might feel from what they see and the situation, and says how they feel themselves.
+
+### Get ready
+
+- Everyday items that go with feelings: pillow (tired), bandage (hurt), pretend tears (sad), blocks to knock down (mad)
+- Short video clips or role plays for older learners
+- Photos and picture books ⚑
+- Token board and rewards, data sheet
+
+### Steps
+
+1. Start with 4 feelings: tired, hurt, sad, mad.
+2. Show the cue silently (put on a bandage, rest your head on a pillow). Don't say "ouch" or make a face yet.
+3. Ask "How might I be feeling right now?" Wait 5 seconds.
+4. Right on their own: praise and a token.
+5. Wrong or no answer: say the word ("Tired"). They repeat it. Next time, help with just the first sound ("Ti…").
+6. Mix the feelings: two of each in a block of 8.
+7. Later, use photos, books and real moments (a classmate who fell). ⚑
+8. Older learners: show clips where the same action means different feelings (crying at a wedding). First ask "What's happening?", then "How might they feel?"
+9. In real situations, ask "How do you feel?" and accept their own answer. ⚑
+
+### If they get it wrong or don't respond
+
+1. Say the answer. They repeat it. Praise, but no token.
+2. Keeps missing one feeling: say the full word next time.
+3. Lists several feelings or asks "Are you sad?": that counts as wrong. Say one word.
+
+### Rewards
+
+- Praise and a token for each answer on their own; 8 tokens = 5 minutes with a favorite toy
+- Your BCBA may raise the reward if the learner stops cooperating
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner is about 80% right without help for 3 blocks in a row, including new items, situations and people.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

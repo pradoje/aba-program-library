@@ -110,6 +110,47 @@ The learner will take part in small-group lessons: sit with peers, attend, answe
 - Larger groups; Leaf et al. (2017) note results with more than three children are unknown
 - Maintenance probes at [PLACEHOLDER: intervals]; Leaf et al. (2017) checked up to about 3 weeks
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner takes part in small-group lessons: sits with peers, pays attention, answers when called, and learns from what's taught to others.
+
+### Get ready
+
+- Chairs in a half circle facing you, for 2–3 learners with similar skills ⚑
+- Picture cards of new targets each child likes (superheroes, sports players), different for each child
+- One short fact to add after each target
+- Each child's usual tokens or rewards ⚑
+- Data sheet
+
+### Steps
+
+1. Before the lesson, check each child alone on their own targets, the facts and the other children's targets. Calm feedback only.
+2. Start with "Is everybody ready?"
+3. Say a child's name, show their picture and ask. Wait up to 5 seconds.
+4. Right answer: praise and add one fact ("Yes, and he plays for the Clippers").
+5. Wrong or no answer: say the right answer and the fact. They don't have to repeat it.
+6. Mix turns across the children in random order, fast.
+7. If a child looks away, give a short reminder ("Sit nicely") and praise paying attention. ⚑
+8. Later, add questions for everyone with hand raising (see Classroom Routines), and directions for the whole group ("Everybody, touch your head"). ⚑
+9. Later, larger groups and real classroom lessons. ⚑
+
+### If they get it wrong or don't respond
+
+1. Wrong or no answer within 5 seconds: say the answer and the fact. Ignore a late repeat.
+2. Off task during another child's turn: brief reminder, then back to the lesson.
+
+### Rewards
+
+- Praise for right answers
+- Praise for staying seated and paying attention
+- Group or individual tokens ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner answers all their own targets for 3 sessions, stays with the group the whole lesson, and knows some of the peers' targets without being taught.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

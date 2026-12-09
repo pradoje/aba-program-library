@@ -122,6 +122,47 @@ The learner will learn new information by watching others being taught, copying 
 - Other kinds of tasks (motor, social) ⚑
 - Maintenance probes at [PLACEHOLDER: intervals]; Taylor et al. (2012) checked up to 2 months
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner learns new things by watching someone else be taught, copying right answers and not copying wrong ones.
+
+### Get ready
+
+- 5–6 new items (sight words or pictures) the learner doesn't know but the model does
+- A matching board with the words, and chips
+- A peer or adult model
+- Rewards in view, a token board, data sheet
+
+### Steps
+
+1. Seat the learner next to the model. You sit across from both.
+2. Show an item to the model and say "Read" (don't say the word). The model answers and you praise them.
+3. Take the item away and ask the learner "What did he say?" If they say it, praise.
+4. Show the item again. They put a chip under the same word on their board. Token for repeat + match.
+5. About 10 minutes after the session, show each item to the learner alone. No help, no feedback. (If 10 minutes is too hard, start at 1 minute.)
+6. Next phase: the adult model gets some right (praised, gets the reward) and some wrong ("That's wrong," reward taken away). After each, ask the learner "What's this?"
+7. Reward them for copying a right answer, and for saying "I don't know" after a wrong one.
+8. Try a new set of items with no teaching to see if they learned the pattern.
+9. In group lessons, check if they pick up what peers were taught.
+
+### If they get it wrong or don't respond
+
+1. Can't repeat: have the model answer again and ask again. Still can't: skip the matching and go on.
+2. Needs help to match: guide it, no token.
+3. Wrong in the right-and-wrong phase: say the rule ("Say what she says when she gets it right" / "Say 'I don't know' when she gets it wrong"), model again, ask again. Praise, no reward.
+
+### Rewards
+
+- Praise and a token for right repeat + match
+- Praise and the reward for copying right answers or saying "I don't know"
+- A token every 30 seconds for sitting quietly
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when, 10 minutes later, the learner names about 80% of the items the model got right and says "I don't know" for the wrong ones, for 3 sessions, then with new items.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

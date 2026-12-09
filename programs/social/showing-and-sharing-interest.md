@@ -105,6 +105,46 @@ When the learner notices something interesting, they will point or look at it, t
 - Real-life moments at home and outside (airplanes, animals, a sibling's drawing) ⚑
 - Maintenance probes at [PLACEHOLDER: intervals]; Gomes et al. (2020) checked at 3 weeks and 1, 2, 4 and 6 months ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+When the learner notices something interesting, they point or look at it, turn to a nearby person, say something about it, and look back at it. Turning toward the person doesn't have to mean eye contact. ⚑
+
+### Get ready
+
+- Lots of surprises that change often: eye-catching toys, things in odd places (a bike upside down, a wig on a toy giraffe), big posters, recorded sounds (dog barking, siren)
+- A small recorder or phone to play short comments out of view
+- About 3 comments per item, like other kids would say ("Look at that!", "That's silly!", "I hear a dog")
+- Snacks or tokens if social reactions aren't enough yet
+- Data sheet
+
+### Steps
+
+1. Walk the learner past an item (within 2–3 meters), or play a sound while they play. Wait 5 seconds.
+2. If they point, turn to you and comment: smile, comment, and look at it with them.
+3. **Two adults:** if they walk past with no bid, the second adult guides them from behind: point to the item, turn their head to you, then back to the item, while the comment plays from the hidden recorder. Lead them away and walk past again until they do it on their own. ⚑
+4. **One adult:** guide their hand to point, say "Look!", help the look back. Start with a 5-second wait, adding 2 seconds after 2 good bids in a row, up to 13 seconds.
+5. Fade the recorded comment from the end: full comment, drop the last word, drop two, first word only, nothing.
+6. Teach sounds too: they turn from their play to you and comment ("What was that?").
+7. If they point out ordinary things (a book on its shelf), say it's not something to talk about and steer them to something that is. ⚑
+
+### If they get it wrong or don't respond
+
+1. Walked past with no bid: help the whole thing, lead them away and back, repeat until they do it on their own.
+2. Stopped after the comment was shortened: play the full comment once, then go back to the short one.
+3. No progress after about 3 days: tell your BCBA; they may add a picture card ("Talk about what you see").
+
+### Rewards
+
+- React the way people naturally do: smile, comment, look at it together
+- If needed, a small snack right after your reaction, given less and less often
+- Let them play with the toy after if they want ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner makes the full bid on about 10 of 12 chances for 2 sessions, with no recording or snacks, with new items and in a new room.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

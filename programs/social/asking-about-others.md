@@ -110,6 +110,48 @@ The learner will ask others questions about themselves and their experiences dur
 - More question words (when, why, how) once what, where and who are steady ⚑
 - Maintenance probes at [PLACEHOLDER: intervals]; Doggett et al. (2013) checked at 6 months and 1 year
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner asks people about themselves in conversation, using the right question word (what, where, who) and asking questions back.
+
+### Get ready
+
+- A list of hint statements ("I went somewhere fun", "I saw someone nice", "I ate something yummy")
+- A card: what = a thing, where = a place, who = a person
+- A check-box sheet and a reward the learner chooses
+- Peers and adults for practice later
+- Data sheet
+
+### Steps
+
+1. Explain the card: what is for a thing, where is for a place, who is for a person.
+2. Practice: say a hint, ask "What would you ask?" Fix the question word if it's wrong. Mix the three types.
+3. Teach them to wait until you finish the hint.
+4. Let them pick a reward and how many boxes to earn it.
+5. Have a real conversation with hints of each type mixed in (at least 2 of each). Each right question = one check on their sheet.
+6. Always give a real answer to their question.
+7. Add asking back: when they answer a question, they add more, then ask you back ("What about you?"). Use the "answer, tell more, ask back" card.
+8. Once they're right on about 75% of chances for 2 sessions, remove reminders, then the sheet and card.
+9. Practice with peers and adults who weren't part of teaching.
+
+### If they get it wrong or don't respond
+
+1. Wrong question word: "That was a place, so ask where." Give another hint of the same type.
+2. Asks before you finish: remind them to wait for the whole sentence.
+3. No question back: point to the card and wait.
+4. If needed, say the start of the question ("Where…?"). ⚑
+
+### Rewards
+
+- Checks traded for the reward they chose (younger learners: a small treat per box)
+- A real, interesting answer every time
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks a right question after about 80% of hints with a new partner, with no card or sheet, for 3 sessions.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

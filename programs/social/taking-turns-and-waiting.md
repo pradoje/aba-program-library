@@ -107,6 +107,47 @@ The learner will take turns in games and play with adults and peers, giving up t
 - Board games and group games (see Board and group games) ⚑
 - Maintenance probes at [PLACEHOLDER: intervals]
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner takes turns in games: gives the turn ("Your turn"), waits and watches, then takes their own turn.
+
+### Get ready
+
+- Turn-taking games they like (ball, ring toss, train track, simple board game)
+- A picture list of the game steps, a "my turn / your turn" card ⚑
+- Praise, points or tokens
+- A peer (for older children, classmates who can be coached)
+- Timer, data sheet
+
+### Steps
+
+1. Use your BCBA's step list for the game (for example: roll the ball, say "Your turn", let go, watch Sam roll, take your turn).
+2. First play with an adult, using the picture list and spoken help, until they can do each step with help.
+3. Then play with a peer. Help each step right away for at least 2 sessions: say what to do, say the words for them to copy, or point.
+4. Then wait 2 seconds before helping. After 3 good sessions, add 2 more seconds (up to 10).
+5. Waiting and watching during the peer's turn counts as a step. Start with short turns. ⚑
+6. For school-age learners, coach 2–3 classmates to get the learner's attention, offer games, praise tries, and offer turns.
+7. Then play at real recess or free play, with you nearby but not leading.
+8. Remove the picture list and your help. Leave the game in the toy area for free play.
+
+### If they get it wrong or don't respond
+
+1. No response within 4 seconds of your help: write it down, then guide them through the step.
+2. Grabs during the peer's turn: block gently, point to the peer, "Sam's turn, wait." Give their turn back quickly. ⚑
+3. Gets upset or aggressive: peers step back and get an adult.
+
+### Rewards
+
+- Praise and points for each right step
+- Peers cheer tries ("Great shot!", high five)
+- Getting the next turn quickly; keep early waits short ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does about 90% of game steps without help for 3 sessions, then takes turns with new peers at recess or free play.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

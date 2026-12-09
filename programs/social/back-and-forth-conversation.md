@@ -126,6 +126,54 @@ The learner will keep a conversation going with adults and peers for several tur
 - Expect lower levels with new partners at first; Koegel et al. (2014) saw about half the trained level
 - Maintenance probes at [PLACEHOLDER: intervals]
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner keeps a conversation going for several turns: answers, adds more, comments, and asks questions back.
+
+### Get ready
+
+- Topics the learner likes, plus common ones (school, weekend, food, pets)
+- Your BCBA tells you which way to teach: written scripts (early readers) or the "answer, tell more, ask back" card with a points sheet ⚑
+- A reward the learner chooses
+- Peers or new adults for practice, data sheet
+
+### Steps
+
+**Script way (early readers):**
+1. Each child has 6–7 lines for an activity (a snack, a game).
+2. Put the scripts in front of them. Point to the script if needed. Don't say the lines for them.
+3. After 2 sessions reading it, fade the script: remove the end of each line, then half, then all but the first letter, then a blank page, then no page.
+4. Praise any new things they say that aren't in the script.
+
+**Card way (learners who talk in sentences):**
+1. Show the card: "Answer the question, tell more, ask a question back."
+2. They pick a reward and how many points earn it.
+3. Talk about a topic. When they do all 3 steps, they mark a point.
+4. Remind them only in the first 1–2 sessions.
+5. After 2 sessions at about 75%, give fewer reminders, ask for more points, then remove the sheet.
+
+**Both ways:**
+- After they talk, wait 3–5 seconds before you say anything, so they can add more.
+- Practice with new adults and peers in new rooms.
+
+### If they get it wrong or don't respond
+
+1. Short answer, no detail or question: point to the card ("Tell more", "Ask back") and wait.
+2. Your BCBA may add role play for a missing piece: show the right and wrong way, practice, then hold up a reminder card in real talk.
+3. Off topic: see the Staying on Topic program. ⚑
+
+### Rewards
+
+- Points traded for the reward they chose
+- The snack or game, as part of the script
+- Your real interest and replies; move to these as soon as you can ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when, with a new partner for 10 minutes, the learner adds detail to about 80% of answers and asks 5 or more questions back, with no card, for 3 sessions.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

@@ -112,6 +112,48 @@ The learner will share toys, snacks and materials with adults and peers, both wh
 - New, unscripted offer phrases: reinforce them when they appear (Marzullo-Kerth et al., 2011)
 - Maintenance probes at [PLACEHOLDER: intervals]
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner shares toys, snacks and materials: hands them over when asked, and holds them out and offers on their own ("Want to try it?").
+
+### Get ready
+
+- 3 or more items from several groups the learner likes (art supplies, snacks, toys, gym equipment). Your BCBA keeps one group for testing.
+- 2–3 offer phrases ("Want to try it?", "Do you want some?")
+- A short video of a peer offering, if your BCBA uses one ⚑
+- Token board and rewards, peers for later, data sheet
+
+### Steps
+
+1. If they don't hand things over yet, start with asking: "Can I have a turn?" Reward handing it over, and teach the words too.
+2. Offering on their own: while they're busy with an item, come within arm's reach, look interested, and wait. Don't ask.
+3. A right answer is holding the item toward you and saying an offer phrase. Change items and phrases.
+4. Mix in tries where sharing doesn't fit (you're busy, their snack is almost gone), so they don't offer every time. ⚑
+5. When they offer: "Thanks!", use the item, and give it back quickly. Give a token.
+6. Teach the other side too: "Yes, thanks" and "No, thanks."
+7. Then practice with peers, in free play and art time.
+8. Give tokens less often over time: every 2nd offer, then about every 5th.
+
+### If they get it wrong or don't respond
+
+1. No offer when it fits: show the video of a peer offering, then try again.
+2. Still no offer: guide their hand to hold it out while the phrase plays, then fade the help.
+3. Offers when it doesn't fit: no reward, go on. ⚑
+4. Grabs or refuses a peer: gently block, help them say "Can Sam have a turn?", then reward handing it over. ⚑
+5. In free play, a few reminders per session are OK ("Remember to share").
+
+### Rewards
+
+- A token, "Thanks!", and you use the item
+- Praise for sharing in free play
+- Give the item back quickly at first, so sharing feels safe ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner offers on about 89% of chances for 4 sessions, with untaught items, and then shares with peers in free play.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

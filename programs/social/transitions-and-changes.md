@@ -110,6 +110,49 @@ The learner will stop an activity and move to the next one, including from a lik
 - Unplanned changes once planned ones are calm ⚑
 - Maintenance probes at [PLACEHOLDER: intervals]
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner stops an activity and moves to the next one, even from something fun to something less fun, and accepts changes to the plan, without problem behavior.
+
+### Get ready
+
+- Picture cards for each activity and a schedule strip or binder
+- A pocket or "finished" envelope for done cards
+- Small rewards
+- Timer for 2-minute warnings, only if your BCBA says ⚑
+- Your BCBA's behavior plan for this learner ⚑
+- Data sheet
+
+### Steps
+
+1. At each change, show the card for what's ending and what's next. Say it plainly: "Music is finished. It's time to work."
+2. The learner puts the finished card in the pocket and carries the next card to the new spot. Guide their hands at first.
+3. Calm change: praise and a small reward right away.
+4. Start with easy changes (to something fun), then from fun to neutral, then from fun to less fun.
+5. Use 3-step help to finish the move: say it, show it, then gently guide.
+6. Problem behavior doesn't end the change or bring back the fun activity. ⚑
+7. After a short calm work time in the new activity (for example 2 minutes), the fun one can come back.
+8. Try a 2-minute warning only if your BCBA says; keep it only if data show it helps. ⚑
+9. Once changes are calm, use a "change" card to swap one activity for another, starting with something just as fun. ⚑
+10. Over time, give rewards less often and help less with the cards. ⚑
+
+### If they get it wrong or don't respond
+
+1. Problem behavior: stay calm, keep going with the 3-step help, and finish the change. No reward for that change. ⚑
+2. Unsafe behavior: follow the behavior plan. ⚑
+3. Stops partway: say it again, then show, then guide.
+
+### Rewards
+
+- Praise and a small snack for each calm change
+- Getting back to the fun activity after a short calm work time
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when about 90% of changes happen with no problem behavior and no more than spoken help, for 3 sessions, with 2 adults and in 2 places.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

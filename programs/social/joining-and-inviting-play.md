@@ -122,6 +122,45 @@ The learner will start play with peers (by words, gestures or handing a toy) and
 - Recess and free play without a set-up game ⚑
 - Maintenance probes at [PLACEHOLDER: intervals] (Watkins et al. checked at 6 weeks; Krantz & McClannahan at 2 months)
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner starts play with peers ("Let's play!", handing a toy) and says yes when a peer invites them, without an adult telling them to.
+
+### Get ready
+
+- Games built around the learner's favorite interests that peers also like (cars and road tape, building bricks)
+- One or two friendly peers
+- For readers: a script card with 5–10 invitations, a pencil; or a vibrating watch
+- Timer, data sheet
+
+### Steps
+
+1. Bring the learner and peer to the play area and name the game. The first time, show and explain it for 2–3 minutes.
+2. Then step back. Only answer questions or explain a rule. Don't prompt or praise social behavior here.
+3. **Script (readers who don't start):** give a card with lines like "Sam, want a turn?", "Sam, let's build a tower." Stand behind the learner and guide them to point to a line, look at the peer, say it, and make a check mark. Fade your help fast.
+4. Fade the script from the end of each line: "Sam, do you want a…" → "Sam, do you…" → "Sam…" → first letter → nothing.
+5. **Or the watch:** if 30 seconds pass with no bid, send a short invitation as a text. They read it out loud to the peer.
+6. Saying yes: when a peer says "Let's play cars", they go with them, take the toy or say "OK" within 5 seconds. ⚑
+7. Rotate games, then add games not built on their interests, and new peers.
+8. Coach the peers to answer and play along. ⚑
+
+### If they get it wrong or don't respond
+
+1. No bid for 30 seconds: give the quiet prompt (text or point to the script), not a spoken instruction from in front.
+2. Grabs a toy: remind them to ask the friend for a turn or wait. See Asking Peers for Things.
+3. Bids stop in a new place: put the faded script back on the table.
+
+### Rewards
+
+- The fun game and the peer's response are the reward
+- No extra adult praise for starting play in these studies
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner starts play without help about as often as classmates do, and says yes to most invitations within 5 seconds, for 3 sessions and with a new peer.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

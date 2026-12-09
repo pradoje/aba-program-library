@@ -109,6 +109,47 @@ The learner will answer and start greetings and goodbyes with familiar and new p
 - Goodbyes at the end of visits and sessions ⚑
 - Maintenance probes at [PLACEHOLDER: intervals] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner says hi and bye (wave, word, or a fuller greeting for older learners), answering and starting greetings with familiar and new people.
+
+### Get ready
+
+- Preferred items (small snacks, tokens, break time) if needed
+- Cue cards ("Say hi", "Shake hands", "Ask a question") for learners who read
+- Several adults and, later, peers
+- Your BCBA picks the form: wave, "Hi" + name, or the full greeting ⚑
+- Data sheet
+
+### Steps
+
+1. Walk up to about 1 meter from the learner and wait up to 10 seconds.
+2. **Wave (first lessons):** do many quick tries in a quiet room. Help right away: hold up the reward, or gently move their arm through a wave. Then reward.
+3. Move to real places quickly (hallways, playrooms, outside), about 20 greetings a day. Help less over a few days.
+4. **Spoken greeting:** say "Hi, ___" for them to copy, then just the first sound. ⚑
+5. **Older learners:** explain when and why we greet. Show right and wrong greetings and ask which was right. Role-play about 10 greetings with feedback.
+6. Then have adults they don't know well walk in during an activity. If they miss a part, hold up that card ("Shake hands") until they do it.
+7. Have at least two adults teach from the start. ⚑
+8. If they greet at the wrong times (during care routines, over and over with the same person), teach when greetings fit.
+
+### If they get it wrong or don't respond
+
+1. No greeting within 10 seconds: give the next level of help and reward the helped greeting. ⚑
+2. Missed part (older learners): hold up that card until they do it.
+3. Waves get sloppy: do a little extra practice.
+
+### Rewards
+
+- A small snack plus a smile, "Hello (name)" and a friendly touch
+- Older learners: feedback, or break time or tokens after the conversation
+- Keep rewarding a few greetings a day even after it's learned
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner greets without help within 10 seconds on about 85% of chances for 2 days, then with 2 new adults in 2 places.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

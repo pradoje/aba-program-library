@@ -108,6 +108,45 @@ The learner will work on known tasks at a table on their own, without an adult n
 - Home, school and job settings ⚑
 - Maintenance probes at [PLACEHOLDER: intervals]; El-Boghdedy et al. (2023) checked one learner at 1 week
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner works on tasks they already know at a table on their own, with no adult nearby, for a normal seatwork time.
+
+### Get ready
+
+- Tasks they already do well (sorting, worksheets, putting caps on pens)
+- A cup or token board where earned rewards are kept in view
+- A picture schedule or a vibrating watch with pictures, if your BCBA uses one
+- Timer, data sheet
+
+### Steps
+
+1. Before the session, they pick a reward. Rewards earned for right work go in the cup where they can see them. Give them at the end.
+2. Start with you standing just behind them. Sessions are 10 minutes.
+3. After each session with about 80% on task and all work correct, stand one step farther away, until you're out of the room.
+4. From outside, check in at random times: hold up the reward cup for a few seconds. Check in less and less, until never.
+5. If they pass 3 steps in a row, your BCBA may skip ahead.
+6. Several activities: they pick them, then follow the schedule or watch. Stay quiet. If they leave the area, say only "Follow your watch."
+7. Don't keep giving spoken reminders; they can become the signal to work.
+8. Make sessions longer over time, then practice during real class seatwork. ⚑
+
+### If they get it wrong or don't respond
+
+1. Work done wrong: take it out, say "This doesn't belong," show the right way, and let them redo it. Praise, no extra reward.
+2. Leaves the area: say the opening direction once and go on.
+3. On-task time drops: go back one step. ⚑
+
+### Rewards
+
+- Rewards for right work collected in view, given at the end
+- Specific praise for working on their own at the end of the session
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner is on task about 80% of 10 minutes, with all work right and no adult in the room, for 3 sessions, then with a new adult.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

@@ -104,6 +104,46 @@ The learner will lose a game, or not be first, with a calm face and voice, say s
 - Coach parents, siblings or teammates on how to praise the skill ⚑
 - Maintenance probes at [PLACEHOLDER: intervals]
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner loses a game (or isn't first) with a calm face and voice, says something kind to the winner, and stays with the group.
+
+### Get ready
+
+- Short games the learner likes that can be won or lost quickly ⚑
+- Your BCBA's written steps: face the person, calm voice, relaxed body, then skill steps like "Good game", a high five, helping clean up ⚑
+- Tickets or tokens and rewards, data sheet
+
+### Steps
+
+1. Say the skill: "Today we're talking about losing a game." They say it back.
+2. Give a reason: "If I say 'good game', friends will want to play again." They say it back. Say when it applies.
+3. Say the steps. They say them back in order. In later sessions, ask without saying them first.
+4. Act out losing, doing some steps wrong. Ask "Did I do it right? Which steps did I miss?" Then act it out right and ask again.
+5. Role play: play a quick game and make sure they lose. Praise each step done right. Name any step missed. Try again.
+6. After two tries with mistakes, do a third try with reminders during the game.
+7. Use their favorite characters and topics in the games. ⚑
+8. Once learned, play real games with other adults, then peers. ⚑
+9. Use the same steps for not being first in line or not getting the first turn. ⚑
+
+### If they get it wrong or don't respond
+
+1. Wrong answer to a question: "That's not it." Ask again, and give the answer if needed.
+2. Missed steps in role play: praise what they did well, name what they missed, play again.
+3. Crying, yelling or aggression in a real game: follow the behavior plan. Practice later in role play. ⚑
+
+### Rewards
+
+- Praise and a ticket for each right answer and each fully right role play; trade tickets at the end
+- Tokens in real games ⚑
+- Friends want to play again ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every step with no help for 3 sessions, then in real games with an adult and a peer.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

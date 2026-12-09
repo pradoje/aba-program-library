@@ -119,6 +119,47 @@ The learner will use polite words (please, thank you, you're welcome, excuse me,
 - Home and community, with caregivers using the same wait-then-model method ⚑
 - Maintenance probes at [PLACEHOLDER: intervals]
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner uses polite words (please, thank you, you're welcome, excuse me, sorry) at the right time without being told.
+
+### Get ready
+
+- 5 or more things the learner likes, for please and thank-you practice
+- Older learners: a written cue sheet for each situation, with the steps and polite phrases
+- Small treats and rewards
+- Role-play situations (asking someone busy, borrowing, bumping into someone)
+- Data sheet
+
+### Steps
+
+1. Teach one phrase at a time, in the order your BCBA picked.
+2. **Please:** hold up an item they like. Wait 2 seconds, then say "Ball, please" for them to copy. Give the item, a small treat and praise.
+3. After 2 sessions with 4 of 5 right, wait 2 seconds longer before saying it, up to 10 seconds.
+4. **Thank you:** hand them something and say "thank you" for them to copy after the wait.
+5. **You're welcome:** ask for an item back, say "thank you", then say "you're welcome" for them to copy.
+6. **Older learners:** before a task (asking for help, borrowing), they read the cue sheet ("Say 'Do you have a minute?'", "Say 'Thank you for your time'"). Right after, show a mark for each step: done well or needs work.
+7. **Thank you for compliments:** give a reason, show right and wrong examples, practice 10 tries. In real talk, give compliments and hold up a "Say thank you" card after a miss.
+8. Once a phrase is used about 80% of the time for 3 sessions, give treats less often. Remove the sheets and vary people and tasks.
+
+### If they get it wrong or don't respond
+
+1. No phrase before you say it: say it. Reward the copy, but count it as helped.
+2. Reaches or grabs: hold the item until the wait is over, then say the phrase.
+3. Missed phrase in role play: mark "needs work" and practice it next time.
+
+### Rewards
+
+- The item, a small treat and praise; treats given less often over time
+- Your BCBA may add a stronger reward if there's no progress
+- Good marks on the feedback sheet, break time or tokens
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner says the phrase without help on about 80% of chances for 3 sessions, with new items and people.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

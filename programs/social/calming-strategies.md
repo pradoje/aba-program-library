@@ -111,6 +111,50 @@ The learner will use a short calm-down routine when asked, before hard tasks, an
 - Real and unplanned upsetting events; skills were weaker with surprise events in Wilson et al. (2015)
 - Maintenance probes at [PLACEHOLDER: intervals]; Jiang et al. (2025) checked at 1, 2 and 4 weeks
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner uses a short calm-down routine when asked, before hard tasks, and when upset, and later starts it on their own.
+
+### Get ready
+
+- Picture cards for each step (hands, shoulders, feet, quiet, breathing) and short videos of each relaxed position
+- A comfortable chair or beanbag
+- A list of the routine steps
+- Your BCBA's list of upsetting situations, from mild to strong ⚑
+- Break card, if your BCBA uses one ⚑
+- Data sheet
+
+### Steps
+
+1. Teach the words: show each card and ask "What is this?" Say it for them after a mistake.
+2. Teach one position at a time: show tense and relaxed, show the relaxed one, then say "Relax your hands. Hold it until I talk again." Praise holding it for 30 seconds.
+3. Put it together: they name the steps in order, then do the whole routine with your directions.
+4. Practice every day while calm: about 10 minutes guided (praise every 30 seconds), then a few minutes on their own. ⚑
+5. Use it before hard tasks, then start the task.
+6. Practice with upsetting events, starting with mild ones. Tell them what's coming, set it up, and they do the routine with no help.
+7. Move to medium, then strong events once they do about 80% of steps.
+8. Later, add events they didn't expect.
+9. Teach them to ask for a break or calm space too, and honor it. ⚑
+10. Over time, cut your directions down to "Time to relax", then nothing. ⚑
+
+### If they get it wrong or don't respond
+
+1. Wrong position: show the video and help until it's right.
+2. Misses steps during upsetting events: go back to the easier level. ⚑
+3. Problem behavior while upset: follow the behavior plan. Practice the routine later when calm. ⚑
+
+### Rewards
+
+- Specific praise for each position held
+- A favorite activity or topic after practice
+- Feeling calmer and the hard task going better ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does about 90% of the routine without help, about 80% during upsetting events, and starts using it on their own.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

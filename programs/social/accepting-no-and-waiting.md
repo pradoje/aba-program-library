@@ -111,6 +111,52 @@ When the learner asks for something and an adult says "Wait", "Not now" or "No",
 - Natural waits: lines, turn-taking, getting ready to leave, a parent on the phone or cooking.
 - Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+When told "Wait", "Not now" or "No", the learner says "Okay" (or signs it), then waits or does something else, without problem behavior. Over time the waits get longer.
+
+### Get ready
+
+- Favorite items and activities
+- Other activities or easy tasks to do while waiting
+- A timer you can pause
+- Visual timer, wait card or token board, if your BCBA uses them ⚑
+- Your BCBA's behavior plan for this learner, the current wait step, and what the learner must do during the wait ⚑
+- Data sheet
+
+### Steps
+
+1. First the learner learns one short request ("Toys, please"). Give the item every time at this stage.
+2. Practice "Okay": they ask, you say "Wait", they say "Okay." Help as needed. At first, give the item right after "Okay."
+3. In each set of 5 requests: on 2 (picked at random), give the item right away. On the other 3, say a wait phrase. Change the phrase: "Wait", "Not yet", "In a minute", "Not right now."
+4. The wait ends when they meet the requirement your BCBA set, **not** just when time runs out. For example:
+   - play with other toys for the set time, or
+   - finish a set number of tasks, or
+   - stay calm for the set time (pause the timer during problem behavior).
+5. Then give the item with specific praise: "Nice waiting! Here you go."
+6. Your BCBA makes the wait longer in steps (often doubling: 1, 2, 4, 8, 16 seconds and up). ⚑
+7. When something truly isn't available: say so, help them say "Okay", offer two other choices. ⚑
+8. Later, caregivers learn to run it at home.
+
+### If they get it wrong or don't respond
+
+1. Problem behavior: follow the behavior plan. It does not end the wait or get the item. ⚑
+2. Wait at least 5 seconds after problem behavior before honoring a request.
+3. No "Okay" within 5 seconds: "Say 'Okay.'" Count it as helped.
+4. Problem behavior keeps happening at one step: stay at that step and tell your BCBA. ⚑
+
+### Rewards
+
+- The item, activity or attention they asked for, as soon as the wait is done
+- Longer turns for longer waits, as your BCBA sets ⚑
+- Your BCBA may add a bigger reward for waits with no problem behavior, or tokens ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner says "Okay" on their own about 80% of the time and waits the target time with no problem behavior for 2 sessions, then with a caregiver at home.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

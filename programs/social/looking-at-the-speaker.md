@@ -120,6 +120,51 @@ The learner will turn toward and briefly look at the person they are communicati
 - Everyday moments: asking for help, greetings, listening to a story ⚑
 - Maintenance probes at [PLACEHOLDER: intervals]; Fonger and Malott (2019) checked weekly for 3 to 4 weeks ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner turns toward and briefly looks at the person they're communicating with. Your BCBA and the family decide what this looks like (turning toward you, brief eye contact, or a few seconds). ⚑
+
+### Get ready
+
+- Favorite items and small snacks
+- A timer or silent count
+- Your BCBA's target and current step
+- Data sheet
+
+### Steps
+
+**Learners who ask for things:**
+1. They pick a few favorite items. Keep them in view but out of reach.
+2. Wait for them to ask. Give the item only when they look at you while asking.
+3. If they ask without looking, wait until they ask again with a look. Then praise ("I like the way you looked at me") and hand it over.
+
+**Learners who avoid looking (small steps):**
+1. Take a favorite item away and wait.
+2. When they do the current step within 5 seconds, give it back with a small snack. The steps are: body toward you, face toward you, any eye contact, then 1, 2 and 3 seconds.
+3. Your BCBA moves them up a step after a few good sessions.
+4. Once 3-second looks are steady, ask for an easy task (high five) between looks.
+5. If they add something odd to the look (pointing at your face), reward only looks without it.
+
+Don't keep saying "Look at me" as the main cue. ⚑
+
+### If they get it wrong or don't respond
+
+1. No look: don't give the item yet. Wait for them to try again with a look.
+2. Look comes late (after 5 seconds): give the item back only briefly, no snack. Try again.
+3. Skill drops after a break (vacation): tell your BCBA; you may go back a step.
+
+### Rewards
+
+- The item they asked for, plus praise for looking
+- A small snack plus 15 seconds with the item, for on-time looks
+- Keep some snack rewards; stopping them all at once may not work
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner looks within 5 seconds on about 80% of chances for 3 sessions, with 2 or more adults and in 2 places.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
