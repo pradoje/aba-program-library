@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": "f53f9df4539a",
+  "contentVersion": "bbf26abe6ef7",
   "programs": [
     {
       "id": "prog-answering-wh-questions-001",
@@ -2658,9 +2658,10 @@
         "Preferred items or tokens",
         "Data sheet (trial-by-trial and probe), pen or app"
       ],
-      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review, following Speckman et al. (2012): 90% correct over 2 sessions or 100% in 1 session for each taught set, then correct plurals on untaught pictures.",
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review, from Guess et al. (1968): for each word, 3 singles in a row, then 3 plurals in a row, then 3 singles and 3 plurals mixed with no errors; the skill is in place when new words come out right in both forms the first time they are shown.",
       "targets": [
-        "Regular plurals with -s (cats, cups, cars) ⚑",
+        "Regular plurals with -s and -z sounds (cups, hats, keys, balloons) (Guess et al., 1968)",
+        "Words ending in a vowel (shoes, trees) (Guess et al., 1968)",
         "Regular plurals with -es (boxes, buses) ⚑",
         "Common irregular plurals (mice, feet, children) ⚑"
       ],
@@ -2679,6 +2680,21 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/22754106/",
           "role": "Primary study",
           "summary": "Six preschoolers with and without language delays were taught to name a feature in a picture (\"long\") and then the \"-er\" form when shown a contrasting picture (\"longer\"). Teaching just one example did not lead to new \"-er\" words. Teaching several sets of examples, including irregular and made-up words, led to correct \"-er\" words for untaught pictures. Wrong answers got a spoken model to repeat; correct answers earned praise with tokens or snacks."
+        },
+        {
+          "authors": "Guess, D., Sailor, W., Rutherford, G., & Baer, D. M.",
+          "year": "1968",
+          "title": "An experimental analysis of linguistic development: The productive use of the plural morpheme",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "1",
+          "issue": "4",
+          "pages": "297–306",
+          "doi": "10.1901/jaba.1968.1-297",
+          "pmid": "16795188",
+          "pmcid": "PMC1311016",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16795188/",
+          "role": "Primary study",
+          "summary": "A 10-year-old girl with a severe intellectual disability, who named single objects but never used plurals, was taught one new object per session. First she named the single object, then a pair (\"cups\"), then singles and pairs in random order. Correct answers earned a bite of food. Errors got a \"No\" and the right word to repeat. After only three objects, she said singular and plural forms correctly for new objects without teaching, and later for groups of three. Irregular plurals were not learned this way (\"mans\", \"childs\"), and words ending in a vowel were harder."
         }
       ],
       "contributors": [],
@@ -2687,11 +2703,11 @@
       "reviewedDate": "[PLACEHOLDER]",
       "version": "0.1",
       "goal": "The learner will name single items and groups of items with the correct singular or plural word, including untaught words, with different materials and adults.",
-      "teachingProcedure": "1. **Test first.** Show single and group pictures with \"What do you see?\" and no help. Note which plurals are already correct and pick untaught pictures to check later ⚑.\n2. **Make several small sets.** Group targets into sets of a few picture pairs each. Speckman et al. (2012) found that teaching a single example did not lead to new correct words; teaching several sets did. Apply the same idea here ⚑.\n3. **Present one, then many.** Show a single item and have the learner name it (\"cat\"), then show the group and ask again (\"cats\"). This mirrors the feature-then-contrast trial in Speckman et al. (2012) ⚑.\n4. **Teach one set to mastery, then test.** After each set, check untaught pictures without help before teaching the next set (Speckman et al., 2012).\n5. **Add more sets until untaught words are correct.** Include a few made-up words (e.g., \"one wug, two...\") to check that the learner uses the ending and is not just memorizing (Speckman et al., 2012 used made-up words for \"-er\") ⚑.\n6. **Teach irregular plurals as separate words.** Teach them as their own targets after the regular ending is solid ⚑.",
-      "promptingStrategy": "- Spoken model of the full word (\"cats\") for the learner to repeat (Speckman et al., 2012).\n- Fade by modeling only the ending sound or by waiting a few seconds before the model ⚑.",
-      "errorCorrection": "- After an error, model the correct word, have the learner repeat it, and present the trial again (Speckman et al., 2012).",
-      "reinforcement": "- Praise with tokens or small snacks for correct answers (Speckman et al., 2012).",
-      "generalization": "- Test untaught and made-up words after every set (Speckman et al., 2012).\n- Use plurals in requests (\"I want two cookies\") and during books and play ⚑."
+      "teachingProcedure": "1. **Test first.** Show one object and ask \"What do you see?\", then show two of the same object and ask again. Do this with about 10 objects, including irregular ones, and note whether the learner ever says the plural (Guess et al., 1968).\n2. **Teach one new object per session in three steps** (Guess et al., 1968):\n   - Show one object and ask \"What do you see?\" until the learner says the singular (\"cup\") 3 times in a row.\n   - Show two of the object until the learner says the plural (\"cups\") 3 times in a row.\n   - Mix singles and pairs in random order until the learner gets 3 singles and 3 plurals with no errors.\n3. **Use a new object each session.** After a few objects the learner may say the plural the first time a pair of a new object is shown. Track this \"first try\" plural as the sign the ending has generalized (Guess et al., 1968).\n4. **Check groups bigger than two.** Mix in groups of three once pairs are steady; in Guess et al. (1968) plurals carried over to trios with no extra teaching.\n5. **Watch words that end in a vowel.** These were harder (shoe, tree, straw). Add more of them if errors appear (Guess et al., 1968).\n6. **If new words still do not carry over, teach more sets.** Teach several small sets and test untaught pictures between them, and add a few made-up words to check the ending is being used (Speckman et al., 2012 used this approach for \"-er\") ⚑.\n7. **Teach irregular plurals as separate words.** Regular-plural teaching led to \"mans\", \"childs\" and \"leafs\" for irregular words, so teach mice, feet and children as their own targets once the regular ending is solid (Guess et al., 1968) ⚑.",
+      "promptingStrategy": "- Spoken model of the word (\"cups\") for the learner to repeat (Guess et al., 1968; Speckman et al., 2012).\n- Wait up to about 20 seconds for an answer before modeling (Guess et al., 1968) ⚑ (a shorter wait may suit many learners).\n- Fade by modeling only the ending sound ⚑.",
+      "errorCorrection": "- After a wrong answer, say \"No\", model the correct word, remove the object briefly (about 10 seconds), then show it again (Guess et al., 1968).\n- Or model the correct word, have the learner repeat it, and present the trial again (Speckman et al., 2012).",
+      "reinforcement": "- A small bite of a preferred food for each correct answer (Guess et al., 1968), or praise with tokens or snacks (Speckman et al., 2012).",
+      "generalization": "- New objects every session, and groups of three or more (Guess et al., 1968).\n- Test untaught and made-up words after each set (Speckman et al., 2012).\n- Use plurals in requests (\"I want two cookies\") and during books and play ⚑."
     },
     {
       "id": "prog-possessives-001",
@@ -3568,9 +3584,11 @@
       ],
       "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 90% or more correct across 5 blocks of 10 trials in a row (Belisle et al., 2023), with correct responding on the untaught test set.",
       "targets": [
+        "Find the odd one out in a row of identical items (Ming & Stewart, 2017)",
         "Find the different picture",
         "Find same or different, mixed",
         "Sort by color or by size to match two examples",
+        "Say \"same\" or \"different\" about a pair (Ming & Stewart, 2017)",
         "Say how two things are the same (\"Both are red\") ⚑",
         "Say how two things are different (\"This one is big, that one is small\") ⚑"
       ],
@@ -3589,6 +3607,20 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/38076744/",
           "role": "Primary study",
           "summary": "Three 4- and 5-year-old boys with autism could match identical pictures but picked the same picture even when told \"find different.\" Training in steps taught them to pick the different picture, then to switch between \"find same\" and \"find different,\" then to sort objects by color or by size to match two examples. Each skill carried over to new pictures and objects that were never taught."
+        },
+        {
+          "authors": "Ming, S., & Stewart, I.",
+          "year": "2017",
+          "title": "When things are not the same: A review of research into relations of difference",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "50",
+          "issue": "2",
+          "pages": "429–455",
+          "doi": "10.1002/jaba.367",
+          "pmid": "28078688",
+          "url": "https://doi.org/10.1002/jaba.367",
+          "role": "Review",
+          "summary": "This review notes that learning \"same\" does not guarantee learning \"different,\" and that few applied studies teach difference. It suggests a sequence that starts with picking the odd one out (easier with many identical items and one different one, placed close together), then choosing or saying \"same\" or \"different\" for pairs, then saying how two things are the same or different by feature, use or group, using many examples and mixing the two cues."
         }
       ],
       "contributors": [],
@@ -3597,11 +3629,11 @@
       "reviewedDate": "[PLACEHOLDER]",
       "version": "0.1",
       "goal": "The learner will pick out what is the same and what is different, sort objects by a shared feature, and then say how two things are alike and how they differ.",
-      "teachingProcedure": "1. **Check matching first.** Show a picture and two choices (one identical) and say \"Find same.\" Learners who already match may still pick the identical picture when told \"find different\" (Belisle et al., 2023).\n2. **Keep two sets of materials:** one set to teach and one set only to test, with no prompts or rewards, to see whether the skill carries over (Belisle et al., 2023).\n3. **Teach \"find different.\"** Show a picture and two choices; say \"Find different.\" Reward choosing the picture that is not the same. Alternate teaching blocks with test blocks of 10 trials (Belisle et al., 2023).\n4. **Mix \"same\" and \"different.\"** In each 10-trial block, ask \"find same\" on half the trials and \"find different\" on the other half, in random order (Belisle et al., 2023).\n5. **Teach sorting by one feature.** Put two example objects apart that differ only in color or only in size, give 4 objects, and say \"Sort.\" The learner groups objects with the matching example (Belisle et al., 2023).\n6. **Move to talking about it.** Hold up two items and ask \"How are they the same?\" and \"How are they different?\" Model short answers using the features already sorted (color, size), then features like use or group ⚑.",
+      "teachingProcedure": "1. **Check matching first.** Show a picture and two choices (one identical) and say \"Find same.\" Learners who already match may still pick the identical picture when told \"find different\" (Belisle et al., 2023).\n2. **Start with the odd one out if needed.** If the learner has trouble picking \"different\" in step 4, show many identical items and one different item placed close together (one elephant among mice), then shrink the group step by step to two (Ming & Stewart, 2017).\n3. **Keep two sets of materials:** one set to teach and one set only to test, with no prompts or rewards, to see whether the skill carries over (Belisle et al., 2023).\n4. **Teach \"find different.\"** Show a picture and two choices; say \"Find different.\" Reward choosing the picture that is not the same. Alternate teaching blocks with test blocks of 10 trials (Belisle et al., 2023).\n5. **Mix \"same\" and \"different.\"** In each 10-trial block, ask \"find same\" on half the trials and \"find different\" on the other half, in random order (Belisle et al., 2023).\n6. **Teach sorting by one feature.** Put two example objects apart that differ only in color or only in size, give 4 objects, and say \"Sort.\" The learner groups objects with the matching example (Belisle et al., 2023).\n7. **Say \"same\" or \"different.\"** Hold up a pair and ask \"Same or different?\" Teach with many pairs and mix same and different pairs in random order (Ming & Stewart, 2017) ⚑.\n8. **Move to talking about it.** Hold up two items and ask \"How are they the same?\" and \"How are they different?\" Model short answers using the features already sorted (color, size), then features like use or group ⚑.",
       "promptingStrategy": "- Point to the correct choice; if that does not work, guide the learner's hand (Belisle et al., 2023).\n- For sorting, point to each object in a group and then to its example (Belisle et al., 2023).\n- For spoken answers, give a spoken model to repeat and fade it ⚑.",
       "errorCorrection": "- Repeat the instruction with a point prompt, then a physical prompt if needed (Belisle et al., 2023).",
       "reinforcement": "- Each learner's usual rewards: a short time with a preferred item per correct answer, or tokens exchanged for tablet time (Belisle et al., 2023).",
-      "generalization": "- Test with materials never used in teaching (Belisle et al., 2023).\n- Other features (shape, pattern, use) and real objects at home ⚑."
+      "generalization": "- Test with materials never used in teaching (Belisle et al., 2023).\n- Other features (shape, pattern, use) and real objects at home ⚑.\n- Later, \"How is a dog like a cat?\" questions about use or group; the review names this as a goal for later study, not a tested step (Ming & Stewart, 2017) ⚑."
     },
     {
       "id": "prog-speech-generating-device-001",
@@ -3643,7 +3675,7 @@
         "Requests for favorite items and activities, one button (Lorah et al., 2026)",
         "Requests for actions inside a routine (\"Unlock iPad\", \"Open\") (Carnett et al., 2017)",
         "Two-button requests that need moving between folders (action + item) (Carnett et al., 2017)",
-        "Naming items and pictures when asked ⚑ (Tincani et al., 2020 found few studies)",
+        "Naming items and actions together (\"dog jumping\") across folders (Marya et al., 2021)",
         "Comments during play and books ⚑"
       ],
       "sources": [
@@ -3691,6 +3723,20 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/32647788/",
           "role": "Review",
           "summary": "This review of 56 studies of touchscreen speech devices (1995 to 2018) found that most taught requests, nearly always with the item in view and often after a question such as \"What do you want?\" that was never faded. Only a few taught naming, answering or commenting. The authors call for fading adult questions so learners ask and comment on their own."
+        },
+        {
+          "authors": "Marya, V., Frampton, S., & Shillingsburg, A.",
+          "year": "2021",
+          "title": "Matrix training to teach tacts using speech generating devices: Replication and extension",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "54",
+          "issue": "3",
+          "pages": "1235–1250",
+          "doi": "10.1002/jaba.819",
+          "pmid": "33666956",
+          "url": "https://doi.org/10.1002/jaba.819",
+          "role": "Primary study",
+          "summary": "Three learners with autism (3, 6 and 16 years) who used speech devices and already named animals and actions one at a time learned to name them together (\"dog jumping\") on their device. A 3 × 3 grid of animals and actions was built and only the three diagonal pairs were taught, with a full physical prompt after errors, then a transfer trial and a later trial without help. Two learners then named all untaught pairs and a new grid; the teenager needed four grids and some re-teaching before untaught pairs carried over."
         }
       ],
       "contributors": [],
@@ -3699,10 +3745,10 @@
       "reviewedDate": "[PLACEHOLDER]",
       "version": "0.1",
       "goal": "The learner will use their speech-generating device on their own to ask for items and actions, and later to name and comment on things, across activities and with different adults, without an adult first asking \"What do you want?\"",
-      "teachingProcedure": "1. **Find what the learner wants.** Watch free play or run a preference assessment. Use the items and activities the learner picks most (Lorah et al., 2026; Carnett et al., 2017).\n2. **Put the word where the learner can reach it.** Set up a button or a touchable spot on a photo of the item, with the device close to the learner (Lorah et al., 2026).\n3. **Create the need to ask.** Let the learner play with the item for a few seconds, then hold it back (Lorah et al., 2026), or interrupt a known routine at one step, such as a locked tablet before a game (Carnett et al., 2017).\n4. **Wait, then prompt from least to most help.** Wait 3–5 seconds. If the learner does not press the right word, prompt in steps (gesture or model, then partial physical, then full physical help) until they press it (Lorah et al., 2026; Carnett et al., 2017).\n5. **Give what was asked for right away.** Hand over the item for about 30 seconds (Lorah et al., 2026), or do the action so the routine can go on (Carnett et al., 2017).\n6. **Add errorless warm-ups if progress stalls.** Two learners in Carnett et al. (2017) only learned after 5 fully prompted practice trials before each session, stopped once they had 3 unprompted requests in a row.\n7. **Build longer messages.** Move from one button to two (action + item), including moving between folders (Carnett et al., 2017).\n8. **Fade the adult's question.** Many studies kept a cue such as \"What do you want?\" or \"Let me know if you want something\" and never faded it. Plan to fade it so the learner asks without being asked (Tincani et al., 2020) ⚑.\n9. **Add naming and comments.** Once requests are steady, teach the learner to name items and comment during books and play. Few studies teach this, so treat it as a separate goal and check each skill on its own (Tincani et al., 2020) ⚑.",
+      "teachingProcedure": "1. **Find what the learner wants.** Watch free play or run a preference assessment. Use the items and activities the learner picks most (Lorah et al., 2026; Carnett et al., 2017).\n2. **Put the word where the learner can reach it.** Set up a button or a touchable spot on a photo of the item, with the device close to the learner (Lorah et al., 2026).\n3. **Create the need to ask.** Let the learner play with the item for a few seconds, then hold it back (Lorah et al., 2026), or interrupt a known routine at one step, such as a locked tablet before a game (Carnett et al., 2017).\n4. **Wait, then prompt from least to most help.** Wait 3–5 seconds. If the learner does not press the right word, prompt in steps (gesture or model, then partial physical, then full physical help) until they press it (Lorah et al., 2026; Carnett et al., 2017).\n5. **Give what was asked for right away.** Hand over the item for about 30 seconds (Lorah et al., 2026), or do the action so the routine can go on (Carnett et al., 2017).\n6. **Add errorless warm-ups if progress stalls.** Two learners in Carnett et al. (2017) only learned after 5 fully prompted practice trials before each session, stopped once they had 3 unprompted requests in a row.\n7. **Build longer messages.** Move from one button to two (action + item), including moving between folders (Carnett et al., 2017).\n8. **Fade the adult's question.** Many studies kept a cue such as \"What do you want?\" or \"Let me know if you want something\" and never faded it. Plan to fade it so the learner asks without being asked (Tincani et al., 2020) ⚑.\n9. **Add naming with a grid.** Once requests are steady, pick 3 animals or people and 3 actions the learner already names one at a time on the device. Act out each pair with a toy and ask \"What's happening?\". Teach only the 3 diagonal pairs and test the rest; most learners then name untaught pairs. If not, build another grid with new words and re-teach the earlier grids (Marya et al., 2021).\n10. **Add comments.** Teach commenting during books and play as a separate goal, and check it on its own (Tincani et al., 2020) ⚑.",
       "promptingStrategy": "- Least-to-most help after a 3–5 second wait: gesture or model, then partial physical, then full physical (Lorah et al., 2026; Carnett et al., 2017).\n- Errorless warm-up trials for learners who stall (Carnett et al., 2017).\n- Fade any spoken cues (\"What do you want?\") as well as physical prompts (Tincani et al., 2020) ⚑.",
-      "errorCorrection": "- If the learner presses the wrong button or nothing, continue the prompt steps until the right button is pressed, then give the item or action (Carnett et al., 2017).",
-      "reinforcement": "- The item or action asked for, given right away (Lorah et al., 2026; Carnett et al., 2017).\n- Enthusiastic praise for unprompted requests and neutral praise for prompted ones (Carnett et al., 2017).",
+      "errorCorrection": "- If the learner presses the wrong button or nothing, continue the prompt steps until the right button is pressed, then give the item or action (Carnett et al., 2017).\n- For naming trials: repeat the question, guide the learner's hand through the full answer, then give a trial without help, and later another one after a different task (Marya et al., 2021).",
+      "reinforcement": "- The item or action asked for, given right away (Lorah et al., 2026; Carnett et al., 2017).\n- Enthusiastic praise for unprompted requests and neutral praise for prompted ones (Carnett et al., 2017).\n- For naming, praise plus a preferred item picked right before the session (Marya et al., 2021).",
       "generalization": "- Check requests with a new item or device; only one of three learners did this without extra teaching, so plan to teach more examples (Carnett et al., 2017).\n- Check again a few weeks later; one learner lost the skill and needed a short re-teaching phase (Carnett et al., 2017).\n- Practice with family, peers and in daily routines, and keep the device with the learner at all times ⚑."
     },
     {
@@ -3998,10 +4044,10 @@
         "Preferred items or tokens",
         "Data sheet (trial-by-trial and probe), pen or app"
       ],
-      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 80% correct over 2 sessions for -ing phrases (Jimenez-Gomez et al., 2019); 90% over 2 sessions or 100% in 1 for each past-tense set (Speckman et al., 2012).",
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 80% correct over 2 sessions for -ing phrases (Jimenez-Gomez et al., 2019); 90% over 2 consecutive 20-trial sessions for each present/past verb set, then 80% or more on untaught verbs (Greer & Yuan, 2008).",
       "targets": [
         "Action happening now with -ing (\"baby walking\", \"dog eating\") (Jimenez-Gomez et al., 2019)",
-        "Regular past tense with -ed (\"jumped\", \"washed\") ⚑",
+        "Present vs. regular past tense with -ed (\"Today she jumps\" / \"She jumped last night\") (Greer & Yuan, 2008)",
         "Common irregular past tense (\"ate\", \"ran\", \"fell\") ⚑",
         "Future (\"will jump\", \"going to eat\") ⚑"
       ],
@@ -4035,6 +4081,21 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/22754106/",
           "role": "Primary study",
           "summary": "Six preschoolers with and without language delays were taught to name a feature in a picture (\"long\") and then the \"-er\" form when shown a contrasting picture (\"longer\"). Teaching just one example did not lead to new \"-er\" words. Teaching several sets of examples, including irregular and made-up words, led to correct \"-er\" words for untaught pictures. Wrong answers got a spoken model to repeat; correct answers earned praise with tokens or snacks."
+        },
+        {
+          "authors": "Greer, R. D., & Yuan, L.",
+          "year": "2008",
+          "title": "How kids learn to say the darnedest things: The effect of multiple exemplar instruction on the emergence of novel verb usage",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "24",
+          "issue": "1",
+          "pages": "103–121",
+          "doi": "10.1007/BF03393060",
+          "pmid": "22477407",
+          "pmcid": "PMC2779922",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22477407/",
+          "role": "Primary study",
+          "summary": "Seven children aged 4 to 7 with language delays, developmental delays or autism were shown the same action picture with a daytime background (\"Today she jumps\") or a night background (\"She jumped last night\"). Teaching present and past tense in separate blocks did not lead to past tense on new verbs. Mixing present and past trials in the same session, across one or two sets of five verbs, did, and children then added \"-ed\" to untaught verbs, including irregular ones (\"drinked\"). Mastery was 90% over two 20-trial sessions; errors got the correct answer to repeat."
         }
       ],
       "contributors": [],
@@ -4043,11 +4104,11 @@
       "reviewedDate": "[PLACEHOLDER]",
       "version": "0.1",
       "goal": "The learner will describe actions that are happening now, that already happened and that will happen with the correct verb form, including untaught verbs, with different materials and adults.",
-      "teachingProcedure": "1. **Build a toy and action grid for -ing.** Use toys and actions the learner can already name. Teach the pairs along the diagonal (\"What is it doing?\" \"Baby walking\") and test the rest (Jimenez-Gomez et al., 2019).\n2. **Teach -ing pairs with a growing delay.** Start with an immediate spoken model, then wait 2, 3 and 5 seconds before the model as the learner succeeds (Jimenez-Gomez et al., 2019).\n3. **Move to past tense after the action ends.** Do an action (\"jump\"), stop, and ask \"What did you do?\" for \"jumped\" ⚑.\n4. **Teach past tense in several small sets.** Speckman et al. (2012) found that teaching a single example of an ending did not lead to new words; teaching several sets did. Apply this to \"-ed\": teach a set, test untaught verbs, then add another set ⚑.\n5. **Teach irregular past forms as their own words.** Add them after \"-ed\" is steady, a few at a time ⚑.\n6. **Add future last.** Before an action, ask \"What will you do?\" for \"will jump\" or \"going to jump\" ⚑.",
-      "promptingStrategy": "- Spoken model of the whole phrase, faded with a growing delay (Jimenez-Gomez et al., 2019).\n- Spoken model of the target word for past-tense trials (Speckman et al., 2012).",
-      "errorCorrection": "- After an error, model the correct phrase, have the learner repeat it, then present the next trial (Speckman et al., 2012; Jimenez-Gomez et al., 2019).",
-      "reinforcement": "- Praise and preferred items or tokens for correct answers (Jimenez-Gomez et al., 2019; Speckman et al., 2012).",
-      "generalization": "- Test untaught grid pairs and untaught verbs after each set (Jimenez-Gomez et al., 2019; Speckman et al., 2012).\n- Ask about real events (\"What did you eat?\" after snack) ⚑."
+      "teachingProcedure": "1. **Build a toy and action grid for -ing.** Use toys and actions the learner can already name. Teach the pairs along the diagonal (\"What is it doing?\" \"Baby walking\") and test the rest (Jimenez-Gomez et al., 2019).\n2. **Teach -ing pairs with a growing delay.** Start with an immediate spoken model, then wait 2, 3 and 5 seconds before the model as the learner succeeds (Jimenez-Gomez et al., 2019).\n3. **Make \"now\" and \"before\" pictures for past tense.** Use the same action picture twice: once with a daytime background for \"Today he ___\" and once with a night background for \"He ___ last night\" (Greer & Yuan, 2008).\n4. **Pick sets of five regular verbs.** Keep one or two sets for teaching and others only for testing (e.g., jump, wave, brush, climb, dig) (Greer & Yuan, 2008).\n5. **Mix present and past in the same session.** Alternate \"today\" and \"last night\" trials, using a different verb on the past trial than on the present trial just before it. Teaching present and past in separate blocks did not lead to past tense on new verbs; mixing them did (Greer & Yuan, 2008).\n6. **Test untaught verbs after each set.** If fewer than 4 of 5 untaught verbs are right, teach a second set; several children needed two sets (Greer & Yuan, 2008).\n7. **Teach irregular past forms as their own words.** After mixed teaching, children said \"drinked\" and \"singed\", so expect this and teach ate, ran and fell directly once \"-ed\" is steady (Greer & Yuan, 2008) ⚑.\n8. **Move to real events.** Do an action, stop, and ask \"What did you do?\" for \"jumped\" ⚑.\n9. **Add future last.** Before an action, ask \"What will you do?\" for \"will jump\" or \"going to jump\" ⚑.",
+      "promptingStrategy": "- Spoken model of the whole phrase, faded with a growing delay (Jimenez-Gomez et al., 2019).\n- Printed sentence frames (\"Today he ___\", \"He ___ last night\") with the picture, for learners who read (Greer & Yuan, 2008); the authors note it is unclear how much the printed frame helped.",
+      "errorCorrection": "- After an error, say the correct answer and have the learner repeat it while looking at the picture; the repeated answer is not rewarded (Greer & Yuan, 2008).\n- On grid trials, model the correct phrase and present the next trial (Jimenez-Gomez et al., 2019) ⚑.",
+      "reinforcement": "- Praise, small snacks or tokens for correct answers, chosen for each learner (Greer & Yuan, 2008; Jimenez-Gomez et al., 2019).",
+      "generalization": "- Test untaught grid pairs and untaught verbs after each set (Jimenez-Gomez et al., 2019; Greer & Yuan, 2008).\n- Ask about the learner's own real events (\"What did you eat?\" after snack); Greer and Yuan (2008) did not test this ⚑."
     },
     {
       "id": "prog-what-things-do-and-have-001",

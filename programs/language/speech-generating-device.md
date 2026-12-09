@@ -30,7 +30,7 @@ targets:
 - Requests for favorite items and activities, one button (Lorah et al., 2026)
 - Requests for actions inside a routine ("Unlock iPad", "Open") (Carnett et al., 2017)
 - Two-button requests that need moving between folders (action + item) (Carnett et al., 2017)
-- Naming items and pictures when asked ⚑ (Tincani et al., 2020 found few studies)
+- Naming items and actions together ("dog jumping") across folders (Marya et al., 2021)
 - Comments during play and books ⚑
 sources:
 - authors: Lorah, E. R., Raley, S. K., Maddox, M., Moser, W. P., Holyfield, C., MacNeil, S., & Zastudil, C.
@@ -72,6 +72,18 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/32647788/"
   role: Review
   summary: This review of 56 studies of touchscreen speech devices (1995 to 2018) found that most taught requests, nearly always with the item in view and often after a question such as "What do you want?" that was never faded. Only a few taught naming, answering or commenting. The authors call for fading adult questions so learners ask and comment on their own.
+- authors: Marya, V., Frampton, S., & Shillingsburg, A.
+  year: 2021
+  title: "Matrix training to teach tacts using speech generating devices: Replication and extension"
+  journal: Journal of Applied Behavior Analysis
+  volume: "54"
+  issue: "3"
+  pages: 1235–1250
+  doi: 10.1002/jaba.819
+  pmid: "33666956"
+  url: "https://doi.org/10.1002/jaba.819"
+  role: Primary study
+  summary: Three learners with autism (3, 6 and 16 years) who used speech devices and already named animals and actions one at a time learned to name them together ("dog jumping") on their device. A 3 × 3 grid of animals and actions was built and only the three diagonal pairs were taught, with a full physical prompt after errors, then a transfer trial and a later trial without help. Two learners then named all untaught pairs and a new grid; the teenager needed four grids and some re-teaching before untaught pairs carried over.
 status: draft
 reviewedBy: "[PLACEHOLDER]"
 reviewedDate: "[PLACEHOLDER]"
@@ -94,7 +106,8 @@ The learner will use their speech-generating device on their own to ask for item
 6. **Add errorless warm-ups if progress stalls.** Two learners in Carnett et al. (2017) only learned after 5 fully prompted practice trials before each session, stopped once they had 3 unprompted requests in a row.
 7. **Build longer messages.** Move from one button to two (action + item), including moving between folders (Carnett et al., 2017).
 8. **Fade the adult's question.** Many studies kept a cue such as "What do you want?" or "Let me know if you want something" and never faded it. Plan to fade it so the learner asks without being asked (Tincani et al., 2020) ⚑.
-9. **Add naming and comments.** Once requests are steady, teach the learner to name items and comment during books and play. Few studies teach this, so treat it as a separate goal and check each skill on its own (Tincani et al., 2020) ⚑.
+9. **Add naming with a grid.** Once requests are steady, pick 3 animals or people and 3 actions the learner already names one at a time on the device. Act out each pair with a toy and ask "What's happening?". Teach only the 3 diagonal pairs and test the rest; most learners then name untaught pairs. If not, build another grid with new words and re-teach the earlier grids (Marya et al., 2021).
+10. **Add comments.** Teach commenting during books and play as a separate goal, and check it on its own (Tincani et al., 2020) ⚑.
 
 ## Prompting strategy
 
@@ -105,11 +118,13 @@ The learner will use their speech-generating device on their own to ask for item
 ## Error correction
 
 - If the learner presses the wrong button or nothing, continue the prompt steps until the right button is pressed, then give the item or action (Carnett et al., 2017).
+- For naming trials: repeat the question, guide the learner's hand through the full answer, then give a trial without help, and later another one after a different task (Marya et al., 2021).
 
 ## Reinforcement
 
 - The item or action asked for, given right away (Lorah et al., 2026; Carnett et al., 2017).
 - Enthusiastic praise for unprompted requests and neutral praise for prompted ones (Carnett et al., 2017).
+- For naming, praise plus a preferred item picked right before the session (Marya et al., 2021).
 
 ## Generalization
 
@@ -122,7 +137,8 @@ The learner will use their speech-generating device on their own to ask for item
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of all three sources read on PMC (open access) on 2026-12-09.** Carnett et al. (2017) is also cited in the Requesting actions program.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of all four sources read on 2026-12-09** (three on PMC; Marya et al., 2021 through lalo's BACB journal access). Carnett et al. (2017) is also cited in the Requesting actions program.
 - Lorah et al. (2026) tested a research prototype that builds photo scenes with AI; the program describes only the teaching steps, which work with any photo-scene app. Each child learned only one or two requests, and one child's results were unclear.
-- **Evidence gap:** Tincani et al. (2020) found that only 14 of 56 device studies taught anything besides requests. No naming or commenting study was read for this draft; Lorah et al. tact studies (2014, 2017, named in the review) are candidates but were not read. Those targets are marked ⚑.
+- **ADDED 2026-12-09 (needs lalo's OK):** Marya et al. (2021) now supports the naming step.
+- **Evidence gap:** Tincani et al. (2020) found that only 14 of 56 device studies taught anything besides requests. No commenting study was read; that target is marked ⚑.
 - Device and app choice is usually a team decision with a speech-language pathologist ⚑.

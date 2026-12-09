@@ -25,10 +25,10 @@ materials:
 - Toy and action grid (rows of toys, columns of actions) for -ing phrases
 - Preferred items or tokens
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 80% correct over 2 sessions for -ing phrases (Jimenez-Gomez et al., 2019); 90% over 2 sessions or 100% in 1 for each past-tense set (Speckman et al., 2012)."
+masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 80% correct over 2 sessions for -ing phrases (Jimenez-Gomez et al., 2019); 90% over 2 consecutive 20-trial sessions for each present/past verb set, then 80% or more on untaught verbs (Greer & Yuan, 2008)."
 targets:
 - Action happening now with -ing ("baby walking", "dog eating") (Jimenez-Gomez et al., 2019)
-- Regular past tense with -ed ("jumped", "washed") ⚑
+- Present vs. regular past tense with -ed ("Today she jumps" / "She jumped last night") (Greer & Yuan, 2008)
 - Common irregular past tense ("ate", "ran", "fell") ⚑
 - Future ("will jump", "going to eat") ⚑
 sources:
@@ -58,6 +58,19 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/22754106/"
   role: Primary study
   summary: Six preschoolers with and without language delays were taught to name a feature in a picture ("long") and then the "-er" form when shown a contrasting picture ("longer"). Teaching just one example did not lead to new "-er" words. Teaching several sets of examples, including irregular and made-up words, led to correct "-er" words for untaught pictures. Wrong answers got a spoken model to repeat; correct answers earned praise with tokens or snacks.
+- authors: Greer, R. D., & Yuan, L.
+  year: 2008
+  title: "How kids learn to say the darnedest things: The effect of multiple exemplar instruction on the emergence of novel verb usage"
+  journal: The Analysis of Verbal Behavior
+  volume: "24"
+  issue: "1"
+  pages: 103–121
+  doi: 10.1007/BF03393060
+  pmid: "22477407"
+  pmcid: PMC2779922
+  url: "https://pubmed.ncbi.nlm.nih.gov/22477407/"
+  role: Primary study
+  summary: Seven children aged 4 to 7 with language delays, developmental delays or autism were shown the same action picture with a daytime background ("Today she jumps") or a night background ("She jumped last night"). Teaching present and past tense in separate blocks did not lead to past tense on new verbs. Mixing present and past trials in the same session, across one or two sets of five verbs, did, and children then added "-ed" to untaught verbs, including irregular ones ("drinked"). Mastery was 90% over two 20-trial sessions; errors got the correct answer to repeat.
 status: draft
 reviewedBy: "[PLACEHOLDER]"
 reviewedDate: "[PLACEHOLDER]"
@@ -74,33 +87,38 @@ The learner will describe actions that are happening now, that already happened 
 
 1. **Build a toy and action grid for -ing.** Use toys and actions the learner can already name. Teach the pairs along the diagonal ("What is it doing?" "Baby walking") and test the rest (Jimenez-Gomez et al., 2019).
 2. **Teach -ing pairs with a growing delay.** Start with an immediate spoken model, then wait 2, 3 and 5 seconds before the model as the learner succeeds (Jimenez-Gomez et al., 2019).
-3. **Move to past tense after the action ends.** Do an action ("jump"), stop, and ask "What did you do?" for "jumped" ⚑.
-4. **Teach past tense in several small sets.** Speckman et al. (2012) found that teaching a single example of an ending did not lead to new words; teaching several sets did. Apply this to "-ed": teach a set, test untaught verbs, then add another set ⚑.
-5. **Teach irregular past forms as their own words.** Add them after "-ed" is steady, a few at a time ⚑.
-6. **Add future last.** Before an action, ask "What will you do?" for "will jump" or "going to jump" ⚑.
+3. **Make "now" and "before" pictures for past tense.** Use the same action picture twice: once with a daytime background for "Today he ___" and once with a night background for "He ___ last night" (Greer & Yuan, 2008).
+4. **Pick sets of five regular verbs.** Keep one or two sets for teaching and others only for testing (e.g., jump, wave, brush, climb, dig) (Greer & Yuan, 2008).
+5. **Mix present and past in the same session.** Alternate "today" and "last night" trials, using a different verb on the past trial than on the present trial just before it. Teaching present and past in separate blocks did not lead to past tense on new verbs; mixing them did (Greer & Yuan, 2008).
+6. **Test untaught verbs after each set.** If fewer than 4 of 5 untaught verbs are right, teach a second set; several children needed two sets (Greer & Yuan, 2008).
+7. **Teach irregular past forms as their own words.** After mixed teaching, children said "drinked" and "singed", so expect this and teach ate, ran and fell directly once "-ed" is steady (Greer & Yuan, 2008) ⚑.
+8. **Move to real events.** Do an action, stop, and ask "What did you do?" for "jumped" ⚑.
+9. **Add future last.** Before an action, ask "What will you do?" for "will jump" or "going to jump" ⚑.
 
 ## Prompting strategy
 
 - Spoken model of the whole phrase, faded with a growing delay (Jimenez-Gomez et al., 2019).
-- Spoken model of the target word for past-tense trials (Speckman et al., 2012).
+- Printed sentence frames ("Today he ___", "He ___ last night") with the picture, for learners who read (Greer & Yuan, 2008); the authors note it is unclear how much the printed frame helped.
 
 ## Error correction
 
-- After an error, model the correct phrase, have the learner repeat it, then present the next trial (Speckman et al., 2012; Jimenez-Gomez et al., 2019).
+- After an error, say the correct answer and have the learner repeat it while looking at the picture; the repeated answer is not rewarded (Greer & Yuan, 2008).
+- On grid trials, model the correct phrase and present the next trial (Jimenez-Gomez et al., 2019) ⚑.
 
 ## Reinforcement
 
-- Praise and preferred items or tokens for correct answers (Jimenez-Gomez et al., 2019; Speckman et al., 2012).
+- Praise, small snacks or tokens for correct answers, chosen for each learner (Greer & Yuan, 2008; Jimenez-Gomez et al., 2019).
 
 ## Generalization
 
-- Test untaught grid pairs and untaught verbs after each set (Jimenez-Gomez et al., 2019; Speckman et al., 2012).
-- Ask about real events ("What did you eat?" after snack) ⚑.
+- Test untaught grid pairs and untaught verbs after each set (Jimenez-Gomez et al., 2019; Greer & Yuan, 2008).
+- Ask about the learner's own real events ("What did you eat?" after snack); Greer and Yuan (2008) did not test this ⚑.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
-- **Evidence gap:** Jimenez-Gomez et al. (2019) supports the -ing step only. No behavioral study teaching past or future tense was found in PMC searches on 2026-12-09. Those steps apply the multiple-exemplar method of Speckman et al. (2012), which taught the "-er" ending, and are marked ⚑.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of all three sources read on PMC (open access) on 2026-12-09.**
+- **ADDED 2026-12-09 (needs lalo's OK):** Greer & Yuan (2008), 7 children aged 4 to 7, now supports the past-tense steps (3–6).
+- **Evidence gap:** irregular past and future tense were not taught in any source read; those steps are marked ⚑. Greer & Yuan used pictures only, not the learner's own past actions. Speckman et al. (2012) is kept as a second multiple-exemplar source.
