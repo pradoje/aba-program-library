@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": "e9c50e8c17d6",
+  "contentVersion": "f2877d560962",
   "programs": [
     {
       "id": "prog-answering-wh-questions-001",
@@ -4421,6 +4421,95 @@
       "generalization": "- Rotate wait and denial phrases and activities from the start, and use the phrases the family already says (both studies).\n- Different adults, including parents and teachers, coached in the teaching room first and then at home.\n- Different items and settings. In Ghaemmaghami et al. (2016), \"Okay\" and calmer waiting carried over to a second setting even before it was taught there. Problem behavior in that setting still ended the wait, but it still helps to teach directly in each setting ⚑.\n- Natural waits: lines, turn-taking, getting ready to leave, a parent on the phone or cooking.\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑"
     },
     {
+      "id": "prog-asking-about-others-001",
+      "title": "Asking about others",
+      "slug": "asking-about-others",
+      "domain": "Social",
+      "subsection": "Conversation",
+      "skillType": [
+        "Social",
+        "Mand"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Social Behavior & Social Play",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Interpersonal Relationships"
+        }
+      ],
+      "summary": "Teaches the learner to ask other people questions about themselves, such as \"Where did you go?\" or \"Who did you see?\", when a partner hints at news, and to ask a question back after answering.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Answers what, where and who questions (see Answering WH questions)",
+        "Asks at least some questions to get things or information (see Asking questions)",
+        "Speaks in sentences of about 4 words or more"
+      ],
+      "materials": [
+        "A list of hint statements for each question word (\"I went somewhere fun\", \"I saw someone nice\", \"I ate something yummy\")",
+        "A card that says what each question word is for (what = a thing, where = a place, who = a person) (Doggett et al., 2013)",
+        "A self-recording sheet with boxes, and rewards the learner chooses",
+        "Peers and adults not involved in teaching, for probes",
+        "Data sheet or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: asks a correct, on-topic question about the partner after 80% or more of hint statements, across what, where and who, with an untrained partner and no card or sheet, for 3 sessions in a row.",
+      "targets": [
+        "Asks \"What did you get/eat/see?\" after a hint about a thing",
+        "Asks \"Where did you go?\" after a hint about a place",
+        "Asks \"Who did you see?\" after a hint about a person",
+        "Asks a question back after answering (\"What about you?\", \"What did you do this weekend?\")",
+        "Asks follow-up questions about what the partner just said",
+        "Uses these questions with peers and new adults"
+      ],
+      "sources": [
+        {
+          "authors": "Doggett, R. A., Krasno, A. M., Koegel, L. K., & Koegel, R. L.",
+          "year": "2013",
+          "title": "Acquisition of multiple questions in the context of social conversation in children with autism",
+          "journal": "Journal of Autism and Developmental Disorders",
+          "volume": "43",
+          "issue": "9",
+          "pages": "2015–2025",
+          "doi": "10.1007/s10803-012-1749-8",
+          "pmid": "23292139",
+          "pmcid": "PMC3631576",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3631576/",
+          "role": "Primary study",
+          "summary": "Two autistic girls (7 and 9 years) in regular classes rarely asked partners about their lives, and one asked \"What is it?\" in a rote way to every hint. In conversation, the clinician gave hint statements such as \"I went somewhere fun yesterday\". She first explained when to use what (a thing), where (a place) and who (a person), with a printed card, and had the child practice. The child then checked a box on a self-management sheet for each correct question and earned a chosen reward. Correct questions rose quickly from low levels to 70–100% and stayed high with new peers and adults and at 6-month and 1-year checks."
+        },
+        {
+          "authors": "Koegel, L. K., Park, M. N., & Koegel, R. L.",
+          "year": "2014",
+          "title": "Using self-management to improve the reciprocal social conversation of children with autism spectrum disorder",
+          "journal": "Journal of Autism and Developmental Disorders",
+          "volume": "44",
+          "issue": "5",
+          "pages": "1055–1063",
+          "doi": "10.1007/s10803-013-1956-y",
+          "pmid": "24127164",
+          "pmcid": "PMC3981935",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3981935/",
+          "role": "Primary study",
+          "summary": "Three autistic children (about 5, 9 and 15 years) who spoke in full sentences but gave short answers were taught a three-part conversation framework, answer the question, add more, then ask a question back, with a visual guide and a self-recording sheet. Children marked their own points and traded them for a chosen reward. Adult prompts were needed only in the first one or two sessions, and the sheet was then faded out. Added detail in answers and questions back to the partner rose for all three. Gains carried over, at lower levels, to new partners and lasted at a one-year check for two children. Naive raters judged the children more interested and more natural after teaching."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will ask others questions about themselves and their experiences during conversation, choosing the right question word and asking questions back, with familiar and new partners.",
+      "teachingProcedure": "1. **Baseline.** In a natural conversation, give about equal numbers of hint statements for what, where and who (\"I went somewhere really fun this weekend\"). Wait about 3 s after each. Record whether the learner asks the right, on-topic question, a wrong question word, a rote question, or nothing (Doggett et al., 2013).\n2. **Explain the question words.** Tell the learner that what is for a thing, where is for a place and who is for a person, and show the card that says the same (Doggett et al., 2013).\n3. **Practice with hints.** Say a hint and ask \"What would you ask?\" Correct the question word if it is wrong. Teach the learner to wait until the partner finishes the hint. Mix the three question types. Move on when the learner shows they know when to use each (Doggett et al., 2013).\n4. **Set up self-management.** Let the learner choose a reward and how many boxes to earn. Each correct question to a hint earns one check on the sheet (Doggett et al., 2013).\n5. **Practice in conversation.** Hold a conversation with about equal hints for each question type, in mixed order, and at least 2 of each. Remind the learner to check boxes as needed. Answer each question with a real, relevant reply (Doggett et al., 2013).\n6. **Add questions back.** When the learner answers a question, teach them to add more and then ask a question back, using the \"answer, tell more, ask back\" card and points (Koegel et al., 2014).\n7. **Fade supports.** Reduce reminders, then remove the sheet and card once the learner asks correctly on 75% or more of chances for 2 sessions (Koegel et al., 2014).\n8. **Probe with new partners.** Have peers and adults who were not part of teaching talk about their weekend and give hints, with no card, sheet or rewards (Doggett et al., 2013).",
+      "promptingStrategy": "- A card that states the rule for each question word; it does not give the answer, so the learner still has to listen to the hint (Doggett et al., 2013).\n- Spoken reminders to check boxes during conversation (Doggett et al., 2013).\n- A three-step \"answer, tell more, ask back\" card (Koegel et al., 2014).\n- If needed, a partial spoken model (\"Where...?\") then fade ⚑.",
+      "errorCorrection": "- Wrong question word: name the right one (\"That was a place, so ask where\") and give another hint of the same type (Doggett et al., 2013).\n- Rote question said before the hint is finished: remind the learner to wait for the whole sentence (Doggett et al., 2013).\n- No question back: point to the card and wait (Koegel et al., 2014).",
+      "reinforcement": "- Self-recorded checks traded for a chosen reward. For younger learners, a small treat for each box plus a bigger reward at the end (Doggett et al., 2013).\n- The partner always gives a real answer, so the learner gets the information they asked for (Doggett et al., 2013).\n- Both learners in Doggett et al. (2013) wanted to keep talking after earning their points; use this to fade extra rewards ⚑.",
+      "generalization": "- Peers and adults not involved in teaching, in another room or at home (Doggett et al., 2013)\n- New partners and settings (Koegel et al., 2014)\n- More question words (when, why, how) once what, where and who are steady ⚑\n- Maintenance probes at [PLACEHOLDER: intervals]; Doggett et al. (2013) checked at 6 months and 1 year"
+    },
+    {
       "id": "prog-asking-peers-for-things-001",
       "title": "Asking peers for things",
       "slug": "asking-peers-for-things",
@@ -4506,6 +4595,110 @@
       "errorCorrection": "- Asks an adult: the adult does not give the item, waits about 5 s, then prompts a request to the peer (Paden et al., 2012).\n- Grabs from the peer: block, return the item to the peer, and prompt the request ⚑.\n- The peer doesn't answer: prompt the peer to take the request and hand over the item (Paden et al., 2012).",
       "reinforcement": "- The requested item, delivered by the peer, is the main reinforcer (about 10 to 30 s with a toy, or a small piece of a snack).\n- An extra treat from the adult for asking a peer without help, thinned over time (Doherty et al., 2018).\n- Praise and a short reward for peers who answer, thinned to every few answers (Doherty et al., 2018).",
       "generalization": "- New peers, including untrained classmates (Doherty et al., 2018)\n- The classroom and other rooms with other adults around (Doherty et al., 2018)\n- Items needed during play (a turn on the swing, a missing piece) ⚑\n- Maintenance probes at [PLACEHOLDER: intervals] (Doherty et al. checked at 1 month)"
+    },
+    {
+      "id": "prog-back-and-forth-conversation-001",
+      "title": "Back-and-forth conversation",
+      "slug": "back-and-forth-conversation",
+      "domain": "Social",
+      "subsection": "Conversation",
+      "skillType": [
+        "Social",
+        "Intraverbal"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Social Behavior & Social Play; Intraverbal",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Interpersonal Relationships"
+        }
+      ],
+      "summary": "Teaches the learner to keep a conversation going for several turns by answering, adding more, and asking a question back, starting with written scripts for early readers and a simple self-check framework for fluent speakers.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Answers simple social questions (see Personal information and Answering WH questions)",
+        "Speaks in phrases or sentences",
+        "For the script route, reads short sentences aloud",
+        "For the self-check route, can mark a box on a sheet and wait for a reward"
+      ],
+      "materials": [
+        "Topics the learner and partners like, plus common topics (school, weekend, food, pets, holidays)",
+        "Early readers: a written script of 6–7 lines per topic, and a fading plan (Sarokoff et al., 2001) ⚑",
+        "Fluent speakers: a visual \"answer, tell more, ask back\" card and a self-recording sheet (Koegel et al., 2014)",
+        "Rewards the learner chooses",
+        "One or more peers or new adults for generalization",
+        "Data sheet or app, timer"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: in a 10-minute conversation with an untrained partner, adds detail to 80% or more of answers and asks 5 or more on-topic questions back, without the card or sheet, for 3 sessions in a row.",
+      "targets": [
+        "Answers a question and adds one more piece of information",
+        "Asks a related question back (\"What about you?\", \"Where did you go?\")",
+        "Makes a related comment on what the partner said",
+        "Keeps 3, then 5, then 10 or more back-and-forth turns on one topic",
+        "Talks with peers about snacks, games and activities in play settings"
+      ],
+      "sources": [
+        {
+          "authors": "Koegel, L. K., Park, M. N., & Koegel, R. L.",
+          "year": "2014",
+          "title": "Using self-management to improve the reciprocal social conversation of children with autism spectrum disorder",
+          "journal": "Journal of Autism and Developmental Disorders",
+          "volume": "44",
+          "issue": "5",
+          "pages": "1055–1063",
+          "doi": "10.1007/s10803-013-1956-y",
+          "pmid": "24127164",
+          "pmcid": "PMC3981935",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3981935/",
+          "role": "Primary study",
+          "summary": "Three autistic children (about 5, 9 and 15 years) who spoke in full sentences but gave short answers were taught a three-part conversation framework, answer the question, add more, then ask a question back, with a visual guide and a self-recording sheet. Children marked their own points and traded them for a chosen reward. Adult prompts were needed only in the first one or two sessions, and the sheet was then faded out. Added detail in answers and questions back to the partner rose for all three. Gains carried over, at lower levels, to new partners and lasted at a one-year check for two children. Naive raters judged the children more interested and more natural after teaching."
+        },
+        {
+          "authors": "Sarokoff, R. A., Taylor, B. A., & Poulson, C. L.",
+          "year": "2001",
+          "title": "Teaching children with autism to engage in conversational exchanges: script fading with embedded textual stimuli",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "34",
+          "issue": "1",
+          "pages": "81–84",
+          "doi": "10.1901/jaba.2001.34-81",
+          "pmid": "11317993",
+          "pmcid": "PMC1284302",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1284302/",
+          "role": "Primary study",
+          "summary": "Two boys with autism (8 and 9 years) who could read sight words sat across from each other with snacks or video games whose packages had printed names. Each had a written script of 6 or 7 lines about the item, starting with the word on the package. After reading the scripts, the words were faded in five steps from the end of each line until only the package was left. Both boys said all scripted lines and one also made many new, unscripted comments. Scripted talk carried over to new snacks and a new peer and continued with no adult in the room."
+        },
+        {
+          "authors": "Hood, S. A., Luczynski, K. C., & Mitteer, D. R.",
+          "year": "2017",
+          "title": "Toward meaningful outcomes in teaching conversation and greeting skills with individuals with autism spectrum disorder",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "50",
+          "issue": "3",
+          "pages": "459–486",
+          "doi": "10.1002/jaba.388",
+          "pmid": "28500642",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28500642/",
+          "role": "Primary study",
+          "summary": "Two teenagers and one 8-year-old with autism, all in regular classes, were taught conversation skills chosen from a direct assessment and parent input. Skills included following a new topic with two related turns, changing the topic when the partner looked bored, and saying \"thank you\" after a compliment. Teaching was behavioral skills training (reason, models of right and wrong responses, 10-trial role play), then real conversations in which a printed card showing the skill was held up after a miss. Two participants also needed rewards for correct responses. Skills reached high levels with the trainer and generally carried over to new adults and, for the child, a new peer. Gains lasted up to 4 months."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will keep a conversation going with adults and peers for several turns by answering, adding related information, commenting and asking questions back, without scripts or prompts.",
+      "teachingProcedure": "1. **Assess first.** Hold a few 5- to 10-minute conversations on common topics with a familiar adult and a new partner. Ask at least 10 open questions, then give a short reply and wait 3–5 s after each of the learner's turns. Count added detail and questions back (Koegel et al., 2014). Ask parents which conversation problems matter most (Hood et al., 2017).\n2. **Choose the route.** For early readers with few conversation turns, use scripts (steps 3–4). For learners who speak in sentences but give short answers, use the self-check framework (steps 5–7) ⚑.\n3. **Script route: teach the script.** Write 6–7 lines per activity (a snack, a game) for each child, with lines that answer each other. Teach each child to read their lines. During the activity, set the scripts in front of the children and point to the script if needed; do not give spoken models (Sarokoff et al., 2001).\n4. **Script route: fade the script.** After the children read the script for 2 sessions, fade it in steps: remove the last quarter of each line, then half, then all but the first letter, then a blank page, then no page (Sarokoff et al., 2001). Praise and keep any new, unscripted comments.\n5. **Self-check route: teach the framework.** Show a card with three steps, \"Answer the question, tell more, ask a question back\". Let the learner choose a reward and how many points earn it (Koegel et al., 2014).\n6. **Self-check route: practice in conversation.** Talk about common topics. When the learner does all three steps in order, they mark a point. Prompt the steps and the marking only in the first 1–2 sessions, then let the learner run it (Koegel et al., 2014).\n7. **Self-check route: fade.** Once the learner uses the framework and marks points correctly on 75% or more of turns for 2 sessions, reduce reminders, raise the points needed, and then remove the sheet (Koegel et al., 2014).\n8. **Teach missing pieces with role play.** If a part stays low (for example following the partner's new topic), teach it with a reason, adult models of right and wrong turns, and 10 role-play trials, then hold up a printed reminder card in real conversation after a miss (Hood et al., 2017).\n9. **Practice with new partners.** Run conversations with new adults and peers who are not part of teaching, in new rooms (Hood et al., 2017; Koegel et al., 2014).",
+      "promptingStrategy": "- Written scripts faded from the end of each line forward (Sarokoff et al., 2001).\n- A visual three-step card and self-recording sheet, with adult prompts only at first (Koegel et al., 2014).\n- A printed card naming the skill, held up after a miss so the conversation is not interrupted (Hood et al., 2017).\n- Wait 3–5 s after the learner's turn before saying anything else, to leave room for them to add more (Koegel et al., 2014).",
+      "errorCorrection": "- Short answer with no detail or question: point to the card (\"Tell more\", \"Ask back\") and wait (Koegel et al., 2014; Hood et al., 2017).\n- In role play, after an error, show the right response and have the learner try again (Hood et al., 2017).\n- Off-topic turn: see Staying on topic ⚑.",
+      "reinforcement": "- Points the learner records, traded for a chosen reward (Koegel et al., 2014).\n- Access to the snack or game as part of the script (Sarokoff et al., 2001).\n- Break time or tokens for correct turns when needed; Hood et al. (2017) found two of three learners needed this.\n- The partner's real interest and replies are the natural reinforcer. Move to these as soon as possible ⚑.",
+      "generalization": "- New adults, peers and rooms (Hood et al., 2017; Koegel et al., 2014)\n- New snacks and games (Sarokoff et al., 2001)\n- Without an adult in the room (Sarokoff et al., 2001)\n- Expect lower levels with new partners at first; Koegel et al. (2014) saw about half the trained level\n- Maintenance probes at [PLACEHOLDER: intervals]"
     },
     {
       "id": "prog-copying-peers-001",
@@ -4972,6 +5165,103 @@
       "generalization": "- New adults, then new places (Fonger & Malott, 2019)\n- A playroom and an hour later (Jeffries et al., 2016)\n- Everyday moments: asking for help, greetings, listening to a story ⚑\n- Maintenance probes at [PLACEHOLDER: intervals]; Fonger and Malott (2019) checked weekly for 3 to 4 weeks ⚑"
     },
     {
+      "id": "prog-manners-001",
+      "title": "Manners",
+      "slug": "manners",
+      "domain": "Social",
+      "subsection": "Conversation",
+      "skillType": [
+        "Social",
+        "Mand"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Interpersonal Relationships"
+        }
+      ],
+      "summary": "Teaches the learner to say please, thank you, you're welcome, excuse me and sorry at the right moments, using time delay for early speakers and written cue cards with feedback for older learners.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Names or requests the items used in teaching",
+        "Repeats a spoken model (see Repeating words and phrases)",
+        "For the cue-card route, reads short sentences"
+      ],
+      "materials": [
+        "5 or more items the learner likes, for please and thank-you trials (Matson et al., 1990)",
+        "Older learners: a written cue sheet per situation listing the steps and the polite phrases (Yamamoto & Isawa, 2020)",
+        "Small treats, praise and other rewards",
+        "Role-play situations (asking an adult who is busy, borrowing an item, bumping into someone)",
+        "Data sheet or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: says the target phrase without a model in 80% or more of chances for 3 sessions in a row (Matson et al., 1990, used 80% across 3 sessions before thinning food), with untrained items and people.",
+      "targets": [
+        "Says \"(item), please\" when asking for something",
+        "Says \"thank you\" when given something or paid a compliment",
+        "Says \"you're welcome\" when thanked",
+        "Says \"excuse me\" or \"Do you have a minute?\" before interrupting someone who is busy",
+        "Says \"thank you for your help\" when ending a request for help",
+        "Says \"sorry\" after bumping into someone or making a mistake that affects them ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Matson, J. L., Sevin, J. A., Fridley, D., & Love, S. R.",
+          "year": "1990",
+          "title": "Increasing spontaneous language in three autistic children",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "23",
+          "issue": "2",
+          "pages": "227–233",
+          "doi": "10.1901/jaba.1990.23-227",
+          "pmid": "2373659",
+          "pmcid": "PMC1286229",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1286229/",
+          "role": "Primary study",
+          "summary": "Three autistic children (9 and 11 years) with little spontaneous speech were taught to say \"(item), please\" when shown a toy, \"thank you\" when handed it, and \"you're welcome\" when thanked. The adult modeled the phrase after 2 s, then waited 2 s longer after each 2 good sessions, up to 10 s. Correct imitations and spontaneous phrases earned the item, a small food and praise. All three children learned the phrases, used them with new toys, and kept them at 1- to 6-month checks. Adults who watched videos rated the children as more socially appropriate after teaching."
+        },
+        {
+          "authors": "Yamamoto, S., & Isawa, S.",
+          "year": "2020",
+          "title": "Effects of textual prompts and feedback on social niceties of adolescents with autism spectrum disorder in a simulated workplace",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "53",
+          "issue": "3",
+          "pages": "1404–1418",
+          "doi": "10.1002/jaba.667",
+          "pmid": "31856329",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31856329/",
+          "role": "Primary study",
+          "summary": "Nine autistic teens and young adults in Japan practiced in a pretend office, asking a colleague for advice, passing on a message, and borrowing a tool. Before each task they read a short sheet of steps, including saying \"Do you have a minute?\" before speaking and \"Thank you for your time\" when leaving. After each task a trainer showed marks for each step. Polite openings and closings rose from rare to near 100% for 7 of 9 participants and continued with new tasks and no sheet or feedback."
+        },
+        {
+          "authors": "Hood, S. A., Luczynski, K. C., & Mitteer, D. R.",
+          "year": "2017",
+          "title": "Toward meaningful outcomes in teaching conversation and greeting skills with individuals with autism spectrum disorder",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "50",
+          "issue": "3",
+          "pages": "459–486",
+          "doi": "10.1002/jaba.388",
+          "pmid": "28500642",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28500642/",
+          "role": "Primary study",
+          "summary": "Two teenagers and one 8-year-old with autism, all in regular classes, were taught conversation skills chosen from a direct assessment and parent input. Skills included following a new topic with two related turns, changing the topic when the partner looked bored, and saying \"thank you\" after a compliment. Teaching was behavioral skills training (reason, models of right and wrong responses, 10-trial role play), then real conversations in which a printed card showing the skill was held up after a miss. Two participants also needed rewards for correct responses. Skills reached high levels with the trainer and generally carried over to new adults and, for the child, a new peer. Gains lasted up to 4 months."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will use polite words (please, thank you, you're welcome, excuse me, sorry) at the right moments without being told, with familiar and new people.",
+      "teachingProcedure": "1. **Pick targets and situations.** Choose the phrases that matter most to the family and setting. Write down the moment that calls for each (shown an item, handed an item, thanked, someone busy, paid a compliment) (Matson et al., 1990; Hood et al., 2017).\n2. **Baseline.** Set up each moment and wait 10 s without a model. Record whether the learner says the phrase on their own (Matson et al., 1990).\n3. **Early speakers: teach please with time delay.** Hold up a liked item. After 2 s, model \"(item), please\". Give the item, a small treat and praise for an imitation or an unprompted phrase. After 2 sessions with 4 of 5 correct, wait 2 s longer before the model, up to 10 s (Matson et al., 1990).\n4. **Teach thank you, then you're welcome, the same way.** Hand the learner an item and model \"thank you\" after the delay. Then ask for an item back, say \"thank you\", and model \"you're welcome\". Teach one phrase at a time (Matson et al., 1990).\n5. **Older learners: teach with cue sheets.** Before a real or role-play task (asking for help, borrowing, passing on a message), have the learner read a short sheet listing the steps, such as \"Say 'Do you have a minute?'\" and \"Say 'Thank you for your time' when you leave\" (Yamamoto & Isawa, 2020).\n6. **Give feedback after each task.** Show the learner a mark for each step (done well, or needs work) right after the task (Yamamoto & Isawa, 2020).\n7. **Teach thank you for compliments with role play.** Give a reason, show right and wrong examples, then practice 10 trials. In real conversation, give compliments and hold up a \"Say thank you\" card after a miss (Hood et al., 2017).\n8. **Fade.** Thin food rewards once the learner uses a phrase in 80% of chances for 3 sessions (Matson et al., 1990). Remove the sheets and feedback, and vary tasks and people (Yamamoto & Isawa, 2020).",
+      "promptingStrategy": "- Graduated time delay with a full spoken model: 2 s, then 4, 6, 8, 10 s (Matson et al., 1990).\n- A written step sheet read before the task (Yamamoto & Isawa, 2020).\n- A printed card held up after a miss in conversation (Hood et al., 2017).",
+      "errorCorrection": "- No phrase before the model: give the model; reinforce the imitation but score it as prompted (Matson et al., 1990).\n- Reaching or grabbing for the item: hold it until the end of the wait, then model (Matson et al., 1990).\n- Missed phrase in a role-play task: mark it \"needs work\" on the feedback sheet and practice again in the next task (Yamamoto & Isawa, 2020).",
+      "reinforcement": "- The requested item, a small treat and praise, with food thinned to an intermittent schedule (Matson et al., 1990).\n- If a learner does not improve after several trials, add a second, stronger reward; Matson et al. (1990) added a picture book for one child.\n- Positive marks on the feedback sheet (Yamamoto & Isawa, 2020).\n- Break time or tokens if needed (Hood et al., 2017).",
+      "generalization": "- New items (Matson et al., 1990)\n- New tasks, people and the real workplace or classroom (Yamamoto & Isawa, 2020)\n- New adults and peers (Hood et al., 2017)\n- Home and community, with caregivers using the same wait-then-model method ⚑\n- Maintenance probes at [PLACEHOLDER: intervals]"
+    },
+    {
       "id": "prog-sharing-001",
       "title": "Sharing",
       "slug": "sharing",
@@ -5145,6 +5435,94 @@
       "errorCorrection": "- Walked past without a bid: prompt the full sequence, lead the learner away and back, and repeat until they bid without help (Gomes et al., 2020).\n- Stopped after a script step was faded: play the full comment once, then return to the shorter one (Gomes et al., 2020).",
       "reinforcement": "- Answer every bid the way people naturally do: smile, comment on the item and look at it with the learner (Gomes et al., 2020; Taylor & Hoch, 2008).\n- If social reactions are not yet enough, add a small snack right after the social reaction, then thin it (every 2nd bid, every 4th, every 8th, end of session, none). One child in Gomes et al. (2020) needed slower steps.\n- For toys, let the learner play with the item after the bid if they want to ⚑.",
       "generalization": "- Untaught items and a whole untaught kind of item (Gomes et al., 2020)\n- Hallways and new rooms; a classroom the learner has not used for teaching\n- Different adults, then peers ⚑\n- Real-life moments at home and outside (airplanes, animals, a sibling's drawing) ⚑\n- Maintenance probes at [PLACEHOLDER: intervals]; Gomes et al. (2020) checked at 3 weeks and 1, 2, 4 and 6 months ⚑"
+    },
+    {
+      "id": "prog-staying-on-topic-001",
+      "title": "Staying on topic",
+      "slug": "staying-on-topic",
+      "domain": "Social",
+      "subsection": "Conversation",
+      "skillType": [
+        "Social",
+        "Intraverbal"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Social Behavior & Social Play",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Interpersonal Relationships"
+        }
+      ],
+      "summary": "Teaches the learner to follow the partner's topic with related turns, to notice when a listener looks bored, and then to ask a question or change the topic smoothly.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Takes several turns in a conversation (see Back-and-forth conversation)",
+        "Asks simple questions about others (see Asking about others)",
+        "Speaks in full sentences"
+      ],
+      "materials": [
+        "A list of the learner's favorite topics (kept out of sight) and common topics",
+        "Printed reminder cards for each skill (\"Ask a question\", \"Say something about that\", \"Change the topic\") (Hood et al., 2017)",
+        "A sheet of example questions and comments to use when the partner changes the topic or looks bored (Hood et al., 2017) ⚑",
+        "Token board and backup rewards",
+        "New adults and peers for probes",
+        "Data sheet or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: in conversation probes, responds to 4 of 5 bored-listener moments by asking a question or changing the topic within 10 s, and makes 2 related turns after 80% or more of partner topic changes, with a new partner and no cards, for 3 sessions in a row.",
+      "targets": [
+        "Tells whether a listener looks interested or bored",
+        "Asks the listener a question when they look bored",
+        "Changes to a new topic when the listener looks bored",
+        "Tries the other strategy if the first one does not work",
+        "Makes two related comments or questions after the partner starts a new topic",
+        "Brings up a favorite topic once, then lets the partner pick topics too ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Peters, L. C., & Thompson, R. H.",
+          "year": "2015",
+          "title": "Teaching children with autism to respond to conversation partners' interest",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "48",
+          "issue": "3",
+          "pages": "544–562",
+          "doi": "10.1002/jaba.235",
+          "pmid": "26250837",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26250837/",
+          "role": "Primary study",
+          "summary": "Ten children with autism (4 to 9 years) who kept talking when listeners were clearly bored took part in three experiments. In conversation, an adult sometimes looked away, sighed or leaned on her hand for 10 s. Teaching children to name the listener as interested or bored did not change their talk. Behavioral skills training (reason, model, role play, praise and tokens) then taught them to ask a question, or change the topic, when the listener looked bored. Responding rose, lasted weeks to months with new adults and rooms (some needed a booster), and blind professionals rated the change as meaningful. A third experiment taught children to try the other response if the first did not work."
+        },
+        {
+          "authors": "Hood, S. A., Luczynski, K. C., & Mitteer, D. R.",
+          "year": "2017",
+          "title": "Toward meaningful outcomes in teaching conversation and greeting skills with individuals with autism spectrum disorder",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "50",
+          "issue": "3",
+          "pages": "459–486",
+          "doi": "10.1002/jaba.388",
+          "pmid": "28500642",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28500642/",
+          "role": "Primary study",
+          "summary": "Two teenagers and one 8-year-old with autism, all in regular classes, were taught conversation skills chosen from a direct assessment and parent input. Skills included following a new topic with two related turns, changing the topic when the partner looked bored, and saying \"thank you\" after a compliment. Teaching was behavioral skills training (reason, models of right and wrong responses, 10-trial role play), then real conversations in which a printed card showing the skill was held up after a miss. Two participants also needed rewards for correct responses. Skills reached high levels with the trainer and generally carried over to new adults and, for the child, a new peer. Gains lasted up to 4 months."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will stay on the partner's topic with related turns, notice when a listener seems uninterested, and ask a question or move to a new topic smoothly.",
+      "teachingProcedure": "1. **Define what bored looks like.** Agree on clear listener signs: looking away, turning the body away, head on hand, sighing, yawning, checking a phone (Peters & Thompson, 2015; Hood et al., 2017).\n2. **Baseline conversation probes.** Talk with the learner as an interested listener for up to 15 minutes. At natural moments (long monologues, a topic already used up, too many details) act bored for 10 s. If there is no correct response, stay bored 10 s more, then start a new topic. Do 5 such moments per probe. Also make 3 topic changes of your own and count related turns (Peters & Thompson, 2015; Hood et al., 2017).\n3. **Teach naming interest if needed.** If the learner cannot tell interested from bored, teach it with models and practice until 8 of 10 are correct. Do not stop here: naming alone did not change conversation in Peters and Thompson (2015).\n4. **Teach asking a question when the listener is bored.** Give a reason (\"Asking a question gives the other person a turn\"). Model it 4 times with the learner acting bored, using same-topic and new-topic questions. Then the learner practices; praise and a token for correct responses, and the adult becomes interested again. Train to 8 of 10 correct in a row (Peters & Thompson, 2015).\n5. **Teach changing the topic.** Teach changing the topic the same way, for times when the topic itself is the problem (Peters & Thompson, 2015; Hood et al., 2017).\n6. **Teach following the partner's topic.** Explain that both people should get to talk about their interests. When the partner starts a new topic, the learner makes at least 2 related comments or questions. Give a sheet of example comments and questions if the learner says they do not know what to say (Hood et al., 2017).\n7. **Practice in real conversation with reminder cards.** Mix the situations in real conversations. After a miss, hold up the card for that skill until the learner does it, without stopping the talk (Hood et al., 2017).\n8. **Teach trying again.** Sometimes stay bored after the first response, and teach the learner to try the other strategy (question, then topic change, or the reverse) (Peters & Thompson, 2015).\n9. **Probe with new partners and rooms**, without cards or tokens, and run booster sessions if responding drops (Peters & Thompson, 2015).",
+      "promptingStrategy": "- Least-to-most spoken prompts in role play: leading question or statement, then a partial model, then a full model (Peters & Thompson, 2015).\n- Printed cards held up after a miss; a sheet of example responses for learners who say they do not know what to say (Hood et al., 2017).\n- Make bored signs clear at first, then more subtle ⚑.",
+      "errorCorrection": "- In role play: say what you noticed (\"I'm not interested. You should ask me a question\"), prompt from least to most, then repeat the same trial (Peters & Thompson, 2015).\n- In conversation: show the reminder card until the learner responds (Hood et al., 2017).\n- Repeated talk about the same favorite topic: count the first mention as fine, then use the card for \"Change the topic\" ⚑ (Hood et al., 2017, scored repeated mentions as perseverative).",
+      "reinforcement": "- The listener becoming interested again is the planned natural reinforcer (Peters & Thompson, 2015).\n- Praise and tokens in role play (Peters & Thompson, 2015).\n- Break time earned for correct responses, for learners who need more (Hood et al., 2017).",
+      "generalization": "- New adults and rooms (Peters & Thompson, 2015; Hood et al., 2017)\n- A new peer (Hood et al., 2017)\n- Peer conversations were not tested by Peters and Thompson (2015): probe them directly ⚑\n- Maintenance probes at [PLACEHOLDER: intervals]"
     },
     {
       "id": "prog-taking-turns-and-waiting-001",
