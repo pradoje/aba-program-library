@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": "f0e7bece36b7",
+  "contentVersion": "305e9bfb4d6f",
   "programs": [
     {
       "id": "prog-answering-wh-questions-001",
@@ -674,6 +674,77 @@
       "errorCorrection": "- Repeated answer: \"You already told me [item]. Tell me a different [category],\" no token (Wiskow et al., 2018).\n- Wrong member: \"Nice try! [Item] is not a [category],\" then the next trial (Wiskow et al., 2018).",
       "reinforcement": "- A token per rewarded answer, each worth a short time with a chosen activity after the session (Wiskow et al., 2018).\n- Watch for frustration when the requirement rises, and step back if needed (Wiskow et al., 2018).",
       "generalization": "- New categories, never taught (Alzrayer, 2020).\n- Group games where each person names a different item ⚑.\n- Count new answers never said before as a sign of real variety (Wiskow et al., 2018)."
+    },
+    {
+      "id": "prog-comparisons-001",
+      "title": "Comparisons",
+      "slug": "comparisons",
+      "domain": "Language",
+      "subsection": "Grammar & sentences",
+      "skillType": [
+        "Tact"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Linguistic Structure",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to compare things out loud (\"bigger\", \"longer\", \"biggest\", \"more\", \"less\") by teaching the \"-er\" ending across many sets of examples.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Names features such as big, small, long, short, tall (tact)",
+        "Repeats short phrases when asked (echoic)"
+      ],
+      "materials": [
+        "Picture pairs that differ on one feature (a long snake and a longer snake), grouped into sets",
+        "Picture trios for \"-est\" ⚑",
+        "Groups of items for more/less ⚑",
+        "Preferred items or tokens",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review, from Speckman et al. (2012): 90% correct over 2 sessions or 100% in 1 session for each taught set, then correct '-er' words on untaught pictures.",
+      "targets": [
+        "Regular \"-er\" comparatives (bigger, longer, taller) (Speckman et al., 2012)",
+        "Irregular comparatives (better, worse) (Speckman et al., 2012)",
+        "Made-up \"-er\" words, as a check (Speckman et al., 2012)",
+        "Superlatives with \"-est\" (biggest, tallest) ⚑",
+        "More / less ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Speckman, J., Greer, R. D., & Rivera-Valdes, C.",
+          "year": "2012",
+          "title": "Multiple exemplar instruction and the emergence of generative production of suffixes as autoclitic frames",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "28",
+          "issue": "1",
+          "pages": "83–99",
+          "doi": "10.1007/BF03393109",
+          "pmid": "22754106",
+          "pmcid": "PMC3363397",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22754106/",
+          "role": "Primary study",
+          "summary": "Six preschoolers with and without language delays were taught to name a feature in a picture (\"long\") and then the \"-er\" form when shown a contrasting picture (\"longer\"). Teaching just one example did not lead to new \"-er\" words. Teaching several sets of examples, including irregular and made-up words, led to correct \"-er\" words for untaught pictures. Wrong answers got a spoken model to repeat; correct answers earned praise with tokens or snacks."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will compare two or more things out loud with the correct word (\"bigger\", \"biggest\", \"more\", \"less\"), including for untaught pictures, with different materials and adults.",
+      "teachingProcedure": "1. **Test first.** Show picture pairs and ask about each without help. Pick taught sets and keep some untaught pictures for testing (Speckman et al., 2012).\n2. **Name the feature, then compare.** Show the first picture and ask for the feature (\"long\"). Then show the contrasting picture and ask again for the comparison (\"longer\") (Speckman et al., 2012).\n3. **Teach one set to mastery, then test.** After each set, check untaught pictures without help (Speckman et al., 2012).\n4. **Teach several sets.** One example (such as \"bigger\") was not enough; teaching several sets, including irregular and made-up words, led to correct \"-er\" words for untaught pictures (Speckman et al., 2012).\n5. **Mix in other questions.** Add trials that need a different answer (for example, whether two things are the same or different) so the learner listens to the question and does not say \"-er\" every time (Speckman et al., 2012, Experiment 2) ⚑.\n6. **Extend to \"-est\" and more/less.** Use three pictures for \"-est\" and groups of items for more/less, taught in the same way ⚑.",
+      "promptingStrategy": "- Spoken model of the target word (\"longer\") for the learner to repeat (Speckman et al., 2012).\n- Fade by waiting a few seconds before the model ⚑.",
+      "errorCorrection": "- After an error, model the correct word, have the learner repeat it, and present the trial again (Speckman et al., 2012).",
+      "reinforcement": "- Praise with tokens or small snacks for correct answers (Speckman et al., 2012).",
+      "generalization": "- Test untaught and made-up words after each set (Speckman et al., 2012).\n- Compare real things in play and routines (\"Whose tower is taller?\", \"Who has more?\") ⚑."
     },
     {
       "id": "prog-describing-pictures-001",
@@ -1537,6 +1608,92 @@
       "generalization": "- Different adults (to check that your cues are not doing the work) (Grow & LeBlanc, 2013)\n- Different rooms and real routines\n- Directions given from across the room ⚑\n- Maintenance probes at [PLACEHOLDER: intervals] ⚑"
     },
     {
+      "id": "prog-longer-sentences-001",
+      "title": "Longer sentences",
+      "slug": "longer-sentences",
+      "domain": "Language",
+      "subsection": "Grammar & sentences",
+      "skillType": [
+        "Mand",
+        "Tact"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Linguistic Structure",
+          "level": "2-3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to move from one-word requests and labels to longer phrases and sentences (\"I want the big ball\", \"baby walking\"), raising the length a little at a time.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Asks for many items with single words (mand)",
+        "Repeats short phrases when asked (echoic)",
+        "Names many objects and some actions (tact)"
+      ],
+      "materials": [
+        "An array of about 5 preferred items or activities, changed often",
+        "Toys or pictures that can be paired with actions (for noun + action phrases)",
+        "Data sheet (trial-by-trial and probe), pen or app",
+        "Timer for 10-minute probes"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review, from Shillingsburg et al. (2020): average length of 4 or more words per request in 3 probes, without prompts. For noun + action phrases, 80% correct over 2 sessions (Jimenez-Gomez et al., 2019).",
+      "targets": [
+        "Two-word requests (\"want ball\", \"more juice\")",
+        "Three- to four-word requests (\"I want the ball\", \"I want blue car\")",
+        "Requests of 4 words or more, with little words such as \"the\", \"a\" and \"and\" ⚑",
+        "Noun + action phrases (\"baby walking\", \"dog eating\") (Jimenez-Gomez et al., 2019)"
+      ],
+      "sources": [
+        {
+          "authors": "Shillingsburg, M. A., Frampton, S. E., Schenk, Y. A., Bartlett, B. L., Thompson, T. M., & Hansen, B.",
+          "year": "2020",
+          "title": "Evaluation of a treatment package to increase mean length of utterances for children with autism",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "13",
+          "issue": "3",
+          "pages": "659–673",
+          "doi": "10.1007/s40617-020-00417-y",
+          "pmid": "32953394",
+          "pmcid": "PMC7471235",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32953394/",
+          "role": "Primary study",
+          "summary": "Six children with autism (4 to 5 years) who mostly asked for things with one word were taught to ask with longer phrases. The adult required one word more than the child's current average, then raised the length step by step. Shorter requests got a spoken model of a longer phrase to repeat before the item was given. Short play-based checks without prompts showed longer requests and more requests for all six children, though the variety of sentence frames did not reliably grow."
+        },
+        {
+          "authors": "Jimenez-Gomez, C., Rajagopal, S., Nastri, R., & Chong, I. M.",
+          "year": "2019",
+          "title": "Matrix training for expanding the communication of toddlers and preschoolers with autism spectrum disorder",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "12",
+          "issue": "2",
+          "pages": "375–386",
+          "doi": "10.1007/s40617-019-00346-5",
+          "pmid": "31976242",
+          "pmcid": "PMC6745588",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31976242/",
+          "role": "Replication",
+          "summary": "Three young boys with autism learned new play actions with toys they could already name, both to say them (\"baby walking\" when asked \"What is it doing?\") and to act them out on request (\"Show me baby walking\"). A 6 × 6 grid of toys and actions was used, teaching only the diagonal. Prompts were faded from 0 s to 2, 3 and 5 s. All three learned the taught pairs and used some untaught pairs, and later grids needed less teaching."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will ask for things and describe what is happening using longer phrases and sentences without prompts, in play and daily routines, with different adults.",
+      "teachingProcedure": "1. **Measure the starting length.** Run a 10-minute play probe with about 5 preferred items in view and a rule such as \"Ask for what you want.\" Give items for any request and do not prompt. Count the words in each request and work out the average (Shillingsburg et al., 2020).\n2. **Set the first length rule one word above the average.** If the learner averages 1 word, require 2-word requests (Shillingsburg et al., 2020).\n3. **Teach in short play sessions.** Keep the items in view but out of reach. When the learner asks with the required length or longer, give the item right away (Shillingsburg et al., 2020).\n4. **Prompt short requests.** If the request is shorter than the rule, model a phrase of the required length for the learner to repeat (the whole phrase, or one word at a time for longer ones), then give the item (Shillingsburg et al., 2020).\n5. **Check without help.** After a few prompted trials with an item, ask \"What did you want?\" and wait for the learner to say the longer phrase on their own (Shillingsburg et al., 2020).\n6. **Raise the rule step by step.** When probes show the learner reaching the current length, move to the next phase (for example 2 words, then 3–4, then 4 or more) (Shillingsburg et al., 2020).\n7. **Add noun + action phrases.** Build a grid of known toys and actions (e.g., baby, dog, bear × walking, eating, sleeping). Teach a few pairs (\"What is it doing?\" \"Baby walking\") and test the untaught pairs, which often come without teaching (Jimenez-Gomez et al., 2019).",
+      "promptingStrategy": "- Spoken model of a phrase of the target length, given right after a short request (Shillingsburg et al., 2020).\n- For grid targets, a spoken model faded with a growing delay (0, 2, 3 then 5 seconds) (Jimenez-Gomez et al., 2019).\n- Wait for the learner to speak before handing items; do not respond to pointing or reaching alone (Shillingsburg et al., 2020).",
+      "errorCorrection": "- If the learner points, reaches or uses a short request, model the longer phrase, have them repeat it, then give the item (Shillingsburg et al., 2020).\n- On grid trials, give the spoken model after an error, then present the next trial (Jimenez-Gomez et al., 2019) ⚑.",
+      "reinforcement": "- The item asked for, given right away after a request at or above the length rule; this is the main reinforcer (Shillingsburg et al., 2020).\n- Praise and preferred items for correct noun + action phrases (Jimenez-Gomez et al., 2019).",
+      "generalization": "- Rotate the items in the array so the learner uses new words in the same sentence frames (Shillingsburg et al., 2020).\n- Test untaught toy and action pairs from the grid (Jimenez-Gomez et al., 2019).\n- Practice at snack, outside play and with caregivers ⚑."
+    },
+    {
       "id": "prog-naming-actions-001",
       "title": "Naming Actions",
       "slug": "naming-actions",
@@ -2131,6 +2288,93 @@
       "generalization": "- Real-life sounds: the actual doorbell, a dog outside, sirens on a walk\n- Different recordings of the same sound (different dog breeds, different phone ringtones)\n- Comment-style use: \"I hear a plane!\" ⚑\n- Maintenance probes at [PLACEHOLDER: intervals] ⚑"
     },
     {
+      "id": "prog-negatives-001",
+      "title": "Negatives",
+      "slug": "negatives",
+      "domain": "Language",
+      "subsection": "Grammar & sentences",
+      "skillType": [
+        "Mand",
+        "Tact",
+        "Intraverbal"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Linguistic Structure",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to say what something is not, or what they do not want, starting with \"no\" and moving to \"not\", \"don't\" and \"isn't\".",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Answers yes and no (see the Yes and no program)",
+        "Names many objects, colors and actions (tact)",
+        "Speaks in short sentences ⚑"
+      ],
+      "materials": [
+        "Preferred and non-preferred items",
+        "Pictures of objects, colors and actions",
+        "Preferred items or tokens",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 90% correct over 2 sessions or 100% in 1 for each set (Speckman et al., 2012), then correct on untaught items.",
+      "targets": [
+        "\"No\" to offered items and wrong labels (Shillingsburg et al., 2009)",
+        "\"Not\" in short phrases (\"not a dog\", \"not red\") ⚑",
+        "\"Don't want\" for refusing items (\"I don't want juice\") ⚑",
+        "\"Isn't\" in full sentences (\"That isn't a cat\") ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Shillingsburg, M. A., Kelley, M. E., Roane, H. S., Kisamore, A., & Brown, M. R.",
+          "year": "2009",
+          "title": "Evaluation and training of yes–no responding across verbal operants",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "42",
+          "issue": "2",
+          "pages": "209–223",
+          "doi": "10.1901/jaba.2009.42-209",
+          "pmid": "19949510",
+          "pmcid": "PMC2695327",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19949510/",
+          "role": "Primary study",
+          "summary": "Three boys with autism (about 3 to 7 years old) were taught to say yes and no in three situations, when offered a food (\"Do you want...?\"), about a picture (\"Is this a dog?\") and about a fact (\"Does a dog say moo?\"). Teaching used a full spoken model of the answer, then just the first sound, then no help. Learning one item usually spread to other items of the same kind, but learning yes or no in one situation did not spread to the other situations. Each had to be taught, and fact questions needed the most teaching."
+        },
+        {
+          "authors": "Speckman, J., Greer, R. D., & Rivera-Valdes, C.",
+          "year": "2012",
+          "title": "Multiple exemplar instruction and the emergence of generative production of suffixes as autoclitic frames",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "28",
+          "issue": "1",
+          "pages": "83–99",
+          "doi": "10.1007/BF03393109",
+          "pmid": "22754106",
+          "pmcid": "PMC3363397",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22754106/",
+          "role": "Primary study",
+          "summary": "Six preschoolers with and without language delays were taught to name a feature in a picture (\"long\") and then the \"-er\" form when shown a contrasting picture (\"longer\"). Teaching just one example did not lead to new \"-er\" words. Teaching several sets of examples, including irregular and made-up words, led to correct \"-er\" words for untaught pictures. Wrong answers got a spoken model to repeat; correct answers earned praise with tokens or snacks."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will use \"no\", \"not\", \"don't\" and \"isn't\" correctly to refuse items and to say what something is not, including with untaught items, with different adults.",
+      "teachingProcedure": "1. **Make sure \"no\" is solid.** The learner should say \"no\" when offered something they do not want and when shown a wrong label (\"Is this a dog?\" for a cat). Shillingsburg et al. (2009) found these must be taught separately; see the Yes and no program.\n2. **Expand \"no\" to \"not\".** After a correct \"no\" to \"Is this a dog?\", ask \"What is it not?\" or model \"Not a dog\" ⚑.\n3. **Teach \"don't want\" for refusals.** When offering a non-preferred item, model \"I don't want ___\" and remove the item when the learner says it ⚑.\n4. **Teach \"isn't\" in sentences.** Show a picture and say a wrong label; model \"That isn't a dog, it's a cat\" ⚑.\n5. **Teach in several small sets.** Use a few items per set and test untaught items before adding another set; Speckman et al. (2012) found several sets were needed before a word form showed up in new examples ⚑.",
+      "promptingStrategy": "- Full spoken model of the answer, faded to the first sound, then no help (Shillingsburg et al., 2009).\n- Spoken model of the whole phrase to repeat (Speckman et al., 2012).",
+      "errorCorrection": "- After an error, model the correct answer, have the learner repeat it, and present the trial again (Shillingsburg et al., 2009; Speckman et al., 2012) ⚑.",
+      "reinforcement": "- For refusals, removing the unwanted item is the natural reinforcer (Shillingsburg et al., 2009, for \"no\" to offered items).\n- Praise and preferred items or tokens for correct answers on labeling trials (Speckman et al., 2012).",
+      "generalization": "- Test untaught items after each set (Speckman et al., 2012).\n- Practice in each situation (refusing, labeling, facts) separately, as \"no\" did not spread across situations in Shillingsburg et al. (2009).\n- Use at meals, during books and with different adults ⚑."
+    },
+    {
       "id": "prog-personal-information-001",
       "title": "Personal Information",
       "slug": "personal-information",
@@ -2379,6 +2623,158 @@
       "errorCorrection": "Used mainly from Phase III onward, when the learner gives the wrong picture or chooses incorrectly:\n1. Show or point to the correct picture (model).\n2. Prompt the learner to give it (point or light physical prompt).\n3. Give praise for the prompted response, but not the item.\n4. Have the learner switch to a brief, unrelated task (a \"switch\" step), then give a new opportunity right away for an independent exchange.\n5. Deliver the item and praise when the learner exchanges independently.\nAfter 3 to 4 errors in a row, simplify (fewer pictures or move pictures farther apart) `[PLACEHOLDER: confirm threshold]`.",
       "reinforcement": "- Deliver the requested item **immediately** (within about 1 to 2 seconds) after each exchange, paired with naming the item (\"Ball!\").\n- Keep reinforcement natural to the request: the learner gets what they asked for.\n- Use small portions or short access so that many learning opportunities fit into a session.\n- In Phase VI (comments), use social reinforcement (praise, shared excitement) instead of tangible items.\n- If the learner says the word vocally at any point, provide the item enthusiastically (vocal speech is welcome but not required).",
       "generalization": "- Practice with multiple communication partners (therapists, caregivers, teachers, peers).\n- Practice in multiple settings (home, school, community, snack time, play).\n- Rotate items and pictures often; add new vocabulary as preferences change.\n- Have the communication book available all day, not only during sessions.\n- **Requesting from peers (Kodak et al., 2012) ⚑.** Once the learner exchanges with adults (Phase III), give a peer the wanted items. Teach the peer to take the card and hand over the item. If the learner hands the card to an adult, the adult waits 5 s without responding, then guides the learner to the peer silently. Give 10 s with the item, then return it to the peer. Then move the peer farther away, try a new peer, and finally a peer who is playing with their back turned.\n- Train caregivers to respond consistently to exchanges at home. Ben Chaabane et al. (2009) taught mothers with written steps, explanation, modeling, practice and feedback. Mothers ran sessions once they were 90% accurate on 3 practice trials in a row, and were retrained if accuracy fell below 80%.\n- **Extension: asking when the picture is missing (Ben Chaabane et al., 2009) ⚑.** Once the learner can pick among pictures (Phase III), teach them to ask with describing cards: color first, then shape, then what it's for.\n  - **Setup:** put a wanted item and a neutral item out, each with its describing card.\n  - **Right card:** give a small piece or short access to the item, and name the feature (\"You asked with brown!\").\n  - **Reaches without a card:** guide the learner's hand to the right card, then give the item.\n  - **Neutral card:** hand over the neutral item, then guide the right card.\n  - **Two errors in a row:** guide the right card on the next try.\n  - **Move on** to the next card type after 3 probe sessions in a row at 85% or more.\n  - **Avoid overuse:** if the learner keeps using the same card for the same item, remove that card for a while.\n- Probe maintenance at 2 and 4 weeks after mastery `[PLACEHOLDER]`. The PECS meta-analysis found that only about half of the single-case studies checked maintenance or generalization, and one large study saw gains fade after teaching stopped, so plan for both explicitly (Flippin et al., 2010).\n- Run at least one probe with a new partner (for example a teacher or caregiver) and one in a new setting, without extra prompts. In the studies that tested a new partner, learners kept exchanging at near-training levels, while a home probe after school-only teaching showed very few requests (Flippin et al., 2010) ⚑."
+    },
+    {
+      "id": "prog-plurals-001",
+      "title": "Plurals",
+      "slug": "plurals",
+      "domain": "Language",
+      "subsection": "Grammar & sentences",
+      "skillType": [
+        "Tact"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Linguistic Structure",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to say one or more than one correctly (\"cat\" vs. \"cats\", \"mouse\" vs. \"mice\") by teaching the ending across many sets of examples.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Names many objects and pictures (tact)",
+        "Repeats short phrases when asked (echoic)",
+        "Counts or tells one from many (matching or listener) ⚑"
+      ],
+      "materials": [
+        "Picture pairs (one item / several of the same item), or real objects, grouped into sets",
+        "A list of regular plurals (-s, -es) and a short list of irregular plurals",
+        "Preferred items or tokens",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review, following Speckman et al. (2012): 90% correct over 2 sessions or 100% in 1 session for each taught set, then correct plurals on untaught pictures.",
+      "targets": [
+        "Regular plurals with -s (cats, cups, cars) ⚑",
+        "Regular plurals with -es (boxes, buses) ⚑",
+        "Common irregular plurals (mice, feet, children) ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Speckman, J., Greer, R. D., & Rivera-Valdes, C.",
+          "year": "2012",
+          "title": "Multiple exemplar instruction and the emergence of generative production of suffixes as autoclitic frames",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "28",
+          "issue": "1",
+          "pages": "83–99",
+          "doi": "10.1007/BF03393109",
+          "pmid": "22754106",
+          "pmcid": "PMC3363397",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22754106/",
+          "role": "Primary study",
+          "summary": "Six preschoolers with and without language delays were taught to name a feature in a picture (\"long\") and then the \"-er\" form when shown a contrasting picture (\"longer\"). Teaching just one example did not lead to new \"-er\" words. Teaching several sets of examples, including irregular and made-up words, led to correct \"-er\" words for untaught pictures. Wrong answers got a spoken model to repeat; correct answers earned praise with tokens or snacks."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will name single items and groups of items with the correct singular or plural word, including untaught words, with different materials and adults.",
+      "teachingProcedure": "1. **Test first.** Show single and group pictures with \"What do you see?\" and no help. Note which plurals are already correct and pick untaught pictures to check later ⚑.\n2. **Make several small sets.** Group targets into sets of a few picture pairs each. Speckman et al. (2012) found that teaching a single example did not lead to new correct words; teaching several sets did. Apply the same idea here ⚑.\n3. **Present one, then many.** Show a single item and have the learner name it (\"cat\"), then show the group and ask again (\"cats\"). This mirrors the feature-then-contrast trial in Speckman et al. (2012) ⚑.\n4. **Teach one set to mastery, then test.** After each set, check untaught pictures without help before teaching the next set (Speckman et al., 2012).\n5. **Add more sets until untaught words are correct.** Include a few made-up words (e.g., \"one wug, two...\") to check that the learner uses the ending and is not just memorizing (Speckman et al., 2012 used made-up words for \"-er\") ⚑.\n6. **Teach irregular plurals as separate words.** Teach them as their own targets after the regular ending is solid ⚑.",
+      "promptingStrategy": "- Spoken model of the full word (\"cats\") for the learner to repeat (Speckman et al., 2012).\n- Fade by modeling only the ending sound or by waiting a few seconds before the model ⚑.",
+      "errorCorrection": "- After an error, model the correct word, have the learner repeat it, and present the trial again (Speckman et al., 2012).",
+      "reinforcement": "- Praise with tokens or small snacks for correct answers (Speckman et al., 2012).",
+      "generalization": "- Test untaught and made-up words after every set (Speckman et al., 2012).\n- Use plurals in requests (\"I want two cookies\") and during books and play ⚑."
+    },
+    {
+      "id": "prog-possessives-001",
+      "title": "Possessives",
+      "slug": "possessives",
+      "domain": "Language",
+      "subsection": "Grammar & sentences",
+      "skillType": [
+        "Tact",
+        "Listener"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Linguistic Structure",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to say who something belongs to, with \"'s\" (\"Mom's cup\") and with \"mine\" and \"yours\".",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Names familiar people and objects (tact)",
+        "Repeats short phrases when asked (echoic)",
+        "Speaks in short sentences ⚑"
+      ],
+      "materials": [
+        "Objects that clearly belong to the learner, the instructor and other familiar people (backpack, coat, cup), with a second set for generalization",
+        "Photos of familiar people with their belongings ⚑",
+        "Preferred items or tokens",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: for mine/yours, 100% correct across 3 consecutive 12-trial sessions, mixing listener and speaker trials (Morgenstern et al., 2019); for 's, 90% over 2 sessions or 100% in 1 for each set (Speckman et al., 2012).",
+      "targets": [
+        "mine / yours (Morgenstern et al., 2019)",
+        "Name + 's for familiar people (\"Mom's cup\", \"Sam's shoe\") ⚑",
+        "'s with new names and objects (untaught) ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Morgenstern, B. D., Causin, K. G., & Weinlein, J. L.",
+          "year": "2019",
+          "title": "Teaching pronouns to individuals with autism",
+          "journal": "Behavioral Interventions",
+          "volume": "34",
+          "issue": "4",
+          "pages": "525–533",
+          "doi": "10.1002/bin.1685",
+          "url": "https://doi.org/10.1002/bin.1685",
+          "role": "Primary study",
+          "summary": "A 16-year-old with autism learned four pronoun pairs (mine/yours, I/you, me/you, my/your). Listener and speaker trials were mixed in each 12-trial session. She started with two fully prompted sessions, then moved to a 3-s prompt delay. Speaker prompts were written answers, so she never heard the wrong pronoun. Each pair reached 100% over 3 sessions and carried over to new materials, a new adult and a new room. The authors note it is one step toward everyday use, not a full curriculum."
+        },
+        {
+          "authors": "Speckman, J., Greer, R. D., & Rivera-Valdes, C.",
+          "year": "2012",
+          "title": "Multiple exemplar instruction and the emergence of generative production of suffixes as autoclitic frames",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "28",
+          "issue": "1",
+          "pages": "83–99",
+          "doi": "10.1007/BF03393109",
+          "pmid": "22754106",
+          "pmcid": "PMC3363397",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22754106/",
+          "role": "Primary study",
+          "summary": "Six preschoolers with and without language delays were taught to name a feature in a picture (\"long\") and then the \"-er\" form when shown a contrasting picture (\"longer\"). Teaching just one example did not lead to new \"-er\" words. Teaching several sets of examples, including irregular and made-up words, led to correct \"-er\" words for untaught pictures. Wrong answers got a spoken model to repeat; correct answers earned praise with tokens or snacks."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will say who items belong to, using \"mine\", \"yours\" and a name with \"'s\", including for untaught people and objects, with different materials and adults.",
+      "teachingProcedure": "1. **Teach mine/yours with the Pronouns program.** \"Mine/yours\" is taught in the Pronouns program, following Morgenstern et al. (2019). Use that procedure here or check it is mastered before moving on.\n2. **Set up clear ownership.** Use items that obviously belong to one person (the learner's backpack, the instructor's coat) (Morgenstern et al., 2019).\n3. **Mix listener and speaker trials.** Listener: \"Give me Mom's cup.\" Speaker: hold an item and ask \"Whose is this?\" for \"Mom's\" or \"Mom's cup\" (Morgenstern et al., 2019 mixed both trial types for pronouns) ⚑.\n4. **Start errorless, then add a delay.** Prompt every trial right away for the first sessions, then wait about 3 seconds before prompting (Morgenstern et al., 2019).\n5. **Teach \"'s\" in several small sets.** Use a few people and items per set, then test untaught names and items before adding another set. Speckman et al. (2012) found several sets were needed before an ending showed up in new words ⚑.",
+      "promptingStrategy": "- Spoken or written model of the answer (\"Mom's cup\") (Morgenstern et al., 2019 used written prompts so the learner never heard the wrong pronoun).\n- Spoken model of the full phrase for the learner to repeat (Speckman et al., 2012).\n- Fade with a 3-second delay (Morgenstern et al., 2019).",
+      "errorCorrection": "- After an error, give the correct answer for the learner to repeat and present the trial again (Speckman et al., 2012; Morgenstern et al., 2019) ⚑.",
+      "reinforcement": "- Praise and preferred items or tokens for correct answers (Morgenstern et al., 2019; Speckman et al., 2012).",
+      "generalization": "- New materials, a different adult and a different room (Morgenstern et al., 2019).\n- Untaught people and items with \"'s\" (Speckman et al., 2012) ⚑.\n- Natural chances: clean-up (\"Whose shoe is this?\"), snack, family photos ⚑."
     },
     {
       "id": "prog-prepositions-001",
@@ -3464,6 +3860,92 @@
       "errorCorrection": "Conine et al. (2023), after a retelling that did not meet the goal:\n1. Go through the book with the pages showing and have the learner retell each page.\n2. Go through again with blank sheets covering the targeted pages; wait 5 s, and lift the sheet to prompt if needed, until the learner tells those pages without the book.",
       "reinforcement": "- Praise for each event told and each correct answer.\n- A preferred item when the learner retells at least one page (early on) or meets the current page goal (bigger amount); a smaller amount after correction (Conine et al., 2023).",
       "generalization": "- New stories, including real children's books (Henry et al., 2023)\n- Caregivers reading at home with planned stop-and-ask points (Henry et al., 2023)\n- Telling about their own day is covered in \"Telling about the past\" (Answering & conversation)\n- Delay probes (next day, a week later) (Conine et al., 2023)"
+    },
+    {
+      "id": "prog-verb-tense-001",
+      "title": "Verb tense",
+      "slug": "verb-tense",
+      "domain": "Language",
+      "subsection": "Grammar & sentences",
+      "skillType": [
+        "Tact",
+        "Intraverbal"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Linguistic Structure",
+          "level": "2-3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to describe actions happening now (\"baby walking\"), then actions that already happened (\"jumped\") and will happen (\"will jump\").",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Names many objects and common actions (tact)",
+        "Repeats short phrases when asked (echoic)",
+        "For past and future, answers simple questions about what just happened (intraverbal) ⚑"
+      ],
+      "materials": [
+        "Toys, pictures or short videos of actions",
+        "Toy and action grid (rows of toys, columns of actions) for -ing phrases",
+        "Preferred items or tokens",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 80% correct over 2 sessions for -ing phrases (Jimenez-Gomez et al., 2019); 90% over 2 sessions or 100% in 1 for each past-tense set (Speckman et al., 2012).",
+      "targets": [
+        "Action happening now with -ing (\"baby walking\", \"dog eating\") (Jimenez-Gomez et al., 2019)",
+        "Regular past tense with -ed (\"jumped\", \"washed\") ⚑",
+        "Common irregular past tense (\"ate\", \"ran\", \"fell\") ⚑",
+        "Future (\"will jump\", \"going to eat\") ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Jimenez-Gomez, C., Rajagopal, S., Nastri, R., & Chong, I. M.",
+          "year": "2019",
+          "title": "Matrix training for expanding the communication of toddlers and preschoolers with autism spectrum disorder",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "12",
+          "issue": "2",
+          "pages": "375–386",
+          "doi": "10.1007/s40617-019-00346-5",
+          "pmid": "31976242",
+          "pmcid": "PMC6745588",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31976242/",
+          "role": "Replication",
+          "summary": "Three young boys with autism learned new play actions with toys they could already name, both to say them (\"baby walking\" when asked \"What is it doing?\") and to act them out on request (\"Show me baby walking\"). A 6 × 6 grid of toys and actions was used, teaching only the diagonal. Prompts were faded from 0 s to 2, 3 and 5 s. All three learned the taught pairs and used some untaught pairs, and later grids needed less teaching."
+        },
+        {
+          "authors": "Speckman, J., Greer, R. D., & Rivera-Valdes, C.",
+          "year": "2012",
+          "title": "Multiple exemplar instruction and the emergence of generative production of suffixes as autoclitic frames",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "28",
+          "issue": "1",
+          "pages": "83–99",
+          "doi": "10.1007/BF03393109",
+          "pmid": "22754106",
+          "pmcid": "PMC3363397",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22754106/",
+          "role": "Primary study",
+          "summary": "Six preschoolers with and without language delays were taught to name a feature in a picture (\"long\") and then the \"-er\" form when shown a contrasting picture (\"longer\"). Teaching just one example did not lead to new \"-er\" words. Teaching several sets of examples, including irregular and made-up words, led to correct \"-er\" words for untaught pictures. Wrong answers got a spoken model to repeat; correct answers earned praise with tokens or snacks."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will describe actions that are happening now, that already happened and that will happen with the correct verb form, including untaught verbs, with different materials and adults.",
+      "teachingProcedure": "1. **Build a toy and action grid for -ing.** Use toys and actions the learner can already name. Teach the pairs along the diagonal (\"What is it doing?\" \"Baby walking\") and test the rest (Jimenez-Gomez et al., 2019).\n2. **Teach -ing pairs with a growing delay.** Start with an immediate spoken model, then wait 2, 3 and 5 seconds before the model as the learner succeeds (Jimenez-Gomez et al., 2019).\n3. **Move to past tense after the action ends.** Do an action (\"jump\"), stop, and ask \"What did you do?\" for \"jumped\" ⚑.\n4. **Teach past tense in several small sets.** Speckman et al. (2012) found that teaching a single example of an ending did not lead to new words; teaching several sets did. Apply this to \"-ed\": teach a set, test untaught verbs, then add another set ⚑.\n5. **Teach irregular past forms as their own words.** Add them after \"-ed\" is steady, a few at a time ⚑.\n6. **Add future last.** Before an action, ask \"What will you do?\" for \"will jump\" or \"going to jump\" ⚑.",
+      "promptingStrategy": "- Spoken model of the whole phrase, faded with a growing delay (Jimenez-Gomez et al., 2019).\n- Spoken model of the target word for past-tense trials (Speckman et al., 2012).",
+      "errorCorrection": "- After an error, model the correct phrase, have the learner repeat it, then present the next trial (Speckman et al., 2012; Jimenez-Gomez et al., 2019).",
+      "reinforcement": "- Praise and preferred items or tokens for correct answers (Jimenez-Gomez et al., 2019; Speckman et al., 2012).",
+      "generalization": "- Test untaught grid pairs and untaught verbs after each set (Jimenez-Gomez et al., 2019; Speckman et al., 2012).\n- Ask about real events (\"What did you eat?\" after snack) ⚑."
     },
     {
       "id": "prog-what-things-do-and-have-001",

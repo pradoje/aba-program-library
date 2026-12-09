@@ -1,0 +1,108 @@
+---
+id: prog-negatives-001
+title: Negatives
+slug: negatives
+domain: Language
+subsection: Grammar & sentences
+skillType:
+- Mand
+- Tact
+- Intraverbal
+assessmentTags:
+- tool: VB-MAPP
+  area: Linguistic Structure
+  level: "3"
+- tool: Vineland-3
+  domain: Communication
+  subdomain: Expressive
+summary: Teaches the learner to say what something is not, or what they do not want, starting with "no" and moving to "not", "don't" and "isn't".
+disclaimer: Run under the supervision of a BCBA.
+prerequisites:
+- Answers yes and no (see the Yes and no program)
+- Names many objects, colors and actions (tact)
+- Speaks in short sentences ⚑
+materials:
+- Preferred and non-preferred items
+- Pictures of objects, colors and actions
+- Preferred items or tokens
+- Data sheet (trial-by-trial and probe), pen or app
+masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 90% correct over 2 sessions or 100% in 1 for each set (Speckman et al., 2012), then correct on untaught items."
+targets:
+- '"No" to offered items and wrong labels (Shillingsburg et al., 2009)'
+- '"Not" in short phrases ("not a dog", "not red") ⚑'
+- '"Don''t want" for refusing items ("I don''t want juice") ⚑'
+- '"Isn''t" in full sentences ("That isn''t a cat") ⚑'
+sources:
+- authors: Shillingsburg, M. A., Kelley, M. E., Roane, H. S., Kisamore, A., & Brown, M. R.
+  year: 2009
+  title: "Evaluation and training of yes–no responding across verbal operants"
+  journal: Journal of Applied Behavior Analysis
+  volume: "42"
+  issue: "2"
+  pages: 209–223
+  doi: 10.1901/jaba.2009.42-209
+  pmid: "19949510"
+  pmcid: PMC2695327
+  url: "https://pubmed.ncbi.nlm.nih.gov/19949510/"
+  role: Primary study
+  summary: Three boys with autism (about 3 to 7 years old) were taught to say yes and no in three situations, when offered a food ("Do you want...?"), about a picture ("Is this a dog?") and about a fact ("Does a dog say moo?"). Teaching used a full spoken model of the answer, then just the first sound, then no help. Learning one item usually spread to other items of the same kind, but learning yes or no in one situation did not spread to the other situations. Each had to be taught, and fact questions needed the most teaching.
+- authors: Speckman, J., Greer, R. D., & Rivera-Valdes, C.
+  year: 2012
+  title: Multiple exemplar instruction and the emergence of generative production of suffixes as autoclitic frames
+  journal: The Analysis of Verbal Behavior
+  volume: "28"
+  issue: "1"
+  pages: 83–99
+  doi: 10.1007/BF03393109
+  pmid: "22754106"
+  pmcid: PMC3363397
+  url: "https://pubmed.ncbi.nlm.nih.gov/22754106/"
+  role: Primary study
+  summary: Six preschoolers with and without language delays were taught to name a feature in a picture ("long") and then the "-er" form when shown a contrasting picture ("longer"). Teaching just one example did not lead to new "-er" words. Teaching several sets of examples, including irregular and made-up words, led to correct "-er" words for untaught pictures. Wrong answers got a spoken model to repeat; correct answers earned praise with tokens or snacks.
+status: draft
+reviewedBy: "[PLACEHOLDER]"
+reviewedDate: "[PLACEHOLDER]"
+version: "0.1"
+---
+
+> **Run under the supervision of a BCBA.**
+
+## Goal
+
+The learner will use "no", "not", "don't" and "isn't" correctly to refuse items and to say what something is not, including with untaught items, with different adults.
+
+## Teaching procedure
+
+1. **Make sure "no" is solid.** The learner should say "no" when offered something they do not want and when shown a wrong label ("Is this a dog?" for a cat). Shillingsburg et al. (2009) found these must be taught separately; see the Yes and no program.
+2. **Expand "no" to "not".** After a correct "no" to "Is this a dog?", ask "What is it not?" or model "Not a dog" ⚑.
+3. **Teach "don't want" for refusals.** When offering a non-preferred item, model "I don't want ___" and remove the item when the learner says it ⚑.
+4. **Teach "isn't" in sentences.** Show a picture and say a wrong label; model "That isn't a dog, it's a cat" ⚑.
+5. **Teach in several small sets.** Use a few items per set and test untaught items before adding another set; Speckman et al. (2012) found several sets were needed before a word form showed up in new examples ⚑.
+
+## Prompting strategy
+
+- Full spoken model of the answer, faded to the first sound, then no help (Shillingsburg et al., 2009).
+- Spoken model of the whole phrase to repeat (Speckman et al., 2012).
+
+## Error correction
+
+- After an error, model the correct answer, have the learner repeat it, and present the trial again (Shillingsburg et al., 2009; Speckman et al., 2012) ⚑.
+
+## Reinforcement
+
+- For refusals, removing the unwanted item is the natural reinforcer (Shillingsburg et al., 2009, for "no" to offered items).
+- Praise and preferred items or tokens for correct answers on labeling trials (Speckman et al., 2012).
+
+## Generalization
+
+- Test untaught items after each set (Speckman et al., 2012).
+- Practice in each situation (refusing, labeling, facts) separately, as "no" did not spread across situations in Shillingsburg et al. (2009).
+- Use at meals, during books and with different adults ⚑.
+
+## Notes for reviewers
+
+_Not published. Remove or resolve these before the program is marked reviewed._
+
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
+- **Evidence gap:** no behavioral study teaching "not", "don't" or "isn't" was found in PMC searches on 2026-12-09. Shillingsburg et al. (2009) supports "no" only; later steps apply the multiple-exemplar method of Speckman et al. (2012) and are marked ⚑.
