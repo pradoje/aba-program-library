@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": "f2877d560962",
+  "contentVersion": "0c57139ddefd",
   "programs": [
     {
       "id": "prog-answering-wh-questions-001",
@@ -4788,6 +4788,95 @@
       "generalization": "- Several different peers, picked at random or rotated (Francis et al., 2020)\n- New toys and activities (play dough, blocks, pretend food, construction toys)\n- Other adults and other areas of the classroom or home\n- Free play without the \"Do what (name) is doing\" cue ⚑\n- Maintenance probes at [PLACEHOLDER: intervals] ⚑"
     },
     {
+      "id": "prog-emotions-001",
+      "title": "Emotions",
+      "slug": "emotions",
+      "domain": "Social",
+      "subsection": "Understanding others",
+      "skillType": [
+        "Tact",
+        "Social"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Tact",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Interpersonal Relationships"
+        }
+      ],
+      "summary": "Teaches the learner to name how someone might feel from what they can see (a bandage, tears, a pillow, knocked-down blocks) and from the situation, then to say how they themselves feel in the same situations.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Names common objects and actions (see Naming objects and pictures, Naming actions)",
+        "Repeats single words (see Repeating words and phrases)",
+        "Answers simple what questions"
+      ],
+      "materials": [
+        "Everyday items that go with feelings: a pillow (tired), a bandage (hurt), eye drops for pretend tears (sad), blocks to knock down (mad) (Belisle et al., 2020)",
+        "Short video clips or role plays of feelings in context (a person crying at a wedding, a coach shouting at a game) for older learners (Schmick et al., 2018)",
+        "Photos and picture books with clear feelings ⚑",
+        "Token board and backup rewards",
+        "Data sheet or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: names the feeling correctly without prompts on 80% or more of trials for 3 blocks in a row (Schmick et al., 2018), including untrained items, situations and people.",
+      "targets": [
+        "Names happy, sad, mad and tired from clear cues (a person or a picture)",
+        "Names a feeling from what goes with it (bandage = hurt, pillow = tired) (Belisle et al., 2020)",
+        "Names feelings in context, such as happy tears at a wedding or an excited shout at a game (Schmick et al., 2018)",
+        "Names more feelings (scared, excited, surprised, frustrated) ⚑",
+        "Says how they feel in the same situations ⚑",
+        "Points to the person who feels a named way (listener version) ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Belisle, J., Dixon, M. R., Alholai, A., Ellenberger, L., Stanley, C., & Galliford, M.",
+          "year": "2020",
+          "title": "Teaching children with autism to tact the private events of others",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "13",
+          "issue": "1",
+          "pages": "169–173",
+          "doi": "10.1007/s40617-019-00334-9",
+          "pmid": "32231977",
+          "pmcid": "PMC7070128",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7070128/",
+          "role": "Primary study",
+          "summary": "Three autistic boys (5 to 10 years) who could name objects and repeat words were shown an adult with a visible cue, such as a bandage on the hand, head on a pillow, pretend tears, or knocking down blocks, and asked \"How might I be feeling right now?\" Correct answers (hurt, tired, sad, mad) earned praise and a token. Misses got a full spoken model, then only the first sound on later trials. All three went from almost no correct answers to mastery in 6 to 8 blocks of 8 trials."
+        },
+        {
+          "authors": "Schmick, A. M., Stanley, C. R., & Dixon, M. R.",
+          "year": "2018",
+          "title": "Teaching children with autism to identify private events of others in context",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "11",
+          "issue": "4",
+          "pages": "400–405",
+          "doi": "10.1007/s40617-018-0214-3",
+          "pmid": "30538915",
+          "pmcid": "PMC6269396",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6269396/",
+          "role": "Primary study",
+          "summary": "Three autistic teenagers (13 to 17 years) watched short video clips where the same action means different feelings in different places, such as crying at a wedding (happy) versus crying at a game (angry). They were taught to describe what was happening and how someone in that situation might feel, with praise for correct answers and a model to repeat after errors. Untaught questions, such as naming the feeling straight from the clip or saying where someone was from a feeling and action, then also improved. One teen needed teaching with extra clips. Gains mostly held at a 2-week check."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will name how others might feel from what they can see and from the situation, and will say how they feel themselves, with people, pictures and real events.",
+      "teachingProcedure": "1. **Pick feelings and cues.** Start with 4 feelings that have clear, visible cues (tired, hurt, sad, mad). Choose one everyday cue for each (Belisle et al., 2020).\n2. **Baseline.** Show the cue (put on a bandage, rest your head on a pillow) without saying \"ouch\" or acting it out, and ask \"How might I be feeling right now?\" Wait 3–5 s. Mix all four cues, two of each per 8-trial block. No prompts or feedback (Belisle et al., 2020).\n3. **Teach with most-to-least prompts.** Show the cue, ask, and wait 5 s. If wrong or no answer, model the full word and have the learner repeat it. On the next misses, give only the first sound (\"ti...\"), and go back to the full word if needed. Give a token and praise only for unprompted answers (Belisle et al., 2020).\n4. **Add pictures and real moments.** Once the learner meets mastery with the adult, use photos, books and real events (a classmate who fell, a sibling who is laughing) ⚑.\n5. **Teach feelings in context (older or advanced learners).** Show short clips or role plays where the same action means different feelings in different places. First teach \"What is happening?\", then \"If someone is (crying at a wedding), how might they feel?\" (Schmick et al., 2018).\n6. **Test untaught questions.** Without teaching, check whether the learner can name the feeling straight from the clip, and answer \"I felt happy and I was crying, where was I?\" (Schmick et al., 2018).\n7. **Use more examples if needed.** If untaught questions stay low, teach a few new clips with other feelings (scared, excited), then test again (Schmick et al., 2018).\n8. **Connect to the learner's own feelings.** In the same situations, ask \"How do you feel?\" and accept the learner's own answer. See also Telling how they feel (Language) for body sensations ⚑.",
+      "promptingStrategy": "- Most-to-least spoken prompts: full word, then first sound (Belisle et al., 2020).\n- In context clips: state the answer and have the learner repeat it after an error (Schmick et al., 2018).\n- Keep the cue clear and silent at first; do not add \"ouch\" or acted faces until the learner names the cue alone (Belisle et al., 2020).",
+      "errorCorrection": "- Wrong or no answer within 5 s: give the prompt, require a repeat, and praise without a token (Belisle et al., 2020).\n- Repeated errors on one feeling: go back to the full model on the next trial (Belisle et al., 2020).\n- Lists several feelings or asks \"Are you sad?\": score as incorrect and model one word (Belisle et al., 2020).",
+      "reinforcement": "- Praise and a token for each unprompted answer; 8 tokens buy 5 minutes with a liked toy (Belisle et al., 2020).\n- Praise for correct answers and a chosen item after each block (Schmick et al., 2018).\n- Bigger rewards for a learner who stops cooperating, as was needed for one teen in Schmick et al. (2018).",
+      "generalization": "- New items and cues for the same feeling ⚑\n- New clips, places and feelings (Schmick et al., 2018)\n- Real people and real events at home and school ⚑\n- Maintenance probes at [PLACEHOLDER: intervals]; Schmick et al. (2018) checked at 2 weeks"
+    },
+    {
       "id": "prog-following-a-point-or-look-001",
       "title": "Following a Point or Look (Responding to Joint Attention)",
       "slug": "following-a-point-or-look",
@@ -5260,6 +5349,96 @@
       "errorCorrection": "- No phrase before the model: give the model; reinforce the imitation but score it as prompted (Matson et al., 1990).\n- Reaching or grabbing for the item: hold it until the end of the wait, then model (Matson et al., 1990).\n- Missed phrase in a role-play task: mark it \"needs work\" on the feedback sheet and practice again in the next task (Yamamoto & Isawa, 2020).",
       "reinforcement": "- The requested item, a small treat and praise, with food thinned to an intermittent schedule (Matson et al., 1990).\n- If a learner does not improve after several trials, add a second, stronger reward; Matson et al. (1990) added a picture book for one child.\n- Positive marks on the feedback sheet (Yamamoto & Isawa, 2020).\n- Break time or tokens if needed (Hood et al., 2017).",
       "generalization": "- New items (Matson et al., 1990)\n- New tasks, people and the real workplace or classroom (Yamamoto & Isawa, 2020)\n- New adults and peers (Hood et al., 2017)\n- Home and community, with caregivers using the same wait-then-model method ⚑\n- Maintenance probes at [PLACEHOLDER: intervals]"
+    },
+    {
+      "id": "prog-perspective-taking-001",
+      "title": "Perspective-taking",
+      "slug": "perspective-taking",
+      "domain": "Social",
+      "subsection": "Understanding others",
+      "skillType": [
+        "Social",
+        "Intraverbal"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Social Behavior & Social Play",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Interpersonal Relationships"
+        }
+      ],
+      "summary": "Teaches the learner to tell what another person knows and how (because they can see, hear, feel, taste or smell it), and how someone will feel and why when they do or do not get what they want.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Speaks in full sentences",
+        "Names basic emotions (see Emotions)",
+        "Answers \"What do you see/hear?\" for themselves and others",
+        "Answers why questions and understands pronouns and \"don't\"",
+        "Answers \"What does (person) want?\""
+      ],
+      "materials": [
+        "Everyday items for each sense (a song in headphones, a damp towel, a candle, a snack with no package) (St. Clair et al., 2023)",
+        "A bank of 2–3 sentence stories about someone who gets or does not get what they want or do not want (Persicke et al., 2023)",
+        "Family members, classmates or staff to act as the other person",
+        "Rewards the learner picks before each session",
+        "Data sheet or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: answers both the main and the why question correctly on 80% or more of trials, with new items, stories and people, for 3 sessions in a row.",
+      "targets": [
+        "Says whether a person knows something and how (\"Yes, because she can hear it\") (St. Clair et al., 2023)",
+        "Says when a person does not know something and why (\"No, because he can't see it\") (St. Clair et al., 2023)",
+        "Answers for themselves, the adult and other people",
+        "Predicts how someone will feel when they get or do not get what they want, and why (Persicke et al., 2023)",
+        "Uses what others want during play (offers the toy a friend wanted) ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "St. Clair, M., Najdowski, A. C., Welsh, F., Simchoni, L., Milne, C. M., Fullen, J. A., Acuña, B., & Suarez, V. D.",
+          "year": "2023",
+          "title": "Teaching children with autism to identify known and unknown information across self and others",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "16",
+          "issue": "3",
+          "pages": "837–848",
+          "doi": "10.1007/s40617-022-00768-8",
+          "pmid": "37680330",
+          "pmcid": "PMC10480121",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10480121/",
+          "role": "Primary study",
+          "summary": "Three autistic children (6 to 11 years) were taught at home or school to say whether a person knew something, such as that music was playing, and how they knew it (seeing, hearing, feeling, tasting or smelling). A different item was used each trial, and the other person sensed it while the child could not. Teaching used a rule at the start of sessions, many examples, error correction and a chosen reward for both answers correct. Training covered only the child and one adult. All three reached 80% or more correct, and did as well with family members and classmates who were never part of teaching."
+        },
+        {
+          "authors": "Persicke, A., Najdowski, A. C., Tarbox, J., & St. Clair, M.",
+          "year": "2023",
+          "title": "Teaching children with autism spectrum disorder desire-based emotion prediction and cause",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "16",
+          "issue": "3",
+          "pages": "826–836",
+          "doi": "10.1007/s40617-022-00765-x",
+          "pmid": "37680329",
+          "pmcid": "PMC10480360",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10480360/",
+          "role": "Primary study",
+          "summary": "Three autistic children (6 to 8 years) who spoke in full sentences and already named emotions heard short stories in which someone got, or did not get, something they wanted or did not want. They were asked how the person would feel and why. Teaching used a stated rule, a model in the first session, checks that the child had followed the story, least-to-most prompts (rule reminder, leading question, partial and full model), many story examples and rewards. All three learned to predict the feeling and give the reason, including for new stories. Using this in real play needed extra teaching during play."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will tell what other people know and how they know it, and predict how others will feel and why based on what they want, in real situations with familiar and new people.",
+      "teachingProcedure": "1. **Check prerequisites.** Make sure the learner can name the items used, answer \"What does (person) see/hear?\", use \"don't\", answer why questions, and say what someone wants (St. Clair et al., 2023; Persicke et al., 2023).\n2. **Baseline for knowing.** In real rooms, set up 20 trials where a person 6–8 ft away senses something the learner cannot (a song in headphones, a damp towel that does not look wet). Ask \"Does (name) know (information)?\" then \"How does (name) know?\" or \"Why doesn't (name) know?\" Mix people, senses, and known or unknown. No feedback (St. Clair et al., 2023).\n3. **Teach knowing with a rule and many examples.** Start each session with the rule: people know things because they can see, taste, feel, hear or smell them, and do not know when they cannot. Use only the learner and one adult in teaching, and a new item every trial. Give the chosen reward when both answers are right (St. Clair et al., 2023).\n4. **Drop the rule and thin rewards.** After one session at 80% or more, stop giving the rule at the start and use it only in error correction. When all five senses are mastered, check with a new person, then reward about every third correct trial (St. Clair et al., 2023).\n5. **Baseline for feelings from wants.** Read short stories for four cases: wants it and gets it, wants it and does not, does not want it and gets it, does not want it and does not. Ask \"How will (name) feel?\" and \"Why?\" (Persicke et al., 2023).\n6. **Teach feelings from wants.** For the first three sessions of each case, say the rule first (\"When someone wants something and gets it, they feel happy because they got what they wanted\"). Ask quick questions to check the learner followed the story. Model the answer the first time, then prompt from least to most (Persicke et al., 2023).\n7. **Add new stories.** After 80% or more with two stories, add two new ones, and test the first trial of each new story before teaching it (Persicke et al., 2023).\n8. **Teach in real play.** If the learner does not use the skill in play (for example, knowing which toy a friend wants), teach directly during play; this was needed in Persicke et al. (2023).",
+      "promptingStrategy": "- A spoken rule at the start of sessions, then only as a prompt (St. Clair et al., 2023; Persicke et al., 2023).\n- Least-to-most prompts: rule reminder, leading question (\"What did Sara want? Did she get it?\"), partial model, full model (Persicke et al., 2023).\n- Many different items and stories instead of repeating the same ones (St. Clair et al., 2023; Persicke et al., 2023).",
+      "errorCorrection": "- Wrong answer: give the rule, then prompt the correct answer and repeat the trial (St. Clair et al., 2023; Persicke et al., 2023).\n- Correct on one question but not the other: praise the correct part, but give the reward only when both are right (St. Clair et al., 2023).\n- Answers from their own view (says \"yes\" because they can hear it): make sure the learner cannot sense the item, then repeat ⚑ (St. Clair et al., 2023, controlled for this).",
+      "reinforcement": "- A chosen item and praise for both answers correct, thinned to about every third trial (St. Clair et al., 2023).\n- Tokens or activity schedules from the learner's current plan (Persicke et al., 2023).",
+      "generalization": "- New people: parents, siblings and classmates never used in teaching (St. Clair et al., 2023)\n- New items and new stories (St. Clair et al., 2023; Persicke et al., 2023)\n- Real play with peers; plan direct teaching there (Persicke et al., 2023)\n- Maintenance probes at [PLACEHOLDER: intervals]"
     },
     {
       "id": "prog-sharing-001",
