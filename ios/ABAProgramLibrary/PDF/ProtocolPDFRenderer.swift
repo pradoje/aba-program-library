@@ -6,7 +6,14 @@ import ProgramKit
 @MainActor
 enum ProtocolPDFRenderer {
     static func render(_ program: Program, exportDate: Date = .now) throws -> URL {
-        let html = ProtocolDocument.html(for: program, exportDate: exportDate, appName: AppConfig.appName)
+        try render([program], exportDate: exportDate)
+    }
+
+    /// One program -> `<slug>-protocol.pdf`; several -> one combined `progress-report-programs.pdf`.
+    static func render(_ programs: [Program], exportDate: Date = .now) throws -> URL {
+        let html = programs.count == 1
+            ? ProtocolDocument.html(for: programs[0], exportDate: exportDate, appName: AppConfig.appName)
+            : ProtocolDocument.combinedHTML(for: programs, exportDate: exportDate, appName: AppConfig.appName)
         let renderer = PageRenderer()
         renderer.addPrintFormatter(UIMarkupTextPrintFormatter(markupText: html), startingAtPageAt: 0)
 
@@ -22,9 +29,13 @@ enum ProtocolPDFRenderer {
 
         let folder = FileManager.default.temporaryDirectory.appendingPathComponent("Exports", isDirectory: true)
         try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
-        let url = folder.appendingPathComponent(program.pdfFileName)
+        let url = folder.appendingPathComponent(fileName(for: programs))
         try data.write(to: url, options: .atomic)
         return url
+    }
+
+    static func fileName(for programs: [Program]) -> String {
+        programs.count == 1 ? programs[0].pdfFileName : "progress-report-programs.pdf"
     }
 
     /// US Letter, 0.75 in margins, with a footer on every page.

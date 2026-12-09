@@ -1,9 +1,9 @@
 import SwiftUI
 import ProgramKit
 
-/// The four top-level sections. A tab bar on iPhone, a sidebar on iPad.
+/// The top-level sections. A tab bar on iPhone, a sidebar on iPad.
 enum AppSection: String, CaseIterable, Identifiable {
-    case search, browse, saved, about
+    case search, browse, saved, report, about
     var id: String { rawValue }
 
     var title: String {
@@ -11,6 +11,7 @@ enum AppSection: String, CaseIterable, Identifiable {
         case .search: "Search"
         case .browse: "Browse"
         case .saved: "Saved"
+        case .report: "Report"
         case .about: "About"
         }
     }
@@ -20,6 +21,7 @@ enum AppSection: String, CaseIterable, Identifiable {
         case .search: "magnifyingglass"
         case .browse: "square.grid.2x2"
         case .saved: "bookmark"
+        case .report: "list.bullet.clipboard"
         case .about: "info.circle"
         }
     }
@@ -59,6 +61,9 @@ struct TabRootView: View {
             SavedView()
                 .tabItem { Label(AppSection.saved.title, systemImage: AppSection.saved.systemImage) }
                 .tag(AppSection.saved)
+            ReportView()
+                .tabItem { Label(AppSection.report.title, systemImage: AppSection.report.systemImage) }
+                .tag(AppSection.report)
             AboutView()
                 .tabItem { Label(AppSection.about.title, systemImage: AppSection.about.systemImage) }
                 .tag(AppSection.about)

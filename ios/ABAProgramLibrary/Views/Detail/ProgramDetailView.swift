@@ -42,6 +42,7 @@ struct ProgramDetailView: View {
                     Image(systemName: "square.and.arrow.up")
                 }
                 .accessibilityLabel("Export protocol as PDF")
+                ReportToggleButton(program: program)
                 BookmarkButton(program: program)
             }
         }
