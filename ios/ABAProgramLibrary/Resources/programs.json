@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": "b25b9156d1ff",
+  "contentVersion": "2869fb17a323",
   "programs": [
     {
       "id": "prog-asking-for-a-break-or-saying-no-001",
@@ -483,11 +483,517 @@
       "reviewedDate": "[PLACEHOLDER]",
       "version": "0.1",
       "goal": "When the learner wants information they do not have (where something is, who has it, why something happened, what something is), they will ask a matching question, and will not ask when the information has already been given. This happens across people, routines and settings.",
-      "teachingProcedure": "1. **Teach one question word at a time.** \"Where\" and \"who\" fit missing-item routines; \"why\" fits surprising events (Lechago et al., 2010; Valentino et al., 2019) ⚑ order to be set by the BCBA.\n2. **\"Where?\" and \"Who?\" with a hidden item.**\n   - Teach routines the learner enjoys that need one item (e.g., a spoon).\n   - Hide the item. When the learner reaches that step, the target is \"Where is spoon?\". Answer with the location (\"It's in the green drawer\") and let them get it and finish (Lechago et al., 2010).\n   - For \"Who?\": when the learner asks \"Where?\", answer \"One of your teachers has it.\" The target is then \"Who has spoon?\" Answer with the person (\"Blue has the spoon\") (Lechago et al., 2010).\n   - Mix in completed routines with nothing missing, so the learner keeps enjoying the routines (Lechago et al., 2010).\n   - Add a control routine that does not need the item. If the learner asks about the spoon there, the question is not yet tied to needing it.\n3. **\"Why?\" with surprising events.**\n   - Create 6 scenarios with an odd event (work materials in a strange place, the adult in a silly hat). Each time, have a different interesting reason ready (\"Because I lost my keys and need to find them!\") (Valentino et al., 2019).\n   - Run sessions of 12 trials: on 6, give the reason right away (no need to ask); on 6, say nothing (Valentino et al., 2019).\n   - When the learner asks \"Why?\", give the reason and, where it fits, a fun activity linked to it.\n   - Mix these trials with other learning targets; never run two in a row.\n4. **Teach one scenario or routine at a time**, then test the others without teaching.",
+      "teachingProcedure": "1. **Teach one question word at a time.** \"Where\" and \"who\" fit missing-item routines; \"why\" fits surprising events (Lechago et al., 2010; Valentino et al., 2019) ⚑ order to be set by the BCBA.\n2. **\"Where?\" and \"Who?\" with a hidden item.**\n   - Teach routines the learner enjoys that need one item (e.g., a spoon).\n   - Hide the item. When the learner reaches that step, the target is \"Where is spoon?\". Answer with the location (\"It's in the green drawer\") and let them get it and finish (Lechago et al., 2010).\n   - For \"Who?\": when the learner asks \"Where?\", answer \"One of your teachers has it.\" The target is then \"Who has spoon?\" Answer with the person (\"Blue has the spoon\") (Lechago et al., 2010).\n   - Mix in completed routines with nothing missing, so the learner keeps enjoying the routines (Lechago et al., 2010).\n   - Add a control routine that does not need the item. If the learner asks about the spoon there, the question is not yet tied to needing it.\n3. **\"Why?\" with surprising events.**\n   - Create 6 scenarios with an odd event (work materials in a strange place, the adult in a silly hat). Each time, have a different interesting reason ready (\"Because I lost my keys and need to find them!\") (Valentino et al., 2019).\n   - Run sessions of 12 trials: on 6, give the reason right away (no need to ask); on 6, say nothing (Valentino et al., 2019).\n   - When the learner asks \"Why?\", give the reason and, where it fits, a fun activity linked to it.\n   - Mix these trials with other learning targets; never run two in a row.\n4. **Teach one scenario or routine at a time.** Move to the next only after the learner asks reliably in the current one.\n5. **Test the untaught scenarios or routines** without teaching, to see whether the question carries over before teaching each one directly.",
       "promptingStrategy": "- Echoic prompt of the full question at the moment the information is needed (0-s delay), then a short prompt delay: 2 s in Lechago et al. (2010), 3 s in Valentino et al. (2019) after the first two sessions.\n- Accept the key word as correct (\"Why?\") even if the full question was modeled (Valentino et al., 2019).\n- Do not praise the question itself; the answer is the reinforcer (Valentino et al., 2019) ⚑.",
       "errorCorrection": "- **No question within the delay:** model the question and answer once the learner copies it.\n- **Asks when the information was already given:** end the trial without answering (Valentino et al., 2019) or point back to what was said ⚑.\n- **Wrong question word** (\"Where?\" when \"Who?\" is needed): repeat the prior answer (\"One of your teachers has it\") and model the correct question.",
       "reinforcement": "- The answer and what it leads to (finding the spoon, finishing the routine, a fun activity) are the reinforcers.\n- Make the information genuinely useful or interesting; questions are only maintained when answers matter to the learner.",
       "generalization": "- Untaught routines and scenarios (both studies tested this)\n- Different adults and settings; in Lechago et al. (2010), questions generalized across different reasons for needing the item\n- Natural opportunities (a closed box, a new person, a lost shoe)\n- Maintenance probes (Valentino et al., 2019 ran them) at [PLACEHOLDER: intervals] ⚑"
+    },
+    {
+      "id": "prog-describing-pictures-001",
+      "title": "Describing Pictures and Scenes",
+      "slug": "describing-pictures",
+      "domain": "Language",
+      "subsection": "Naming things",
+      "skillType": [
+        "Tact"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Tact",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to describe what is happening in a picture or scene with a short phrase (\"dog eating\", \"girl jumping\"), building toward longer descriptions.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Names common objects, people and animals (see Naming Objects and Pictures)",
+        "Names some actions (see Naming Actions)",
+        "Copies 2–3 word phrases"
+      ],
+      "materials": [
+        "Pictures, photos or short videos showing one person or animal doing one action",
+        "Toy figures that can act out actions",
+        "Later, busier scenes and picture books ⚑",
+        "Preferred items for reinforcement",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: taught agent + action phrases correct without prompts for 2 consecutive sessions, then at least 80% correct on untaught combinations and on new pictures.",
+      "targets": [
+        "Who + action (\"boy running\")",
+        "Who + action + object (\"girl eating apple\") ⚑",
+        "Describing a scene with 2 or more phrases ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Frampton, S. E., Wymer, S. C., Hansen, B., & Shillingsburg, M. A.",
+          "year": "2016",
+          "title": "The use of matrix training to promote generative language with children with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "49",
+          "issue": "4",
+          "pages": "869–883",
+          "doi": "10.1002/jaba.340",
+          "pmid": "27469337",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27469337/",
+          "role": "Primary study",
+          "summary": "Five children with autism who already named some animals and actions separately learned to describe what an animal figure was doing (\"bear drinking\") when the adult acted it out and asked \"What's happening?\". Only the 3 combinations on the diagonal of a 3 × 3 grid were taught, with a 2-s wait, a spoken model, a check trial and a later re-check after errors. Four children then described the untaught combinations, including in a second grid; one child needed more grids."
+        },
+        {
+          "authors": "Jimenez-Gomez, C., Rajagopal, S., Nastri, R., & Chong, I. M.",
+          "year": "2019",
+          "title": "Matrix training for expanding the communication of toddlers and preschoolers with autism spectrum disorder",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "12",
+          "issue": "2",
+          "pages": "375–386",
+          "doi": "10.1007/s40617-019-00346-5",
+          "pmid": "31976242",
+          "pmcid": "PMC6745588",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31976242/",
+          "role": "Replication",
+          "summary": "Three young boys with autism learned new play actions with toys they could already name, both to say them (\"baby walking\" when asked \"What is it doing?\") and to act them out on request (\"Show me baby walking\"). A 6 × 6 grid of toys and actions was used, teaching only the diagonal. Prompts were faded from 0 s to 2, 3 and 5 s. All three learned the taught pairs and used some untaught pairs, and later grids needed less teaching."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will describe pictures, scenes and live events with phrases that name who is there and what they are doing, including scenes they were never taught.",
+      "teachingProcedure": "1. **Start with who + action.** Choose 3 people or animals and 3 actions the learner already names separately.\n2. **Set up a 3 × 3 grid** (who × action). Teach only the diagonal; the other cells are tests (Frampton et al., 2016; Jimenez-Gomez et al., 2019).\n3. **Ask \"What's happening?\"** with a picture, video or toy figure acting it out (Frampton et al., 2016 used figures acted out by the adult).\n4. **Test the untaught cells** without prompts. If they are not yet correct, keep teaching the diagonal or add a second grid; later grids usually need less teaching (Jimenez-Gomez et al., 2019).\n5. **Move to real pictures and books** with one clear action, then to busier scenes where the learner picks something to describe ⚑.\n6. **Lengthen the phrase** (who + action + object) once 2-word descriptions are steady ⚑.",
+      "promptingStrategy": "- Spoken model of the full phrase.\n- Frampton et al. (2016): 2-s wait, then model.\n- Jimenez-Gomez et al. (2019): faded from 0 s to 2, 3 and 5 s.",
+      "errorCorrection": "Frampton et al. (2016):\n- Model the phrase and have the learner repeat it.\n- Ask again without the model (check trial), then later in the session (re-check).",
+      "reinforcement": "- Praise and a preferred item for correct unprompted descriptions; praise for prompted ones ⚑.",
+      "generalization": "- Untaught combinations and new grids (both studies)\n- Books, photos of the learner's own day, live play ⚑\n- Telling about the past is covered in Answering & conversation\n- Maintenance probes at [PLACEHOLDER: intervals] ⚑"
+    },
+    {
+      "id": "prog-describing-words-adjectives-001",
+      "title": "Describing Words (Adjectives)",
+      "slug": "describing-words-adjectives",
+      "domain": "Language",
+      "subsection": "Naming things",
+      "skillType": [
+        "Tact"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Tact",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to describe things with words such as big, little, hot, cold, soft, wet and broken, and to combine a describing word with an object name (\"big ball\").",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Names many common objects (see Naming Objects and Pictures)",
+        "Names colors (see Naming Colors and Shapes)",
+        "Copies 2–3 word phrases"
+      ],
+      "materials": [
+        "Pairs of objects that differ in one feature (big and little ball, wet and dry sock, full and empty cup)",
+        "Objects with different textures and temperatures (soft brush, cold pack, warm cloth)",
+        "Preferred items for reinforcement",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 80% unprompted correct across 2 consecutive sessions on taught describing word + object pairs, then correct answers on untaught pairs.",
+      "targets": [
+        "Size (big, little, long, short)",
+        "Touch (soft, hard, rough, smooth, prickly, wet, dry)",
+        "Temperature (hot, cold)",
+        "State (full, empty, broken, clean, dirty, open, closed) ⚑",
+        "Describing word + object (\"soft blanket\", \"broken car\")"
+      ],
+      "sources": [
+        {
+          "authors": "Rajagopal, S., Nicholson, K., Putri, T. R., Addington, J., & Felde, A.",
+          "year": "2021",
+          "title": "Teaching children with autism to tact private events based on public accompaniments",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "54",
+          "issue": "1",
+          "pages": "270–286",
+          "doi": "10.1002/jaba.785",
+          "pmid": "33047309",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33047309/",
+          "role": "Primary study",
+          "summary": "Children with autism learned to say how a touch felt and where (\"That feels prickly on my tummy\") when objects such as a feather or pinecone touched a body part out of their view, with no question asked. Teaching started with an immediate spoken model for 2 sessions, then a 5-s wait. All children learned the 9 taught sensation-plus-body-part phrases. They used them with new objects, less often with new body parts, and not with new sensations. Two children needed small changes (a spoken rule, or extra discrimination practice before sessions)."
+        },
+        {
+          "authors": "Bergmann, S., Van Den Elzen, G., Kodak, T., Niland, H., & Dawson, D.",
+          "year": "2022",
+          "title": "Comparing matrix-training procedures with children with autism spectrum disorder",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "38",
+          "issue": "1",
+          "pages": "24–53",
+          "doi": "10.1007/s40616-022-00167-8",
+          "pmid": "35719426",
+          "pmcid": "PMC9170853",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35719426/",
+          "role": "Primary study",
+          "summary": "Three boys with autism learned color + object names (uncommon colors such as olive or moss) or animal + action names. Teaching the single words and the combinations together in the same session led to the most untaught combinations for two of three boys; teaching single words first needed more rounds. Teaching used an immediate model, then a 5-s wait, with richer rewards for unprompted answers once the learner was 40% correct."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will describe objects with describing words, alone and combined with the object name, including combinations that were not directly taught.",
+      "teachingProcedure": "1. **Teach in pairs of opposites** (big/little, wet/dry) using two objects that differ only in that feature, so the learner must attend to the feature ⚑.\n2. **Ask a feature question** (\"What size?\" \"How does it feel?\") or present the object and wait.\n3. **Touch words: let the learner feel it.** Rajagopal et al. (2021) taught words such as soft and prickly from touch alone, with the object out of view, so the answer depended on the feel rather than the look.\n4. **Combine with object names using a grid.** Set up a small grid (describing words × objects) and teach only some cells, then test the rest. Teaching single words and combinations in the same session produced the most untaught combinations for two of three learners in Bergmann et al. (2022), who used color words with objects ⚑.\n5. **Probe untaught combinations** without prompts before adding new words.",
+      "promptingStrategy": "- Spoken model, immediate at first, then a 5-s wait (Rajagopal et al., 2021; Bergmann et al., 2022).\n- For combinations, model the full phrase (\"big ball\").",
+      "errorCorrection": "- Model the correct word or phrase and have the learner repeat it ⚑.\n- For touch words, briefly pause and restart the touch, then model (Rajagopal et al., 2021).",
+      "reinforcement": "- Praise and a preferred item for correct unprompted answers; praise for prompted answers (Bergmann et al., 2022, used this split once unprompted answers reached about 40%).",
+      "generalization": "- New objects with the same feature (touch words generalized to new objects in Rajagopal et al., 2021)\n- New describing words generally need direct teaching (new sensations did not generalize in that study)\n- Everyday use: \"The soup is hot\", \"My shirt is wet\" ⚑\n- Maintenance probes at [PLACEHOLDER: intervals] ⚑"
+    },
+    {
+      "id": "prog-naming-actions-001",
+      "title": "Naming Actions",
+      "slug": "naming-actions",
+      "domain": "Language",
+      "subsection": "Naming things",
+      "skillType": [
+        "Tact",
+        "Listener"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Tact",
+          "level": "2"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to say what a person, animal or toy is doing (\"jumping\", \"baby walking\", \"bear drinking\"), first as single action words and then as who + action combinations.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Names many objects, people and animals (see Naming Objects and Pictures)",
+        "Copies 2-word phrases",
+        "Imitates simple actions with toys"
+      ],
+      "materials": [
+        "Figures, dolls, stuffed animals or toy vehicles the learner can already name",
+        "A plan for 6 actions the toys can do (walking, jumping, sleeping, drinking, waving, eating)",
+        "A 3 × 3 or 6 × 6 grid (\"matrix\") with names on one side and actions on the other",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 89% independent correct on the taught combinations for 2 consecutive 9-trial sessions (Frampton et al., 2016), then at least 78% correct on untaught combinations in probes.",
+      "targets": [
+        "Single action words (running, jumping, sleeping, eating, drinking, waving)",
+        "Who + action (\"cat jumping\", \"baby walking\", \"car going\")",
+        "Actions done by the learner and by others, live and in pictures or video ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Frampton, S. E., Wymer, S. C., Hansen, B., & Shillingsburg, M. A.",
+          "year": "2016",
+          "title": "The use of matrix training to promote generative language with children with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "49",
+          "issue": "4",
+          "pages": "869–883",
+          "doi": "10.1002/jaba.340",
+          "pmid": "27469337",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27469337/",
+          "role": "Primary study",
+          "summary": "Five children with autism who already named some animals and actions separately learned to describe what an animal figure was doing (\"bear drinking\") when the adult acted it out and asked \"What's happening?\". Only the 3 combinations on the diagonal of a 3 × 3 grid were taught, with a 2-s wait, a spoken model, a check trial and a later re-check after errors. Four children then described the untaught combinations, including in a second grid; one child needed more grids."
+        },
+        {
+          "authors": "Jimenez-Gomez, C., Rajagopal, S., Nastri, R., & Chong, I. M.",
+          "year": "2019",
+          "title": "Matrix training for expanding the communication of toddlers and preschoolers with autism spectrum disorder",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "12",
+          "issue": "2",
+          "pages": "375–386",
+          "doi": "10.1007/s40617-019-00346-5",
+          "pmid": "31976242",
+          "pmcid": "PMC6745588",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31976242/",
+          "role": "Replication",
+          "summary": "Three young boys with autism learned new play actions with toys they could already name, both to say them (\"baby walking\" when asked \"What is it doing?\") and to act them out on request (\"Show me baby walking\"). A 6 × 6 grid of toys and actions was used, teaching only the diagonal. Prompts were faded from 0 s to 2, 3 and 5 s. All three learned the taught pairs and used some untaught pairs, and later grids needed less teaching."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "When the learner sees a person, animal or toy doing something (live, in a picture or in a video), they will say what is happening, using an action word and then a who + action phrase (\"dog running\"), across new pictures, toys, people and settings. The learner will also show an action when asked (\"Show me baby walking\").",
+      "teachingProcedure": "1. **Check the parts.** The learner should already name each toy or animal (\"Who is it?\") and, when possible, each action on its own (adult does the action with a different toy and asks \"What is it doing?\"). Frampton et al. (2016) required 3 correct probes in a row for each part. Jimenez-Gomez et al. (2019) taught new actions inside the combinations, so single actions do not have to be mastered first ⚑.\n2. **Build a grid.** Put known names down one side and actions across the top. Mark the diagonal cells as teaching targets (3 in a 3 × 3 grid; 6 in a 6 × 6). The other cells are tests for untaught combinations.\n3. **Baseline every cell.** Act out each combination once with the toy (\"cat\" + jumping), ask \"What's happening?\" or \"What is it doing?\", wait 5 s and give neutral feedback. Mix in easy known tasks between probes and reinforce those (Frampton et al., 2016).\n4. **Teach the diagonal only.** Present each diagonal target 3 times in a 9-trial session, mixed so no target comes up 3 times in a row. Act out the action while asking the question.\n5. **Re-test the grid.** Once the diagonal is mastered, probe all cells with no prompts or feedback. If the learner says the untaught combinations, move on to a new grid. If not, teach another diagonal ⚑.\n6. **Teach the listener side too** (\"Show me bear drinking\": the learner picks the right toy and does the action) using gesture or model prompts (Jimenez-Gomez et al., 2019).\n7. **Move to pictures, videos and real people** once toy actions are solid ⚑.",
+      "promptingStrategy": "- Spoken model of the whole phrase (\"Bear drinking\").\n- Frampton et al. (2016): give the learner 2 s; if no answer or an error, model immediately and continue with error correction (below).\n- Jimenez-Gomez et al. (2019): progressive delay of 0 s for 2 sessions, then 2 s, 3 s and 5 s after 80% correct; use pointing or a model for \"Show me\".",
+      "errorCorrection": "Frampton et al. (2016) sequence:\n1. Act it out again, ask again, and give the model right away.\n2. If the learner copies it, ask again with no model (check trial).\n3. If correct, do an easy known task, then ask a third time (spaced trial).\n4. Praise only for steps 1–2; praise plus the preferred item for a correct spaced trial. If an error happens anywhere in the sequence, model once more and end the trial.",
+      "reinforcement": "- Praise and a preferred item or activity (chosen at the start of each session) for correct independent answers.\n- Praise only for prompted answers.\n- Jimenez-Gomez et al. (2019) used a small snack or 30 s with a toy or tablet, chosen by a quick preference check each day.",
+      "generalization": "- Untaught combinations in the same grid and in a new grid (both studies)\n- Real people and pets, photos, video clips\n- Natural moments (\"What's daddy doing?\" while he cooks)\n- Maintenance probes at [PLACEHOLDER: intervals] ⚑"
+    },
+    {
+      "id": "prog-naming-body-parts-001",
+      "title": "Naming Body Parts",
+      "slug": "naming-body-parts",
+      "domain": "Language",
+      "subsection": "Naming things",
+      "skillType": [
+        "Tact",
+        "Listener"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Tact",
+          "level": "2"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to name body parts on themselves, other people, dolls and pictures, which also prepares them to tell others where something hurts.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Names some common objects (see Naming Objects and Pictures)",
+        "Copies single words",
+        "Tolerates an adult pointing to or lightly touching body parts"
+      ],
+      "materials": [
+        "Doll or figure, pictures of people, mirror",
+        "Preferred items for reinforcement",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: each body part named correctly without prompts on the first trial of 3 sessions in a row, on self and on at least one other person, doll or picture.",
+      "targets": [
+        "Early parts (eyes, nose, mouth, ears, hair, hands, feet, tummy)",
+        "Later parts (arm, leg, knee, elbow, shoulder, fingers, toes, teeth, chin, back) ⚑",
+        "Body part + \"my\" or \"your\" (\"my nose\") ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Leaf, J. B., Townley-Cochran, D., Mitchell, E., Milne, C., Alcalay, A., Leaf, J., Leaf, R., Taubman, M., McEachin, J., & Oppenheim-Leaf, M. L.",
+          "year": "2016",
+          "title": "Evaluation of multiple-alternative prompts during tact training",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "49",
+          "issue": "2",
+          "pages": "399–404",
+          "doi": "10.1002/jaba.289",
+          "pmid": "26792578",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26792578/",
+          "role": "Primary study",
+          "summary": "Three children with autism (ages 5 to 7) learned picture names under two prompt types. One was an echoic prompt (the full word, then the first syllable). The other was a three-choice prompt (\"Is it a ___, a ___ or a ___?\"), first with choices the child already knew and then with unknown ones. Both taught every target in about the same time with few errors. Maintenance was slightly higher for the choice prompt."
+        },
+        {
+          "authors": "LaLonde, K. B., Dueñas, A. D., Neil, N., Wawrzonek, A., & Plavnick, J. B.",
+          "year": "2020",
+          "title": "An evaluation of two tact-training procedures on acquired tacts and tacting during play",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "36",
+          "issue": "2",
+          "pages": "180–192",
+          "doi": "10.1007/s40616-020-00131-4",
+          "pmid": "33381379",
+          "pmcid": "PMC7736390",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33381379/",
+          "role": "Replication",
+          "summary": "Three children with autism (about 3.5 years) were taught 24 object names, half with the object alone and half with the object plus \"What is it?\", in 12-trial sessions with a growing echoic prompt delay. Two children learned faster with the question in most comparisons, and all three named more objects with the question at a 4-week check. After each set was learned, short play sessions checked naming without prompts: all three named objects there, though one child did so only from the second set on."
+        },
+        {
+          "authors": "Rajagopal, S., Nicholson, K., Putri, T. R., Addington, J., & Felde, A.",
+          "year": "2021",
+          "title": "Teaching children with autism to tact private events based on public accompaniments",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "54",
+          "issue": "1",
+          "pages": "270–286",
+          "doi": "10.1002/jaba.785",
+          "pmid": "33047309",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33047309/",
+          "role": "Primary study",
+          "summary": "Children with autism learned to say how a touch felt and where (\"That feels prickly on my tummy\") when objects such as a feather or pinecone touched a body part out of their view, with no question asked. Teaching started with an immediate spoken model for 2 sessions, then a 5-s wait. All children learned the 9 taught sensation-plus-body-part phrases. They used them with new objects, less often with new body parts, and not with new sensations. Two children needed small changes (a spoken rule, or extra discrimination practice before sessions)."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will name body parts when they are pointed to on themselves, others, dolls and pictures, and will use body-part names to say where they feel something.",
+      "teachingProcedure": "1. **Choose 3–5 body parts per set,** starting with easy-to-see parts on the face and hands ⚑.\n2. **Baseline.** Point to each part (on the learner, then on you or a doll) and ask \"What is it?\" or simply point. Record with no feedback.\n3. **Teach in short mixed blocks** (about 12 trials), using the general naming steps from Naming Objects and Pictures (LaLonde et al., 2020; Leaf et al., 2016). A question such as \"What is it?\" can help some learners and slow others; test both if progress stalls (LaLonde et al., 2020).\n4. **Rotate where you point:** the learner's own body, your body, a doll, a picture, the mirror ⚑.\n5. **Add new sets** once the first set is mastered; keep earlier parts in the mix.\n6. **Link to how it feels.** Once several body parts are known, the learner can use them in phrases about sensations, such as \"That feels cold on my hand\" (Rajagopal et al., 2021). See Telling How They Feel.",
+      "promptingStrategy": "- Spoken model of the name (\"Nose\"), faded with a growing delay (LaLonde et al., 2020).\n- A choice prompt (\"Is it nose, ear or mouth?\") worked about as well as a spoken model in Leaf et al. (2016) and may suit learners who echo prompts.",
+      "errorCorrection": "- Point again and model the name; have the learner repeat it, then present the next trial ⚑.\n- Re-present the missed part later in the block without a prompt ⚑.",
+      "reinforcement": "- Praise and a preferred item for correct unprompted answers; praise for prompted answers ⚑.\n- Songs and games (\"Where's your nose?\") can serve as natural rewards ⚑.",
+      "generalization": "- Different people, dolls, animals (animal \"ears\", \"nose\") ⚑\n- Bath time, dressing, doctor visits\n- Using body-part names to report hurt (see Telling How They Feel)\n- Maintenance probes at [PLACEHOLDER: intervals] ⚑"
+    },
+    {
+      "id": "prog-naming-categories-001",
+      "title": "Naming Categories",
+      "slug": "naming-categories",
+      "domain": "Language",
+      "subsection": "Naming things",
+      "skillType": [
+        "Tact",
+        "Listener"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Tact",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to say what group something belongs to (\"animal\", \"food\", \"clothes\"), which often also lets them find and sort items by group without separate teaching.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Names many common objects (see Naming Objects and Pictures)",
+        "Matches identical pictures (see Matching)",
+        "Copies 1–2 word phrases"
+      ],
+      "materials": [
+        "3 pictures each from 3 categories for the first set (9 pictures)",
+        "More pictures from the same categories for tests",
+        "Preferred items and play activities for reinforcement",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 2 consecutive 9-trial blocks at 89% or higher unprompted (Miguel & Kobari-Wright, 2013), then correct answers with untaught pictures from the same categories.",
+      "targets": [
+        "Animals, food, vehicles",
+        "Clothes, toys, furniture",
+        "Body parts, drinks, tools ⚑",
+        "Places, jobs (later) ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Miguel, C. F., & Kobari-Wright, V. V.",
+          "year": "2013",
+          "title": "The effects of tact training on the emergence of categorization and listener behavior in children with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "46",
+          "issue": "3",
+          "pages": "669–673",
+          "doi": "10.1002/jaba.62",
+          "pmid": "24114230",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24114230/",
+          "role": "Primary study",
+          "summary": "Two young boys with autism were taught to say the category name (\"animal\", \"food\", \"vehicle\") for 9 pictures from 3 categories, using a prompt delay that grew from 0 to 4 s. After training, both could pick pictures by category name and sort pictures into categories without being taught; one boy sorted correctly only after being asked to name the pictures first."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will say the category name for pictures and objects (\"It's an animal\"), and will find and sort items by category, across materials and settings.",
+      "teachingProcedure": "1. **Pick 3 categories with 3 pictures each** (9 pictures).\n2. **Test first.** Check category naming (\"What kind of thing is it?\"), finding by category (\"Show me an animal\" from 3 pictures) and sorting (match a picture to a group), with no feedback.\n3. **Teach category names only.** Show one picture, ask the question, and teach the category answer in 9-trial blocks (each picture once, mixed).\n4. **Re-test finding and sorting** without teaching them. In Miguel and Kobari-Wright (2013), both children could then find and sort by category.\n5. **If sorting does not appear,** ask the learner to say the picture's category name before sorting. This helped one child in the study.\n6. **Add categories and new examples**; test with untaught pictures to check that the learner names the group, not just the trained cards.",
+      "promptingStrategy": "Progressive prompt delay (Miguel & Kobari-Wright, 2013):\n- Start with an immediate spoken model (0 s).\n- After 2 blocks at 89% or higher, lengthen the delay (step up toward 4 s), then remove the prompt.\n- After 3 errors in a row at a step, go back one step.",
+      "errorCorrection": "- Present the same picture again with an immediate model (0-s prompt) (Miguel & Kobari-Wright, 2013).",
+      "reinforcement": "- Unprompted correct: praise plus a brief physical play activity or preferred item.\n- Prompted correct: praise only (Miguel & Kobari-Wright, 2013).",
+      "generalization": "- Untaught pictures and real objects in the same category\n- Finding and sorting tasks (check, do not need to teach if they emerge)\n- Everyday use: cleaning up by group, shopping lists ⚑\n- Naming members of a category without pictures is covered in \"Categories without pictures\" (Answering & conversation)\n- Maintenance probes at [PLACEHOLDER: intervals] ⚑"
+    },
+    {
+      "id": "prog-naming-colors-and-shapes-001",
+      "title": "Naming Colors and Shapes",
+      "slug": "naming-colors-and-shapes",
+      "domain": "Language",
+      "subsection": "Naming things",
+      "skillType": [
+        "Tact"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Tact",
+          "level": "2"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to name colors and basic shapes, and then to combine them (\"red triangle\", \"blue car\") so that untaught combinations come for free.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Names common objects (see Naming Objects and Pictures)",
+        "Matches colors and shapes (see Matching)",
+        "Copies 2-word phrases"
+      ],
+      "materials": [
+        "Cards that are one solid color; white cards with a black shape outline",
+        "Color-shape cards (each shape in each color) or colored objects",
+        "A 3 × 3 grid plan (3 colors × 3 shapes)",
+        "Preferred items for reinforcement",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: single colors and shapes, 3 correct probes in a row each; combinations, at least 8 of 9 correct for 2 consecutive sessions on taught cards, then at least 8 of 9 on 2 of 3 probe sessions for untaught grids (Frampton et al., 2019).",
+      "targets": [
+        "Colors (red, blue, yellow, green, orange, purple, then less common colors)",
+        "Shapes (circle, square, triangle, star, heart, rectangle)",
+        "Color + shape (\"red triangle\")",
+        "Color + object (\"blue car\") ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Frampton, S. E., Thompson, T. M., Bartlett, B. L., Hansen, B., & Shillingsburg, M. A.",
+          "year": "2019",
+          "title": "The use of matrix training to teach color-shape tacts to children with autism",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "12",
+          "issue": "2",
+          "pages": "320–330",
+          "doi": "10.1007/s40617-018-00288-4",
+          "pmid": "31976237",
+          "pmcid": "PMC6745564",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31976237/",
+          "role": "Primary study",
+          "summary": "Six children with autism who knew colors and shapes separately were taught only 3 color-shape combinations (the diagonal of a 3 × 3 grid), shown on cards with \"What is it?\". Training took about 4 sessions. Three children then named all untaught combinations in that grid and in two new grids; the other three needed a few booster sessions on the same 3 cards before they did."
+        },
+        {
+          "authors": "Bergmann, S., Van Den Elzen, G., Kodak, T., Niland, H., & Dawson, D.",
+          "year": "2022",
+          "title": "Comparing matrix-training procedures with children with autism spectrum disorder",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "38",
+          "issue": "1",
+          "pages": "24–53",
+          "doi": "10.1007/s40616-022-00167-8",
+          "pmid": "35719426",
+          "pmcid": "PMC9170853",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35719426/",
+          "role": "Primary study",
+          "summary": "Three boys with autism learned color + object names (uncommon colors such as olive or moss) or animal + action names. Teaching the single words and the combinations together in the same session led to the most untaught combinations for two of three boys; teaching single words first needed more rounds. Teaching used an immediate model, then a 5-s wait, with richer rewards for unprompted answers once the learner was 40% correct."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will name colors and shapes of pictures and objects, and will name both together (\"green circle\", \"red car\") for combinations that were never directly taught, across materials, people and settings.",
+      "teachingProcedure": "1. **Teach single colors and shapes first** (or alongside, see step 6). Show a solid color card or a black shape outline and ask \"What is it?\" Frampton et al. (2019) required 3 correct probes in a row for each before combinations.\n2. **Plan a 3 × 3 grid.** Colors on one side, shapes on the other. The 3 diagonal cells (e.g., red triangle, blue circle, yellow square) are taught; the other 6 are tests. Plan 1–2 extra grids with different colors and shapes to test spread.\n3. **Baseline every cell.** Show each card once, ask \"What is it?\", wait 5 s, give neutral feedback (\"Okay\"). Mix in 1–2 easy known tasks between probes and reinforce those (Frampton et al., 2019).\n4. **Teach the diagonal.** 9-trial sessions: each diagonal card 3 times, mixed. Allow 3 s for an answer. Reinforce correct answers with praise and the chosen item.\n5. **Re-test all grids** with no prompts or feedback. If the untaught cells are not yet correct, run booster sessions on the same diagonal and test again (Frampton et al., 2019).\n6. **If the learner struggles to combine,** try teaching the single words and the combinations in the same session: ask for the color, then the object, then both (\"What color?\" → \"What is it?\" → \"What is it?\" for the whole) (Bergmann et al., 2022 \"simultaneous\" arrangement) ⚑.\n7. **Move to objects** (colored blocks, cars, cups) and to everyday colors (\"Your shirt is ___\") ⚑.",
+      "promptingStrategy": "- Spoken model of the answer (\"What is it? Red triangle.\").\n- Frampton et al. (2019): 3-s answer window, then the error correction below.\n- Bergmann et al. (2022): immediate model (0-s) until 90% correct copies for 2 sessions, then a 5-s wait before the model, repeating the model every 5 s until the learner says it.",
+      "errorCorrection": "Frampton et al. (2019):\n1. Show the card again with the question and model right away.\n2. If the learner copies it, ask again without the model (check trial).\n3. If correct, give an easy known task, then ask a third time (spaced trial).\n4. Praise only for the copy and check trial; praise and the preferred item for a correct spaced trial. If an error happens in the sequence, model once more and end the trial with no reward.",
+      "reinforcement": "- Praise plus access to a preferred item, chosen by the learner at the start of each session.\n- Once correct unprompted answers reach about 40%, give the item only for unprompted answers and praise for prompted ones (Bergmann et al., 2022).\n- After mastery, thin to about every other correct answer before testing (Bergmann et al., 2022) ⚑.",
+      "generalization": "- Untaught combinations and new grids (both studies)\n- Real objects, clothing, toys and books\n- New people and settings; telehealth sessions also worked in a later replication (Osos et al., 2024, not read) ⚑\n- Maintenance probes at [PLACEHOLDER: intervals] ⚑"
     },
     {
       "id": "prog-naming-objects-and-pictures-001",
@@ -590,6 +1096,161 @@
       "errorCorrection": "1. After an error or no response within 3 s, model the full name right away (\"Say 'bear'\").\n2. Wait up to 3 s for the learner to repeat it. If they do, acknowledge it neutrally (\"That's right, it's a bear\") with no preferred item, as in Marchese et al. (2012). If not, end the trial after that one prompt.\n3. Optional ⚑: present a transfer trial (the same item again without a prompt). Marchese et al. (2012) did not use one.\n4. Move on with a mixed trial and return to the missed item later in the session.",
       "reinforcement": "- Enthusiastic praise after every correct independent answer, plus the chosen preferred item after about every third correct answer (a small bite of food, or a toy for about 15 s), as in Marchese et al. (2012) ⚑.\n- Differential reinforcement: richer reinforcement for independent than for prompted answers ⚑.\n- Start every correct answer reinforced for new targets; thin to intermittent once naming is accurate ⚑.\n- In everyday settings, use social reinforcement and natural follow-up (\"Yes, a dog! Let's pet it\").",
       "generalization": "- New examples of each item (different pictures, colors, sizes, real objects vs. photos)\n- Different instructors and caregivers\n- Different settings (home, classroom, park, store)\n- Naming items in books and on screens\n- Naming without the question \"What is this?\" (e.g., commenting during play)\n- Play check after each set is learned (LaLonde et al., 2020) ⚑: play together for a few minutes, copying and describing what the learner does. About once a minute, hold up a target item for 6 s without prompting. If the learner names it, put the item out of sight briefly so naming isn't treated as asking for it. Some learners only name items in play after a few sets, so keep checking.\n- Check mastery with probes at the start of the session, before teaching: mix the targets, give 5 s, and say only a neutral \"Thanks\" whether the answer is right or wrong (Leaf et al., 2016).\n- Maintenance probes at [PLACEHOLDER: intervals; Leaf et al. (2016) probed 3 days to 1 week after mastery] ⚑"
+    },
+    {
+      "id": "prog-naming-parts-and-features-001",
+      "title": "Naming Parts and Features of Things",
+      "slug": "naming-parts-and-features",
+      "domain": "Language",
+      "subsection": "Naming things",
+      "skillType": [
+        "Tact"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Tact",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to name the parts of objects and animals (a car's wheels, a bird's wings, a cup's handle) when an adult points to them.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Names the whole objects (see Naming Objects and Pictures)",
+        "Names some body parts (see Naming Body Parts)",
+        "Follows a point"
+      ],
+      "materials": [
+        "Real objects and toys with clear parts (car, house, chair, cup, shirt, animals)",
+        "Pictures of the same objects",
+        "Preferred items for reinforcement",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: each part named correctly without prompts on the first trial of 3 sessions in a row, on at least 2 different examples of the object.",
+      "targets": [
+        "Vehicle parts (wheel, door, window, steering wheel)",
+        "Animal parts (tail, wings, beak, paws, fur)",
+        "Household items (handle, lid, button, sleeve, legs of a chair)",
+        "Building parts (roof, door, window, chimney) ⚑",
+        "Part + whole (\"the car's wheel\") ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "LaLonde, K. B., Dueñas, A. D., Neil, N., Wawrzonek, A., & Plavnick, J. B.",
+          "year": "2020",
+          "title": "An evaluation of two tact-training procedures on acquired tacts and tacting during play",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "36",
+          "issue": "2",
+          "pages": "180–192",
+          "doi": "10.1007/s40616-020-00131-4",
+          "pmid": "33381379",
+          "pmcid": "PMC7736390",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33381379/",
+          "role": "Replication",
+          "summary": "Three children with autism (about 3.5 years) were taught 24 object names, half with the object alone and half with the object plus \"What is it?\", in 12-trial sessions with a growing echoic prompt delay. Two children learned faster with the question in most comparisons, and all three named more objects with the question at a 4-week check. After each set was learned, short play sessions checked naming without prompts: all three named objects there, though one child did so only from the second set on."
+        },
+        {
+          "authors": "Leaf, J. B., Townley-Cochran, D., Mitchell, E., Milne, C., Alcalay, A., Leaf, J., Leaf, R., Taubman, M., McEachin, J., & Oppenheim-Leaf, M. L.",
+          "year": "2016",
+          "title": "Evaluation of multiple-alternative prompts during tact training",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "49",
+          "issue": "2",
+          "pages": "399–404",
+          "doi": "10.1002/jaba.289",
+          "pmid": "26792578",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26792578/",
+          "role": "Primary study",
+          "summary": "Three children with autism (ages 5 to 7) learned picture names under two prompt types. One was an echoic prompt (the full word, then the first syllable). The other was a three-choice prompt (\"Is it a ___, a ___ or a ___?\"), first with choices the child already knew and then with unknown ones. Both taught every target in about the same time with few errors. Maintenance was slightly higher for the choice prompt."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will name the parts of objects, animals and places when shown or pointed to, across many examples of each object.",
+      "teachingProcedure": "1. **Choose 3–5 parts per set,** from objects the learner already names ⚑.\n2. **Baseline.** Point to each part and ask \"What's this?\" Record with no feedback.\n3. **Teach in short mixed blocks** (about 12 trials), using the general naming steps from Naming Objects and Pictures (LaLonde et al., 2020; Leaf et al., 2016).\n4. **Point clearly** to the part, and use several examples of the same part (different cars' wheels, a toy wheel, a picture) ⚑.\n5. **Mix parts of the same object** (wheel, door, window on one car) so the learner attends to the point, not just the object ⚑.\n6. **Add new sets,** keeping earlier parts in the mix.",
+      "promptingStrategy": "- Spoken model of the part name, faded with a growing delay (LaLonde et al., 2020).\n- Choice prompt (\"Is it a wheel, a door or a window?\") as an alternative (Leaf et al., 2016).",
+      "errorCorrection": "- Point again and model the name; have the learner repeat it, then present the next trial ⚑.\n- Re-present the missed part later without a prompt ⚑.",
+      "reinforcement": "- Praise and a preferred item for correct unprompted answers; praise for prompted answers ⚑.",
+      "generalization": "- New examples of each object (real vs. toy vs. picture)\n- Books and outings: \"Look, the bird has wings!\" ⚑\n- Later: answering \"What does a bird have?\" without the picture is in \"What things do and have\" (Answering & conversation)\n- Maintenance probes at [PLACEHOLDER: intervals] ⚑"
+    },
+    {
+      "id": "prog-naming-sounds-001",
+      "title": "Naming Sounds",
+      "slug": "naming-sounds",
+      "domain": "Language",
+      "subsection": "Naming things",
+      "skillType": [
+        "Tact"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Tact",
+          "level": "2"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to name everyday sounds they hear, such as a dog barking, a phone ringing or a car horn, first with the object in view and then from the sound alone.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Names the objects or animals that make the target sounds (see Naming Objects and Pictures)",
+        "Copies 1–2 word phrases",
+        "Sits and attends for short sound clips"
+      ],
+      "materials": [
+        "Recorded sound clips on a tablet or laptop (animal sounds, vehicles, household sounds, instruments)",
+        "Toys or pictures that match each sound (sound-making toys work well)",
+        "Preferred items for reinforcement",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 100% unprompted correct across 3 consecutive sessions with the sound alone (Hanney et al., 2019 acquisition criterion), while object names for the same items stay correct.",
+      "targets": [
+        "Animal sounds (dog, cat, cow, bird)",
+        "Vehicles (car horn, siren, train)",
+        "Household sounds (doorbell, phone, water running, vacuum)",
+        "Instruments (drum, piano, bell)",
+        "People sounds (laughing, crying, clapping, coughing) ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Hanney, N. M., Carr, J. E., & LeBlanc, L. A.",
+          "year": "2019",
+          "title": "Teaching children with autism spectrum disorder to tact auditory stimuli",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "52",
+          "issue": "3",
+          "pages": "733–738",
+          "doi": "10.1002/jaba.605",
+          "pmid": "31294844",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31294844/",
+          "role": "Primary study",
+          "summary": "Two young children with autism learned to name sounds (\"What sound do you hear?\"). Sounds played from a laptop with nothing to look at (isolated) were compared with sounds coming from a toy they could see (compound). The compound arrangement taught faster, but it disrupted names the children already knew for those objects. Mixing object-name trials in with the sound trials fixed that problem."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will name the source of everyday sounds (\"dog\", \"doorbell\") when hearing them, with or without the object in view, across settings and people.",
+      "teachingProcedure": "1. **Pick 3–4 sounds per set** whose objects the learner can already name.\n2. **Baseline.** Play each sound alone (nothing to look at), ask \"What sound do you hear?\", wait 3 s, and record. No feedback.\n3. **Start with the object in view (compound).** Play the sound from the toy or with the picture visible and ask the question. Hanney et al. (2019) found this taught faster than sound alone.\n4. **Keep object names alive.** Mix in trials where you show an object with no sound and ask \"What is it?\". In the study, naming from the sound-making toy disrupted the learner's existing object names until these mixed trials were added.\n5. **Fade the visual.** Once sounds are named with the object in view, move to the sound alone (behind a screen, from a speaker, from another room) ⚑.\n6. **Test with sound alone** before calling the set mastered, then add the next set.",
+      "promptingStrategy": "- Wait 3 s after the question; if no answer or an error, give a spoken model (\"Dog\") and let the learner copy it (Hanney et al., 2019).\n- ⚑ Fade from an immediate model to a 3-s wait as correct answers increase.",
+      "errorCorrection": "- Model the correct name and have the learner repeat it, then present the next trial.\n- ⚑ If errors cluster on two similar sounds (e.g., cat vs. bird), teach them side by side with clear visual support, then fade the visual again.",
+      "reinforcement": "- Praise plus about 30 s with a preferred item for correct unprompted answers (Hanney et al., 2019).\n- Praise only for prompted answers ⚑.",
+      "generalization": "- Real-life sounds: the actual doorbell, a dog outside, sirens on a walk\n- Different recordings of the same sound (different dog breeds, different phone ringtones)\n- Comment-style use: \"I hear a plane!\" ⚑\n- Maintenance probes at [PLACEHOLDER: intervals] ⚑"
     },
     {
       "id": "pecs-picture-exchange",
@@ -1235,6 +1896,91 @@
       "errorCorrection": "- **Short or unclear request:** wait, then model the full frame; give the item after the learner copies it.\n- **Same frame repeated** (variety phase only): give a gentle cue (\"Ask a different way\") or prompt the next script ⚑.\n- Ignore incomplete frames and problem behavior; prompt again after a pause (Betz et al., 2011).",
       "reinforcement": "- The requested item, given right away after an accepted request.\n- Praise is optional; the item is the main reinforcer.\n- Keep extinction of old forms (grabbing, single words) brief and paired with quick prompts so the learner does not get frustrated ⚑.",
       "generalization": "- Untaught items and toy sets (Hernandez et al., 2007 tested this directly)\n- Natural snack time with other children and family members present (Betz et al., 2011)\n- Different adults and settings\n- Follow-up probes 1 and 2 weeks later (Betz et al., 2011) ⚑"
+    },
+    {
+      "id": "prog-telling-how-they-feel-001",
+      "title": "Telling How They Feel (Body Sensations and Pain)",
+      "slug": "telling-how-they-feel",
+      "domain": "Language",
+      "subsection": "Naming things",
+      "skillType": [
+        "Tact"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Tact",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to say what a body sensation feels like and where it is (\"That feels prickly on my arm\", \"My tummy hurts\"), so they can tell caregivers about discomfort and pain.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Names some body parts (see Naming Body Parts)",
+        "Copies 4–6 word phrases",
+        "Tolerates light touch from safe objects"
+      ],
+      "materials": [
+        "Safe objects with distinct textures (feather, soft brush, pinecone, cold pack, smooth ball, rough sponge)",
+        "A small screen or cloth so the learner cannot see which object is used",
+        "Picture or body-chart support for learners who use pictures ⚑",
+        "Preferred items for reinforcement",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 80% unprompted correct for 2 consecutive days on the taught sensation and body-part set (Rajagopal et al., 2021), then correct answers with new objects.",
+      "targets": [
+        "Sensation words (soft, prickly, cold, tickly, rough, wet)",
+        "Sensation + body part (\"That feels cold on my hand\")",
+        "Hurt and location (\"My knee hurts\") ⚑",
+        "How much it hurts, using a simple scale or pictures ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Rajagopal, S., Nicholson, K., Putri, T. R., Addington, J., & Felde, A.",
+          "year": "2021",
+          "title": "Teaching children with autism to tact private events based on public accompaniments",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "54",
+          "issue": "1",
+          "pages": "270–286",
+          "doi": "10.1002/jaba.785",
+          "pmid": "33047309",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33047309/",
+          "role": "Primary study",
+          "summary": "Children with autism learned to say how a touch felt and where (\"That feels prickly on my tummy\") when objects such as a feather or pinecone touched a body part out of their view, with no question asked. Teaching started with an immediate spoken model for 2 sessions, then a 5-s wait. All children learned the 9 taught sensation-plus-body-part phrases. They used them with new objects, less often with new body parts, and not with new sensations. Two children needed small changes (a spoken rule, or extra discrimination practice before sessions)."
+        },
+        {
+          "authors": "Johnson, E., van Zijl, K., & Kuyler, A.",
+          "year": "2023",
+          "title": "Pain communication in children with autism spectrum disorder: A scoping review",
+          "journal": "Paediatric & Neonatal Pain",
+          "volume": "5",
+          "issue": "4",
+          "pages": "127–141",
+          "doi": "10.1002/pne2.12115",
+          "pmid": "38149220",
+          "pmcid": "PMC10749405",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38149220/",
+          "role": "Review",
+          "summary": "A review of 10 studies on how autistic children show pain. Children used both words and nonverbal signs (behavior changes, sounds, facial expression), and these often differed from other children's. The authors recommend combining the child's own report with reports from parents and caregivers, and using picture supports."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will tell others what they feel in their body and where (texture, temperature, hurt), without being asked, in teaching and everyday settings.",
+      "teachingProcedure": "1. **Choose 3 sensations × 3 body parts** (for example soft, prickly, cold on arm, hand, tummy) as the teaching set; keep other body parts, objects and sensations for later tests (Rajagopal et al., 2021).\n2. **Hide the object.** Touch the body part with the object out of the learner's view, so the answer depends on what they feel rather than what they see.\n3. **Do not ask a question.** In the study the touch itself was the cue; the learner was taught to comment (\"That feels prickly on my tummy\").\n4. **Model immediately at first.** For the first 2 sessions, give the full phrase right as the touch starts; then wait 5 s before the model (Rajagopal et al., 2021).\n5. **Add sensations, body parts and objects** once the first set is mastered.\n6. **If the learner mixes up sensations,** two adjustments helped in the study: a short spoken rule before the session, or a brief practice telling the sensations apart before teaching.\n7. **Bridge to pain and discomfort** ⚑. Teach \"hurts\" and where, using safe practice (pretend bumps, a doll), and ask caregivers to prompt the phrase during real minor bumps. Support with a body chart or pictures if the learner uses them (Johnson et al., 2023).",
+      "promptingStrategy": "- Spoken model of the full phrase (0-s, then 5-s delay) (Rajagopal et al., 2021).\n- ⚑ Picture or body-chart prompts for learners who use visual supports.",
+      "errorCorrection": "Rajagopal et al. (2021):\n- Stop the touch for about 1 s, then start it again.\n- Model the correct phrase, repeating the model every 2 s until the learner says it.",
+      "reinforcement": "- Praise and a preferred item for correct unprompted phrases; praise only for prompted ones ⚑.\n- In real life, always respond to a report of hurt (comfort, check, help). That natural response is the reinforcer that keeps the skill going ⚑.",
+      "generalization": "- New objects (generalized well in the study)\n- New body parts (partly generalized; teach directly if needed)\n- New sensations did not generalize in the study: teach each sensation word directly\n- Real events: cold drink, scratchy tag, a bump at the park ⚑\n- Caregivers should also watch nonverbal pain signs, since autistic children often show pain in ways that differ from other children (Johnson et al., 2023)"
     },
     {
       "id": "prog-accepting-no-and-waiting-001",

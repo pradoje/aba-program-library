@@ -85,7 +85,8 @@ When the learner wants information they do not have (where something is, who has
    - Run sessions of 12 trials: on 6, give the reason right away (no need to ask); on 6, say nothing (Valentino et al., 2019).
    - When the learner asks "Why?", give the reason and, where it fits, a fun activity linked to it.
    - Mix these trials with other learning targets; never run two in a row.
-4. **Teach one scenario or routine at a time**, then test the others without teaching.
+4. **Teach one scenario or routine at a time.** Move to the next only after the learner asks reliably in the current one.
+5. **Test the untaught scenarios or routines** without teaching, to see whether the question carries over before teaching each one directly.
 
 ## Prompting strategy
 

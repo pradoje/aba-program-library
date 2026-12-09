@@ -1,0 +1,117 @@
+---
+id: prog-naming-colors-and-shapes-001
+title: Naming Colors and Shapes
+slug: naming-colors-and-shapes
+domain: Language
+subsection: Naming things
+skillType:
+- Tact
+assessmentTags:
+- tool: VB-MAPP
+  area: Tact
+  level: "2"
+- tool: Vineland-3
+  domain: Communication
+  subdomain: Expressive
+summary: Teaches the learner to name colors and basic shapes, and then to combine them ("red triangle", "blue car") so that untaught combinations come for free.
+disclaimer: Run under the supervision of a BCBA.
+prerequisites:
+- Names common objects (see Naming Objects and Pictures)
+- Matches colors and shapes (see Matching)
+- Copies 2-word phrases
+materials:
+- Cards that are one solid color; white cards with a black shape outline
+- Color-shape cards (each shape in each color) or colored objects
+- A 3 × 3 grid plan (3 colors × 3 shapes)
+- Preferred items for reinforcement
+- Data sheet (trial-by-trial and probe), pen or app
+masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: single colors and shapes, 3 correct probes in a row each; combinations, at least 8 of 9 correct for 2 consecutive sessions on taught cards, then at least 8 of 9 on 2 of 3 probe sessions for untaught grids (Frampton et al., 2019)."
+targets:
+- Colors (red, blue, yellow, green, orange, purple, then less common colors)
+- Shapes (circle, square, triangle, star, heart, rectangle)
+- Color + shape ("red triangle")
+- Color + object ("blue car") ⚑
+sources:
+- authors: Frampton, S. E., Thompson, T. M., Bartlett, B. L., Hansen, B., & Shillingsburg, M. A.
+  year: 2019
+  title: The use of matrix training to teach color-shape tacts to children with autism
+  journal: Behavior Analysis in Practice
+  volume: "12"
+  issue: "2"
+  pages: 320–330
+  doi: 10.1007/s40617-018-00288-4
+  pmid: "31976237"
+  pmcid: PMC6745564
+  url: "https://pubmed.ncbi.nlm.nih.gov/31976237/"
+  role: Primary study
+  summary: Six children with autism who knew colors and shapes separately were taught only 3 color-shape combinations (the diagonal of a 3 × 3 grid), shown on cards with "What is it?". Training took about 4 sessions. Three children then named all untaught combinations in that grid and in two new grids; the other three needed a few booster sessions on the same 3 cards before they did.
+- authors: Bergmann, S., Van Den Elzen, G., Kodak, T., Niland, H., & Dawson, D.
+  year: 2022
+  title: Comparing matrix-training procedures with children with autism spectrum disorder
+  journal: The Analysis of Verbal Behavior
+  volume: "38"
+  issue: "1"
+  pages: 24–53
+  doi: 10.1007/s40616-022-00167-8
+  pmid: "35719426"
+  pmcid: PMC9170853
+  url: "https://pubmed.ncbi.nlm.nih.gov/35719426/"
+  role: Primary study
+  summary: Three boys with autism learned color + object names (uncommon colors such as olive or moss) or animal + action names. Teaching the single words and the combinations together in the same session led to the most untaught combinations for two of three boys; teaching single words first needed more rounds. Teaching used an immediate model, then a 5-s wait, with richer rewards for unprompted answers once the learner was 40% correct.
+status: draft
+reviewedBy: "[PLACEHOLDER]"
+reviewedDate: "[PLACEHOLDER]"
+version: "0.1"
+---
+
+> **Run under the supervision of a BCBA.**
+
+## Goal
+
+The learner will name colors and shapes of pictures and objects, and will name both together ("green circle", "red car") for combinations that were never directly taught, across materials, people and settings.
+
+## Teaching procedure
+
+1. **Teach single colors and shapes first** (or alongside, see step 6). Show a solid color card or a black shape outline and ask "What is it?" Frampton et al. (2019) required 3 correct probes in a row for each before combinations.
+2. **Plan a 3 × 3 grid.** Colors on one side, shapes on the other. The 3 diagonal cells (e.g., red triangle, blue circle, yellow square) are taught; the other 6 are tests. Plan 1–2 extra grids with different colors and shapes to test spread.
+3. **Baseline every cell.** Show each card once, ask "What is it?", wait 5 s, give neutral feedback ("Okay"). Mix in 1–2 easy known tasks between probes and reinforce those (Frampton et al., 2019).
+4. **Teach the diagonal.** 9-trial sessions: each diagonal card 3 times, mixed. Allow 3 s for an answer. Reinforce correct answers with praise and the chosen item.
+5. **Re-test all grids** with no prompts or feedback. If the untaught cells are not yet correct, run booster sessions on the same diagonal and test again (Frampton et al., 2019).
+6. **If the learner struggles to combine,** try teaching the single words and the combinations in the same session: ask for the color, then the object, then both ("What color?" → "What is it?" → "What is it?" for the whole) (Bergmann et al., 2022 "simultaneous" arrangement) ⚑.
+7. **Move to objects** (colored blocks, cars, cups) and to everyday colors ("Your shirt is ___") ⚑.
+
+## Prompting strategy
+
+- Spoken model of the answer ("What is it? Red triangle.").
+- Frampton et al. (2019): 3-s answer window, then the error correction below.
+- Bergmann et al. (2022): immediate model (0-s) until 90% correct copies for 2 sessions, then a 5-s wait before the model, repeating the model every 5 s until the learner says it.
+
+## Error correction
+
+Frampton et al. (2019):
+1. Show the card again with the question and model right away.
+2. If the learner copies it, ask again without the model (check trial).
+3. If correct, give an easy known task, then ask a third time (spaced trial).
+4. Praise only for the copy and check trial; praise and the preferred item for a correct spaced trial. If an error happens in the sequence, model once more and end the trial with no reward.
+
+## Reinforcement
+
+- Praise plus access to a preferred item, chosen by the learner at the start of each session.
+- Once correct unprompted answers reach about 40%, give the item only for unprompted answers and praise for prompted ones (Bergmann et al., 2022).
+- After mastery, thin to about every other correct answer before testing (Bergmann et al., 2022) ⚑.
+
+## Generalization
+
+- Untaught combinations and new grids (both studies)
+- Real objects, clothing, toys and books
+- New people and settings; telehealth sessions also worked in a later replication (Osos et al., 2024, not read) ⚑
+- Maintenance probes at [PLACEHOLDER: intervals] ⚑
+
+## Notes for reviewers
+
+_Not published. Remove or resolve these before the program is marked reviewed._
+
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
+- Neither study taught first colors from scratch; both started with known colors/shapes. Teaching a first color list uses the general naming procedure in Naming Objects and Pictures.
+- Osos et al. (2024, AVB, PMC11926282, telehealth color-shape matrix) not read; mentioned only as a candidate.
