@@ -160,6 +160,10 @@ const ICON = {
   flag: svg('<path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/>'),
 };
 
+// Logo mark (brand/logo-mark.svg): bookmark with a staircase cut out. currentColor so it follows the accent in dark mode.
+const LOGO_MARK =
+  '<svg class="logo-mark" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M80 28 H176 Q200 28 200 52 V228 L128 180 L56 228 V52 Q56 28 80 28 Z M88 132 V108 H116 V84 H144 V60 H168 V132 Z"/></svg>';
+
 // ---------- shared pieces ----------
 
 const shareMenu = () => `<span class="share-wrap">
@@ -225,13 +229,14 @@ function page({ title, description, base = "", tab, body, navBar = "", largeTitl
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <link rel="stylesheet" href="${base}assets/style.css">
 <link rel="icon" href="${base}assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="${base}assets/apple-touch-icon.png">
 <script>try{if(localStorage.getItem("aba.showTags")==="1")document.documentElement.classList.add("show-tags")}catch(e){}</script>
 <script src="${base}assets/site.js" defer></script>
 </head>
 <body class="page-${kind}">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
-  <a class="brand" href="${base}index.html">${esc(SITE_NAME)}</a>
+  <a class="brand" href="${base}index.html">${LOGO_MARK}<span>${esc(SITE_NAME)}</span></a>
   <nav class="tabbar" aria-label="Sections">${tabs}</nav>
 </header>
 ${navBar}
