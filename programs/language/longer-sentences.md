@@ -102,6 +102,44 @@ The learner will ask for things and describe what is happening using longer phra
 - Test untaught toy and action pairs from the grid (Jimenez-Gomez et al., 2019).
 - Practice at snack, outside play and with caregivers ⚑.
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner asks for things and describes things with longer phrases ("I want the blue car", "dog eating").
+
+### Get ready
+
+- About 5 favorite items in view but out of reach (change them often)
+- Toys you can make do actions (for "dog eating")
+- Timer, data sheet
+- Your BCBA's current length rule (for example, 2 words) ⚑
+
+### Steps
+
+1. Say "Ask for what you want."
+2. If they ask with the required number of words or more, give the item right away.
+3. If the request is too short, or they point or reach, say a phrase of the right length for them to copy ("I want ball"). Then give the item.
+4. For longer phrases, say one word at a time if needed.
+5. After a few helped tries, ask "What did you want?" and wait for them to say it on their own.
+6. Your BCBA raises the length rule step by step (2 words, then 3–4, then 4 or more).
+7. **Who + action:** make a toy do an action and ask "What is it doing?" ("Baby walking"). Teach the pairs your BCBA picked and test the others.
+
+### If they get it wrong or don't respond
+
+1. Too short, pointing or reaching: say the longer phrase, they repeat it, then they get the item.
+2. Who + action mistakes: say the right phrase, then go on. ⚑
+3. Don't respond to pointing or reaching alone.
+
+### Rewards
+
+- The item they asked for, right away
+- Praise and favorite items for right who + action phrases
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner's requests are 4 or more words long on their own across 3 checks, and who + action phrases are about 80% right.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

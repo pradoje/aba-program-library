@@ -110,6 +110,49 @@ Avoid always using the same tone of voice or the same position, so that the name
 - Following the look with an instruction the learner can follow, so looking up leads to good things in everyday life ⚑
 - Maintenance probes at [PLACEHOLDER: intervals] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner looks at the person who says their name within 5 seconds, and doesn't respond to other names.
+
+### Get ready
+
+- 4–5 toys they like, to keep them busy
+- A favorite snack or toy to give for looking up
+- A list of other names to call (not rhyming with theirs)
+- Data sheet
+
+### Steps
+
+1. Let them play. Sit nearby and don't talk to them between tries (about 20 seconds).
+2. Say their name on about 2 out of 3 tries. Say another child's name on the rest, in random order.
+3. Change your voice and where you stand, so the name is the signal, not the setup.
+4. They look within 5 seconds: smile and say something short ("Hi! Cool tower!").
+5. If that isn't enough, also give a favorite snack or toy after they look.
+6. No look within 5 seconds: say the name again with the help your BCBA picked. From least to most:
+   - "Look at me"
+   - Tap their shoulder
+   - Move your fingers from their eyes to your eyes
+   - Move their toy, or a snack, up to your eyes
+7. After it's learned, give the snack or toy less often (every 2nd, 3rd, 5th, 10th look). Always keep the friendly reply.
+8. Practice with other adults, from behind, across the room and in busy places.
+
+### If they get it wrong or don't respond
+
+1. No look: say the name again with the help.
+2. Looks at another child's name: look away briefly, no reward, start the next try.
+
+### Rewards
+
+- A friendly reply after every look
+- A snack or toy if replies alone don't work; more for looks with no help
+- Keep giving the snack or toy now and then, even after it's learned ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner looks on their own about 80% of the time for 3 sessions and doesn't look more for other names.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

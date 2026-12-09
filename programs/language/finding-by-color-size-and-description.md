@@ -98,6 +98,45 @@ The learner will pick the item that matches a spoken color, shape, size or descr
 - Everyday use: "Get the blue cup", "Bring me the wet towel" ⚑
 - Maintenance probes at [PLACEHOLDER: intervals] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner picks the item you describe by color, shape, size or a describing word ("Red", "Find big", "Find the wet one") from a group of 3 or more.
+
+### Get ready
+
+- Sets of items that are the same except for one thing (the same cup in 3 colors, a big and little ball)
+- The wrong choices must not share the feature (don't teach "black" with toys that all have black eyes)
+- Your BCBA's layout plan, preferred items, data sheet
+
+### Steps
+
+1. Teach 3 targets together (red, blue, yellow), mixed. Don't teach one alone.
+2. Lay out the items. Move the right one to a different spot each time.
+3. Keep the instruction short: "Red" or "Find big."
+4. Wait. If they pick right, praise big and give a preferred item.
+5. If they need help, point to the right one, or hold up a matching item. Guide their hand only if needed.
+6. Over time, wait longer before helping.
+7. Run blocks of 15 tries (each target 5 times).
+8. Change the items often so they learn the color or size, not one object. For size, make sure "big" means bigger than the others. ⚑
+
+### If they get it wrong or don't respond
+
+1. Have them put their hands in a ready position.
+2. Say the instruction again and point to the right item. Guide if needed.
+3. Never put the right item closer to them as a hint.
+4. If they keep picking the same side, tell your BCBA and change the layout.
+
+### Rewards
+
+- Big praise plus a preferred item for right choices on their own
+- Calm praise only for helped choices
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets about 13 of 15 right without help, 3 blocks in a row, and also with new items.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

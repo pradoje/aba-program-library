@@ -118,6 +118,51 @@ If the learner shows problem behavior while waiting, consult the BCBA about a fu
 - Check that the request is tied to the item, not to the adult's questions: Charlop et al. (1985) asked unrelated questions (e.g., "What do you want?" and an off-topic phrase) and made sure the learner did not answer with a request
 - Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner asks for things they want (by word, sign or picture, as your BCBA chose) without you asking "What do you want?" first.
+
+### Get ready
+
+- 5–10 favorite items, snacks or activities
+- Clear containers or a high shelf (items in view but out of reach)
+- Picture cards or sign guide, if used
+- Your BCBA's target word for each item and how to help ⚑
+- Data sheet
+
+### Steps
+
+1. Do a quick check of what they want right now. Let them sample items.
+2. Wait until they're calm and looking. Hold the item in view but out of reach.
+3. Don't ask "What do you want?" ⚑
+4. At first, say the word right away ("Cookie"). When they copy it, give the item.
+5. After 3 right in a row, wait 2 seconds before saying the word.
+6. Each time they get 3 in a row, wait 2 seconds longer, up to 10 seconds.
+7. If they ask before you say it, give the item right away. That's the goal.
+8. Give a small piece or short turn, then gently take it back for the next chance.
+9. Practice lots of short chances in play, snacks and routines, not just at the table.
+10. For signs: guide their hands fully, then partly, then just show them.
+11. Over time, wait for a clearer word or sign before giving the item, as your BCBA says. ⚑
+
+### If they get it wrong or don't respond
+
+Your BCBA picks one: ⚑
+1. Say "No," put the item away, and start the next chance.
+2. Or keep the item in view, say the word right away, and give the item (maybe a smaller amount) when they copy it. Next time, wait a little less before helping.
+3. Problem behavior while waiting: tell your BCBA. ⚑
+
+### Rewards
+
+- The item they asked for, within 1–2 seconds, with quick praise ⚑
+- More or longer for asking on their own than for helped asks ⚑
+- Reward every right request while the skill is new ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks on their own about 18 of 20 times, then in a new place, with a new adult and new items.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

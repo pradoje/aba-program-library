@@ -110,6 +110,44 @@ The learner will describe objects with describing words, alone and combined with
 - Everyday use: "The soup is hot", "My shirt is wet" ⚑
 - Maintenance probes at [PLACEHOLDER: intervals] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner describes things with describing words (big, soft, wet, cold, broken), alone and with the thing's name ("soft blanket").
+
+### Get ready
+
+- Pairs of objects that differ in one way (big and little ball, wet and dry sock, full and empty cup)
+- Objects to touch (soft brush, cold pack, warm cloth). Keep warm and cold ones in separate bags.
+- A box the learner can reach into without seeing
+- Preferred items, data sheet
+
+### Steps
+
+1. Teach opposites together (big/little, wet/dry) with two objects that differ only in that way. ⚑
+2. Ask a question about it: "What size?" or "How does it feel?" Wait.
+3. For touch words, let them feel the object for about 3 seconds, then ask "How does it feel?"
+4. Every few sessions, check touch words with the object hidden in the box.
+5. Then combine describing words with object names ("big ball"). Teach only the pairs your BCBA picked and test the rest.
+6. Check untaught pairs without help before adding new words.
+
+### If they get it wrong or don't respond
+
+1. Say the right word or phrase.
+2. Have them repeat it. ⚑
+3. For touch words, pause, let them feel it again, then say the word.
+
+### Rewards
+
+- Praise plus a preferred item for answers without help
+- Praise for answers with help
+- At first help right away; after they're doing well, wait 5 seconds before helping
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when taught pairs are about 80% right without help for 2 sessions and untaught pairs are right.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

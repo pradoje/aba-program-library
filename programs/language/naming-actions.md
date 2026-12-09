@@ -105,6 +105,45 @@ Frampton et al. (2016) sequence:
 - Natural moments ("What's daddy doing?" while he cooks)
 - Maintenance probes at [PLACEHOLDER: intervals] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner says what's happening ("dog running", "baby sleeping") when they see a toy, picture or person doing something. They also show an action when asked ("Show me baby walking").
+
+### Get ready
+
+- Toys, dolls or figures the learner can already name
+- Your BCBA's grid: which name + action pairs to teach and which to test ⚑
+- Preferred items (learner picks at the start), data sheet
+
+### Steps
+
+1. Act out the action with the toy (make the cat jump). Ask "What is it doing?"
+2. Wait 2 seconds. If they say it right ("Cat jumping"), praise and give the preferred item.
+3. If not, say the phrase for them to copy.
+4. Teach only the pairs your BCBA marked, 3 times each in 9 tries, mixed.
+5. When those are learned, test all pairs with no help and no feedback.
+6. Also teach "Show me bear drinking": they pick the toy and do the action. Point or show them if needed.
+7. Later, move to pictures, videos and real people. ⚑
+
+### If they get it wrong or don't respond
+
+1. Act it out again, ask again, and say the answer right away.
+2. If they copy it, ask again with no help.
+3. If right, do an easy task they know, then ask a third time.
+4. Praise only for steps 1–2. Praise plus the item if they get the third try right.
+5. Any mistake in this sequence: say it once more and move on.
+
+### Rewards
+
+- Praise plus a preferred item for answers on their own
+- Praise only for helped answers
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when taught pairs are about 89% right on their own for 2 sessions and most untaught pairs are right.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

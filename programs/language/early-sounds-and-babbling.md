@@ -104,6 +104,46 @@ The learner will make sounds more often, use more different sounds, and copy sim
 - Practice during routines (bath, meals, diaper changes, swings) ⚑.
 - Once copying is steady, move to "Repeating words and phrases."
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner makes more sounds, more kinds of sounds, and copies simple sounds you say (ah, ba, ma-ma).
+
+### Get ready
+
+- Favorite toys, snacks or activities
+- Your BCBA's list of sounds the learner already makes
+- Timer, data sheet
+
+### Steps
+
+1. Sit face to face at their eye level with a few favorite things. Keep sessions short (about 2 minutes).
+2. Every time they make a sound, copy it right back in a warm, playful voice ("ba!" → "ba!").
+3. Pause after you copy, so they can make another sound. Keep the back-and-forth going.
+4. Once they make sounds often, say a sound from their list first and wait a few seconds.
+5. If they copy you, even roughly, praise and play. ⚑
+6. If they make very few sounds: get their attention, say one target sound 1–3 times, then hand over a favorite item right away. ⚑
+7. After those pairings, watch for a few minutes without helping and count how often they say that sound.
+8. Over time, praise only copies that sound closer to yours, then try new sounds and doubles (ba-ba), as your BCBA says. ⚑
+
+### If they get it wrong or don't respond
+
+1. Never say "no" or correct. Keep playing and try again later.
+2. Exaggerate the sound and your mouth, close to their face. ⚑
+3. Don't move their mouth with your hands. ⚑
+4. During pairing, if they say the sound just as you're about to pair, hold the item back for about 20 seconds.
+
+### Rewards
+
+- Copying their sound right away, smiles, warm talk and play
+- The most fun reaction when they copy your sound ⚑
+- Favorite items your BCBA picked
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner copies about 8 of 10 sounds from their list, with 2 adults, across several sessions.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

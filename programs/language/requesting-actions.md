@@ -108,6 +108,47 @@ Record the prompt level on every opportunity.
 - Natural moments at home and school (stuck zipper, closed door, paused video)
 - Maintenance probes at about 1–2 months without prompts, as in Carnett et al. (2017) ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+When the learner needs someone to do something (open, unlock, turn on, push, move), they ask for that action without being asked. They don't ask when nothing is needed.
+
+### Get ready
+
+- 3–5 favorite activities that need an adult's help (locked tablet, tight container, swing)
+- Something to block a view (a folder, you standing in front of the TV)
+- Communication board or device page, if the learner doesn't talk
+- Data sheet
+
+### Steps
+
+1. Make sure they can do the activity on their own first, with nothing missing.
+2. Start the activity ("Let's play a game on the iPad"). At one step, block it: the screen is locked, the lid is tight, the swing stops, or you "accidentally" stand in front of the TV.
+3. On about half of the tries, don't block anything. These check that they only ask when they need help. ⚑
+4. At the block, wait. When they ask ("Unlock", "Move, please"), do it right away ("Sure!").
+5. Help them ask using the method your BCBA picked: ⚑
+   - Wait 5 seconds, then help in steps: point to the device or symbol, then say the word, then guide their hand a little, then fully.
+   - Or say the word right away; after 8 of 10 right, wait 5 seconds before saying it.
+6. Keep it natural: one activity = one chance. Spread chances through the day, at least 30 seconds apart.
+7. Add new actions when the first is learned. Change which activity is blocked.
+
+### If they get it wrong or don't respond
+
+1. Asks for the item ("TV!") instead of the action: keep the block and help with the action word.
+2. No request after all the help: end the block after a few seconds so the activity can go on. ⚑
+3. Asks on a "nothing blocked" try: write it down, don't do anything.
+4. Problem behavior: wait for a few seconds of calm before helping, and tell your BCBA. ⚑
+
+### Rewards
+
+- Doing the action right away and getting back to the activity (at least 30 seconds)
+- Big praise for asking on their own ("Nice asking all by yourself!"), calm praise for helped asks
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks on their own on about 9 of 10 chances, rarely asks when nothing is blocked, and does it with a new adult, place and item.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

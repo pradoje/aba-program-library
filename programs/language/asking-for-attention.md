@@ -129,6 +129,44 @@ When the learner wants an adult or peer to look at something, notice them, or li
 - Videos that include the learner's own teacher as the adult (Plavnick & Ferreri, 2011)
 - Maintenance probes at [PLACEHOLDER: intervals] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner gets someone's attention the right way ("Look!", saying their name, a gentle tap, pointing) and checks that the person is looking, instead of grabbing or yelling.
+
+### Get ready
+
+- Surprising things around the room (a toy upside down, a stuffed animal in a hat). Change them often.
+- Activities the learner likes to show off
+- Data sheet
+
+### Steps
+
+1. Walk with the learner close to an interesting thing. Wait 5 seconds.
+2. If they point, say "Look!" or look back at you, respond right away with excitement: "Yes, the doll is upside down, so silly!" Add tickles or play.
+3. If they don't, help them: guide their hand to point, say "Say 'Look!'", then help them look back at you.
+4. After two good tries in a row, wait 2 seconds longer before helping. Don't go past about 13 seconds.
+5. If they point out something ordinary (a book on a shelf), tell them it's not something to talk about and guide them to something interesting. ⚑
+6. Later, teach other ways: "Watch me!", saying your name and waiting, a gentle tap. Turn slightly away or look busy so they have to get your attention. ⚑
+7. School-age learners: teach them to ask about their work when half done and when finished, check you're not busy, raise a hand, wait, then speak. Two or three times per work period, not more. Use the check-off boxes your BCBA set up.
+
+### If they get it wrong or don't respond
+
+1. No try: help them (point, say the word, look back), then respond warmly.
+2. Grabbing your face or yelling: don't respond to that. Help them use the right way, then respond. ⚑
+3. Same ordinary thing over and over: briefly guide them to something worth sharing.
+
+### Rewards
+
+- Your attention is the reward: look, smile, comment with excitement, play.
+- Respond to every good try while the skill is new. ⚑
+- If attention isn't enough, pair it with a favorite item and fade that out. ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets your attention for almost every interesting item without help, then with a new adult and room.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

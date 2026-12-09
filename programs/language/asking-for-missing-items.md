@@ -92,6 +92,45 @@ When an item needed to finish an activity the learner wants is missing and out o
 - Later: combine with "Where is the ___?" (see Asking questions)
 - Maintenance probes at [PLACEHOLDER: intervals] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+When something the learner needs for a fun activity is missing, they ask for it by name without being told.
+
+### Get ready
+
+- 3 favorite routines your BCBA picked (making a sandwich, listening to music, pouring juice)
+- All the materials, with one item hidden out of sight (for example, the spoon)
+- Data sheet
+
+### Steps
+
+1. First make sure the learner can do the whole routine with nothing missing.
+2. Set up the routine with one item hidden. Say the start instruction ("Make a sandwich").
+3. When they get to the step that needs the missing item, wait 10 seconds.
+4. If they ask for it ("Toaster"), hand it over right away and let them finish.
+5. If they don't ask, say the name ("Toaster"). Hand it over as soon as they copy you.
+6. Over time, help less: say just the first sound, or wait longer before helping. ⚑
+7. Don't show or point to the item. It must stay hidden.
+8. Teach one routine at a time. Then try a new adult, a new room or new materials.
+
+### If they get it wrong or don't respond
+
+1. Says something else: wait out the 10 seconds, then say the item's name.
+2. Doesn't copy you: say it once more. If still nothing, give the item and finish the routine. ⚑
+3. Gets up to search: that's OK, but keep the item hidden.
+
+### Rewards
+
+- Getting the item and finishing the fun routine (eating the sandwich, hearing the music)
+- Hand it over right after they ask
+- Rotate routines so they stay fun
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks on their own within 10 seconds across several sessions, then with a new adult, room and materials.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

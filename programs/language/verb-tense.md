@@ -114,6 +114,44 @@ The learner will describe actions that are happening now, that already happened 
 - Test untaught grid pairs and untaught verbs after each set (Jimenez-Gomez et al., 2019; Greer & Yuan, 2008).
 - Ask about the learner's own real events ("What did you eat?" after snack); Greer and Yuan (2008) did not test this ⚑.
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner uses the right verb form for now ("dog eating"), the past ("she jumped") and later the future ("will jump").
+
+### Get ready
+
+- Toys, pictures or short videos of actions
+- Your BCBA's toy and action grid (which pairs to teach, which to test)
+- "Today" (daytime) and "last night" (night) versions of action pictures
+- Printed frames ("Today he ___", "He ___ last night") for learners who read
+- Preferred items or tokens, data sheet
+
+### Steps
+
+1. **-ing:** make a toy do an action and ask "What is it doing?" ("Baby walking"). At first, say the answer right away; then wait 2, 3, then 5 seconds before helping.
+2. **Past tense:** use sets of 5 regular verbs (jump, wave, brush). Show the daytime picture for "Today he jumps" and the night picture for "He jumped last night."
+3. Mix "today" and "last night" in the same session, with a different verb each time. Don't do all of one kind in a row.
+4. After each set, test verbs that weren't taught. If fewer than 4 of 5 are right, teach another set.
+5. Expect "drinked" or "singed." Teach ate, ran, fell as their own words once "-ed" is steady. ⚑
+6. Real life: do an action, stop, ask "What did you do?" ("jumped"). ⚑
+7. Future comes last: before an action, ask "What will you do?" ⚑
+
+### If they get it wrong or don't respond
+
+1. Say the right answer.
+2. They repeat it while looking at the picture. No reward for the repeat.
+3. Go to the next try.
+
+### Rewards
+
+- Praise, small snacks or tokens for right answers
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when -ing phrases are about 80% right over 2 sessions, past-tense sets are about 90% right, and untaught verbs are mostly right.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

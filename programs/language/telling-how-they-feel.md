@@ -103,6 +103,44 @@ Rajagopal et al. (2021):
 - Real events: cold drink, scratchy tag, a bump at the park ⚑
 - Caregivers should also watch nonverbal pain signs, since autistic children often show pain in ways that differ from other children (Johnson et al., 2023)
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner tells you what they feel and where ("That feels cold on my hand", "My knee hurts"), without being asked.
+
+### Get ready
+
+- Safe objects with different feels (feather, soft brush, pinecone, cold pack, rough sponge)
+- A small screen or cloth so they can't see the object
+- Body chart or pictures, if the learner uses them ⚑
+- Your BCBA's set: 3 feelings × 3 body parts
+- Preferred items, data sheet
+
+### Steps
+
+1. Touch the body part with the object, out of their view.
+2. Don't ask a question. The touch is the signal.
+3. First 2 sessions: say the full phrase as the touch starts ("That feels prickly on my tummy"). They copy it.
+4. After that, wait 5 seconds before saying it.
+5. Add new feelings, body parts and objects when the first set is learned.
+6. If they mix up feelings, your BCBA may add a short rule or practice before the session.
+7. Pain: practice "hurts" and where with pretend bumps or a doll. Ask caregivers to help them say it during real small bumps. ⚑
+
+### If they get it wrong or don't respond
+
+1. Stop the touch for about 1 second, then start again.
+2. Say the right phrase. Say it again every 2 seconds until they say it.
+
+### Rewards
+
+- Praise plus a preferred item for phrases on their own; praise only for helped ones ⚑
+- In real life, always respond when they say something hurts: comfort, check, help. ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner is about 80% right on their own for 2 days, then with new objects.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

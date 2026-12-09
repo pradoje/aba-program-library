@@ -102,6 +102,42 @@ The learner will finish familiar phrases, song lines and simple statements out l
 - Probe untaught fill-ins from the same kind (Alzrayer, 2020).
 - Different adults and natural times (songs at circle time, "Ready, set..." on the swing) ⚑.
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner finishes familiar phrases when you pause ("Ready, set… go!", "A cow says… moo").
+
+### Get ready
+
+- Your BCBA's list of 4–6 fill-ins (songs, routines, animal sounds, what things are for)
+- Pictures of the answers, for helping
+- Preferred items or tokens, data sheet
+
+### Steps
+
+1. Mix the fill-ins in random order. Say each one 2–3 times per session.
+2. First sessions: say the start ("You wash with…") and right away say the answer ("soap") for them to repeat.
+3. Each session, wait 1 second longer before helping, up to about 6–10 seconds, so they can answer first.
+4. If most mistakes are wrong answers (not silence), don't make the wait longer yet. Tell your BCBA.
+5. Once they answer on their own about half the time: praise + item for answers on their own, praise only for helped answers.
+6. For songs and routines, pause and lean in. Help with just the first sound if needed. ⚑
+
+### If they get it wrong or don't respond
+
+1. Say the start again and give the answer right away.
+2. Have them do a quick easy task (copy an action).
+3. Say the start again and wait.
+
+### Rewards
+
+- Praise and a favorite item, or tokens traded at the end
+- For songs and routines, finish the song or start the fun activity right away ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets about 90% right without help for 2 sessions in a row, then with a new adult.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

@@ -105,6 +105,44 @@ The learner will ask for wanted items and activities with full phrases (subject 
 - Different adults and settings
 - Follow-up probes 1 and 2 weeks later (Betz et al., 2011) ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner asks with full phrases ("I want the puzzle, please", "Can I have juice?"), uses different polite ways to ask, and adds a describing word when needed ("the big car").
+
+### Get ready
+
+- Favorite toys or snacks in view but out of reach
+- Two versions of an item that differ in one way (big/small car, red/blue cup)
+- A recorded button or written card with a phrase, if your BCBA uses scripts
+- Data sheet
+
+### Steps
+
+1. Set out the items. Wait for them to ask.
+2. Give the item only after a full phrase (start with the one they're closest to, like "I want ___, please"). Grabbing, whining or one word doesn't get the item. ⚑
+3. No phrase within 5 seconds: say it for them to copy ("I want the cars, please"). Give the item when they copy it.
+4. After each right request, wait 1 second longer before helping. After a mistake, wait 1 second less.
+5. If they only ever use one phrase, teach new ones with the script button or card ("Can I please have"). Fade it one word at a time from the end.
+6. Your BCBA may reward only new phrases in a session. Use this only if they say so. ⚑
+7. Describing words: offer two versions. If they say only "car", ask "Which one?" or say "the big car" for them to copy. ⚑
+
+### If they get it wrong or don't respond
+
+1. Short or unclear request: wait, then say the full phrase. Give the item after they copy it.
+2. Same phrase every time (variety phase only): "Ask a different way," or help with the next script. ⚑
+3. Problem behavior or half phrases: pause, then help again.
+
+### Rewards
+
+- The item they asked for, right away
+- Keep the "no item for grabbing" part short, with quick help, so they don't get frustrated ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when about 80% of requests are full phrases for 3 sessions, also for new items, and they use several different phrases.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

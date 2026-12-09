@@ -126,6 +126,44 @@ The learner will use "no", "not", "don't" and "isn't" correctly to refuse items 
 - Practice in each situation (refusing, labeling, facts) separately, as "no" did not spread across situations in Shillingsburg et al. (2009).
 - Use at meals, during books and with different adults ⚑.
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner uses "no", "not", "don't" and "isn't" the right way: to refuse things and to say what something is not ("That isn't a cat").
+
+### Get ready
+
+- Things the learner likes and doesn't like
+- Pictures of objects, colors and actions
+- Preferred items or tokens, data sheet
+
+### Steps
+
+1. Make sure "no" is solid first (see the Yes and No program).
+2. **"Not" by listening:** put out several of one item and one different item. Ask "Find the one that is not a ball." Start with many matching items, then fewer. ⚑
+3. **"Not" by talking:** after they say "no" to "Is this a dog?", ask "What is it not?" or say "Not a dog" for them to copy. ⚑
+4. **"Don't want":** offer something they don't like. Say "I don't want juice" for them to copy. Take it away when they say it. ⚑
+5. **"Isn't":** show a picture and say the wrong name. Say "That isn't a dog, it's a cat" for them to copy. ⚑
+6. **"Doesn't have":** show a toy car ("This car has wheels"), then the same car with the wheels off. Ask "What's wrong with this car?" Wait 10 seconds, then say "It doesn't have wheels" for them to copy.
+7. Teach a few items at a time. Test new items before adding more.
+8. Help less over time: full answer, then first sound, then no help.
+
+### If they get it wrong or don't respond
+
+1. Say the right answer. ⚑
+2. They repeat it.
+3. Do the same try again.
+
+### Rewards
+
+- Refusing: taking the unwanted item away is the reward
+- Praise plus preferred items or tokens for right answers
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when a set is about 90% right over 2 sessions and they use the word with new items.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

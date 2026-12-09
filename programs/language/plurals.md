@@ -103,6 +103,45 @@ The learner will name single items and groups of items with the correct singular
 - Test untaught and made-up words after each set (Speckman et al., 2012).
 - Use plurals in requests ("I want two cookies") and during books and play ⚑.
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner says the right word for one thing and more than one ("cup" / "cups"), including new words.
+
+### Get ready
+
+- Picture pairs or real objects: one item, and two or more of the same item
+- Your BCBA's list of regular plurals and a short list of irregular ones (mice, feet)
+- Preferred items or tokens, data sheet
+
+### Steps
+
+1. Teach one new object each session, in 3 parts:
+   - Show one. Ask "What do you see?" until they say "cup" 3 times in a row.
+   - Show two. Ask until they say "cups" 3 times in a row.
+   - Mix one and two randomly until they get 3 and 3 with no mistakes.
+2. Use a new object every session.
+3. Watch for the first time they say the plural for a new object without help. Write it down. That's the sign it's working.
+4. Mix in groups of three once pairs are steady.
+5. Words ending in a vowel sound (shoe, tree) are harder. Add more of them if needed.
+6. Teach irregular words (mice, feet, children) as their own words, after the regular ending is solid. ⚑
+
+### If they get it wrong or don't respond
+
+1. Say "No" calmly and say the right word.
+2. Take the object away for about 10 seconds, then show it again.
+3. Or: say the right word, they repeat it, then show it again.
+4. Wait for an answer before helping; your BCBA sets how long. ⚑
+
+### Rewards
+
+- A small bite of a favorite food, or praise with tokens or snacks, for each right answer
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when new words come out right as one and as more than one the first time you show them.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

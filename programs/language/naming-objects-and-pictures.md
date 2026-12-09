@@ -131,6 +131,49 @@ Two prompt types worked equally well in Leaf et al. (2016). Pick one for each le
 - Check mastery with probes at the start of the session, before teaching: mix the targets, give 5 s, and say only a neutral "Thanks" whether the answer is right or wrong (Leaf et al., 2016).
 - Maintenance probes at [PLACEHOLDER: intervals; Leaf et al. (2016) probed 3 days to 1 week after mastery] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner says (or signs) the names of everyday things, pictures and familiar people when they see them.
+
+### Get ready
+
+- Real objects and pictures of about 3 items that sound different (ball, shoe, apple)
+- 2–3 different versions of each item (different colors, sizes)
+- Preferred items (learner picks one of their top 2–3 at the start), data sheet
+- Your BCBA tells you whether to ask "What is this?" or just show the item, and which kind of help to use ⚑
+
+### Steps
+
+1. Hold up the item. Wait for them to look. Ask the question (if your BCBA said to).
+2. Give 3 seconds to name it.
+3. Right on their own: big praise. Give the preferred item about every 3rd right answer. ⚑
+4. If they need help, use the help your BCBA picked:
+   - Say the word ("Ball"), then just the first sound ("Ba…"), then no help.
+   - Or give 3 choices: "Is it a ball, a cup or a shoe?"
+5. Use less help after 2 right in a row. Use more help after 1 mistake.
+6. Mix the items and add a few they already know.
+7. Once they name one version, use 2–3 different versions.
+8. Name things in everyday play, meals, walks and books.
+9. If they start repeating your question ("What is this? Hat"), tell your BCBA. ⚑
+
+### If they get it wrong or don't respond
+
+1. Say the full name right away: "Say 'bear.'"
+2. Wait up to 3 seconds. If they repeat it, say calmly "That's right, it's a bear." No preferred item.
+3. Move on, and ask that item again later in the session.
+
+### Rewards
+
+- Big praise for every right answer on their own
+- More reward for answers on their own than for helped ones ⚑
+- In everyday life, follow up naturally: "Yes, a dog! Let's pet it."
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner names all items right within 3 seconds for 2 sessions, then with the item alone, a new adult and new versions.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

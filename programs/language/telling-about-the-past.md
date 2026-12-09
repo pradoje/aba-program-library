@@ -102,6 +102,48 @@ The learner will correctly tell what they did earlier when asked, and retell a s
 - Different people asking ⚑.
 - Check again months later; both children were still correct after 6 months (Gonzalez & Slocum, 2022).
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner tells what they did earlier ("What did you watch?") and retells a short story in order, even after a long wait.
+
+### Get ready
+
+- 4 short videos or 4 toys the learner likes about the same
+- Timer, short picture books
+- Preferred items (small snacks or a favorite activity), data sheet
+- Your BCBA's current wait time ⚑
+
+### Steps
+
+1. Let them watch a video or play with a toy for 30 seconds.
+2. First, ask "What did you watch?" while it's still in view. Reward right answers.
+3. Then put it away and ask right away.
+4. Then wait longer before asking, step by step: 30 seconds, 1, 3, 6, 10, 15, 30 minutes. Move up after about 75% right.
+5. If they get half or less right for 3 sessions, wait a shorter time.
+6. During the wait, do other activities, but not other videos or toys of the same kind.
+7. After each step is learned, check the 30-minute question (no help, no correction).
+8. Teach each kind of event on its own (videos, toys, places).
+9. Stories: read a short story, take a 1-minute break, then say "Tell me the story."
+
+### If they get it wrong or don't respond
+
+1. Show the item again and ask again.
+2. Say the answer and gesture to where it was. They repeat it.
+3. Give a smaller reward for the helped answer.
+4. Stories: show the page again; cover it, and lift the cover if they need help.
+
+### Rewards
+
+- On their own: praise plus 3 small snacks, or a 1-minute break with a favorite activity
+- With help: 1 small snack
+- Stories: praise each event they tell, and a bigger reward for reaching the page goal
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner is about 75% right on 30-minute questions for 3 sessions, and retells about 6 of 8 pages.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

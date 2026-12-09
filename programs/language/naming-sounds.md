@@ -87,6 +87,43 @@ The learner will name the source of everyday sounds ("dog", "doorbell") when hea
 - Comment-style use: "I hear a plane!" ⚑
 - Maintenance probes at [PLACEHOLDER: intervals] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner names what makes a sound ("dog", "doorbell") when they hear it, even when they can't see it.
+
+### Get ready
+
+- Sound clips on a tablet, or toys that make sounds
+- Toys or pictures that match each sound
+- 3–4 sounds per set, for things the learner can already name
+- Preferred items, data sheet
+
+### Steps
+
+1. Play the sound with the toy or picture in view. Ask "What sound do you hear?"
+2. Wait 3 seconds. Right answer: praise plus about 30 seconds with a preferred item.
+3. No answer or wrong: say the name ("Dog") for them to copy.
+4. Also mix in tries where you show an object with no sound and ask "What is it?" This keeps their object names strong.
+5. Once they name the sounds with the toy in view, play the sound alone (behind a screen, from a speaker, from another room). ⚑
+6. Test with the sound alone before moving to the next set.
+
+### If they get it wrong or don't respond
+
+1. Say the right name. They repeat it.
+2. Go to the next try.
+3. If they mix up two similar sounds, tell your BCBA. ⚑
+
+### Rewards
+
+- Praise plus about 30 seconds with a preferred item for answers on their own
+- Praise only for helped answers ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner names every sound alone, with no help, for 3 sessions in a row, and still names the objects.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

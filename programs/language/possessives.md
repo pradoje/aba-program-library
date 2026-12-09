@@ -95,6 +95,41 @@ The learner will say who items belong to, using "mine", "yours" and a name with 
 - Untaught people and items with "'s" (Speckman et al., 2012) ⚑.
 - Natural chances: clean-up ("Whose shoe is this?"), snack, family photos ⚑.
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner says who things belong to: "mine", "yours", and a name with 's ("Mom's cup").
+
+### Get ready
+
+- Items that clearly belong to one person (the learner's backpack, your coat, Mom's cup), and a second set for practice later
+- Photos of familiar people with their things ⚑
+- Preferred items or tokens, data sheet
+- Mine/yours is taught in the Pronouns program. Use that or make sure it's learned first.
+
+### Steps
+
+1. Mix two kinds of tries: ⚑
+   - Listening: "Give me Mom's cup." They give it.
+   - Talking: hold an item and ask "Whose is this?" They say "Mom's" or "Mom's cup."
+2. First sessions: help right away on every try (say or show the answer).
+3. Then wait about 3 seconds before helping.
+4. Teach a few people and items at a time. Test new names and items before adding more. ⚑
+
+### If they get it wrong or don't respond
+
+1. Give the right answer. They repeat it. ⚑
+2. Do the same try again.
+
+### Rewards
+
+- Praise plus preferred items or tokens for right answers
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner is right on every try for 3 sessions (mine/yours) or about 90% over 2 sessions ('s), and uses it with new people and items.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

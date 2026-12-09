@@ -98,6 +98,41 @@ The learner will pick the item that fits a clue about its function, a feature or
 - Answering without pictures is covered in "What things do and have" (Answering & conversation)
 - Maintenance probes at [PLACEHOLDER: intervals] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner picks the item that fits a clue: what it does ("the one you read"), what it has ("the one with wings"), or its group ("the one that's an animal"). They also say the answer when asked.
+
+### Get ready
+
+- Pictures of things the learner can already name, in sets of 3
+- No two pictures in a set fit the same clue (no eagle and ladybug together for "wings")
+- Preferred items, data sheet
+
+### Steps
+
+1. Teach the talking part first. Show one picture and ask: "What does a bird do?" Wait for "Fly."
+2. Run blocks of 15 tries, each picture 5 times.
+3. Then check pointing without teaching: show 3 pictures and say "Point to the one that flies."
+4. Most learners can point once they can say it. Teach pointing only for sets that don't carry over.
+5. Move the pictures around. Don't put the same picture in the same spot more than twice in a row.
+
+### If they get it wrong or don't respond
+
+1. Talking: ask again and say the answer for them to copy ("What does a bird do? Fly.").
+2. Pointing: hands in ready position, say the instruction again, and point to the right picture. Guide if needed.
+3. Keep helping until they get it right.
+
+### Rewards
+
+- On their own: big praise that repeats the answer, plus a preferred item
+- With help: calm praise only
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets about 13 of 15 right without help, 3 blocks in a row, for both saying and pointing.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

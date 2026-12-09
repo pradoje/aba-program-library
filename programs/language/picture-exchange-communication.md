@@ -183,6 +183,49 @@ After 3 to 4 errors in a row, simplify (fewer pictures or move pictures farther 
 - Probe maintenance at 2 and 4 weeks after mastery `[PLACEHOLDER]`. The PECS meta-analysis found that only about half of the single-case studies checked maintenance or generalization, and one large study saw gains fade after teaching stopped, so plan for both explicitly (Flippin et al., 2010).
 - Run at least one probe with a new partner (for example a teacher or caregiver) and one in a new setting, without extra prompts. In the studies that tested a new partner, learners kept exchanging at near-training levels, while a home probe after school-only teaching showed very few requests (Flippin et al., 2010) ⚑.
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner asks for things they want by handing a picture (later a sentence strip) to a partner, on their own, with different people and places.
+
+### Get ready
+
+- Picture cards of favorite items, the communication book and sentence strip
+- "I want" card (later "I see", "I have")
+- Favorite items in view but out of reach. Check what they want right now before each session.
+- Your BCBA tells you which phase the learner is on. Don't skip phases. This is a short summary, not the official PECS manual.
+- Data sheet
+
+### Steps
+
+1. Early phases: don't ask "What do you want?" and don't say "Give me the picture." Let the learner start.
+2. **Phase I:** one picture. When they reach for the item, the helper behind them guides them to pick up the picture and put it in your open hand. Give the item right away and name it ("Ball!").
+3. **Phase II:** move the book and yourself farther away, a little at a time. They go get the picture and bring it to you. Use different people, rooms and items.
+4. **Phase III:** two or more pictures. They pick the right one. Check that what they take matches the picture they gave.
+5. **Phase IV:** they put "I want" + the item picture on the strip and hand you the strip. Read it aloud, pointing to each card. Pause before the item word so they can say it.
+6. **Phase V:** ask "What do you want?" and point to "I want." Over time, wait longer before pointing.
+7. **Phase VI:** add "I see", "I have." Mix questions so they pick the right starter. For comments, give praise and shared excitement, not the item.
+8. If they slip, go back to the last phase they had learned.
+
+### If they get it wrong or don't respond
+
+1. Wrong picture (Phase III and up): show the right picture.
+2. Help them give it (point or light touch). Praise, but don't give the item.
+3. Do a quick, different task.
+4. Give a new chance right away. When they give the right picture on their own, give the item and praise.
+5. After 3–4 mistakes in a row, make it easier (fewer pictures, farther apart). [PLACEHOLDER: confirm number]
+
+### Rewards
+
+- The item they asked for, within 1–2 seconds, and say its name
+- Small amounts, so you get lots of chances
+- If they say the word out loud, give the item with extra excitement
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ [PLACEHOLDER] Tell your BCBA when the learner exchanges correctly on their own about 80% of the time, across several sessions, partners and places.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

@@ -106,6 +106,44 @@ Matching-picture prompt with a growing delay (Fisher et al., 2019):
 - Larger groups and items around the room ("Get your shoes") ⚑
 - Maintenance probes about once a week (Fisher et al., 2019)
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner touches, points to or gives you the item you name ("Cup") from a group of at least 3.
+
+### Get ready
+
+- 3 pictures or objects per set, plus copies to use as matching helpers
+- Your BCBA's layout plan (each item asked 3 times in 9 tries, each spot used equally)
+- Set up out of the learner's view, preferred items, data sheet
+
+### Steps
+
+1. Put all 3 items out every time. Ask for a different one each time. Never teach one item alone.
+2. Say just the name: "Cup." Look at the learner, not the item. Keep your hands in the same place.
+3. If your BCBA says so, gently hold their hands and have them repeat the word before they choose.
+4. Wait for them to look at all the items.
+5. **Helping:** hold up a matching copy of the right item in the middle (not next to it).
+6. Start by helping right away. After each session with 8 of 9 right, wait longer before helping: 2, then 5, 10, 20 seconds.
+7. Never help by moving the right item closer to them.
+8. Add new sets when a set is learned, and mix in old ones.
+
+### If they get it wrong or don't respond
+
+1. Do the same try again with help, until they pick it without help (up to 5 times).
+2. Keeps picking the same spot: put the right item somewhere else until they get 3 right.
+3. Two names sound alike: say them clearly, and tell your BCBA.
+
+### Rewards
+
+- Specific praise plus a preferred item (about 20 seconds)
+- Reward helped choices only until they're about halfway there on their own; then reward only choices on their own
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets 8 of 9 right without help, 2 sessions in a row.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

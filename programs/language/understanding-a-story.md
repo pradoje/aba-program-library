@@ -106,6 +106,45 @@ Conine et al. (2023), after a retelling that did not meet the goal:
 - Telling about their own day is covered in "Telling about the past" (Answering & conversation)
 - Delay probes (next day, a week later) (Conine et al., 2023)
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner listens to a short story, answers simple questions about it, and retells what happened.
+
+### Get ready
+
+- Short stories (about 8 pages, one event per page)
+- One simple question per page (who, what, where; not "why" at first)
+- Choice cards or picture supports, if used ⚑
+- Preferred items, data sheet
+
+### Steps
+
+1. Before reading, ask a purpose question: "Who is this story about and what do they want?"
+2. Read the story aloud while they see the pictures.
+3. Take a 1-minute break.
+4. Say "Tell me the story about ___." Praise each new event they tell.
+5. Ask the questions, one at a time, in order.
+6. Use the same story across sessions.
+7. If retelling stays low, your BCBA may have you require the last page first, then the last 2, and so on, with a bigger reward when they reach the goal.
+8. If answers stay low, ask each page's question right after reading that page.
+
+### If they get it wrong or don't respond
+
+1. Questions: give two choices ("Was it Tom or Jerry?"), then say the answer for them to copy.
+2. Retelling that missed the goal: go through the book with pages showing and have them retell each page.
+3. Then go through again with the pages covered. Wait 5 seconds, and lift the cover to help if needed.
+
+### Rewards
+
+- Praise for each event told and each right answer
+- A preferred item for meeting the page goal (bigger), smaller after correction
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner answers all questions and retells about 6 of 8 pages for 2–3 sessions in a row.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

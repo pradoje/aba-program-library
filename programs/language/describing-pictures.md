@@ -100,6 +100,42 @@ Frampton et al. (2016):
 - Telling about the past is covered in Answering & conversation
 - Maintenance probes at [PLACEHOLDER: intervals] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner describes what's happening in pictures and scenes: who is there and what they are doing ("boy running").
+
+### Get ready
+
+- Pictures, photos, short videos or toy figures showing one person or animal doing one thing
+- Your BCBA's grid of 3 people/animals and 3 actions (which ones to teach, which ones to test)
+- Preferred items, data sheet
+
+### Steps
+
+1. Show the picture (or act it out with toy figures). Ask "What's happening?"
+2. Wait 2 seconds. If they say it right ("dog sleeping"), praise and reward.
+3. If not, say the phrase for them to copy.
+4. Teach only the combinations your BCBA marked. Test the others without help.
+5. When the test ones are right, move to real pictures and books with one clear action, then busier scenes. ⚑
+6. When 2-word phrases are steady, add the object ("girl eating apple"). ⚑
+
+### If they get it wrong or don't respond
+
+1. Say the phrase and have them repeat it.
+2. Ask again with no help.
+3. Ask that picture again later in the session.
+
+### Rewards
+
+- Praise plus a preferred item for answers without help
+- Praise for answers with help ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the taught phrases are right without help for 2 sessions and most untaught combinations and new pictures are right.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

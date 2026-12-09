@@ -99,6 +99,41 @@ The learner will name the parts of objects, animals and places when shown or poi
 - Later: answering "What does a bird have?" without the picture is in "What things do and have" (Answering & conversation)
 - Maintenance probes at [PLACEHOLDER: intervals] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner names parts of things (wheel, tail, handle, roof) when you point to them.
+
+### Get ready
+
+- Real objects and toys with clear parts (car, house, chair, cup, animals), and pictures of them
+- Your BCBA's set of 3–5 parts ⚑
+- Preferred items, data sheet
+
+### Steps
+
+1. Point clearly to the part. Ask "What's this?"
+2. Wait. If they name it, praise and reward.
+3. If not, say the name for them to copy, or give a choice: "Is it a wheel, a door or a window?" Over time, wait longer before helping.
+4. Mix parts of the same object (wheel, door, window on one car) so they look at where you point. ⚑
+5. Use several versions of each part (different cars, a toy, a picture). ⚑
+6. Work in short mixed blocks (about 12 tries). Add new sets when one is learned.
+
+### If they get it wrong or don't respond
+
+1. Point again and say the name. They repeat it. ⚑
+2. Ask that part again later, with no help. ⚑
+
+### Rewards
+
+- Praise plus a preferred item for answers on their own
+- Praise for helped answers ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when each part is named right on the first try for 3 sessions in a row, on at least 2 versions of the object.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

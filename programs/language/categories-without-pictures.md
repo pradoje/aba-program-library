@@ -102,6 +102,44 @@ The learner will name several different members of a group, and name the group a
 - Group games where each person names a different item ⚑.
 - Count new answers never said before as a sign of real variety (Wiskow et al., 2018).
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner names different things in a group ("Tell me an animal") without pictures, and names the group a thing belongs to ("A cup is a…").
+
+### Get ready
+
+- Your BCBA's list of categories (animals, fruits, vehicles)
+- Picture cards for the warm-up, if your BCBA uses one
+- Token board, preferred items, the rule card ("say a different one") ⚑
+- Data sheet
+
+### Steps
+
+1. Say the rule at the start: "Tell me different animals. You can't say the same one twice." Show the rule card.
+2. Ask "Tell me an animal." Wait.
+3. Give a token and praise only when the answer is right **and** new.
+4. Make it harder in small steps, as your BCBA says: different from the last answer, then the last 2, then the last 4. Step back if they get upset.
+5. If they keep running out of answers, do a warm-up first: they name about 9 pictures from the group, then you put the pictures away and start.
+6. To teach the group name, ask short linked questions about one thing: "Tell me a kitchen item with a handle", "A cup is something you…", "A cup is a…". Show a picture and say the answer at first, then wait longer before helping.
+7. Check new categories that were never taught.
+
+### If they get it wrong or don't respond
+
+1. Same answer again: "You already told me dog. Tell me a different animal." No token.
+2. Wrong answer: "Nice try! A car is not an animal." Go to the next question.
+3. Stuck: put a picture of an answer they haven't said in a while on the table, then fade it out.
+
+### Rewards
+
+- A token for each new, correct answer, traded for a favorite activity after the session
+- Watch for frustration as it gets harder
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gives about 8 different right answers in 10 tries, two sessions in a row, across several categories.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

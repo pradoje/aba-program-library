@@ -88,6 +88,45 @@ The learner will answer yes and no correctly to offers, to questions about what 
 - Real-life questions, other people and places, which the study did not test ⚑.
 - Head nod or shake, or a device, for learners who do not talk ⚑.
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner answers "yes" and "no" correctly to offers ("Do you want chips?"), pictures ("Is this a dog?") and facts ("Does a dog say moo?").
+
+### Get ready
+
+- Foods or items they clearly want and clearly don't want
+- Picture cards they can name
+- Fact questions they already know ("What does a cow say?")
+- Data sheet
+
+### Steps
+
+1. Teach one "yes" item and one "no" item at a time, in the kind of question your BCBA picked.
+2. Each day, before teaching, ask each item once with no help. Write down right or wrong.
+3. Teaching session (10 tries):
+   - First 3 tries: say the answer right away ("yes").
+   - 4th try: say just the first sound ("y…").
+   - Then no help.
+4. After a mistake, go back to the full answer on the next try.
+5. Test items that weren't taught. If they don't come, teach another item and test again.
+6. Then move to the next kind: offers, then pictures, then facts. Facts usually take longest.
+
+### If they get it wrong or don't respond
+
+1. Go back to saying the full answer next try, then work down the help steps again.
+2. Offers: a wrong "yes" to something they don't want means it stays close for a few seconds. A wrong "no" to something they want means it goes away.
+
+### Rewards
+
+- Offers: right "yes" gets the item and praise. Right "no" takes the item away, with praise.
+- Pictures and facts: about 10 seconds of praise
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when an item is right on the first daily check for 3 days in a row, and untaught items of the same kind are right.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

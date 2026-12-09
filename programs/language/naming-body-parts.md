@@ -110,6 +110,43 @@ The learner will name body parts when they are pointed to on themselves, others,
 - Using body-part names to report hurt (see Telling How They Feel)
 - Maintenance probes at [PLACEHOLDER: intervals] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner names body parts when you point to them on themselves, others, dolls and pictures.
+
+### Get ready
+
+- A doll, pictures of people, a mirror
+- Your BCBA's set of 3–5 body parts (start with face and hands) ⚑
+- Preferred items, data sheet
+
+### Steps
+
+1. Point to a body part and ask "What is it?" (or just point).
+2. Wait. If they name it, praise and reward.
+3. If not, say the name ("Nose") for them to copy. Over time, wait longer before helping.
+4. Some learners do better with a choice: "Is it nose, ear or mouth?"
+5. Mix the body parts in short blocks (about 12 tries).
+6. Point on different places: their body, your body, a doll, a picture, the mirror. ⚑
+7. Add new parts when a set is learned. Keep old ones in the mix.
+
+### If they get it wrong or don't respond
+
+1. Point again and say the name. They repeat it. ⚑
+2. Ask that part again later in the block, without help. ⚑
+
+### Rewards
+
+- Praise plus a preferred item for answers on their own
+- Praise for helped answers ⚑
+- Songs and games like "Where's your nose?" ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when each part is named right on the first try for 3 sessions in a row, on the learner and on another person, doll or picture.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

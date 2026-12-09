@@ -112,6 +112,46 @@ When the learner wants information they do not have (where something is, who has
 - Natural opportunities (a closed box, a new person, a lost shoe)
 - Maintenance probes (Valentino et al., 2019 ran them) at [PLACEHOLDER: intervals] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+When the learner wants information they don't have, they ask a question ("Where is ___?", "Who has ___?", "Why?"). They don't ask when you already told them.
+
+### Get ready
+
+- Favorite routines with one item you can hide (a spoon), and hiding places
+- For "who": 2–3 adults in different colored shirts
+- For "why": silly surprises (a chair on the table, you wearing a funny hat) and a fun reason ready for each
+- Data sheet
+
+### Steps
+
+1. Teach one question word at a time, in the order your BCBA sets. ⚑
+2. **"Where?":** hide the item. When they need it, say the question for them to copy: "Where is spoon?" Answer ("It's in the green drawer") and let them get it.
+3. **"Who?":** when they ask "Where?", say "One of your teachers has it." Help them ask "Who has spoon?" Answer ("Blue has the spoon").
+4. Mix in routines where nothing is missing, so the routines stay fun.
+5. **"Why?":** set up a surprise. On half the tries, give the reason right away. On the other half, say nothing and wait.
+6. When they ask "Why?", give the reason and, if it fits, a fun activity that goes with it.
+7. After they copy you a few times, wait 2–3 seconds before helping. "Why?" on its own counts as correct.
+8. Don't praise the question. The answer is the reward. ⚑
+9. Teach one situation at a time. Check new situations without help before teaching them.
+
+### If they get it wrong or don't respond
+
+1. No question: say the question for them to copy. Answer once they copy it.
+2. Asks when you already told them: don't answer, or point back to what you said. ⚑
+3. Wrong question word: repeat what you last said and help them ask the right question.
+
+### Rewards
+
+- The answer and what it leads to (finding the spoon, the fun activity)
+- Make answers useful or interesting so asking stays worth it
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks on their own several times in a row across 2 days, doesn't ask when they already know, and asks in new situations.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

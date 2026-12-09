@@ -102,6 +102,46 @@ The learner will copy and use a voice that fits the situation (volume, tone and 
 - Teach when each voice fits. A copied excited voice can sound like mocking in the wrong moment, so teach tone with the situation, not just as copying (Mann & Karsten, 2021).
 - Ask the learner and familiar people whether the change matters to them (Mann & Karsten, 2021) ⚑.
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner talks with a voice that fits the situation: not too quiet, not too loud, and later the right tone and speed.
+
+### Get ready
+
+- A voice meter app on a tablet or phone (optional) ⚑
+- About 30 easy questions or pictures with one-word answers
+- Short scenes for tone practice (a toy given, a toy taken away)
+- A bright wristband as a reminder, if your BCBA uses one
+- Preferred items, data sheet
+
+### Steps
+
+1. Work on one thing at a time (volume, tone or speed), as your BCBA picked.
+2. If using the meter: put it about 1 foot (30 cm) away. Normal adult talk should show green.
+3. Show them a quiet voice, a talking voice and a loud voice. Say "Time to talk in the green."
+4. For tone, act out a short scene and say the phrase the right way ("Cool!" when a toy is given). They copy it. ⚑
+5. Ask the questions. After each answer in the green: big praise, "That's right and you spoke in the green!", and a small reward.
+6. Answer right but not in the green: "That's right, but you didn't speak in the green." No reward.
+7. Over time, give rewards less often (for example, 1 for every 4) and turn the meter so only you can see it.
+8. Then practice in class, at home and with other people.
+
+### If they get it wrong or don't respond
+
+1. Wrong voice: tell them specifically, no reward.
+2. Wrong answer: say the right answer.
+3. Wrong tone: say the phrase again the right way. They copy it. ⚑
+
+### Rewards
+
+- Praise plus small preferred items
+- Fade toward what they'd normally get in class
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when about 80% of answers are in the right range for 3 sessions, with the meter hidden and fewer rewards.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

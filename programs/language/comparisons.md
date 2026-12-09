@@ -84,6 +84,42 @@ The learner will compare two or more things out loud with the correct word ("big
 - Test untaught and made-up words after each set (Speckman et al., 2012).
 - Compare real things in play and routines ("Whose tower is taller?", "Who has more?") ⚑.
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner compares things with the right word: bigger, longer, better, biggest, more, less.
+
+### Get ready
+
+- Picture pairs that differ in one way (a long snake and a longer snake)
+- Picture trios for "-est", groups of items for more/less ⚑
+- Preferred items or tokens, data sheet
+
+### Steps
+
+1. Show the first picture. Ask about it. They say the feature ("long").
+2. Show the second picture. Ask again. They say the comparing word ("longer").
+3. Teach one set until it's learned, then check pictures they haven't been taught, with no help.
+4. Teach several sets, including tricky words like "better" and "worse."
+5. Mix in other questions (for example, "same or different?") so they listen and don't just say "-er" every time. ⚑
+6. Later, teach "-est" with three pictures and more/less with groups of items. ⚑
+
+### If they get it wrong or don't respond
+
+1. Say the right word.
+2. Have them repeat it.
+3. Show the same pictures again and ask again.
+
+### Rewards
+
+- Praise plus a token or small snack for right answers
+- Over time, wait a few seconds before helping ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when a set is about 90% right over 2 sessions and the learner uses the right word for new pictures.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

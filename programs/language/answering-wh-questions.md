@@ -117,6 +117,45 @@ The learner will answer what, where, when, who, why and how questions about ever
 - Check again 1–2 months later (LaLonde et al., 2020).
 - Different wording of the same question ⚑.
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner answers what, where, when, who, why and how questions out loud, without pictures.
+
+### Get ready
+
+- The question list your BCBA picked, grouped by type (for example, 3–5 "where" questions)
+- Picture cards of the answers, or a question bingo board
+- Rewards (preferred items or tokens) and the data sheet
+
+### Steps
+
+1. Work on one question type at a time (for example, only "where" questions).
+2. Ask the question once. Wait 5 seconds.
+3. If they answer right, praise and repeat the full answer ("Yes, you sleep in your bed!").
+4. If they don't answer, show the picture of the answer or say the answer for them to copy.
+5. For learners who don't like table work, play question bingo: they cover the picture that answers your question.
+6. Check without pictures: ask the questions with no board and no help. Write down what they get right.
+7. When one type is steady, mix types in random order. Your BCBA tells you when to add who, why and how. ⚑
+
+### If they get it wrong or don't respond
+
+1. Give the answer (picture or say it) and have them say it.
+2. Praise the helped answer.
+3. Ask the same question again. Wait for them to answer before you help.
+4. Repeat up to 5 times, or run 2 extra practice tries of that question.
+
+### Rewards
+
+- Praise that repeats the question and answer
+- Act out the answer for fun (pretend to sleep, put on a hat)
+- Preferred items or tokens, faded to praise over time ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner answers a set right without pictures or help across sessions.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

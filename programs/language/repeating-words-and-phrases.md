@@ -107,6 +107,46 @@ Aravamudhan and Awasthi (2020) used:
 - Check that clear words stay clear when the learner asks for things, names things and answers questions (Aravamudhan & Awasthi, 2020).
 - Different adults and settings; follow-up probes weeks later ⚑.
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner repeats words, then short phrases, clearly and right after you say them.
+
+### Get ready
+
+- Your BCBA's list of target words, plus words the learner already says clearly
+- Tokens or preferred items (learner picks what they're working for)
+- Sound-matching app, if your BCBA adds it
+- Data sheet
+
+### Steps
+
+1. Teach one target word at a time. Mix it in with words they already say clearly.
+2. Say "Say ___" and the word. Wait a few seconds. ⚑
+3. Clear repeat: praise and a token or item right away.
+4. Unclear on a hard sound? Help, then fade the help as soon as you can:
+   - Stretch the hard sound ("ssss-top"), then stretch it less.
+   - Show where the lips, tongue and teeth go.
+   - Say it in parts ("stu… ck"), then shrink the pause.
+5. After each word is learned, check other words from the same set without teaching.
+6. If repeats stay unclear even though they can make the sounds, your BCBA may add sound-matching practice: they hear a sound and pick the button that matches.
+7. When single words are clear, move to 2-word, then 3-word phrases ("big ball", "I want juice"). ⚑
+
+### If they get it wrong or don't respond
+
+1. Unclear repeat: say it again (with help if needed) and give a second chance.
+2. Sound matching: show the right choice, replay the sound, say "This is the match," and try again. After 2 mistakes in a row, go back to helped tries.
+
+### Rewards
+
+- Praise and tokens for clear repeats
+- The bigger reward for clear repeats with no help ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when each word is clear on about 8 of 10 tries and untaught words from the same set are clear too.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

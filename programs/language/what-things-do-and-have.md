@@ -97,6 +97,42 @@ The learner will say what things are used for, what parts they have, and who doe
 - Check pointing to the right picture after teaching the spoken answer (Kodak & Paden, 2015).
 - Everyday talk ("What do we need to cut paper?") ⚑.
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner says what things are used for ("You cut with… scissors"), what parts they have ("A cup has a… handle"), and who does a job ("A builder").
+
+### Get ready
+
+- Your BCBA's list of questions and statements with answers
+- Picture cards of the answers, for helping
+- Tokens and preferred items, data sheet
+
+### Steps
+
+1. Teach the talking answer first. Pointing usually follows on its own.
+2. At first, say the answer right away for them to copy.
+3. Each session, wait about 1 second longer before helping.
+4. Link questions about one thing: what it has, what it's for, what group it's in.
+5. Once they answer on their own at least half the time: praise + item for answers on their own, praise only for helped ones.
+6. Check items that weren't taught, with no help.
+
+### If they get it wrong or don't respond
+
+1. Say the statement again and give the answer right away.
+2. Do a short easy task.
+3. Say the statement again and wait.
+
+### Rewards
+
+- Praise and a preferred item for answers on their own
+- Tokens traded for favorite activities
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets about 90% right without help for 2 sessions, and answers about untaught items.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

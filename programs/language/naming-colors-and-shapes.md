@@ -107,6 +107,45 @@ Frampton et al. (2019):
 - New people and settings; telehealth sessions also worked in a later replication (Osos et al., 2024, not read) ⚑
 - Maintenance probes at [PLACEHOLDER: intervals] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner names colors and shapes, and both together ("red triangle", "blue car"), even for combinations they weren't taught.
+
+### Get ready
+
+- Solid color cards, shape outline cards, and color-shape cards (or colored objects)
+- Your BCBA's 3 × 3 grid: which cards to teach and which to test ⚑
+- Preferred items (learner picks at the start), data sheet
+
+### Steps
+
+1. First teach single colors and shapes. Show a color card or shape card and ask "What is it?"
+2. Then teach the color-shape cards your BCBA marked. Each card 3 times in 9 tries, mixed.
+3. Show the card, ask "What is it?" Give 3 seconds.
+4. Right answer ("Red triangle"): praise and give the preferred item.
+5. Test all the cards with no help and no feedback. If the untaught ones aren't right yet, do more practice on the taught ones and test again.
+6. If combining is hard, ask in a row: "What color?", "What is it?", then "What is it?" for the whole. ⚑
+7. Later, use objects and everyday colors ("Your shirt is ___"). ⚑
+
+### If they get it wrong or don't respond
+
+1. Show the card again, ask, and say the answer right away.
+2. If they copy it, ask again with no help.
+3. If right, do an easy task they know, then ask a third time.
+4. Praise only for steps 1–2. Praise plus the item if the third try is right.
+5. Any mistake in this sequence: say it once more and move on with no reward.
+
+### Rewards
+
+- Praise plus the item they picked
+- Once they're right on their own about 40% of the time: item only for answers on their own, praise for helped answers
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when taught cards are 8 of 9 right for 2 sessions and untaught cards are mostly right too.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

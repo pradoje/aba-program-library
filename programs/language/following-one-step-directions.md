@@ -106,6 +106,47 @@ Fade prompts quickly; time-delay or most-to-least prompting can be used for new 
 - Directions given from across the room ⚑
 - Maintenance probes at [PLACEHOLDER: intervals] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner follows simple one-step directions ("Clap", "Get your shoes") within 10 seconds, with different adults and places.
+
+### Get ready
+
+- Objects for the directions (ball, cup, shoes)
+- Your BCBA's list of directions, rotated evenly
+- Preferred items, data sheet
+
+### Steps
+
+1. Start with 3 directions that look and sound very different ("Clap", "Stand up", "Touch head").
+2. Mix them every session (about 3 times each in 9 tries).
+3. Get their attention. Say the direction once, in a normal voice.
+4. Don't look at the target, move your hands, or start the action while you talk.
+5. Practice from different positions (sitting, standing).
+6. Use 3-step help:
+   - Say it. Wait 10 seconds.
+   - Say it again and show them. Wait 10 seconds.
+   - Say it again and gently guide them through it.
+7. Add new directions when a set is learned.
+
+### If they get it wrong or don't respond
+
+1. No response after 10 seconds: go to the next help step.
+2. Starts before you finish talking, or does several actions: the directions may be too alike. Tell your BCBA.
+
+### Rewards
+
+- Praise for every direction followed
+- If praise isn't enough, a favorite snack or item only when they follow the first time you say it
+- Over time, give the item every 2nd, then every 3rd time
+- Reward following on their own more than following with help
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner follows each direction within 10 seconds without help on about 80% of tries, 3 sessions in a row, with 2 adults.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

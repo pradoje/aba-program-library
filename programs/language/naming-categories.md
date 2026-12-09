@@ -89,6 +89,42 @@ Progressive prompt delay (Miguel & Kobari-Wright, 2013):
 - Naming members of a category without pictures is covered in "Categories without pictures" (Answering & conversation)
 - Maintenance probes at [PLACEHOLDER: intervals] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner says what group a thing belongs to ("It's an animal") and can find and sort things by group.
+
+### Get ready
+
+- 3 pictures from each of 3 groups (9 pictures), plus extra pictures for testing
+- Preferred items and play activities, data sheet
+
+### Steps
+
+1. Show one picture. Ask "What kind of thing is it?"
+2. At first, say the answer right away for them to copy ("Animal").
+3. Teach in blocks of 9 tries (each picture once, mixed).
+4. After 2 blocks with about 89% right, wait a little longer before helping, up to about 4 seconds, then stop helping.
+5. After 3 mistakes in a row, go back to helping a little sooner.
+6. Check finding ("Show me an animal") and sorting without teaching them. They often come on their own.
+7. If sorting doesn't come, have them say the group name before they sort.
+8. Add new groups and test with pictures they haven't seen.
+
+### If they get it wrong or don't respond
+
+1. Show the same picture again and say the answer right away.
+2. They repeat it.
+
+### Rewards
+
+- On their own: praise plus a quick active game or preferred item
+- With help: praise only
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets about 89% right on their own for 2 blocks in a row, and also with new pictures.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

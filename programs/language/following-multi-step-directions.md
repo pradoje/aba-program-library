@@ -103,6 +103,43 @@ Teaching follows four steps from Vosters and Luczynski (2020). Use objects the l
 - Learning the names of new objects lets the learner follow directions with them; directions with objects they could not name failed in the study
 - Maintenance probes at about 6 weeks (Vosters & Luczynski, 2020)
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner follows 2- and 3-step directions in order ("Get your cup and put it in the sink"), even when the things are in another room.
+
+### Get ready
+
+- Objects the learner can name, placed around the room, plus extra objects as distractors
+- A table and a cover (cloth or cardboard) for the early steps
+- Preferred items (learner picks one before each session), data sheet
+- Your BCBA tells you which step the learner is on. Each session has 6 directions.
+
+### Steps
+
+1. Give the direction. The learner repeats it out loud, and keeps repeating while they wait. Point to them during the wait to remind them to keep repeating.
+2. **Step 1:** at the table, cover 3 objects. Say "Hand me the ___, ___ and ___." Wait 10 seconds while they repeat. Then uncover and they hand them over.
+3. **Step 2:** one action, two objects ("Put the doll under the bridge"). Same 10-second wait while they repeat.
+4. **Step 3:** two actions given together. Wait 15 seconds while they repeat, then they do both.
+5. **Step 4:** two actions done one at a time. They repeat through a 15-second wait, do the first, keep repeating through another 15 seconds, then do the second.
+6. Test new 2-step directions with objects in another room, then at home or school.
+7. Don't show them how to do it. They learn by repeating the direction to themselves. ⚑
+
+### If they get it wrong or don't respond
+
+1. Stops repeating for more than 3 seconds, or says it wrong: start the same direction again (up to 8 times).
+2. Can't repeat the whole thing: practice the parts first, then the whole.
+3. Repeats right but does the wrong action: no reward, go to the next direction.
+
+### Rewards
+
+- Praise plus the item they picked, for each direction done right
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets all 6 right for 2 sessions at a step, and later follows about 80% of new 2-step directions on the first try.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

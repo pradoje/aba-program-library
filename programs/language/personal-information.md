@@ -116,6 +116,45 @@ The learner will answer questions about themselves (name, age, family, school, w
 - Different wording ("What's your name?", "Who are you?") ⚑.
 - Check again weeks later (Ingvarsson & Le, 2011).
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner answers questions about themselves (name, age, family, school, where they live) when different people ask.
+
+### Get ready
+
+- The family-approved answers, written down. Everyone accepts the same answers. ⚑
+- Family photos or written answer cards, if your BCBA uses them
+- Preferred items or tokens, data sheet
+- About 5 questions at a time
+
+### Steps
+
+1. First session: ask each question 3 times and help right away ("What's your name? Say 'Sam.'").
+2. Later sessions: ask each question once. Wait 5 seconds.
+3. Right on their own: praise with the full answer ("That's right, your name is Sam!").
+4. No answer or wrong: help, then do 2 extra practice tries of that question (one with help right away, one with the 5-second wait).
+5. Use the type of help your BCBA picked: saying the answer, a photo, or a written card.
+6. Once answers are steady, ask in random order.
+7. Move from tokens plus praise to just praise.
+8. Practice in other places and with other people.
+
+### If they get it wrong or don't respond
+
+1. Give the help and praise the helped answer.
+2. Ask the same question again, up to 5 times, until they answer before you help.
+3. If they repeat the question back to you, tell your BCBA.
+
+### Rewards
+
+- Specific praise that repeats the answer
+- Tokens for preferred items at first, faded to praise
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner answers about 80% of questions without help, in random order, for 3 sessions, and with an adult they don't know.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

@@ -111,6 +111,48 @@ When the learner wants out of a task or activity, they will ask for a break, say
 - Cards or devices available everywhere the learner works
 - Maintenance probes at [PLACEHOLDER: intervals] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner asks for a break, or says "All done", "No thanks" or "Stop", instead of problem behavior. Over time they finish more work before the break.
+
+### Get ready
+
+- The tasks your BCBA picked (ones the learner usually tries to avoid)
+- Toys for the break area, a timer
+- Break card or device button if the learner doesn't talk
+- Your BCBA's break length and current work amount (how many tasks before a break) ⚑
+- Data sheet
+
+### Steps
+
+1. Give one task. Help only as much as needed.
+2. When they finish the required work, help them ask: "Say 'break, please'" (or guide their hand to the card).
+3. Give the break right away. Play with them during the break.
+4. When the timer ends, go back to work.
+5. Wait a little longer before helping them ask each time, as your BCBA tells you (for example, 3 more seconds after 3 good tries in a row). ⚑
+6. Stop helping once they ask on their own.
+7. When your BCBA says so, ask for more work before a break (for example 1, then 2, 4, 8 tasks). ⚑
+8. If they ask too early, praise the asking and say how many are left: "Break after 2 more."
+9. For "No thanks" and "Stop": offer something they don't want, help them say "No thanks", then take it away. Follow the list of refusals your BCBA and the family agreed to always honor. Safety and medical care are not optional. ⚑
+
+### If they get it wrong or don't respond
+
+1. Problem behavior does not get a break. Follow your BCBA's plan and safety plan. ⚑
+2. Wait for at least 3 seconds of calm, then go on with the task or help them ask.
+3. Never help them ask while problem behavior is happening.
+4. Work done but no request: help them ask at the current wait time.
+
+### Rewards
+
+- The break is the reward. Give it right after a correct request once the work is done.
+- Keep breaks fun so asking stays better than problem behavior.
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks on their own almost every time and problem behavior is much lower.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

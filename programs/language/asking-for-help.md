@@ -112,6 +112,47 @@ When the learner tries a task and cannot finish it alone, they will ask a nearby
 - Later, teach the learner to say what they need help with ("Open, please", "I need the stool"), because "help" alone does not tell the listener what to do (Rodriguez et al., 2017 discussion) ⚑
 - Maintenance probes at [PLACEHOLDER: e.g., 2, 4 and 8 weeks] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner tries a task first. If they can't do it, they ask for help. If they can do it, they finish without asking.
+
+### Get ready
+
+- Pairs of items that look the same: one that works and one that doesn't (tight vs. loose jar lid, glued vs. working scissors, toy with and without batteries)
+- Set them up out of the learner's sight
+- Small rewards for finishing, and the data sheet
+- Your BCBA's plan: 3 tasks, 12 mixed tries per session (half "can't do it", half "can do it")
+
+### Steps
+
+1. Give the instruction ("Color the circle"). Give 5 seconds to start.
+2. They must really try first (at least 2 tries or about 2 seconds of effort). If they don't try, guide them to try.
+3. **"Can't do it" task:** after they try, help them ask: "Say 'help, please'" (or guide them to their device).
+4. When they ask, help right away by doing only the stuck part. Then let them finish and give the reward.
+5. **"Can do it" task:** they finish on their own. Praise and reward.
+6. Once they ask with your help, wait 2 seconds after the try before helping them ask.
+7. Never help them ask before they have tried.
+8. Some learners start asking on easy tasks at first. Keep mixing tasks evenly; this usually fades.
+
+### If they get it wrong or don't respond
+
+1. Asks without trying: don't help. Guide a try first.
+2. Asks on a "can do it" task: end that try with no help and no reward. Try again later. ⚑
+3. Doesn't ask on a "can't do it" task: help them ask, then help with the task.
+4. Problem behavior while stuck: wait for a few seconds of calm before helping them ask. ⚑
+
+### Rewards
+
+- The help itself, then finishing the task
+- Praise for asking ("Good job asking for help!") and a small item for finishing
+- Later, fade to just the help and plain praise
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner is right on every try for two sessions (asks only when stuck), then on new tasks.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

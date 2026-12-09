@@ -102,6 +102,43 @@ The learner will pick out what is the same and what is different, sort objects b
 - Other features (shape, pattern, use) and real objects at home ⚑.
 - Later, "How is a dog like a cat?" questions about use or group; the review names this as a goal for later study, not a tested step (Ming & Stewart, 2017) ⚑.
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner finds what's the same and what's different, sorts things by one feature, and later says how two things are alike or different.
+
+### Get ready
+
+- Picture card pairs: one set to teach, one set only for testing
+- Objects that differ in color or size (blocks, counting bears)
+- Preferred items or tokens, data sheet
+
+### Steps
+
+1. Check matching first: show a picture and 2 choices, say "Find same."
+2. Teach "Find different": show a picture and 2 choices, one different. Reward picking the different one.
+3. If that's hard, start with the odd one out: many identical items and one different (an elephant among mice). Then use fewer and fewer, down to two.
+4. Mix "Find same" and "Find different" randomly, half and half, in blocks of 10.
+5. Between teaching blocks, run test blocks with the test set: no help, no rewards.
+6. Sorting: put two examples apart that differ only in color (or only size). Hand over 4 objects. Say "Sort."
+7. Hold up a pair and ask "Same or different?" Mix pairs randomly. ⚑
+8. Later, ask "How are they the same?" and "How are they different?" Say short answers for them to copy ("Both are red"). ⚑
+
+### If they get it wrong or don't respond
+
+1. Say the instruction again and point to the right choice.
+2. Still wrong: guide their hand.
+3. Sorting: point to each object, then to its example.
+
+### Rewards
+
+- The learner's usual rewards: a short time with a favorite item, or tokens for tablet time
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets about 90% right over 5 blocks of 10 in a row, and the test set is right too.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

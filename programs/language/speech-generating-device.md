@@ -132,6 +132,46 @@ The learner will use their speech-generating device on their own to ask for item
 - Check again a few weeks later; one learner lost the skill and needed a short re-teaching phase (Carnett et al., 2017).
 - Practice with family, peers and in daily routines, and keep the device with the learner at all times ⚑.
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner uses their talking device on their own to ask for things and actions, and later to name and comment, without you asking "What do you want?"
+
+### Get ready
+
+- The learner's device or tablet, set up by your BCBA, close to the learner
+- Favorite items and activities
+- Favorite routines with a step where they need help (a locked tablet)
+- Data sheet
+
+### Steps
+
+1. Let them play with a favorite item for a few seconds, then hold it back. Or stop a routine at one step (the tablet is locked).
+2. Wait 3–5 seconds for them to press the right button.
+3. If they don't, help in steps until they press it: point or show them, then guide their hand a little, then fully.
+4. Give what they asked for right away (about 30 seconds with the item, or do the action).
+5. If they're stuck, your BCBA may add warm-ups: 5 fully helped tries before the session, stopped after 3 on their own in a row.
+6. Build longer messages: two buttons (action + item), including going between folders.
+7. Stop asking "What do you want?" over time, so they ask on their own. ⚑
+8. Naming: act out a pair with a toy ("dog jumping") and ask "What's happening?" Teach the pairs your BCBA marked and test the rest.
+9. Your BCBA may add commenting during books and play as its own goal. ⚑
+
+### If they get it wrong or don't respond
+
+1. Wrong button or nothing: keep going through the help steps until they press the right one. Then give the item or action.
+2. Naming mistakes: ask again, guide their hand through the full answer, then try again without help, and once more after a different task.
+
+### Rewards
+
+- The item or action, right away
+- Big praise for asking on their own, calm praise for helped asks
+- For naming: praise plus a preferred item they picked before the session
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks on their own about 80% of the time for 3 sessions, then with a new item, device or adult.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

@@ -111,6 +111,43 @@ The learner will pick the item that fits a description with two or more parts, f
 - Riddles and "I spy" games ⚑
 - Maintenance probes at [PLACEHOLDER: intervals] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner picks the item that fits a description with two or more parts ("the big red one", "the animal with a long neck").
+
+### Get ready
+
+- Items that share some features but not all (red cup, blue cup, red ball, blue ball). One clue alone must never be enough. ⚑
+- Your BCBA's grid plan: which combinations to teach and which to test ⚑
+- Preferred items, data sheet
+
+### Steps
+
+1. Lay out the set. Say the description once ("the red cup").
+2. Wait. If they pick right, praise and reward.
+3. If they need help, point to the right one. Over time, wait 2–5 seconds before helping.
+4. Teach only the combinations your BCBA marked. Mix them in each session.
+5. Test the other combinations without help.
+6. If they keep picking an item that fits only one clue, practice each single clue for a bit in the same session. ⚑
+7. Later, your BCBA may add a third clue or "Which one doesn't belong?" ⚑
+
+### If they get it wrong or don't respond
+
+1. Say the instruction again.
+2. Point to the right choice.
+3. Have them choose again.
+
+### Rewards
+
+- Praise plus a preferred item for right choices on their own
+- Praise only for helped choices
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when taught combinations are about 80% right without help for 2 sessions, then untaught ones too.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

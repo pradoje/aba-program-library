@@ -94,6 +94,45 @@ When asked a question the learner does not know, or given an instruction they di
 - Real classroom and home moments (unfamiliar words, unclear directions)
 - Maintenance probes at [PLACEHOLDER: intervals] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+When the learner doesn't know an answer, they say "I don't know, please tell me", listen, and repeat the answer. They still answer the questions they know.
+
+### Get ready
+
+- Your BCBA's question lists: **known** (always right) and **unknown** (never right)
+- Preferred items if your BCBA added them
+- Data sheet
+
+### Steps
+
+1. Mix known and unknown questions in each session.
+2. Known question: wait 5 seconds and praise a right answer. Don't help with "I don't know."
+3. Unknown question: right away, say "Say 'I don't know, please tell me.'"
+4. When they say it, give the answer ("A dime is 10 cents") and have them repeat it ("10 cents"). Praise.
+5. After 2 right copies in a row, wait 5 seconds before helping.
+6. If they miss 2 in a row, go back to helping right away.
+7. Over time, they should start answering the unknown questions correctly. Tell your BCBA if they don't. ⚑
+8. Later, your BCBA may add "What?" (didn't hear) and "I don't understand." Teach them the same way. ⚑
+
+### If they get it wrong or don't respond
+
+1. Wrong guess on an unknown question: don't comment, move on, and help with the phrase next time. ⚑
+2. Says "I don't know" for a question they know: give the answer, but write it down. Tell your BCBA if it keeps happening. ⚑
+3. Doesn't repeat the answer: say "Say '10 cents.'"
+
+### Rewards
+
+- Describe what was right ("That's right, a cow says moo").
+- Getting the answer is the reward for asking; then praise them for repeating it.
+- Preferred items for right answers only if your BCBA added them. ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner uses the phrase for almost every unknown question, still answers known ones, and does it with new questions and the teacher.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
