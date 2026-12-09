@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": "0c57139ddefd",
+  "contentVersion": "7dfcdd4b05aa",
   "programs": [
     {
       "id": "prog-answering-wh-questions-001",
@@ -4701,6 +4701,93 @@
       "generalization": "- New adults, peers and rooms (Hood et al., 2017; Koegel et al., 2014)\n- New snacks and games (Sarokoff et al., 2001)\n- Without an adult in the room (Sarokoff et al., 2001)\n- Expect lower levels with new partners at first; Koegel et al. (2014) saw about half the trained level\n- Maintenance probes at [PLACEHOLDER: intervals]"
     },
     {
+      "id": "prog-calming-strategies-001",
+      "title": "Calming Strategies",
+      "slug": "calming-strategies",
+      "domain": "Social",
+      "subsection": "Coping & flexibility",
+      "skillType": [
+        "Self-management",
+        "Tolerance"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Coping Skills"
+        }
+      ],
+      "summary": "Teaches the learner a short, observable calm-down routine (relaxed body, slow breathing, a body-focus step), first when calm, then while practicing with mildly upsetting events, and finally on their own before hard tasks or when upset.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Follows one-step directions and imitates simple body movements (see Copying actions)",
+        "Names body parts, or can learn them first as part of this program (see Body parts)",
+        "If the learner has problem behavior when upset: a functional assessment and a function-based plan approved by the BCBA ⚑"
+      ],
+      "materials": [
+        "Picture cards of each relaxed body part or action, such as head, shoulders, hands, feet, mouth, eyes, quiet and breathing (Jiang et al., 2025)",
+        "Short video models of each relaxed position (Jiang et al., 2025)",
+        "A comfortable chair or beanbag",
+        "A written or picture list of the routine steps (Wilson et al., 2015)",
+        "A ranked list of situations that upset the learner, from mild to strong (Wilson et al., 2015)",
+        "Break card or calm-corner card (optional) ⚑",
+        "Data sheet or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: (1) does 90% or more of the relaxed behaviors on request without prompts in 2 probes in a row (Jiang et al., 2025); (2) does 80% or more of the routine steps during practice with mild, then medium, then strong upsetting events (Wilson et al., 2015); (3) starts the routine on their own in real situations on [PLACEHOLDER] of opportunities.",
+      "targets": [
+        "Names the body parts and actions used in the routine (Jiang et al., 2025)",
+        "Relaxes one body part on request and holds it for 30 s (Jiang et al., 2025)",
+        "Does the whole relaxed-body routine in order (Jiang et al., 2025)",
+        "Does slow breathing plus a body-focus step (\"feel your feet on the floor\") while thinking of something upsetting (Wilson et al., 2015)",
+        "Uses the routine before a hard task (Jiang et al., 2025)",
+        "Uses the routine during a mildly upsetting event, then stronger ones (Wilson et al., 2015)",
+        "Asks for a break or calm space when upset ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Jiang, Y., Liu, H., Wang, Y., & Hu, X.",
+          "year": "2025",
+          "title": "The effects of behavioral relaxation training on academic task completion among students with autism in inclusive classrooms: A single-subject design study",
+          "journal": "Behavioral Sciences",
+          "volume": "15",
+          "issue": "12",
+          "pages": "1633",
+          "doi": "10.3390/bs15121633",
+          "pmid": "41463976",
+          "pmcid": "PMC12729983",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12729983/",
+          "role": "Primary study",
+          "summary": "Two autistic students (8 and 14 years) who showed tension during schoolwork learned behavioral relaxation training, a set of ten observable relaxed positions (head supported, eyes closed, hands still, slow breathing, quiet and so on). They first learned to name each body part from cards, then learned each position with instruction, modeling, practice and praise, using a video model after errors, and then the full sequence. A short relaxation session before worksheets raised both relaxation scores and the share of work completed, and gains held for a month. One student began relaxing on his own before homework."
+        },
+        {
+          "authors": "Wilson, A. N., Kasson, E. M., Gratz, O., & Guercio, J. M.",
+          "year": "2015",
+          "title": "Exploring the clinical utility of a stimulus avoidance assessment to enhance a relaxation training model",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "8",
+          "issue": "1",
+          "pages": "57–61",
+          "doi": "10.1007/s40617-014-0035-y",
+          "pmid": "27703882",
+          "pmcid": "PMC5048239",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5048239/",
+          "role": "Primary study",
+          "summary": "A case study with one autistic adult whose aggression was linked to escape. He ranked 12 upsetting situations from most to least challenging, which were grouped as low, medium and high. He was taught a six-step routine (stand or sit with feet flat, breathe naturally, think of what upset you, shift attention to the soles of the feet, notice the feet, keep breathing until calm) with modeling and feedback, then practiced it while staff set up low, then medium, then high situations. Accuracy was good for low and medium events, lower for high and surprise events, and staff-reported aggression went down over 5 months."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will use a short calm-down routine when asked, before hard tasks, and when upset, and will start it on their own in daily life.",
+      "teachingProcedure": "1. **Pick the routine.** Choose a short, observable routine that fits the learner. For younger or less verbal learners, use relaxed-body positions (Jiang et al., 2025). For learners who can follow a short script, add a body-focus step (feet flat, attention on the feet, breathe until calm) (Wilson et al., 2015) ⚑.\n2. **Teach the words.** Show each body-part or action card and ask \"What is this?\" Praise correct answers; model the answer after errors and ask again. Continue until all cards are named in a mixed probe (Jiang et al., 2025).\n3. **Teach each position.** For one body part at a time, describe the tense and relaxed forms, model the relaxed form, then say \"Relax your (hands). Hold it until I talk again.\" Praise holding it for 30 s. After an error, show the video model and prompt until correct (Jiang et al., 2025).\n4. **Chain the routine.** Have the learner name the steps in order, then do the whole routine with step-by-step directions. Show the video model after any missed step. Move on when the learner does 90% or more of the steps in a probe with no help (Jiang et al., 2025).\n5. **Practice while calm, daily.** Run a short guided session (about 10 minutes, with praise or a prompt every 30 s), then a few minutes on their own (Jiang et al., 2025) ⚑.\n6. **Use it before hard tasks.** Have the learner relax before work or other activities that usually cause tension, then start the activity (Jiang et al., 2025).\n7. **Make an upset ladder.** With the learner, rank everyday situations from least to most upsetting and group them as mild, medium and strong (Wilson et al., 2015) ⚑.\n8. **Practice with mild, then stronger events.** Tell the learner what is about to happen, set up a mild event, and have them do the routine with no prompts. Move up to medium and then strong events once accuracy is 80% or more (Wilson et al., 2015).\n9. **Add surprise events.** Mix in events the learner did not choose or did not expect, to move the skill toward real life (Wilson et al., 2015).\n10. **Teach asking for a break.** Teach the learner to ask for a break or calm space as another option when upset, and honor it ⚑.",
+      "promptingStrategy": "- Model, then video model, then spoken or physical prompts for each position (Jiang et al., 2025).\n- Modeling and feedback during training; no prompts during practice with upsetting events (Wilson et al., 2015).\n- Fade adult directions toward a single cue (\"Time to relax\") and then no cue ⚑.",
+      "errorCorrection": "- Missed or wrong position: show the video model and prompt until the learner does it correctly (Jiang et al., 2025).\n- Missed step during practice with an upsetting event: go back to the last level of events where accuracy was 80% or more ⚑.\n- Problem behavior while upset: follow the learner's behavior plan; practice the routine later when calm ⚑.",
+      "reinforcement": "- Specific praise for each relaxed position held (Jiang et al., 2025).\n- Access to a preferred activity or topic of talk after practice (Wilson et al., 2015).\n- Natural reward: the upsetting feeling eases and the hard task goes better (Jiang et al., 2025) ⚑.",
+      "generalization": "- Different places, chairs and positions (sitting, standing) ⚑\n- Teachers and caregivers run short sessions at school and home (Jiang et al., 2025 suggest this) ⚑\n- Real and unplanned upsetting events; skills were weaker with surprise events in Wilson et al. (2015)\n- Maintenance probes at [PLACEHOLDER: intervals]; Jiang et al. (2025) checked at 1, 2 and 4 weeks"
+    },
+    {
       "id": "prog-copying-peers-001",
       "title": "Copying peers",
       "slug": "copying-peers",
@@ -5254,6 +5341,87 @@
       "generalization": "- New adults, then new places (Fonger & Malott, 2019)\n- A playroom and an hour later (Jeffries et al., 2016)\n- Everyday moments: asking for help, greetings, listening to a story ⚑\n- Maintenance probes at [PLACEHOLDER: intervals]; Fonger and Malott (2019) checked weekly for 3 to 4 weeks ⚑"
     },
     {
+      "id": "prog-losing-a-game-001",
+      "title": "Losing a Game",
+      "slug": "losing-a-game",
+      "domain": "Social",
+      "subsection": "Coping & flexibility",
+      "skillType": [
+        "Tolerance",
+        "Social"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Coping Skills"
+        }
+      ],
+      "summary": "Teaches the learner to lose a game, or not be first, calmly and kindly, by naming the skill and its steps, watching right and wrong examples, and practicing in role plays with feedback (the teaching interaction procedure).",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Speaks in sentences (or uses a device fluently) and answers simple questions (see Answering questions)",
+        "Plays at least one simple turn-taking game (see Taking turns and waiting)",
+        "Can wait briefly when told \"wait\" (see Accepting \"No\" and Waiting)"
+      ],
+      "materials": [
+        "Short games the learner likes that can be won or lost quickly (card games, board games, races) ⚑",
+        "A written list of the skill steps, including basic steps (face the person, calm voice, relaxed body, no crying or aggression) and skill steps (Leaf et al., 2012)",
+        "Tickets or tokens and backup rewards (Leaf et al., 2012)",
+        "Data sheet or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: performs 100% of the skill steps in probes with no prompts or feedback for 3 sessions in a row (the criterion in Leaf et al., 2012), then shows the skill in real games with a known adult and a peer.",
+      "targets": [
+        "Names the skill, a reason for it and when to use it (Leaf et al., 2012)",
+        "Lists the steps of losing well in order (Leaf et al., 2012)",
+        "Tells whether an adult's example was right or wrong and which step was missed (Leaf et al., 2012)",
+        "Loses a role-play game using all steps: calm face and voice, says \"Good game\" or \"Nice job\", stays to finish or clean up ⚑",
+        "Handles not being first in line or not being picked first ⚑",
+        "Congratulates the winner in a real game with a peer ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Leaf, J. B., Oppenheim-Leaf, M. L., Call, N. A., Sheldon, J. B., Sherman, J. A., Taubman, M., McEachin, J., Dayharsh, J., & Leaf, R.",
+          "year": "2012",
+          "title": "Comparing the teaching interaction procedure to social stories for people with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "45",
+          "issue": "2",
+          "pages": "281–298",
+          "doi": "10.1901/jaba.2012.45-281",
+          "pmid": "22844137",
+          "pmcid": "PMC3405925",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3405925/",
+          "role": "Primary study",
+          "summary": "Six autistic boys (5 to 13 years) who spoke in sentences each learned six social skills, including sportsmanship skills such as losing graciously. Half were taught with the teaching interaction procedure (name the skill, give a reason, say when to use it, list the steps, judge the adult's right and wrong examples, then role play with praise, tickets and feedback). Half were taught with individualized social stories plus comprehension questions. All 18 skills taught with the teaching interaction procedure reached mastery, versus 4 of 18 with social stories, and skills taught the first way showed up more with other adults and peers."
+        },
+        {
+          "authors": "Glugatch, L. B., Machalicek, W., & Knutson, S.",
+          "year": "2021",
+          "title": "Sportsmanship interventions for individuals with autism spectrum disorders: A systematic literature review",
+          "journal": "Review Journal of Autism and Developmental Disorders",
+          "volume": "8",
+          "issue": "4",
+          "pages": "525–540",
+          "doi": "10.1007/s40489-021-00240-3",
+          "url": "https://doi.org/10.1007/s40489-021-00240-3",
+          "role": "Review",
+          "summary": "Reviewed 28 studies on sportsmanship for autistic people aged 3 to 24, including turn taking, following game rules, complimenting others and losing graciously (losing was a target in only 3 studies). One-to-one teaching such as the teaching interaction procedure, building in the learner's interests, and token or self-management systems had medium to large effects in the better-designed studies; social stories alone had weak effects. Most studies were rated weak in design. Skills often held over time but showed up less with new games and new adults, so the authors advise teaching across many games, places and peers."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will lose a game, or not be first, with a calm face and voice, say something kind to the winner, and stay with the group, with adults and peers.",
+      "teachingProcedure": "1. **Write the steps.** List the basic steps (face the person, calm voice, relaxed body, no crying, yelling or grabbing) and 2 to 4 skill steps that fit the learner, such as saying \"Good game\", shaking hands or high-fiving, and helping put the game away (Leaf et al., 2012) ⚑.\n2. **Baseline probes.** Play a short game and let the learner lose, with no prompts or rewards. Score each step as shown or not shown. Repeat with a known adult who did not teach (Leaf et al., 2012).\n3. **Name the skill, the reason and when.** Say the skill (\"Today we're talking about losing a game\"), ask the learner to say it, give a reason (\"If I say 'good game', friends will want to play again\") and say when it applies. Ask the learner to repeat each one. In later sessions, ask without modeling first (Leaf et al., 2012).\n4. **List the steps.** Name the steps and have the learner say them back, then in later sessions ask for all steps in order. If one is missed, start over with a hint for the first step (Leaf et al., 2012).\n5. **Show right and wrong examples.** Act out losing, leaving out or doing wrong the steps the learner missed in today's probe. Ask \"Did I do it right?\" and \"Which steps did I do or miss?\" Then act it out correctly and ask again (Leaf et al., 2012).\n6. **Role play.** Play a quick game and make sure the learner loses. Praise each step done right and name any step done wrong, then repeat. After two tries with errors, run a third with spoken reminders during the game (Leaf et al., 2012).\n7. **Use the learner's interests.** Choose games and examples with the learner's favorite characters or topics; this had strong effects across the studies Glugatch et al. (2021) reviewed ⚑.\n8. **Practice in real play.** Once the learner meets mastery in probes, set up games with other adults and then peers, across several different games (Glugatch et al., 2021) ⚑.\n9. **Add not being first.** Use the same steps for not being first in line, not being picked first, or not getting the first turn ⚑.",
+      "promptingStrategy": "- Model and repeat for naming the skill, the reason and the steps; ask without the model after the first session (Leaf et al., 2012).\n- Spoken reminders during a third role play when the learner missed steps twice (Leaf et al., 2012).\n- No prompts during probes (Leaf et al., 2012).",
+      "errorCorrection": "- Missed or wrong answer to a question: say \"That's not it\", repeat the question, and model the answer if needed (Leaf et al., 2012).\n- Missed steps in role play: praise the steps done well, name the ones missed, and role play again (Leaf et al., 2012).\n- Crying, yelling or aggression in a real game: follow the learner's behavior plan; practice again later in role play ⚑.",
+      "reinforcement": "- Praise and a ticket for each correct answer and each fully correct role play; trade tickets for a chosen item or activity at the end of the session (Leaf et al., 2012).\n- Token or self-management systems for real games, which had medium to large effects in studies reviewed by Glugatch et al. (2021) ⚑.\n- Natural reward: the peer wants to play again ⚑.",
+      "generalization": "- Known adults who did not teach the skill, then peers (Leaf et al., 2012)\n- Many games, places and peers; skills in the review showed up less with new games and adults (Glugatch et al., 2021)\n- Coach parents, siblings or teammates on how to praise the skill ⚑\n- Maintenance probes at [PLACEHOLDER: intervals]"
+    },
+    {
       "id": "prog-manners-001",
       "title": "Manners",
       "slug": "manners",
@@ -5788,6 +5956,95 @@
       "errorCorrection": "- No response within 4 s of the prompt: record no response, then help the learner through the step (Liber et al., 2008).\n- Grabs during the peer's turn: block gently, point to the peer and say \"(Name)'s turn, wait\", then give the turn back quickly ⚑.\n- Gets upset or aggressive: peers step back and ask an adult for help (Harper et al., 2008).",
       "reinforcement": "- Praise and classroom points for each correct step (Liber et al., 2008).\n- Peers praise attempts enthusiastically (\"Great shot!\", high five) (Harper et al., 2008).\n- Getting the next turn quickly is a natural reinforcer for waiting. Keep early waits short ⚑.",
       "generalization": "- New peers and larger groups (Harper et al., 2008; Liber et al., 2008)\n- A different area of the classroom and the playground\n- Popular games at the learner's school (handball, kickball, basketball) (Harper et al., 2008)\n- Board games and group games (see Board and group games) ⚑\n- Maintenance probes at [PLACEHOLDER: intervals]"
+    },
+    {
+      "id": "prog-transitions-and-changes-001",
+      "title": "Transitions and Changes",
+      "slug": "transitions-and-changes",
+      "domain": "Social",
+      "subsection": "Coping & flexibility",
+      "skillType": [
+        "Tolerance"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Classroom Routines & Group Skills",
+          "level": "2"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Coping Skills"
+        }
+      ],
+      "summary": "Teaches the learner to stop a liked activity and move to the next one, and to handle changes in the plan, without problem behavior, using a picture schedule and reinforcement for calm transitions.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Follows one-step directions such as \"come here\" and \"sit down\" (see Following one-step directions)",
+        "Matches pictures to objects or activities",
+        "If the learner has problem behavior during transitions: a functional assessment and a function-based plan approved by the BCBA ⚑"
+      ],
+      "materials": [
+        "Picture or photo-with-text cards for each activity, and a schedule strip or binder (Waters et al., 2009)",
+        "A pocket, bag or \"finished\" envelope for cards of activities that are done (Waters et al., 2009)",
+        "Liked activities and the less-liked activities that usually follow them",
+        "Small edible or other rewards picked by a preference assessment",
+        "Timer for 2-minute warnings ⚑",
+        "Data sheet or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: completes 90% or more of transitions without problem behavior and with no more than a spoken prompt, for 3 sessions in a row, including transitions from a liked to a less-liked activity, then across 2 adults and 2 settings.",
+      "targets": [
+        "Moves from a neutral activity to a liked one when called",
+        "Moves from a liked activity to a less-liked one with a picture schedule (Waters et al., 2009)",
+        "Moves the finished card off the schedule and carries the next card to the new place (Waters et al., 2009)",
+        "Transitions with a 2-minute warning ⚑",
+        "Accepts a change in the schedule shown with a \"change\" card ⚑",
+        "Transitions with the schedule faded ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Waters, M. B., Lerman, D. C., & Hovanetz, A. N.",
+          "year": "2009",
+          "title": "Separate and combined effects of visual schedules and extinction plus differential reinforcement on problem behavior occasioned by transitions",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "42",
+          "issue": "2",
+          "pages": "309–313",
+          "doi": "10.1901/jaba.2009.42-309",
+          "pmid": "19949517",
+          "pmcid": "PMC2695333",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2695333/",
+          "role": "Primary study",
+          "summary": "Two 6-year-old autistic boys hit, kicked or dropped to the floor when asked to leave music or the computer for schoolwork. A brief test showed the behavior got them out of work and back to the liked activity. Showing a picture schedule alone did not help. When the adult guided the move no matter what (so problem behavior no longer ended the transition) and gave praise and a snack for transitions with no problem behavior, problem behavior dropped by about 70 to 80 percent. Adding the schedule to that plan helped a little more."
+        },
+        {
+          "authors": "Kim, J. Y., Ravichandran, V., Moeyaert, M., Ditzler, H., Ryan, M., & Fienup, D. M.",
+          "year": "2026",
+          "title": "Interventions for transition-related challenging behavior in individuals with disabilities: A targeted research synthesis and meta-analysis of studies published in behavior analytic journals",
+          "journal": "Behavior Modification",
+          "volume": "50",
+          "issue": "3",
+          "pages": "212–247",
+          "doi": "10.1177/01454455261421144",
+          "pmid": "41781862",
+          "pmcid": "PMC13053881",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13053881/",
+          "role": "Review",
+          "summary": "Reviewed 19 experiments from six behavior-analytic journals on problem behavior during activity transitions. Warnings, schedules and other signals help when the problem is not knowing what comes next. When the problem is leaving something better for something worse, plans that change the payoff (rewarding calm transitions, not letting problem behavior end the transition, giving noncontingent access) worked better on average. Signals alone were often not enough; combining them with these plans was the suggested approach. The authors urge finding out why the behavior happens before picking a plan."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will stop an activity and move to the next one, including from a liked activity to a less-liked one, and will accept planned changes, without problem behavior.",
+      "teachingProcedure": "1. **Find out why transitions are hard.** With the BCBA, check whether problem behavior happens because the next step is unclear (a signal may help) or because the learner is leaving something better (the payoff needs to change). A brief test of transitions to and from liked and less-liked activities can show this (Waters et al., 2009; Kim et al., 2026) ⚑.\n2. **Set up the schedule.** Make a card for each activity in the session. At each transition, show the card for what is ending and what is next, and say it plainly (\"Music is finished, it's time to work\") (Waters et al., 2009).\n3. **Have the learner handle the cards.** The learner puts the finished card away (pocket, bag or envelope) and carries the next card to the new spot, with physical guidance at first (Waters et al., 2009).\n4. **Reward calm transitions.** Give praise and a small reward right after each transition with no problem behavior. Start with short, easy transitions so the learner earns often (Waters et al., 2009).\n5. **Keep the transition going.** Use a three-step prompt (say, show, guide) to complete the move. Do not let problem behavior end the transition or return the liked activity (Waters et al., 2009) ⚑.\n6. **Build to harder transitions.** Move from neutral-to-liked transitions, to liked-to-neutral, to liked-to-less-liked. Require a short period of work in the new activity before the liked one comes back (Waters et al., 2009 used 2 minutes).\n7. **Add warnings if they help.** Try a 2-minute warning before transitions. Keep it only if data show it helps this learner; warnings alone made things worse for some people in the studies reviewed by Kim et al. (2026) ⚑.\n8. **Teach changes to the plan.** Once transitions are calm, insert a \"change\" card and swap one activity for another, starting with a swap to something equally liked ⚑.\n9. **Thin rewards and fade supports.** Gradually require more calm transitions per reward and fade physical handling of cards, as in the schedule thinning described by Kim et al. (2026) ⚑.",
+      "promptingStrategy": "- Three-step prompt to complete the move: spoken direction, then gesture or model, then gentle physical guidance (Waters et al., 2009).\n- Physical guidance to grasp and move the schedule cards at first, then fade (Waters et al., 2009).\n- Fade the schedule only after transitions are steady ⚑.",
+      "errorCorrection": "- Problem behavior during a transition: keep calm, continue the three-step prompt, and finish the transition. No reward for that transition (Waters et al., 2009) ⚑.\n- Problem behavior that is unsafe: follow the learner's behavior plan ⚑.\n- Stops moving partway: repeat the spoken prompt, then model, then guide (Waters et al., 2009).",
+      "reinforcement": "- Praise and a preferred snack for each transition with no problem behavior (Waters et al., 2009).\n- Access to the liked activity again after a short, calm work period (Waters et al., 2009).\n- Thin the schedule over time ⚑.",
+      "generalization": "- Different activities, rooms and adults ⚑\n- Real routines at home and school (leaving the park, ending screen time, lining up) ⚑\n- Unplanned changes once planned ones are calm ⚑\n- Maintenance probes at [PLACEHOLDER: intervals]"
     },
     {
       "id": "prog-handwashing-001",
