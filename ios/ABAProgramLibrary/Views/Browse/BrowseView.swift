@@ -3,22 +3,29 @@ import ProgramKit
 
 /// Programs grouped by domain, then subsection, with planned subsections listed as "Coming: …".
 struct BrowseView: View {
+    var body: some View {
+        NavigationStack {
+            BrowseScreen()
+                .programDestinations()
+        }
+    }
+}
+
+/// The browse screen without its navigation stack (see `SearchScreen`).
+struct BrowseScreen: View {
     @Environment(ProgramStore.self) private var store
 
     var body: some View {
-        NavigationStack {
-            ScrollView {
-                LazyVStack(alignment: .leading, spacing: 24) {
-                    ForEach(BrowseGroups.groups(for: store.programs)) { group in
-                        DomainSection(group: group)
-                    }
+        ScrollView {
+            LazyVStack(alignment: .leading, spacing: 24) {
+                ForEach(BrowseGroups.groups(for: store.programs)) { group in
+                    DomainSection(group: group)
                 }
-                .padding(16)
             }
-            .background(Color(.systemGroupedBackground))
-            .navigationTitle("Browse")
-            .programDestinations()
+            .padding(16)
         }
+        .background(Color(.systemGroupedBackground))
+        .navigationTitle("Browse")
     }
 }
 
@@ -66,10 +73,11 @@ struct DomainSection: View {
 }
 
 struct BrowseRow: View {
+    @Environment(\.openProgram) private var openProgram
     let program: Program
 
     var body: some View {
-        NavigationLink(value: program) {
+        ProgramLink(program: program) {
             HStack {
                 VStack(alignment: .leading, spacing: 2) {
                     Text(program.title).foregroundStyle(.primary)
@@ -88,9 +96,11 @@ struct BrowseRow: View {
             }
             .padding(.horizontal, 16)
             .padding(.vertical, 12)
+            .background(openProgram?.isSelected(program) == true ? Color.accentColor.opacity(0.15) : .clear)
             .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
+        .accessibilityAddTraits(openProgram?.isSelected(program) == true ? .isSelected : [])
     }
 }
 
