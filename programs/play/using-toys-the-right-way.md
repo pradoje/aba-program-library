@@ -1,0 +1,135 @@
+---
+id: prog-using-toys-the-right-way-001
+title: Using Toys the Right Way
+slug: using-toys-the-right-way
+domain: Play
+subsection: Playing alone
+skillType:
+- Play
+assessmentTags:
+- tool: VB-MAPP
+  area: Independent Play
+  level: 1-2
+- tool: Vineland-3
+  domain: Socialization
+  subdomain: Play and Leisure
+summary: Teaches the learner to play with toys as they are meant to be used (rolls cars, stacks blocks, puts food in a toy pot), picking actions that match the learner's play level and teaching them through playful adult models.
+disclaimer: Run under the supervision of a BCBA.
+prerequisites:
+- Copies a one-step action with an object when shown ⚑
+- Shows some interest in at least a few toys (or see "Exploring toys" first) ⚑
+- "Optional: a play-level assessment such as the Developmental Play Assessment, used by Pane et al. (2022)"
+materials:
+- 3 toy sets for teaching and 1 set kept only for testing (e.g., cars and garage, blocks, kitchen and food, farm and animals)
+- A matching second set for the adult to model with
+- Data sheet (number of different play actions, with and without a model), timer
+- "For the instructive-feedback option: picture cards or items already used in naming (tact) programs"
+masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: in a 5-minute check with the adult across the room and no prompts, the learner does at least [PLACEHOLDER: 5] different taught play actions with each taught set and some play actions with the test set, across 2 sessions in a row."
+targets:
+- Rolls a car or train along the floor or a track
+- Stacks blocks into a tower
+- Puts toy food in a pot, stirs it, or "eats" it
+- Puts animals in a barn or makes them walk
+- Brushes a doll's hair or puts on a hat
+- Puts a shape in a shape sorter
+- Talks or makes sounds while playing (e.g., "vroom", "yum") ⚑
+sources:
+- authors: Pane, H. M., Sidener, T. M., Reeve, S. A., Kisamore, A., & Nirgudkar, A.
+  year: 2022
+  title: A comparison of development-matched and age-matched targets on play skills of children with autism spectrum disorder
+  journal: Journal of Applied Behavior Analysis
+  volume: "55"
+  issue: "1"
+  pages: 195–213
+  doi: 10.1002/jaba.891
+  pmid: "34806181"
+  url: "https://pubmed.ncbi.nlm.nih.gov/34806181/"
+  role: Primary study
+  summary: "Four autistic children (4 to 7) were tested with a play-level assessment. Adults then modeled play actions with a matching toy set, with no instructions to copy and no added rewards. Actions at the child's emerging play level were learned in 5 to 7 sessions and carried over to an untaught toy set, though less often. Actions matched to the child's age (a doll acting on its own) were not learned by anyone."
+- authors: Grow, L. L., Kodak, T., & Clements, A.
+  year: 2017
+  title: An evaluation of instructive feedback to teach play behavior to a child with autism spectrum disorder
+  journal: Behavior Analysis in Practice
+  volume: "10"
+  issue: "3"
+  pages: 313–317
+  doi: 10.1007/s40617-016-0153-9
+  pmid: "29021945"
+  pmcid: PMC5621996
+  url: "https://pubmed.ncbi.nlm.nih.gov/29021945/"
+  role: Primary study
+  summary: "A 7-year-old autistic girl was taught to name pictures. After each reward, the teacher also showed a short play action with a related toy and said a phrase (put the pizza on a tray, into the oven, \"I am hungry\"). The child did not touch the toys and nothing was asked of her. Nine play actions showed up later at the table and in a play area with peers; actions never shown did not. One child."
+- authors: Lang, R., O'Reilly, M., Sigafoos, J., Lancioni, G. E., Machalicek, W., Rispoli, M., & White, P.
+  year: 2009
+  title: "Enhancing the effectiveness of a play intervention by abolishing the reinforcing value of stereotypy: A pilot study"
+  journal: Journal of Applied Behavior Analysis
+  volume: "42"
+  issue: "4"
+  pages: 889–894
+  doi: 10.1901/jaba.2009.42-889
+  pmid: "20514199"
+  pmcid: PMC2791687
+  url: "https://pubmed.ncbi.nlm.nih.gov/20514199/"
+  role: Primary study
+  summary: "An 8-year-old girl with autism who spun toys was taught play with child-led modeling, most-to-least prompts and praise. On days when she first had free time to spin objects until she stopped on her own, she played more and spun toys less in the following session. One child, pilot study."
+status: draft
+reviewedBy: "[PLACEHOLDER]"
+reviewedDate: "[PLACEHOLDER]"
+version: "0.1"
+---
+
+> **Run under the supervision of a BCBA.**
+
+## Goal
+
+The learner will play with common toys as they are meant to be used, with several different actions per toy, on their own and with untaught toys.
+
+## Teaching procedure
+
+1. **Find the learner's play level.** Use a play-level assessment or careful observation, and choose actions the learner is just starting to show (emerging), not actions typical for their age. In Pane et al. (2022) only level-matched actions were learned ⚑.
+2. **Pick 3 toy sets for teaching and 1 for testing.** List 5 or more play actions for each set at the chosen level (cars: roll, park in garage, crash gently, go down ramp, fill with gas).
+3. **Baseline.** Put the toys on the floor, sit across the room, and record which actions the learner does alone in 5 minutes.
+4. **Model in play (Pane et al., 2022).** Sit on the floor with a matching set. Do not say "do this". In 5-minute sessions:
+   - If the learner doesn't reach for a toy within 3 s, pick one, get their attention, and model an action with a playful sound ("Vroom!").
+   - If the learner holds a toy but doesn't play within 3 s, model an action with the same kind of toy.
+   - If the learner stops for 3 s or repeats the same action 5 times, gently put the toy back, wait 3 s, and model a new action.
+5. **Add prompts only if needed.** If modeling alone doesn't work after [PLACEHOLDER: number] sessions, add most-to-least prompts and praise (Lang et al., 2009) ⚑.
+6. **Instructive-feedback option (Grow et al., 2017) ⚑.** During naming (tact) programs, after the reward, show a short play action with a related toy and a phrase. Don't ask the learner to copy. Check later whether the actions show up during play.
+7. **Test without help.** Sit across the room and give no prompts, using the taught sets and the test set.
+8. **Move up a level** once the learner plays at the current one, using the next emerging actions ⚑.
+
+## Prompting strategy
+
+- First choice: adult model with a matching toy and a playful sound, no instruction (Pane et al., 2022).
+- If needed: most-to-least (physical → model → verbal), faded quickly (Lang et al., 2009) ⚑.
+- Instructive feedback: model only, no prompt to copy (Grow et al., 2017).
+
+## Error correction
+
+1. If the learner uses a toy in a repetitive or non-play way, take the toy back calmly, wait 3 s, and model a different action (Pane et al., 2022).
+2. If prompts are in use, go back one prompt level and praise the action.
+3. Don't correct new, reasonable ways of playing; they show variety ⚑.
+
+## Reinforcement
+
+- Natural: the toy itself, the adult's fun and sound effects, more play.
+- Pane et al. (2022) used no added rewards and the learners still learned level-matched actions.
+- Praise only if needed (Lang et al., 2009) ⚑. Avoid edibles during play when possible ⚑.
+
+## Generalization
+
+- An untaught toy set in every test (Pane et al., 2022), and new toys of the same kind
+- Play with the adult across the room or out of the room
+- Peers in a play area (Grow et al., 2017 tested this)
+- Home with caregivers
+- Note that untaught-toy play was about half as frequent as taught-toy play in Pane et al. (2022); teach more sets if needed ⚑
+
+## Notes for reviewers
+
+_Not published. Remove or resolve these before the program is marked reviewed._
+
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Pane et al. (2022) via Wiley with lalo's BACB access (nothing saved); Grow et al. (2017) and Lang et al. (2009) on PMC.
+- Pane et al. (2022) taught pretend-self actions (e.g., banana to ear as a phone). Using its modeling rules for basic toy actions is an extension ⚑.
+- In Pane et al. (2022), 3 of 4 children's play talk lagged behind play actions.
+- Grow et al. (2017) and Lang et al. (2009) each studied one child.

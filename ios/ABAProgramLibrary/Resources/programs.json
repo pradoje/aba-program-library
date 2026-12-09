@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": "640ea9f6533e",
+  "contentVersion": "3fdc5698b8ac",
   "programs": [
     {
       "id": "prog-answering-wh-questions-001",
@@ -6590,6 +6590,311 @@
       "generalization": "- Different bathrooms (school, relatives' homes, public restrooms) ⚑\n- Different adults taking the learner and responding to requests; give every adult a simple written routine (who checks, when, what to record), as Azrin & Foxx (1971) did for staff after training\n- Different clothing (pants with buttons, shorts, dresses)\n- Outings with fading of the schedule\n- Maintenance check at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑"
     },
     {
+      "id": "prog-active-play-001",
+      "title": "Active Play",
+      "slug": "active-play",
+      "domain": "Play",
+      "subsection": "Playing alone",
+      "skillType": [
+        "Play"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Independent Play",
+          "level": "1-2"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Motor Skills",
+          "subdomain": "Gross Motor"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Play and Leisure"
+        }
+      ],
+      "summary": "Teaches the learner to use playground equipment and play active games on their own (slides, climbing, balls, tricycle, trampoline), using a photo activity schedule, short chains of game skills and rewards that build up active time.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Walks, climbs stairs and runs safely enough for the equipment chosen ⚑ (check medical or motor limits with the family and, if needed, a physical therapist)",
+        "For the photo schedule: follows a picture activity schedule in another setting, and matches a photo to its place (Akers et al., 2016)"
+      ],
+      "materials": [
+        "Photos of the learner's playground equipment and activities, one per page, in a small binder (Akers et al., 2016)",
+        "Balls, goal, hoop, cones or floor markers, tricycle or scooter, trampoline as available",
+        "A small snack or preferred item for the last schedule page",
+        "Token board for the reward option (Goldman & DeLeon, 2022)",
+        "Data sheet (activities finished, time active)"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: during free time outside, finishes at least [PLACEHOLDER: 5] different active play activities without adult prompts across 3 sessions, including at least one activity shown only with a new photo.",
+      "targets": [
+        "Goes up the stairs and down the slide",
+        "Climbs a ladder or rock wall",
+        "Kicks a ball into a goal (e.g., 2 balls) (Akers et al., 2016)",
+        "Rides a tricycle or scooter along a set path",
+        "Throws a ball or bean bag at a target",
+        "Jumps on a trampoline for a set time (Goldman & DeLeon, 2022)",
+        "Dribbles, passes and shoots a basketball (Lambert et al., 2016)"
+      ],
+      "sources": [
+        {
+          "authors": "Akers, J. S., Higbee, T. S., Pollard, J. S., Pellegrino, A. J., & Gerencser, K. R.",
+          "year": "2016",
+          "title": "An evaluation of photographic activity schedules to increase independent playground skills in young children with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "49",
+          "issue": "4",
+          "pages": "954–959",
+          "doi": "10.1002/jaba.327",
+          "pmid": "27283759",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27283759/",
+          "role": "Primary study",
+          "summary": "Three autistic boys (4 and 5) who already used schedules in class carried a small binder with one photo of a playground activity per page, ending with a snack. Open-ended activities were given a clear end (kick 2 balls into the goal, ride a set route). Adults guided from behind without talking and quickly faded. All three did many more playground activities and stayed with them, including activities shown with new photos and 2 weeks later. When the binder was removed, activity dropped back."
+        },
+        {
+          "authors": "Goldman, K. J., & DeLeon, I. G.",
+          "year": "2022",
+          "title": "Increasing selection of and engagement in physical activity in children with autism spectrum disorder",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "55",
+          "issue": "4",
+          "pages": "1083–1108",
+          "doi": "10.1002/jaba.929",
+          "pmid": "35662015",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35662015/",
+          "role": "Primary study",
+          "summary": "Four 8-year-old autistic boys chose between pictures of physical and seated activities. Adding more physical choices did not make them pick physical ones, but making the seated choice take more work did for three. Tokens earned for jumping on a trampoline (starting at 3 s and growing to 30 s) increased jumping for two boys, but it dropped when tokens stopped. Pairing activities (tokens on the trampoline that bought tablet time, or music while jumping) kept the boys working as much or more than either activity alone."
+        },
+        {
+          "authors": "Lambert, J. M., Copeland, B. A., Karp, E. L., Finley, C. I., Houchins-Juarez, N. J., & Ledford, J. R.",
+          "year": "2016",
+          "title": "Chaining functional basketball sequences (with embedded conditional discriminations) in an adolescent with autism",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "9",
+          "issue": "3",
+          "pages": "199–210",
+          "doi": "10.1007/s40617-016-0125-0",
+          "pmid": "27622126",
+          "pmcid": "PMC4999364",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27622126/",
+          "role": "Primary study",
+          "summary": "A 13-year-old autistic boy whose family played basketball learned 9 basic skills (passing, dribbling, getting a teammate's attention) in short trial blocks, then linked them into offense, defense and a drill with forward chaining. Cones on the floor showed where to go and were faded. He learned all the skills and later joined a game without step-by-step cues. One learner."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will use playground equipment and play active games on their own during free time, moving from one activity to the next, and will spend more time being active.",
+      "teachingProcedure": "1. **Check safety and preferences.** Confirm with the family which equipment is safe for the learner ⚑. Try each activity for a few minutes to see which ones the learner likes (Goldman & DeLeon, 2022 used 5-minute tries).\n2. **Give each activity a clear end** (Akers et al., 2016): go down the slide 3 times, kick 2 balls in the goal, ride to the cone and back.\n3. **Baseline.** On the playground, say \"Go play\" and record which activities the learner does in [PLACEHOLDER: 10] minutes without help.\n4. **Teach picture-to-place matching** if needed: show a photo, say \"Go here\", and guide the learner to that spot (Akers et al., 2016).\n5. **Photo schedule (Akers et al., 2016).** Make a binder with one activity photo per page (start with what the learner already does plus a few new ones, 5–8 total) and a snack picture last. Say \"Go play.\" The learner opens the binder, points to the photo, goes there, does the activity, comes back, turns the page, and so on, then has the snack.\n6. **Guide without talking.** Stand behind the learner and use graduated guidance only when they don't start within 3 s. Move away as soon as possible.\n7. **Teach game skills in parts** for sports (Lambert et al., 2016): practice each skill in short blocks (pass, dribble, shoot), then link them into a sequence with forward chaining. Use floor markers or cones to show where to go, then fade them.\n8. **Build active time with tokens** if the learner rarely stays active (Goldman & DeLeon, 2022) ⚑. Teach token exchange first, then give a token for every short bout (start at 3 s of jumping, grow to 30 s). Counting out loud can help. Trade tokens for a favorite seated activity, or add music during the activity.\n9. **Change the order and add new photos** once the learner follows the schedule without help.",
+      "promptingStrategy": "- Graduated guidance from behind, no spoken prompts, faded quickly (Akers et al., 2016).\n- For sports skills: least-to-most (none → model + verbal → graduated guidance → full physical) (Lambert et al., 2016).\n- Floor markers or cones as place prompts, faded or removed (Lambert et al., 2016).",
+      "errorCorrection": "1. If the learner skips or leaves an activity, guide them back to the photo and to the activity (Akers et al., 2016).\n2. For game skills, go back one prompt level on the next try (Lambert et al., 2016) ⚑.\n3. Stop and redirect at once for any unsafe action ⚑.",
+      "reinforcement": "- The activities themselves, plus a snack or favorite item at the end of the schedule (Akers et al., 2016).\n- Praise, cheers and a token board for game skills (Lambert et al., 2016 traded tokens for tablet time).\n- Tokens for active time (Goldman & DeLeon, 2022). Plan how to thin them; activity fell when tokens stopped in that study ⚑.\n- Pairing a favorite seated activity with the active one (e.g., music while jumping) kept effort up (Goldman & DeLeon, 2022).",
+      "generalization": "- New activities shown with new photos (Akers et al., 2016)\n- Other playgrounds and parks; recess with peers\n- Family games (Lambert et al., 2016 involved the father and brother)\n- Fade the schedule over time; Akers et al. (2016) did not, and activity dropped when it was removed ⚑\n- Maintenance checks at [PLACEHOLDER: intervals] ⚑"
+    },
+    {
+      "id": "prog-choosing-activities-001",
+      "title": "Choosing Activities",
+      "slug": "choosing-activities",
+      "domain": "Play",
+      "subsection": "Playing alone",
+      "skillType": [
+        "Mand",
+        "Play"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Play and Leisure"
+        }
+      ],
+      "summary": "Teaches the learner to pick a leisure activity from a set of choices (objects, photos or a choice board) and then get started with it on their own, including choices between activities and between materials.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Reaches for, points to or touches one of two items when offered ⚑",
+        "For photo choices: matches a photo to the real item or place ⚑",
+        "A current preference assessment, so choices include things the learner likes"
+      ],
+      "materials": [
+        "2–6 leisure activities the learner can already do (toys, puzzles, art, music, outdoor play)",
+        "Clear boxes or bins, one per activity (Ulke-Kurkcuoglu & Kircaali-Iftar, 2010)",
+        "Photo cards or a choice board with photos of the learner doing each activity (Goldman & DeLeon, 2022)",
+        "Two kinds of materials for the same activity (e.g., crayons or colored pencils)",
+        "Data sheet (chose without help, started within [PLACEHOLDER] s, time engaged)"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: when told \"Free time\" or shown the choice board, picks an activity and starts it within [PLACEHOLDER: 10] s, without prompts, on 80% of chances across 3 sessions, with at least 2 different adults.",
+      "targets": [
+        "Picks between 2 activity bins and starts the chosen activity",
+        "Picks between 2 kinds of materials for an activity (e.g., markers or crayons)",
+        "Picks from a choice board of 3–6 photos and gets the matching activity",
+        "Picks a physical activity some of the time when seated activities are also offered (Goldman & DeLeon, 2022) ⚑",
+        "Picks a new activity after finishing one ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Ulke-Kurkcuoglu, B., & Kircaali-Iftar, G.",
+          "year": "2010",
+          "title": "A comparison of the effects of providing activity and material choice to children with autism spectrum disorders",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "43",
+          "issue": "4",
+          "pages": "717–721",
+          "doi": "10.1901/jaba.2010.43-717",
+          "pmid": "21541155",
+          "pmcid": "PMC2998262",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21541155/",
+          "role": "Primary study",
+          "summary": "Four autistic boys (5 to 8) did six kinds of activities (matching, art, sports, fine motor, copying actions, turn taking). Letting them choose the activity (one of two clear boxes) or choose the materials (crayons or colored pencils) both raised time on task compared with the teacher choosing. The two kinds of choice worked about the same. On-task time was already high before choices were added."
+        },
+        {
+          "authors": "Goldman, K. J., & DeLeon, I. G.",
+          "year": "2022",
+          "title": "Increasing selection of and engagement in physical activity in children with autism spectrum disorder",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "55",
+          "issue": "4",
+          "pages": "1083–1108",
+          "doi": "10.1002/jaba.929",
+          "pmid": "35662015",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35662015/",
+          "role": "Primary study",
+          "summary": "Four 8-year-old autistic boys picked from photo cards of themselves doing physical or seated activities (\"Pick one\"), then had a minute with that activity. Adding more physical choices did not change what they chose; making the seated choice take more work shifted choices toward physical play for three boys."
+        },
+        {
+          "authors": "Betz, A., Higbee, T. S., & Reagon, K. A.",
+          "year": "2008",
+          "title": "Using joint activity schedules to promote peer engagement in preschoolers with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "41",
+          "issue": "2",
+          "pages": "237–241",
+          "doi": "10.1901/jaba.2008.41-237",
+          "pmid": "18595287",
+          "pmcid": "PMC2408340",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18595287/",
+          "role": "Primary study",
+          "summary": "Three pairs of autistic preschoolers followed a shared photo schedule of games. Some pages were choice pages where a child picked a game from a choice board before starting. Engagement with each other rose from low to over 80% and mostly held when the order changed or new games were added."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will pick a leisure activity from the choices available and start it on their own, during free time at home, school or the clinic.",
+      "teachingProcedure": "1. **Pick activities the learner can already do.** Choosing works best when every option is something the learner can start without help ⚑. Teach new activities in other Play programs first.\n2. **Start with 2 choices.** Put two activities in clear bins in front of the learner and say \"Pick one\" or \"What do you want to play?\" (Ulke-Kurkcuoglu & Kircaali-Iftar, 2010).\n3. **Honor the choice right away.** Open the chosen bin and give the activity. Remove the other bin.\n4. **Prompt the start.** If the learner doesn't begin within [PLACEHOLDER: 5–10] s, prompt the first step of the activity and fade (see Prompting strategy).\n5. **Add material choices.** Once activity choices are solid, offer two kinds of materials for one activity (markers or crayons, big or small ball). This lets the adult keep a planned activity while still giving a choice (Ulke-Kurkcuoglu & Kircaali-Iftar, 2010).\n6. **Move to pictures.** Replace bins with photo cards, ideally photos of the learner doing each activity (Goldman & DeLeon, 2022), then a choice board with 3–6 photos. After choosing, the learner gets the matching activity.\n7. **Build choices into schedules.** Add a choice page to an activity schedule, where the learner picks from the board and then goes on (Betz et al., 2008). See \"Playing independently with activity schedules\".\n8. **Encourage healthy variety if needed (Goldman & DeLeon, 2022) ⚑.** If the learner always picks the same seated activity, adding more options may not help. Making the usual choice take a bit more effort, or pairing it with a less-chosen activity, can shift choices. Decide this with the family.\n9. **Fade the adult.** Move from \"Pick one\" to a general cue (\"Free time\"), then to the learner going to the choice board on their own.",
+      "promptingStrategy": "- Choosing: gesture to both options, then wait. Don't prompt which one; any choice counts ⚑.\n- Starting the activity: most-to-least, as in the teaching sessions of Ulke-Kurkcuoglu & Kircaali-Iftar (2010), faded within the session ⚑.\n- Choice board: point to the board, then guide the hand to the board if needed (not to a particular photo) ⚑.",
+      "errorCorrection": "1. If the learner grabs both, block gently and say \"Pick one,\" then present again ⚑.\n2. If the learner picks one and then reaches for the other, give a short time with the first, then offer the choice again ⚑.\n3. If the learner doesn't pick within [PLACEHOLDER] s, offer the choice again with one more favorite option ⚑. Don't choose for them unless the learner needs to move on.",
+      "reinforcement": "- Getting the chosen activity is the main reward.\n- Praise for starting on their own.\n- Ulke-Kurkcuoglu & Kircaali-Iftar (2010) kept other rewards the same and still saw more on-task behavior with choices.",
+      "generalization": "- Different adults and settings (home free time, classroom centers, recess)\n- New activities added to the choices\n- Group settings and less structured times (not studied by Ulke-Kurkcuoglu & Kircaali-Iftar, 2010) ⚑\n- Saying or signing the choice (\"I want puzzle\") when the learner can (see Language programs) ⚑"
+    },
+    {
+      "id": "prog-exploring-toys-001",
+      "title": "Exploring Toys",
+      "slug": "exploring-toys",
+      "domain": "Play",
+      "subsection": "Playing alone",
+      "skillType": [
+        "Play"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Independent Play",
+          "level": "1"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Play and Leisure"
+        }
+      ],
+      "summary": "Teaches the learner to approach and play with cause-and-effect toys (push a button for music, pop-up toys, light-up toys), and to widen the range of toys they pick, using fun adult models and short chained steps.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Sits or stays near an adult and a toy for about 1 minute ⚑",
+        "Can be physically guided through simple hand movements without distress ⚑",
+        "A current preference assessment for toys and other items"
+      ],
+      "materials": [
+        "4–6 cause-and-effect toys with a clear result (light-up piano, pop-up toy, ball drop, car ramp, drum, wind-up toy)",
+        "Duplicate toys for adult modeling when possible",
+        "Separate \"test\" toys the learner has not been taught with",
+        "Preferred items for after play (from the preference assessment)",
+        "Timer and data sheet (duration of toy play, steps done without help)"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: in a 5-minute free-play check with no prompts or rewards, the learner plays with toys as designed for at least 50% of the time, with at least 2 different toys, across 3 sessions. Edwards et al. (2018) saw learners move from 0–9% to 52–75% of free play after teaching.",
+      "targets": [
+        "Presses a button, key or lever to make a toy light up or play music",
+        "Opens or pushes down a pop-up toy",
+        "Drops a ball or car down a ramp or chute and watches it come out",
+        "Bangs a drum or shakes a shaker",
+        "Winds or pushes a toy so it moves",
+        "Picks a toy that used to be low-preference during free choice (Leaf et al., 2012) ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Edwards, C. K., Landa, R. K., Frampton, S. E., & Shillingsburg, M. A.",
+          "year": "2018",
+          "title": "Increasing functional leisure engagement for children with autism using backward chaining",
+          "journal": "Behavior Modification",
+          "volume": "42",
+          "issue": "1",
+          "pages": "9–33",
+          "doi": "10.1177/0145445517699929",
+          "pmid": "28466648",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28466648/",
+          "role": "Primary study",
+          "summary": "Three minimally verbal autistic boys (4 to 7) who rarely played with toys were taught 8-step play with toys that gave a clear result (a light-up piano, a train track, an inset puzzle). The adult did all steps except the last untaught one, so the child always finished the toy, with prompts that faded and a preferred item after the final step. Sessions took under 2 minutes. In a free-play room with no adult help or rewards, play rose from 0–9% of the time to 52–75%. All three also played with untaught toys, and stereotypy fell for the two who had it."
+        },
+        {
+          "authors": "Leaf, J. B., Oppenheim-Leaf, M. L., Leaf, R., Courtemanche, A. B., Taubman, M., McEachin, J., Sheldon, J. B., & Sherman, J. A.",
+          "year": "2012",
+          "title": "Observational effects on the preferences of children with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "45",
+          "issue": "3",
+          "pages": "473–483",
+          "doi": "10.1901/jaba.2012.45-473",
+          "pmid": "23060662",
+          "pmcid": "PMC3469289",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23060662/",
+          "role": "Primary study",
+          "summary": "Three autistic boys (5 to 6) watched an adult they liked pick a toy they did not care for and play with it in exciting ways tied to their interests, while saying how fun it was. The adult did not interact with the child. Within 2 to 5 sessions all three began choosing the once-unpreferred toy, and often copied how the adult had played. How long the change lasted varied from child to child."
+        },
+        {
+          "authors": "Lang, R., O'Reilly, M., Sigafoos, J., Lancioni, G. E., Machalicek, W., Rispoli, M., & White, P.",
+          "year": "2009",
+          "title": "Enhancing the effectiveness of a play intervention by abolishing the reinforcing value of stereotypy: A pilot study",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "42",
+          "issue": "4",
+          "pages": "889–894",
+          "doi": "10.1901/jaba.2009.42-889",
+          "pmid": "20514199",
+          "pmcid": "PMC2791687",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20514199/",
+          "role": "Primary study",
+          "summary": "An 8-year-old girl with autism who spun toys was taught play with child-led modeling, most-to-least prompts and praise. On days when she first had free time to spin objects until she stopped on her own (about 15 minutes), she played more (56% vs 39%) and spun toys and had problem behavior less in the play session that followed. One child, pilot study."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will approach cause-and-effect toys and play with them as designed during free play, without prompts or added rewards, and will choose from a wider range of toys.",
+      "teachingProcedure": "1. **Pick toys with a clear result.** Choose toys where the right action makes something happen (music, lights, a pop-up, a ball rolling out). A clear result makes play easy to tell apart from mouthing or spinning, and the result itself can become the reward (Edwards et al., 2018). Match toys to the learner's developmental level, and use favorite toy types when the learner has any.\n2. **Check free play first.** In a room with 3 taught and 3 untaught toys, give a 10-s turn with each toy, then say \"Play with whatever you want.\" For 5 minutes, give no prompts and no attention for play. Time how long the learner plays with toys as designed. Give a preferred item afterward no matter what happened (Edwards et al., 2018).\n3. **Write short steps for each toy.** Break each toy into about 3–8 steps that end with the result (for a ball drop: pick up ball, put in top, watch, get ball from bottom).\n4. **Teach the last step first (backward chaining).** Do all the earlier steps yourself, then say \"Play with your toys\" and let the learner do the final step that makes the toy work. Prompt most-to-least as needed. When the learner does the final step alone on [PLACEHOLDER: 3] checks in a row, add the step before it ⚑.\n5. **Keep sessions short.** Each toy takes under 2 minutes, so mix short sessions into the day ⚑.\n6. **Make a less-liked toy exciting (Leaf et al., 2012) ⚑.** With a toy the learner ignores, have an adult the learner likes play with it in fun ways tied to the learner's interests (make the pop-up animal \"fly\", turn the drum into a \"rocket launch\") and say how fun it is. Do this a few times while the learner watches, then offer a choice between that toy and a favorite.\n7. **Model during play.** Sit with duplicate toys, follow the learner to the toy they approach, and show the action with excitement (Lang et al., 2009).\n8. **Recheck free play** with no prompts or rewards after each toy is learned, and include untaught toys with similar features (a car ramp after a train track).",
+      "promptingStrategy": "- Most-to-least during teaching: full physical → light physical guidance → gesture → independent, faded as the learner succeeds (Edwards et al., 2018) ⚑.\n- In teaching checks, wait 10 s; if the learner doesn't start or makes an error, prompt least-to-most for that step (verbal + gesture, light physical, hand-over-hand) and move on (Edwards et al., 2018).\n- Adult play models (step 6 and 7) are not followed by an instruction to copy.",
+      "errorCorrection": "1. If the learner does a step out of order, gently guide them back and prompt the correct step.\n2. If the learner mouths, spins or bangs the toy, block calmly and prompt the next correct step (Edwards et al., 2018) ⚑.\n3. After two errors on a step, go back one prompt level for that step next time ⚑.",
+      "reinforcement": "- The toy's own result (music, lights, pop-up) after each finished chain.\n- A preferred item or token after the final step during teaching (Edwards et al., 2018).\n- If stereotypy competes strongly with play, the team may give free access to it before the session (Lang et al., 2009, one child) or allow it during the reward break (Edwards et al., 2018) ⚑.\n- Fade added rewards. The free-play checks have none.",
+      "generalization": "- Untaught toys with similar features, available in every free-play check (Edwards et al., 2018)\n- A different room and a different adult\n- Home play while a caregiver is busy (e.g., cooking), which the parents in Edwards et al. (2018) wanted\n- Maintenance checks at [PLACEHOLDER: intervals] ⚑ (not tested in Edwards et al., 2018)"
+    },
+    {
       "id": "prog-playing-independently-with-activity-schedules-001",
       "title": "Playing on Their Own Longer (Activity Schedules)",
       "slug": "playing-independently-with-activity-schedules",
@@ -6678,6 +6983,101 @@
       "errorCorrection": "1. If the learner stops, skips a page, or picks the wrong materials, step in from behind with the least physical guidance needed to get back on track. Brodhead et al. (2018) guided the learner back one step, guided that step and the next one, then let go so the learner could try alone.\n2. Do not add verbal corrections ⚑.\n3. If one step is missed often, give more guidance for that step and fade more slowly ⚑.",
       "reinforcement": "- Place preferred activities in the schedule itself. Brodhead et al. (2018) also gave no praise or rewards from the adult, only a favorite video app at the end. MacDuff et al. (1993) put a snack, a favorite game and TV in the second half of each schedule and gave no other rewards from the adult.\n- Optional ⚑: early on, add brief reinforcement within the schedule (e.g., a small treat after a page) and fade it out.\n- Give praise after the learner finishes, not during, to avoid adult attention becoming a prompt ⚑.\n- Thin end-of-schedule reinforcement as the schedule becomes routine.",
       "generalization": "- New activity order (shuffle the photos); MacDuff et al. (1993) moved four of six photos and performance held\n- New activities and new photos (two of six swapped for new leisure activities in that study)\n- Different settings (home, classroom, after-school program)\n- Written word schedules or checklists for learners who read ⚑\n- Tablet schedules and new apps (Brodhead et al., 2018). In that study, performance dropped when the schedule was removed, and the schedule itself was never faded. Plan for fading separately ⚑\n- Different adults setting up the schedule\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑"
+    },
+    {
+      "id": "prog-puzzles-and-building-001",
+      "title": "Puzzles and Building",
+      "slug": "puzzles-and-building",
+      "domain": "Play",
+      "subsection": "Playing alone",
+      "skillType": [
+        "Play"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Independent Play",
+          "level": "2"
+        },
+        {
+          "tool": "VB-MAPP",
+          "area": "VP-MTS",
+          "level": "2"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Play and Leisure"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Motor Skills",
+          "subdomain": "Fine Motor"
+        }
+      ],
+      "summary": "Teaches the learner to finish puzzles and build structures with blocks or construction toys (Lego, train track) on their own, using a step-by-step chain and prompts that fade.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Picks up and places small objects ⚑",
+        "Matches identical objects or pictures (helps with puzzles and copying a model) ⚑",
+        "Sits with an activity for 2–3 minutes ⚑"
+      ],
+      "materials": [
+        "Inset puzzles (knob or chunky first), then jigsaw puzzles with few pieces",
+        "Blocks, Lego or Duplo, train track; picture or built models of each target structure",
+        "A container of only the pieces needed for each structure",
+        "Data sheet (steps done without help per trial), preferred items"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: builds the whole structure or puzzle with no prompts on 2 trials in a row (Libby et al., 2008), then again with a new adult and room, and plays with the toy during free time without prompts.",
+      "targets": [
+        "Finishes a 3- to 5-piece inset puzzle",
+        "Finishes a jigsaw puzzle of [PLACEHOLDER: number] pieces",
+        "Builds a Lego structure of 8–10 pieces from a model (Libby et al., 2008)",
+        "Stacks blocks to copy a simple model (tower, bridge)",
+        "Connects a train track and runs the train on it (Edwards et al., 2018)"
+      ],
+      "sources": [
+        {
+          "authors": "Libby, M. E., Weiss, J. S., Bancroft, S., & Ahearn, W. H.",
+          "year": "2008",
+          "title": "A comparison of most-to-least and least-to-most prompting on the acquisition of solitary play skills",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "1",
+          "issue": "1",
+          "pages": "37–43",
+          "doi": "10.1007/BF03391719",
+          "pmid": "22477678",
+          "pmcid": "PMC2846579",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22477678/",
+          "role": "Primary study",
+          "summary": "Five autistic boys (9 to 15) learned to build Lego structures of 8 to 10 steps with forward chaining. Least-to-most prompting was faster for some boys but caused more errors; for two boys only most-to-least worked. Most-to-least with a 2-second wait before each prompt was nearly as fast as least-to-most with fewer errors. The authors suggest it as the default when a learner's prompt history is unknown. Skills carried over to a new adult and room."
+        },
+        {
+          "authors": "Edwards, C. K., Landa, R. K., Frampton, S. E., & Shillingsburg, M. A.",
+          "year": "2018",
+          "title": "Increasing functional leisure engagement for children with autism using backward chaining",
+          "journal": "Behavior Modification",
+          "volume": "42",
+          "issue": "1",
+          "pages": "9–33",
+          "doi": "10.1177/0145445517699929",
+          "pmid": "28466648",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28466648/",
+          "role": "Primary study",
+          "summary": "Three minimally verbal autistic boys (4 to 7) were taught 8-step play with an inset puzzle, a train track and a light-up piano using backward chaining, fading prompts and a preferred item after the last step. In free play afterward, with no help or rewards, play rose from 0–9% of the time to 52–75%, and all three boys played with untaught toys too."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will finish puzzles and build structures with blocks or construction toys on their own, and will choose these activities in free time.",
+      "teachingProcedure": "1. **Write the steps.** Break each puzzle or structure into steps, one piece per step (e.g., base plate plus 7 Lego pieces = 8 steps). Use a model to copy if the learner matches well.\n2. **Set out only the pieces needed**, in the same layout each time at first ⚑.\n3. **Check first.** Say \"Let's play\" and give the learner one try with no prompts. Record each step done alone.\n4. **Choose a chaining direction.**\n   - **Forward chaining (Libby et al., 2008):** teach step 1 until it's done alone, then steps 1–2, and so on. After the learner does the taught steps and gets the reward, the adult builds the rest while the learner watches.\n   - **Backward chaining (Edwards et al., 2018):** the adult does everything except the last step, and the learner finishes it, so each trial ends with a done puzzle or a working train. Add earlier steps one by one. This may suit learners with little interest in toys ⚑.\n5. **Run about 10 short teaching trials a session** after the check trial (Libby et al., 2008) ⚑.\n6. **Fade the materials.** Mix the piece layout, then add extra pieces that aren't needed, then use new puzzles and models ⚑.\n7. **Move to free play.** Put the learned puzzles and building toys in the free-play area and record if the learner picks and finishes them without prompts (Edwards et al., 2018).",
+      "promptingStrategy": "- Default: most-to-least with a 2-s wait (Libby et al., 2008): hand-over-hand → guide at the forearm → guide at the upper arm → shadow → none. Give the learner 2 s to start before each prompt.\n- Fade one level after 2 correct trials in a row; go back one level after 2 errors (Libby et al., 2008).\n- Least-to-most can be faster for some learners but brings more errors; try it if the learner's history shows they do well with it (Libby et al., 2008) ⚑.\n- Avoid spoken prompts during building so the learner doesn't wait for them ⚑.",
+      "errorCorrection": "1. If the learner puts a piece in the wrong place, block or remove it calmly and prompt with hand-over-hand guidance (Libby et al., 2008).\n2. Then give the next trial at a more helpful prompt level, per the fading rule above.",
+      "reinforcement": "- Praise and a preferred item after each correct trial (Libby et al., 2008), or after the last step of a backward chain (Edwards et al., 2018).\n- The finished puzzle or working train is a natural reward; let the learner use it for a short time ⚑.\n- Fade added rewards as the learner starts choosing the activity in free time.",
+      "generalization": "- New adult and new room (shown right away in Libby et al., 2008)\n- New puzzles and structures of similar difficulty\n- Free play with no adult nearby (Edwards et al., 2018)\n- Home, with puzzles or building sets the family owns\n- Maintenance checks at [PLACEHOLDER: intervals] ⚑"
     },
     {
       "id": "prog-simple-pretend-play-001",
@@ -6798,6 +7198,108 @@
       "errorCorrection": "Pretend play should stay fun, so error correction is light:\n1. If the learner does not respond or uses the toy in a repetitive non-play way, model the action again.\n2. Give one more prompt level and reinforce when the learner does the action.\n3. If the learner seems uninterested, switch to a different toy set they choose ⚑.",
       "reinforcement": "- Natural reinforcement in play: excitement, silly sound effects, continuing the play story, access to more of the toy set.\n- Reinforce attempts as well as correct actions (PRT) ⚑.\n- Add other preferred items only if natural reinforcement is not enough ⚑.\n- Fade added reinforcers as play becomes reinforcing on its own.",
       "generalization": "- New toy sets not used in teaching, including toys that look less like the real object (Agana et al., 2025)\n- Toy play about things the learner does with real objects at home (e.g., brushing teeth), checked without teaching (Agana et al., 2025)\n- Different play partners (caregivers, siblings, peers)\n- Different settings (home, classroom, playground)\n- Untaught pretend actions (new ideas the learner makes up). Scripted video teaching produced only a little new, unscripted play in MacDonald et al. (2009), so plan extra steps for variety (e.g., model a variation, use several videos per theme) ⚑\n- Pretending with peers (see \"Role play\" and \"Cooperative play\")\n- Object substitution with untaught objects. In Lee et al. (2019), only 3 of 5 children did this, and only with 1–2 ideas, after several objects were mastered. Teach several objects and check new ones, and check whether the learner starts this play on their own in free play (the study only tested answers to the adult's question) ⚑\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑"
+    },
+    {
+      "id": "prog-using-toys-the-right-way-001",
+      "title": "Using Toys the Right Way",
+      "slug": "using-toys-the-right-way",
+      "domain": "Play",
+      "subsection": "Playing alone",
+      "skillType": [
+        "Play"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Independent Play",
+          "level": "1-2"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Play and Leisure"
+        }
+      ],
+      "summary": "Teaches the learner to play with toys as they are meant to be used (rolls cars, stacks blocks, puts food in a toy pot), picking actions that match the learner's play level and teaching them through playful adult models.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Copies a one-step action with an object when shown ⚑",
+        "Shows some interest in at least a few toys (or see \"Exploring toys\" first) ⚑",
+        "Optional: a play-level assessment such as the Developmental Play Assessment, used by Pane et al. (2022)"
+      ],
+      "materials": [
+        "3 toy sets for teaching and 1 set kept only for testing (e.g., cars and garage, blocks, kitchen and food, farm and animals)",
+        "A matching second set for the adult to model with",
+        "Data sheet (number of different play actions, with and without a model), timer",
+        "For the instructive-feedback option: picture cards or items already used in naming (tact) programs"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: in a 5-minute check with the adult across the room and no prompts, the learner does at least [PLACEHOLDER: 5] different taught play actions with each taught set and some play actions with the test set, across 2 sessions in a row.",
+      "targets": [
+        "Rolls a car or train along the floor or a track",
+        "Stacks blocks into a tower",
+        "Puts toy food in a pot, stirs it, or \"eats\" it",
+        "Puts animals in a barn or makes them walk",
+        "Brushes a doll's hair or puts on a hat",
+        "Puts a shape in a shape sorter",
+        "Talks or makes sounds while playing (e.g., \"vroom\", \"yum\") ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Pane, H. M., Sidener, T. M., Reeve, S. A., Kisamore, A., & Nirgudkar, A.",
+          "year": "2022",
+          "title": "A comparison of development-matched and age-matched targets on play skills of children with autism spectrum disorder",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "55",
+          "issue": "1",
+          "pages": "195–213",
+          "doi": "10.1002/jaba.891",
+          "pmid": "34806181",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34806181/",
+          "role": "Primary study",
+          "summary": "Four autistic children (4 to 7) were tested with a play-level assessment. Adults then modeled play actions with a matching toy set, with no instructions to copy and no added rewards. Actions at the child's emerging play level were learned in 5 to 7 sessions and carried over to an untaught toy set, though less often. Actions matched to the child's age (a doll acting on its own) were not learned by anyone."
+        },
+        {
+          "authors": "Grow, L. L., Kodak, T., & Clements, A.",
+          "year": "2017",
+          "title": "An evaluation of instructive feedback to teach play behavior to a child with autism spectrum disorder",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "10",
+          "issue": "3",
+          "pages": "313–317",
+          "doi": "10.1007/s40617-016-0153-9",
+          "pmid": "29021945",
+          "pmcid": "PMC5621996",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29021945/",
+          "role": "Primary study",
+          "summary": "A 7-year-old autistic girl was taught to name pictures. After each reward, the teacher also showed a short play action with a related toy and said a phrase (put the pizza on a tray, into the oven, \"I am hungry\"). The child did not touch the toys and nothing was asked of her. Nine play actions showed up later at the table and in a play area with peers; actions never shown did not. One child."
+        },
+        {
+          "authors": "Lang, R., O'Reilly, M., Sigafoos, J., Lancioni, G. E., Machalicek, W., Rispoli, M., & White, P.",
+          "year": "2009",
+          "title": "Enhancing the effectiveness of a play intervention by abolishing the reinforcing value of stereotypy: A pilot study",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "42",
+          "issue": "4",
+          "pages": "889–894",
+          "doi": "10.1901/jaba.2009.42-889",
+          "pmid": "20514199",
+          "pmcid": "PMC2791687",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20514199/",
+          "role": "Primary study",
+          "summary": "An 8-year-old girl with autism who spun toys was taught play with child-led modeling, most-to-least prompts and praise. On days when she first had free time to spin objects until she stopped on her own, she played more and spun toys less in the following session. One child, pilot study."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will play with common toys as they are meant to be used, with several different actions per toy, on their own and with untaught toys.",
+      "teachingProcedure": "1. **Find the learner's play level.** Use a play-level assessment or careful observation, and choose actions the learner is just starting to show (emerging), not actions typical for their age. In Pane et al. (2022) only level-matched actions were learned ⚑.\n2. **Pick 3 toy sets for teaching and 1 for testing.** List 5 or more play actions for each set at the chosen level (cars: roll, park in garage, crash gently, go down ramp, fill with gas).\n3. **Baseline.** Put the toys on the floor, sit across the room, and record which actions the learner does alone in 5 minutes.\n4. **Model in play (Pane et al., 2022).** Sit on the floor with a matching set. Do not say \"do this\". In 5-minute sessions:\n   - If the learner doesn't reach for a toy within 3 s, pick one, get their attention, and model an action with a playful sound (\"Vroom!\").\n   - If the learner holds a toy but doesn't play within 3 s, model an action with the same kind of toy.\n   - If the learner stops for 3 s or repeats the same action 5 times, gently put the toy back, wait 3 s, and model a new action.\n5. **Add prompts only if needed.** If modeling alone doesn't work after [PLACEHOLDER: number] sessions, add most-to-least prompts and praise (Lang et al., 2009) ⚑.\n6. **Instructive-feedback option (Grow et al., 2017) ⚑.** During naming (tact) programs, after the reward, show a short play action with a related toy and a phrase. Don't ask the learner to copy. Check later whether the actions show up during play.\n7. **Test without help.** Sit across the room and give no prompts, using the taught sets and the test set.\n8. **Move up a level** once the learner plays at the current one, using the next emerging actions ⚑.",
+      "promptingStrategy": "- First choice: adult model with a matching toy and a playful sound, no instruction (Pane et al., 2022).\n- If needed: most-to-least (physical → model → verbal), faded quickly (Lang et al., 2009) ⚑.\n- Instructive feedback: model only, no prompt to copy (Grow et al., 2017).",
+      "errorCorrection": "1. If the learner uses a toy in a repetitive or non-play way, take the toy back calmly, wait 3 s, and model a different action (Pane et al., 2022).\n2. If prompts are in use, go back one prompt level and praise the action.\n3. Don't correct new, reasonable ways of playing; they show variety ⚑.",
+      "reinforcement": "- Natural: the toy itself, the adult's fun and sound effects, more play.\n- Pane et al. (2022) used no added rewards and the learners still learned level-matched actions.\n- Praise only if needed (Lang et al., 2009) ⚑. Avoid edibles during play when possible ⚑.",
+      "generalization": "- An untaught toy set in every test (Pane et al., 2022), and new toys of the same kind\n- Play with the adult across the room or out of the room\n- Peers in a play area (Grow et al., 2017 tested this)\n- Home with caregivers\n- Note that untaught-toy play was about half as frequent as taught-toy play in Pane et al. (2022); teach more sets if needed ⚑"
     },
     {
       "id": "prog-imitating-actions-001",
