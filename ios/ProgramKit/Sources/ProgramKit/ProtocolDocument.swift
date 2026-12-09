@@ -58,25 +58,28 @@ public enum InlineMarkdown {
 /// The exported protocol, as HTML. The app lays it out on US Letter pages and saves it as a PDF.
 /// Contents follow content-drafts/data-model.md ("Export protocol as PDF"); assessment tags are left out.
 public enum ProtocolDocument {
-    public static func html(for p: Program, exportDate: Date, appName: String = "ABA Program Library") -> String {
-        page(body(for: p, exportDate: exportDate, appName: appName))
+    public static func html(for p: Program, exportDate: Date, appName: String = "ABA Program Library",
+                            version: ProtocolVersion = .regular) -> String {
+        page(body(for: p, exportDate: exportDate, appName: appName, version: version))
     }
 
     /// Several protocols in one document (the Report tab): a contents list, then each protocol
     /// in full on its own pages, each with its own supervision disclaimer and reviewed line.
     public static func combinedHTML(for programs: [Program], exportDate: Date,
                                     appName: String = "ABA Program Library",
-                                    title: String = "Programs for progress report") -> String {
+                                    title: String = "Programs for progress report",
+                                    version: ProtocolVersion = .regular) -> String {
         let date = exportDateString(exportDate)
         var out = "<p class=\"top\">\(e(appName)) · Exported \(e(date))</p>"
         out += "<h1>\(e(title))</h1>"
-        out += "<p class=\"meta\">\(programs.count == 1 ? "1 program" : "\(programs.count) programs")</p>"
+        let count = programs.count == 1 ? "1 program" : "\(programs.count) programs"
+        out += "<p class=\"meta\">\(count)\(version == .simplified ? " · Simplified protocols" : "")</p>"
         out += "<p class=\"disclaimer\">\(e(Program.supervisionDisclaimer))</p>"
         out += "<ol class=\"contents\">" + programs.map {
             "<li>\(InlineMarkdown.html($0.title))<span class=\"meta\"> · \(e($0.metaLine))</span></li>"
         }.joined() + "</ol>"
         for p in programs {
-            out += "<div class=\"program\">\(body(for: p, exportDate: exportDate, appName: appName))</div>"
+            out += "<div class=\"program\">\(body(for: p, exportDate: exportDate, appName: appName, version: version))</div>"
         }
         return page(out)
     }
@@ -87,12 +90,18 @@ public enum ProtocolDocument {
         """
     }
 
-    private static func body(for p: Program, exportDate: Date, appName: String) -> String {
+    private static func body(for p: Program, exportDate: Date, appName: String, version: ProtocolVersion) -> String {
+        if version == .simplified, p.hasSimplifiedProtocol {
+            return simplifiedBody(for: p, exportDate: exportDate, appName: appName)
+        }
         let date = exportDateString(exportDate)
         var body = ""
         body += "<p class=\"top\">\(e(appName)) · Version \(e(p.version))</p>"
         body += "<h1>\(InlineMarkdown.html(p.title))</h1>"
         body += "<p class=\"meta\">\(e(p.metaLine))</p>"
+        if version == .simplified {
+            body += "<p class=\"pending\">No simplified version of this program yet. The regular protocol is shown.</p>"
+        }
         if !p.isReviewed {
             body += "<p class=\"pending\">BCBA review pending. This protocol is a draft and has not been approved for clinical use.</p>"
         }
@@ -109,13 +118,43 @@ public enum ProtocolDocument {
         body += section("Mastery criteria", paragraph(p.masteryCriteria))
         body += section("Generalization", blocks(p.generalization))
 
-        let refs = p.sources.map { s -> String in
+        body += section("Sources", references(p))
+        body += footer(p, date: date)
+        return body
+    }
+
+    /// The plain-language version for behavior technicians: header, disclaimer, the simplified
+    /// parts, then the same sources and reviewed line as the regular protocol.
+    private static func simplifiedBody(for p: Program, exportDate: Date, appName: String) -> String {
+        let date = exportDateString(exportDate)
+        var body = ""
+        body += "<p class=\"top\">\(e(appName)) · Simplified protocol · Version \(e(p.version))</p>"
+        body += "<h1>\(InlineMarkdown.html(p.title))</h1>"
+        body += "<p class=\"meta\">\(e(p.metaLine))</p>"
+        if !p.isReviewed {
+            body += "<p class=\"pending\">BCBA review pending. This protocol is a draft and has not been approved for clinical use.</p>"
+        }
+        body += "<p class=\"disclaimer\">\(e(p.disclaimer)) Ask your BCBA before changing any step.</p>"
+        for part in p.simplifiedParts {
+            let content = blocks(part.markdown)
+            body += part.title.isEmpty ? content : section(part.title, content)
+        }
+        body += section("Sources", references(p))
+        body += footer(p, date: date, note: "Plain-language version of the full protocol, for behavior technicians.")
+        return body
+    }
+
+    private static func references(_ p: Program) -> String {
+        p.sources.map { s -> String in
             let a = s.apaParts
             return "<p class=\"ref\">\(e(a.lead))<em>\(e(a.journal))\(e(a.volume))</em>\(e(a.tail))</p>"
         }.joined()
-        body += section("Sources", refs)
+    }
 
+    private static func footer(_ p: Program, date: String, note: String? = nil) -> String {
+        var body = ""
         body += "<p class=\"footer\">Reviewed by \(InlineMarkdown.html(p.reviewedBy)) · Date \(InlineMarkdown.html(p.reviewedDate)) · Version \(e(p.version)) · Exported \(e(date))<br>"
+        if let note { body += "\(e(note)) " }
         body += "Original summary of published research. No article text is reproduced. \(e(Program.supervisionDisclaimer))</p>"
         return body
     }
