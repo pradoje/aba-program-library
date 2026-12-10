@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": "51b8715e0d1d",
+  "contentVersion": "4de3fdde8278",
   "programs": [
     {
       "id": "prog-answering-wh-questions-001",
@@ -4458,7 +4458,7 @@
       ],
       "contributors": [],
       "status": "reviewed",
-      "reviewedBy": "lalo, BCBA",
+      "reviewedBy": "BCBA",
       "reviewedDate": "2026-12-10",
       "version": "1.0",
       "goal": "When the learner asks for something and an adult says \"Wait\", \"Not now\" or \"No\", the learner will take a breath, look at the adult and say \"Okay\" (or sign or use a card), then do what the adult asks or something else while waiting, without problem behavior. This should hold across different adults, items and settings, including waits of several minutes.",

@@ -57,7 +57,7 @@ sources:
   role: Primary study
   summary: "Three children with autism (ages 3 to 11) learned a simple request, then a polite one (\"Excuse me ... may I have ___, please?\"), then to take a breath and say \"okay\" when told no or wait, while the adult slowly raised what the child had to do before getting the item. Problem behavior reached zero at home with parents, even though requests were honored only 20% to 50% of the time. It took 22 to 32 one-hour visits over 8 to 14 weeks."
 status: reviewed
-reviewedBy: "lalo, BCBA"
+reviewedBy: "BCBA"
 reviewedDate: "2026-12-10"
 version: "1.0"
 ---
