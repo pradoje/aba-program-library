@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": "05a779a61e1f",
+  "contentVersion": "00f432208a8c",
   "programs": [
     {
       "id": "prog-answering-wh-questions-001",
@@ -6577,6 +6577,107 @@
       "simplifiedProtocol": "### What you're teaching\n\nThe learner tells or shows you they need the toilet (word, sign, picture or device button), first with your help before a scheduled trip, then on their own.\n\n### Get ready\n\n- The learner's way to ask, always within reach: toilet picture on the front of their book, toilet button on their device's home screen, a card, or a word or sign\n- The current toilet schedule and a timer\n- Underwear (not diapers or pull-ups) ⚑\n- Data sheet: every ask, whether they peed after it, accidents\n- Their best reward for peeing in the toilet\n\n### Steps\n\n1. Right before each scheduled trip, help them ask: guide their hand to the picture or button, or say the word for them to copy. Then go right away.\n2. Any time they ask on their own, stop what you're doing and go right away. Praise the ask: \"You told me! Let's go.\"\n3. Let them sit for a short time (your BCBA sets how long) ⚑.\n4. Pee in the toilet after an ask: give the big reward. Asked but no pee: calm praise for sitting, nothing big.\n5. If they asked and didn't pee, later asks before the next scheduled time get a calm \"We'll go in a little bit.\" ⚑\n6. Give less help over time: guide, then point, then just wait by the bathroom door, then nothing. Don't keep asking \"Do you need to go?\"\n7. Your BCBA will stretch the time between scheduled trips as they stay dry. ⚑\n\n### If they get it wrong or don't respond\n\n1. Accident: stay calm. Say \"We pee in the potty,\" take them to the toilet, and have them help change.\n2. Walks to the bathroom door without asking: help them ask right there, then go.\n3. Asks a lot and doesn't pee: tell your BCBA. They may be asking to get out of work. ⚑\n4. More accidents, or no asking after a few days: tell your BCBA. ⚑\n\n### Rewards\n\n- Praise every ask they make on their own\n- Their best reward right after peeing in the toilet after an ask\n- Over time, staying dry and getting back to play are the reward ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks on their own before most pees, most asks end with a pee, and they have no accidents for 3 days in a row, then with another adult and in another place."
     },
     {
+      "id": "prog-bathing-001",
+      "title": "Bathing",
+      "slug": "bathing",
+      "domain": "Daily Living",
+      "subsection": "Hygiene",
+      "skillType": [
+        "Self-care",
+        "Chaining"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Personal"
+        }
+      ],
+      "summary": "Teaches the learner to take part in, and then do more and more of, a bath or shower on their own (water, washing body and hair, rinsing, drying), using a task analysis, prompts that fade, picture or video steps, and short breaks earned for cooperation when bathing has been hard.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Tolerates being in the bath or shower with water for at least a short time ⚑ (if not, start with tolerance steps; see Haircuts, nails and doctor visits)",
+        "Can stand or sit safely in the tub or shower with any needed equipment (non-slip mat, bath seat, grab bar) ⚑",
+        "Undresses with help (see Undressing)"
+      ],
+      "materials": [
+        "Bath or shower, non-slip mat, any safety equipment the family uses ⚑",
+        "Soap or body wash, washcloth or sponge, shampoo, towel, clean clothes",
+        "Written task analysis for this learner",
+        "Optional: waterproof picture sequence on the wall, or a short video model to watch before the bath",
+        "Data sheet (step-by-step task analysis), pen or app",
+        "Reinforcers identified by a recent preference assessment"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 100% of steps independent (with the adult only supervising for safety) on 3 consecutive baths, then confirmed with a second caregiver.",
+      "targets": [
+        "Gets bath or shower ready with help (water temperature checked by an adult) ⚑",
+        "Gets in safely",
+        "Wets body",
+        "Puts soap on the cloth or hands and washes each body part in order (arms, chest, belly, legs, feet, bottom and private areas, back) ⚑",
+        "Wets hair, puts on shampoo, scrubs, rinses (tilting head back) ⚑",
+        "Rinses all soap off",
+        "Turns off the water, gets out safely",
+        "Dries each body part with a towel",
+        "Hangs up the towel and gets dressed"
+      ],
+      "sources": [
+        {
+          "authors": "Roberts, M. L., Mace, F. C., & Daggett, J. A.",
+          "year": "1995",
+          "title": "Preliminary comparison of two negative reinforcement schedules to reduce self-injury",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "28",
+          "issue": "4",
+          "pages": "579–580",
+          "doi": "10.1901/jaba.1995.28-579",
+          "pmid": "16795884",
+          "pmcid": "PMC1279862",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16795884/",
+          "role": "Primary study",
+          "summary": "A 4-year-old girl with severe intellectual disability hit herself to escape bathing (a 28-step routine) and toothbrushing. Self-injury no longer ended the task, and she was guided through any step she did not start within 3 s. Earning a 15-s break for each step she did when asked worked better than a break for 20 s without self-injury. With this, self-injury during bathing fell from about 14 to about 1 per minute and she did about two thirds of the steps when asked, up from none."
+        },
+        {
+          "authors": "Horner, R. D., & Keilitz, I.",
+          "year": "1975",
+          "title": "Training mentally retarded adolescents to brush their teeth",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "8",
+          "issue": "3",
+          "pages": "301–309",
+          "doi": "10.1901/jaba.1975.8-301",
+          "pmid": "1184494",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1184494/",
+          "role": "Primary study",
+          "summary": "Cited here for its method, not for bathing. Staff taught a 15-step self-care routine (toothbrushing) with a written task analysis, once-a-day sessions and a fixed prompt order on every step (wait, general cue, instruction, show and tell, physical help to start), and six of eight adolescents learned the full routine."
+        },
+        {
+          "authors": "Wertalik, J. L., & Kubina, R. M., Jr.",
+          "year": "2017",
+          "title": "Interventions to improve personal care skills for individuals with autism: A review of the literature",
+          "journal": "Review Journal of Autism and Developmental Disorders",
+          "volume": "4",
+          "issue": "1",
+          "pages": "50–60",
+          "doi": "10.1007/s40489-016-0097-6",
+          "url": "https://doi.org/10.1007/s40489-016-0097-6",
+          "role": "Review",
+          "summary": "A review of 13 single-case studies that taught personal care (grooming, hygiene, dressing, eating) to people with autism. Most used video modeling or video prompting, alone or with prompting and reinforcement; others used in-person prompting packages, recorded audio cues or social stories, and all reported gains. Handwashing was studied most; no study taught bathing or showering."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will complete their bath or shower with less and less help, washing and rinsing every body part and their hair and drying off, with an adult supervising for safety as long as the family and BCBA decide is needed.",
+      "teachingProcedure": "1. **Safety first.** An adult always sets and checks the water temperature and stays present or within reach as the family and BCBA decide ⚑. Use non-slip mats and any equipment the learner needs.\n2. **Write a task analysis** for this learner's bath or shower (see Targets). Roberts et al. (1995) used a 28-step bathing routine; keep steps small and observable. Agree with the family on the words for body parts and how private areas are taught ⚑.\n3. **Baseline.** At the usual bath time, give the instruction (\"Time for your bath. Wash yourself.\") and record which steps the learner does on their own.\n4. **Check for problem behavior.** If bathing triggers crying, self-injury or running away, ask the BCBA to assess why before teaching. In Roberts et al. (1995), self-injury was a way to escape bathing ⚑.\n5. **Teach the whole routine at every bath** (total task chaining), prompting only the steps the learner misses (see Prompting strategy). The least-to-most order follows a well-tested self-care routine (Horner & Keilitz, 1975) ⚑.\n6. **Use visual or video supports.** Video modeling and video prompting were the most common ways personal care was taught in the studies Wertalik & Kubina (2017) reviewed. Consider a waterproof picture sequence on the wall, or a short video watched just before the bath ⚑.\n7. **If the learner tries to escape bathing** (with the BCBA's plan) ⚑:\n   - Problem behavior no longer ends the bath.\n   - Give a short break (for example 15 s) after each step the learner does when asked, as in Roberts et al. (1995). During breaks only bath items are available.\n   - Guide steps the learner does not start within about 3 s, and stretch the work between breaks as cooperation grows.\n8. **Teach hair washing as its own small chain** if needed: practice tilting the head back, using a cup or a hand-held shower, and a dry washcloth over the eyes ⚑.\n9. **Fade the adult.** Move from hands-on help, to standing beside the tub, to nearby supervision, as the family and BCBA decide is safe ⚑.\n10. **Review data every few baths** and change prompts or reinforcers for steps that are not improving ⚑.",
+      "promptingStrategy": "Least-to-most on each step, adapted from Horner & Keilitz (1975) ⚑:\n1. Wait about 5 s.\n2. General cue (\"What's next?\") or point to the picture.\n3. Short instruction (\"Wash your legs\").\n4. Show and tell: model the action.\n5. Physical help to start the step, then let the learner finish.\n\nFor private areas, use the least physical help possible and follow family and agency policy on personal care ⚑. Fade pictures or video once steps are independent.",
+      "errorCorrection": "1. If the learner skips a step or misses a body part, point to it and prompt at the next level, then continue.\n2. If soap or shampoo is left on, prompt \"Rinse again\" and point to the spot.\n3. If the learner starts problem behavior, follow the BCBA's plan; do not end the bath because of it unless safety requires ⚑.\n4. If water on the face or head causes distress, go back to smaller steps for hair washing and tell the BCBA ⚑.",
+      "reinforcement": "- Short, specific praise after each step (\"Great job washing your arms!\")\n- A preferred item or activity right after the bath (for example a favorite show or bath toy time)\n- For learners who find bathing hard: short breaks earned for each step done when asked (Roberts et al., 1995) ⚑\n- Bath toys or favorite bath products can make the bath itself more pleasant ⚑\n- Thin rewards as the routine becomes easy, so that being clean and the next activity take over ⚑",
+      "generalization": "- Bath and shower (if the family uses both)\n- Different caregivers following the same steps\n- Different bathrooms (relatives' homes, travel) and products\n- Morning and evening bath times\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner does more and more of their own bath or shower: washing every body part and their hair, rinsing and drying off.\n\n### Get ready\n\n- Safety: an adult always checks the water temperature and stays within reach. Non-slip mat. ⚑\n- Soap, washcloth, shampoo, towel, clean clothes\n- Your BCBA's written step list, and pictures or a short video if used\n- Data sheet (one line per step), a reward for after the bath\n- Know the family's words for body parts and their rules for private areas ⚑\n\n### Steps\n\nThe steps: get in safely, wet body, soap on cloth, wash each body part in order, wash hair (wet, shampoo, scrub, rinse), rinse all soap off, water off, get out safely, dry off, hang up towel, get dressed.\n\n1. At bath time, say \"Time for your bath. Wash yourself.\"\n2. For each step, wait about 5 seconds. If they don't start, give the next bit of help:\n   - Say \"What's next?\" or point to the picture.\n   - Tell them the step (\"Wash your legs\").\n   - Show them.\n   - Guide their hands to start, then let them finish.\n3. For private areas, use as little hands-on help as possible and follow the family's rules. ⚑\n4. Write down each step: on their own, or what help you gave.\n5. If your BCBA set up breaks: give a short break (about 15 seconds) after each step they do when asked. ⚑\n6. Over time, step back: beside the tub, then nearby, as your BCBA and the family decide is safe. ⚑\n\n### If they get it wrong or don't respond\n\n1. Missed a body part: point to it and help them wash there.\n2. Soap left on: say \"Rinse again\" and point.\n3. Crying, hitting or trying to get out: follow your BCBA's plan. Don't end the bath because of it unless someone could get hurt. ⚑\n4. Very upset by water on the face or head: tell your BCBA. ⚑\n\n### Rewards\n\n- Short praise after each step (\"Great job washing your arms!\")\n- Something they like right after the bath\n- Short breaks for each step done when asked, if your BCBA set that up ⚑\n- Over time, being clean and the next fun thing are the reward ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every step alone (with you just watching for safety) on 3 baths in a row, then with another caregiver."
+    },
+    {
       "id": "prog-full-bathroom-routine-001",
       "title": "Full bathroom routine",
       "slug": "full-bathroom-routine",
@@ -6711,6 +6812,108 @@
       "simplifiedProtocol": "### What you're teaching\n\nThe learner does the whole bathroom routine on their own: go in, lights, door, clothes down, use the toilet, wipe until clean, clothes up, flush, wash hands and leave.\n\n### Get ready\n\n- Your BCBA's written step list for this learner\n- Picture steps on the bathroom wall, or short step videos on a tablet, if used\n- Toilet paper (and flushable wipes if the family uses them), step stool or seat insert if needed\n- For wiping practice, if your BCBA uses it: doll, pretend stool and clean/dirty paper cards ⚑\n- Data sheet (one line per step), favorite items or tokens\n\n### Steps\n\nThe steps: lights on, close door, lid up, pants and underwear down, sit, pee or poop, wipe, look at the paper, wipe again until clean, paper in the toilet, underwear and pants up, flush, wash and dry hands, lights off, leave.\n\n1. Use the routine every time they go to the bathroom. Say \"Time to use the bathroom,\" or go right away when they ask.\n2. If used, point to the picture or play the video for each step.\n3. Let them try each step. If they miss one, help a little: wait, point, say a few words, show them, then guide their hands if needed. ⚑\n4. Wiping: after each wipe, they look at the paper and say or show \"clean\" or \"dirty.\" Dirty means wipe again. Clean means they're done.\n5. Use the family's rule for how much paper (for example, 4 squares folded once). ⚑\n6. Write down each step: on their own, or what help you gave.\n7. Over time, step back: stand in the doorway, then outside the door, so they finish alone. ⚑\n\n### If they get it wrong or don't respond\n\n1. Skips a step or does it wrong: help right away, then keep going.\n2. Says \"clean\" but it isn't: show the paper, say \"Dirty. Wipe again.\"\n3. Forgets to flush: remind them before they leave.\n4. Stay calm and quiet. Never scold in the bathroom.\n5. Upset by the sight or smell of poop, or the same step missed a lot: tell your BCBA. ⚑\n\n### Rewards\n\n- Short praise after each step they do alone (\"Pants up, nice!\")\n- A favorite item or activity at the end, or tokens for steps that add up to a reward ⚑\n- Over time, being clean and getting back to play are the reward ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every step alone 3 times in a row, then in another bathroom and with another adult."
     },
     {
+      "id": "prog-haircuts-nails-and-doctor-visits-001",
+      "title": "Haircuts, nails and doctor visits",
+      "slug": "haircuts-nails-and-doctor-visits",
+      "domain": "Daily Living",
+      "subsection": "Hygiene",
+      "skillType": [
+        "Self-care",
+        "Tolerance"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Personal"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Coping Skills"
+        }
+      ],
+      "summary": "Teaches the learner to sit calmly through haircuts, nail trims and medical or dental checks by building up in very small steps, rewarding each step they tolerate, and using a few easy requests right before a hard one, without forcing them through the routine.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "A recent preference assessment that identifies strong reinforcers (often small edibles) ⚑",
+        "Can sit in a chair for a short time",
+        "Follows a few simple one-step instructions with high compliance (for the easy-request warm-up) ⚑"
+      ],
+      "materials": [
+        "The real tools (clippers or scissors, nail clippers, toy or real medical tools such as tongue depressor, otoscope, stethoscope) ⚑",
+        "Guards or covers for clippers while practicing (Buckley et al., 2020 used a long guard that did not cut hair)",
+        "Timer",
+        "Written step list (tolerance hierarchy) for this learner",
+        "Highly preferred items or small edibles, shown at the start of each session",
+        "Data sheet (step, duration, whether completed without interfering behavior), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: the learner completes the final step of their tolerance list (for example a full haircut, all nails trimmed, or all exam steps) without interfering behavior on 3 consecutive opportunities, then with a second adult or in the real setting (barber, clinic), and again at 1- and 2-month checks (Dowdy et al., 2018; Buckley et al., 2020).",
+      "targets": [
+        "Haircut: tolerates clippers or scissors nearby, then touching hair, then for longer times, then a full haircut",
+        "Nails: holds out a hand or foot and lets each nail be trimmed",
+        "Doctor and dentist: opens mouth, lets ears be checked, lets heart be listened to, sits on the exam table, other exam steps the family needs ⚑",
+        "Tolerates the steps with a second adult and in the real place (barber, nail salon, clinic, dental office) ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Buckley, J., Luiselli, J. K., Harper, J. M., & Shlesinger, A.",
+          "year": "2020",
+          "title": "Teaching students with autism spectrum disorder to tolerate haircutting",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "53",
+          "issue": "4",
+          "pages": "2081–2089",
+          "doi": "10.1002/jaba.713",
+          "pmid": "32320076",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32320076/",
+          "role": "Primary study",
+          "summary": "Two teenagers with autism who fought haircuts were taught through a list of very small steps, built for each of them, from clippers on the counter, to clippers held against the head for 1 s, up to 1–5 minutes. Each day the student chose a snack, and the session ended with praise and the snack as soon as they got through the current step calmly; any interfering behavior also ended the session, so nobody was held still. Both tolerated full haircuts during the study and 2, 4 and 6 months later. It took about 200 short daily sessions."
+        },
+        {
+          "authors": "Dowdy, A., Tincani, M., Nipe, T., & Weiss, M. J.",
+          "year": "2018",
+          "title": "Effects of reinforcement without extinction on increasing compliance with nail cutting: A systematic replication",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "51",
+          "issue": "4",
+          "pages": "924–930",
+          "doi": "10.1002/jaba.484",
+          "pmid": "29911334",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29911334/",
+          "role": "Primary study",
+          "summary": "Two teenagers with autism and severe intellectual disability who pulled away from nail cutting were told \"For each nail I cut, you will earn a snack\" and got a piece of a favorite snack after each nail. Pulling away still earned a 5-s pause before the clippers came back. Nails cut rose from 0–31% to about 90%, pulling away dropped, and gains held at 1 and 2 months for the learner who could be followed up."
+        },
+        {
+          "authors": "Riviere, V., Becquet, M., Peltret, E., Facon, B., & Darcheville, J.-C.",
+          "year": "2011",
+          "title": "Increasing compliance with medical examination requests directed to children with autism: Effects of a high-probability request procedure",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "44",
+          "issue": "1",
+          "pages": "193–197",
+          "doi": "10.1901/jaba.2011.44-193",
+          "pmid": "21541109",
+          "pmcid": "PMC3050475",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21541109/",
+          "role": "Primary study",
+          "summary": "Two boys with autism, aged 6 and 8, refused medical and dental checks. Before each exam request (open mouth, look in ears, cut toenails), their mothers gave three quick requests the boys almost always followed, such as \"clap your hands\", with praise for each. Following the exam requests rose from about 15–27% to about 90%, also when a medical professional ran the warm-up, and stayed high with less frequent rewards. The boys no longer needed sedation for exams."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will sit calmly through haircuts, nail trims, and routine medical and dental checks, first at home or in the clinic with familiar adults and then at the barber, clinic or dental office.",
+      "teachingProcedure": "1. **Pick one routine at a time** (haircut, nails, or exam) and write a **tolerance list** of very small steps for this learner. Base the first step on what they already accept: for one learner in Buckley et al. (2020) that was clippers on a counter; for another, clippers touching the head for 1 s.\n   - Haircut example: clippers on the table → clippers turned on nearby → clippers (guarded) touching hair 1 s → 5 s → 10 s → … → 60 s or more → real cut ⚑.\n   - Nails example: hold out hand → clippers touch a nail → trim one nail → trim more nails ⚑.\n   - Exam example: open mouth for a look → tongue depressor → otoscope near ear → in ear → stethoscope → sit on exam table ⚑.\n2. **Baseline.** Run the steps in order with no rewards and note the last step the learner tolerates without interfering behavior.\n3. **Choose a reward at the start of each session.** Show a few favorite items or snacks and let the learner pick one (Buckley et al., 2020). Tell them the rule, for example \"For each nail I cut, you get a snack\" (Dowdy et al., 2018).\n4. **Run short sessions, ideally daily** (Buckley et al. ran one brief session a day). Use a timer for duration steps.\n5. **Reward each completed step.** When the learner gets through the current step without interfering behavior, give praise and the reward right away. For nails, give a reward after each nail (Dowdy et al., 2018).\n6. **Do not force.** If the learner pulls away, pushes or gets up, stop or pause briefly instead of holding them still: Buckley et al. (2020) ended the session; Dowdy et al. (2018) paused 5 s, then offered the clippers again ⚑. Both studies avoided escape extinction because sharp tools raise the risk of injury.\n7. **Move up a step** after the learner completes the current step on [PLACEHOLDER — e.g., 3 consecutive sessions] ⚑. If they fail a step twice, go back one step or add a smaller step in between ⚑.\n8. **Use an easy-request warm-up for exams.** Right before each exam request, give three quick requests the learner almost always follows (for example \"clap your hands\", \"touch your nose\", \"do this\"), praising each, then make the exam request (Riviere et al., 2011). Build the list of easy requests ahead of time from ones the learner follows at least 80% of the time.\n9. **Try a full routine (probe)** when the learner is close to the last step or the haircut or nail trim is really needed, keeping rewards and praise every minute or two (Buckley et al. gave them every 60–120 s) ⚑.\n10. **Move to the real setting.** Practice with the barber, nurse, dentist or another adult running the steps, and in the real place (Riviere et al. had a medical professional run the warm-up) ⚑.",
+      "promptingStrategy": "- This is a tolerance program, so the main \"prompt\" is the small step itself: keep each step easy enough that the learner succeeds most of the time ⚑.\n- Model the step on yourself or a doll first (for example, open your own mouth wide) as Riviere et al. (2011) did with mothers modeling mouth checks.\n- Position matters: one learner in Buckley et al. (2020) started kneeling with his head on a soft mat and later moved to a chair. Let the learner start in the position they accept ⚑.",
+      "errorCorrection": "1. **Interfering behavior** (pulling away, pushing, hitting, getting up): stop or pause as written in the plan, with no scolding. Then restart at the same or an easier step in the next trial or session ⚑.\n2. **Repeated failures at one step:** add smaller steps between the last success and the current step ⚑.\n3. **Severe distress or injury risk:** stop and tell the BCBA; the plan may need a functional assessment or a medical consult ⚑.",
+      "reinforcement": "- Strong rewards picked by the learner at the start of each session (Buckley et al., 2020); small edibles were used in all three studies ⚑\n- One reward per nail or per completed step (Dowdy et al., 2018)\n- Praise for each easy request in the warm-up (Riviere et al., 2011)\n- During real haircuts or exams, praise and rewards every 1–2 minutes ⚑\n- Thin rewards once the routine is tolerated: Riviere et al. (2011) kept compliance high when rewards came after every third easy request ⚑",
+      "generalization": "- Different adults: parents, staff, barber, nurse, doctor, dentist\n- Real places: barbershop, salon, clinic, dental office ⚑\n- Different tools (clippers and scissors; different nail clippers; real medical tools)\n- Maintenance checks at the next real haircut, nail trim and checkup, and at [PLACEHOLDER: e.g., 1, 2, 4 and 6 months] ⚑",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner stays calm through haircuts, nail trims and doctor or dentist checks. You build up in tiny steps and reward every step.\n\n### Get ready\n\n- The tools (clippers with a guard, nail clippers, or toy or real exam tools)\n- Your BCBA's tiny-step list for this learner, and a timer\n- A few favorite snacks or items to choose from\n- For exams: a list of 3 or more easy requests the learner almost always does (clap, touch nose, copy me)\n- Data sheet: which step, how long, calm or not\n\n### Steps\n\n1. Show a few favorite snacks or items. Let them pick one.\n2. Tell them the deal, for example \"For each nail I cut, you get a snack.\"\n3. Do the current step on the list (for example, clippers touching hair for 5 seconds). Use the timer.\n4. Got through it calmly: praise right away and give the reward. For nails, give a reward after every nail.\n5. For doctor or dentist steps: first give 3 easy requests (\"Clap your hands,\" \"Touch your nose,\" \"Do this\"), praising each one. Then ask for the exam step (\"Open your mouth\"). Show it on yourself first if it helps.\n6. Keep sessions short, ideally once a day. Your BCBA tells you when to move to the next step. ⚑\n7. For a real haircut or checkup, give praise and a reward every minute or two. ⚑\n\n### If they get it wrong or don't respond\n\n1. Pulls away, pushes or gets up: never hold them still. Stop or pause the way your BCBA's plan says. ⚑\n2. Then go back to the same step or an easier one next time.\n3. Stuck on the same step twice: tell your BCBA. A smaller step may be needed. ⚑\n4. Very upset, or someone could get hurt: stop and tell your BCBA. ⚑\n\n### Rewards\n\n- Their chosen snack or item after each calm step, or after each nail\n- Praise for every easy request before an exam step\n- Over time, fewer rewards as it gets easier ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets through the last step (full haircut, all nails, whole check) calmly 3 times in a row, then with another adult or at the real barber, clinic or dentist."
+    },
+    {
       "id": "prog-handwashing-001",
       "title": "Handwashing",
       "slug": "handwashing",
@@ -6812,6 +7015,87 @@
       "simplifiedProtocol": "### What you're teaching\n\nThe learner washes and dries their hands on their own at the right times (after the toilet, before meals, when dirty).\n\n### Get ready\n\n- A sink they can reach (step stool if needed), soap, towel or paper towels\n- Your BCBA's written step list for this learner\n- Picture sequence or short video, if used ⚑\n- Preferred items, data sheet (one line per step)\n- Your BCBA's choice of method and help plan. Everyone (home and school) uses the same one. ⚑\n\n### Steps\n\nThe steps: turn on water, wet hands, get soap, rub hands (front, back, between fingers) for about 20 seconds ⚑, rinse, turn off water, dry hands, throw away or hang up the towel.\n\n1. At a natural time, wait until they look at you or the sink. Say \"Wash your hands.\"\n2. If used, show the picture sequence or video first.\n3. Go through each step. Write down for each one: on their own, or what help you gave.\n4. Help the way your BCBA picked: ⚑\n   - **Little to more help:** wait 3 seconds. Point, then guide a little, then guide fully.\n   - **Or the \"training step\" way:** steps they know, they do alone. On the first step they can't do, wait 2 seconds, then guide hand over hand. Guide them through all later steps. When they do the training step alone 2 times in a row, the next step becomes the training step.\n5. Practice several times a day at natural times.\n6. Remove the pictures or video once steps are learned. ⚑\n\n### If they get it wrong or don't respond\n\n1. Skips a step, does it wrong or doesn't start: help right away at the next level, before they move on.\n2. Keep going from that step.\n3. If the training step needed help, finish with guidance but no praise or preferred item.\n4. Same step missed a lot, or no progress after 3–4 sessions: tell your BCBA. ⚑\n\n### Rewards\n\n- Short, specific praise right after doing the training step alone (\"Nice rubbing with soap!\")\n- At the end: praise plus a favorite toy or activity, only if the training step was done alone ⚑\n- Over time, the natural next thing (eating, playing) is the reward ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every step alone 3 times in a row, then at another sink and with another adult."
     },
     {
+      "id": "prog-nose-coughs-and-sneezes-001",
+      "title": "Nose, coughs and sneezes",
+      "slug": "nose-coughs-and-sneezes",
+      "domain": "Daily Living",
+      "subsection": "Hygiene",
+      "skillType": [
+        "Self-care"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Personal"
+        }
+      ],
+      "summary": "Teaches the learner to blow their nose into a tissue (built up in small steps, starting with blowing a cotton ball), wipe and throw the tissue away, and cover coughs and sneezes with a tissue or elbow, then wash or clean their hands.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Imitates simple actions and mouth movements (for example blowing) ⚑",
+        "Sits at a table for short, repeated practice",
+        "Tolerates a tissue near or on the nose ⚑"
+      ],
+      "materials": [
+        "Tissues and a trash can",
+        "For nose-blowing practice: cotton balls and a piece of stiff cardboard (Gajić et al., 2021)",
+        "Hand sanitizer or a sink (see Handwashing)",
+        "Data sheet (per step, per trial), pen or app",
+        "Reinforcers identified by a recent preference assessment"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: nose blowing mastered when the learner blows into a tissue with one nostril pressed, with no cotton ball or model, on 3 consecutive days (Gajić et al., 2021); covering coughs and sneezes mastered at 80–100% of observed natural or role-played opportunities over 3 days, then seen with a second adult and setting.",
+      "targets": [
+        "Blows out through the mouth (cotton ball across cardboard)",
+        "Blows out through the nose with the mouth closed",
+        "Presses one nostril with a tissue and blows through the other",
+        "Wipes nose and throws the tissue in the trash",
+        "Gets a tissue on their own when their nose is runny (or when told \"Your nose is running\") ⚑",
+        "Covers a cough or sneeze with a tissue or the inside of the elbow ⚑",
+        "Cleans hands after blowing or covering with a hand ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Gajić, A., Arsić, B., Bašić, A., & Maćešić-Petrović, D.",
+          "year": "2021",
+          "title": "Teaching children with autism spectrum disorders nose blowing",
+          "journal": "Isagoge: Journal of Humanities and Social Sciences",
+          "volume": "1",
+          "issue": "7",
+          "pages": "12–21",
+          "doi": "10.59079/isagoge.v1i7.58",
+          "url": "https://doi.org/10.59079/isagoge.v1i7.58",
+          "role": "Primary study",
+          "summary": "Three boys aged 6–10 with autism learned to blow their nose through shaping in five steps. They blew a cotton ball off a piece of cardboard held first at the chin and then at the lips while breathing out through the mouth, then held above the mouth while breathing out through the nose, and finally while pressing a tissue on one nostril and then the other. Each step was modeled, practiced 10 times a session between other lessons, and moved on after 3 good days. All three learned in 17–21 sessions; switching from mouth to nose and pressing only one nostril were the hardest parts. It is a small case study without an experimental design."
+        },
+        {
+          "authors": "Wertalik, J. L., & Kubina, R. M., Jr.",
+          "year": "2017",
+          "title": "Interventions to improve personal care skills for individuals with autism: A review of the literature",
+          "journal": "Review Journal of Autism and Developmental Disorders",
+          "volume": "4",
+          "issue": "1",
+          "pages": "50–60",
+          "doi": "10.1007/s40489-016-0097-6",
+          "url": "https://doi.org/10.1007/s40489-016-0097-6",
+          "role": "Review",
+          "summary": "A review of 13 single-case studies that taught personal care skills to people with autism. Most used video modeling or video prompting, alone or with prompting and reinforcement, and all reported gains. Cited here for general teaching methods; none of the reviewed studies taught nose blowing or covering coughs and sneezes."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will blow and wipe their nose with a tissue and throw it away, and cover their coughs and sneezes with a tissue or elbow, at the times these happen, at home, school and in the community.",
+      "teachingProcedure": "**Part A: Nose blowing (shaping, from Gajić et al., 2021)**\n\n1. **Baseline.** Hand the learner a tissue and say \"Blow your nose\" three times on three days. Record whether they blow out through the nose.\n2. **Set up the practice.** Sit at a table. Hold a piece of stiff cardboard flat in front of the learner's face with a cotton ball on it. Run about 10 short practice trials per session, mixed in between other lessons.\n3. **Model each trial.** Show the step first, then let the learner try. A trial counts when the cotton ball blows off the cardboard.\n4. **Step 1:** cardboard at chin height; blow through the mouth (say \"Blow\").\n5. **Step 2:** cardboard between the lips; blow through the mouth.\n6. **Step 3:** cardboard just above the mouth; mouth closed, blow out through the nose (say \"Blow your nose\"). This was the hardest step in Gajić et al. (2021); use extra models and praise any nose breath that moves the cotton ball ⚑.\n7. **Step 4:** same, while the learner presses a tissue on one nostril.\n8. **Step 5:** same, pressing the other nostril. If the learner covers the whole nose, guide their finger to press one side only.\n9. **Move on** to the next step after the learner succeeds on [PLACEHOLDER — e.g., 3 consecutive days, as in Gajić et al., 2021] ⚑.\n10. **Fade the cotton ball.** Have the learner blow into a tissue with one nostril pressed, then wipe and throw the tissue away. Practice when the nose is actually runny.\n\n**Part B: Covering coughs and sneezes, and getting a tissue**\n\n11. **Write a short task analysis** (see Targets) and teach it with modeling, role play and feedback during practice \"pretend coughs\", then prompt at real coughs and sneezes ⚑.\n12. **Teach getting a tissue** when the nose is runny: first on the instruction \"Your nose is running\", then fade to a gesture, then to no cue ⚑.\n13. **Add hand cleaning** at the end of the chain (see Handwashing) ⚑.",
+      "promptingStrategy": "- **Nose blowing:** model each step first (model prompt), as in Gajić et al. (2021). Use physical guidance only for placing the tissue and pressing one nostril.\n- **Covering and getting a tissue:** least-to-most prompts (wait, point or gesture, short instruction, model, physical guidance), then fade to natural cues such as the feeling of a sneeze ⚑.\n- A short video of a peer or adult covering a sneeze can be added; video models were the most common method in the personal care studies reviewed by Wertalik & Kubina (2017) ⚑.",
+      "errorCorrection": "1. **Breathes out through the mouth on nose steps:** model again, gently hold the lips closed if the learner accepts it, then try again ⚑.\n2. **Covers the whole nose:** guide the finger to press one nostril only.\n3. **Coughs or sneezes without covering:** calmly model covering with the elbow and have the learner practice once with a pretend cough ⚑.\n4. **Leaves a used tissue out:** point to the trash can.\n5. **Pulls away from the tissue or shows distress:** stop, go back to a step they can do, and tell the BCBA ⚑.",
+      "reinforcement": "- Specific praise for each successful trial (\"You blew it with your nose!\")\n- A preferred item or activity after a set of trials or after real nose blowing ⚑\n- Praise every covered cough or sneeze at first, then thin to occasional praise as it becomes a habit ⚑",
+      "generalization": "- Real colds and allergy days, not just practice trials\n- Different tissue types and places (home, classroom, car, store)\n- Different adults prompting at first, then no adult cue\n- Covering with an elbow when no tissue is available\n- Maintenance probes at [PLACEHOLDER: intervals]; Gajić et al. (2021) reported that children kept using the skill daily ⚑",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner blows their nose into a tissue, throws it away, and covers coughs and sneezes with a tissue or their elbow.\n\n### Get ready\n\n- Tissues and a trash can\n- For nose-blowing practice: cotton balls and a piece of stiff cardboard\n- Hand sanitizer or a sink\n- Data sheet, praise and small rewards\n\n### Steps\n\nNose blowing (practice about 10 tries a session, mixed between other lessons):\n\n1. Hold the cardboard flat in front of their face with a cotton ball on it. Show them first, then let them try. It counts when the cotton ball blows off.\n2. Go through the steps one at a time. Move to the next step only when your BCBA says so (for example after 3 good days). ⚑\n   - Cardboard at the chin, blow through the mouth (\"Blow\").\n   - Cardboard at the lips, blow through the mouth.\n   - Cardboard above the mouth, mouth closed, blow through the nose (\"Blow your nose\"). This one is hardest.\n   - Same, with a tissue pressing one side of the nose.\n   - Same, pressing the other side.\n3. Then practice with just a tissue: press one side, blow, wipe, throw it away.\n\nCoughs and sneezes:\n\n4. Show them how to cover a cough or sneeze with a tissue or the inside of the elbow. Practice with pretend coughs.\n5. At real coughs and sneezes, help them cover. Then help them clean their hands. ⚑\n6. When their nose is runny, say \"Your nose is running\" and help them get a tissue. Over time, just point, then say nothing. ⚑\n\n### If they get it wrong or don't respond\n\n1. Blows through the mouth on a nose step: show them again and try again.\n2. Covers the whole nose: guide their finger to press just one side.\n3. Doesn't cover a cough or sneeze: calmly show the elbow cover and practice once.\n4. Leaves a tissue out: point to the trash.\n5. Upset or pulls away: go back to an easier step and tell your BCBA. ⚑\n\n### Rewards\n\n- Praise each success (\"You blew it with your nose!\")\n- A small reward after a set of tries or a real nose blow ⚑\n- Praise every covered cough or sneeze at first, then less often ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner blows into a tissue with one side pressed, without the cotton ball, for 3 days in a row, and covers most coughs and sneezes without help, with more than one adult."
+    },
+    {
       "id": "prog-toilet-training-001",
       "title": "Toilet Training (Urination, Daytime)",
       "slug": "toilet-training",
@@ -6898,6 +7182,110 @@
       "reinforcement": "- **What to give:** praise, one small snack and 30 s with a favorite toy for each of these: dry pants at a check, toilet use, and asking and then using the toilet (Perez et al., 2020). Pick the items in a short preference check each week, and keep them for toileting only ⚑.\n- **Self-started trips:** after a self-started trip that ends in toilet use, restart the sit timer from that trip (Perez et al., 2020).\n- **Intensive package:** Azrin & Foxx (1971) also gave a treat for dry pants every 5 minutes.\n- **Thinning:** follow the order in step 8 (drop extra dry checks, then reward toilet use only, then praise only).",
       "generalization": "- Different bathrooms (school, relatives' homes, public restrooms) ⚑\n- Different adults taking the learner and responding to requests; give every adult a simple written routine (who checks, when, what to record), as Azrin & Foxx (1971) did for staff after training\n- Different clothing (pants with buttons, shorts, dresses)\n- Outings with fading of the schedule\n- Maintenance check at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑",
       "simplifiedProtocol": "### What you're teaching\n\nThe learner pees in the toilet and stays dry during the day, then asks to go or goes on their own. (Poop training and nighttime are separate goals.)\n\n### Get ready\n\n- Toilet with child seat and step stool if needed\n- Underwear (not pull-ups) during training hours ⚑\n- Favorite rewards used **only** for toilet successes\n- Timer for the sitting schedule\n- Picture or sign for \"bathroom\" if they use one\n- Cleaning supplies, data sheet (sits, successes, accidents, asking)\n- Your BCBA has confirmed medical clearance and gives you the current schedule ⚑\n\n### Steps\n\n1. Every 30 minutes (or the schedule your BCBA set): check their pants first. Dry = reward.\n2. Before each trip, help them ask (\"Potty\") their way (word, sign, picture, device).\n3. Walk to the bathroom. Help with pants as little as needed: point, then say it, then touch the pants, then guide their hands.\n4. Sit for up to 3 minutes. If they pee, end the sit and reward right away.\n5. If they ask or go on their own and pee in the toilet, reward and restart the timer from then.\n6. Your BCBA spreads the sits out as they stay dry (for example, to 90 minutes). ⚑\n7. Your BCBA then fades the extra rewards step by step, down to praise only. ⚑\n8. Don't add anything your BCBA hasn't set (extra drinks, longer sits, alarms). ⚑\n\n### If they get it wrong or don't respond\n\n1. Accident: stay calm. Say something neutral: \"Pee goes in the potty.\"\n2. Take them to the toilet right away to finish, if possible.\n3. They help with changing and cleanup as much as they can. No scolding. ⚑\n4. Change them with little attention. Don't reset the timer; keep the next sit at its planned time.\n5. Write down when accidents happen so your BCBA can see patterns.\n\n### Rewards\n\n- Praise, one small snack and 30 seconds with a favorite toy for: dry pants at a check, peeing in the toilet, and asking then using the toilet\n- Keep these rewards just for toileting ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA after 3 days in a row with no accidents at the current schedule. The final goal is sits every 90–120 minutes (or none if they ask reliably) with praise only."
+    },
+    {
+      "id": "prog-toothbrushing-001",
+      "title": "Toothbrushing",
+      "slug": "toothbrushing",
+      "domain": "Daily Living",
+      "subsection": "Hygiene",
+      "skillType": [
+        "Self-care",
+        "Chaining"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Personal"
+        }
+      ],
+      "summary": "Teaches the learner to brush their teeth on their own, from getting the toothbrush ready to rinsing and putting things away, using a task analysis, prompts that fade step by step, picture or video models and praise or tokens.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Accepts a toothbrush and toothpaste in the mouth for a few seconds ⚑ (if not, start with Haircuts, nails and doctor visits style tolerance steps or pairing first)",
+        "Stands at a sink (step stool if needed) for a couple of minutes",
+        "Basic hand use (grasp, twist a cap, squeeze); imitates simple actions or matches an action to a picture ⚑"
+      ],
+      "materials": [
+        "Toothbrush (manual or electric) and toothpaste; cup; towel or tissue ⚑",
+        "Written task analysis for this learner",
+        "Optional: picture sequence by the sink, or a short point-of-view video model on a phone or tablet",
+        "Optional: timer or a song for brushing time; a toy or model of teeth for practice",
+        "Data sheet (step-by-step task analysis), pen or app",
+        "Reinforcers identified by a recent preference assessment; tokens if used"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: all steps independent in 2 of 3 consecutive sessions (Horner & Keilitz, 1975) or 100% for 3 consecutive sessions, then confirmed at home with a caregiver.",
+      "targets": [
+        "Turn on water, pick up and wet the toothbrush",
+        "Take the cap off, put toothpaste on the brush, put the cap back on",
+        "Brush the outside surfaces (top and bottom, both sides and front) ⚑",
+        "Brush the biting surfaces ⚑",
+        "Brush the inside surfaces ⚑",
+        "Spit out the foam",
+        "Rinse mouth (sip, swish, spit) ⚑",
+        "Wipe mouth",
+        "Rinse the toothbrush and the sink, turn off the water",
+        "Put things away and throw away disposables"
+      ],
+      "sources": [
+        {
+          "authors": "Horner, R. D., & Keilitz, I.",
+          "year": "1975",
+          "title": "Training mentally retarded adolescents to brush their teeth",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "8",
+          "issue": "3",
+          "pages": "301–309",
+          "doi": "10.1901/jaba.1975.8-301",
+          "pmid": "1184494",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1184494/",
+          "role": "Primary study",
+          "summary": "Eight 9–17-year-olds with intellectual disability were taught a 15-step brushing routine once a day by new, briefly trained staff. On each step the trainer waited about 5 s, then gave a general cue, then a short instruction, then a demonstration, then physical help to start the step. Six of eight met the goal (all steps correct in 2 of 3 sessions) within 18–30 sessions, whether they earned tokens plus praise or praise alone. Making learners follow one fixed order at first undid some steps they already did in their own order."
+        },
+        {
+          "authors": "Esposito, M., Piersanti, C., Fadda, R., Boitani, M., Mazza, M., & Marrocco, G.",
+          "year": "2024",
+          "title": "Oral hygiene in children with autism: Teaching self-toothbrushing via behavioural intervention including parents",
+          "journal": "Children",
+          "volume": "12",
+          "issue": "1",
+          "pages": "5",
+          "doi": "10.3390/children12010005",
+          "pmid": "39857839",
+          "pmcid": "PMC11763761",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39857839/",
+          "role": "Primary study",
+          "summary": "Eight 5–10-year-olds with autism had eight brushing sessions at an ABA summer program, taught as a whole 12-step routine with picture sequences or point-of-view phone videos, prompts that faded, differential reinforcement and weekly parent training. Independent steps rose from about a third to over three quarters, and four children reached 100%. Brushing left and right sides and spitting were hardest; children with more sensory sensitivity or lower cognitive scores gained less. There was no reliability check and no control condition."
+        },
+        {
+          "authors": "Popple, B., Wall, C., Flink, L., Powell, K., Discepolo, K., Keck, D., Mademtzi, M., Volkmar, F., & Shic, F.",
+          "year": "2016",
+          "title": "Brief report: Remotely delivered video modeling for improving oral hygiene in children with ASD: A pilot study",
+          "journal": "Journal of Autism and Developmental Disorders",
+          "volume": "46",
+          "issue": "8",
+          "pages": "2791–2796",
+          "doi": "10.1007/s10803-016-2795-4",
+          "pmid": "27106570",
+          "pmcid": "PMC4939106",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27106570/",
+          "role": "Primary study",
+          "summary": "Families of 18 children with autism received a one-minute video twice a day for 3 weeks, either a child modeling brushing each part of the mouth for 30 s or a control video. Plaque fell in both groups, more in the modeling group, but the difference was not significant and many families dropped out. The authors suggest the daily reminders themselves may have helped make brushing part of the routine."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will brush their teeth on their own, including getting ready, brushing every part of the mouth, spitting and rinsing, and cleaning up, at natural times (morning and bedtime) at home and other places.",
+      "teachingProcedure": "1. **Write a task analysis** of about 12–15 steps (see Targets). Horner & Keilitz (1975) used 15 steps; Esposito et al. (2024) used 12. Adjust it for the learner's toothbrush (manual or electric), sink and family routine ⚑.\n2. **Check readiness.** If the learner refuses the brush or paste in the mouth, first pair the materials with preferred items and build tolerance in small steps before teaching the routine (Esposito et al., 2024 used short pairing sessions) ⚑. Ask the family about dental advice, such as toothpaste amount and brushing time ⚑.\n3. **Baseline.** Put the materials out and say \"Brush your teeth by yourself.\" Record which steps the learner does with no help. Note the order they use; Horner & Keilitz (1975) found that forcing a new order undid steps learners already did, so keep the learner's own order where the task allows ⚑.\n4. **Find preferred items** with a short preference assessment, and decide on praise only, or praise plus tokens (both worked in Horner & Keilitz, 1975).\n5. **Teach the whole routine** (total task chaining) once or twice a day at natural brushing times. Start each step with no help, then prompt only as needed (see Prompting strategy).\n6. **Add a model if useful.** Post a picture sequence by the sink, or show a short point-of-view video (hands doing each step) that the learner can pause and rewatch (Esposito et al., 2024). A daily video of someone brushing each part of the mouth for 30 s also helped in Popple et al. (2016) ⚑.\n7. **Time the brushing steps.** Use a timer, song or counting for each mouth area; Horner & Keilitz (1975) used at least 30 s each for outside, biting and inside surfaces ⚑.\n8. **Teach hard steps on their own if needed.** Esposito et al. (2024) found brushing left and right sides and spitting the hardest. Practice spitting into a cup or bowl at the table, or brushing a toy's or model's teeth, then put the step back into the routine ⚑.\n9. **Train caregivers** to run the same steps and prompts at home (Esposito et al. ran weekly parent training) ⚑.\n10. **Review data every few sessions** and change the prompt, reinforcer or step size for any step that is not improving ⚑.",
+      "promptingStrategy": "Use a least-to-most order on each step, adapted from Horner & Keilitz (1975) ⚑:\n1. **No help** for about 5 s.\n2. **General cue** (\"What's next?\") or point to the next picture.\n3. **Short instruction** for the step (\"Put the cap on\").\n4. **Show and tell**: point or model the action while saying it.\n5. **Physical help** to start the step, then let the learner finish it on their own.\n\nStart each new step at \"no help\". As the learner learns, fewer prompt levels are needed. Fade pictures or video once steps are independent ⚑.",
+      "errorCorrection": "1. If the learner starts the wrong step, does something off-task, or does not start within about 5 s, move to the next prompt level for that step right away.\n2. If physical help is needed twice and the step still is not done, finish it with them and move on (Horner & Keilitz, 1975 ended training on that step for the session) ⚑.\n3. If they brush too briefly or miss an area, point to the missed area and prompt more brushing there.\n4. If they gag, cry or push the brush away, stop that step, give a short break, and tell the BCBA; the learner may need tolerance work first ⚑.",
+      "reinforcement": "- Short, specific praise after each step done correctly (\"Nice brushing the top!\")\n- Optional tokens after each correct step, traded for a preferred item at the end (Horner & Keilitz, 1975 traded 5 tokens for sugarless gum) ⚑. Avoid sugary food rewards around brushing ⚑.\n- Esposito et al. (2024) varied reinforcers and moved to a token system and a thinner schedule once steps were independent ⚑.\n- Over time, a clean mouth and moving on to the next activity take over ⚑",
+      "generalization": "- Home (morning and bedtime) as well as school or clinic\n- Different caregivers using the same steps and prompts\n- Different toothbrushes (manual, electric), toothpastes, cups and sinks\n- Travel or overnight settings\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑\n- Share progress with the learner's dentist if the family wishes ⚑",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner brushes their teeth on their own: gets the brush ready, brushes every part of the mouth, spits, rinses and cleans up.\n\n### Get ready\n\n- Toothbrush, toothpaste, cup, towel or tissue (step stool if needed)\n- Your BCBA's written step list for this learner\n- Picture steps by the sink, or a short video, if used\n- A timer or song for brushing time\n- Data sheet (one line per step), praise, tokens or a reward (not sugary food) ⚑\n\n### Steps\n\nThe steps: water on, wet brush, cap off, toothpaste on, cap on, brush outsides, brush tops (biting parts), brush insides, spit, rinse (sip, swish, spit), wipe mouth, rinse brush and sink, water off, put things away.\n\n1. At brushing time, say \"Brush your teeth.\"\n2. For each step, wait about 5 seconds. If they don't start, give the next bit of help:\n   - Say \"What's next?\" or point to the picture.\n   - Tell them the step (\"Put the cap on\").\n   - Show them while you say it.\n   - Guide their hands to start, then let them finish.\n3. Use the timer or song so each part of the mouth gets brushed (about 30 seconds each). ⚑\n4. If they already do some steps in their own order, and it works, let them. ⚑\n5. Write down each step: on their own, or what help you gave.\n6. If a step is stuck (often spitting or brushing the sides), your BCBA may have you practice it on its own. ⚑\n\n### If they get it wrong or don't respond\n\n1. Wrong step, playing, or no start: give the next level of help right away.\n2. Missed part of the mouth: point to it and help them brush there.\n3. Still not done after guiding twice: finish it with them and move on.\n4. Gagging, crying or pushing the brush away: stop that step, give a short break, tell your BCBA. ⚑\n\n### Rewards\n\n- Short praise after each step (\"Nice brushing the top!\")\n- Tokens for steps, traded for something they like at the end, if used ⚑\n- No sugary treats as rewards ⚑\n- Over time, a clean mouth and the next fun thing are the reward ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every step alone in 2 of 3 sessions in a row, then at home with a caregiver."
     },
     {
       "id": "prog-active-play-001",
