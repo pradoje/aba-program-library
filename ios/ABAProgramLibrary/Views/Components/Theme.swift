@@ -2,6 +2,11 @@ import SwiftUI
 
 /// Colors from the approved mockup. The teal accent lives in Assets (AccentColor) with a lighter dark-mode variant.
 enum Theme {
+    /// Brand coral (#F26D5B), the logo's bookmark. A restrained second accent: selected tabs, bookmarks,
+    /// subtle selection highlights. On light backgrounds it is under WCAG contrast (2.95:1 on white), so it is
+    /// only a fill there and `indicator` (teal in light, coral in dark) carries text, icons and outlines.
+    static let coral = Color("BrandCoral")
+    static let indicator = Color("AccentIndicator")
     static let pendingBackground = Color(red: 1.0, green: 0.957, blue: 0.839)   // #FFF4D6
     static let pendingForeground = Color(red: 0.478, green: 0.294, blue: 0.0)   // #7A4B00
     static let reviewedBackground = Color(red: 0.894, green: 0.945, blue: 0.945) // #E4F1F1

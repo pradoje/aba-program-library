@@ -1,5 +1,8 @@
 /* ABA Program Library website. Matches the iOS app: grouped background, white rounded cards,
-   system font, teal accent (#0B6B70, #4FB3B8 in dark mode), amber "BCBA review pending" badge. */
+   system font, teal accent (#0B6B70, #4FB3B8 in dark mode), amber "BCBA review pending" badge.
+   Coral (#F26D5B, the logo's bookmark) is a restrained second accent for selected tabs and bookmarks.
+   On light backgrounds coral is below WCAG contrast (2.95:1 on white), so there it is only used as a
+   fill or supplementary marker and the accessible teal carries text and icon outlines. */
 
 :root {
   --bg: #f2f2f7;
@@ -12,6 +15,9 @@
   --accent: #0b6b70;
   --accent-soft: rgba(11, 107, 112, 0.12);
   --on-accent: #ffffff;
+  --coral: #f26d5b;               /* brand coral, same in both modes */
+  --coral-soft: rgba(242, 109, 91, 0.14);
+  --indicator: var(--accent);     /* text/outline colour of selected tabs and bookmarks (needs contrast) */
   --bar: rgba(249, 249, 249, 0.86);
   --pending-bg: #fff4d6;
   --pending-fg: #7a4b00;
@@ -36,6 +42,7 @@
     --accent: #4fb3b8;
     --accent-soft: rgba(79, 179, 184, 0.16);
     --on-accent: #000000;
+    --indicator: var(--coral);    /* coral passes AA on dark (7.1:1 on black, 5.8:1 on cards) */
     --bar: rgba(22, 22, 24, 0.86);
   }
 }
@@ -106,7 +113,19 @@ button { font: inherit; color: inherit; }
   padding: 2px 0;
 }
 .tab .icon { width: 25px; height: 25px; }
-.tab.selected { color: var(--accent); }
+.tab { position: relative; }
+.tab.selected { color: var(--indicator); }
+.tab.selected::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -3px;
+  width: 16px;
+  height: 3px;
+  margin-left: -8px;
+  border-radius: 2px;
+  background: var(--coral);
+}
 .tab:hover { text-decoration: none; }
 body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
 
@@ -140,7 +159,8 @@ body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
     color: var(--secondary);
   }
   .tab .icon { width: 17px; height: 17px; }
-  .tab.selected { background: var(--card); color: var(--accent); }
+  .tab.selected { background: var(--card); color: var(--indicator); }
+  .tab.selected::after { bottom: -6px; }
 }
 
 .site-footer {
@@ -203,8 +223,9 @@ body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
   cursor: pointer;
   border-radius: 10px;
 }
+.bookmark { color: var(--indicator); }
 .bookmark .icon, .icon-button .icon { width: 22px; height: 22px; }
-.bookmark[aria-pressed="true"] .icon { fill: currentColor; }
+.bookmark[aria-pressed="true"] .icon { fill: var(--coral); }
 .program-card .bookmark { position: absolute; top: 6px; right: 6px; }
 
 mark.placeholder { background: var(--placeholder); color: #000; border-radius: 3px; padding: 0 2px; }
