@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": "00f432208a8c",
+  "contentVersion": "35bc5287c67d",
   "programs": [
     {
       "id": "prog-answering-wh-questions-001",
@@ -6678,6 +6678,116 @@
       "simplifiedProtocol": "### What you're teaching\n\nThe learner does more and more of their own bath or shower: washing every body part and their hair, rinsing and drying off.\n\n### Get ready\n\n- Safety: an adult always checks the water temperature and stays within reach. Non-slip mat. ⚑\n- Soap, washcloth, shampoo, towel, clean clothes\n- Your BCBA's written step list, and pictures or a short video if used\n- Data sheet (one line per step), a reward for after the bath\n- Know the family's words for body parts and their rules for private areas ⚑\n\n### Steps\n\nThe steps: get in safely, wet body, soap on cloth, wash each body part in order, wash hair (wet, shampoo, scrub, rinse), rinse all soap off, water off, get out safely, dry off, hang up towel, get dressed.\n\n1. At bath time, say \"Time for your bath. Wash yourself.\"\n2. For each step, wait about 5 seconds. If they don't start, give the next bit of help:\n   - Say \"What's next?\" or point to the picture.\n   - Tell them the step (\"Wash your legs\").\n   - Show them.\n   - Guide their hands to start, then let them finish.\n3. For private areas, use as little hands-on help as possible and follow the family's rules. ⚑\n4. Write down each step: on their own, or what help you gave.\n5. If your BCBA set up breaks: give a short break (about 15 seconds) after each step they do when asked. ⚑\n6. Over time, step back: beside the tub, then nearby, as your BCBA and the family decide is safe. ⚑\n\n### If they get it wrong or don't respond\n\n1. Missed a body part: point to it and help them wash there.\n2. Soap left on: say \"Rinse again\" and point.\n3. Crying, hitting or trying to get out: follow your BCBA's plan. Don't end the bath because of it unless someone could get hurt. ⚑\n4. Very upset by water on the face or head: tell your BCBA. ⚑\n\n### Rewards\n\n- Short praise after each step (\"Great job washing your arms!\")\n- Something they like right after the bath\n- Short breaks for each step done when asked, if your BCBA set that up ⚑\n- Over time, being clean and the next fun thing are the reward ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every step alone (with you just watching for safety) on 3 baths in a row, then with another caregiver."
     },
     {
+      "id": "prog-fasteners-001",
+      "title": "Fasteners",
+      "slug": "fasteners",
+      "domain": "Daily Living",
+      "subsection": "Dressing",
+      "skillType": [
+        "Self-care",
+        "Chaining",
+        "Fine motor"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Personal"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Motor Skills",
+          "subdomain": "Fine Motor"
+        }
+      ],
+      "summary": "Teaches the learner to work the fasteners on their own clothes and shoes, such as hook-and-loop straps, snaps, zippers, buttons and shoelaces, using short task analyses, chaining, practice boards, timed practice of hard hand movements and praise.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Puts on the garment itself with little help (see Getting dressed) ⚑",
+        "Pincer grasp (picks up a coin or small block with thumb and first finger) ⚑",
+        "Uses both hands together, one holding and one moving ⚑",
+        "Sits at a table for a few minutes of practice"
+      ],
+      "materials": [
+        "The learner's own clothes and shoes with the target fastener",
+        "Optional: practice boards or large versions (big buttons and buttonholes, a large zipper with a ring pull, a shoe or board with two colors of lace) ⚑",
+        "Small items for hand practice (coins and a piggy bank, small blocks, a container)",
+        "Written task analysis for each fastener",
+        "Timer and counter if timed practice is used",
+        "Data sheet (step-by-step task analysis, or count per minute), pen or app",
+        "Reinforcers identified by a recent preference assessment"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: every step of the fastener independent on 3 consecutive opportunities (Slocum & Tiger, 2011) on the learner's own clothing, and fast enough for daily use, for example a shirt buttoned in about the time a peer takes ⚑ (Vascelli et al., 2020 set aims from peers' speed).",
+      "targets": [
+        "Open and close hook-and-loop straps on shoes",
+        "Open and close snaps",
+        "Zip up and down when the zipper is already joined (pants, backpack, jacket with the bottom joined by an adult)",
+        "Join a separating zipper at the bottom of a jacket, then zip up ⚑",
+        "Unbutton, then button large buttons, then the learner's own shirt or pants buttons",
+        "Buckle and unbuckle a belt ⚑",
+        "Tie shoelaces (cross, under, pull, loops or \"bunny ears\", pull tight) ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Vascelli, L., Iacomini, S., Gueli, G., Cavallini, C., Pelizzoni, I., Cavallini, F., & Berardo, F.",
+          "year": "2020",
+          "title": "The effects of the Big 6 + 6 skills training on daily living skills for an adolescent with intellectual disability",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "13",
+          "issue": "4",
+          "pages": "955–960",
+          "doi": "10.1007/s40617-020-00471-6",
+          "pmid": "33269205",
+          "pmcid": "PMC7666261",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33269205/",
+          "role": "Primary study",
+          "summary": "An 18-year-old with moderate intellectual disability could dress himself but buttoned a shirt very slowly (about one button a minute) and avoided button shirts. The team picked out two hand movements behind buttoning, picking up a coin between thumb and first finger and pushing a coin into a piggy-bank slot, and practiced each in 15-s timed bursts for a few minutes a day over 6 weeks, with praise and a model for errors. Buttoning rose to three buttons a minute and stayed there with distractions and 3 weeks later, and his parents said he began wearing button shirts and buttoning pillowcases. A before-and-after design with one person, still slower than peers."
+        },
+        {
+          "authors": "Slocum, S. K., & Tiger, J. H.",
+          "year": "2011",
+          "title": "An assessment of the efficiency of and child preference for forward and backward chaining",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "44",
+          "issue": "4",
+          "pages": "793–805",
+          "doi": "10.1901/jaba.2011.44-793",
+          "pmid": "22219530",
+          "pmcid": "PMC3251282",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22219530/",
+          "role": "Primary study",
+          "summary": "Four 10–12-year-olds with learning or attention difficulties learned 3- to 18-step movement sequences by forward and by backward chaining. Both methods worked, differences were small and not consistent within a child, and children chose both methods about equally over no teaching. The tasks were arbitrary movement sequences, not fasteners."
+        },
+        {
+          "authors": "Bancroft, S. L., Weiss, J. S., Libby, M. E., & Ahearn, W. H.",
+          "year": "2011",
+          "title": "A comparison of procedural variations in teaching behavior chains: Manual guidance, trainer completion, and no completion of untrained steps",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "44",
+          "issue": "3",
+          "pages": "559–569",
+          "doi": "10.1901/jaba.2011.44-559",
+          "pmid": "21941385",
+          "pmcid": "PMC3177336",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21941385/",
+          "role": "Primary study",
+          "summary": "Seven autistic children and teens learned 8-step building chains by forward chaining with most-to-least prompts and a stronger prompt after two errors in a row. After the step being taught, the teacher guided the child through the rest, did the rest while the child watched, or stopped. All worked; guiding through the rest usually needed the fewest trials, stopping took the least total time, and one child learned the later steps just by watching."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will open and close the fasteners on their own clothes and shoes (straps, snaps, zippers, buttons and, when ready, shoelaces) quickly enough to use them in daily routines without adult help.",
+      "teachingProcedure": "1. **Pick the fastener and its order** ⚑. A common order is hook-and-loop straps, snaps, zipping a joined zipper, unbuttoning, large buttons, the learner's own buttons, joining a separating zipper, then shoelaces. Undoing usually comes before doing up ⚑.\n2. **Write a short task analysis** for each fastener (for example, for buttoning: pinch the button, pinch the buttonhole edge, push the button halfway through, pull it through from the other side). Keep the learner's own way of holding things if it works ⚑.\n3. **Baseline.** On the learner's own clothing, say \"Button your shirt\" (or the fastener) and record which steps they do with no help and, for buttons, how many they finish in a minute (Vascelli et al., 2020).\n4. **Start on a practice board or large version if needed** ⚑, with the fastener in front of the learner at the table, then move to the garment on a lap or table, then to the garment the learner is wearing. Watching their own hands is harder when the fastener is on their own body ⚑.\n5. **Choose a chaining method** ⚑. Forward and backward chaining were about equally fast in Slocum & Tiger (2011). Backward chaining suits buttoning and zipping: you do the early steps, the learner does the last pull and sees the result. Guide the learner through untaught steps so the fastener ends up closed (Bancroft et al., 2011) ⚑.\n6. **Find and practice the hard movement** if the learner knows the steps but is slow or gives up ⚑. Watch which step stalls, name the hand movement behind it (pinching, pushing through, pulling a tab), and practice it on its own as a short timed game a few times a day: Vascelli et al. (2020) had the learner pick up coins from a table edge and push coins into a piggy-bank slot in 15-s bursts, with goals set from how fast peers did them. Then try the fastener again. Check with an occupational therapist where one is involved ⚑.\n7. **Use clothing and setup that help at first** ⚑: bigger buttons, a ring or loop on the zipper pull, two-colored or thicker laces, the garment laid flat on a table.\n8. **Teach in short daily sessions plus natural times** (getting dressed, putting on a coat for recess, packing a backpack) ⚑.\n9. **Move toward real speed.** Once the steps are independent, check how long a fastener takes in daily life; Vascelli et al. (2020) measured buttons per minute and set goals from peers ⚑.\n10. **Review data every few sessions** and adjust the step size, prompt, practice game or reinforcer for any step that is not improving ⚑.",
+      "promptingStrategy": "On chained steps ⚑:\n- **Most-to-least** for new or hard steps: start with hand-over-hand on the step being taught, fade to a light touch at the wrist, then a gesture or model. After two errors in a row on a step, go back to more help (Bancroft et al., 2011).\n- **Least-to-most** for steps the learner mostly knows: wait about 3–5 s, then point, then a short instruction (\"Push it through\"), then a model, then physical help.\n- **Model on your own garment** side by side, facing the same way as the learner, rather than across from them ⚑.\n\nOn timed practice games, show the movement once and guide it if needed until it is done correctly, then let the learner go as fast as they can; give feedback after the timing, not during (Vascelli et al., 2020).",
+      "errorCorrection": "1. Button in the wrong hole, zipper not seated, strap not lined up: stop gently, undo it, and help them do it again from the step before.\n2. Same step wrong twice in a row: give more help on that step for the next few tries (Bancroft et al., 2011) ⚑.\n3. During timed practice, count only correct movements, and after the timing show the correct way and have them do it once (Vascelli et al., 2020 used praise, a model and corrective feedback after each timing).\n4. If the learner gets frustrated, pulls at clothing or refuses, make the task easier (bigger fastener, fewer steps), give a short break, and tell the BCBA ⚑.",
+      "reinforcement": "- Short, specific praise right after the step being taught (\"You pushed the button through!\")\n- For timed practice, praise and feedback on speed after each timing (\"You got more than last time!\"), plus a preferred activity after the set ⚑\n- A preferred item or activity after the whole garment is fastened, mainly when the taught step was done with no help ⚑\n- Over time, going outside, wearing a favorite shirt or shoes, and not needing to wait for an adult take over as the reward ⚑",
+      "generalization": "- The learner's own clothes and shoes, not only practice boards\n- Different buttons, zippers and laces (small and large; jacket, pants, backpack, pencil case)\n- Fastening while wearing the garment, standing and sitting\n- Home, school or clinic, and community (coat at the park, shoes at the gym)\n- Different caregivers using the same steps\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner opens and closes the fasteners on their own clothes and shoes: straps, snaps, zippers, buttons and, later, shoelaces.\n\n### Get ready\n\n- The learner's own clothes or shoes with the fastener you are teaching\n- Practice board or big buttons or zipper, if your BCBA uses one ⚑\n- Coins and a piggy bank or small blocks, and a timer, if there are practice games\n- Your BCBA's written step list\n- Data sheet, praise and a reward\n\n### Steps\n\n1. Start where your BCBA says: on a practice board, then the garment on the table, then the garment they are wearing. ⚑\n2. Say \"Button your shirt\" (or \"Zip your coat\"). Your BCBA will tell you which step you are teaching; often it is the last one (like pulling the button through), and you help with the earlier steps.\n3. On the step you are teaching, give the help your BCBA chose: guide their hands at first, then use less touch, then just point or show. Stand or sit beside them, facing the same way, when you show. ⚑\n4. Praise right away when they do the step.\n5. If you have practice games (like picking up coins or pushing coins into a piggy bank), run each one for the time your BCBA says, count only correct ones, then praise and show the right way once. ⚑\n6. Give the reward when the fastener is done.\n7. Write down each step (on their own, or what help you gave) and any game counts.\n\n### If they get it wrong or don't respond\n\n1. Wrong hole or crooked zipper: undo it calmly and help them try again.\n2. Wrong twice in a row on the same step: give more help on that step next time.\n3. Frustrated or pulling at clothes: make it easier, take a short break, and tell your BCBA. ⚑\n\n### Rewards\n\n- Quick praise right after the step you are teaching\n- After practice games: \"You got more than last time!\" and something they like ⚑\n- Over time, going outside or wearing favorite clothes is the reward ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does the fastener alone on their own clothes 3 times in a row, and about as fast as needed for daily life."
+    },
+    {
       "id": "prog-full-bathroom-routine-001",
       "title": "Full bathroom routine",
       "slug": "full-bathroom-routine",
@@ -6810,6 +6920,136 @@
       "reinforcement": "- Brief, specific praise after each independent step (\"Pants up, nice!\"), as in Cocchiola et al. (2012) and Byra et al. (2018)\n- A preferred item or activity at the end of the routine; Byra et al. gave a small treat after the whole routine even when some steps were prompted ⚑\n- Tokens can bridge the steps: Son et al. (2026) gave a token per step and a reward at 10 tokens ⚑\n- Thin praise and tangible rewards as steps become independent, so the natural results (being clean, getting back to play) take over ⚑",
       "generalization": "- Different bathrooms: home, school, clinic, store, restaurant and other public restrooms\n- Different toilet paper holders, flush handles or sensors, sinks and dryers (Stokes et al., 2004)\n- Different adults, including caregivers who run home probes (Byra et al., 2018)\n- Both voiding and bowel movements, at the times they happen naturally\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months]; Byra et al. checked at 6 months and Stokes et al. at 1 and 9 months ⚑",
       "simplifiedProtocol": "### What you're teaching\n\nThe learner does the whole bathroom routine on their own: go in, lights, door, clothes down, use the toilet, wipe until clean, clothes up, flush, wash hands and leave.\n\n### Get ready\n\n- Your BCBA's written step list for this learner\n- Picture steps on the bathroom wall, or short step videos on a tablet, if used\n- Toilet paper (and flushable wipes if the family uses them), step stool or seat insert if needed\n- For wiping practice, if your BCBA uses it: doll, pretend stool and clean/dirty paper cards ⚑\n- Data sheet (one line per step), favorite items or tokens\n\n### Steps\n\nThe steps: lights on, close door, lid up, pants and underwear down, sit, pee or poop, wipe, look at the paper, wipe again until clean, paper in the toilet, underwear and pants up, flush, wash and dry hands, lights off, leave.\n\n1. Use the routine every time they go to the bathroom. Say \"Time to use the bathroom,\" or go right away when they ask.\n2. If used, point to the picture or play the video for each step.\n3. Let them try each step. If they miss one, help a little: wait, point, say a few words, show them, then guide their hands if needed. ⚑\n4. Wiping: after each wipe, they look at the paper and say or show \"clean\" or \"dirty.\" Dirty means wipe again. Clean means they're done.\n5. Use the family's rule for how much paper (for example, 4 squares folded once). ⚑\n6. Write down each step: on their own, or what help you gave.\n7. Over time, step back: stand in the doorway, then outside the door, so they finish alone. ⚑\n\n### If they get it wrong or don't respond\n\n1. Skips a step or does it wrong: help right away, then keep going.\n2. Says \"clean\" but it isn't: show the paper, say \"Dirty. Wipe again.\"\n3. Forgets to flush: remind them before they leave.\n4. Stay calm and quiet. Never scold in the bathroom.\n5. Upset by the sight or smell of poop, or the same step missed a lot: tell your BCBA. ⚑\n\n### Rewards\n\n- Short praise after each step they do alone (\"Pants up, nice!\")\n- A favorite item or activity at the end, or tokens for steps that add up to a reward ⚑\n- Over time, being clean and getting back to play are the reward ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every step alone 3 times in a row, then in another bathroom and with another adult."
+    },
+    {
+      "id": "prog-getting-dressed-001",
+      "title": "Getting dressed",
+      "slug": "getting-dressed",
+      "domain": "Daily Living",
+      "subsection": "Dressing",
+      "skillType": [
+        "Self-care",
+        "Chaining"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Personal"
+        }
+      ],
+      "summary": "Teaches the learner to put on their own pants, shirt, socks, shoes and jacket, the right way round and in a sensible order, using a task analysis, chaining, a picture schedule, prompts that fade and praise, with caregivers taught to run the same steps at home.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Takes off simple clothing with little help (see Undressing) ⚑",
+        "Follows a simple one-step instruction or a picture cue",
+        "Tolerates hand-over-hand help on arms and legs ⚑",
+        "Can sit on a chair or bench and stand with support for a few minutes"
+      ],
+      "materials": [
+        "Easy clothing to start (elastic-waist pants or shorts, a loose T-shirt with a clear front picture or tag, short socks, slip-on or hook-and-loop shoes) ⚑",
+        "Written task analysis for this learner",
+        "Optional: picture schedule with photos of the learner doing each step (Lim et al., 2021)",
+        "Clothes laid out the same way each time (for example, front side down, tag toward the learner) ⚑",
+        "Data sheet (step-by-step task analysis), pen or app",
+        "Reinforcers identified by a recent preference assessment"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: each new step independent on 2–3 consecutive trials before the next step is added (Preas & Mathews, 2021 used 2), and the whole routine independent on 3 consecutive opportunities, then confirmed at home on a school or work morning.",
+      "targets": [
+        "Put on pants, shorts or a skirt (pick up by the waist, tag at the back, one leg, the other leg, stand and pull up)",
+        "Put on a pullover shirt (pick up by the bottom, thumbs inside, over the head, one arm, the other arm, pull down)",
+        "Put on socks (hold open, toes in, pull over the heel, pull up)",
+        "Put on slip-on or hook-and-loop shoes (right shoe on right foot ⚑, push in, fasten the strap)",
+        "Put on a jacket or coat (see Fasteners for zipping and buttoning) ⚑",
+        "Underwear and pajamas once the main items are learned ⚑",
+        "Full dressing routine from clothes laid out, then from choosing clothes in a drawer ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Lim, N., O'Reilly, M. F., Londono, F. V., & Russell-George, A.",
+          "year": "2021",
+          "title": "Overcoming language barriers between interventionists and immigrant parents of children with autism spectrum disorder",
+          "journal": "Journal of Autism and Developmental Disorders",
+          "volume": "51",
+          "issue": "8",
+          "pages": "2876–2890",
+          "doi": "10.1007/s10803-020-04754-3",
+          "pmid": "33068219",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33068219/",
+          "role": "Primary study",
+          "summary": "Four Spanish-speaking mothers of five autistic children aged 4–8 learned, from short Spanish video clips and role-play, to teach a 13-step undress-and-dress routine at home. The steps included picking up pants laid out with the tag facing the child, one leg then the other, pulling up, and picking up the shirt by the bottom corners, thumbs inside the neck, head through, one arm then the other, pulling down. Mothers used a photo schedule of the child and least-to-most prompts (gesture, words, physical help). Three of four mothers used the steps correctly with their child and four of five children did more steps alone, about half to two thirds of steps at follow-up."
+        },
+        {
+          "authors": "Preas, E. J., & Mathews, T. L.",
+          "year": "2021",
+          "title": "Evaluation of caregiver training procedures to teach activities of daily living skills",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "14",
+          "issue": "4",
+          "pages": "958–973",
+          "doi": "10.1007/s40617-020-00513-z",
+          "pmid": "34868809",
+          "pmcid": "PMC8586411",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34868809/",
+          "role": "Primary study",
+          "summary": "Eight parents of autistic 3–5-year-olds learned to teach handwashing with forward chaining, most-to-least prompts with a 2-s wait, hand-over-hand guidance through the untaught steps, praise for a help-free taught step and a toy only after the chain if that step was done alone. Live feedback alone and full behavioral skills training both brought parents to over 90% correct within a few sessions. Putting on a jacket (10 steps) was the untrained test skill; parents only partly carried the method over to it, and the children gained few new steps in the short study."
+        },
+        {
+          "authors": "Slocum, S. K., & Tiger, J. H.",
+          "year": "2011",
+          "title": "An assessment of the efficiency of and child preference for forward and backward chaining",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "44",
+          "issue": "4",
+          "pages": "793–805",
+          "doi": "10.1901/jaba.2011.44-793",
+          "pmid": "22219530",
+          "pmcid": "PMC3251282",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22219530/",
+          "role": "Primary study",
+          "summary": "Four 10–12-year-olds with learning or attention difficulties learned 3- to 18-step movement sequences by forward and by backward chaining. Both methods worked, differences were small and not consistent within a child, and children chose both about equally over no teaching. The tasks were arbitrary movement sequences, not self-care."
+        },
+        {
+          "authors": "Bryson, A. M., & Zea, M. D.",
+          "year": "2024",
+          "title": "The effects of motor fluency on dressing tasks and decreasing escape behaviors",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "17",
+          "issue": "1",
+          "pages": "316–322",
+          "doi": "10.1007/s40617-023-00839-4",
+          "pmid": "38405294",
+          "pmcid": "PMC10891001",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38405294/",
+          "role": "Primary study",
+          "summary": "Two autistic 4-year-olds who could already dress with most steps done alone took a long time and showed escape behavior (crying, asking for help right away, throwing clothes). Therapists picked out the arm and hand movements behind their slow steps (reaching, pulling a resistance band, pushing and pulling a cart, stretching a rubber band over a shoe like a sock, pulling a headband over the head like a shirt collar) and practiced them in short timed bursts. Total dressing time for shirt, pants, socks and shoes fell from about 15 and 8 minutes to under 4 and 3, and escape behavior dropped. A simple before-and-after design, so cause is not proven."
+        },
+        {
+          "authors": "Vascelli, L., & Iacomini, S.",
+          "year": "2025",
+          "title": "Enhancing living skills in Dravet syndrome through precision teaching: A component-composite approach with an environmental modification",
+          "journal": "Tizard Learning Disability Review",
+          "volume": "30",
+          "issue": "1",
+          "pages": "63–70",
+          "doi": "10.1108/TLDR-12-2023-0033",
+          "url": "https://doi.org/10.1108/TLDR-12-2023-0033",
+          "role": "Primary study",
+          "summary": "A 14-year-old with Dravet syndrome, autistic traits and motor difficulties could not put on a zip jacket hanging on a hook. The jacket was laid on a table instead, giving a 7-step routine he could start, and the step he could not do (reaching back for the second sleeve) was practiced on its own as a timed game of reaching behind his shoulder for a toy block. Correct steps per minute rose sharply and held up at home, though less a month later. Single case, no experimental control."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will put on their pants, shirt, socks, shoes and jacket on their own, the right way round and in a sensible order, at natural dressing times at home and in other places.",
+      "teachingProcedure": "1. **Write a task analysis** for each item (see Targets) and link them into one routine. Lim et al. (2021) used 13 steps for pants and shirt (with undressing); Preas & Mathews (2021) used 10 steps for a jacket ⚑.\n2. **Start with easy clothes** that are loose and stretchy, with a clear front (a picture) or a tag that shows the back. Lay them out the same way every time, for example pants with the tag facing the learner, as in Lim et al. (2021) ⚑.\n3. **Baseline.** At a natural time say \"Get dressed\" (or \"Put on your shirt\") and record which steps the learner does with no help. Do not prompt during baseline.\n4. **Choose a chaining method** ⚑. Forward and backward chaining were about equally fast in Slocum & Tiger (2011). Backward chaining fits many clothing items: you do the early steps, the learner does the last one (pull the shirt down, pull the pants up) and gets the reward right away. Preas & Mathews (2021) used forward chaining. Teaching the whole routine with prompts on every step is an option for learners who already do several steps.\n5. **Finish untaught steps with guidance.** Clothes have to end up on, so guide the learner hand-over-hand through the steps not yet being taught (Preas & Mathews, 2021) ⚑.\n6. **Use a picture schedule if useful.** Lim et al. (2021) made a photo schedule of the child doing each step, sized and arranged the way the child was used to at school (one child needed larger photos in a vertical strip). Point to the next photo as a cue, then fade it ⚑.\n7. **Teach at natural times** (morning, after a bath, after swimming) and add short extra practice with one item, for example a jacket before going outside ⚑.\n8. **Train caregivers** to run the same steps. Model each step and each level of help, let them practice with you playing the child, then coach them live with the learner. Preas & Mathews (2021) found live feedback alone or full behavioral skills training both worked within a few sessions; Lim et al. (2021) used short video clips of each step. Practise each new item with the caregiver, because the method did not carry over well to an untrained item ⚑.\n9. **Choose the setting carefully.** In Lim et al. (2021), one child did better once sessions moved from his \"break room\" to the bathroom. Use a calm place linked with dressing ⚑.\n10. **Practice a stuck movement on its own** ⚑. If the learner knows the steps but is very slow or upset on one, find the movement behind it (pulling up, reaching back for a sleeve, stretching a sock open) and practice it as a short timed game several times a day, then try the dressing step again. Bryson & Zea (2024) used games such as stretching a rubber band over a shoe and pulling a headband over the head; Vascelli & Iacomini (2025) had the learner reach behind the shoulder for a block. Check with an occupational therapist where one is involved ⚑.\n11. **Change the setup if a step cannot be started** ⚑. For example, lay the jacket open on a table or the bed instead of on a hook (Vascelli & Iacomini, 2025), or sit down for pants and socks.\n12. **Move to harder clothes** (tighter items, long sleeves, underwear, socks with heels, clothes taken from a drawer) only after the easy versions are learned ⚑.\n13. **Review data every few sessions** and adjust the step size, prompt or reinforcer for any step that is not improving ⚑.",
+      "promptingStrategy": "Two options ⚑:\n- **Least-to-most** (Lim et al., 2021): wait about 3–5 s, then a gesture (point to the item or the next photo), then a short instruction (\"Thumbs inside\"), then physical help.\n- **Most-to-least with a 2-s delay** (Preas & Mathews, 2021): on the step being taught, wait 2 s, then help hand-over-hand; once that step is learned, help on it with a gesture first, then physical help if needed.\n\nFade physical help from the hands to the wrist, elbow and shoulder. Fade the photo schedule once the routine is independent ⚑.",
+      "errorCorrection": "1. If the learner starts the wrong step or does a step the wrong way (head into an arm hole, both legs in one leg hole), stop them gently, undo the step and give the next level of help. Lim et al. (2021) modeled clips of exactly these errors for parents ⚑.\n2. If the same step is wrong twice in a row, use more help on that step for the next few tries ⚑.\n3. If clothing ends up backward or inside out, help fix it right away rather than leaving it, and add a cue (tag, picture on the front) if it keeps happening ⚑.\n4. If the learner cries, runs off or hurts themselves during dressing, stay calm, finish the step with help, and tell the BCBA; Lim et al. (2021) saw this often at the start ⚑. Slow, effortful steps can drive this; Bryson & Zea (2024) saw escape behavior drop once the hard movements got easier ⚑.",
+      "reinforcement": "- Short, specific praise right after the step being taught when it is done with no help (\"You pulled your shirt down!\"). Preas & Mathews (2021) gave no praise for a prompted taught step ⚑.\n- A preferred item or activity after the whole routine, mainly when the taught step was done with no help (Preas & Mathews, 2021) ⚑\n- Over time, the next activity (breakfast, going outside, a favorite show) takes over as the reward ⚑",
+      "generalization": "- Home (mornings, after the bath) as well as clinic or school (gym, swimming, coat before recess)\n- Different caregivers using the same steps and prompts; train each caregiver on more than one item ⚑\n- Different clothes (shorts and pants, short and long sleeves, different shoes), then choosing clothes from a drawer for the weather ⚑\n- Standing and sitting; different rooms\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner puts on their pants, shirt, socks, shoes and jacket on their own, the right way round.\n\n### Get ready\n\n- Easy clothes to start: stretchy pants, a loose T-shirt with a picture on the front, short socks, slip-on or hook-and-loop shoes ⚑\n- Lay the clothes out the same way every time (for example, tag facing the learner) ⚑\n- Your BCBA's written step list for this learner\n- Picture steps, if used\n- Data sheet (one line per step), praise and a reward for the end\n\n### Steps\n\n1. At a natural time (morning, after a bath), say \"Get dressed\" or \"Put on your shirt.\"\n2. Your BCBA will tell you which step you are teaching. Guide their hands through the other steps so the clothes end up on. Often you teach the last step first (for example, pulling the shirt down) and add earlier steps later. ⚑\n3. On the step you are teaching, give the help your BCBA chose. One way: wait about 3–5 seconds, then point to the item or picture, then tell them the step (\"Thumbs inside\"), then guide their hands. ⚑\n4. Praise right away when they do the step with no help.\n5. When they are dressed, give the reward (biggest when the step was done alone).\n6. If one step is slow or upsetting, your BCBA may add a short practice game for that movement (like stretching a rubber band over a shoe) or change the setup (jacket laid on the bed). ⚑\n7. Write down each step: on their own, or what help you gave.\n\n### If they get it wrong or don't respond\n\n1. Wrong way (head in an arm hole, two legs in one leg hole): stop gently, undo it, and help them do it right.\n2. Wrong twice in a row on the same step: give more help on that step next time.\n3. Backward or inside out: fix it together right away.\n4. Crying, running off or hurting themselves: stay calm, finish with help, and tell your BCBA. ⚑\n\n### Rewards\n\n- Quick praise right after the step you are teaching, when they do it alone\n- A favorite thing when they finish ⚑\n- Over time, breakfast, going outside or the next fun thing is the reward ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets dressed with no help 3 times in a row, then at home with a caregiver."
     },
     {
       "id": "prog-haircuts-nails-and-doctor-visits-001",
@@ -7286,6 +7526,107 @@
       "reinforcement": "- Short, specific praise after each step done correctly (\"Nice brushing the top!\")\n- Optional tokens after each correct step, traded for a preferred item at the end (Horner & Keilitz, 1975 traded 5 tokens for sugarless gum) ⚑. Avoid sugary food rewards around brushing ⚑.\n- Esposito et al. (2024) varied reinforcers and moved to a token system and a thinner schedule once steps were independent ⚑.\n- Over time, a clean mouth and moving on to the next activity take over ⚑",
       "generalization": "- Home (morning and bedtime) as well as school or clinic\n- Different caregivers using the same steps and prompts\n- Different toothbrushes (manual, electric), toothpastes, cups and sinks\n- Travel or overnight settings\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑\n- Share progress with the learner's dentist if the family wishes ⚑",
       "simplifiedProtocol": "### What you're teaching\n\nThe learner brushes their teeth on their own: gets the brush ready, brushes every part of the mouth, spits, rinses and cleans up.\n\n### Get ready\n\n- Toothbrush, toothpaste, cup, towel or tissue (step stool if needed)\n- Your BCBA's written step list for this learner\n- Picture steps by the sink, or a short video, if used\n- A timer or song for brushing time\n- Data sheet (one line per step), praise, tokens or a reward (not sugary food) ⚑\n\n### Steps\n\nThe steps: water on, wet brush, cap off, toothpaste on, cap on, brush outsides, brush tops (biting parts), brush insides, spit, rinse (sip, swish, spit), wipe mouth, rinse brush and sink, water off, put things away.\n\n1. At brushing time, say \"Brush your teeth.\"\n2. For each step, wait about 5 seconds. If they don't start, give the next bit of help:\n   - Say \"What's next?\" or point to the picture.\n   - Tell them the step (\"Put the cap on\").\n   - Show them while you say it.\n   - Guide their hands to start, then let them finish.\n3. Use the timer or song so each part of the mouth gets brushed (about 30 seconds each). ⚑\n4. If they already do some steps in their own order, and it works, let them. ⚑\n5. Write down each step: on their own, or what help you gave.\n6. If a step is stuck (often spitting or brushing the sides), your BCBA may have you practice it on its own. ⚑\n\n### If they get it wrong or don't respond\n\n1. Wrong step, playing, or no start: give the next level of help right away.\n2. Missed part of the mouth: point to it and help them brush there.\n3. Still not done after guiding twice: finish it with them and move on.\n4. Gagging, crying or pushing the brush away: stop that step, give a short break, tell your BCBA. ⚑\n\n### Rewards\n\n- Short praise after each step (\"Nice brushing the top!\")\n- Tokens for steps, traded for something they like at the end, if used ⚑\n- No sugary treats as rewards ⚑\n- Over time, a clean mouth and the next fun thing are the reward ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every step alone in 2 of 3 sessions in a row, then at home with a caregiver."
+    },
+    {
+      "id": "prog-undressing-001",
+      "title": "Undressing",
+      "slug": "undressing",
+      "domain": "Daily Living",
+      "subsection": "Dressing",
+      "skillType": [
+        "Self-care",
+        "Chaining"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Personal"
+        }
+      ],
+      "summary": "Teaches the learner to take off their own shoes, socks, pants, shirt and jacket and put the clothes where they belong, using a task analysis, chaining, prompts that fade and praise, usually as the first step toward getting dressed.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Follows a simple one-step instruction or a picture cue ⚑",
+        "Tolerates being helped with clothing (hand-over-hand guidance on arms and legs) ⚑",
+        "Can sit on a chair or bench and stand with support for a few minutes"
+      ],
+      "materials": [
+        "Loose, easy clothing to start (elastic-waist pants or shorts, a loose T-shirt, slip-on or hook-and-loop shoes, short socks) ⚑",
+        "Written task analysis for this learner",
+        "Optional: picture schedule of the steps (photos of the learner doing each step, as in Lim et al., 2021)",
+        "Laundry basket or hamper, hook or shelf for the jacket and shoes",
+        "Data sheet (step-by-step task analysis), pen or app",
+        "Reinforcers identified by a recent preference assessment"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: every step of the chain independent on 3 consecutive opportunities (Slocum & Tiger, 2011 used 3 in a row; Bancroft et al., 2011 used 2), then confirmed at a natural time at home with a caregiver.",
+      "targets": [
+        "Take off hook-and-loop or slip-on shoes",
+        "Take off socks (push down from the top, pull off the toes)",
+        "Take off a jacket or open front shirt (one arm, then the other)",
+        "Take off elastic-waist pants, shorts or a skirt (push down, sit, pull off each leg)",
+        "Take off a pullover shirt ⚑ (cross arms and pull up, or pull from the back of the neck)",
+        "Put dirty clothes in the hamper and hang the jacket or put shoes away",
+        "Full undressing routine at a natural time (bath, bedtime, swimming) ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Lim, N., O'Reilly, M. F., Londono, F. V., & Russell-George, A.",
+          "year": "2021",
+          "title": "Overcoming language barriers between interventionists and immigrant parents of children with autism spectrum disorder",
+          "journal": "Journal of Autism and Developmental Disorders",
+          "volume": "51",
+          "issue": "8",
+          "pages": "2876–2890",
+          "doi": "10.1007/s10803-020-04754-3",
+          "pmid": "33068219",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33068219/",
+          "role": "Primary study",
+          "summary": "Four Spanish-speaking mothers of five autistic children aged 4–8 learned, from short Spanish video clips and role-play with English-speaking trainers, to teach a 13-step undress-and-dress routine at home using a photo schedule of the child and least-to-most prompts (gesture, then words, then physical help). The routine paired taking off each item with putting on the next (pants, then shirt). Three of four mothers used the steps correctly with their child, and four of five children did more steps with no help, about half to two thirds of steps at follow-up. Several children cried, ran or hurt themselves during dressing at the start."
+        },
+        {
+          "authors": "Slocum, S. K., & Tiger, J. H.",
+          "year": "2011",
+          "title": "An assessment of the efficiency of and child preference for forward and backward chaining",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "44",
+          "issue": "4",
+          "pages": "793–805",
+          "doi": "10.1901/jaba.2011.44-793",
+          "pmid": "22219530",
+          "pmcid": "PMC3251282",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22219530/",
+          "role": "Primary study",
+          "summary": "Four 10–12-year-olds with learning or attention difficulties learned 3- to 18-step movement sequences by forward and by backward chaining. Both methods worked for every sequence, differences in trials were small, no child was reliably faster with one method, and children chose both methods about equally (and over no teaching). The authors conclude either method is a reasonable choice. The tasks were arbitrary movement sequences, not self-care."
+        },
+        {
+          "authors": "Bancroft, S. L., Weiss, J. S., Libby, M. E., & Ahearn, W. H.",
+          "year": "2011",
+          "title": "A comparison of procedural variations in teaching behavior chains: Manual guidance, trainer completion, and no completion of untrained steps",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "44",
+          "issue": "3",
+          "pages": "559–569",
+          "doi": "10.1901/jaba.2011.44-559",
+          "pmid": "21941385",
+          "pmcid": "PMC3177336",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21941385/",
+          "role": "Primary study",
+          "summary": "Seven autistic children and teens learned 8-step building chains by forward chaining with most-to-least prompts. After the step being taught, the teacher either guided the child through the rest, did the rest while the child watched, or stopped. All three worked; guiding the child through the rest usually took the fewest trials, stopping took the least total time. The authors note that self-care chains such as washing often have to be finished, so the untaught steps are completed anyway."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will take off their shoes, socks, pants, shirt and jacket on their own and put the clothes where they belong, at natural times such as before a bath, at bedtime or when coming inside.",
+      "teachingProcedure": "1. **Write a task analysis** for each item, then link them into one routine (see Targets). Lim et al. (2021) used a single 13-step undress-and-dress list; for undressing alone, 2–4 steps per item is usually enough ⚑.\n2. **Start with easy clothing**: loose, elastic-waist pants, a loose T-shirt, short socks and slip-on or hook-and-loop shoes. Move to tighter clothes and new items after the easy ones are learned ⚑.\n3. **Baseline.** At a natural time say \"Take off your [item]\" (or \"Get ready for the bath\") and record which steps the learner does with no help. Do not prompt during baseline.\n4. **Choose a chaining method** ⚑. Slocum & Tiger (2011) found forward and backward chaining about equally fast, and children did not prefer one. Backward chaining often fits undressing: you do all steps except the last (for example, pull the sock to the toes), the learner does the last step and gets the reward right away, then you hand over earlier steps one at a time. Teaching the whole routine with prompts on every step (total task) is also an option for learners who already do some steps.\n5. **Guide through the untaught steps.** Clothing has to come all the way off, so finish untaught steps with light hand-over-hand help rather than leaving them half done. Guiding the learner through the rest was the most efficient option in Bancroft et al. (2011) ⚑.\n6. **Use a picture schedule if useful.** Lim et al. (2021) made a schedule of photos of the child doing each step; point to the next photo as a cue, then fade it.\n7. **Teach at natural times** (before the bath, at bedtime, after outdoor play, before swimming), and add a few extra practice runs (for example, taking a jacket off and on) in short sessions ⚑.\n8. **Train caregivers.** Show the caregiver each step and each level of help, have them practice with you first, then coach them with the learner. Lim et al. (2021) used short video clips of each step and role-play ⚑.\n9. **Plan for problem behavior.** Crying, running off or self-injury during dressing were common in Lim et al. (2021). Use easy clothing, a calm space the learner associates with dressing, and a reward at the end; tell the BCBA if problem behavior happens ⚑.\n10. **Review data every few sessions** and adjust the step size, prompt or reinforcer for any step that is not improving ⚑.",
+      "promptingStrategy": "Two options ⚑:\n- **Least-to-most** (as in Lim et al., 2021): wait about 3–5 s, then a gesture (point to the item or the next photo), then a short instruction (\"Pull your sock\"), then physical help.\n- **Most-to-least with a short delay** for new steps or learners who make many errors: start with hand-over-hand on the step being taught, wait about 2 s before helping on later trials, and fade to a light touch, then a gesture (Bancroft et al., 2011 used most-to-least prompting).\n\nFade physical help from the hands to the wrist, elbow and shoulder, then to a gesture. Fade picture cues once steps are independent ⚑.",
+      "errorCorrection": "1. If the learner does a step the wrong way (pulls the shirt by the sleeve, steps on the pant leg), stop them gently and move to the next prompt level right away.\n2. If the same step is wrong twice in a row, use more help on that step for the next few tries (Bancroft et al., 2011 moved to a stronger prompt after two errors) ⚑.\n3. If a step the learner already knew falls apart, give help on it and go back to teaching it for a few sessions.\n4. If the learner gets stuck in a shirt or becomes upset, help them out calmly, finish the step together and tell the BCBA ⚑.",
+      "reinforcement": "- Short, specific praise right after the step being taught (\"You pulled your sock off!\")\n- A preferred item or activity right after the whole routine is done, such as bath toys, pajamas with a favorite character or a short game ⚑\n- With backward chaining the reward comes naturally at the end of the chain\n- Give the bigger reward at the end mainly when the step being taught was done with no help or with less help than before ⚑\n- Over time, the activity that follows (bath, bed, swimming) takes over as the reward ⚑",
+      "generalization": "- Home (bath time, bedtime) as well as clinic or school (gym, swimming, toileting accidents) ⚑\n- Different caregivers using the same steps and prompts\n- Different clothing (shorts and pants, T-shirts and long sleeves, different shoes and socks) once the easy versions are learned\n- Standing and sitting; different rooms\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner takes off their shoes, socks, pants, shirt and jacket on their own and puts the clothes away.\n\n### Get ready\n\n- Easy clothes to start: loose shirt, elastic-waist pants, short socks, slip-on or hook-and-loop shoes ⚑\n- Your BCBA's written step list for this learner\n- Picture steps, if used\n- Hamper, hook or shelf for clothes and shoes\n- Data sheet (one line per step), praise and a reward for the end\n\n### Steps\n\n1. At a natural time (before the bath, at bedtime, after coming inside), say \"Take off your [item].\"\n2. Your BCBA will tell you which step you are teaching. Help with the other steps so the clothes come all the way off. Often you teach the last step first (for example, pulling the sock off the toes) and add earlier steps later. ⚑\n3. On the step you are teaching, wait about 3–5 seconds. If they don't start, give the next bit of help:\n   - Point to the item or the picture.\n   - Tell them the step (\"Pull your sock\").\n   - Guide their hands, then use less touch each time.\n4. Praise right away when they do the step.\n5. When everything is off, help them put clothes in the hamper and give the reward.\n6. Write down each step: on their own, or what help you gave.\n\n### If they get it wrong or don't respond\n\n1. Wrong way (pulling by the sleeve, stepping on the pant leg): stop gently and give the next level of help.\n2. Wrong twice in a row on the same step: give more help on that step next time.\n3. Stuck in a shirt or upset: help them out calmly, finish together, and tell your BCBA. ⚑\n\n### Rewards\n\n- Quick praise right after the step you are teaching\n- A favorite thing right after they finish (bath toys, a game) ⚑\n- Over time, the bath, bed or next activity is the reward ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every step alone 3 times in a row, then at home with a caregiver."
     },
     {
       "id": "prog-active-play-001",
