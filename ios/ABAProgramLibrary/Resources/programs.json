@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": "977a14d6dcde",
+  "contentVersion": "05a779a61e1f",
   "programs": [
     {
       "id": "prog-answering-wh-questions-001",
@@ -6472,6 +6472,243 @@
       "reinforcement": "- Rewards for correct work collected in view and given at the end of the session (El-Boghdedy et al., 2023).\n- Descriptive praise for working on their own at the end of the session (Jimenez-Gomez et al., 2021).",
       "generalization": "- A new adult running sessions (El-Boghdedy et al., 2023)\n- New tasks, materials and rooms ⚑\n- Home, school and job settings ⚑\n- Maintenance probes at [PLACEHOLDER: intervals]; El-Boghdedy et al. (2023) checked one learner at 1 week",
       "simplifiedProtocol": "### What you're teaching\n\nThe learner works on tasks they already know at a table on their own, with no adult nearby, for a normal seatwork time.\n\n### Get ready\n\n- Tasks they already do well (sorting, worksheets, putting caps on pens)\n- A cup or token board where earned rewards are kept in view\n- A picture schedule or a vibrating watch with pictures, if your BCBA uses one\n- Timer, data sheet\n\n### Steps\n\n1. Before the session, they pick a reward. Rewards earned for right work go in the cup where they can see them. Give them at the end.\n2. Start with you standing just behind them. Sessions are 10 minutes.\n3. After each session with about 80% on task and all work correct, stand one step farther away, until you're out of the room.\n4. From outside, check in at random times: hold up the reward cup for a few seconds. Check in less and less, until never.\n5. If they pass 3 steps in a row, your BCBA may skip ahead.\n6. Several activities: they pick them, then follow the schedule or watch. Stay quiet. If they leave the area, say only \"Follow your watch.\"\n7. Don't keep giving spoken reminders; they can become the signal to work.\n8. Make sessions longer over time, then practice during real class seatwork. ⚑\n\n### If they get it wrong or don't respond\n\n1. Work done wrong: take it out, say \"This doesn't belong,\" show the right way, and let them redo it. Praise, no extra reward.\n2. Leaves the area: say the opening direction once and go on.\n3. On-task time drops: go back one step. ⚑\n\n### Rewards\n\n- Rewards for right work collected in view, given at the end\n- Specific praise for working on their own at the end of the session\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner is on task about 80% of 10 minutes, with all work right and no adult in the room, for 3 sessions, then with a new adult."
+    },
+    {
+      "id": "prog-asking-for-the-bathroom-001",
+      "title": "Asking for the bathroom",
+      "slug": "asking-for-the-bathroom",
+      "domain": "Daily Living",
+      "subsection": "Toileting",
+      "skillType": [
+        "Self-care",
+        "Mand"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Personal"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to tell or show an adult that they need the toilet (word, sign, picture or device), first with help before scheduled trips, then on their own when their body tells them, while a toilet-training schedule is thinned.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Already voids in the toilet on a sit schedule (see the Toilet training program); most trips to the toilet end with a void ⚑",
+        "Has a way to ask for things (vocal words, sign, picture exchange or a speech-generating device)",
+        "Can stay dry for at least [PLACEHOLDER — BCBA to set, e.g., 30–60 min] between trips ⚑"
+      ],
+      "materials": [
+        "The learner's way to ask: a toilet picture (front of the picture book, on a card worn or posted near the learner), a toilet button on the home screen of their device, or a sign or word",
+        "The current sit schedule and a timer",
+        "Underwear (not diapers or pull-ups) during teaching ⚑",
+        "Data sheet (asks, whether each ask was followed by a void, accidents, scheduled sits), pen or app",
+        "Reinforcers for voiding in the toilet"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: on 3 consecutive days, the learner asks on their own before at least [PLACEHOLDER] of voids, at least 80% of their asks are followed by a void (asks that match a real need), and there are no accidents; then confirmed with a second adult and in a second setting (home or a community restroom).",
+      "targets": [
+        "Asks with help (prompted) right before a scheduled trip",
+        "Asks on their own near a scheduled trip",
+        "Asks on their own between scheduled trips, when they need to go",
+        "Asks with a second adult and in a second place (home, school, community)",
+        "Asks for the bathroom in a new way if the setting needs it (e.g., quiet sign in class) ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Cagliani, R. R., Snyder, S. K., & White, E. N.",
+          "year": "2021",
+          "title": "Classroom based intensive toilet training for children with autism spectrum disorder",
+          "journal": "Journal of Autism and Developmental Disorders",
+          "volume": "51",
+          "issue": "12",
+          "pages": "4436–4446",
+          "doi": "10.1007/s10803-021-04883-3",
+          "pmid": "33506373",
+          "pmcid": "PMC7840080",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33506373/",
+          "role": "Primary study",
+          "summary": "Four 6–7-year-old students with autism had an intensive classroom toilet-training package (more fluids, sit schedules that grew longer with each success, dry checks and rewards for voiding in the toilet). Students who still did not ask got initiation training. A toilet picture was placed on the front of their picture book, on their device's home screen or on a card, and staff prompted them to ask before every scheduled trip and honored any ask right away. Three students began asking on their own, although for one this did not last, and skills carried over to community restrooms."
+        },
+        {
+          "authors": "Perez, B. C., Morris, S. L., Bacotti, J. K., & Vollmer, T. R.",
+          "year": "2021",
+          "title": "Evaluating bowel movements, self-initiations, and problem behavior with the emergence of urinary continence",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "54",
+          "issue": "3",
+          "pages": "1111–1125",
+          "doi": "10.1002/jaba.837",
+          "pmid": "33844291",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33844291/",
+          "role": "Primary study",
+          "summary": "A second look at data from 10 children with autism who became continent in an earlier toilet-training study. Children were prompted to ask (word, picture or device) before each sit. As continence grew, asks that were followed by a void rose from almost none to nearly all, but only a few children asked often on their own. Asks increased as time between sits grew, and the authors caution that prompting an ask before every scheduled sit may tie asking to the clock rather than to the body."
+        },
+        {
+          "authors": "Cocchiola, M. A., Martino, G. M., Dwyer, L. J., & Demezzo, K.",
+          "year": "2012",
+          "title": "Toilet training children with autism and developmental delays: An effective program for school settings",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "5",
+          "issue": "2",
+          "pages": "60–64",
+          "doi": "10.1007/BF03391824",
+          "pmid": "23730467",
+          "pmcid": "PMC3592490",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23730467/",
+          "role": "Primary study",
+          "summary": "Paraprofessionals in a public school toilet trained five 3–5-year-olds with autism or developmental delays using underwear, scheduled sits that grew from 30 to 120 minutes, immediate rewards for voiding and calm accident responses. All five became continent on a schedule; the program did not teach asking, which the authors name as a limit."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will tell or show an adult that they need the toilet, using their own way of communicating, before they need to go, so that they stay dry without being taken on a fixed schedule.",
+      "teachingProcedure": "1. **Start from a working sit schedule.** Teach asking once the learner voids in the toilet on most scheduled trips (Toilet training program). Cagliani et al. (2021) added initiation training only after continence on a schedule; Cocchiola et al. (2012) note that a schedule alone did not teach asking ⚑.\n2. **Choose one way to ask** that the learner already uses to request items: a word (\"potty\", \"bathroom\"), a sign, a toilet picture or a toilet button on their device. Put the picture or button where it is always within reach: on the front of the picture book, on the device's home screen, or on a card near the learner (Cagliani et al., 2021).\n3. **Baseline.** For [PLACEHOLDER — e.g., 3 days], record every ask the learner makes on their own, whether a void followed, and every accident, while the sit schedule runs as usual.\n4. **Prompt the ask before scheduled trips.** Just before each scheduled trip, prompt the learner to ask (see Prompting strategy) and go right away after they ask. Cagliani et al. (2021) did this before every trip. Perez et al. (2021) warn that this can teach the learner to ask \"because it's time\" instead of \"because I need to go\", so plan to move quickly from scheduled prompts to asks between trips ⚑.\n5. **Honor every independent ask right away.** When the learner asks on their own, take them to the toilet at once and give a short sit (Cagliani et al. used 5 minutes) ⚑. Praise the ask on the way.\n6. **Reward voids after asks.** Give the strongest reward only when an ask is followed by a void in the toilet (Perez et al., 2021). An ask with no void gets calm praise for sitting and nothing more.\n7. **Handle asks with no void.** If the learner asked and did not void, answer later asks in the same interval with a calm \"We'll go in a little bit\" and take them at the next scheduled time (Cagliani et al., 2021) ⚑. Watch for more than about one ask per hour that is not followed by a void: it may be asking to leave work or get items (Perez et al., 2021) ⚑.\n8. **Thin the schedule.** Stretch the time between scheduled trips as the learner stays dry (for example +15 minutes after 3 days of 100% dry, as in Cocchiola et al., 2012) ⚑. Longer gaps give the learner more chances to feel the need and ask, and asks rose as the schedule thinned in Perez et al. (2021).\n9. **Fade prompts to asks.** Move from prompting before every trip, to waiting a few seconds at the bathroom door, to no prompt at all, so that the learner's own body, not the adult, starts the ask ⚑.\n10. **Review data every few days.** If asks are not increasing, or accidents rise, check the schedule, the reward and the way to ask with the BCBA ⚑.",
+      "promptingStrategy": "- Use most-to-least prompts before scheduled trips: full physical help to hand over the picture or press the button, then a partial prompt, then a point, then a short wait (Cagliani et al., 2021) ⚑. For a vocal learner, model the word (\"Say 'potty'\") and fade to a short pause.\n- Keep the picture or button visible and in reach; do not ask \"Do you need to go?\" as the main prompt, since the learner may learn to answer the question instead of starting the ask ⚑.\n- Fade prompts as fast as data allow; the goal is asks that happen with no adult cue.",
+      "errorCorrection": "- **Accident:** stay calm and neutral (\"We pee in the potty\"), take the learner to the toilet to finish, and have them help change, as in Cocchiola et al. (2012) and Cagliani et al. (2021). Next time, prompt the ask earlier in the interval ⚑.\n- **Learner goes to the bathroom door without asking:** treat it as an ask in the making. Prompt the word, sign, picture or button at the door, then go right away.\n- **Ask with no void:** brief sit, calm return, no big reward (see step 7).\n- **Same error repeats:** tell the BCBA. The way to ask may not fit the learner, or the schedule may be too long ⚑.",
+      "reinforcement": "- Short, specific praise for every independent ask (\"You told me! Let's go.\")\n- The learner's strongest reward right after a void in the toilet that followed an ask (Perez et al., 2021)\n- Cagliani et al. (2021) gave 2 minutes with a toy plus a food item for voids in the toilet and thinned the size of the reward every 2 dry days ⚑\n- Over time, the natural results (staying dry, getting back to play quickly) take over ⚑",
+      "generalization": "- Second and third adults (teachers, parents, aides) who all honor the ask the same way\n- Second setting: home, school, community restrooms (Cagliani et al., 2021 saw skills carry over to community restrooms)\n- Different bathrooms (classroom, hallway, store)\n- Different times of day and activities (during play, during work, outings)\n- Caregivers trained to honor asks right away and run the same accident response\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner tells or shows you they need the toilet (word, sign, picture or device button), first with your help before a scheduled trip, then on their own.\n\n### Get ready\n\n- The learner's way to ask, always within reach: toilet picture on the front of their book, toilet button on their device's home screen, a card, or a word or sign\n- The current toilet schedule and a timer\n- Underwear (not diapers or pull-ups) ⚑\n- Data sheet: every ask, whether they peed after it, accidents\n- Their best reward for peeing in the toilet\n\n### Steps\n\n1. Right before each scheduled trip, help them ask: guide their hand to the picture or button, or say the word for them to copy. Then go right away.\n2. Any time they ask on their own, stop what you're doing and go right away. Praise the ask: \"You told me! Let's go.\"\n3. Let them sit for a short time (your BCBA sets how long) ⚑.\n4. Pee in the toilet after an ask: give the big reward. Asked but no pee: calm praise for sitting, nothing big.\n5. If they asked and didn't pee, later asks before the next scheduled time get a calm \"We'll go in a little bit.\" ⚑\n6. Give less help over time: guide, then point, then just wait by the bathroom door, then nothing. Don't keep asking \"Do you need to go?\"\n7. Your BCBA will stretch the time between scheduled trips as they stay dry. ⚑\n\n### If they get it wrong or don't respond\n\n1. Accident: stay calm. Say \"We pee in the potty,\" take them to the toilet, and have them help change.\n2. Walks to the bathroom door without asking: help them ask right there, then go.\n3. Asks a lot and doesn't pee: tell your BCBA. They may be asking to get out of work. ⚑\n4. More accidents, or no asking after a few days: tell your BCBA. ⚑\n\n### Rewards\n\n- Praise every ask they make on their own\n- Their best reward right after peeing in the toilet after an ask\n- Over time, staying dry and getting back to play are the reward ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks on their own before most pees, most asks end with a pee, and they have no accidents for 3 days in a row, then with another adult and in another place."
+    },
+    {
+      "id": "prog-full-bathroom-routine-001",
+      "title": "Full bathroom routine",
+      "slug": "full-bathroom-routine",
+      "domain": "Daily Living",
+      "subsection": "Toileting",
+      "skillType": [
+        "Self-care",
+        "Chaining"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Personal"
+        }
+      ],
+      "summary": "Teaches the learner to complete the whole bathroom routine on their own (lights, door, clothes down, sit, wipe and check, clothes up, flush, wash and dry hands), using a task analysis, picture or video models, a \"clean or dirty?\" check when wiping, and practice with different bathrooms.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Voids in the toilet on a schedule or when they need to (see Toilet training); bowel movements in the toilet for the wiping steps ⚑",
+        "Can push pants and underwear down and pull them up, or is learning this in Undressing / Getting dressed",
+        "Can sit on the toilet safely (step stool or seat insert if needed) and stay seated for a short time",
+        "Can follow a short picture or video sequence, or has learned at least one other routine with steps ⚑"
+      ],
+      "materials": [
+        "Written task analysis for this learner (see Targets)",
+        "Picture sequence of the steps posted in the bathroom, or a short step-by-step video model on a tablet",
+        "Toilet paper (and flushable wipes if the family uses them) ⚑",
+        "For wiping practice: a doll and a soft food spread as pretend stool, and toilet paper cards marked clean or dirty (Byra et al., 2018) ⚑",
+        "Step stool, seat insert, soap, towel",
+        "Data sheet (step-by-step task analysis), pen or app",
+        "Reinforcers identified by a recent preference assessment; tokens if used"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 100% of steps independent on 3 consecutive opportunities (Stokes et al., 2004 used 100% of steps plus a clean check on 3 consecutive sessions), then confirmed in a second bathroom (home, school or community) and with a second adult.",
+      "targets": [
+        "Go into the bathroom, turn on the light, close the door",
+        "Lift the lid (and seat, for standing urination if taught) ⚑",
+        "Pants and underwear down",
+        "Sit (or stand) and void",
+        "Get toilet paper (tear or fold the set amount) and wipe front to back ⚑",
+        "Look at the paper and say or decide \"clean\" or \"dirty\"; wipe again until clean",
+        "Throw paper in the toilet",
+        "Underwear and pants up",
+        "Flush, close the lid",
+        "Wash and dry hands (see Handwashing)",
+        "Turn off the light and leave"
+      ],
+      "sources": [
+        {
+          "authors": "Son, I., Kim, Y., Kim, Y., Kim, J., Kang, D., Lee, S., Min, J., & Kim, B.-N.",
+          "year": "2026",
+          "title": "A stepwise animated video modeling app with token-based reinforcement for toilet training in children with autism spectrum disorder: Pilot study using multiple-baseline and single-case designs",
+          "journal": "JMIR Pediatrics and Parenting",
+          "volume": "9",
+          "pages": "e92147",
+          "doi": "10.2196/92147",
+          "pmid": "42789317",
+          "pmcid": "PMC13614220",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42789317/",
+          "role": "Primary study",
+          "summary": "Caregivers used a tablet app that showed a short animated clip of each of 16 bathroom steps, from asking to go to turning off the light. After each clip the child tried the step, the caregiver rated it, and the child earned a token or watched the clip again; 10 tokens bought a reward. Ten children aged 3–6 with autism started and four finished. All four completed more of the routine and voided in the toilet more often, and a 3-month check showed toilet use on every occasion over 3 days. The authors link the high dropout to child engagement and caregiver workload."
+        },
+        {
+          "authors": "Byra, K. L., White, S., Temple, M., & Cameron, M. J.",
+          "year": "2018",
+          "title": "An approach to cleanliness training to support bathroom hygiene among children with autism spectrum disorder",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "11",
+          "issue": "2",
+          "pages": "139–143",
+          "doi": "10.1007/s40617-017-0205-9",
+          "pmid": "29868338",
+          "pmcid": "PMC5959809",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29868338/",
+          "role": "Primary study",
+          "summary": "Two boys aged 5–6 with autism first learned to say and point to \"clean\" versus \"dirty\" toilet paper (cards smeared with different amounts of a food spread), then practiced the whole wiping routine on a doll with a picture flowchart and script, with praise after each step and a small treat at the end. Both learned the routine, used it at home after bowel movements (missed steps were mostly forgetting to flush) and still did it 6 months later. There was no experimental design, and both boys had strong language skills."
+        },
+        {
+          "authors": "Stokes, J. V., Cameron, M. J., Dorsey, M. F., & Fleming, E.",
+          "year": "2004",
+          "title": "Task analysis, correspondence training, and general case instruction for teaching personal hygiene skills",
+          "journal": "Behavioral Interventions",
+          "volume": "19",
+          "pages": "121–135",
+          "doi": "10.1002/bin.153",
+          "url": "https://doi.org/10.1002/bin.153",
+          "role": "Primary study",
+          "summary": "Three adults with developmental disabilities (one with autism) learned a 10-step routine for cleaning up after a bowel movement, taught as a whole routine once a day at their usual time. At the wiping step they learned to look at the paper, say whether they were clean, wipe again if not, and report when done. One practice session with each of four kinds of toilet paper holders helped the skill carry over to new bathrooms, and it held at 1 and 9 months."
+        },
+        {
+          "authors": "Cocchiola, M. A., Martino, G. M., Dwyer, L. J., & Demezzo, K.",
+          "year": "2012",
+          "title": "Toilet training children with autism and developmental delays: An effective program for school settings",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "5",
+          "issue": "2",
+          "pages": "60–64",
+          "doi": "10.1007/BF03391824",
+          "pmid": "23730467",
+          "pmcid": "PMC3592490",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23730467/",
+          "role": "Primary study",
+          "summary": "Paraprofessionals in a public school toilet trained five 3–5-year-olds with autism or developmental delays. Picture cues for each bathroom step (lights on, close door, pants down, sit, stay, all done, pants up, wash hands, lights off) were posted on the wall and each step was praised, alongside scheduled sits and immediate rewards for voiding. All five became continent on a schedule."
+        },
+        {
+          "authors": "Stacey, N., Turtle, B., & Daly-Lynn, J.",
+          "year": "2026",
+          "title": "An investigation of factors affecting bowel movement hygiene in autistic children",
+          "journal": "Occupational Therapy International",
+          "volume": "2026",
+          "issue": "1",
+          "pages": "e5464138",
+          "doi": "10.1155/oti/5464138",
+          "pmid": "41902733",
+          "pmcid": "PMC13140410",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41902733/",
+          "role": "Primary study",
+          "summary": "A survey of 74 parents of autistic children about wiping after bowel movements. Parents named strong reactions to the sight, smell or feel of stool, trouble tearing or folding toilet paper and reaching behind, constipation, and refusing to use toilets away from home. Things that helped included wet wipes, simple rules such as a set number of folded sheets, and toilet seat inserts. It describes barriers; it does not test a teaching method."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will complete the whole bathroom routine on their own, from going in to washing hands and leaving, including wiping until clean, in different bathrooms and without adult help.",
+      "teachingProcedure": "1. **Write a task analysis** of about 10–16 steps for this learner (see Targets), matched to the bathrooms they use and to whether they sit or stand. Son et al. (2026) used 16 steps; Cocchiola et al. (2012) posted 10 picture cues; Stokes et al. (2004) used a 10-step routine for after bowel movements.\n2. **Check for barriers before teaching wiping.** Ask caregivers about strong reactions to the sight, smell or feel of stool, trouble reaching behind, constipation and refusal to use toilets away from home (Stacey et al., 2026) ⚑. Refer medical or sensory concerns to the BCBA and the family's doctor or OT ⚑.\n3. **Baseline.** At natural bathroom times, say \"Time to use the bathroom\" (or honor the learner's ask) and record each step as independent or not, with no prompts. Stokes et al. (2004) ran about 8 baseline days and timed sessions to the learner's usual bowel movement time, found with a scatter plot ⚑.\n4. **Post the steps.** Put a picture sequence on the bathroom wall (Cocchiola et al., 2012), or play a short clip of each step on a tablet right before the learner does it (Son et al., 2026). Fade these once steps are independent ⚑.\n5. **Teach the whole routine at natural times** (total task chaining): prompt only the steps the learner misses (Stokes et al., 2004). Run it every time the learner uses the bathroom, so all adults must use the same steps and prompts.\n6. **Teach \"clean or dirty?\" for wiping** ⚑:\n   - If needed, first teach the learner to name and point to clean versus dirty toilet paper on practice cards, using the family's own words (Byra et al., 2018).\n   - Then practice the wiping steps on a doll with pretend stool before practicing on the learner's own body (Byra et al., 2018).\n   - In the real routine, after each wipe the learner looks at the paper, says or signs \"clean\" or \"dirty\", wipes again if dirty, and tells the adult when done (Stokes et al., 2004).\n7. **Teach a set amount of paper.** Use a simple rule, such as a set number of squares folded once, to prevent too much or too little paper (Stacey et al., 2026, parent report) ⚑. Flushable wipes are an option if the family prefers them ⚑.\n8. **Practice different bathrooms and dispensers.** Once the routine is learned, give one practice in each kind of setup the learner will meet: paper on top of the tank, a covered double-roll dispenser, a new roll with a glued end, paper that hangs over or under (Stokes et al., 2004); also different flush handles, sinks and dryers.\n9. **Review data every few sessions.** If a step is stuck after [PLACEHOLDER — e.g., 3–5 sessions], change the prompt, teach that step on its own, or add a picture or video for it ⚑.",
+      "promptingStrategy": "- Use least-to-most prompts on missed steps: wait [PLACEHOLDER — e.g., 3 s], point to the picture, give a short verbal cue, then model, then physical guidance ⚑. Byra et al. (2018) used gesture, then partial physical, then full physical.\n- With a video model, replay the clip for that step (Son et al. used up to 2 replays) before using a more intrusive prompt ⚑.\n- For wiping on the learner's body, use the least physical help needed, protect the learner's privacy and dignity, and follow the family's and agency's rules for bathroom help ⚑.\n- Fade the adult out of the bathroom gradually: standing in the doorway, then outside a partly closed door, then nearby, so the learner can finish with no one watching ⚑.",
+      "errorCorrection": "1. If the learner skips a step, does it wrong or stops for more than the wait time, prompt at the next level before they go on, then continue the routine.\n2. If the paper is still dirty and the learner says \"clean\", show them the paper, say \"Dirty. Wipe again,\" and have them wipe again until it is clean (Stokes et al., 2004).\n3. If they forget to flush (the most common miss in Byra et al., 2018), prompt the flush before they leave the bathroom.\n4. Keep corrections calm and short; do not scold during bathroom routines ⚑.\n5. If the same step is missed often, or the learner shows distress at the sight or smell of stool, tell the BCBA ⚑.",
+      "reinforcement": "- Brief, specific praise after each independent step (\"Pants up, nice!\"), as in Cocchiola et al. (2012) and Byra et al. (2018)\n- A preferred item or activity at the end of the routine; Byra et al. gave a small treat after the whole routine even when some steps were prompted ⚑\n- Tokens can bridge the steps: Son et al. (2026) gave a token per step and a reward at 10 tokens ⚑\n- Thin praise and tangible rewards as steps become independent, so the natural results (being clean, getting back to play) take over ⚑",
+      "generalization": "- Different bathrooms: home, school, clinic, store, restaurant and other public restrooms\n- Different toilet paper holders, flush handles or sensors, sinks and dryers (Stokes et al., 2004)\n- Different adults, including caregivers who run home probes (Byra et al., 2018)\n- Both voiding and bowel movements, at the times they happen naturally\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months]; Byra et al. checked at 6 months and Stokes et al. at 1 and 9 months ⚑",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner does the whole bathroom routine on their own: go in, lights, door, clothes down, use the toilet, wipe until clean, clothes up, flush, wash hands and leave.\n\n### Get ready\n\n- Your BCBA's written step list for this learner\n- Picture steps on the bathroom wall, or short step videos on a tablet, if used\n- Toilet paper (and flushable wipes if the family uses them), step stool or seat insert if needed\n- For wiping practice, if your BCBA uses it: doll, pretend stool and clean/dirty paper cards ⚑\n- Data sheet (one line per step), favorite items or tokens\n\n### Steps\n\nThe steps: lights on, close door, lid up, pants and underwear down, sit, pee or poop, wipe, look at the paper, wipe again until clean, paper in the toilet, underwear and pants up, flush, wash and dry hands, lights off, leave.\n\n1. Use the routine every time they go to the bathroom. Say \"Time to use the bathroom,\" or go right away when they ask.\n2. If used, point to the picture or play the video for each step.\n3. Let them try each step. If they miss one, help a little: wait, point, say a few words, show them, then guide their hands if needed. ⚑\n4. Wiping: after each wipe, they look at the paper and say or show \"clean\" or \"dirty.\" Dirty means wipe again. Clean means they're done.\n5. Use the family's rule for how much paper (for example, 4 squares folded once). ⚑\n6. Write down each step: on their own, or what help you gave.\n7. Over time, step back: stand in the doorway, then outside the door, so they finish alone. ⚑\n\n### If they get it wrong or don't respond\n\n1. Skips a step or does it wrong: help right away, then keep going.\n2. Says \"clean\" but it isn't: show the paper, say \"Dirty. Wipe again.\"\n3. Forgets to flush: remind them before they leave.\n4. Stay calm and quiet. Never scold in the bathroom.\n5. Upset by the sight or smell of poop, or the same step missed a lot: tell your BCBA. ⚑\n\n### Rewards\n\n- Short praise after each step they do alone (\"Pants up, nice!\")\n- A favorite item or activity at the end, or tokens for steps that add up to a reward ⚑\n- Over time, being clean and getting back to play are the reward ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every step alone 3 times in a row, then in another bathroom and with another adult."
     },
     {
       "id": "prog-handwashing-001",
