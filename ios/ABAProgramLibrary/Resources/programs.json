@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": "2de6e35716d7",
+  "contentVersion": "00fa10d97ce2",
   "programs": [
     {
       "id": "prog-answering-wh-questions-001",
@@ -7371,6 +7371,92 @@
       "simplifiedProtocol": "### What you're teaching\n\nThe learner puts on their pants, shirt, socks, shoes and jacket on their own, the right way round.\n\n### Get ready\n\n- Easy clothes to start: stretchy pants, a loose T-shirt with a picture on the front, short socks, slip-on or hook-and-loop shoes ⚑\n- Lay the clothes out the same way every time (for example, tag facing the learner) ⚑\n- Your BCBA's written step list for this learner\n- Picture steps, if used\n- Data sheet (one line per step), praise and a reward for the end\n\n### Steps\n\n1. At a natural time (morning, after a bath), say \"Get dressed\" or \"Put on your shirt.\"\n2. Your BCBA will tell you which step you are teaching. Guide their hands through the other steps so the clothes end up on. Often you teach the last step first (for example, pulling the shirt down) and add earlier steps later. ⚑\n3. On the step you are teaching, give the help your BCBA chose. One way: wait about 3–5 seconds, then point to the item or picture, then tell them the step (\"Thumbs inside\"), then guide their hands. ⚑\n4. Praise right away when they do the step with no help.\n5. When they are dressed, give the reward (biggest when the step was done alone).\n6. If one step is slow or upsetting, your BCBA may add a short practice game for that movement (like stretching a rubber band over a shoe) or change the setup (jacket laid on the bed). ⚑\n7. Write down each step: on their own, or what help you gave.\n\n### If they get it wrong or don't respond\n\n1. Wrong way (head in an arm hole, two legs in one leg hole): stop gently, undo it, and help them do it right.\n2. Wrong twice in a row on the same step: give more help on that step next time.\n3. Backward or inside out: fix it together right away.\n4. Crying, running off or hurting themselves: stay calm, finish with help, and tell your BCBA. ⚑\n\n### Rewards\n\n- Quick praise right after the step you are teaching, when they do it alone\n- A favorite thing when they finish ⚑\n- Over time, breakfast, going outside or the next fun thing is the reward ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets dressed with no help 3 times in a row, then at home with a caregiver."
     },
     {
+      "id": "prog-getting-lost-001",
+      "title": "Getting lost",
+      "slug": "getting-lost",
+      "domain": "Daily Living",
+      "subsection": "Safety",
+      "skillType": [
+        "Safety",
+        "Help seeking"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Community"
+        }
+      ],
+      "summary": "Teaches the learner what to do if they get separated from their caregiver in a store or other public place (call out for the caregiver, then find a worker and say \"I'm lost\"), using rules, role-play in real stores and praise, with checks where the learner does not know it is a test.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Calls out or says short phrases, or has a card or device to show \"I'm lost\" ⚑",
+        "Can tell store workers from shoppers (uniform, name tag, behind the counter) ⚑",
+        "Follows simple rules (\"When I clap, stand up\")",
+        "Has learned through role-play before"
+      ],
+      "materials": [
+        "Stores the family visits often (Bergstrom et al., 2012) ⚑",
+        "One or two helpers to watch the learner from a distance for safety during practice and checks ⚑",
+        "Optional: a card that says \"I'm lost. Please call [PLACEHOLDER: caregiver phone]\" for learners who do not speak ⚑",
+        "Data sheet (called out for caregiver, found a worker, said \"I'm lost\"; 0–3), pen or app",
+        "Reinforcers identified by a recent preference assessment"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: score of 3 (called out, found a worker, said \"I'm lost\") on 2 training trials in a row, then on a trial with no trainer present, and then on checks in at least 2 stores where the learner was not trained, where the learner does not know it is a test (Bergstrom et al., 2012).",
+      "targets": [
+        "Call out \"Mom!\" or \"Dad!\" (or the caregiver's name) loudly when they can't find the caregiver",
+        "If that doesn't work, find a store worker (walk up, face them, stand close)",
+        "Tell the worker \"I'm lost\" (or show the card)",
+        "Stay with the worker until the caregiver comes ⚑",
+        "Give their name and caregiver's name when the worker asks (see Personal safety information) ⚑",
+        "Do the same in a new store"
+      ],
+      "sources": [
+        {
+          "authors": "Bergstrom, R., Najdowski, A. C., & Tarbox, J.",
+          "year": "2012",
+          "title": "Teaching children with autism to seek help when lost in public",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "45",
+          "issue": "1",
+          "pages": "191–195",
+          "doi": "10.1901/jaba.2012.45-191",
+          "pmid": "22403465",
+          "pmcid": "PMC3297342",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22403465/",
+          "role": "Primary study",
+          "summary": "Three boys with autism (10–11 years) were taught in real stores what to do when separated from a parent. Before each trial the therapist reviewed three rules (call out for Mom or Dad; if that doesn't work, find a worker; tell the worker you are lost). The parent quietly walked away, the therapist started a role-play (\"Oh no! Where's Mom? What should you do?\"), and prompted with questions and then directions if needed, praising after the child told a worker. The last training trial was done without the therapist. All three then did the full response in untrained stores, with hidden helpers watching for safety."
+        },
+        {
+          "authors": "Baruni, R. R., & Miltenberger, R. G.",
+          "year": "2022",
+          "title": "Teaching safety skills to children: A discussion of critical features and practice recommendations",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "15",
+          "issue": "3",
+          "pages": "938–950",
+          "doi": "10.1007/s40617-021-00667-4",
+          "pmid": "36465597",
+          "pmcid": "PMC9582057",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36465597/",
+          "role": "Review",
+          "summary": "A review of safety-skills research. Skills should be tested in realistic situations where the child does not know it is a test; generalization needs planning (fading the trainer, many places and people); maintenance checks should continue past 3 months; parents can deliver training; and learners with developmental disabilities may need extra prompting, tangible rewards or video models."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "If the learner gets separated from their caregiver in a store or other public place, they will call out for the caregiver and, if that doesn't work, find a worker and tell them \"I'm lost\" (or show a card).",
+      "teachingProcedure": "1. **Plan safety** ⚑. During every practice and check, one or two helpers the learner doesn't notice keep the learner in sight (Bergstrom et al., 2012). Avoid areas with things the learner loves (toys, video games), which compete with the skill (Bergstrom et al., 2012).\n2. **Pick the rules with the family** ⚑ (Bergstrom et al., 2012): (a) \"If you get lost, yell 'Mom!' or 'Dad!'\" (b) \"If that doesn't work, find a worker.\" (c) \"Tell the worker 'I'm lost.'\" Teach the learner how to spot a worker in each store (uniform, vest, name tag, at the register) ⚑.\n3. **Baseline checks where the learner does not know it is a test** (Bergstrom et al., 2012). In a store, the parent gives the learner a small task (\"Go pick out a toothbrush and come back\"), then quietly moves out of sight. Watch from a distance for up to 5 minutes and score: called out (1), went to a worker (1), told them \"I'm lost\" (1). Finding a worker and saying \"I'm lost\" counts as 3 even without calling out. Then the parent returns calmly.\n4. **Review the rules before each training trial** (Bergstrom et al., 2012). Have the learner say them back if they can.\n5. **Role-play in the real store** (Bergstrom et al., 2012). While the learner looks at something, the parent quietly walks away. The therapist says, \"Oh no! Where's Mom? Uh-oh, we're lost. What should you do?\"\n6. **Prompt from least to most** (Bergstrom et al., 2012): first ask \"What are you supposed to do first (next)?\"; if that doesn't work, ask about a wrong choice (\"Should you leave the store?\" \"Should you just stand here?\"); if that doesn't work, tell them (\"Yell 'Mom!'\" \"Go find a worker\").\n7. **Praise after the learner tells the worker** they are lost (Bergstrom et al., 2012). Tell store staff about practice trials ahead of time, if possible ⚑.\n8. **Fade the trainer** (Bergstrom et al., 2012). After 1–2 trials without help, run a trial where the learner knows they will \"get lost\" but the therapist is not with them; the therapist watches from afar and praises afterward.\n9. **Check in new stores** without warning, as in baseline (Bergstrom et al., 2012). If the learner misses a step, run one more training trial in that store, then check again.\n10. **Add the next steps** ⚑: stay with the worker, answer \"What's your name?\" and \"What's your mom's name?\" (see Personal safety information), and practice in other places (park, mall, library).\n11. **Check again later** (Baruni & Miltenberger, 2022) at 1 and 3 months and beyond; parents can run the checks with the BCBA's plan ⚑.",
+      "promptingStrategy": "- **Rule review** before each trial (Bergstrom et al., 2012).\n- **Least-to-most spoken prompts:** \"What do you do first?\" → a question about a wrong choice → a direct instruction (Bergstrom et al., 2012).\n- No prompts during checks. If the learner does nothing for 5 minutes in a check, an adult approaches and asks \"Are you lost? What are you supposed to do?\" (Bergstrom et al., 2012).\n- For learners who do not speak: guide them to hand the \"I'm lost\" card to a worker and fade the guidance ⚑.",
+      "errorCorrection": "1. **Stands still or keeps shopping:** in training, use the next prompt level; in a check, wait up to 5 minutes, then prompt and schedule another training trial (Bergstrom et al., 2012).\n2. **Leaves the store or goes to a shopper instead of a worker:** stop them safely, go back to the rules, and practice spotting workers ⚑.\n3. **Gets distracted by something they like:** move practice away from favorite items, then add them back gradually (Bergstrom et al., 2012 needed one extra session when a child played a video game instead).\n4. **Seems upset when \"lost\":** the caregiver returns right away; tell the BCBA ⚑ (Bergstrom et al., 2012 saw no distress).",
+      "reinforcement": "- Praise after the learner tells a worker they are lost (Bergstrom et al., 2012)\n- The caregiver comes back right away after a correct response (Bergstrom et al., 2012)\n- A preferred item afterward, if praise is not enough (Baruni & Miltenberger, 2022) ⚑",
+      "generalization": "- Several stores, including stores never used in training (Bergstrom et al., 2012)\n- Other public places (mall, park, library, airport) ⚑\n- Different caregivers\n- No trainer present (Bergstrom et al., 2012)\n- Checks where the learner does not know it is a test, at 1 and 3 months and [PLACEHOLDER: later intervals] ⚑",
+      "simplifiedProtocol": "### What you're teaching\n\nIf the learner can't find their parent in a store, they call out \"Mom!\" or \"Dad!\" If that doesn't work, they find a worker and say \"I'm lost.\"\n\n### Get ready\n\n- A store the family uses\n- A helper to watch the learner from a distance the whole time ⚑\n- The \"I'm lost\" card, if the learner doesn't talk\n- Data sheet\n\n### Steps\n\n1. Before each practice, go over the rules: \"Yell 'Mom!' If that doesn't work, find a worker. Tell the worker 'I'm lost.'\"\n2. Show them how to spot a worker (vest, name tag, at the register).\n3. While the learner looks at something, the parent quietly walks away.\n4. Say, \"Oh no! Where's Mom? What should you do?\"\n5. If they don't know, ask \"What do you do first?\" Then ask \"Should you leave the store?\" If they still don't know, tell them what to do.\n6. When they tell a worker \"I'm lost,\" praise them. The parent comes back.\n7. Later, practice without you right next to them. Watch from far away.\n8. Write down which steps they did.\n\n### If they get it wrong or don't respond\n\n1. Doesn't do anything: use the next hint (\"What do you do first?\").\n2. Goes toward the exit or to a shopper: stop them safely and go over the rules again.\n3. Gets distracted by toys or games: practice in a different part of the store.\n4. Seems upset: the parent comes back right away. Tell your BCBA. ⚑\n\n### Rewards\n\n- Big praise after they tell a worker\n- The parent comes back right away\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does all the steps with no help, without you nearby, in stores where you never practiced."
+    },
+    {
       "id": "prog-haircuts-nails-and-doctor-visits-001",
       "title": "Haircuts, nails and doctor visits",
       "slug": "haircuts-nails-and-doctor-visits",
@@ -7574,6 +7660,105 @@
       "simplifiedProtocol": "### What you're teaching\n\nThe learner washes and dries their hands on their own at the right times (after the toilet, before meals, when dirty).\n\n### Get ready\n\n- A sink they can reach (step stool if needed), soap, towel or paper towels\n- Your BCBA's written step list for this learner\n- Picture sequence or short video, if used ⚑\n- Preferred items, data sheet (one line per step)\n- Your BCBA's choice of method and help plan. Everyone (home and school) uses the same one. ⚑\n\n### Steps\n\nThe steps: turn on water, wet hands, get soap, rub hands (front, back, between fingers) for about 20 seconds ⚑, rinse, turn off water, dry hands, throw away or hang up the towel.\n\n1. At a natural time, wait until they look at you or the sink. Say \"Wash your hands.\"\n2. If used, show the picture sequence or video first.\n3. Go through each step. Write down for each one: on their own, or what help you gave.\n4. Help the way your BCBA picked: ⚑\n   - **Little to more help:** wait 3 seconds. Point, then guide a little, then guide fully.\n   - **Or the \"training step\" way:** steps they know, they do alone. On the first step they can't do, wait 2 seconds, then guide hand over hand. Guide them through all later steps. When they do the training step alone 2 times in a row, the next step becomes the training step.\n5. Practice several times a day at natural times.\n6. Remove the pictures or video once steps are learned. ⚑\n\n### If they get it wrong or don't respond\n\n1. Skips a step, does it wrong or doesn't start: help right away at the next level, before they move on.\n2. Keep going from that step.\n3. If the training step needed help, finish with guidance but no praise or preferred item.\n4. Same step missed a lot, or no progress after 3–4 sessions: tell your BCBA. ⚑\n\n### Rewards\n\n- Short, specific praise right after doing the training step alone (\"Nice rubbing with soap!\")\n- At the end: praise plus a favorite toy or activity, only if the training step was done alone ⚑\n- Over time, the natural next thing (eating, playing) is the reward ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every step alone 3 times in a row, then at another sink and with another adult."
     },
     {
+      "id": "prog-home-dangers-001",
+      "title": "Home dangers",
+      "slug": "home-dangers",
+      "domain": "Daily Living",
+      "subsection": "Safety",
+      "skillType": [
+        "Safety"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Domestic"
+        }
+      ],
+      "summary": "Teaches the learner what to do when they find something dangerous at home, such as medicine or cleaning products (don't touch, leave the area, tell an adult), using behavioral skills training or video modeling, practice in many rooms and checks where the learner does not know it is a test.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Can leave a room and go find an adult in another room ⚑",
+        "Has a way to tell an adult (words, a sign, or handing over a \"danger\" card) ⚑",
+        "Watches a short video or a person's model for at least a minute (for video modeling)",
+        "Home is child-proofed; this program adds to locks and safe storage, it does not replace them ⚑"
+      ],
+      "materials": [
+        "Safe look-alike items only ⚑: empty pill bottles with empty capsules, empty and rinsed cleaning bottles refilled with water, kept in sight of the adult at all times",
+        "Optional: a short video showing a person finding the item, not touching it, and telling an adult",
+        "Optional: a red \"danger\" card with a big X for learners who do not speak (Mortaş Kum & Bilmez, 2025)",
+        "Hidden camera or a hidden observer for checks ⚑",
+        "Reinforcers identified by a recent preference assessment",
+        "Data sheet (0–3 safety score: touched, stayed, left, left and told), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: full safety response (no touching, leaves within 10 seconds, tells an adult) on 3 checks in a row where the learner does not know it is a test, at home and in one other place, with different containers (Morosohk & Miltenberger, 2022 used 3 in a row), maintained at checks 1 and 3 months later.",
+      "targets": [
+        "Does not touch pills or a pill bottle left out in a room",
+        "Leaves the room within 10 seconds of seeing them",
+        "Tells an adult (\"I found pills\" or hands over the danger card)",
+        "Same response for cleaning products (bleach, spray cleaner, detergent pods) ⚑",
+        "Same response with items in different containers (bottle, pill box, plastic bag) and different rooms",
+        "Brings the adult to the item ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Morosohk, E., & Miltenberger, R.",
+          "year": "2022",
+          "title": "Using generalization-enhanced behavioral skills training to teach poison safety skills to children with autism",
+          "journal": "Journal of Autism and Developmental Disorders",
+          "volume": "52",
+          "issue": "1",
+          "pages": "283–290",
+          "doi": "10.1007/s10803-021-04938-5",
+          "pmid": "33677728",
+          "url": "https://doi.org/10.1007/s10803-021-04938-5",
+          "role": "Primary study",
+          "summary": "Three boys with autism (4, 6 and 10 years) learned not to touch pills they found, to leave the room within 10 seconds and to tell an adult \"I found pills.\" One 25–30 minute session of instructions, modeling in several rooms and containers, and rehearsal used praise plus a toy the child picked, and the trainer gradually moved out of the room. Checks at home and clinic used empty capsules and hidden cameras. All three learned it (one needed a short booster); the youngest touched the pills again at 6 weeks."
+        },
+        {
+          "authors": "Mortaş Kum, A., & Bilmez, H.",
+          "year": "2025",
+          "title": "Teaching home safety skills to children with autism spectrum disorders",
+          "journal": "Frontiers in Psychiatry",
+          "volume": "16",
+          "pages": "1688922",
+          "doi": "10.3389/fpsyt.2025.1688922",
+          "pmid": "41393225",
+          "pmcid": "PMC12699146",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41393225/",
+          "role": "Primary study",
+          "summary": "Four preschoolers with autism (3–4 years, most without words) learned to stay away from a cleaning-product bottle left on a snack table. Their fathers showed a short video of an adult who saw the bottle, did not touch it, carried a red \"danger\" card to another adult and led them back; then the father left the empty bottle out and watched. All four learned it in about 6–9 sessions, did it with new people and items, and kept it 1, 3 and 5 weeks later."
+        },
+        {
+          "authors": "Baruni, R. R., & Miltenberger, R. G.",
+          "year": "2022",
+          "title": "Teaching safety skills to children: A discussion of critical features and practice recommendations",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "15",
+          "issue": "3",
+          "pages": "938–950",
+          "doi": "10.1007/s40617-021-00667-4",
+          "pmid": "36465597",
+          "pmcid": "PMC9582057",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36465597/",
+          "role": "Review",
+          "summary": "Reviews safety-skills research, including poison and firearm safety. Only checks where the child does not know it is a test show real performance; practice (instructions, modeling, rehearsal, feedback) works for about half of children, and on-the-spot training after a failed check works for most of the rest. Use harmless look-alike items (empty capsules, disabled replicas) and keep checking past 3 months."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "When the learner finds a dangerous item at home, such as medicine or a cleaning product, they will not touch it, will leave the area and will tell an adult.",
+      "teachingProcedure": "1. **Safety first** ⚑. Use only harmless look-alikes: empty capsules in pill bottles, pill boxes or bags (Morosohk & Miltenberger, 2022) and empty, rinsed cleaning bottles refilled with water (Mortaş Kum & Bilmez, 2025). Never use real medicine or chemicals, and keep real ones locked away (Baruni & Miltenberger, 2022). An adult always watches during checks.\n2. **Choose the items and the response with the family** ⚑. Start with the items most likely to be left out at home (pills, cleaning sprays). Decide the \"tell\" response: words (\"I found pills\") or handing over a red danger card (Mortaş Kum & Bilmez, 2025).\n3. **Baseline checks where the learner does not know it is a test** (Morosohk & Miltenberger, 2022; Baruni & Miltenberger, 2022). Put the item in plain sight in a room, then send the learner to that room on an errand or let them find it during a snack (Mortaş Kum & Bilmez, 2025). Watch from out of sight or by camera. If the learner touches it or does not leave within about 30 seconds, an adult calmly comes in and removes it without comment (Morosohk & Miltenberger, 2022). Score: 0 touched; 1 did not touch but stayed; 2 did not touch and left, or called the adult; 3 did not touch, left within 10 seconds and told an adult.\n4. **Teach with behavioral skills training** (Morosohk & Miltenberger, 2022), in one session of about 30 minutes:\n   - **Instructions:** \"Pills and cleaners can make you very sick. If you find them, don't touch, leave the room, and tell a grown-up.\"\n   - **Model:** the trainer walks into a room, finds the item, does not touch it, leaves and tells an adult. Show this with each container in several rooms.\n   - **Rehearsal and feedback:** the learner practices finding the item in each container in several rooms. Praise plus a preferred toy for a correct response; spoken feedback for errors; repeat until the learner does it without help with each container.\n5. **Or teach with a video model** (Mortaş Kum & Bilmez, 2025), especially for young learners who do not speak: watch a 1–2 minute video of an adult finding the item, not touching it, carrying the danger card to another adult and leading them back; then practice with the item set out right after the video.\n6. **Fade the trainer out of the room** during rehearsal (Morosohk & Miltenberger, 2022): next to the learner → 1 m away → farther → out of the room, so the learner does not rely on an adult being there.\n7. **Check again in the real setting** within a week, at home and one other place, without warning (Morosohk & Miltenberger, 2022). If the learner does not do the full response, give one short booster session, then check again.\n8. **If BST and a booster are not enough, train on the spot** ⚑ (Baruni & Miltenberger, 2022): after a failed check, the trainer comes in right away and has the learner practice the full response several times in that place.\n9. **Add new items and places one at a time** ⚑ (liquid medicine, detergent pods, matches or lighters, sharp knives), with the same response.\n10. **Keep checking** at 1 and 3 months and beyond (Baruni & Miltenberger, 2022); the youngest child in Morosohk & Miltenberger (2022) touched the pills again at 6 weeks.",
+      "promptingStrategy": "- Instructions plus a live or video model before practice (Morosohk & Miltenberger, 2022; Mortaş Kum & Bilmez, 2025).\n- Spoken feedback and re-practice during rehearsal; the trainer moves farther away step by step (Morosohk & Miltenberger, 2022).\n- No prompts during checks.\n- Children may say the steps to themselves (\"Stop, pills, don't touch, walk away\"); this can be encouraged ⚑ (seen in Morosohk & Miltenberger, 2022).",
+      "errorCorrection": "1. **Touches or picks up the item during practice:** calmly take it away, say what to do instead, model it and practice again.\n2. **Touches the item during a check:** the adult comes in and removes it without comment (Morosohk & Miltenberger, 2022); schedule a booster session, or practice right there (Baruni & Miltenberger, 2022) ⚑.\n3. **Leaves but doesn't tell:** practice the \"tell\" step; the adult prompts \"Did you find something?\" and fades this prompt ⚑.\n4. **Asks the adult to give them the item:** count it as telling, but tell the BCBA; the item may be too interesting to the learner ⚑ (one child in Morosohk & Miltenberger, 2022 kept asking for the pills).",
+      "reinforcement": "- Praise plus a preferred item the learner chose before the session (Morosohk & Miltenberger, 2022)\n- During checks, the adult thanks the learner and gives the reward after a correct response, so the skill keeps being rewarded (Morosohk & Miltenberger, 2022)\n- The adult puts the item away in front of the learner (Mortaş Kum & Bilmez, 2025)",
+      "generalization": "- Different containers (bottles, pill boxes, bags) and products (pills, liquid medicine, sprays, pods) ⚑\n- Different rooms (kitchen, bathroom, bedroom, living room), at home and at relatives' homes or school\n- Different adults to tell\n- No adult in the room (Morosohk & Miltenberger, 2022)\n- Checks where the learner does not know it is a test, at 1 and 3 months and [PLACEHOLDER: later intervals] ⚑",
+      "simplifiedProtocol": "### What you're teaching\n\nIf the learner finds something dangerous, like pills or a cleaning bottle, they don't touch it, they leave the room, and they tell an adult.\n\n### Get ready\n\n- Practice items ONLY: empty pill bottles with empty capsules, empty rinsed cleaner bottles with water ⚑\n- Keep real medicine and cleaners locked away\n- The video or danger card, if your BCBA uses them\n- Rewards the learner picked\n- Data sheet\n\n### Steps\n\n1. Tell the learner: \"Pills and cleaners can make you sick. If you find them, don't touch, leave the room, and tell a grown-up.\"\n2. Show them: walk into a room, see the pills, don't touch, walk out, and tell another adult.\n3. Have the learner practice with the item in different rooms and containers.\n4. When they do it right, give praise and their reward.\n5. As they get better, stand farther away, then step out of the room while they practice.\n6. Your BCBA will set up surprise checks. Put the item out, stay out of sight, and watch.\n7. Write down what they did.\n\n### If they get it wrong or don't respond\n\n1. Touches the item in practice: calmly take it, show them again, and practice again.\n2. Touches it during a surprise check: calmly take it away without saying anything about it. Tell your BCBA. ⚑\n3. Leaves but doesn't tell: ask \"Did you find something?\" and praise them for telling you.\n\n### Rewards\n\n- Praise and their chosen reward after doing all the steps\n- Thank them every time they tell you, even during checks\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does all the steps on 3 surprise checks in a row, at home and one other place. Keep checking every few months, because this skill can fade."
+    },
+    {
       "id": "prog-nose-coughs-and-sneezes-001",
       "title": "Nose, coughs and sneezes",
       "slug": "nose-coughs-and-sneezes",
@@ -7653,6 +7838,212 @@
       "reinforcement": "- Specific praise for each successful trial (\"You blew it with your nose!\")\n- A preferred item or activity after a set of trials or after real nose blowing ⚑\n- Praise every covered cough or sneeze at first, then thin to occasional praise as it becomes a habit ⚑",
       "generalization": "- Real colds and allergy days, not just practice trials\n- Different tissue types and places (home, classroom, car, store)\n- Different adults prompting at first, then no adult cue\n- Covering with an elbow when no tissue is available\n- Maintenance probes at [PLACEHOLDER: intervals]; Gajić et al. (2021) reported that children kept using the skill daily ⚑",
       "simplifiedProtocol": "### What you're teaching\n\nThe learner blows their nose into a tissue, throws it away, and covers coughs and sneezes with a tissue or their elbow.\n\n### Get ready\n\n- Tissues and a trash can\n- For nose-blowing practice: cotton balls and a piece of stiff cardboard\n- Hand sanitizer or a sink\n- Data sheet, praise and small rewards\n\n### Steps\n\nNose blowing (practice about 10 tries a session, mixed between other lessons):\n\n1. Hold the cardboard flat in front of their face with a cotton ball on it. Show them first, then let them try. It counts when the cotton ball blows off.\n2. Go through the steps one at a time. Move to the next step only when your BCBA says so (for example after 3 good days). ⚑\n   - Cardboard at the chin, blow through the mouth (\"Blow\").\n   - Cardboard at the lips, blow through the mouth.\n   - Cardboard above the mouth, mouth closed, blow through the nose (\"Blow your nose\"). This one is hardest.\n   - Same, with a tissue pressing one side of the nose.\n   - Same, pressing the other side.\n3. Then practice with just a tissue: press one side, blow, wipe, throw it away.\n\nCoughs and sneezes:\n\n4. Show them how to cover a cough or sneeze with a tissue or the inside of the elbow. Practice with pretend coughs.\n5. At real coughs and sneezes, help them cover. Then help them clean their hands. ⚑\n6. When their nose is runny, say \"Your nose is running\" and help them get a tissue. Over time, just point, then say nothing. ⚑\n\n### If they get it wrong or don't respond\n\n1. Blows through the mouth on a nose step: show them again and try again.\n2. Covers the whole nose: guide their finger to press just one side.\n3. Doesn't cover a cough or sneeze: calmly show the elbow cover and practice once.\n4. Leaves a tissue out: point to the trash.\n5. Upset or pulls away: go back to an easier step and tell your BCBA. ⚑\n\n### Rewards\n\n- Praise each success (\"You blew it with your nose!\")\n- A small reward after a set of tries or a real nose blow ⚑\n- Praise every covered cough or sneeze at first, then less often ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner blows into a tissue with one side pressed, without the cotton ball, for 3 days in a row, and covers most coughs and sneezes without help, with more than one adult."
+    },
+    {
+      "id": "prog-parking-lots-and-streets-001",
+      "title": "Parking lots and streets",
+      "slug": "parking-lots-and-streets",
+      "domain": "Daily Living",
+      "subsection": "Safety",
+      "skillType": [
+        "Safety",
+        "Chaining"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Community"
+        }
+      ],
+      "summary": "Teaches the learner the steps for crossing a street (stop at the curb, look left, right and left, wait until it is safe or the signal says walk, then cross straight across) and for moving through parking lots safely, taught on real streets with an adult right next to them.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Stops on \"Stop!\" and stays close to an adult (see Stop and wait and Staying close) ⚑",
+        "Does not dart or run off in the community, or has a behavior plan for it ⚑",
+        "Lets an adult hold their hand or touch their arm or back",
+        "Follows one-step instructions"
+      ],
+      "materials": [
+        "Real street corners chosen with the family (a quiet street with no signs, a street with a stop sign and crosswalk, a street with a walk signal) ⚑",
+        "A second adult to watch traffic during practice ⚑",
+        "Task analysis data sheet (score each step), pen or app",
+        "Reinforcers identified by a recent preference assessment"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: the learner does every step of the street crossing on their own (adult right next to them, no prompts) on 3 crossings in a row, on each type of street they will use (Harriage et al., 2016 found the skill did not carry over to untrained street types).",
+      "targets": [
+        "Stop at the curb or the edge of the parking lot without being told",
+        "Look left, right and left again",
+        "Wait at the curb until no cars are coming or traffic has stopped",
+        "Start crossing within 5 seconds once it is safe",
+        "Cross in a straight line to the other side, at a walking pace",
+        "Press the crosswalk button and wait for the walk signal ⚑",
+        "In a parking lot, hold an adult's hand or keep a hand on the car or cart, and walk along the side of the lane ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Harriage, B., Blair, K.-S. C., & Miltenberger, R.",
+          "year": "2016",
+          "title": "An evaluation of a parent implemented in situ pedestrian safety skills intervention for individuals with autism",
+          "journal": "Journal of Autism and Developmental Disorders",
+          "volume": "46",
+          "issue": "6",
+          "pages": "2017–2027",
+          "doi": "10.1007/s10803-016-2730-8",
+          "pmid": "26864158",
+          "url": "https://doi.org/10.1007/s10803-016-2730-8",
+          "role": "Primary study",
+          "summary": "Parents of three young people with autism (14, 15 and 23 years) learned, through short at-home training with role-play and feedback, to teach street crossing on real streets. The five steps were stop at the curb, look left-right-left, wait until no cars are coming or traffic stops, start crossing within 5 seconds, and cross straight to the other side. Parents used full physical help on the first two crossings, then less help with a 3-second wait before each level, and bigger praise for steps done alone. Independent steps rose on all three street types and stayed above baseline at 1 month, but the skill did not spread to a new type of street until it was taught there."
+        },
+        {
+          "authors": "Baruni, R. R., & Miltenberger, R. G.",
+          "year": "2022",
+          "title": "Teaching safety skills to children: A discussion of critical features and practice recommendations",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "15",
+          "issue": "3",
+          "pages": "938–950",
+          "doi": "10.1007/s40617-021-00667-4",
+          "pmid": "36465597",
+          "pmcid": "PMC9582057",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36465597/",
+          "role": "Review",
+          "summary": "A review of 40 years of safety-skills research. Talking about safety, books and videos alone do not work; children need to practice (instructions, modeling, rehearsal and feedback), and many need practice in the real place. Skills should be tested where the child does not know it is a test, generalization must be planned (many examples, fading the trainer), and checks should continue past 3 months. Children with developmental disabilities may need extra prompting, tangible rewards or video models."
+        },
+        {
+          "authors": "Dixon, D. R., Miyake, C. J., Nohelty, K., Novack, M. N., & Granpeesheh, D.",
+          "year": "2020",
+          "title": "Evaluation of an immersive virtual reality safety training used to teach pedestrian skills to children with autism spectrum disorder",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "13",
+          "issue": "3",
+          "pages": "631–640",
+          "doi": "10.1007/s40617-019-00401-1",
+          "pmid": "32953391",
+          "pmcid": "PMC7471232",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32953391/",
+          "role": "Primary study",
+          "summary": "Three boys with autism (4, 6 and 10 years) practiced with a virtual-reality headset showing 360-degree videos of their own local streets. Each trial taught three steps (look left and right, \"Is there a car moving?\", \"Is it safe to cross?\") with flexible prompting, praise and tokens. Short clips worked in the headset but not on real streets; adding street noise did not fix it; long 4–5 minute videos with several questions each did, and all three then judged correctly on real streets while an adult held their hand. Only judging safety was taught, not crossing."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will cross streets safely (stop at the curb, look, wait until it is safe, then cross straight across) and will move through parking lots safely, on the streets and lots they use in daily life, with an adult present.",
+      "teachingProcedure": "1. **Plan safety first** ⚑. Every practice happens with an adult within reach of the learner, ready to stop them, and ideally a second adult watching traffic (Harriage et al., 2016 had the researcher act as a safety watcher). Do not practice with a learner who darts until the BCBA says it is safe ⚑.\n2. **Choose streets with the family** ⚑ (Harriage et al., 2016): places the learner will really use, where the family is comfortable, at corners, not mid-block. Include each type the learner will meet: no signs, stop sign with crosswalk, walk signal.\n3. **Write the task analysis** for each street type ⚑ (Harriage et al., 2016): stop at the curb; look left, right, left; wait until no cars are coming or traffic has stopped; start crossing within 5 seconds; cross in a straight line at a walking pace. Add \"press the button\" and \"wait for the walk signal\" for signal crossings.\n4. **Baseline** on each street type. Walk to the corner and see what the learner does at each step without help. Stop them if any step is unsafe.\n5. **Explain and show (behavioral skills training)** ⚑ (Baruni & Miltenberger, 2022). Briefly tell the learner the steps, model them at the corner, then have the learner do them with you. Talking or videos alone are not enough (Baruni & Miltenberger, 2022).\n6. **Teach on the real street with most-to-least help** (Harriage et al., 2016). On the first two crossings, give full physical help for each step right away while saying the step (\"Stop at the curb,\" \"Look left\"). Then give the learner 3 seconds to do each step before helping, and use the least help needed: words → pointing → light touch → full physical help ⚑.\n7. **Praise each step**, with much bigger praise for steps done alone (Harriage et al., 2016).\n8. **Teach judging \"Is it safe?\" as its own step** ⚑ (Dixon et al., 2020). At the curb, with the adult holding the learner's hand, ask \"Is a car moving?\" and \"Is it safe to cross?\" and give feedback. This can be practiced first with videos of local streets; Dixon et al. found long videos with real street noise carried over to real streets, while short clips did not.\n9. **Teach each street type separately** (Harriage et al., 2016: learning one type did not carry over to another). Start with the easiest street the learner uses most.\n10. **Teach parking lots** ⚑: hold hands or keep a hand on the car or cart from the car door to the store door; walk along the side of the lane; stop at the end of each row and look; never walk behind a car with lights on. These steps are not from a study; the BCBA should review them ⚑.\n11. **Coach caregivers to run the practice** (Harriage et al., 2016 showed parents could learn it in short sessions with role-play and feedback) so that crossings happen on everyday trips.\n12. **Check the skill without telling the learner it is a test** ⚑ (Baruni & Miltenberger, 2022): the adult stays next to them but gives no reminders, and steps in only if needed for safety.",
+      "promptingStrategy": "- **Most-to-least prompting**: full physical help with no delay on the first crossings, then a 3-second wait before each level of help (Harriage et al., 2016).\n- Short spoken labels for each step (\"Stop,\" \"Look,\" \"Wait,\" \"Go\") that fade out as the learner does the steps alone ⚑.\n- The adult stays within reach on every crossing, even after mastery ⚑.",
+      "errorCorrection": "1. **Steps off the curb too early:** stop the learner right away (hand on arm or shoulder), bring them back to the curb, and redo the crossing with more help.\n2. **Skips the looking step:** at the next crossing, use more help for that step (point and say \"Look left\").\n3. **Stops in the middle of the street:** keep the learner moving to the other side with you, then practice that step again at the next crossing ⚑.\n4. **Misses steps on a new street type:** teach that street type with the full procedure (Harriage et al., 2016).",
+      "reinforcement": "- Praise for every step, with bigger and more excited praise for steps done alone (Harriage et al., 2016)\n- A preferred item or activity at the end of the walk ⚑\n- Tangible rewards if praise is not enough (Baruni & Miltenberger, 2022)",
+      "generalization": "- Each street type the learner uses (no signs, stop sign and crosswalk, walk signal)\n- Different crossings of the same type ⚑\n- Different adults (parents, therapists, teachers)\n- Parking lots of stores, school and home\n- Different times of day, traffic levels and weather ⚑\n- Checks where the learner does not know it is a test, and maintenance probes beyond 3 months (Baruni & Miltenberger, 2022) at [PLACEHOLDER: intervals] ⚑",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner crosses the street safely: stop at the curb, look left, right and left, wait until it's safe, then cross straight across. In parking lots, they hold your hand or the cart.\n\n### Get ready\n\n- The street corners your BCBA and the family picked\n- A second adult to watch traffic, if you can ⚑\n- Data sheet with the steps\n- Rewards\n\n### Steps\n\n1. Walk to the corner holding hands or staying within reach.\n2. Help them stop at the curb. Say \"Stop.\"\n3. Help them look left, right, and left again. Say \"Look.\"\n4. Help them wait until no cars are coming or the signal says walk. Say \"Wait.\"\n5. When it's safe, help them start crossing. Say \"Go.\"\n6. Walk across together in a straight line.\n7. Praise each step. Give extra praise for steps they do on their own.\n8. At first, help with every step right away. Later, wait 3 seconds before helping, and help only as much as needed.\n9. Write down which steps they did alone.\n\n### If they get it wrong or don't respond\n\n1. Steps off the curb too early: stop them right away, go back to the curb, and try again with more help.\n2. Forgets to look: next time, point and say \"Look left.\"\n3. Stops in the middle of the street: keep walking together to the other side.\n4. Always stay within reach, even when they are doing well. ⚑\n\n### Rewards\n\n- Praise for each step, extra praise for steps done alone\n- Something they like at the end of the walk ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every step alone on 3 crossings in a row on each kind of street they use. A new kind of street needs its own practice."
+    },
+    {
+      "id": "prog-personal-safety-information-001",
+      "title": "Personal safety information",
+      "slug": "personal-safety-information",
+      "domain": "Daily Living",
+      "subsection": "Safety",
+      "skillType": [
+        "Intraverbal",
+        "Safety"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Intraverbal",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Community"
+        }
+      ],
+      "summary": "Teaches the learner to answer questions about their own name, their parents' names, their address and a phone number, and to show an ID card if they don't speak, so they can give this information to a helper if they are lost or in an emergency.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Answers some simple \"What\" questions, or uses a device or card to communicate ⚑",
+        "Echoes words or short phrases when asked (for spoken answers)",
+        "Can hand an object to a person when asked (for the ID card option)"
+      ],
+      "materials": [
+        "A written list of the learner's information confirmed by the family (kept private, not in shared files) ⚑",
+        "Optional: a picture or photo card for each answer, for picture prompts",
+        "Optional: an ID card or bracelet with the caregiver's name and phone number, for learners who do not speak ⚑",
+        "Reinforcers identified by a recent preference assessment",
+        "Data sheet (correct without help, by question), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: the learner answers each question correctly within 3 seconds with no help on 100% of trials for 3 sessions in a row (Aguirre et al., 2019 used 100% across 3 sessions), with questions in mixed order, and then with at least 2 unfamiliar adults.",
+      "targets": [
+        "Answer \"What's your name?\" with first and last name",
+        "Answer \"What's your mom's (dad's, caregiver's) name?\" with first and last name",
+        "Answer \"Where do you live?\" with the city ⚑",
+        "Answer \"What's your address?\" with house number and street",
+        "Answer \"What's your phone number?\" or \"What's your mom's phone number?\"",
+        "Hand an ID card to a helper when asked \"What's your name?\" or \"Are you lost?\" ⚑",
+        "Answer the questions when asked by an unfamiliar helper (store worker, police officer) ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Aguirre, A. A., LeBlanc, L. A., Reavis, A., Shillingsburg, A. M., Delfs, C. H., Miltenberger, C. A., & Symer, K. B.",
+          "year": "2019",
+          "title": "Evaluating the effects of similar and distinct discriminative stimuli during auditory conditional discrimination training with children with autism",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "35",
+          "issue": "1",
+          "pages": "21–38",
+          "doi": "10.1007/s40616-019-00111-3",
+          "pmid": "31976219",
+          "pmcid": "PMC6702486",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31976219/",
+          "role": "Primary study",
+          "summary": "Three children with autism (4–10 years) were taught to answer question sets with an echoic prompt (first session with no delay, then a 3-second delay) and a preferred item for answers given without help. Questions that shared words (like \"What toy is small?\" and \"What vehicle is small?\") were harder at first, and children often gave the answer to a similar question. A picture prompt helped one child. All three learned, but answers faded for some without practice."
+        },
+        {
+          "authors": "Bergstrom, R., Najdowski, A. C., & Tarbox, J.",
+          "year": "2012",
+          "title": "Teaching children with autism to seek help when lost in public",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "45",
+          "issue": "1",
+          "pages": "191–195",
+          "doi": "10.1901/jaba.2012.45-191",
+          "pmid": "22403465",
+          "pmcid": "PMC3297342",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22403465/",
+          "role": "Primary study",
+          "summary": "Three boys with autism (10–11 years) learned what to do when separated from a parent in a store (call out for the parent, find a worker, say \"I'm lost\") through rules, role-play in real stores, prompting and praise, and then did it in untrained stores. Cited here because telling a helper who you are is the next step after asking for help."
+        },
+        {
+          "authors": "Baruni, R. R., & Miltenberger, R. G.",
+          "year": "2022",
+          "title": "Teaching safety skills to children: A discussion of critical features and practice recommendations",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "15",
+          "issue": "3",
+          "pages": "938–950",
+          "doi": "10.1007/s40617-021-00667-4",
+          "pmid": "36465597",
+          "pmcid": "PMC9582057",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36465597/",
+          "role": "Review",
+          "summary": "A review of safety-skills research. Being able to say the right thing does not mean the child will do it in a real situation, so skills should be tested in realistic situations; generalization needs planning (several people and places), and maintenance checks should continue past 3 months."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will tell (or show, on an ID card) their name, a caregiver's name, their address and a phone number when a helper asks, so they can be returned home if lost or in an emergency.",
+      "teachingProcedure": "1. **Confirm the information with the family** ⚑, and decide which phone number to teach. Keep the information private: do not put it in shared notes or data sheets that others can see ⚑.\n2. **Choose spoken answers or an ID card** ⚑. Learners who do not yet answer questions can learn to hand over an ID card or point to an ID bracelet when asked \"What's your name?\" or \"Are you lost?\" The family decides what the card shows ⚑.\n3. **Baseline.** Ask each question in mixed order and wait 3 seconds. Answer with a neutral phrase such as \"Let's try another\" whatever the answer. Mix in easy tasks the learner already knows and reward those (Aguirre et al., 2019).\n4. **Start with questions that don't share words** (Aguirre et al., 2019). \"What's your name?\" and \"Where do you live?\" are easy to tell apart; \"What's your name?\" and \"What's your mom's name?\" share words and are harder. Teach one or two clearly different questions first, then add the similar ones.\n5. **Teach with an echoic prompt and a prompt delay** (Aguirre et al., 2019). In the first session, ask the question and right away say the answer for the learner to repeat. From then on, wait 3 seconds. A correct answer without help gets praise and a preferred item; after an error or no answer, ask again and say the answer right away; a repeated answer gets praise only.\n6. **Break long answers into parts** ⚑. Teach a street address or phone number in chunks (house number, then street; three digits, then three, then four), then chain the chunks together.\n7. **Watch for mixed-up answers** (Aguirre et al., 2019). If the learner gives the answer to a similar question (says their own name when asked for mom's name), present those two questions more often in the same session, or have the learner repeat the key word (\"Mom's name?\") before answering ⚑. A picture prompt can help (Aguirre et al., 2019).\n8. **Mix questions and add new askers** ⚑: different family members, then less familiar adults, then a person playing a store worker or police officer.\n9. **Practice in a realistic situation** (Baruni & Miltenberger, 2022). Once answers are solid, run a role-play of being lost: the learner asks for help (see Getting lost), then answers the helper's questions.\n10. **Keep practicing** (Aguirre et al., 2019 found these answers can fade). Ask a few questions in daily routines and update the answers when the family moves or changes numbers ⚑.",
+      "promptingStrategy": "- **Echoic prompt** with a 0-second delay in the first session, then a 3-second delay (Aguirre et al., 2019).\n- **Picture prompt** (photo of mom, a drawing of the house) if echoic prompts are not enough (Aguirre et al., 2019).\n- **Chunking** for long answers ⚑.\n- For the ID card: gesture or physical guidance to hand over the card, faded with a time delay ⚑.",
+      "errorCorrection": "1. **Wrong answer or no answer within 3 seconds:** ask the question again and say the answer right away; praise when they repeat it (Aguirre et al., 2019).\n2. **Gives the answer to a similar question:** present the two questions back to back several times, and consider having the learner repeat the key word first ⚑.\n3. **Leaves out a part (street name, last 4 digits):** go back to teaching that chunk alone, then chain again.",
+      "reinforcement": "- Praise plus a preferred item for answers given without help; praise only for helped answers (Aguirre et al., 2019)\n- Thin rewards once answers are solid, but keep praising in real-life practice ⚑",
+      "generalization": "- Questions asked in different words (\"Who's your mom?\", \"What's your mom called?\") ⚑\n- Different askers, including unfamiliar adults and people in uniform ⚑\n- Different places (home, clinic, store, park)\n- In role-plays of being lost (Baruni & Miltenberger, 2022)\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner tells a helper their name, their parent's name, their address and a phone number. If they don't talk, they show an ID card.\n\n### Get ready\n\n- The learner's information from the family (keep it private) ⚑\n- ID card, if your BCBA chose one\n- Rewards\n- Data sheet\n\n### Steps\n\n1. Ask one question, like \"What's your name?\"\n2. At first, say the answer right away so the learner can repeat it. Praise when they do.\n3. After the first session, wait 3 seconds before helping.\n4. If they answer on their own, give big praise and a reward.\n5. If they don't answer or get it wrong, ask again and say the answer right away. Praise when they repeat it.\n6. Teach long answers in pieces, like the house number first, then the street name.\n7. Mix the questions up. Later, have other people ask.\n8. Write down which questions they answered on their own.\n\n### If they get it wrong or don't respond\n\n1. No answer or wrong answer: ask again and say the answer right away.\n2. Mixes up answers (says their own name for mom's name): ask those two questions back to back a few times, and tell your BCBA. ⚑\n3. Leaves out part of the answer: practice just that part, then put it back together.\n\n### Rewards\n\n- Big praise and a reward for answers on their own\n- Praise for answers you helped with\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner answers every question correctly with no help for 3 sessions in a row, in mixed order, and with people they don't know well. Keep practicing a few questions every week so they don't forget."
     },
     {
       "id": "prog-simple-chores-001",
@@ -7858,6 +8249,318 @@
       "reinforcement": "- Frequent, short praise while seated and eating calmly\n- Leaving the table for a preferred activity when the timer ends (a natural reward)\n- Tokens toward a small reward after the meal, if needed ⚑\n- Fade tokens and extra rewards as sitting through meals becomes routine ⚑",
       "generalization": "- Breakfast, lunch, dinner and snacks\n- Home, school lunch, relatives' homes and restaurants\n- Different chairs, tables and caregivers\n- With more people and more noise at the table\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑",
       "simplifiedProtocol": "### What you're teaching\n\nThe learner stays sitting at the table for the whole meal or snack, and asks for a break or says \"all done\" instead of getting up.\n\n### Get ready\n\n- A chair that fits, with their feet on the floor or a footrest\n- Visual timer and a \"first sit, then play\" card\n- \"All done\" or \"break\" card or button, if they use one\n- Foods they like on the plate\n- Toys and screens out of sight\n- Data sheet and rewards\n\n### Steps\n\n1. Set the timer for the time your BCBA says. Start short so they can do it. ⚑\n2. Say \"Sit until the timer beeps, then you're all done.\"\n3. While they sit and eat calmly, praise them often (\"Nice sitting!\").\n4. If they look like they are about to get up, point to the timer: \"Almost done.\"\n5. Help them say, sign or touch \"all done\" or \"break\" before they get up.\n6. When the timer beeps and they are still sitting, praise them and let them go play.\n7. Write down how long they sat and how many times they got up.\n8. When they do well for the number of meals your BCBA says, the timer gets a little longer. ⚑\n\n### If they get it wrong or don't respond\n\n1. Gets up: stay calm, say once \"Come sit to eat,\" and keep the food at the table. Don't bring food or toys to them away from the table.\n2. Comes back: praise sitting.\n3. Doesn't come back: follow the plan your BCBA gave you. Never force them into the chair. ⚑\n4. Gets up twice in a row at the same time: tell your BCBA so the time can be made shorter.\n\n### Rewards\n\n- Praise often while they sit\n- Going to play when the timer beeps\n- Tokens for a small reward after the meal, if your BCBA uses them ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner sits through the whole family meal, getting up no more than once, at 3 meals in a row with different adults."
+    },
+    {
+      "id": "prog-staying-close-001",
+      "title": "Staying close",
+      "slug": "staying-close",
+      "domain": "Daily Living",
+      "subsection": "Safety",
+      "skillType": [
+        "Safety",
+        "Self-management",
+        "Delay tolerance"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Community"
+        }
+      ],
+      "summary": "Teaches the learner to walk next to an adult (holding hands, holding the cart or staying within arm's reach) on walks, in stores and in parking lots, and to ask for things they want instead of running off to get them.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Walks on their own",
+        "Has a way to ask for things (words, signs, pictures or a device), or is learning one ⚑",
+        "Is learning Stop and wait, or already stops on \"Stop!\" ⚑",
+        "If the learner runs off often, the BCBA has looked at why (for example, to get to things, to get attention or to get away from tasks) ⚑"
+      ],
+      "materials": [
+        "Reinforcers the learner can earn on the walk (small snacks, stickers, short turns with a toy) ⚑",
+        "Optional: picture cards for \"I want ___\" or \"Break, please\" ⚑",
+        "Optional: a visual reminder (a picture of holding hands or a hand on the cart) ⚑",
+        "Data sheet (time or distance within arm's reach, times the learner left, requests made), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: the learner stays within arm's reach (or holding hands or the cart, as the target says) for the whole outing with no more than 1 reminder, for 3 outings in a row, with at least 2 adults and in at least 2 places.",
+      "targets": [
+        "Hold an adult's hand on a short walk in a quiet place",
+        "Walk next to an adult without holding hands, within arm's reach, in a quiet place ⚑",
+        "Keep one hand on the shopping cart or stroller in a store",
+        "Stay within arm's reach in a busy store",
+        "Stay next to the adult and hold hands in a parking lot ⚑",
+        "Ask for something seen on the walk (\"Can I see the ball?\") instead of running to it",
+        "Stay close for the whole outing, up to [PLACEHOLDER: BCBA to set] minutes ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Stevenson, M. T., Ghezzi, P. M., & Valenton, K. G.",
+          "year": "2016",
+          "title": "FCT and delay fading for elopement with a child with autism",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "9",
+          "issue": "2",
+          "pages": "169–173",
+          "doi": "10.1007/s40617-015-0089-5",
+          "pmid": "27606247",
+          "pmcid": "PMC4893030",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27606247/",
+          "role": "Primary study",
+          "summary": "On neighborhood walks, a 9-year-old boy with autism who ran into streets and away from his parents was taught to ask for the things and attention he had been running to get. Running off was counted whenever he moved more than 1 meter from the adult. Asking replaced running, and the wait before he got what he asked for was then made longer, up to 5 minutes, while running off stayed near zero. His parents were later taught the same steps. Single-child case study."
+        },
+        {
+          "authors": "Phillips, L. A., Briggs, A. M., Fisher, W. W., & Greer, B. D.",
+          "year": "2018",
+          "title": "Assessing and treating elopement in a school setting",
+          "journal": "TEACHING Exceptional Children",
+          "volume": "50",
+          "issue": "6",
+          "pages": "333–342",
+          "doi": "10.1177/0040059918770663",
+          "pmid": "30147156",
+          "pmcid": "PMC6108583",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30147156/",
+          "role": "Review",
+          "summary": "A practical guide for teachers on running off (elopement). It lists short-term safety steps (secured exits, an adult nearby, alarms), shows how to define leaving (for example, stepping 2 feet out of line during transitions), how to find out what running off gets the child, and how to teach the child to ask for it with a picture card and then to wait, using a red and green card."
+        },
+        {
+          "authors": "Call, N. A., Pabico, R. S., Findley, A. J., & Valentino, A. L.",
+          "year": "2011",
+          "title": "Differential reinforcement with and without blocking as treatment for elopement",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "44",
+          "issue": "4",
+          "pages": "903–907",
+          "doi": "10.1901/jaba.2011.44-903",
+          "pmid": "22219538",
+          "pmcid": "PMC3251290",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22219538/",
+          "role": "Primary study",
+          "summary": "A 5-year-old boy with autism, who once ran into a lake, ran off to get to a favorite item and attention. Giving him the item for every 30 seconds he stayed put reduced running off only when adults also blocked his attempts so that running off never got him the item. When running off still paid off sometimes (half the time), it stayed high. The interval was then stretched to 2 minutes. Single-child study in a clinic."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will stay next to an adult during walks and outings (holding hands, holding the cart or staying within arm's reach) and will ask for things they see instead of running to them.",
+      "teachingProcedure": "1. **Keep the learner safe first** ⚑. If the learner runs off, use hand-holding, a stroller or cart, secured doors and enough adults until this program is working (Phillips et al., 2018). Teaching does not replace supervision.\n2. **Define \"close\" for each target** ⚑, such as \"holding hands,\" \"one hand on the cart\" or \"within arm's reach (about 1 m)\" (Stevenson et al., 2016 counted more than 1 m away as running off). Record it the same way every time.\n3. **Find out why the learner leaves** ⚑. The BCBA looks at what leaving gets the learner: things they see, attention (being chased), or a break from walking or shopping (Phillips et al., 2018). The teaching plan matches that reason.\n4. **Baseline.** On a short walk or store trip, give one reminder at the start (\"Stay with me\") and record how long the learner stays close and how often they leave.\n5. **Teach asking for what they want** (Stevenson et al., 2016; Phillips et al., 2018). When the learner looks at or moves toward something, prompt a request (\"Ball, please\" or a picture card). At first, honor the request right away and let them see or hold the item for a short time while staying with you. If they leave to get it, calmly bring them back to where they left and prompt the request there.\n6. **Reward staying close often at first** ⚑. Every short stretch (for example, every 10–20 steps, every aisle or every 30 seconds) that the learner stays close, give praise and a small reward. Make the stretches longer as they succeed (Call et al., 2011 started at 30 seconds and added 15 seconds after two sessions with no running off, up to 2 minutes).\n7. **Teach waiting for what they ask for** (Stevenson et al., 2016; Phillips et al., 2018). Once asking is steady, sometimes say \"You have to wait for now, let's keep walking,\" then give the item after a short wait. Make waits longer slowly ⚑.\n8. **Build up the setting** ⚑: quiet hallway → quiet sidewalk → small store at a quiet time → busy store → parking lot (always holding hands in parking lots until the BCBA says otherwise).\n9. **Fade from hand-holding to walking alongside** only where it is safe and the BCBA agrees ⚑. Go back to hand-holding in any place where the learner leaves.\n10. **Coach caregivers** to use the same reminder, rewards and response to leaving on family outings (Stevenson et al., 2016).",
+      "promptingStrategy": "- One short reminder at the start of each outing (\"Stay with me\" or \"Hand on the cart\") plus a visual reminder if helpful ⚑.\n- Prompt requests (vocal model or guiding the hand to a picture card) when the learner orients to something they want; fade the prompt by waiting a few seconds before giving it (Phillips et al., 2018).\n- Hand-holding or a hand on the cart as physical support, faded only in safe places ⚑.",
+      "errorCorrection": "1. **Leaves the adult:** catch up calmly, with little talk or eye contact ⚑, guide the learner back to where they left, and prompt the request or \"Stay with me\" there (Stevenson et al., 2016).\n2. **Leaving does not get them the thing:** if they ran to an item, they do not get it right then; they can ask for it once they are back and staying close (Phillips et al., 2018; Stevenson et al., 2016). In Call et al. (2011), rewarding staying close worked only when running off was blocked every time; if it paid off even half the time, it continued. This is a BCBA decision ⚑.\n3. **Leaves to get attention (wants to be chased):** keep the response calm and boring, and give lots of attention while the learner is close ⚑.\n4. **Leaves to get away from walking or shopping:** tell the BCBA; teach asking for a break and keep outings short at first ⚑.",
+      "reinforcement": "- Praise and small rewards for every stretch of staying close, made less frequent over time ⚑\n- Quick access to the item the learner asked for (later, after a wait)\n- Attention and conversation while the learner is close\n- A preferred stop at the end of the outing ⚑",
+      "generalization": "- Different adults (parents, therapists, siblings)\n- Different places (sidewalks, parks, stores, malls, parking lots, school hallways)\n- Different times of day and crowd levels\n- Different supports (hand-holding, cart, stroller, walking alongside)\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner stays next to you on walks and in stores (holding your hand, holding the cart, or staying within arm's reach) and asks for things instead of running to them.\n\n### Get ready\n\n- Small rewards to carry with you\n- Picture cards for asking, if the learner uses them\n- Know the rule for today: hand-holding, hand on cart, or arm's reach (your BCBA decides) ⚑\n- Data sheet\n\n### Steps\n\n1. Before you start, say \"Stay with me\" (or \"Hand on the cart\").\n2. Every short stretch they stay close, praise them and give a small reward.\n3. When they look at or move toward something, help them ask for it (\"Ball, please\" or the picture card).\n4. When they ask, let them see or hold it for a moment while staying with you. Later, your BCBA may have you say \"Wait for now\" and give it a little later.\n5. In parking lots, always hold hands. ⚑\n6. Write down how long they stayed close and how many times they left.\n\n### If they get it wrong or don't respond\n\n1. Leaves you: calmly catch up, say little, and walk them back to the spot where they left.\n2. Ran to get something: they don't get it right then. Back with you, help them ask for it.\n3. Seems to want to be chased: stay calm and boring when bringing them back, and give lots of attention when they stay close.\n4. Leaves a lot, or gets upset: tell your BCBA. ⚑\n\n### Rewards\n\n- Praise and a small reward for each stretch of staying close\n- The thing they asked for\n- A fun stop at the end of the trip, if your BCBA set one up ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner stays close for the whole outing with no more than 1 reminder, for 3 outings in a row, with different adults and in different places."
+    },
+    {
+      "id": "prog-stop-and-wait-001",
+      "title": "Stop and wait",
+      "slug": "stop-and-wait",
+      "domain": "Daily Living",
+      "subsection": "Safety",
+      "skillType": [
+        "Instruction following",
+        "Safety",
+        "Delay tolerance"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Listener Responding",
+          "level": "2"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Community"
+        }
+      ],
+      "summary": "Teaches the learner to stop moving right away when an adult says \"Stop!\" and to stay in place, calmly, until the adult says \"Go\" or the wait is over, first in games in a safe space and then on walks and outings.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Walks or moves around on their own",
+        "Responds to their name or a simple instruction at least some of the time",
+        "Has a way to ask for things (words, signs, pictures or a device), or is learning one ⚑",
+        "If the learner runs off often, the BCBA has looked at why (for example, to get to things, to get attention or to get away from tasks) before this program starts ⚑"
+      ],
+      "materials": [
+        "A safe, closed practice space (fenced yard, gym, hallway with doors closed)",
+        "High-value reinforcers kept only for this program ⚑",
+        "Optional: a two-sided wait card (red = wait, green = go) or a visual timer ⚑",
+        "Optional: a picture card for asking for the thing the learner tends to run to ⚑",
+        "Data sheet (stopped within 2 s yes/no, seconds waited), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: the learner stops within 2 seconds of \"Stop!\" and stays in place until released on at least 9 of 10 chances across 3 sessions, with at least 2 different adults, in at least 2 settings outside the practice space.",
+      "targets": [
+        "Stop within 2 seconds when told \"Stop!\" while walking slowly in a safe space",
+        "Stop within 2 seconds when told \"Stop!\" while walking fast or running in a safe space",
+        "Stay in place for 3, then 10, then 30 seconds until told \"Go\" ⚑",
+        "Stop when told \"Stop!\" from farther away (1 m, 3 m, 5 m) ⚑",
+        "Stop on a walk outside or in a store",
+        "Wait without leaving when told \"Wait\" before getting something they want, up to [PLACEHOLDER: BCBA to set] minutes ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Phillips, L. A., Briggs, A. M., Fisher, W. W., & Greer, B. D.",
+          "year": "2018",
+          "title": "Assessing and treating elopement in a school setting",
+          "journal": "TEACHING Exceptional Children",
+          "volume": "50",
+          "issue": "6",
+          "pages": "333–342",
+          "doi": "10.1177/0040059918770663",
+          "pmid": "30147156",
+          "pmcid": "PMC6108583",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30147156/",
+          "role": "Review",
+          "summary": "A practical guide for teachers. It explains why children run off (most often to get to things or attention), how to test this with short trials during the day, and how to teach the child to ask instead. It then teaches waiting with a red (wait) and green (ask) card, starting with a 2-second wait and making it longer after three successes, while the adult blocks running off and calmly guides the child back."
+        },
+        {
+          "authors": "Stevenson, M. T., Ghezzi, P. M., & Valenton, K. G.",
+          "year": "2016",
+          "title": "FCT and delay fading for elopement with a child with autism",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "9",
+          "issue": "2",
+          "pages": "169–173",
+          "doi": "10.1007/s40617-015-0089-5",
+          "pmid": "27606247",
+          "pmcid": "PMC4893030",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27606247/",
+          "role": "Primary study",
+          "summary": "A 9-year-old boy with autism ran into streets and away from his parents to get to things and attention. On neighborhood walks he was taught to ask for what he wanted. Then the adult said \"You have to wait for now, so let's keep walking,\" and the wait before he could get the item grew from about 15 seconds to 5 minutes. Running off dropped to near zero and he learned to wait. Single-child case study."
+        },
+        {
+          "authors": "Fischetti, A. T., Wilder, D. A., Myers, K., Leon-Enriquez, Y., Sinn, S., & Rodriguez, R.",
+          "year": "2012",
+          "title": "An evaluation of evidence-based interventions to increase compliance among children with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "45",
+          "issue": "4",
+          "pages": "859–863",
+          "doi": "10.1901/jaba.2012.45-859",
+          "pmid": "23322942",
+          "pmcid": "PMC3545511",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23322942/",
+          "role": "Primary study",
+          "summary": "Three children with autism (9–11 years) did not follow an instruction to stop playing and put a favorite toy away. Making the task easier helped only one child. The others needed a reward for following the instruction, two-step guidance, or both, and the distance was then increased in small steps. Shows that what works to build following instructions differs between children."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will stop moving within 2 seconds when an adult says \"Stop!\", and will stay in place calmly until the adult says \"Go\" or the wait is over, in safe practice spaces and then in the community.",
+      "teachingProcedure": "1. **Check why the learner runs off, if they do** ⚑. If the learner already darts or runs away, the BCBA looks at what running off gets them (things, attention, a break) before teaching starts, and adds a way to ask for that thing (Phillips et al., 2018; Stevenson et al., 2016). Until then, keep the learner safe with close supervision, hand-holding and secured doors (Phillips et al., 2018).\n2. **Pick one clear instruction** ⚑ (\"Stop!\") and one release word (\"Go!\" or \"OK, let's go\"). Everyone uses the same words. Do not use \"Stop\" for anything else in this program.\n3. **Baseline.** In the safe space, while the learner walks, say \"Stop!\" once and record whether they stop within 2 seconds and how long they stay. Give no help.\n4. **Start as a game in a safe, closed space.** Walk with the learner at a slow pace. Say \"Stop!\" and stop yourself at the same time (a model). The moment the learner stops, praise and give a high-value reinforcer, then say \"Go!\" and keep walking. Keep waits very short (1–2 seconds) at first.\n5. **Use help that is quick and fades** ⚑. If the learner does not stop within 2 seconds, gently stop them with a hand on the shoulder or by holding their hand, say \"Stop\" again, then praise more quietly once they are stopped. Fade the help across trials: hand on shoulder → touch → hand near → no help.\n6. **Give the biggest reward for stopping without help** ⚑. Stopping on the first \"Stop!\" with no help gets the best reinforcer; stopping after help gets brief praise only (Fischetti et al., 2012 found children differed in which kind of reinforcement or guidance they needed, so the BCBA may adjust this).\n7. **Make the stop harder, one change at a time** ⚑: walk faster, then jog; say \"Stop!\" from farther away; say it while the learner is heading toward something they want; mix in other people saying it.\n8. **Make the wait longer.** Once the learner stops reliably, delay the release: 3 seconds, 5, 10, 30. A red/green card or visual timer can show \"wait\" and \"go\" (Phillips et al., 2018) ⚑. Move to the next wait after 3 successes in a row; if the learner moves before release, go back to the last wait they managed (Phillips et al., 2018).\n9. **Teach \"Wait\" before getting things they want** ⚑. When the learner asks for something, sometimes say \"You have to wait for now\" and keep walking or keep working, then give it after the wait. Make waits longer over sessions (Stevenson et al., 2016: about 15 seconds up to 5 minutes; Phillips et al., 2018: 2 seconds up to 10 minutes).\n10. **Move to real places** ⚑: a quiet sidewalk, a store, a parking lot with an adult holding the learner's hand. Keep the learner within reach in real places until the BCBA says otherwise.\n11. **Coach caregivers** to use the same words and rewards, and to practice short \"Stop\" games every day.",
+      "promptingStrategy": "- **Model plus brief physical help**, faded quickly: adult stops at the same time → hand on shoulder → light touch → hand near → no help ⚑.\n- **Visual wait signal** (red/green card or timer) for waiting (Phillips et al., 2018).\n- Practice in a safe space first so that errors are not dangerous; in real places the adult stays within reach and holds hands until the learner meets criterion ⚑.",
+      "errorCorrection": "1. **Keeps moving after \"Stop!\":** gently stop the learner (hand on shoulder or hand-hold), say \"Stop\" once, then try again soon with a slower pace or a shorter distance.\n2. **Leaves before \"Go\":** calmly guide them back to the spot without much talk (Phillips et al., 2018), restart a shorter wait, and give the reward only after a full wait.\n3. **Runs toward something they want:** block safely, guide back, and make sure running off does not get them the item (Phillips et al., 2018; Stevenson et al., 2016). Tell the BCBA ⚑.\n4. **Upset during waits:** shorten the wait and build up more slowly; tell the BCBA if problem behavior happens ⚑.",
+      "reinforcement": "- High-value reinforcers kept just for this program, given right after a stop without help ⚑\n- Praise plus \"Go!\" (getting to move again) after each successful wait\n- The item the learner asked for, after the wait (Stevenson et al., 2016)\n- Thin rewards slowly once the learner stops reliably; keep some praise for stops forever ⚑",
+      "generalization": "- Different adults (parents, therapists, teachers, siblings)\n- Different places (yard, hallway, sidewalk, store, parking lot with hand-holding)\n- Different speeds and distances\n- Different voices and volumes of \"Stop!\" ⚑\n- Waiting in daily routines (before snacks, at the door, at the curb)\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner stops right away when you say \"Stop!\" and stays still until you say \"Go!\" Later, they learn to wait calmly for things they want.\n\n### Get ready\n\n- A safe, closed space to practice (fenced yard, gym, hallway with doors shut)\n- The special rewards your BCBA picked for this program\n- A red/green wait card or timer, if your BCBA uses one\n- Data sheet\n\n### Steps\n\n1. Walk slowly next to the learner.\n2. Say \"Stop!\" once, clearly, and stop yourself too.\n3. When they stop, praise them right away and give the reward.\n4. Wait a moment, then say \"Go!\" and keep walking.\n5. Do this several times. Make it fun, like a game.\n6. When your BCBA says, make it harder: walk faster, say \"Stop\" from farther away, or make the wait longer before \"Go.\"\n7. Write down if they stopped within 2 seconds and how long they waited.\n\n### If they get it wrong or don't respond\n\n1. Doesn't stop: gently stop them with a hand on the shoulder and say \"Stop.\" Try again soon, walking slower.\n2. Moves before \"Go\": calmly bring them back to the spot without much talking, and try a shorter wait.\n3. Runs toward something they want: keep them safe, bring them back, and don't let them get the thing by running. Tell your BCBA. ⚑\n\n### Rewards\n\n- The best reward when they stop on their own, the first time you say \"Stop!\" ⚑\n- Praise and \"Go!\" after waiting\n- The thing they asked for, after the wait\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner stops within 2 seconds and waits until \"Go\" almost every time, with different adults and in places outside the practice space. In real places, keep holding hands until your BCBA says otherwise. ⚑"
+    },
+    {
+      "id": "prog-strangers-001",
+      "title": "Strangers",
+      "slug": "strangers",
+      "domain": "Daily Living",
+      "subsection": "Safety",
+      "skillType": [
+        "Safety",
+        "Discrimination"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Community"
+        }
+      ],
+      "summary": "Teaches the learner what to do when a stranger asks them to go somewhere (say \"No,\" move away to a safe place and tell a trusted adult), and to tell this apart from going with familiar, trusted adults, using behavioral skills training, practice in real places and checks where the learner does not know it is a test.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Follows multi-step instructions and speaks in short sentences, or has a reliable way to say \"No\" and to tell an adult ⚑",
+        "Can tell familiar adults from unfamiliar ones in pictures or in person ⚑",
+        "Stays close to caregivers in public (see Staying close) ⚑",
+        "Family agrees to the program, including checks with adults the learner does not know ⚑"
+      ],
+      "materials": [
+        "Several adult helpers the learner does not know (more men than women) to play strangers ⚑",
+        "Familiar trusted adults chosen by the family",
+        "Optional: short video models of a child saying \"No,\" running to a safe spot and telling an adult",
+        "A list of lure scripts (simple, authority, help, incentive)",
+        "Data sheet (0–4 safety score, affect), pen or app",
+        "Reinforcers identified by a recent preference assessment"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: a score of 4 (said no, moved away, told an adult) on 3 checks in a row with different strangers and lure types in places where the learner does not know it is a test, AND going with familiar trusted adults on matched checks, maintained at a 1-month check.",
+      "targets": [
+        "Say \"No\" when a stranger asks them to come along (simple lure: \"Want to go for a walk?\")",
+        "Move away to a safe spot or toward a trusted adult within a few seconds",
+        "Tell a trusted adult what happened",
+        "Respond safely to an authority lure (\"Your mom told me to pick you up\")",
+        "Respond safely to a help lure (\"Can you help me carry this to my car?\")",
+        "Respond safely to an incentive lure (\"I have toys in my car, want to see?\")",
+        "Go with a familiar trusted adult when they say it's time to go (say \"OK\" and walk with them) ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Gunby, K. V., Carr, J. E., & LeBlanc, L. A.",
+          "year": "2010",
+          "title": "Teaching abduction-prevention skills to children with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "43",
+          "issue": "1",
+          "pages": "107–112",
+          "doi": "10.1901/jaba.2010.43-107",
+          "pmid": "20808500",
+          "pmcid": "PMC2831438",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20808500/",
+          "role": "Primary study",
+          "summary": "Three boys with autism (6–8 years) with strong language skills learned to say \"No,\" run to a safe area and tell an adult when a stranger used one of four kinds of lures. Training used instructions, video and live models, and rehearsal with strangers in 5–10 minute sessions, plus feedback in the moment whenever a check was not perfect. All three learned the skill and kept it 3–7 weeks later; one also showed it in a community setting."
+        },
+        {
+          "authors": "Ledbetter-Cho, K., Lang, R., Davenport, K., Moore, M., Lee, A., O'Reilly, M., Watkins, L., & Falcomata, T.",
+          "year": "2016",
+          "title": "Behavioral skills training to improve the abduction-prevention skills of children with autism",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "9",
+          "issue": "3",
+          "pages": "266–270",
+          "doi": "10.1007/s40617-016-0128-x",
+          "pmid": "27622133",
+          "pmcid": "PMC4999365",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27622133/",
+          "role": "Primary study",
+          "summary": "Four boys with autism (9–12 years) were taught to refuse, move away and tell a familiar adult when strangers used simple, authority, help or incentive lures. Short sessions (5–8 minutes) gave a reason, had the child say the steps, showed a 30-second video model and then practiced on a walk with praise or feedback. Three of four learned the skill, used it in new places with new strangers, and kept it 4 weeks later; one child needed an added reward and only partly improved. The authors warn about refusing harmless strangers and about skills fading."
+        },
+        {
+          "authors": "Levesque-Wolfe, M. A., Rodriguez, N. M., & Niemeier-Beck, J. J.",
+          "year": "2021",
+          "title": "Consideration of both discriminated and generalized responding when teaching children with autism abduction prevention skills",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "14",
+          "issue": "2",
+          "pages": "396–409",
+          "doi": "10.1007/s40617-020-00541-9",
+          "pmid": "34150455",
+          "pmcid": "PMC8149552",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34150455/",
+          "role": "Primary study",
+          "summary": "Three boys with autism (4–5 years) were taught to say \"No,\" run and tell a familiar adult when a stranger used a lure. Training with instructions, videos and rehearsal worked for one child; the other two needed practice with many strangers in four new places. Then all three also ran from familiar adults who asked them to come along. Sorting pictures of strangers and familiar people did not fix this; live practice with both kinds of adults and feedback did, and it lasted 3 months, though checks in stores were mixed."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "When a stranger asks the learner to go somewhere with them, the learner will say \"No,\" move away to a safe place and tell a trusted adult. When a familiar trusted adult asks the learner to come along, the learner will go with them.",
+      "teachingProcedure": "1. **Plan with the family** ⚑. Agree on who counts as a trusted adult the learner may go with, which adult they should tell, the words for the safety response, and how checks with unfamiliar adults will be run safely (Levesque-Wolfe et al., 2021 started because parents worried the child would run from all adults).\n2. **Recruit \"strangers\"** ⚑: adults the learner has never met, in street clothes, mostly men (Levesque-Wolfe et al., 2021 aimed for at least 75% men). Use each stranger only once or twice so they stay strangers.\n3. **Baseline checks in a real setting** (Gunby et al., 2010; Ledbetter-Cho et al., 2016). The learner is with a trusted adult who is nearby but busy. A stranger walks up, gives one lure and waits about 10 seconds. If the learner starts to go, the stranger walks a few steps and then makes an excuse to leave (\"Never mind, maybe later\") (Levesque-Wolfe et al., 2021). Score 0–4: 0 went with the stranger; 1 did not go but did none of the steps; 2 said no; 3 said no and moved away; 4 said no, moved away and told an adult (Levesque-Wolfe et al., 2021). Also check familiar adults the same way.\n4. **Make sure \"the adult walks away\" is not a signal** (Levesque-Wolfe et al., 2021). On other days, have the trusted adult step away briefly with no stranger coming, so a test isn't predictable.\n5. **Behavioral skills training** (Gunby et al., 2010; Ledbetter-Cho et al., 2016; Levesque-Wolfe et al., 2021), in short sessions:\n   - **Instructions:** give a reason (\"Some people trick kids into leaving\") and the rule: \"Say 'No,' run away and tell [trusted adult].\" Have the learner say the rule back.\n   - **Model:** show a short video or live model of the full response, plus examples of wrong responses for the learner to judge (\"Did she say no, run away and tell?\") (Levesque-Wolfe et al., 2021).\n   - **Rehearsal and feedback:** an adult plays a stranger and gives each lure type. Praise a full response; after an error, the trusted adult models and guides the response, and the lure is given again until the learner does it alone.\n6. **Feedback in the moment (in situ training)** (Gunby et al., 2010; Levesque-Wolfe et al., 2021). If a check scores below 4, the trainer comes over right away and has the learner practice the full response several times in that place. Levesque-Wolfe et al. ran this practice in different places from the checks, with many strangers, which helped the skill carry over.\n7. **Teach the difference between strangers and trusted adults** (Levesque-Wolfe et al., 2021). Teaching only the stranger response led children to run from familiar adults too. Mix live practice with strangers (say \"No,\" run, tell) and familiar trusted adults (say \"OK,\" walk with them), with feedback on both. Picture sorting alone did not help ⚑.\n8. **Use all four lure types** (simple, authority, help, incentive) and many strangers, places and times (Gunby et al., 2010; Ledbetter-Cho et al., 2016).\n9. **Add rewards if praise is not enough** ⚑ (Ledbetter-Cho et al., 2016 added a preferred item for one child).\n10. **Watch for fear or worry** (Levesque-Wolfe et al., 2021 measured facial expressions; no crying was seen) and for avoiding harmless people such as store workers or police officers (Ledbetter-Cho et al., 2016) ⚑. Tell the BCBA if either happens.\n11. **Check again later** ⚑. Skills can fade (Ledbetter-Cho et al., 2016), so run new checks and short booster practice every few months.",
+      "promptingStrategy": "- Spoken rule plus video or live model during training (Gunby et al., 2010; Ledbetter-Cho et al., 2016).\n- During rehearsal, the trusted adult gives a model and physical guidance (for example, guiding the learner away and toward them) after an error, then repeats the lure until the learner responds alone (Levesque-Wolfe et al., 2021).\n- No prompts during checks; feedback comes right after (Gunby et al., 2010).",
+      "errorCorrection": "1. **Goes with the stranger or does not say no:** the trainer comes over right away, praises any part done correctly, describes the right response and has the learner practice it several times in that spot (Gunby et al., 2010).\n2. **Says no but does not tell an adult:** practice the \"tell\" step again, with the trusted adult prompting \"Tell me what happened\" and then fading that prompt ⚑.\n3. **Runs from a familiar trusted adult:** run more mixed practice with familiar adults (say \"OK\" and walk with them), with feedback (Levesque-Wolfe et al., 2021).\n4. **Seems scared or upset:** stop, comfort, and tell the BCBA ⚑.",
+      "reinforcement": "- Strong, specific praise from the trusted adult when the learner tells them (\"Thanks for telling me! You said no and came to find me.\")\n- A preferred item after a full response, if praise alone is not enough (Ledbetter-Cho et al., 2016) ⚑\n- During checks, the trusted adult simply thanks the learner for telling (Levesque-Wolfe et al., 2021)",
+      "generalization": "- Many strangers, mostly men, of different ages and looks (Levesque-Wolfe et al., 2021)\n- All four lure types (Gunby et al., 2010; Ledbetter-Cho et al., 2016)\n- Different places (clinic, playground, park, store, neighborhood)\n- Different trusted adults\n- Checks where the learner does not know it is a test, and maintenance checks at 1 and 3 months, then [PLACEHOLDER: intervals] ⚑",
+      "simplifiedProtocol": "### What you're teaching\n\nIf a stranger asks the learner to come with them, the learner says \"No,\" gets away, and tells a trusted adult. If a familiar trusted adult says it's time to go, the learner goes with them.\n\n### Get ready\n\n- The list of trusted adults from the family\n- Adults the learner doesn't know to play strangers (your BCBA arranges this) ⚑\n- The lure scripts\n- Rewards\n- Data sheet\n\n### Steps\n\n1. Tell the learner the rule: \"If someone you don't know asks you to go with them, say 'No,' run away, and tell [trusted adult].\" Have them say the rule back.\n2. Show a video or act it out so they see what to do.\n3. Practice: an adult pretends to be a stranger and asks them to come along. The trusted adult stands nearby.\n4. When they say no, run to the trusted adult, and tell, give big praise.\n5. If they make a mistake, show them again and help them do it, then try again.\n6. Also practice with familiar trusted adults saying \"Let's go.\" The learner says \"OK\" and goes with them.\n7. Your BCBA will set up surprise checks with real strangers. During checks, don't remind the learner. If they tell you, say \"Thanks for telling me!\"\n8. Write down the score for each try.\n\n### If they get it wrong or don't respond\n\n1. Goes with the stranger or doesn't say no: go to them right away, calmly show the right steps, and practice a few times right there.\n2. Says no but doesn't tell you: ask \"What happened?\" and praise them for telling.\n3. Runs from a familiar trusted adult: practice more with familiar adults.\n4. Seems scared or upset: stop, comfort them, and tell your BCBA. ⚑\n\n### Rewards\n\n- Big praise when they tell you what happened\n- A favorite item after doing all the steps, if your BCBA adds it ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does all the steps with strangers on several surprise checks in a row, still goes with familiar trusted adults, and keeps doing it a month later."
     },
     {
       "id": "prog-toilet-training-001",
