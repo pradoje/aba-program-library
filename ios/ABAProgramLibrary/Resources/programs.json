@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": "35bc5287c67d",
+  "contentVersion": "52d1b8b5fcee",
   "programs": [
     {
       "id": "prog-answering-wh-questions-001",
@@ -6678,6 +6678,116 @@
       "simplifiedProtocol": "### What you're teaching\n\nThe learner does more and more of their own bath or shower: washing every body part and their hair, rinsing and drying off.\n\n### Get ready\n\n- Safety: an adult always checks the water temperature and stays within reach. Non-slip mat. ⚑\n- Soap, washcloth, shampoo, towel, clean clothes\n- Your BCBA's written step list, and pictures or a short video if used\n- Data sheet (one line per step), a reward for after the bath\n- Know the family's words for body parts and their rules for private areas ⚑\n\n### Steps\n\nThe steps: get in safely, wet body, soap on cloth, wash each body part in order, wash hair (wet, shampoo, scrub, rinse), rinse all soap off, water off, get out safely, dry off, hang up towel, get dressed.\n\n1. At bath time, say \"Time for your bath. Wash yourself.\"\n2. For each step, wait about 5 seconds. If they don't start, give the next bit of help:\n   - Say \"What's next?\" or point to the picture.\n   - Tell them the step (\"Wash your legs\").\n   - Show them.\n   - Guide their hands to start, then let them finish.\n3. For private areas, use as little hands-on help as possible and follow the family's rules. ⚑\n4. Write down each step: on their own, or what help you gave.\n5. If your BCBA set up breaks: give a short break (about 15 seconds) after each step they do when asked. ⚑\n6. Over time, step back: beside the tub, then nearby, as your BCBA and the family decide is safe. ⚑\n\n### If they get it wrong or don't respond\n\n1. Missed a body part: point to it and help them wash there.\n2. Soap left on: say \"Rinse again\" and point.\n3. Crying, hitting or trying to get out: follow your BCBA's plan. Don't end the bath because of it unless someone could get hurt. ⚑\n4. Very upset by water on the face or head: tell your BCBA. ⚑\n\n### Rewards\n\n- Short praise after each step (\"Great job washing your arms!\")\n- Something they like right after the bath\n- Short breaks for each step done when asked, if your BCBA set that up ⚑\n- Over time, being clean and the next fun thing are the reward ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every step alone (with you just watching for safety) on 3 baths in a row, then with another caregiver."
     },
     {
+      "id": "prog-cups-and-utensils-001",
+      "title": "Cups and utensils",
+      "slug": "cups-and-utensils",
+      "domain": "Daily Living",
+      "subsection": "Mealtime",
+      "skillType": [
+        "Self-care",
+        "Chaining",
+        "Fine motor"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Personal"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Motor Skills",
+          "subdomain": "Fine Motor"
+        }
+      ],
+      "summary": "Teaches the learner to drink from an open cup and to eat with a spoon and fork on their own, using short task analyses, guidance that fades from the last step backward, and praise and preferred items for using the cup or utensil during real meals.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Already eats some foods by mouth safely, with no swallowing concerns ⚑ (check with the learner's doctor or feeding team if there is any history of choking, gagging or a feeding disorder)",
+        "Sits at a table for a short meal or snack, with help if needed (see Staying at the table)",
+        "Brings a hand or finger food to the mouth",
+        "Grasps a thick-handled object"
+      ],
+      "materials": [
+        "The learner's usual meal or snack foods (thick foods that stay on a spoon, like yogurt or applesauce, and soft pieces that are easy to stab, like banana)",
+        "Spoon and fork, with thick or built-up handles at first if helpful ⚑",
+        "Small open cup, filled with only a small amount of liquid at first ⚑",
+        "Bowl with sides or a plate with a lip; non-slip mat",
+        "Bib or napkin, cloth for spills",
+        "Written task analysis for each utensil",
+        "Data sheet (step-by-step task analysis, or percent of bites with the utensil), pen or app",
+        "Reinforcers identified by a recent preference assessment"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: every step of the cup or utensil task analysis done with no help on 3 consecutive meals, and at least 90% of bites (or drinks) during a typical meal taken with the utensil or open cup with little spilling ⚑ (O'Brien et al., 1972 measured the percent of bites eaten correctly with a spoon).",
+      "targets": [
+        "Drink from an open cup held with two hands, then one hand, and put it back on the table",
+        "Scoop thick foods with a spoon and bring the spoon to the mouth",
+        "Scoop runnier foods (cereal with milk, soup) with a spoon ⚑",
+        "Stab soft food pieces with a fork and bring the fork to the mouth",
+        "Use a fork for harder or smaller pieces ⚑",
+        "Use a napkin to wipe the mouth and hands",
+        "Spread with a butter knife ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "O'Brien, F., Bugle, C., & Azrin, N. H.",
+          "year": "1972",
+          "title": "Training and maintaining a retarded child's proper eating",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "5",
+          "issue": "1",
+          "pages": "67–72",
+          "doi": "10.1901/jaba.1972.5-67",
+          "pmid": "16795321",
+          "pmcid": "PMC1310727",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16795321/",
+          "role": "Primary study",
+          "summary": "A 6-year-old with profound intellectual disability ate with her hands. Staff split spoon use into six steps (grasp spoon, scoop, lift, bring to mouth, take the food, put the spoon back) and guided her hand through every bite, removing guidance from the last steps backward after she did a step correctly three times in a row. She learned the steps within a few meals but only kept using the spoon while staff also stopped and wiped her hand whenever she reached for food with it; when that stopped, she went back to her hands. The authors concluded that learning the skill and keeping it up during meals may need separate plans. One child, older wording and procedures."
+        },
+        {
+          "authors": "Peterson, K. M., Volkert, V. M., & Zeleny, J. R.",
+          "year": "2015",
+          "title": "Increasing self-drinking for children with feeding disorders",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "48",
+          "issue": "2",
+          "pages": "436–441",
+          "doi": "10.1002/jaba.210",
+          "pmid": "25931021",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25931021/",
+          "role": "Primary study",
+          "summary": "Two young children with feeding disorders, coached with their mothers by telehealth, did not drink from an open cup on their own. When drinking from the cup within a few seconds earned praise and about 30 s with a preferred toy, self-drinking rose for both children, fell when the toy was removed, and rose again when it came back. No cup-holding-at-the-lips or other escape-extinction step was needed during this treatment, although both children had earlier feeding treatment."
+        },
+        {
+          "authors": "Slocum, S. K., & Tiger, J. H.",
+          "year": "2011",
+          "title": "An assessment of the efficiency of and child preference for forward and backward chaining",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "44",
+          "issue": "4",
+          "pages": "793–805",
+          "doi": "10.1901/jaba.2011.44-793",
+          "pmid": "22219530",
+          "pmcid": "PMC3251282",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22219530/",
+          "role": "Primary study",
+          "summary": "Four 10–12-year-olds with learning or attention difficulties learned movement sequences by forward and by backward chaining. Both methods worked with small, inconsistent differences, and children chose both about equally. The tasks were arbitrary movement sequences, not eating."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will drink from an open cup and eat with a spoon and fork during meals and snacks, with little spilling and without adult help.",
+      "teachingProcedure": "1. **Check safety first** ⚑. Confirm with caregivers (and the learner's doctor or feeding team where needed) that the learner eats and drinks safely. If the learner has a feeding disorder, gags, chokes or refuses most foods, stop and refer to a feeding specialist before running this program ⚑.\n2. **Pick the first target** ⚑. A common order is open cup with a little liquid, spoon with thick foods, fork with soft pieces, then spoon with runnier foods and fork with harder foods. Teach one utensil at a time.\n3. **Write a short task analysis.** For a spoon: pick up the spoon, scoop, lift, bring to the mouth, take the food off, put the spoon down (O'Brien et al., 1972 used six steps like these). For a cup: pick up with both hands, bring to the lips, tip, sip, put the cup down.\n4. **Baseline.** During a normal meal, put the utensil or cup in place and say \"Time to eat\" (or \"Get a drink\"). Record which steps the learner does without help and the percent of bites or drinks taken with the utensil or cup.\n5. **Set up for success** ⚑: a non-slip mat, a bowl with sides, thick-handled utensils, foods that stay on the spoon, and a cup with only a little liquid. Teach during real meals or snacks when the learner is hungry, not right after eating.\n6. **Teach with guidance that fades from the end** ⚑. Guide the learner's hand through all the steps. Once the learner does the last step (for example, putting the spoon down, or taking the food off the spoon) on their own 3 times in a row, stop helping on that step and fade help on the step before it (O'Brien et al., 1972). Backward and forward chaining both work (Slocum & Tiger, 2011).\n7. **Reinforce using the cup or utensil, not just finishing** ⚑. Praise each bite taken with the utensil. For the cup, praise plus a short turn with a preferred toy or activity right after each drink from the open cup helped children with feeding difficulties start drinking on their own (Peterson et al., 2015).\n8. **Plan for keeping the skill** ⚑. Learning the steps may not be enough: in O'Brien et al. (1972) the child knew how to use the spoon but went back to her hands unless eating with her hands was stopped. Here, use a gentle redirect to the utensil (see Error correction) and keep reinforcing utensil use. Any plan to block or interrupt hand eating needs BCBA approval ⚑.\n9. **Run during every meal and snack** where possible, with all caregivers using the same steps.\n10. **Review data every few meals** and adjust food, utensil, step size or reinforcer for any step that is not improving ⚑.",
+      "promptingStrategy": "- **Hand-over-hand from behind or beside the learner** for new steps, moving to a light touch at the wrist, then the elbow, then a point (most-to-least) ⚑.\n- **Fade from the end of the chain first**, so the learner finishes each bite on their own (O'Brien et al., 1972).\n- **Model** with your own spoon or cup, sitting beside the learner.\n- Keep words short (\"Spoon\", \"Cup\") and avoid repeating instructions during guidance.",
+      "errorCorrection": "1. **Reaches for food with fingers (when a utensil is the target):** gently block or redirect the hand to the utensil and help them finish the bite with it ⚑. Do not remove the plate or end the meal.\n2. **Spills or tips the cup:** stay calm, wipe it up, refill with a small amount, and help with the step that went wrong.\n3. **Same step wrong twice in a row:** give more help on that step for the next few bites.\n4. **Pushes the utensil or cup away, cries or refuses to eat:** do not force the utensil, cup or food; make the task easier (more help, thicker food, less liquid) and tell the BCBA ⚑. This program does not use escape extinction.",
+      "reinforcement": "- Short, specific praise right after each bite or drink with the utensil or cup (\"Nice spoon eating!\")\n- A short turn with a preferred toy or activity after drinks from the open cup, at first (Peterson et al., 2015) ⚑\n- Eating the food itself is part of the reward; let the learner take the next bite soon after\n- Fade extra reinforcers as utensil use becomes the usual way the learner eats ⚑",
+      "generalization": "- Different spoons, forks and cups, including ones used at school, restaurants and relatives' homes\n- Different foods and textures\n- Breakfast, lunch, dinner and snacks; home, school and community\n- Different caregivers using the same steps\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner drinks from an open cup and eats with a spoon and fork by themselves at meals.\n\n### Get ready\n\n- The learner's food (thick foods like yogurt for spoons, soft pieces like banana for forks)\n- Spoon, fork, small cup with only a little drink in it\n- Bowl with sides, non-slip mat, napkin\n- Your BCBA's written step list\n- Data sheet, praise and a reward\n\n### Steps\n\n1. Teach during a real meal or snack when they are hungry.\n2. Put the spoon, fork or cup in place and say \"Time to eat\" or \"Get a drink.\"\n3. Help their hand through the steps from behind or beside them. Your BCBA will tell you which steps they do alone and which you help with; usually you stop helping on the last step first. ⚑\n4. Praise right away after each bite or drink they take with the spoon, fork or cup.\n5. Give the extra reward your BCBA picked after drinks from the cup, if there is one. ⚑\n6. Write down each step (on their own, or what help you gave) and how many bites were with the utensil.\n\n### If they get it wrong or don't respond\n\n1. Grabs food with fingers: gently guide the hand back to the spoon or fork and help them finish that bite with it. ⚑\n2. Spills: stay calm, wipe it up, add a little more, and help with that step.\n3. Pushes it away, cries or won't eat: never force the food, cup or spoon. Make it easier and tell your BCBA. ⚑\n\n### Rewards\n\n- Quick praise after every bite or drink with the utensil or cup\n- A short turn with a favorite toy after cup drinks, if your BCBA says so ⚑\n- The food itself and getting the next bite\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner uses the spoon, fork or cup alone for almost every bite at 3 meals in a row with little spilling."
+    },
+    {
       "id": "prog-fasteners-001",
       "title": "Fasteners",
       "slug": "fasteners",
@@ -7336,6 +7446,111 @@
       "simplifiedProtocol": "### What you're teaching\n\nThe learner blows their nose into a tissue, throws it away, and covers coughs and sneezes with a tissue or their elbow.\n\n### Get ready\n\n- Tissues and a trash can\n- For nose-blowing practice: cotton balls and a piece of stiff cardboard\n- Hand sanitizer or a sink\n- Data sheet, praise and small rewards\n\n### Steps\n\nNose blowing (practice about 10 tries a session, mixed between other lessons):\n\n1. Hold the cardboard flat in front of their face with a cotton ball on it. Show them first, then let them try. It counts when the cotton ball blows off.\n2. Go through the steps one at a time. Move to the next step only when your BCBA says so (for example after 3 good days). ⚑\n   - Cardboard at the chin, blow through the mouth (\"Blow\").\n   - Cardboard at the lips, blow through the mouth.\n   - Cardboard above the mouth, mouth closed, blow through the nose (\"Blow your nose\"). This one is hardest.\n   - Same, with a tissue pressing one side of the nose.\n   - Same, pressing the other side.\n3. Then practice with just a tissue: press one side, blow, wipe, throw it away.\n\nCoughs and sneezes:\n\n4. Show them how to cover a cough or sneeze with a tissue or the inside of the elbow. Practice with pretend coughs.\n5. At real coughs and sneezes, help them cover. Then help them clean their hands. ⚑\n6. When their nose is runny, say \"Your nose is running\" and help them get a tissue. Over time, just point, then say nothing. ⚑\n\n### If they get it wrong or don't respond\n\n1. Blows through the mouth on a nose step: show them again and try again.\n2. Covers the whole nose: guide their finger to press just one side.\n3. Doesn't cover a cough or sneeze: calmly show the elbow cover and practice once.\n4. Leaves a tissue out: point to the trash.\n5. Upset or pulls away: go back to an easier step and tell your BCBA. ⚑\n\n### Rewards\n\n- Praise each success (\"You blew it with your nose!\")\n- A small reward after a set of tries or a real nose blow ⚑\n- Praise every covered cough or sneeze at first, then less often ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner blows into a tissue with one side pressed, without the cotton ball, for 3 days in a row, and covers most coughs and sneezes without help, with more than one adult."
     },
     {
+      "id": "prog-staying-at-the-table-001",
+      "title": "Staying at the table",
+      "slug": "staying-at-the-table",
+      "domain": "Daily Living",
+      "subsection": "Mealtime",
+      "skillType": [
+        "Self-care",
+        "Tolerance"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Personal"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Coping Skills"
+        }
+      ],
+      "summary": "Builds how long the learner stays seated at the table for meals and snacks, starting from a short time they can already manage, with a visual timer, praise and small rewards for sitting, a way to ask for a break or say \"all done,\" and a gradual increase toward a typical family meal.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Sits in a chair for at least a short time (for example, 30 seconds to 1 minute) during a preferred activity",
+        "Has a way to ask for a break or say \"all done\" (words, sign, picture or device), or is learning one ⚑",
+        "Eats safely by mouth; no medical feeding concerns ⚑"
+      ],
+      "materials": [
+        "A chair that fits the learner (feet supported on the floor or a footrest) ⚑",
+        "Visual timer or \"first–then\" card ⚑",
+        "\"All done\" and \"break\" cards or device buttons, if the learner uses them",
+        "Preferred foods and drinks for the meal",
+        "Small rewards for sitting (praise, tokens, a favorite bite or activity after the meal)",
+        "Data sheet (minutes seated, number of times out of seat), pen or app",
+        "Reinforcers identified by a recent preference assessment"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: the learner stays seated until the meal ends, for a meal length the family chooses (for example, 15–20 minutes), leaving the seat no more than once, on 3 consecutive meals across at least two caregivers.",
+      "targets": [
+        "Sit at the table until a short timer ends at snack time",
+        "Sit through a whole snack",
+        "Sit through a whole family meal of a set length ⚑",
+        "Ask for a break or say \"all done\" instead of leaving the table",
+        "Wait at the table for food to be served ⚑",
+        "Ask to be excused and push in the chair at the end of the meal",
+        "Stay seated at school lunch and at a restaurant"
+      ],
+      "sources": [
+        {
+          "authors": "Sharp, W. G., Burrell, T. L., Berry, R. C., Stubbs, K. H., McCracken, C. E., Gillespie, S. E., & Scahill, L.",
+          "year": "2019",
+          "title": "The Autism Managing Eating Aversions and Limited Variety Plan vs parent education: A randomized clinical trial",
+          "journal": "The Journal of Pediatrics",
+          "volume": "211",
+          "pages": "185–192.e1",
+          "doi": "10.1016/j.jpeds.2019.03.046",
+          "pmid": "31056202",
+          "pmcid": "PMC6661002",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31056202/",
+          "role": "Primary study",
+          "summary": "Thirty-eight autistic children aged 3 to 8 with moderate picky eating were randomly assigned to a 10-session parent group (MEAL Plan) or general autism education. Among other things, MEAL Plan taught parents to structure meals, including having the child remain seated at the table, and to use praise and attention for good mealtime behavior, with coached practice meals. Mealtime problem behavior (a scale that includes not staying seated) dropped more in the MEAL Plan group. A small pilot trial; parents knew which group they were in."
+        },
+        {
+          "authors": "Burrell, T. L., Scahill, L., Nuhu, N., Gillespie, S., & Sharp, W.",
+          "year": "2023",
+          "title": "Exploration of treatment response in parent training for children with autism spectrum disorder and moderate food selectivity",
+          "journal": "Journal of Autism and Developmental Disorders",
+          "volume": "53",
+          "issue": "1",
+          "pages": "229–235",
+          "doi": "10.1007/s10803-021-05406-w",
+          "pmid": "35032300",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35032300/",
+          "role": "Primary study",
+          "summary": "A follow-up look at the 19 children in the MEAL Plan group. Not staying seated until the meal was finished was one of the two most common mealtime problems at the start (about two thirds of children). It improved during treatment in both children who responded well and those who did not, and most children who responded well were sitting through meals by the end. The authors suggest that sitting at the table and calmer meals may need to come before work on new foods. Small sample, parent-report measure."
+        },
+        {
+          "authors": "Peterson, K. M., Volkert, V. M., & Zeleny, J. R.",
+          "year": "2015",
+          "title": "Increasing self-drinking for children with feeding disorders",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "48",
+          "issue": "2",
+          "pages": "436–441",
+          "doi": "10.1002/jaba.210",
+          "pmid": "25931021",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25931021/",
+          "role": "Primary study",
+          "summary": "Two young children with feeding disorders began drinking from an open cup when each drink earned praise and about 30 s with a preferred toy, showing that short, immediate rewards for a mealtime behavior can work without forcing. Cited here only as support for rewarding a target mealtime behavior right away; it did not study sitting."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will stay seated at the table for the whole of a meal or snack of a length the family chooses, and will ask for a break or say \"all done\" rather than leaving.",
+      "teachingProcedure": "1. **Find out why the learner leaves the table** ⚑. Ask caregivers and watch a few meals: does the learner leave to get attention, to play, to get away from certain foods, because the chair is uncomfortable, or when they are full? Let the BCBA decide whether a full functional assessment is needed ⚑.\n2. **Fix the setting first** ⚑: a chair that fits with feet supported, toys and screens out of sight (unless the plan uses them as a reward), foods the learner likes on the plate, regular meal times and less snacking before meals (Sharp et al., 2019 taught parents to structure meals this way).\n3. **Baseline.** Time how long the learner stays seated at several meals or snacks before getting up, and count how often they leave.\n4. **Start short** ⚑. Set the first sitting goal a little under the learner's usual time (for example, if they usually sit 2 minutes, start at 90 seconds), so they succeed. Use a visual timer and say \"Sit until the timer beeps, then you're all done.\"\n5. **Praise sitting often** ⚑. Give short praise or attention every so often while the learner is seated and eating calmly (\"Nice sitting!\"), not only at the end (Sharp et al., 2019 used praise and attention for good mealtime behavior).\n6. **End with a reward when the timer goes off** while the learner is still seated: they may say \"all done\" and leave for a preferred activity, or earn a token ⚑.\n7. **Teach a way to leave politely** ⚑. Prompt the learner to say, sign or touch \"all done\" or \"break\" before getting up. At first, honor it right away; later the BCBA may ask for a short wait or one more bite first ⚑.\n8. **Increase the time slowly** ⚑. After [PLACEHOLDER: e.g., 3] successful meals in a row, add a little time (for example, 30–60 seconds, or 10–20%). If the learner leaves the table at two meals in a row, go back to the last time that worked.\n9. **Work toward the family's meal length** and real family meals, with other people at the table.\n10. **Coach caregivers** to use the same timer, praise and rules at every meal (Sharp et al., 2019 used coached practice meals).\n11. **Review data weekly** and adjust the time step, rewards or setting ⚑.",
+      "promptingStrategy": "- **Visual timer** and a \"first–then\" card (\"first sit, then play\") ⚑.\n- **Brief verbal reminder** (\"Sitting\") with a gesture to the chair before the learner gets up, if you see them start to leave ⚑.\n- **Prompt the \"all done\" or \"break\" request** with a model or by pointing to the card, then fade.\n- Avoid holding the learner in the chair ⚑.",
+      "errorCorrection": "1. **Starts to get up:** give a short reminder (\"Sitting, the timer's almost done\") and point to the timer.\n2. **Leaves the table:** stay calm and give little attention; say once \"Come sit to eat\" and hold the meal at the table. Do not bring food or toys to the learner away from the table ⚑. If they come back, praise sitting.\n3. **Does not come back:** the meal may end for that time, following the plan the BCBA and family agree on ⚑. Do not force the learner back into the chair.\n4. **Leaves twice in a row at the same time goal:** make the next goal shorter.\n5. **Problem behavior (crying, hitting, throwing):** follow the learner's behavior plan and tell the BCBA ⚑.",
+      "reinforcement": "- Frequent, short praise while seated and eating calmly\n- Leaving the table for a preferred activity when the timer ends (a natural reward)\n- Tokens toward a small reward after the meal, if needed ⚑\n- Fade tokens and extra rewards as sitting through meals becomes routine ⚑",
+      "generalization": "- Breakfast, lunch, dinner and snacks\n- Home, school lunch, relatives' homes and restaurants\n- Different chairs, tables and caregivers\n- With more people and more noise at the table\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner stays sitting at the table for the whole meal or snack, and asks for a break or says \"all done\" instead of getting up.\n\n### Get ready\n\n- A chair that fits, with their feet on the floor or a footrest\n- Visual timer and a \"first sit, then play\" card\n- \"All done\" or \"break\" card or button, if they use one\n- Foods they like on the plate\n- Toys and screens out of sight\n- Data sheet and rewards\n\n### Steps\n\n1. Set the timer for the time your BCBA says. Start short so they can do it. ⚑\n2. Say \"Sit until the timer beeps, then you're all done.\"\n3. While they sit and eat calmly, praise them often (\"Nice sitting!\").\n4. If they look like they are about to get up, point to the timer: \"Almost done.\"\n5. Help them say, sign or touch \"all done\" or \"break\" before they get up.\n6. When the timer beeps and they are still sitting, praise them and let them go play.\n7. Write down how long they sat and how many times they got up.\n8. When they do well for the number of meals your BCBA says, the timer gets a little longer. ⚑\n\n### If they get it wrong or don't respond\n\n1. Gets up: stay calm, say once \"Come sit to eat,\" and keep the food at the table. Don't bring food or toys to them away from the table.\n2. Comes back: praise sitting.\n3. Doesn't come back: follow the plan your BCBA gave you. Never force them into the chair. ⚑\n4. Gets up twice in a row at the same time: tell your BCBA so the time can be made shorter.\n\n### Rewards\n\n- Praise often while they sit\n- Going to play when the timer beeps\n- Tokens for a small reward after the meal, if your BCBA uses them ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner sits through the whole family meal, getting up no more than once, at 3 meals in a row with different adults."
+    },
+    {
       "id": "prog-toilet-training-001",
       "title": "Toilet Training (Urination, Daytime)",
       "slug": "toilet-training",
@@ -7526,6 +7741,108 @@
       "reinforcement": "- Short, specific praise after each step done correctly (\"Nice brushing the top!\")\n- Optional tokens after each correct step, traded for a preferred item at the end (Horner & Keilitz, 1975 traded 5 tokens for sugarless gum) ⚑. Avoid sugary food rewards around brushing ⚑.\n- Esposito et al. (2024) varied reinforcers and moved to a token system and a thinner schedule once steps were independent ⚑.\n- Over time, a clean mouth and moving on to the next activity take over ⚑",
       "generalization": "- Home (morning and bedtime) as well as school or clinic\n- Different caregivers using the same steps and prompts\n- Different toothbrushes (manual, electric), toothpastes, cups and sinks\n- Travel or overnight settings\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑\n- Share progress with the learner's dentist if the family wishes ⚑",
       "simplifiedProtocol": "### What you're teaching\n\nThe learner brushes their teeth on their own: gets the brush ready, brushes every part of the mouth, spits, rinses and cleans up.\n\n### Get ready\n\n- Toothbrush, toothpaste, cup, towel or tissue (step stool if needed)\n- Your BCBA's written step list for this learner\n- Picture steps by the sink, or a short video, if used\n- A timer or song for brushing time\n- Data sheet (one line per step), praise, tokens or a reward (not sugary food) ⚑\n\n### Steps\n\nThe steps: water on, wet brush, cap off, toothpaste on, cap on, brush outsides, brush tops (biting parts), brush insides, spit, rinse (sip, swish, spit), wipe mouth, rinse brush and sink, water off, put things away.\n\n1. At brushing time, say \"Brush your teeth.\"\n2. For each step, wait about 5 seconds. If they don't start, give the next bit of help:\n   - Say \"What's next?\" or point to the picture.\n   - Tell them the step (\"Put the cap on\").\n   - Show them while you say it.\n   - Guide their hands to start, then let them finish.\n3. Use the timer or song so each part of the mouth gets brushed (about 30 seconds each). ⚑\n4. If they already do some steps in their own order, and it works, let them. ⚑\n5. Write down each step: on their own, or what help you gave.\n6. If a step is stuck (often spitting or brushing the sides), your BCBA may have you practice it on its own. ⚑\n\n### If they get it wrong or don't respond\n\n1. Wrong step, playing, or no start: give the next level of help right away.\n2. Missed part of the mouth: point to it and help them brush there.\n3. Still not done after guiding twice: finish it with them and move on.\n4. Gagging, crying or pushing the brush away: stop that step, give a short break, tell your BCBA. ⚑\n\n### Rewards\n\n- Short praise after each step (\"Nice brushing the top!\")\n- Tokens for steps, traded for something they like at the end, if used ⚑\n- No sugary treats as rewards ⚑\n- Over time, a clean mouth and the next fun thing are the reward ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every step alone in 2 of 3 sessions in a row, then at home with a caregiver."
+    },
+    {
+      "id": "prog-trying-new-foods-001",
+      "title": "Trying new foods",
+      "slug": "trying-new-foods",
+      "domain": "Daily Living",
+      "subsection": "Mealtime",
+      "skillType": [
+        "Self-care",
+        "Tolerance"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Personal"
+        }
+      ],
+      "summary": "Helps a learner with mild to moderate picky eating accept and eat new foods through small, gradual steps (from having the food nearby to tasting and eating it), \"first a small bite of the new food, then a bite of a favorite\", praise and rewards, without forcing food.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Eats safely by mouth; no choking, swallowing or medical feeding concerns ⚑ (the learner's doctor or feeding team has said it is safe to work on new foods)",
+        "Eats at least a few foods from more than one food group; this program is not for learners who refuse whole food groups, are losing weight or rely on supplements ⚑",
+        "Sits at the table for a short snack (see Staying at the table)"
+      ],
+      "materials": [
+        "A list of foods the learner eats now and foods the family wants to add (from caregivers and a few days of food records)",
+        "New (target) foods cut into small bites, about the size of a pea at first ⚑",
+        "Favorite foods in small pieces",
+        "Plates, napkin, a small \"all done\" or \"no thank you\" bowl or napkin for foods put back",
+        "Written step list (hierarchy) for each target food",
+        "Tokens or a visual \"first–then\" card, if used",
+        "Data sheet (highest step reached, bites eaten), pen or app",
+        "Reinforcers identified by a recent preference assessment"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: the learner eats a full small portion of a target food at the table, without problem behavior, on 3 consecutive sessions, then again when offered at a family meal; then the food is moved to the eats-now list and the next food is started (Tanner & Andreone, 2015 moved through foods this way).",
+      "targets": [
+        "Stay at the table with a new food on the table, then on the plate",
+        "Touch, pick up and smell a new food",
+        "Touch the food to the lips, lick it, then take a tiny bite and chew",
+        "Eat a small bite of a new food, then a full small portion",
+        "New foods from each food group the family chooses (fruits, vegetables, proteins, grains, dairy) ⚑",
+        "Eat a new food at home, school and a restaurant"
+      ],
+      "sources": [
+        {
+          "authors": "Tanner, A., & Andreone, B. E.",
+          "year": "2015",
+          "title": "Using graduated exposure and differential reinforcement to increase food repertoire in a child with autism",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "8",
+          "issue": "2",
+          "pages": "233–240",
+          "doi": "10.1007/s40617-015-0077-9",
+          "pmid": "27703925",
+          "pmcid": "PMC5048277",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27703925/",
+          "role": "Primary study",
+          "summary": "A 3-year-old with autism ate only four foods. Each new food was taught through a 12-step ladder that started with the food in the room and on the table, then touching, smelling, kissing and licking it, chewing and spitting, and finally eating small and then full pieces. The therapist modeled each step, and tokens earned short play breaks. If he refused, the therapist went back two steps; a food was set aside after several sessions of gagging. Over about 9 months his diet grew to more than 50 foods without escape extinction, refusal behavior dropped and parents reported calmer family meals. One child, no experimental design."
+        },
+        {
+          "authors": "Davis, M., Slaton, J., MacDonald, J., & Parry-Cruwys, D.",
+          "year": "2023",
+          "title": "Comparing simultaneous and sequential food presentation to increase consumption of novel target foods",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "16",
+          "issue": "4",
+          "pages": "1124–1137",
+          "doi": "10.1007/s40617-023-00789-x",
+          "pmid": "38076751",
+          "pmcid": "PMC10700282",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38076751/",
+          "role": "Primary study",
+          "summary": "Three autistic children aged 6 to 13 with mild picky eating practiced at school snack time. Small bites of a target food were offered either hidden with a favorite food or first, with a bite of the favorite food given right after the target bite was eaten (\"first this, then that\"). The \"first–then\" way increased eating of target foods for two of the three children without escape extinction; the third child needed a different plan. Small sample, short study."
+        },
+        {
+          "authors": "Sharp, W. G., Burrell, T. L., Berry, R. C., Stubbs, K. H., McCracken, C. E., Gillespie, S. E., & Scahill, L.",
+          "year": "2019",
+          "title": "The Autism Managing Eating Aversions and Limited Variety Plan vs parent education: A randomized clinical trial",
+          "journal": "The Journal of Pediatrics",
+          "volume": "211",
+          "pages": "185–192.e1",
+          "doi": "10.1016/j.jpeds.2019.03.046",
+          "pmid": "31056202",
+          "pmcid": "PMC6661002",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31056202/",
+          "role": "Primary study",
+          "summary": "Thirty-eight autistic children aged 3 to 8 with moderate picky eating were randomly assigned to a 10-session parent group (MEAL Plan) or to general autism education. MEAL Plan taught parents to plan nutrition with a dietitian, set regular meal times, keep the child seated, use praise for good mealtime behavior and introduce new foods in small steps, with coached practice meals. About 47% of MEAL Plan children were rated much improved versus 5% in the comparison group, mealtime problems fell and children ate more of previously refused foods at a test meal. A small pilot trial; parents knew which group they were in."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will try and eat new foods chosen with the family, so that their diet includes more variety across food groups, with calm behavior at the table.",
+      "teachingProcedure": "1. **Screen and refer when needed** ⚑. Severe picky eating (refusing whole food groups, weight loss, reliance on supplements, gagging or vomiting, medical problems) needs a feeding team, not this program ⚑. Get the family's food list and, where possible, a dietitian's advice on which foods matter most (Sharp et al., 2019 included a dietitian).\n2. **Pick target foods with the family** ⚑. Start with foods close to what the learner already eats (same color, texture or brand family), one or two at a time.\n3. **Set up meal structure** ⚑: regular meal and snack times, a set place at the table, short meals, and limited grazing between meals so the learner comes to the table hungry (Sharp et al., 2019).\n4. **Build a step ladder (hierarchy) for each food** ⚑, for example: food in the room → on the table → on the plate → touch → pick up and put back → smell → touch to lips → lick → tiny bite, chew and spit out → tiny bite and swallow → bigger bite → small portion (based on Tanner & Andreone, 2015).\n5. **Baseline.** Offer the target food and record the highest step the learner does without problem behavior.\n6. **Run short sessions** ⚑ (a few minutes, a few times a day or at snack). Model the step yourself first, then ask the learner to do it (\"Your turn, touch it\").\n7. **Use \"first–then\" with favorite foods** ⚑. Once the learner is at the tasting steps, say \"First this bite, then a [favorite]\" and give a small bite of the favorite food right after the target bite is swallowed, with the favorite visible but out of reach (Davis et al., 2023). Keep target bites very small at first.\n8. **Move up the ladder** when the learner does a step calmly on [PLACEHOLDER: e.g., 3] trials in a row ⚑. Do not skip steps.\n9. **Go back when it gets hard** ⚑. If the learner refuses, cries or pushes away, go back two steps to one they can do, end the session on a success, and try again later (Tanner & Andreone, 2015). If the learner gags on a food across several sessions, set that food aside and tell the BCBA.\n10. **Add the food to family meals** once the learner eats a small portion: put it on their plate at regular meals with praise for eating it.\n11. **Coach caregivers** with short practice meals and feedback (Sharp et al., 2019; Tanner & Andreone, 2015 trained parents to carry the foods home).\n12. **Review data every few sessions** and adjust bite size, steps, favorite foods or rewards ⚑.",
+      "promptingStrategy": "- **Model each step** yourself first (\"Look, I smell it\"), then invite the learner (Tanner & Andreone, 2015).\n- **Short, calm instructions** and a visual \"first–then\" card if helpful.\n- **No physical guidance into the mouth** ⚑. You may help the learner pick up or touch the food, but never put food into their mouth or hold the spoon at their lips.\n- Offer a choice of which target food or which step to do first when possible ⚑.",
+      "errorCorrection": "1. **Does not do the step:** wait a few seconds, model again, and ask once more.\n2. **Still refuses, cries, pushes away or gags:** say calmly \"Let's try this one,\" go back two steps and give praise for doing that step (Tanner & Andreone, 2015). Do not force food, hold food at the mouth or keep the learner at the table until they eat ⚑. This program does not use escape extinction.\n3. **Spits out a bite:** stay neutral; offer a smaller bite next time or go back a step.\n4. **Repeated gagging or vomiting:** stop work on that food and tell the BCBA right away ⚑.",
+      "reinforcement": "- Short, specific praise right after each step (\"You licked it, great trying!\")\n- A small bite of a favorite food right after each target bite (Davis et al., 2023)\n- Tokens toward a short play break, used in Tanner & Andreone (2015) (for example, a few tokens for a few minutes with a toy) ⚑\n- Fade extra rewards as the food becomes part of regular meals ⚑",
+      "generalization": "- The same food in different forms (cut differently, different brand, warm and cold) ⚑\n- Home, school, relatives' homes and restaurants\n- Different caregivers using the same plan\n- Family meals, not only teaching sessions\n- Check that learned foods are still eaten at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner tries and eats new foods in small steps, from having the food nearby to eating a bite, without being forced.\n\n### Get ready\n\n- The new food in tiny pieces (about the size of a pea at first) and the learner's favorite food in small pieces\n- Plate, napkin and a bowl for food they put back\n- Your BCBA's step list for this food\n- Tokens or a \"first–then\" card, if used\n- Data sheet and rewards\n\n### Steps\n\n1. Run short sessions when the learner is a little hungry, at the table.\n2. Start at the step your BCBA says (for example, food on the plate, touch it, smell it, lick it, tiny bite).\n3. Show the step yourself first, then say \"Your turn.\"\n4. Praise right away when they do the step.\n5. For tasting steps, say \"First this bite, then [favorite].\" Give a bite of the favorite right after they swallow the new food.\n6. When they do a step calmly the number of times your BCBA says, move to the next step. ⚑\n7. End on a success. Write down the highest step and how many bites they ate.\n\n### If they get it wrong or don't respond\n\n1. No response: show the step again and ask once more.\n2. Says no, cries, pushes away or gags: calmly go back two steps to one they can do, and praise that.\n3. Never force food, hold food at their mouth or keep them at the table until they eat. ⚑\n4. Gags or throws up more than once: stop that food and tell your BCBA right away. ⚑\n\n### Rewards\n\n- Quick praise for every step\n- A bite of a favorite food after each bite of the new food\n- Tokens for a short play break, if your BCBA uses them ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner eats a small portion of the new food calmly at 3 sessions in a row, and when they eat it at a family meal."
     },
     {
       "id": "prog-undressing-001",
