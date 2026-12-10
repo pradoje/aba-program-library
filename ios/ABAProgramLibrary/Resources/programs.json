@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": "00fa10d97ce2",
+  "contentVersion": "207cb0f2828e",
   "programs": [
     {
       "id": "prog-answering-wh-questions-001",
@@ -6784,6 +6784,124 @@
       "simplifiedProtocol": "### What you're teaching\n\nThe learner puts toys and materials back where they go when an activity ends or when asked.\n\n### Get ready\n\n- Bins and shelves with a picture of what goes in each one\n- The toys or materials you are using\n- A short clean-up video or be ready to show how, if your BCBA says so\n- Picture schedule or watch with a \"clean up\" picture, if used\n- Data sheet, praise and a reward\n\n### Steps\n\n1. At the end of play, say once \"Time to clean up\" or point to the clean-up picture on their schedule.\n2. If your BCBA uses a video or a model, show it first.\n3. Wait about 5 seconds for them to start.\n4. If they need help, give a little help first: point to the toy or bin. If that doesn't work, show them. If that doesn't work, gently guide their hands.\n5. Praise as they put things away.\n6. When everything is away, praise and let them go to the next activity.\n7. Write down which steps they did alone and how long it took.\n\n### If they get it wrong or don't respond\n\n1. Wrong bin: point to the picture on the right bin and let them move it.\n2. Stops partway: point to what's left and say \"More toys.\"\n3. Refuses or gets upset: make it smaller (fewer toys) and tell your BCBA. ⚑ Don't clean it up for them to stop the behavior.\n\n### Rewards\n\n- Praise while they clean and when they finish\n- Going to the next activity, best if it's something they like\n- Tokens, if your BCBA uses them ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner cleans up a whole activity after one reminder or the schedule picture, with no more help, 3 times in a row."
     },
     {
+      "id": "prog-community-helpers-and-places-001",
+      "title": "Community helpers and places",
+      "slug": "community-helpers-and-places",
+      "domain": "Daily Living",
+      "subsection": "Out in the community",
+      "skillType": [
+        "Tact",
+        "Listener responding",
+        "Intraverbal"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Tact",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Community"
+        }
+      ],
+      "summary": "Teaches the learner to point to and name community helpers (doctor, firefighter, police officer, teacher, cashier) and places (store, school, park, library, hospital), and to say what each helper does or what you do at each place, starting with pictures and moving to real people and places in the community.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "The learner can point to and name common objects and pictures (see Finding items and Naming objects and pictures)",
+        "The learner can repeat words or use another reliable response form (sign, picture, device)"
+      ],
+      "materials": [
+        "Photos of real helpers and places from the learner's own community, several of each (different people, uniforms, buildings) ⚑",
+        "Picture books, short videos or toy figures of helpers (optional)",
+        "Preferred items or activities for rewards",
+        "Data sheet (target, prompt level, correct or incorrect), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: the learner answers at least 90% of trials correctly without prompts across 2 sessions with mixed targets, including photos not used in teaching, and then names the target during at least 2 community outings.",
+      "targets": [
+        "Points to [PLACEHOLDER: number] community helpers when named (doctor, nurse, dentist, firefighter, police officer, teacher, cashier, mail carrier, bus driver, server)",
+        "Names [PLACEHOLDER: number] community helpers from photos and in person",
+        "Points to and names [PLACEHOLDER] community places (home, school, store, park, library, hospital, restaurant, fire station, post office)",
+        "Says what a helper does (\"Who puts out fires?\" \"A firefighter\") and fills in \"The person who … is a …\"",
+        "Says what you do at a place (\"What do you do at the library?\" \"Read books\")",
+        "Names helpers and places during real outings, with no question asked first"
+      ],
+      "sources": [
+        {
+          "authors": "Bak, M. Y. S., Dueñas, A. D., Avendaño, S. M., Graham, A. C., & Stanley, T.",
+          "year": "2021",
+          "title": "Tact instruction for children with autism spectrum disorder: A review",
+          "journal": "Autism & Developmental Language Impairments",
+          "volume": "6",
+          "pages": "2396941521999010",
+          "doi": "10.1177/2396941521999010",
+          "pmid": "36381533",
+          "pmcid": "PMC9620673",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36381533/",
+          "role": "Review",
+          "summary": "A review of 51 studies that taught naming (tacting) to children with autism. Most worked well at the table with picture cards, but only a third checked whether the names carried over to new pictures, people or places. The authors recommend choosing familiar real-life targets, using real objects and varied examples, mixing table teaching with teaching in natural settings, sometimes showing the item without asking a question, and shifting toward praise and shared attention as the reward."
+        },
+        {
+          "authors": "Kodak, T., & Paden, A. R.",
+          "year": "2015",
+          "title": "A comparison of intraverbal and listener training for children with autism spectrum disorder",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "31",
+          "issue": "1",
+          "pages": "137–144",
+          "doi": "10.1007/s40616-015-0033-3",
+          "pmid": "27606207",
+          "pmcid": "PMC4883550",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27606207/",
+          "role": "Primary study",
+          "summary": "Two young children with autism learned fill-in statements about what things do or who does a job (such as \"The person who builds houses is a...\"). Teaching them to say the answer was as fast or faster than teaching them to point to the right picture, and saying the answer also led to pointing correctly without extra teaching. Pointing practice led to saying the answer for only one child."
+        },
+        {
+          "authors": "Marchese, N. V., Carr, J. E., LeBlanc, L. A., Rosati, T. C., & Conroy, S. A.",
+          "year": "2012",
+          "title": "The effects of the question \"What is this?\" on tact-training outcomes of children with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "45",
+          "issue": "3",
+          "pages": "539–547",
+          "doi": "10.1901/jaba.2012.45-539",
+          "pmid": "23060667",
+          "pmcid": "PMC3469293",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23060667/",
+          "role": "Primary study",
+          "summary": "Four children (6–8 years) learned to name objects with the object alone or the object plus \"What is this?\". The question sped learning for two children and slowed it for two (one began repeating the question before answering). Naming stayed at end-of-training levels when tested with the object alone and praise only."
+        },
+        {
+          "authors": "Grow, L., & LeBlanc, L.",
+          "year": "2013",
+          "title": "Teaching receptive language skills: Recommendations for instructors",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "6",
+          "issue": "1",
+          "pages": "56–75",
+          "doi": "10.1007/BF03391791",
+          "pmid": "25729507",
+          "pmcid": "PMC3680153",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25729507/",
+          "role": "Review",
+          "summary": "A practice paper with recommendations for teaching listener skills such as pointing to named pictures. Make sure the learner attends, remove accidental cues, teach several targets mixed together from the start, rotate picture positions, pick wrong choices that differ in the key feature, use a prompt that can be faded, give better rewards for unprompted answers, and check for problems such as always picking one position."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will point to and name common community helpers and places, say what each helper does or what you do at each place, and name them when they see them out in the community.",
+      "teachingProcedure": "1. **Choose targets from the learner's own life** ⚑ (Bak et al., 2021). Ask the family which helpers and places the learner meets (their doctor's office, their school, the store they use). Start with 3–5 helpers or places.\n2. **Collect varied photos.** Use several photos of each target: different people, uniforms and buildings, including photos of the actual places in the learner's town (Bak et al., 2021).\n3. **Baseline.** Show each photo and ask \"Who is this?\" or \"What place is this?\", and ask the learner to point to each one in a set of 3 (\"Show me the firefighter\"). Record answers without help.\n4. **Teach pointing (listener) with mixed targets** (Grow & LeBlanc, 2013). Put 3 photos on the table, say the name once (\"Firefighter\"), and wait. Mix targets from the start, rotate positions, and avoid looking at or pointing to the answer by accident.\n5. **Teach naming (tact).** Show the photo and give an immediate spoken prompt (\"Firefighter\"), then fade with a short time delay so the learner says it before the prompt. Sometimes ask \"Who is this?\" and sometimes just show the photo with no question (Marchese et al., 2012; Bak et al., 2021). If the learner starts repeating the question, use the photo alone ⚑.\n6. **Teach what helpers do and what happens at places.** Use fill-ins and questions (\"The person who puts out fires is a…\", \"Who helps you when you're sick?\", \"What do you do at the park?\"). Teaching the spoken answer can also produce pointing without extra teaching (Kodak & Paden, 2015).\n7. **Mix all mastered and new targets** in each session so the learner must listen to and look at each item carefully (Grow & LeBlanc, 2013).\n8. **Test with new photos** not used in teaching. If the learner fails, add more examples (Bak et al., 2021).\n9. **Teach in natural settings** (Bak et al., 2021). Look at books and videos about helpers together, play pretend with toy figures (see Role-play), and on outings point out real helpers and places (\"Look, a mail carrier!\"), giving the learner time to name them first.\n10. **Link to safety.** Once the learner knows helpers, connect the names to safety programs (police officer, store worker with a name tag; see Getting lost) ⚑.",
+      "promptingStrategy": "- Spoken (echoic) prompt for naming, faded with a time delay of 0 seconds, then 2–5 seconds ⚑.\n- Pointing or a quick model for listener trials, faded quickly; give better rewards for unprompted answers (Grow & LeBlanc, 2013).\n- Partial spoken prompts (\"Fire…\") for fill-ins and questions.\n- Vary the question or use no question, so the learner names the picture or person, not just answers a set phrase (Marchese et al., 2012).",
+      "errorCorrection": "1. **Wrong name or wrong picture:** give the correct answer right away (point to or say it), have the learner repeat or point, then present the same target again soon with a smaller prompt.\n2. **No answer:** wait the set time, then prompt and repeat the trial.\n3. **Always picks the same position or the same picture:** tell the BCBA; check for position bias and rotate more carefully (Grow & LeBlanc, 2013).\n4. **Gives a previously learned answer for a similar question** (for example \"doctor\" for both doctor and nurse): teach the two in blocks first, then mix them ⚑.",
+      "reinforcement": "- Praise and preferred items for correct answers, with better rewards for answers given without help (Grow & LeBlanc, 2013)\n- Shared attention and comments on outings (\"Yes! A firefighter! Look at the big truck!\"), moving away from edible or toy rewards over time (Bak et al., 2021)\n- Natural rewards: visiting the place, waving to the helper, playing with toy figures",
+      "generalization": "- New photos, videos and real people in different uniforms (Bak et al., 2021)\n- Real places on outings (store, library, park, doctor's office)\n- Different adults asking, with different questions or no question\n- Pretend play with helper costumes and toy sets\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner learns to point to and name community helpers (like a doctor or firefighter) and places (like a store or park), and to say what each helper does.\n\n### Get ready\n\n- Photos of helpers and places (several of each, from your BCBA) ⚑\n- Small rewards\n- Data sheet\n\n### Steps\n\n1. Put 3 photos on the table. Say one name, like \"Firefighter,\" and wait for them to point.\n2. Show one photo. Say the name right away (\"Firefighter\") and let them copy you.\n3. Next time, wait a few seconds before helping, so they can say it first.\n4. Sometimes ask \"Who is this?\" and sometimes just show the photo.\n5. Ask what helpers do: \"The person who puts out fires is a…\" or \"Who helps you when you're sick?\"\n6. Mix all the photos together, and move them around each time.\n7. On outings, point out helpers and places and give them time to name them.\n8. Write down each answer and how much help you gave.\n\n### If they get it wrong or don't respond\n\n1. Wrong answer: show or say the right answer, have them copy it, then try that one again soon.\n2. No answer: wait, then help, then try again.\n3. Always picks the same spot: move the photos around more and tell your BCBA.\n\n### Rewards\n\n- Praise and small rewards, with bigger ones when they answer with no help\n- Excited talk about what they see (\"Yes! A firefighter!\")\n- Visiting the place or playing with helper toys\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner answers almost all trials right with no help, with new photos too, and then names helpers or places on at least 2 outings."
+    },
+    {
       "id": "prog-cups-and-utensils-001",
       "title": "Cups and utensils",
       "slug": "cups-and-utensils",
@@ -7759,6 +7877,109 @@
       "simplifiedProtocol": "### What you're teaching\n\nIf the learner finds something dangerous, like pills or a cleaning bottle, they don't touch it, they leave the room, and they tell an adult.\n\n### Get ready\n\n- Practice items ONLY: empty pill bottles with empty capsules, empty rinsed cleaner bottles with water ⚑\n- Keep real medicine and cleaners locked away\n- The video or danger card, if your BCBA uses them\n- Rewards the learner picked\n- Data sheet\n\n### Steps\n\n1. Tell the learner: \"Pills and cleaners can make you sick. If you find them, don't touch, leave the room, and tell a grown-up.\"\n2. Show them: walk into a room, see the pills, don't touch, walk out, and tell another adult.\n3. Have the learner practice with the item in different rooms and containers.\n4. When they do it right, give praise and their reward.\n5. As they get better, stand farther away, then step out of the room while they practice.\n6. Your BCBA will set up surprise checks. Put the item out, stay out of sight, and watch.\n7. Write down what they did.\n\n### If they get it wrong or don't respond\n\n1. Touches the item in practice: calmly take it, show them again, and practice again.\n2. Touches it during a surprise check: calmly take it away without saying anything about it. Tell your BCBA. ⚑\n3. Leaves but doesn't tell: ask \"Did you find something?\" and praise them for telling you.\n\n### Rewards\n\n- Praise and their chosen reward after doing all the steps\n- Thank them every time they tell you, even during checks\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does all the steps on 3 surprise checks in a row, at home and one other place. Keep checking every few months, because this skill can fade."
     },
     {
+      "id": "prog-money-and-time-001",
+      "title": "Money and time",
+      "slug": "money-and-time",
+      "domain": "Daily Living",
+      "subsection": "Out in the community",
+      "skillType": [
+        "Academic",
+        "Task analysis"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Math",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Community"
+        }
+      ],
+      "summary": "Teaches early money and time skills for daily life, from naming coins and bills and their values, to paying with the \"one more dollar\" strategy or a phone helper, to reading a clock and using a calendar for daily plans.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "The learner matches, points to and names pictures and objects (see Finding items and Naming objects and pictures)",
+        "The learner counts objects to at least [PLACEHOLDER: e.g., 10] and recognizes written numbers to the same amount ⚑",
+        "For paying in stores, the learner can take part in a store outing (see Stores and restaurants)"
+      ],
+      "materials": [
+        "Real coins and bills (or close copies), a wallet the learner can open ⚑",
+        "Price cards and price tags, written in dollars and cents",
+        "Toy store items or real items with prices for practice",
+        "Optional phone or tablet app that shows which bills to hand over (a \"purchasing helper\" or calculator) ⚑",
+        "Analog and digital clocks with movable hands, daily picture schedule, wall or phone calendar",
+        "Preferred items for rewards; data sheet, pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 8 of 9 trials correct without prompts in 2 sessions in a row for each table skill (Keintz et al., 2011 used 8 of 9 in two 9-trial blocks), and 100% independent payments in 3 sessions in a row in real stores (Hsu et al., 2016).",
+      "targets": [
+        "Points to and names coins and bills (penny, nickel, dime, quarter, $1, $5, $10, $20)",
+        "Matches each coin to its value (\"10¢\" and \"$0.10\") and answers \"How much is a dime worth?\"",
+        "Pays a price by counting out whole dollars plus one more dollar for the cents (one-more-than strategy)",
+        "Hands over money at a real store and waits for change and the receipt",
+        "Reads the time on a digital clock and, later, an analog clock (hour, half hour, then 5-minute steps)",
+        "Says what comes next on the daily schedule from the clock (\"At 12:00 it's lunch\")",
+        "Finds today's date on a calendar and tells what day it is, what day comes next and when a planned event is"
+      ],
+      "sources": [
+        {
+          "authors": "Keintz, K. S., Miguel, C. F., Kao, B., & Finn, H. E.",
+          "year": "2011",
+          "title": "Using conditional discrimination training to produce emergent relations between coins and their values in children with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "44",
+          "issue": "4",
+          "pages": "909–913",
+          "doi": "10.1901/jaba.2011.44-909",
+          "pmid": "22219539",
+          "pmcid": "PMC3251291",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22219539/",
+          "role": "Primary study",
+          "summary": "Two 6-year-old boys with autism were taught three matching skills with a penny, nickel and dime, using pointing prompts with a growing delay and tokens. After learning to pick the coin from its spoken name, match the coin to its written price, and match the spoken price to the written price, one boy could do all seven untaught relations (including naming the coin and saying its value) and the other four; he learned the other three with direct teaching using spoken prompts."
+        },
+        {
+          "authors": "Hsu, G.-L., Tang, J.-C., Hwang, W.-Y., Li, Y.-C., Hung, J.-C., & Wei, C.-H.",
+          "year": "2016",
+          "title": "Modifications of the one-more-than technique: A comparison of two strategies for teaching purchasing skills to students with intellectual disability in Taiwan",
+          "journal": "Education and Training in Autism and Developmental Disabilities",
+          "volume": "51",
+          "issue": "2",
+          "pages": "132–149",
+          "doi": "10.1177/215416471605100204",
+          "url": "https://doi.org/10.1177/215416471605100204",
+          "role": "Primary study",
+          "summary": "Four teenagers with moderate intellectual disability who could name money but counted it inconsistently were taught to pay in real stores. The usual one-more-than strategy (count out the whole dollars, then add one more for the cents) broke down as prices rose beyond what they could count. A phone app that used the same strategy and showed which bills to hand over led to fully independent payments at all price levels, which lasted 8 weeks and carried over to four new stores."
+        },
+        {
+          "authors": "Mechling, L. C., & Cronin, B.",
+          "year": "2006",
+          "title": "Computer-based video instruction to teach the use of augmentative and alternative communication devices for ordering at fast-food restaurants",
+          "journal": "The Journal of Special Education",
+          "volume": "39",
+          "issue": "4",
+          "pages": "234–245",
+          "doi": "10.1177/00224669060390040401",
+          "url": "https://doi.org/10.1177/00224669060390040401",
+          "role": "Primary study",
+          "summary": "Three students with intellectual disability practiced ordering and paying with computer videos of real fast-food restaurants before going. To keep paying simple, each paid with one bill large enough for the meal, kept in a zip wallet, and put the change back in the wallet. Cited here for the single-large-bill strategy for learners who are not yet counting money."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will use money and time in daily life: naming coins and bills and their values, paying for items in a store, reading the time and following a daily plan from a clock and calendar, at the level the BCBA and family choose.",
+      "teachingProcedure": "1. **Choose the level with the family** ⚑. Some learners need to name and value coins; others need to pay in a store with a simple strategy; others need clock and calendar use. Pick the skills that help the learner most now.\n2. **Baseline.** Test each target without help: point to and name coins and bills, match coins to prices, pay a price from a wallet, read clock times, find today on a calendar.\n\n**Money**\n\n3. **Teach coins and values with matching tasks** (Keintz et al., 2011). Teach a few relations at a time with 3 choices: pick the coin when you say its name, match the coin to its written price card (\"$0.10\"), and match the spoken price (\"ten cents\") to the price card. Use a pointing prompt with a delay that grows from 0 to 5 seconds, and repeat the trial at 0 seconds after an error.\n4. **Test for untaught skills** (Keintz et al., 2011). After training, check without rewards whether the learner can now name the coin, read the price, and answer \"How much is a dime worth?\" Teach directly only the ones that did not appear, using a spoken prompt with a growing delay.\n5. **Teach paying with the one-more-than strategy** (Hsu et al., 2016). For a price such as $4.28, count out the whole dollars (\"1, 2, 3, 4\") and then add one more dollar for the cents. Start with prices within the learner's counting ability.\n6. **Use a simpler strategy if counting is not yet reliable** ⚑. Options include a single bill large enough for the purchase (Mechling & Cronin, 2006), a phone app or calculator that shows which bills to hand over (Hsu et al., 2016), or a payment card as the BCBA and family decide.\n7. **Practice in real stores** (Hsu et al., 2016). Model one purchase, practice a few times, then let the learner pay on their own. Include waiting for change and putting it back in the wallet (Mechling & Cronin, 2006). Move to new stores once the learner pays alone.\n\n**Time and calendar**\n\n8. **Teach reading the time in steps** ⚑. Start with a digital clock (read the numbers), then the analog clock: o'clock times, half past, then 5-minute steps. Use the same matching and naming steps as for coins (match clock to written time, name the time).\n9. **Link clock times to the learner's day.** Put times on the daily picture schedule (see Following a schedule) and ask \"What time is lunch?\" or \"It's 3:00, what's next?\"\n10. **Teach the calendar.** Find today, name the day, say what day comes next, and find a marked event (\"How many days until the party?\"). Use the calendar in daily routines.",
+      "promptingStrategy": "- Pointing prompt with a progressive delay (0, 1, 2, 3, 4, 5 seconds) for matching tasks; return to 0 seconds after errors (Keintz et al., 2011).\n- Spoken (echoic) prompt with a progressive delay for naming coins, prices and times (Keintz et al., 2011).\n- Model then practice for paying in stores (Hsu et al., 2016).\n- Permanent supports where needed: a wallet card showing the one-more-than steps, a phone helper app, a clock with marked hours ⚑.",
+      "errorCorrection": "1. **Wrong coin, price or time:** show the right answer, then repeat the same trial at a 0-second delay (Keintz et al., 2011).\n2. **Two errors in a row or three in a session:** go back to a shorter prompt delay (Keintz et al., 2011).\n3. **Counts out the wrong amount at the store:** prompt the strategy step that was missed (\"Count the dollars, then one more\"), or switch to the phone helper for prices above the learner's counting range (Hsu et al., 2016).\n4. **Mixes up strategies** (for example counting cents when it should add one more dollar): practice choosing the strategy with mixed prices; Hsu et al. (2016) found most errors later came from picking the wrong strategy.",
+      "reinforcement": "- Praise for prompted answers; praise plus tokens for answers without help, exchanged for a chosen item (Keintz et al., 2011)\n- Natural rewards in stores: getting the item paid for (Hsu et al., 2016)\n- Natural rewards for time and calendar: knowing when a favorite activity comes, crossing off days to an event",
+      "generalization": "- Different coins and bills, including worn ones and new designs\n- Different prices and price tags (shelf labels, receipts, menus)\n- Different stores and cashiers (Hsu et al., 2016)\n- Different clocks (analog, digital, phone, oven, wall) and calendars (paper, phone)\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner learns to use money and time: naming coins and their values, paying for things, reading a clock and using a calendar.\n\n### Get ready\n\n- Coins, bills and a wallet\n- Price cards or price tags\n- Clock with movable hands and a calendar\n- Phone helper app, if your BCBA chose one ⚑\n- Small rewards and data sheet\n\n### Steps\n\n1. Put 3 coins on the table. Say a coin name (\"Dime\") and help them point to it right away. Next time, wait a second or two before helping.\n2. Do the same with price cards: match the coin to its price card.\n3. After they learn these, ask without helping: \"What is this?\" and \"How much is a dime worth?\" Tell your BCBA what they can do.\n4. To pay, show the price. Count out the dollars together (\"1, 2, 3, 4\"), then add one more dollar.\n5. At a real store, show them once, then let them pay. Have them wait for the change and put it in the wallet.\n6. For time, start with a digital clock, then o'clock times on a regular clock.\n7. Use times in the day: \"It's 12:00. What's next?\"\n8. Look at the calendar each day: find today and talk about what's coming.\n9. Write down each answer and how much help you gave.\n\n### If they get it wrong or don't respond\n\n1. Wrong answer: show the right one, then try the same question again right away with help.\n2. Several mistakes: help sooner for a while.\n3. Counts out the wrong money: remind them of the step (\"Count the dollars, then one more\"), or use the phone helper. ⚑\n\n### Rewards\n\n- Praise, with tokens for answers they give without help\n- Buying the thing they chose\n- Knowing when a fun activity is coming\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets almost all answers right with no help for 2 sessions in a row, or pays on their own in real stores 3 times in a row."
+    },
+    {
       "id": "prog-nose-coughs-and-sneezes-001",
       "title": "Nose, coughs and sneezes",
       "slug": "nose-coughs-and-sneezes",
@@ -8044,6 +8265,108 @@
       "reinforcement": "- Praise plus a preferred item for answers given without help; praise only for helped answers (Aguirre et al., 2019)\n- Thin rewards once answers are solid, but keep praising in real-life practice ⚑",
       "generalization": "- Questions asked in different words (\"Who's your mom?\", \"What's your mom called?\") ⚑\n- Different askers, including unfamiliar adults and people in uniform ⚑\n- Different places (home, clinic, store, park)\n- In role-plays of being lost (Baruni & Miltenberger, 2022)\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑",
       "simplifiedProtocol": "### What you're teaching\n\nThe learner tells a helper their name, their parent's name, their address and a phone number. If they don't talk, they show an ID card.\n\n### Get ready\n\n- The learner's information from the family (keep it private) ⚑\n- ID card, if your BCBA chose one\n- Rewards\n- Data sheet\n\n### Steps\n\n1. Ask one question, like \"What's your name?\"\n2. At first, say the answer right away so the learner can repeat it. Praise when they do.\n3. After the first session, wait 3 seconds before helping.\n4. If they answer on their own, give big praise and a reward.\n5. If they don't answer or get it wrong, ask again and say the answer right away. Praise when they repeat it.\n6. Teach long answers in pieces, like the house number first, then the street name.\n7. Mix the questions up. Later, have other people ask.\n8. Write down which questions they answered on their own.\n\n### If they get it wrong or don't respond\n\n1. No answer or wrong answer: ask again and say the answer right away.\n2. Mixes up answers (says their own name for mom's name): ask those two questions back to back a few times, and tell your BCBA. ⚑\n3. Leaves out part of the answer: practice just that part, then put it back together.\n\n### Rewards\n\n- Big praise and a reward for answers on their own\n- Praise for answers you helped with\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner answers every question correctly with no help for 3 sessions in a row, in mixed order, and with people they don't know well. Keep practicing a few questions every week so they don't forget."
+    },
+    {
+      "id": "prog-seatbelts-masks-and-medical-items-001",
+      "title": "Seatbelts, masks and medical items",
+      "slug": "seatbelts-masks-and-medical-items",
+      "domain": "Daily Living",
+      "subsection": "Out in the community",
+      "skillType": [
+        "Tolerance",
+        "Graduated exposure"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Coping Skills"
+        }
+      ],
+      "summary": "Helps the learner accept and keep on things they need for safety or health, such as a seatbelt or car seat harness, a face mask, glasses, a hearing aid or orthotics, using small steps, preferred activities while wearing the item and rewards, without forcing the item on.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "The item has been prescribed or recommended and fits correctly (checked by the doctor, audiologist, eye doctor or car-seat technician) ⚑",
+        "The BCBA has checked whether pain, poor fit or a medical problem could explain the refusal ⚑",
+        "The learner has preferred toys, music, videos or snacks that can be used during sessions"
+      ],
+      "materials": [
+        "The item (and, where possible, a practice version such as glasses frames with no lenses) ⚑",
+        "A written list of small steps (exposure hierarchy) for the item, set by the BCBA ⚑",
+        "Preferred toys, music, videos or tablet for use while wearing the item",
+        "Small rewards identified by a recent preference assessment",
+        "Timer and data sheet (step reached, minutes worn, removals), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: the learner wears the item for the target time with no removals in 2 sessions in a row (Sivaraman et al., 2021 used 10 minutes of mask wearing in 2 sessions in a row), and then in at least 2 everyday settings.",
+      "targets": [
+        "Let the adult buckle the car seat harness or seatbelt and keep it buckled for the whole ride ⚑",
+        "Wear a face mask over nose and mouth for [PLACEHOLDER: minutes, e.g., 10] minutes",
+        "Put on and take off a face mask by the ear loops",
+        "Wear prescription glasses for [PLACEHOLDER] minutes, then all day",
+        "Wear a hearing aid for [PLACEHOLDER] minutes, then all day",
+        "Wear foot orthotics, splints or braces for [PLACEHOLDER] minutes ⚑",
+        "Keep a bandage or adhesive dressing on for [PLACEHOLDER] minutes ⚑",
+        "Keep wearing the item in new places (car, store, classroom, outdoors)"
+      ],
+      "sources": [
+        {
+          "authors": "Sivaraman, M., Virues-Ortega, J., & Roeyers, H.",
+          "year": "2021",
+          "title": "Telehealth mask wearing training for children with autism during the COVID-19 pandemic",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "54",
+          "issue": "1",
+          "pages": "70–86",
+          "doi": "10.1002/jaba.802",
+          "pmid": "33241588",
+          "pmcid": "PMC7753388",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33241588/",
+          "role": "Primary study",
+          "summary": "Parents and therapists of six children with autism (6–8 years, in four countries) were coached by video call to teach mask wearing in 15 small steps, from the mask being nearby, to holding it by the loops, to wearing it during play for up to 10 minutes and taking it off by the loops. Early sessions showed photos of favorite people in masks and an adult modeling. Each new step done without problem behavior earned praise, a preferred item and the end of the session; problem behavior simply ended the session, with no forcing. All six wore a mask for 10 minutes; most also did so with new masks or in the community."
+        },
+        {
+          "authors": "Richling, S. M., Rapp, J. T., Carroll, R. A., Smith, J. N., Nystedt, A., & Siewert, B.",
+          "year": "2011",
+          "title": "Using noncontingent reinforcement to increase compliance with wearing prescription prostheses",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "44",
+          "issue": "2",
+          "pages": "375–379",
+          "doi": "10.1901/jaba.2011.44-375",
+          "pmid": "21709796",
+          "pmcid": "PMC3120076",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21709796/",
+          "role": "Primary study",
+          "summary": "An 11-year-old with Down syndrome refused shoe orthotics and a 6-year-old with autism refused his hearing aid. Giving continuous access to favorite toys and music, plus brief friendly attention every 15 seconds, while the item was worn raised wearing to about 100% within a few 5-minute sessions, without blocking removal. Sessions were lengthened to 30 minutes, toys were faded to attention only, and both then wore the items for 3 hours at school or home."
+        },
+        {
+          "authors": "DeLeon, I. G., Hagopian, L. P., Rodriguez-Catter, V., Bowman, L. G., Long, E. S., & Boelter, E. W.",
+          "year": "2008",
+          "title": "Increasing wearing of prescription glasses in individuals with mental retardation",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "41",
+          "issue": "1",
+          "pages": "137–142",
+          "doi": "10.1901/jaba.2008.41-137",
+          "pmid": "18468288",
+          "pmcid": "PMC2410206",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18468288/",
+          "role": "Primary study",
+          "summary": "Four people with intellectual disability (three with autism, 4–19 years) refused their glasses. Continuous access to preferred items and attention while wearing glasses worked for one. The others needed more, in different combinations; for some, losing the preferred items for 30 seconds after each removal plus a brief 5-second block of removal attempts. Practice started with lens-free frames before the real glasses, and sessions grew to 60–90 minutes."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will accept and keep wearing items needed for safety or health (seatbelt or car seat harness, face mask, glasses, hearing aid, orthotics, bandages or similar) for the length of time needed in daily life.",
+      "teachingProcedure": "1. **Check fit and comfort first** ⚑. Ask the family to confirm with the prescriber or a car-seat technician that the item fits. Refusal can be a sign of pain or poor fit, which teaching will not fix.\n2. **Choose one item at a time** and agree with the family on the goal (for example, \"mask for 10 minutes in a store,\" \"glasses all school day,\" \"buckled for a 20-minute ride\") ⚑.\n3. **Baseline.** Say a short instruction (\"Time to put on your mask\") and go through the steps at a normal pace. Record the last step the learner allows and how long they keep the item on (Sivaraman et al., 2021). Do not force the item on.\n4. **Write a small-step plan (exposure hierarchy)** ⚑. Example for a mask (based on Sivaraman et al., 2021): mask nearby → touch it → hold it by the loops → loop on one ear → both loops → over nose and mouth for 3 seconds → 10 s → 30 s → 1 min → longer, during a fun activity → outdoors → take it off by the loops. Write a similar plan for each item, such as for a car seat: sit in the seat → straps on shoulders → buckle clicked for a few seconds → buckled while the car is parked → short ride → longer rides ⚑.\n5. **Show the item first** (Sivaraman et al., 2021). In early sessions, show photos of favorite people wearing it and wear one yourself, and give one simple reason (\"Masks help keep people from getting sick\").\n6. **Give preferred activities the whole time the item is on** (Richling et al., 2011; DeLeon et al., 2008). Favorite toys, music or a video are available while wearing it, plus friendly attention every 15 seconds or so. Matching the activity to the item can help (Richling et al. used music for the hearing aid).\n7. **Reward each new step** (Sivaraman et al., 2021). When the learner does the next step without problem behavior, give praise and a preferred item, then end that session on a success. Repeat each step until it goes well twice, then move up. If the learner jumps ahead on their own, start from the new step.\n8. **If problem behavior happens, end the session calmly and take the item off** (Sivaraman et al., 2021); do not force or hold it on ⚑. Next time, go back one step. If the learner slips more than one step for two sessions, start the plan again from the beginning (Sivaraman et al., 2021).\n9. **Make wearing time longer** once a step is solid (Richling et al., 2011: longer sessions after 3 sessions in a row with the item on at least 95% of the time). Then fade the preferred items to attention only and move to everyday places (Richling et al., 2011).\n10. **Teach putting it on and taking it off** where possible (mask loops, glasses), with gentle physical help that fades ⚑ (Sivaraman et al., 2021 found two children with fine motor difficulties still needed help with the loops).\n11. **Practice in real settings**: the car, the store, the classroom, the doctor's office. Coach caregivers to run the same steps (Sivaraman et al., 2021).",
+      "promptingStrategy": "- Models: photos of favorite people and an adult wearing the item (Sivaraman et al., 2021).\n- Spoken and physical prompts for motor steps (loops over ears, glasses on), given after 3 seconds and faded (Sivaraman et al., 2021).\n- Lens-free frames or other practice versions before the real item, where possible (DeLeon et al., 2008) ⚑.",
+      "errorCorrection": "1. **Pushes the item away or shows problem behavior:** calmly end the session and remove the item (Sivaraman et al., 2021); next session start one step lower ⚑.\n2. **Takes the item off during wearing practice:** wait a short time (Richling et al., 2011 waited 15 seconds), then put it back on and keep the preferred activities going. If removals continue, tell the BCBA ⚑.\n3. **Does not do a motor step (loops, buckle):** give gentle physical help after 3 seconds (Sivaraman et al., 2021).\n4. **Licks, chews or fiddles with a mask:** tell the BCBA; another covering, such as a face shield, may be safer ⚑ (seen in Halbur et al., 2021).",
+      "reinforcement": "- Continuous access to preferred toys, music or videos while the item is on (Richling et al., 2011; DeLeon et al., 2008)\n- Praise and a preferred item for each new step (Sivaraman et al., 2021)\n- Friendly attention while the item is on, kept after other rewards are faded (Richling et al., 2011)\n- Natural benefits (seeing better, hearing better, going to the park) as the learner gets used to the item",
+      "generalization": "- Different versions of the item (cloth and paper masks, different glasses frames, different cars and seats) (Sivaraman et al., 2021)\n- Different places (home, car, store, school, clinic, outdoors)\n- Different adults putting the item on\n- Longer times, up to the everyday goal\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner gets used to wearing something they need, like a seatbelt, a face mask, glasses or a hearing aid, one small step at a time, while doing things they enjoy.\n\n### Get ready\n\n- The item (and a practice version, if your BCBA has one)\n- The list of small steps from your BCBA ⚑\n- Favorite toys, music or videos\n- Small rewards\n- Timer and data sheet\n\n### Steps\n\n1. Start the fun activity first.\n2. Say \"Time for your [item]\" and do the step your BCBA picked for today, for example \"hold the mask by the loops\" or \"glasses on for 10 seconds.\"\n3. While the item is on, keep the fun going and talk with them in a friendly way.\n4. When they do the step without fussing, praise them, give a reward, and end the session on that success.\n5. Do each step twice successfully before moving to the next one.\n6. Slowly make the wearing time longer, as your BCBA says.\n7. Write down the step reached and how long they wore it.\n\n### If they get it wrong or don't respond\n\n1. Pushes it away, cries or gets upset: calmly stop, take the item off, and end the session. Next time, go back one step. Don't force it. ⚑\n2. Takes it off during practice: wait a few seconds, put it back on, and keep the fun going. Tell your BCBA if this keeps happening.\n3. Needs help with loops, straps or buckles: help gently after 3 seconds.\n4. Chews or licks the item: tell your BCBA. ⚑\n\n### Rewards\n\n- Favorite toys, music or videos the whole time the item is on\n- Praise and a reward for each new step\n- Friendly attention while they wear it\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner wears the item for the target time with no removals for 2 sessions in a row, and then in everyday places like the car, the store or school."
     },
     {
       "id": "prog-simple-chores-001",
@@ -8458,6 +8781,118 @@
       "reinforcement": "- High-value reinforcers kept just for this program, given right after a stop without help ⚑\n- Praise plus \"Go!\" (getting to move again) after each successful wait\n- The item the learner asked for, after the wait (Stevenson et al., 2016)\n- Thin rewards slowly once the learner stops reliably; keep some praise for stops forever ⚑",
       "generalization": "- Different adults (parents, therapists, teachers, siblings)\n- Different places (yard, hallway, sidewalk, store, parking lot with hand-holding)\n- Different speeds and distances\n- Different voices and volumes of \"Stop!\" ⚑\n- Waiting in daily routines (before snacks, at the door, at the curb)\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑",
       "simplifiedProtocol": "### What you're teaching\n\nThe learner stops right away when you say \"Stop!\" and stays still until you say \"Go!\" Later, they learn to wait calmly for things they want.\n\n### Get ready\n\n- A safe, closed space to practice (fenced yard, gym, hallway with doors shut)\n- The special rewards your BCBA picked for this program\n- A red/green wait card or timer, if your BCBA uses one\n- Data sheet\n\n### Steps\n\n1. Walk slowly next to the learner.\n2. Say \"Stop!\" once, clearly, and stop yourself too.\n3. When they stop, praise them right away and give the reward.\n4. Wait a moment, then say \"Go!\" and keep walking.\n5. Do this several times. Make it fun, like a game.\n6. When your BCBA says, make it harder: walk faster, say \"Stop\" from farther away, or make the wait longer before \"Go.\"\n7. Write down if they stopped within 2 seconds and how long they waited.\n\n### If they get it wrong or don't respond\n\n1. Doesn't stop: gently stop them with a hand on the shoulder and say \"Stop.\" Try again soon, walking slower.\n2. Moves before \"Go\": calmly bring them back to the spot without much talking, and try a shorter wait.\n3. Runs toward something they want: keep them safe, bring them back, and don't let them get the thing by running. Tell your BCBA. ⚑\n\n### Rewards\n\n- The best reward when they stop on their own, the first time you say \"Stop!\" ⚑\n- Praise and \"Go!\" after waiting\n- The thing they asked for, after the wait\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner stops within 2 seconds and waits until \"Go\" almost every time, with different adults and in places outside the practice space. In real places, keep holding hands until your BCBA says otherwise. ⚑"
+    },
+    {
+      "id": "prog-stores-and-restaurants-001",
+      "title": "Stores and restaurants",
+      "slug": "stores-and-restaurants",
+      "domain": "Daily Living",
+      "subsection": "Out in the community",
+      "skillType": [
+        "Task analysis",
+        "Community-based instruction"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Community"
+        }
+      ],
+      "summary": "Teaches the learner the steps of shopping in a store and eating at a restaurant (finding items from a list, using a cart, ordering, waiting, sitting for the meal and leaving), taught with prompts in the real place and practice with videos, with supports that make the outing go smoothly.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "The learner can stay with an adult in public for short periods (see Staying close) and is learning to wait (see Waiting in public)",
+        "The learner has a way to communicate choices (speech, pictures or a device)",
+        "If outings have led to problem behavior, the BCBA has assessed why and has a plan for it ⚑"
+      ],
+      "materials": [
+        "Written task analysis for each place (store, fast-food restaurant, sit-down restaurant), set by the BCBA ⚑",
+        "Shopping list with pictures and words, on paper or a tablet, in store-aisle order",
+        "Communication supports for ordering (picture menu, pre-marked menu, voice-output device if used) ⚑",
+        "Short videos or photos of the actual places (optional, for practice before outings)",
+        "Portable preferred items for waits and the meal (music, small toys, a book)",
+        "Money or payment method (see Money and time), and a data sheet, pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: the learner completes at least [PLACEHOLDER: e.g., 85%] of the task-analysis steps without help in 3 outings in a row (Gil et al., 2019 used 85% of steps and 5 of 6 list items across 3–5 sessions), and then in a second store or restaurant.",
+      "targets": [
+        "Walks into the store, gets a cart or basket and stays with the adult",
+        "Finds [PLACEHOLDER: number] items from a picture shopping list and puts them in the cart",
+        "Waits in the checkout line, puts items on the counter and hands over payment",
+        "Orders food at a counter (by speech, picture or device) and answers the cashier's questions (\"for here or to go?\")",
+        "Carries the tray or waits at the table, eats the meal seated and uses the napkin",
+        "Leaves the store or restaurant when told it is time to go"
+      ],
+      "sources": [
+        {
+          "authors": "Gil, V., Bennett, K. D., & Barbetta, P. M.",
+          "year": "2019",
+          "title": "Teaching young adults with intellectual disability grocery shopping skills in a community setting using least-to-most prompting",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "12",
+          "issue": "3",
+          "pages": "649–653",
+          "doi": "10.1007/s40617-019-00340-x",
+          "pmid": "31976275",
+          "pmcid": "PMC6743521",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31976275/",
+          "role": "Primary study",
+          "summary": "Three young adults with moderate intellectual disability (one also with autism) were taught a 20-step grocery-shopping routine entirely in a real store, using a picture-and-word list on a tablet set in aisle order. The teacher used least-to-most prompts (spoken, gesture, partial and full physical help) with 5 seconds to respond, and praised each step done alone. All three improved; one met the goal and then also used a list in a new order, but needed teaching again for a list of new items."
+        },
+        {
+          "authors": "Mechling, L. C., & Cronin, B.",
+          "year": "2006",
+          "title": "Computer-based video instruction to teach the use of augmentative and alternative communication devices for ordering at fast-food restaurants",
+          "journal": "The Journal of Special Education",
+          "volume": "39",
+          "issue": "4",
+          "pages": "234–245",
+          "doi": "10.1177/00224669060390040401",
+          "url": "https://doi.org/10.1177/00224669060390040401",
+          "role": "Primary study",
+          "summary": "Three students (17–21 years) with intellectual disability and limited speech practiced ordering on a computer program that showed videos and photos of three real fast-food restaurants and the questions cashiers usually ask, using a 3-second time delay. They answered with a voice-output device showing photos of their meal, \"here\" and \"thank you.\" Two then ordered on their own in the real restaurants right away and the third after a second visit, and the skill lasted."
+        },
+        {
+          "authors": "Vaughn, B. J., Wilson, D., & Dunlap, G.",
+          "year": "2002",
+          "title": "Family-centered intervention to resolve problem behaviors in a fast-food restaurant",
+          "journal": "Journal of Positive Behavior Interventions",
+          "volume": "4",
+          "issue": "1",
+          "pages": "38–45",
+          "doi": "10.1177/109830070200400107",
+          "url": "https://doi.org/10.1177/109830070200400107",
+          "role": "Primary study",
+          "summary": "A mother and her 7-year-old son with autism split their fast-food outing into arrival, meal and leaving. After an assessment, she gave him a drink to sip in line, used a pre-marked menu to order faster, sat away from the playground window, brought his favorite toys and played with him during the meal, and used bubbles to help him leave the playground. Problem behavior fell by more than half in each part and he stayed engaged much more."
+        },
+        {
+          "authors": "Parsons, M. B., Reid, D. H., & Lattimore, L. P.",
+          "year": "2009",
+          "title": "Increasing independence of adults with autism in community activities: A brief, embedded teaching strategy",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "2",
+          "issue": "2",
+          "pages": "40–48",
+          "doi": "10.1007/BF03391747",
+          "pmid": "22477706",
+          "pmcid": "PMC2859800",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22477706/",
+          "role": "Primary study",
+          "summary": "Staff were doing simple community tasks for adults with severe autism, such as putting groceries in the cart and pushing it. After about 10–15 minutes of training, staff used a quick on-the-spot routine instead (say the instruction, wait and watch, show with a gesture, then guide by touch) with praise. The adults soon did the tasks themselves, some without being asked, and kept doing them for up to 33 weeks."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will take part as independently as possible in shopping and eating out: following a shopping list, ordering and paying, waiting, eating the meal seated and leaving when it is time, with supports that are faded over time.",
+      "teachingProcedure": "1. **Pick the places with the family** ⚑. Choose the store and restaurant the family really uses. Teaching in the real place works best for community skills (Gil et al., 2019).\n2. **Write a task analysis for each place** ⚑. Example for a store (based on Gil et al., 2019): enter → get cart → look at the first item on the list → walk to the aisle → find the item → put it in the cart → check it off → next item → go to checkout → put items on the counter → pay → take the bag → leave. Example for a fast-food restaurant (based on Mechling & Cronin, 2006; Vaughn et al., 2002): wait in line → order → answer \"for here or to go?\" → pay → wait for the tray → carry it to the table → eat seated → clean up → leave.\n3. **Baseline.** On an outing, give the starting instruction (\"Find the items on the list\" or \"It's your turn to order\") and record which steps the learner does alone, without help (Gil et al., 2019; Mechling & Cronin, 2006).\n4. **Stop doing simple steps for the learner** (Parsons et al., 2009). Adults often push the cart, order or carry the tray for the learner. Give the learner the chance and teach on the spot.\n5. **Teach with least-to-most prompts in the real place** (Gil et al., 2019; Parsons et al., 2009). Give the instruction, wait about 3–5 seconds, then use a gesture and short description, then partial physical help, then full help only as needed. Praise each step done alone.\n6. **Use a picture shopping list in store order** (Gil et al., 2019). Start with a few familiar items. After the learner is reliable, change the order of the list, then add new items (Gil et al. found new items needed extra teaching).\n7. **Practice ordering before going** (Mechling & Cronin, 2006). Show short videos or photos of the real restaurant and the questions cashiers ask (\"May I take your order?\", \"For here or to go?\"). Practice answering with speech, a picture menu or a device, using a time delay that starts at 0 seconds and moves to 3 seconds ⚑.\n8. **Set up the outing for success** (Vaughn et al., 2002). Give the learner something to do or sip while waiting in line, use a pre-marked menu so ordering is quick, sit away from distractions such as a playground window, bring favorite small toys and talk and play with the learner during the meal ⚑.\n9. **Plan leaving** (Vaughn et al., 2002). Give a warning, then use a preferred activity on the way out (Vaughn et al. used bubbles to help a child leave the playground) ⚑.\n10. **Add simulated practice if community visits are few** (Gil et al., 2019). Practice shopping or ordering at the clinic or home between outings.\n11. **Fade supports.** Fade prompts, the length of the list support, the activities for waiting and adult closeness as the learner improves.",
+      "promptingStrategy": "- Least-to-most prompts: instruction → gesture with short description → partial physical → full physical, with 3–5 seconds between (Gil et al., 2019; Parsons et al., 2009).\n- Progressive time delay (0 to 3–8 seconds) for reading list items or answering cashier questions (Gil et al., 2019; Mechling & Cronin, 2006).\n- Video or photo practice of the real place before outings (Mechling & Cronin, 2006).\n- Picture list and picture menu as permanent supports, if needed ⚑.",
+      "errorCorrection": "1. **Skips or does a step wrong:** move to the next prompt level for that step, then let the learner finish it (Gil et al., 2019).\n2. **Does not start a step within about 10 seconds:** give the next prompt (Gil et al., 2019).\n3. **Cannot find an item after a few minutes:** point to the aisle sign, then walk with the learner to the item.\n4. **Gives a wrong answer to the cashier, or the order comes out wrong:** help the learner repeat or fix it (for example, \"This is wrong, I ordered…\") ⚑. Mechling & Cronin (2006) noted that their learners had no way to fix a wrong order; consider teaching it.\n5. **Leaves the table, grabs other people's food or climbs:** bring a preferred toy, redirect calmly and walk the learner back to the seat (Vaughn et al., 2002) ⚑.",
+      "reinforcement": "- Praise for each step done alone (Gil et al., 2019; Parsons et al., 2009)\n- Natural rewards: the food, the purchased item, the drink while waiting (Mechling & Cronin, 2006; Vaughn et al., 2002)\n- Favorite toys and attention during waits and the meal (Vaughn et al., 2002)\n- A chosen item or activity at the end of a successful outing ⚑",
+      "generalization": "- Different stores and restaurants (grocery, drug store, fast food, sit-down restaurant, café)\n- Different lists and menus (new order, new items) (Gil et al., 2019)\n- Different cashiers and questions, including unexpected ones (\"Would you like a larger size?\") (Mechling & Cronin, 2006)\n- Different adults (parents, siblings, staff), and caregivers coached to run the outing (Vaughn et al., 2002)\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner learns the steps of going to a store or restaurant: using a shopping list, ordering, waiting, eating at the table and leaving.\n\n### Get ready\n\n- The list of steps from your BCBA ⚑\n- Picture shopping list or picture menu\n- Small toys or a drink for waiting\n- Money or payment\n- Data sheet\n\n### Steps\n\n1. Before you go, look at photos or a short video of the place and practice what to say.\n2. At the place, give the first instruction, for example \"Find the items on the list\" or \"It's your turn to order.\"\n3. Let them do each step. Don't do it for them.\n4. If they don't start a step, wait a few seconds, then help a little: point and tell them. Help more only if needed.\n5. Praise every step they do on their own.\n6. Give them something to do or a drink while they wait in line.\n7. At the restaurant, sit away from distractions and play or talk with them during the meal.\n8. Warn them before it's time to leave, and make leaving fun.\n9. Write down which steps they did on their own.\n\n### If they get it wrong or don't respond\n\n1. Skips a step or does it wrong: help them a little more, then let them finish it.\n2. Can't find an item: point to the aisle sign, then walk with them to it.\n3. Order comes out wrong: help them say what is wrong. ⚑\n4. Leaves the table or grabs food: bring a toy, calmly walk them back to their seat. ⚑\n\n### Rewards\n\n- Praise for each step they do alone\n- The food or the thing they bought\n- Toys and attention while waiting and eating\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does most of the steps alone (your BCBA will set the percentage) in 3 outings in a row, and then in a new store or restaurant."
     },
     {
       "id": "prog-strangers-001",
@@ -8956,6 +9391,109 @@
       "reinforcement": "- Short, specific praise right after the step being taught (\"You pulled your sock off!\")\n- A preferred item or activity right after the whole routine is done, such as bath toys, pajamas with a favorite character or a short game ⚑\n- With backward chaining the reward comes naturally at the end of the chain\n- Give the bigger reward at the end mainly when the step being taught was done with no help or with less help than before ⚑\n- Over time, the activity that follows (bath, bed, swimming) takes over as the reward ⚑",
       "generalization": "- Home (bath time, bedtime) as well as clinic or school (gym, swimming, toileting accidents) ⚑\n- Different caregivers using the same steps and prompts\n- Different clothing (shorts and pants, T-shirts and long sleeves, different shoes and socks) once the easy versions are learned\n- Standing and sitting; different rooms\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑",
       "simplifiedProtocol": "### What you're teaching\n\nThe learner takes off their shoes, socks, pants, shirt and jacket on their own and puts the clothes away.\n\n### Get ready\n\n- Easy clothes to start: loose shirt, elastic-waist pants, short socks, slip-on or hook-and-loop shoes ⚑\n- Your BCBA's written step list for this learner\n- Picture steps, if used\n- Hamper, hook or shelf for clothes and shoes\n- Data sheet (one line per step), praise and a reward for the end\n\n### Steps\n\n1. At a natural time (before the bath, at bedtime, after coming inside), say \"Take off your [item].\"\n2. Your BCBA will tell you which step you are teaching. Help with the other steps so the clothes come all the way off. Often you teach the last step first (for example, pulling the sock off the toes) and add earlier steps later. ⚑\n3. On the step you are teaching, wait about 3–5 seconds. If they don't start, give the next bit of help:\n   - Point to the item or the picture.\n   - Tell them the step (\"Pull your sock\").\n   - Guide their hands, then use less touch each time.\n4. Praise right away when they do the step.\n5. When everything is off, help them put clothes in the hamper and give the reward.\n6. Write down each step: on their own, or what help you gave.\n\n### If they get it wrong or don't respond\n\n1. Wrong way (pulling by the sleeve, stepping on the pant leg): stop gently and give the next level of help.\n2. Wrong twice in a row on the same step: give more help on that step next time.\n3. Stuck in a shirt or upset: help them out calmly, finish together, and tell your BCBA. ⚑\n\n### Rewards\n\n- Quick praise right after the step you are teaching\n- A favorite thing right after they finish (bath toys, a game) ⚑\n- Over time, the bath, bed or next activity is the reward ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every step alone 3 times in a row, then at home with a caregiver."
+    },
+    {
+      "id": "prog-waiting-in-public-001",
+      "title": "Waiting in public",
+      "slug": "waiting-in-public",
+      "domain": "Daily Living",
+      "subsection": "Out in the community",
+      "skillType": [
+        "Tolerance",
+        "Delay tolerance"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Community"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Coping Skills"
+        }
+      ],
+      "summary": "Teaches the learner to accept \"wait\" and to wait calmly in lines, waiting rooms and other public places, starting with very short waits filled with an activity and slowly making waits longer and the activity smaller.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "The learner can ask for preferred items or activities in some way (words, signs, pictures or a device)",
+        "The learner can stay with an adult for short periods (see Staying close)",
+        "If waiting has led to problem behavior or running away, the BCBA has assessed why and has a plan for it ⚑"
+      ],
+      "materials": [
+        "Preferred items the learner will wait for (snack, toy, tablet, activity)",
+        "Small \"waiting activities\" (sorting cards, a small fidget, a picture book, a simple worksheet, a waiting card or timer) ⚑",
+        "Visual timer or \"wait\" card, if the BCBA chooses to use one ⚑",
+        "Data sheet (wait length, what the learner did while waiting, problem behavior), pen or app"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: the learner waits calmly for the target time, with no problem behavior and staying in place, in 3 sessions in a row, and then in at least 2 public places.",
+      "targets": [
+        "Says or shows \"okay\" (or another calm response) when told \"wait\" or \"not right now\"",
+        "Waits at a table for a preferred item for [PLACEHOLDER: seconds] seconds",
+        "Waits for a preferred item with a waiting activity for [PLACEHOLDER: minutes] minutes",
+        "Waits without a waiting activity for [PLACEHOLDER: minutes] minutes",
+        "Waits in a line (store checkout, cafeteria, playground) for [PLACEHOLDER] minutes, staying in place",
+        "Waits in a waiting room (doctor, dentist, barber) for [PLACEHOLDER] minutes"
+      ],
+      "sources": [
+        {
+          "authors": "Gokey, K. M., Wilder, D. A., Welch, T., Collier, A., & Mathisen, D.",
+          "year": "2013",
+          "title": "Fading a concurrent activity during self-control training for children with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "46",
+          "issue": "4",
+          "pages": "827–831",
+          "doi": "10.1002/jaba.77",
+          "pmid": "24114520",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24114520/",
+          "role": "Primary study",
+          "summary": "Three children with autism (5–6 years) at first could wait only seconds and always chose a small treat now over a bigger treat later. When the wait for the bigger treat came with a simple activity (sorting, a worksheet) and the wait was raised in small steps from zero, all three began choosing to wait. The activity was then shortened step by step until it was gone, and the children kept choosing to wait for the bigger treat, now waiting with nothing to do."
+        },
+        {
+          "authors": "Stevenson, M. T., Ghezzi, P. M., & Valenton, K. G.",
+          "year": "2016",
+          "title": "FCT and delay fading for elopement with a child with autism",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "9",
+          "issue": "2",
+          "pages": "169–173",
+          "doi": "10.1007/s40617-015-0089-5",
+          "pmid": "27606247",
+          "pmcid": "PMC4893030",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27606247/",
+          "role": "Primary study",
+          "summary": "A 9-year-old boy with autism ran off during neighborhood walks to get attention and items. He was taught to ask for the item instead; then, on walks, he was told he had to wait and keep walking, and only his first request after a gradually longer interval was granted. Waits grew from 15 seconds to 5 minutes, running off nearly stopped, and he learned to wait for items during community walks."
+        },
+        {
+          "authors": "Marshall, A. R., Mitteer, D. R., Greer, B. D., & Kishel, C. B.",
+          "year": "2025",
+          "title": "On the prevalence and magnitude of resurgence during delay-and-denial tolerance teaching",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "58",
+          "issue": "1",
+          "pages": "151–163",
+          "doi": "10.1002/jaba.2930",
+          "pmid": "39660851",
+          "pmcid": "PMC11803345",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39660851/",
+          "role": "Review",
+          "summary": "A systematic review of 23 studies that taught children to accept \"wait\" and \"no\" after learning to ask for things. Problem behavior came back at least once for most learners, in about one of every three steps toward longer waits. It came back least often, and less strongly, when learners were first taught to answer a denial calmly (\"okay\") and when waits ended after doing an activity rather than after time alone. The authors suggest planning for these setbacks and giving learners something to do during waits."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will accept being told to wait and will wait calmly, staying in place, in lines, waiting rooms and other public places for the length of time everyday life requires.",
+      "teachingProcedure": "1. **Baseline.** Show a preferred item, say \"Wait,\" and time how long the learner waits calmly before reaching for it or showing problem behavior (Gokey et al., 2013). Also note how long the learner currently waits in a real line or waiting room, if the family can report it.\n2. **Set the goal waits** with the family ⚑ (for example, \"5 minutes in a checkout line,\" \"15 minutes in the doctor's waiting room\"). Gokey et al. (2013) aimed for waits about 12 times longer than baseline.\n3. **Teach a calm answer to \"wait\" first** (Marshall et al., 2025). Say \"Wait\" or \"Not right now,\" prompt the learner to say or show \"Okay,\" and give the item right away for that calm answer. Mix these trials with trials where asking gets the item at once.\n4. **Start with very short waits filled with an activity** (Gokey et al., 2013). After \"Okay,\" give a simple waiting activity (sort a few cards, look at a book, hold a fidget) and give the item when the short wait ends, as long as the learner stayed calm. Begin at a wait the learner can already manage.\n5. **Make waits longer in small steps** (Gokey et al., 2013; Stevenson et al., 2016). After several calm waits in a row ⚑ (Gokey et al. used 5), raise the wait a little. Keep some short and some immediate trials mixed in, in a random order (Marshall et al., 2025).\n6. **End waits after the learner has done the activity, not just after time passes**, where possible (Marshall et al., 2025). For example, \"Wait. Sort these 5 cards, then you can have it.\"\n7. **Shrink the activity slowly** (Gokey et al., 2013). Once the learner waits calmly for the goal time with the activity, shorten the activity in small steps so the last part of the wait is with nothing to do.\n8. **Move practice into public places.** Start with short, quiet waits (an empty line, a calm waiting room), then busier ones. On community walks, Stevenson et al. (2016) told the child \"You have to wait for now, let's keep walking\" and granted only the first request after the wait interval.\n9. **If problem behavior or running off appears, keep the learner safe and follow the BCBA's plan** ⚑. Do not end the wait or give the item because of problem behavior. Next session, go back to a shorter wait.\n10. **Expect setbacks** (Marshall et al., 2025). Problem behavior often comes back for a while when waits get longer. Record it, go back one step, and tell the BCBA if it continues for more than [PLACEHOLDER: sessions] sessions ⚑.",
+      "promptingStrategy": "- Spoken or modeled prompt for the calm answer (\"Say 'okay'\"), faded with a short time delay.\n- A visual timer or \"wait\" card can show when the wait will end ⚑.\n- Hand the learner the waiting activity at first; later, prompt them to get it from their bag themselves.\n- Stay close in public places at first (see Staying close); fade distance as waiting becomes reliable.",
+      "errorCorrection": "1. **Grabs the item during the wait:** calmly block or move the item, say \"Wait,\" and restart a shorter wait ⚑.\n2. **Fusses, cries or protests:** do not give the item for the protest. Wait for a short calm moment, prompt \"okay,\" then finish a short wait and give the item. Next trial, use a shorter wait.\n3. **Stops the activity during the wait:** say the rule once (\"Finish your cards, then you get it\") (Gokey et al., 2013); if the learner does not finish, the item is not given that trial.\n4. **Leaves the line or waiting area:** guide the learner back to the spot with little talk (Stevenson et al., 2016) and restart a shorter wait ⚑.",
+      "reinforcement": "- The item or activity the learner was waiting for, given right after a calm wait (Gokey et al., 2013; Stevenson et al., 2016)\n- Praise for \"okay\" and for calm waiting (\"Nice waiting!\")\n- Larger or better rewards for longer waits, when the BCBA chooses (Gokey et al., 2013) ⚑\n- Natural rewards in public: getting to the front of the line, seeing the doctor, leaving the store",
+      "generalization": "- Different words: \"wait,\" \"not right now,\" \"in a minute,\" \"after this\"\n- Different adults (parents, teachers, store staff)\n- Different places: home, classroom, checkout lines, cafeteria, doctor's and dentist's waiting rooms, bus stops, restaurants\n- Waiting for different things (food, toys, turns, attention)\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner learns to say or show \"okay\" when told to wait, and to wait calmly in lines and waiting rooms. Waits start very short with something to do and slowly get longer.\n\n### Get ready\n\n- Something the learner wants\n- A small waiting activity (cards to sort, a small book, a fidget)\n- Timer or \"wait\" card, if your BCBA uses one ⚑\n- Data sheet\n\n### Steps\n\n1. Show the item and say \"Wait.\"\n2. Help them say or show \"Okay.\" Praise them.\n3. Give the waiting activity.\n4. When the short wait ends and they stayed calm, give the item and praise them (\"Nice waiting!\").\n5. Sometimes give the item right away, so waiting isn't every time.\n6. Make the wait a little longer only after several calm waits in a row, as your BCBA says.\n7. Later, make the waiting activity shorter, until they can wait with nothing to do.\n8. Practice in real lines and waiting rooms, starting with quiet ones.\n9. Write down how long they waited and what happened.\n\n### If they get it wrong or don't respond\n\n1. Grabs the item: move it away, say \"Wait,\" and try a shorter wait. ⚑\n2. Cries or protests: don't give the item for that. Wait for a calm moment, help them say \"okay,\" then do a short wait.\n3. Stops the activity: say the rule once (\"Finish your cards, then you get it\").\n4. Leaves the line: calmly walk them back to the spot and try a shorter wait. ⚑\n5. If problem behavior keeps coming back, tell your BCBA. Some setbacks are normal.\n\n### Rewards\n\n- The thing they were waiting for, right after a calm wait\n- Praise for \"okay\" and for waiting\n- Getting to the front of the line or seeing the doctor\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner waits calmly for the goal time, staying in place, 3 sessions in a row, and then in at least 2 public places."
     },
     {
       "id": "prog-active-play-001",
