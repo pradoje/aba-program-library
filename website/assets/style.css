@@ -80,7 +80,7 @@ button { font: inherit; color: inherit; }
   margin: 0 auto;
   padding: 8px 16px 32px;
 }
-.large-title { font-size: 34px; font-weight: 700; letter-spacing: 0.01em; margin: 12px 0 12px; }
+.large-title { font-size: 30px; font-weight: 700; letter-spacing: 0.01em; margin: 12px 0 12px; }
 
 /* Header: on phones the tab bar sits at the bottom like the app; on wide screens it moves up. */
 .site-header { position: sticky; top: 0; z-index: 5; }
@@ -376,7 +376,7 @@ h2.group-header { margin-top: 24px; }
 .nav-actions { justify-self: end; display: flex; }
 
 .program-header { display: flex; flex-direction: column; gap: 10px; margin: 4px 0 16px; }
-.program-header h1 { font-size: 28px; font-weight: 700; }
+.program-header h1 { font-size: 24px; font-weight: 700; }
 .program-header .meta { margin-top: 0; }
 .program-header .summary { color: var(--label); font-size: 17px; margin: 0; }
 .badges { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
@@ -510,9 +510,9 @@ html { scroll-padding-top: 64px; }
   .content { padding: 8px 32px 48px; }
   .site-header { padding: 20px 32px 0; }
   .nav-bar { padding: 0 24px; }
-  .brand { font-size: 20px; }
+  .brand { font-size: 23px; }
   .tab { font-size: 16px; padding: 8px 14px; }
-  .large-title { font-size: 44px; margin: 20px 0 18px; }
+  .large-title { font-size: 36px; margin: 20px 0 18px; }
 
   /* Search and Saved: cards in a grid */
   .search { max-width: 640px; }
@@ -540,7 +540,7 @@ html { scroll-padding-top: 64px; }
   /* Program page: reading column plus a sticky "On this page" sidebar */
   .program-layout { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 40px; align-items: start; }
   .program-aside { display: flex; flex-direction: column; gap: 12px; position: sticky; top: 64px; }
-  .program-header h1 { font-size: 40px; line-height: 1.1; }
+  .program-header h1 { font-size: 32px; line-height: 1.15; }
   .program-header .summary { font-size: 19px; }
   .program-main .card { padding: 20px 24px; }
   .section h3, .source h3 { font-size: 20px; }
@@ -735,6 +735,7 @@ body.sheet-open { overflow: hidden; }
 }
 
 /* Logo mark before the site name (desktop header) */
-.brand { align-items: center; gap: 8px; }
-.logo-mark { width: 22px; height: 22px; color: var(--accent); flex: none; }
+.brand { align-items: center; gap: 10px; font-size: 20px; }
+.logo-mark { width: 32px; height: 32px; color: var(--accent); flex: none; }
 @media (min-width: 760px) { .brand { display: inline-flex; } }
+@media (min-width: 1000px) { .brand { font-size: 23px; } .logo-mark { width: 36px; height: 36px; } }
