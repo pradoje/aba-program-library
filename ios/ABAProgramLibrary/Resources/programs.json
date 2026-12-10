@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": "52d1b8b5fcee",
+  "contentVersion": "2de6e35716d7",
   "programs": [
     {
       "id": "prog-answering-wh-questions-001",
@@ -6678,6 +6678,112 @@
       "simplifiedProtocol": "### What you're teaching\n\nThe learner does more and more of their own bath or shower: washing every body part and their hair, rinsing and drying off.\n\n### Get ready\n\n- Safety: an adult always checks the water temperature and stays within reach. Non-slip mat. ⚑\n- Soap, washcloth, shampoo, towel, clean clothes\n- Your BCBA's written step list, and pictures or a short video if used\n- Data sheet (one line per step), a reward for after the bath\n- Know the family's words for body parts and their rules for private areas ⚑\n\n### Steps\n\nThe steps: get in safely, wet body, soap on cloth, wash each body part in order, wash hair (wet, shampoo, scrub, rinse), rinse all soap off, water off, get out safely, dry off, hang up towel, get dressed.\n\n1. At bath time, say \"Time for your bath. Wash yourself.\"\n2. For each step, wait about 5 seconds. If they don't start, give the next bit of help:\n   - Say \"What's next?\" or point to the picture.\n   - Tell them the step (\"Wash your legs\").\n   - Show them.\n   - Guide their hands to start, then let them finish.\n3. For private areas, use as little hands-on help as possible and follow the family's rules. ⚑\n4. Write down each step: on their own, or what help you gave.\n5. If your BCBA set up breaks: give a short break (about 15 seconds) after each step they do when asked. ⚑\n6. Over time, step back: beside the tub, then nearby, as your BCBA and the family decide is safe. ⚑\n\n### If they get it wrong or don't respond\n\n1. Missed a body part: point to it and help them wash there.\n2. Soap left on: say \"Rinse again\" and point.\n3. Crying, hitting or trying to get out: follow your BCBA's plan. Don't end the bath because of it unless someone could get hurt. ⚑\n4. Very upset by water on the face or head: tell your BCBA. ⚑\n\n### Rewards\n\n- Short praise after each step (\"Great job washing your arms!\")\n- Something they like right after the bath\n- Short breaks for each step done when asked, if your BCBA set that up ⚑\n- Over time, being clean and the next fun thing are the reward ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every step alone (with you just watching for safety) on 3 baths in a row, then with another caregiver."
     },
     {
+      "id": "prog-cleaning-up-001",
+      "title": "Cleaning up",
+      "slug": "cleaning-up",
+      "domain": "Daily Living",
+      "subsection": "Chores & routines",
+      "skillType": [
+        "Self-care",
+        "Chaining",
+        "Self-management"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Classroom Routines & Group Skills",
+          "level": "2"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Domestic"
+        }
+      ],
+      "summary": "Teaches the learner to put toys and materials away when an activity ends or when asked, starting with one item into a clearly marked bin and building to cleaning up a whole play area, using models, video or picture cues, a clean-up step in their schedule, and praise.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Follows a simple one-step instruction (\"Put it in\")",
+        "Can match an object to its picture or to a bin with that picture ⚑",
+        "Moves between activities with some help"
+      ],
+      "materials": [
+        "Bins, baskets or shelves for toys and materials, each marked with a picture or photo of what goes in it ⚑",
+        "The learner's toys and activity materials",
+        "Optional: a short video of an adult or peer cleaning up the same area, filmed from the learner's view ⚑",
+        "Optional: picture schedule or watch with a \"clean up\" picture after each activity",
+        "Timer or clean-up song, if used ⚑",
+        "Data sheet (items put away, steps done without help, minutes to clean up), pen or app",
+        "Reinforcers identified by a recent preference assessment"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: after one instruction or a schedule cue, the learner puts away all materials from an activity into the right places within [PLACEHOLDER: e.g., 2 minutes] with no further help, on 3 consecutive opportunities, in at least two settings.",
+      "targets": [
+        "Put one item in a bin when handed it and told \"In\"",
+        "Put all pieces of one toy back in its own container",
+        "Put the container on its marked shelf",
+        "Clean up one activity when the activity ends, without being told (schedule or timer cue)",
+        "Clean up a play area with several toys",
+        "Wipe a table after art or snack ⚑",
+        "Help an adult put things away when the adult starts cleaning"
+      ],
+      "sources": [
+        {
+          "authors": "Reeve, S. A., Reeve, K. F., Townsend, D. B., & Poulson, C. L.",
+          "year": "2007",
+          "title": "Establishing a generalized repertoire of helping behavior in children with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "40",
+          "issue": "1",
+          "pages": "123–136",
+          "doi": "10.1901/jaba.2007.11-05",
+          "pmid": "17471797",
+          "pmcid": "PMC1868822",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17471797/",
+          "role": "Primary study",
+          "summary": "Four autistic children aged 5 and 6 learned to offer help (\"May I help?\") and then copy an adult who was cleaning a surface, putting items on a shelf, carrying things, setting up an activity or finding objects. When a child did not respond within 5 s, they watched a short video of a peer helping, then got a spoken or hands-on prompt if still needed, and tokens or praise for correct helping. All four learned within 6 to 14 sessions, helped with new tasks and in a new room with a new adult, and still helped about 2 months later. Taught in a small room with many short trials."
+        },
+        {
+          "authors": "Jimenez-Gomez, C., Haggerty, K., & Topçuoğlu, B.",
+          "year": "2021",
+          "title": "Wearable activity schedules to promote independence in young children",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "54",
+          "issue": "1",
+          "pages": "197–216",
+          "doi": "10.1002/jaba.756",
+          "pmid": "32767406",
+          "url": "https://doi.org/10.1002/jaba.756",
+          "role": "Primary study",
+          "summary": "A child's watch showed a picture for each activity at set times and vibrated every minute. Three autistic boys used it to move through three 5-minute play activities and then clean-up, and two typically developing children used it for a morning routine. With the watch, independent engagement was as high as or higher than with adult spoken prompts, and children asked the adult for attention less often. Praise at the end was the only reward."
+        },
+        {
+          "authors": "Shipley-Benamou, R., Lutzker, J. R., & Taubman, M.",
+          "year": "2002",
+          "title": "Teaching daily living skills to children with autism through instructional video modeling",
+          "journal": "Journal of Positive Behavior Interventions",
+          "volume": "4",
+          "issue": "3",
+          "pages": "166–177",
+          "doi": "10.1177/10983007020040030501",
+          "url": "https://doi.org/10.1177/10983007020040030501",
+          "role": "Primary study",
+          "summary": "Three 5-year-olds with autism watched a short video, filmed over an adult's shoulder so that only the hands and materials showed, of a household task such as setting the table, feeding a pet, cleaning a fish bowl or mailing a letter. They watched it once before each try. All three learned their tasks, kept doing them without the video and a month later, and did them at home too. One child needed the screen lowered and a pointing cue to pay attention. The children already imitated, followed short directions and liked videos."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will put toys and materials back in their places when an activity ends or when asked, without further reminders.",
+      "teachingProcedure": "1. **Set up the space** ⚑. Give each toy or material a container and a place, and mark each container and shelf with a picture or photo of what goes there. Keep the number of toys out small at first.\n2. **Pick the first target**: one toy with few pieces, cleaned up into one bin.\n3. **Write a short task analysis**, for example: stop playing, pick up each piece, put pieces in the bin, close the bin, carry the bin to its shelf, put it on the matching picture.\n4. **Baseline.** At the end of play, say once \"Time to clean up\" (or show the clean-up picture) and record which steps the learner does without help and how long it takes.\n5. **Show how first** ⚑. Model cleaning up the same toy yourself, or show a short video of an adult's hands or a peer cleaning up that area, filmed from the learner's view, right before the clean-up (Shipley-Benamou et al., 2002; Reeve et al., 2007 used peer videos).\n6. **Teach during real clean-up times** with least-to-most help on each step (see Prompting strategy). Keep the first tasks short so the learner finishes and earns the reward.\n7. **Add the clean-up step to the learner's schedule** ⚑. Put a \"clean up\" picture after each play picture on their picture schedule or watch, so the schedule, not an adult's reminder, signals clean-up (Jimenez-Gomez et al., 2021).\n8. **Build up** from one toy to several toys and then a whole play area, and from adult-set clean-up to cleaning up at the end of each activity on their own ⚑.\n9. **Teach helping others clean** ⚑. When an adult starts wiping a table or putting things away, prompt the learner to say \"Can I help?\" and join in (Reeve et al., 2007).\n10. **Fade your presence and reminders** once the steps are independent, and coach caregivers and teachers to use the same bins, cue and praise.\n11. **Review data every few sessions** and adjust bins, pictures, task size or rewards ⚑.",
+      "promptingStrategy": "- **Least-to-most** on each step ⚑: wait about 5 s, then point to the item or bin, then model, then guide the hand.\n- **Video or live model** of the clean-up before the learner's turn (Shipley-Benamou et al., 2002; Reeve et al., 2007).\n- **Picture cues**: matching pictures on bins and shelves, and a clean-up picture on the schedule (Jimenez-Gomez et al., 2021).\n- Keep spoken reminders short and few, so the learner does not wait for them ⚑.",
+      "errorCorrection": "1. **Item in the wrong bin:** point to the picture on the right bin and let them move it.\n2. **Stops before finishing:** point to what is left (\"More toys\") or to the schedule picture.\n3. **Does not start after the cue:** show the video or model again, then give more help on the first step (Reeve et al., 2007 showed the video again after errors).\n4. **Refuses or has problem behavior at clean-up:** make the task smaller (fewer items), make sure the next activity is something they like, and tell the BCBA ⚑. Do not clean up for the learner as a way to end problem behavior, and do not punish.",
+      "reinforcement": "- Short, specific praise during and after clean-up (\"You put all the blocks away!\")\n- Going on to the next activity on the schedule, ideally a preferred one, right after clean-up ⚑\n- Tokens toward a preferred item or activity at first, if needed (Reeve et al., 2007 used tokens) ⚑\n- Fade extra rewards so that praise and moving on to the next activity keep clean-up going ⚑",
+      "generalization": "- Different toys, art materials, books and school supplies\n- Home, classroom, clinic and a friend's house\n- Different adults and peers giving the cue\n- Cleaning up without a cue at the end of activities\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner puts toys and materials back where they go when an activity ends or when asked.\n\n### Get ready\n\n- Bins and shelves with a picture of what goes in each one\n- The toys or materials you are using\n- A short clean-up video or be ready to show how, if your BCBA says so\n- Picture schedule or watch with a \"clean up\" picture, if used\n- Data sheet, praise and a reward\n\n### Steps\n\n1. At the end of play, say once \"Time to clean up\" or point to the clean-up picture on their schedule.\n2. If your BCBA uses a video or a model, show it first.\n3. Wait about 5 seconds for them to start.\n4. If they need help, give a little help first: point to the toy or bin. If that doesn't work, show them. If that doesn't work, gently guide their hands.\n5. Praise as they put things away.\n6. When everything is away, praise and let them go to the next activity.\n7. Write down which steps they did alone and how long it took.\n\n### If they get it wrong or don't respond\n\n1. Wrong bin: point to the picture on the right bin and let them move it.\n2. Stops partway: point to what's left and say \"More toys.\"\n3. Refuses or gets upset: make it smaller (fewer toys) and tell your BCBA. ⚑ Don't clean it up for them to stop the behavior.\n\n### Rewards\n\n- Praise while they clean and when they finish\n- Going to the next activity, best if it's something they like\n- Tokens, if your BCBA uses them ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner cleans up a whole activity after one reminder or the schedule picture, with no more help, 3 times in a row."
+    },
+    {
       "id": "prog-cups-and-utensils-001",
       "title": "Cups and utensils",
       "slug": "cups-and-utensils",
@@ -6896,6 +7002,109 @@
       "reinforcement": "- Short, specific praise right after the step being taught (\"You pushed the button through!\")\n- For timed practice, praise and feedback on speed after each timing (\"You got more than last time!\"), plus a preferred activity after the set ⚑\n- A preferred item or activity after the whole garment is fastened, mainly when the taught step was done with no help ⚑\n- Over time, going outside, wearing a favorite shirt or shoes, and not needing to wait for an adult take over as the reward ⚑",
       "generalization": "- The learner's own clothes and shoes, not only practice boards\n- Different buttons, zippers and laces (small and large; jacket, pants, backpack, pencil case)\n- Fastening while wearing the garment, standing and sitting\n- Home, school or clinic, and community (coat at the park, shoes at the gym)\n- Different caregivers using the same steps\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑",
       "simplifiedProtocol": "### What you're teaching\n\nThe learner opens and closes the fasteners on their own clothes and shoes: straps, snaps, zippers, buttons and, later, shoelaces.\n\n### Get ready\n\n- The learner's own clothes or shoes with the fastener you are teaching\n- Practice board or big buttons or zipper, if your BCBA uses one ⚑\n- Coins and a piggy bank or small blocks, and a timer, if there are practice games\n- Your BCBA's written step list\n- Data sheet, praise and a reward\n\n### Steps\n\n1. Start where your BCBA says: on a practice board, then the garment on the table, then the garment they are wearing. ⚑\n2. Say \"Button your shirt\" (or \"Zip your coat\"). Your BCBA will tell you which step you are teaching; often it is the last one (like pulling the button through), and you help with the earlier steps.\n3. On the step you are teaching, give the help your BCBA chose: guide their hands at first, then use less touch, then just point or show. Stand or sit beside them, facing the same way, when you show. ⚑\n4. Praise right away when they do the step.\n5. If you have practice games (like picking up coins or pushing coins into a piggy bank), run each one for the time your BCBA says, count only correct ones, then praise and show the right way once. ⚑\n6. Give the reward when the fastener is done.\n7. Write down each step (on their own, or what help you gave) and any game counts.\n\n### If they get it wrong or don't respond\n\n1. Wrong hole or crooked zipper: undo it calmly and help them try again.\n2. Wrong twice in a row on the same step: give more help on that step next time.\n3. Frustrated or pulling at clothes: make it easier, take a short break, and tell your BCBA. ⚑\n\n### Rewards\n\n- Quick praise right after the step you are teaching\n- After practice games: \"You got more than last time!\" and something they like ⚑\n- Over time, going outside or wearing favorite clothes is the reward ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does the fastener alone on their own clothes 3 times in a row, and about as fast as needed for daily life."
+    },
+    {
+      "id": "prog-following-a-schedule-001",
+      "title": "Following a schedule",
+      "slug": "following-a-schedule",
+      "domain": "Daily Living",
+      "subsection": "Chores & routines",
+      "skillType": [
+        "Self-management",
+        "Chaining"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Domestic"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Personal"
+        }
+      ],
+      "summary": "Teaches the learner to use a picture, photo or device schedule to move through a daily routine (such as getting ready in the morning or after-school chores and play) on their own, using graduated guidance from behind with no spoken prompts, then fading the adult away.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Matches a photo or picture to the real object or place ⚑",
+        "Can do each activity on the schedule alone, or is learning it in another program (for example, Toothbrushing, Getting dressed, Simple chores) ⚑",
+        "Turns pages or taps a screen"
+      ],
+      "materials": [
+        "Schedule: a binder with one photo or picture per page, a strip on the wall, a tablet app or a watch that shows a picture for each activity ⚑",
+        "Materials for each activity, kept where the learner can find them",
+        "Optional: a picture of a preferred activity or reward at the end of the schedule ⚑",
+        "Timer, if activities have a set length",
+        "Data sheet (on-schedule and on-task, steps done without help), pen or app",
+        "Reinforcers identified by a recent preference assessment"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: the learner moves through the whole schedule with no prompts, on task and on schedule for at least 80% of the time, for 5 consecutive sessions (MacDuff et al., 1993 used 80% across 5 sessions), and keeps doing so when the order is changed or a new picture is added.",
+      "targets": [
+        "Follow a 2–3 picture schedule for a short routine with an adult nearby",
+        "Follow a morning routine schedule (toilet, wash, dress, breakfast, brush teeth, backpack) ⚑",
+        "Follow an after-school schedule that mixes chores, homework and play",
+        "Keep following the schedule when the order changes or a new picture is added",
+        "Follow the schedule with no adult in the room ⚑",
+        "Check a schedule on a watch or phone instead of a binder ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "MacDuff, G. S., Krantz, P. J., & McClannahan, L. E.",
+          "year": "1993",
+          "title": "Teaching children with autism to use photographic activity schedules: Maintenance and generalization of complex response chains",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "26",
+          "issue": "1",
+          "pages": "89–97",
+          "doi": "10.1901/jaba.1993.26-89",
+          "pmid": "8473261",
+          "pmcid": "PMC1297722",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8473261/",
+          "role": "Primary study",
+          "summary": "Four boys with autism (9–14 years) in a group home learned to follow a six-photo binder of leisure and homework activities during an hour of free time. Staff gave no spoken prompts; they guided from behind, then faded to following nearby and finally left. All four stayed on task and on schedule over 90% of the time, and kept doing so with photos reordered and new activities swapped in."
+        },
+        {
+          "authors": "Jimenez-Gomez, C., Haggerty, K., & Topçuoğlu, B.",
+          "year": "2021",
+          "title": "Wearable activity schedules to promote independence in young children",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "54",
+          "issue": "1",
+          "pages": "197–216",
+          "doi": "10.1002/jaba.756",
+          "pmid": "32767406",
+          "url": "https://doi.org/10.1002/jaba.756",
+          "role": "Primary study",
+          "summary": "A child's watch showed a picture for each activity at set times and vibrated every minute. Two typically developing children used it to complete a morning routine on their own, and three autistic boys used it to move through three 5-minute play activities and clean-up. With the watch, independent engagement was as high as or higher than with adult spoken prompts, and the children asked the adult for attention less often. Praise at the end was the only reward."
+        },
+        {
+          "authors": "Shipley-Benamou, R., Lutzker, J. R., & Taubman, M.",
+          "year": "2002",
+          "title": "Teaching daily living skills to children with autism through instructional video modeling",
+          "journal": "Journal of Positive Behavior Interventions",
+          "volume": "4",
+          "issue": "3",
+          "pages": "166–177",
+          "doi": "10.1177/10983007020040030501",
+          "url": "https://doi.org/10.1177/10983007020040030501",
+          "role": "Primary study",
+          "summary": "Three 5-year-olds with autism learned household tasks such as setting the table and feeding a pet from a short over-the-shoulder video watched before each try, and kept doing them without the video. Cited here as one way to teach a single activity before it goes on the schedule."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will use a picture or device schedule to complete a daily routine of several activities in order, and to move from one activity to the next, without adult reminders.",
+      "teachingProcedure": "1. **Choose the routine with the family** ⚑, such as getting ready in the morning or after-school time. Make sure the learner can already do each activity, or teach it first in its own program.\n2. **Make the schedule** ⚑. One photo or picture per page (binder) or per slot (strip, tablet or watch), in the order of the routine. Start with 2–3 activities and add more over time. A preferred activity can be the last picture ⚑.\n3. **Baseline.** Give one instruction (\"Check your schedule\" or \"Time for your morning routine\") and record, without prompting, whether the learner opens the schedule, looks at the picture, gets the materials, does the activity, puts it away and goes to the next picture.\n4. **Teach with graduated guidance from behind, with no spoken prompts** (MacDuff et al., 1993). Stand behind the learner and guide their hands to open the schedule, point to the picture, get the materials and start the activity. Do not talk during guidance, so the learner learns to follow the schedule, not your words.\n5. **Fade the guidance** (MacDuff et al., 1993): from full hand guidance to a light touch, then shadowing with your hands near theirs, then standing close behind, then farther away, then out of the room ⚑. Move to the next level once the learner stays on schedule at the current one.\n6. **Keep spoken reminders to one** ⚑. If the learner wanders off or stops, restate the first instruction once (\"Check your schedule\") or guide silently back to the schedule (Jimenez-Gomez et al., 2021).\n7. **Test flexibility.** Once the learner follows the schedule alone, change the order of the pictures and swap in new activities; if they follow the new order, the pictures are guiding them (MacDuff et al., 1993).\n8. **Move to a more portable or typical format when ready** ⚑: a smaller book, a phone or tablet app, or a watch that shows the next activity and vibrates (Jimenez-Gomez et al., 2021).\n9. **Use the schedule every day** in the real routine and coach caregivers to use the same steps.\n10. **Review data weekly** and add activities, change the format or fade the adult further ⚑.",
+      "promptingStrategy": "- **Graduated guidance from behind, with no spoken prompts**, faded to shadowing and then distance (MacDuff et al., 1993).\n- **Visual prompts from the schedule itself**, not adult reminders; repeated spoken reminders may become the learner's cue to move and add chances for adult attention (Jimenez-Gomez et al., 2021).\n- If a single activity is not yet learned, teach it separately, for example with a short video (Shipley-Benamou et al., 2002) ⚑.",
+      "errorCorrection": "1. **Skips a picture or goes out of order:** silently guide back to the schedule and the missed picture.\n2. **Stops or wanders off:** restate the opening instruction once, or guide back to the schedule without talking (Jimenez-Gomez et al., 2021).\n3. **Can't do an activity:** take that activity off the schedule for now and teach it in its own program ⚑.\n4. **Problem behavior at a certain activity:** tell the BCBA; consider moving a preferred activity right after it ⚑.",
+      "reinforcement": "- Praise at the end of the schedule (\"You did your whole morning routine!\") (Jimenez-Gomez et al., 2021 used praise at the end only)\n- A preferred activity as the last picture on the schedule ⚑\n- Tokens or praise during the routine at first, faded as the learner gets independent ⚑\n- Avoid praising during guidance so that the schedule, not your attention, guides the learner ⚑",
+      "generalization": "- New orders of the same pictures and new activities (MacDuff et al., 1993)\n- Different routines (morning, after school, bedtime, weekend chores)\n- Home, school and clinic\n- Different schedule formats (binder, strip, tablet, watch)\n- No adult in the room ⚑\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner uses a picture schedule (or a tablet or watch) to do a routine, like getting ready in the morning, one activity after another without reminders.\n\n### Get ready\n\n- The schedule your BCBA made, with one picture for each activity\n- Materials for each activity where the learner can find them\n- Something they like at the end of the schedule, if your BCBA added one\n- Data sheet\n\n### Steps\n\n1. Give one instruction: \"Check your schedule.\"\n2. Stand behind them. Don't talk. Gently guide their hands to look at the picture, get the materials and start the activity.\n3. When the activity is done, guide them to put things away and go back to the schedule for the next picture.\n4. Use less help as your BCBA says: light touch, then hands near theirs, then standing close, then farther away. ⚑\n5. At the end, praise them for finishing the whole schedule.\n6. Write down which parts they did without help.\n\n### If they get it wrong or don't respond\n\n1. Skips a picture: without talking, guide them back to the right picture.\n2. Stops or walks away: say \"Check your schedule\" once, or guide them back without talking.\n3. Can't do one of the activities, or gets upset at one: tell your BCBA. ⚑\n\n### Rewards\n\n- Praise when the whole schedule is done\n- The favorite activity at the end of the schedule ⚑\n- Don't praise while you are guiding; let the pictures do the work ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner follows the whole schedule without any help for 5 sessions in a row, and still does it when the pictures are in a new order."
     },
     {
       "id": "prog-full-bathroom-routine-001",
@@ -7444,6 +7653,106 @@
       "reinforcement": "- Specific praise for each successful trial (\"You blew it with your nose!\")\n- A preferred item or activity after a set of trials or after real nose blowing ⚑\n- Praise every covered cough or sneeze at first, then thin to occasional praise as it becomes a habit ⚑",
       "generalization": "- Real colds and allergy days, not just practice trials\n- Different tissue types and places (home, classroom, car, store)\n- Different adults prompting at first, then no adult cue\n- Covering with an elbow when no tissue is available\n- Maintenance probes at [PLACEHOLDER: intervals]; Gajić et al. (2021) reported that children kept using the skill daily ⚑",
       "simplifiedProtocol": "### What you're teaching\n\nThe learner blows their nose into a tissue, throws it away, and covers coughs and sneezes with a tissue or their elbow.\n\n### Get ready\n\n- Tissues and a trash can\n- For nose-blowing practice: cotton balls and a piece of stiff cardboard\n- Hand sanitizer or a sink\n- Data sheet, praise and small rewards\n\n### Steps\n\nNose blowing (practice about 10 tries a session, mixed between other lessons):\n\n1. Hold the cardboard flat in front of their face with a cotton ball on it. Show them first, then let them try. It counts when the cotton ball blows off.\n2. Go through the steps one at a time. Move to the next step only when your BCBA says so (for example after 3 good days). ⚑\n   - Cardboard at the chin, blow through the mouth (\"Blow\").\n   - Cardboard at the lips, blow through the mouth.\n   - Cardboard above the mouth, mouth closed, blow through the nose (\"Blow your nose\"). This one is hardest.\n   - Same, with a tissue pressing one side of the nose.\n   - Same, pressing the other side.\n3. Then practice with just a tissue: press one side, blow, wipe, throw it away.\n\nCoughs and sneezes:\n\n4. Show them how to cover a cough or sneeze with a tissue or the inside of the elbow. Practice with pretend coughs.\n5. At real coughs and sneezes, help them cover. Then help them clean their hands. ⚑\n6. When their nose is runny, say \"Your nose is running\" and help them get a tissue. Over time, just point, then say nothing. ⚑\n\n### If they get it wrong or don't respond\n\n1. Blows through the mouth on a nose step: show them again and try again.\n2. Covers the whole nose: guide their finger to press just one side.\n3. Doesn't cover a cough or sneeze: calmly show the elbow cover and practice once.\n4. Leaves a tissue out: point to the trash.\n5. Upset or pulls away: go back to an easier step and tell your BCBA. ⚑\n\n### Rewards\n\n- Praise each success (\"You blew it with your nose!\")\n- A small reward after a set of tries or a real nose blow ⚑\n- Praise every covered cough or sneeze at first, then less often ⚑\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner blows into a tissue with one side pressed, without the cotton ball, for 3 days in a row, and covers most coughs and sneezes without help, with more than one adult."
+    },
+    {
+      "id": "prog-simple-chores-001",
+      "title": "Simple chores",
+      "slug": "simple-chores",
+      "domain": "Daily Living",
+      "subsection": "Chores & routines",
+      "skillType": [
+        "Self-care",
+        "Chaining"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Domestic"
+        }
+      ],
+      "summary": "Teaches the learner to do short household chores, such as setting the table, feeding a pet, putting laundry away, making the bed or vacuuming, using a task analysis and short videos that show each step from the learner's point of view, with praise and a reward when the chore is done.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Copies simple actions shown by an adult or on a video ⚑",
+        "Watches a short video or picture sequence for about a minute",
+        "Follows one- or two-step directions"
+      ],
+      "materials": [
+        "The real materials for the chore (place mat, plate, cup and utensils; pet food and scoop; laundry basket; vacuum)",
+        "Written task analysis for each chore",
+        "Optional: short video of the whole chore filmed over an adult's shoulder, or a video clip for each step on a tablet ⚑",
+        "Optional: picture sequence of the steps",
+        "Data sheet (percent of steps done correctly without help), pen or app",
+        "Reinforcers identified by a recent preference assessment"
+      ],
+      "masteryCriteria": "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 100% of chore steps done correctly with no help and no video on 3 consecutive opportunities (Schroeder et al., 2023 used 100% across 3 sessions; Shipley-Benamou et al., 2002 used two sessions at 100%), then again at home with the family's own materials.",
+      "targets": [
+        "Set a place at the table (mat, plate, cup, fork, spoon, napkin)",
+        "Feed a pet (scoop food into bowl, fill water)",
+        "Put clean clothes in drawers, or hang and sort laundry",
+        "Take dirty clothes to the hamper; strip or make a bed ⚑",
+        "Wipe a table; sweep or vacuum a marked area ⚑",
+        "Take out a small trash bag or empty a small bin ⚑",
+        "Put groceries or dishes away ⚑"
+      ],
+      "sources": [
+        {
+          "authors": "Shipley-Benamou, R., Lutzker, J. R., & Taubman, M.",
+          "year": "2002",
+          "title": "Teaching daily living skills to children with autism through instructional video modeling",
+          "journal": "Journal of Positive Behavior Interventions",
+          "volume": "4",
+          "issue": "3",
+          "pages": "166–177",
+          "doi": "10.1177/10983007020040030501",
+          "url": "https://doi.org/10.1177/10983007020040030501",
+          "role": "Primary study",
+          "summary": "Three 5-year-olds with autism learned household tasks their parents picked (setting the table, feeding the cat, cleaning a fish bowl, making juice, preparing and mailing a letter) by watching a short video once before each try. The videos showed only an adult's hands and the materials, filmed over the shoulder as the child would see the task. All three learned, kept doing the tasks without the video and a month later, and did them at home. One child needed the screen at eye level and a pointing cue to pay attention. The children already imitated and followed short directions."
+        },
+        {
+          "authors": "Schroeder, C., Ragotzy, S., & Poling, A.",
+          "year": "2023",
+          "title": "Young adults with intellectual and other developmental disabilities acquire vocational skills with video prompting",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "56",
+          "issue": "1",
+          "pages": "181–200",
+          "doi": "10.1002/jaba.963",
+          "pmid": "36455040",
+          "pmcid": "PMC10108215",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36455040/",
+          "role": "Primary study",
+          "summary": "Eight young adults (18–26) in a school transition program learned job tasks including hanging and sorting laundry, stripping a bed and vacuuming, with a tablet that showed one short video clip with a spoken description for each step. They watched a clip, did the step, then swiped to the next. After an error or no start within 5 s, they watched the clip again; after a second error the teacher did the step out of view. No physical prompts were used. All learned their tasks, usually in 3 to 15 sessions, did them without the videos, in a new room with new materials, and up to 3–4 months later. One learner needed the materials simplified for a while."
+        },
+        {
+          "authors": "Reeve, S. A., Reeve, K. F., Townsend, D. B., & Poulson, C. L.",
+          "year": "2007",
+          "title": "Establishing a generalized repertoire of helping behavior in children with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "40",
+          "issue": "1",
+          "pages": "123–136",
+          "doi": "10.1901/jaba.2007.11-05",
+          "pmid": "17471797",
+          "pmcid": "PMC1868822",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17471797/",
+          "role": "Primary study",
+          "summary": "Four autistic children aged 5 and 6 learned to offer help and then copy an adult doing small jobs such as wiping a table, putting items on a shelf, carrying things or passing out cups and napkins. A short peer video after no response, then a spoken or hands-on prompt, plus tokens or praise, taught all four, and helping spread to new jobs, a new room and a new adult and lasted about 2 months."
+        }
+      ],
+      "contributors": [],
+      "status": "draft",
+      "reviewedBy": "[PLACEHOLDER]",
+      "reviewedDate": "[PLACEHOLDER]",
+      "version": "0.1",
+      "goal": "The learner will complete short household chores the family chooses, from start to finish, without adult help.",
+      "teachingProcedure": "1. **Pick chores with the family** ⚑ that the learner does not do yet and that would help at home (Shipley-Benamou et al., 2002 had parents pick the tasks). Start with short chores with few steps.\n2. **Write a task analysis** for each chore. Do the chore yourself from the list once to check that every step is clear (Schroeder et al., 2023 checked the steps this way before filming).\n3. **Baseline.** Put out the materials and say \"Here is everything you need to [chore]. Go ahead.\" Record which steps the learner does correctly without help.\n4. **Choose the video format** ⚑:\n   - **Whole-task video**: one short video of the whole chore, filmed over an adult's shoulder so only the hands and materials show, watched once right before each try (Shipley-Benamou et al., 2002).\n   - **Step-by-step video**: one short clip per step on a tablet, with a few spoken words; the learner watches a clip, does that step, then moves to the next clip (Schroeder et al., 2023). This may suit longer chores ⚑.\n   - A picture sequence or a live model can be used if video is not practical ⚑.\n5. **Teach the tablet first** if using step-by-step video: practice opening the first clip, watching it and swiping to the next with an unrelated task until the learner does it alone twice (Schroeder et al., 2023).\n6. **Run the chore** with the video, using the real materials in the place the chore is done. Put the screen at the learner's eye level, and point to it if they look away (Shipley-Benamou et al., 2002).\n7. **Correct errors with the video first** (see Error correction).\n8. **Fade the video** once the learner does all steps correctly: run the chore without it and check that the steps hold up (both studies found the skills kept going without the video).\n9. **Move the chore into daily life** at home: the same time each day, the family's own materials, and a place on the learner's schedule (see Following a schedule).\n10. **Review data every few sessions** and adjust the steps, video or materials; simplify materials for a while if one feature is confusing the learner (Schroeder et al., 2023 used same-color shirts for one learner, then went back to mixed colors) ⚑.",
+      "promptingStrategy": "- **Video modeling or video prompting** as the main prompt (see step 4).\n- **Least-to-most** for any step still missed after the video ⚑: point, short instruction, model, then light physical guidance.\n- **Gesture to the screen** if the learner looks away (Shipley-Benamou et al., 2002); remind them to watch the whole clip before starting (Schroeder et al., 2023).",
+      "errorCorrection": "1. **Wrong step or no start within about 5 s:** have the learner watch that step's clip again, then try (Schroeder et al., 2023).\n2. **Wrong again:** do that step for the learner (out of view, or say \"Watch me\" if modeling suits the learner better ⚑), then say \"Keep going\" with the next step (Schroeder et al., 2023).\n3. **Same step keeps going wrong:** change that step (split it, change the material, add a picture) and tell the BCBA ⚑.\n4. **Refuses or has problem behavior:** shorten the chore, check that the reward is still wanted, and tell the BCBA ⚑.",
+      "reinforcement": "- Praise when the chore is finished, plus praise for steps done well during early teaching ⚑\n- A preferred item or activity after the chore at first (Shipley-Benamou et al., 2002 used candy or a favorite toy) ⚑\n- Over time, natural results take over: the table is ready for dinner, the pet eats, a family thank-you; add the chore to a routine followed by a preferred activity ⚑",
+      "generalization": "- The family's own materials and rooms, not only teaching materials\n- Different versions of the chore (different plates, clothes, vacuum)\n- Different adults asking\n- Doing the chore at its usual time without being asked, using a schedule or a list\n- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner does a short household chore from start to finish by themselves, like setting the table, feeding a pet or putting laundry away.\n\n### Get ready\n\n- The real materials for the chore\n- The video or tablet clips your BCBA chose, at the learner's eye level, if used\n- Your BCBA's written step list\n- Data sheet, praise and a reward\n\n### Steps\n\n1. Put out the materials and say \"Here is everything you need to [chore]. Go ahead.\"\n2. If your BCBA uses a whole-chore video, have them watch it once first. If they use step-by-step clips, they watch one clip, do that step, then go to the next clip.\n3. If they look away from the screen, point to it.\n4. Wait about 5 seconds for each step.\n5. Praise when they finish the chore and give the reward.\n6. Write down which steps they did correctly without help.\n\n### If they get it wrong or don't respond\n\n1. Wrong step or no start: have them watch that clip again, then try.\n2. Wrong again: do that step for them, then say \"Keep going.\"\n3. The same step keeps going wrong, or they refuse or get upset: tell your BCBA. ⚑\n\n### Rewards\n\n- Praise when the chore is done\n- Something they like after the chore, if your BCBA says so ⚑\n- Thank them for helping the family\n\n### When it's learned\n\nYour BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every step of the chore correctly without help and without the video, 3 times in a row."
     },
     {
       "id": "prog-staying-at-the-table-001",
