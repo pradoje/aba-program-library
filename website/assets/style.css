@@ -1,5 +1,8 @@
 /* ABA Program Library website. Matches the iOS app: grouped background, white rounded cards,
-   system font, teal accent (#0B6B70, #4FB3B8 in dark mode), amber "BCBA review pending" badge. */
+   system font, teal accent (#0B6B70, #4FB3B8 in dark mode), amber "BCBA review pending" badge.
+   Coral (#F26D5B, the logo's bookmark) is a restrained second accent for selected tabs and bookmarks.
+   On light backgrounds coral is below WCAG contrast (2.95:1 on white), so there it is only used as a
+   fill or supplementary marker and the accessible teal carries text and icon outlines. */
 
 :root {
   --bg: #f2f2f7;
@@ -12,6 +15,9 @@
   --accent: #0b6b70;
   --accent-soft: rgba(11, 107, 112, 0.12);
   --on-accent: #ffffff;
+  --coral: #f26d5b;               /* brand coral, same in both modes */
+  --coral-soft: rgba(242, 109, 91, 0.14);
+  --indicator: var(--accent);     /* text/outline colour of selected tabs and bookmarks (needs contrast) */
   --bar: rgba(249, 249, 249, 0.86);
   --pending-bg: #fff4d6;
   --pending-fg: #7a4b00;
@@ -36,6 +42,7 @@
     --accent: #4fb3b8;
     --accent-soft: rgba(79, 179, 184, 0.16);
     --on-accent: #000000;
+    --indicator: var(--coral);    /* coral passes AA on dark (7.1:1 on black, 5.8:1 on cards) */
     --bar: rgba(22, 22, 24, 0.86);
   }
 }
@@ -73,7 +80,7 @@ button { font: inherit; color: inherit; }
   margin: 0 auto;
   padding: 8px 16px 32px;
 }
-.large-title { font-size: 34px; font-weight: 700; letter-spacing: 0.01em; margin: 12px 0 12px; }
+.large-title { font-size: 30px; font-weight: 700; letter-spacing: 0.01em; margin: 12px 0 12px; }
 
 /* Header: on phones the tab bar sits at the bottom like the app; on wide screens it moves up. */
 .site-header { position: sticky; top: 0; z-index: 5; }
@@ -106,7 +113,19 @@ button { font: inherit; color: inherit; }
   padding: 2px 0;
 }
 .tab .icon { width: 25px; height: 25px; }
-.tab.selected { color: var(--accent); }
+.tab { position: relative; }
+.tab.selected { color: var(--indicator); }
+.tab.selected::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -3px;
+  width: 16px;
+  height: 3px;
+  margin-left: -8px;
+  border-radius: 2px;
+  background: var(--coral);
+}
 .tab:hover { text-decoration: none; }
 body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
 
@@ -140,7 +159,8 @@ body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
     color: var(--secondary);
   }
   .tab .icon { width: 17px; height: 17px; }
-  .tab.selected { background: var(--card); color: var(--accent); }
+  .tab.selected { background: var(--card); color: var(--indicator); }
+  .tab.selected::after { bottom: -6px; }
 }
 
 .site-footer {
@@ -203,8 +223,9 @@ body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
   cursor: pointer;
   border-radius: 10px;
 }
+.bookmark { color: var(--indicator); }
 .bookmark .icon, .icon-button .icon { width: 22px; height: 22px; }
-.bookmark[aria-pressed="true"] .icon { fill: currentColor; }
+.bookmark[aria-pressed="true"] .icon { fill: var(--coral); }
 .program-card .bookmark { position: absolute; top: 6px; right: 6px; }
 
 mark.placeholder { background: var(--placeholder); color: #000; border-radius: 3px; padding: 0 2px; }
@@ -355,7 +376,7 @@ h2.group-header { margin-top: 24px; }
 .nav-actions { justify-self: end; display: flex; }
 
 .program-header { display: flex; flex-direction: column; gap: 10px; margin: 4px 0 16px; }
-.program-header h1 { font-size: 28px; font-weight: 700; }
+.program-header h1 { font-size: 24px; font-weight: 700; }
 .program-header .meta { margin-top: 0; }
 .program-header .summary { color: var(--label); font-size: 17px; margin: 0; }
 .badges { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
@@ -490,9 +511,9 @@ html { scroll-padding-top: 64px; }
   .content { padding: 8px 32px 48px; }
   .site-header { padding: 20px 32px 0; }
   .nav-bar { padding: 0 24px; }
-  .brand { font-size: 20px; }
+  .brand { font-size: 23px; }
   .tab { font-size: 16px; padding: 8px 14px; }
-  .large-title { font-size: 44px; margin: 20px 0 18px; }
+  .large-title { font-size: 36px; margin: 20px 0 18px; }
 
   /* Search and Saved: cards in a grid */
   .search { max-width: 640px; }
@@ -520,7 +541,7 @@ html { scroll-padding-top: 64px; }
   /* Program page: reading column plus a sticky "On this page" sidebar */
   .program-layout { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 40px; align-items: start; }
   .program-aside { display: flex; flex-direction: column; gap: 12px; position: sticky; top: 64px; }
-  .program-header h1 { font-size: 40px; line-height: 1.1; }
+  .program-header h1 { font-size: 32px; line-height: 1.15; }
   .program-header .summary { font-size: 19px; }
   .program-main .card { padding: 20px 24px; }
   .section h3, .source h3 { font-size: 20px; }
@@ -715,8 +736,8 @@ body.sheet-open { overflow: hidden; }
 }
 
 /* Logo mark before the site name (desktop header) */
-.brand { align-items: center; gap: 8px; }
-.logo-mark { width: 22px; height: 22px; color: var(--accent); flex: none; }
+.brand { align-items: center; gap: 10px; font-size: 20px; }
+.logo-mark { width: 32px; height: 32px; color: var(--accent); flex: none; }
 @media (min-width: 760px) { .brand { display: inline-flex; } }
 
 /* ---------- Simplified protocol (for behavior technicians) ---------- */
@@ -736,3 +757,4 @@ body.sheet-open { overflow: hidden; }
   .unavailable-card, .simplified-intro { display: none !important; }
   #simplified.no-simplified h2.print-only { display: none; }
 }
+@media (min-width: 1000px) { .brand { font-size: 23px; } .logo-mark { width: 36px; height: 36px; } }

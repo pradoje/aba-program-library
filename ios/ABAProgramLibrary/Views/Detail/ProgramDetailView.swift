@@ -62,7 +62,7 @@ struct ProgramHeader: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
             Text(program.title)
-                .font(.title.bold())
+                .font(.title2.bold())
                 .accessibilityAddTraits(.isHeader)
             Text(program.metaLine)
                 .font(.subheadline)

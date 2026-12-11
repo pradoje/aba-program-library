@@ -161,9 +161,17 @@ const ICON = {
   flag: svg('<path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/>'),
 };
 
-// Logo mark (brand/logo-mark.svg): bookmark with a staircase cut out. currentColor so it follows the accent in dark mode.
+// Logo mark: brand/logo-mark.svg (final), inlined verbatim minus its <title>; colors and geometry unchanged.
 const LOGO_MARK =
-  '<svg class="logo-mark" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M80 28 H176 Q200 28 200 52 V228 L128 180 L56 228 V52 Q56 28 80 28 Z M88 132 V108 H116 V84 H144 V60 H168 V132 Z"/></svg>';
+  '<svg class="logo-mark" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false">' +
+  '<rect width="1024" height="1024" rx="224" fill="#465CB2"/>' +
+  '<rect x="287" y="294" width="518" height="532" rx="104" fill="#6B97F7"/>' +
+  '<rect x="219" y="220" width="518" height="542" rx="104" fill="#FAF7F2"/>' +
+  '<path d="M565 196 H655 Q671 196 671 212 V346 Q671 358 661 351 L612 313 Q608 310 604 313 L555 351 Q545 358 545 346 V212 Q545 196 561 196 Z" fill="#F26D5B"/>' +
+  '<rect x="284" y="420" width="284" height="48" rx="24" fill="#465CB2"/>' +
+  '<rect x="284" y="517" width="386" height="34" rx="17" fill="#B5C3DF"/>' +
+  '<rect x="284" y="601" width="294" height="34" rx="17" fill="#B5C3DF"/>' +
+  '</svg>';
 
 // ---------- shared pieces ----------
 
@@ -233,6 +241,7 @@ function page({ title, description, base = "", tab, body, navBar = "", largeTitl
 <meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <link rel="stylesheet" href="${base}assets/style.css">
+<link rel="icon" href="${base}assets/favicon.ico" sizes="any">
 <link rel="icon" href="${base}assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="${base}assets/apple-touch-icon.png">
 <script>try{if(localStorage.getItem("aba.showTags")==="1")document.documentElement.classList.add("show-tags")}catch(e){}</script>
