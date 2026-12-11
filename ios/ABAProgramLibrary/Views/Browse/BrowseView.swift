@@ -96,7 +96,7 @@ struct BrowseRow: View {
             }
             .padding(.horizontal, 16)
             .padding(.vertical, 12)
-            .background(openProgram?.isSelected(program) == true ? Color.accentColor.opacity(0.15) : .clear)
+            .background(openProgram?.isSelected(program) == true ? Theme.coral.opacity(0.14) : .clear)
             .contentShape(Rectangle())
         }
         .buttonStyle(.plain)

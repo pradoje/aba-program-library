@@ -42,7 +42,7 @@ struct ProgramCard: View {
         .overlay {
             if openProgram?.isSelected(program) == true {
                 RoundedRectangle(cornerRadius: Theme.cardCorner, style: .continuous)
-                    .strokeBorder(Color.accentColor, lineWidth: 2)
+                    .strokeBorder(Theme.indicator, lineWidth: 2)
             }
         }
         .accessibilityAddTraits(openProgram?.isSelected(program) == true ? .isSelected : [])
