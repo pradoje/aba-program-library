@@ -32,3 +32,19 @@ What the site includes:
 Deploying: `.github/workflows/pages.yml` builds on every pull request and deploys to GitHub
 Pages on pushes to `main`, once the repository is public and Pages is set to
 **Source: GitHub Actions** (Settings > Pages).
+
+### Vercel
+
+`vercel.json` at the repository root lets Vercel host the site (it works with a private
+repository, unlike GitHub Pages on the free plan). Import the repository at vercel.com, keep the
+detected settings, and deploy. Vercel runs `npm ci`, then builds into `dist/site/`:
+
+- By default it builds **reviewed programs only**, the same as the live site above.
+- If the project has the environment variable `SITE_INCLUDE_DRAFTS` set to `1`, it builds the
+  drafts too (marked **BCBA review pending**). Use that only while the deployment is protected
+  (Vercel > Settings > Deployment Protection > Vercel Authentication > All Deployments), so
+  unreviewed programs are not public.
+
+Vercel deploys `main` as production. On the free (Hobby) plan with a private repository it only
+deploys commits authored by the Vercel account owner, so content reaches Vercel by merging pull
+requests into `main` on GitHub.
