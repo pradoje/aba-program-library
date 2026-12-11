@@ -153,6 +153,50 @@ Hegde and Gierut (1979) included a punishment procedure for incorrect responses.
 - Everyday chances during play, snack, dressing and peer play
 - Maintenance probes at [PLACEHOLDER: intervals; Morgenstern et al. (2019) probed mastered pairs throughout the study] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner uses pronouns from their own point of view: "my / your", "mine / yours", "I / you", "me / you". They follow them ("Touch **your** ear") and say them ("The backpack is **mine**").
+
+### Get ready
+
+- Things that clearly belong to the learner and to you (their backpack, your coat)
+- Matching picture cards; tape to stick cards on shirts
+- Written answer cards, if the learner reads ⚑
+- Your BCBA tells you which pair to teach first. One pair at a time.
+- Preferred items, data sheet
+
+### Steps
+
+1. Set up so it's obvious who owns what. For mine/yours, put one of their things and one of yours on the table. Switch sides often.
+2. Each session has 12 tries: 6 listening and 6 talking, mixed.
+   - Listening: "Touch the one that is mine." They touch it.
+   - Talking: "Tell me which one is yours." They answer from their side: "The watch is yours."
+3. First 2 sessions: help right away on every try.
+4. Then wait 3 seconds before helping.
+5. **Never just say the answer for them to copy.** If you say "your shoe", they should say "my shoe". Use the written card. For learners who don't read, a second adult behind them says it as if they were the learner. ⚑
+6. For listening, point to or guide them to the right item.
+7. Praise without pronouns: say "Nice!" not "Yes, that's yours." ⚑
+8. When a pair is learned, test with new things, another adult and another room. Then move to the next pair.
+
+### If they get it wrong or don't respond
+
+1. Gently move their hands from the materials. Look away and pause for 3 seconds.
+2. Give the same instruction again and help right away.
+3. Give it a third time and wait 3 seconds. Praise if right.
+4. Still wrong: repeat steps 1–3.
+
+### Rewards
+
+- Praise (with no pronouns) for right answers
+- A preferred item for younger learners, more for answers on their own ⚑
+- In routines, ownership is a reward: "My cookie" gets the cookie
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner is right on every try for 3 sessions in a row, then with new things, a new adult and a new room.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

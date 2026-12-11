@@ -160,6 +160,54 @@ If errors persist across sessions, the BCBA can compare a few options with this 
 - Picture scenes and books once 3-D relations are mastered
 - Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner follows directions with place words ("Put the ball **on** the box") and says where things are ("Ball **under** box").
+
+### Get ready
+
+- 3–4 small favorite objects (car, ball, block) and a box, cup or chair
+- Your BCBA's grid: which object + place pairs to teach and which to test ⚑
+- Your BCBA picks the answer form (one word or a sentence) ⚑
+- Preferred items, data sheet
+
+### Steps
+
+1. Get their attention. Set out the objects. Give the instruction once.
+2. **Listening try:** "Put the ball under the box." Wait about 3–5 seconds. ⚑
+3. **Talking try:** put the object somewhere and ask "Where is the ball?" Wait. "Ball under box" counts as right.
+4. Help when needed. For talking, use these steps and move up after 8 of 9 right:
+   - Say the whole answer right away.
+   - Say the whole answer after 2 seconds.
+   - Say "Ball under…" after 2 seconds.
+   - Say "Ball…" after 2 seconds.
+   - No help.
+   Go back a step after 2 mistakes in a row or 3 in a block.
+5. For listening, guide their hand, then show them, then point, then no help. ⚑
+6. Mix place words, objects, and listening and talking tries. Add easy tasks they know.
+7. When the taught pairs are learned, test the untaught ones without help.
+8. Play version: put favorite toys in clear containers in, on, under or next to a box. When they ask for one, ask "Where is the car?" first. Right answer: give it right away. Wrong: "Say 'The car is under the box,'" then give it.
+
+### If they get it wrong or don't respond
+
+1. No reward for the mistake.
+2. Say the right answer ("The car is under the box"). Wait up to 5 seconds.
+3. Make sure they say it back. Just hearing it doesn't work. ⚑
+4. Move on, and come back to that one later in the session.
+5. Don't just move on with no feedback. Your BCBA may pick a different correction for this learner. ⚑
+
+### Rewards
+
+- Specific praise ("You said the bubbles are on the box!") plus a toy for a few seconds or a small bite of food
+- More reward for answers on their own than with help ⚑
+- In play, the reward is the toy they asked for
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when taught pairs are 8 of 9 right on their own for 2 blocks, untaught pairs are right, and it works with a new adult and place.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

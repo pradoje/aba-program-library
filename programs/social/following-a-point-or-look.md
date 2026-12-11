@@ -125,6 +125,48 @@ Avoid repeated bids in a row that turn the activity into a demand.
 - Move on to the learner starting their own bids ("Showing and sharing interest")
 - Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+When you point or look at something and say "Look!", the learner looks at it, says something about it (if they talk), and looks back at you.
+
+### Get ready
+
+- Interesting toys and surprises around the room (a toy wearing a hat, a bike upside down). Change them often.
+- Pictures on the walls for later
+- Preferred items, data sheet
+- Ask your BCBA how to handle looking back, to respect the family's culture and the learner's comfort with eye contact. ⚑
+
+### Steps
+
+1. Have a quiet activity going. Point to an item and say something that fits ("Wow!", "Uh oh!", "That's silly!").
+2. Start easy: point almost touching a close object, with an excited voice.
+3. Wait 5 seconds for them to look.
+4. Then they say something about it ("It's upside down!"). Say it for them to copy if needed. ⚑
+5. Then wait about 2 seconds for them to look back at you.
+6. When they do all the parts, react with fun: "Yes, the doll is upside down, so silly!" plus tickles if they like it. ⚑
+7. Use their favorite interests (trains, cars) to make it worth looking.
+8. Make it harder step by step: farther away, to the side or behind, point with no words, then just turning your head and eyes.
+9. Practice in daily routines and different places.
+
+### If they get it wrong or don't respond
+
+1. No look: make a big sweeping point from their eyes to the item. Still no look: gently guide their head with a light touch. ⚑
+2. No look back: move your finger in a big arc from the item to your eyes. Still no: "Look at the car, then look back at me."
+3. After help, still react warmly, but save the biggest excitement for doing it on their own. ⚑
+4. Next bid: use a different item. Don't make bid after bid in a row.
+
+### Rewards
+
+- Your excited, specific reply and playful touch
+- Their favorite interests as the things to look at
+- Biggest reactions for doing it on their own ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every part (look, comment, look back) on every bid for 2–3 sessions, with at least 2 adults.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

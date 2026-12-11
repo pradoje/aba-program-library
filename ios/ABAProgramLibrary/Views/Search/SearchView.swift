@@ -2,6 +2,16 @@ import SwiftUI
 import ProgramKit
 
 struct SearchView: View {
+    var body: some View {
+        NavigationStack {
+            SearchScreen()
+                .programDestinations()
+        }
+    }
+}
+
+/// The search screen without its navigation stack, so the iPad layout can put it in a split view column.
+struct SearchScreen: View {
     @Environment(ProgramStore.self) private var store
     @State private var query = ""
     @State private var domain: Domain?
@@ -11,36 +21,33 @@ struct SearchView: View {
     }
 
     var body: some View {
-        NavigationStack {
-            ScrollView {
-                LazyVStack(alignment: .leading, spacing: 12) {
-                    DomainChips(selection: $domain)
-                    if let error = store.loadError {
-                        Text(error).foregroundStyle(.red)
-                    }
-                    Text(resultLabel)
-                        .font(.footnote)
-                        .foregroundStyle(.secondary)
-                    ForEach(results) { program in
-                        ProgramCard(program: program)
-                    }
-                    if results.isEmpty {
-                        Text(emptyText)
-                            .font(.subheadline)
-                            .foregroundStyle(.secondary)
-                            .frame(maxWidth: .infinity)
-                            .padding(.vertical, 32)
-                    }
+        ScrollView {
+            LazyVStack(alignment: .leading, spacing: 12) {
+                DomainChips(selection: $domain)
+                if let error = store.loadError {
+                    Text(error).foregroundStyle(.red)
                 }
-                .padding(.horizontal, 16)
-                .padding(.bottom, 24)
+                Text(resultLabel)
+                    .font(.footnote)
+                    .foregroundStyle(.secondary)
+                ForEach(results) { program in
+                    ProgramCard(program: program)
+                }
+                if results.isEmpty {
+                    Text(emptyText)
+                        .font(.subheadline)
+                        .foregroundStyle(.secondary)
+                        .frame(maxWidth: .infinity)
+                        .padding(.vertical, 32)
+                }
             }
-            .background(Color(.systemGroupedBackground))
-            .navigationTitle("Programs")
-            .searchable(text: $query, placement: .navigationBarDrawer(displayMode: .always),
-                        prompt: "Search programs, targets, skills")
-            .programDestinations()
+            .padding(.horizontal, 16)
+            .padding(.bottom, 24)
         }
+        .background(Color(.systemGroupedBackground))
+        .navigationTitle("Programs")
+        .searchable(text: $query, placement: .navigationBarDrawer(displayMode: .always),
+                    prompt: "Search programs, targets, skills")
     }
 
     private var resultLabel: String {

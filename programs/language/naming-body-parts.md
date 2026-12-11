@@ -1,0 +1,156 @@
+---
+id: prog-naming-body-parts-001
+title: Naming Body Parts
+slug: naming-body-parts
+domain: Language
+subsection: Naming things
+skillType:
+- Tact
+- Listener
+assessmentTags:
+- tool: VB-MAPP
+  area: Tact
+  level: "2"
+- tool: Vineland-3
+  domain: Communication
+  subdomain: Expressive
+summary: Teaches the learner to name body parts on themselves, other people, dolls and pictures, which also prepares them to tell others where something hurts.
+disclaimer: Run under the supervision of a BCBA.
+prerequisites:
+- Names some common objects (see Naming Objects and Pictures)
+- Copies single words
+- Tolerates an adult pointing to or lightly touching body parts
+materials:
+- Doll or figure, pictures of people, mirror
+- Preferred items for reinforcement
+- Data sheet (trial-by-trial and probe), pen or app
+masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: each body part named correctly without prompts on the first trial of 3 sessions in a row, on self and on at least one other person, doll or picture."
+targets:
+- Early parts (eyes, nose, mouth, ears, hair, hands, feet, tummy)
+- Later parts (arm, leg, knee, elbow, shoulder, fingers, toes, teeth, chin, back) ⚑
+- Body part + "my" or "your" ("my nose") ⚑
+sources:
+- authors: Leaf, J. B., Townley-Cochran, D., Mitchell, E., Milne, C., Alcalay, A., Leaf, J., Leaf, R., Taubman, M., McEachin, J., & Oppenheim-Leaf, M. L.
+  year: 2016
+  title: Evaluation of multiple-alternative prompts during tact training
+  journal: Journal of Applied Behavior Analysis
+  volume: "49"
+  issue: "2"
+  pages: 399–404
+  doi: 10.1002/jaba.289
+  pmid: "26792578"
+  url: "https://pubmed.ncbi.nlm.nih.gov/26792578/"
+  role: Primary study
+  summary: "Three children with autism (ages 5 to 7) learned picture names under two prompt types. One was an echoic prompt (the full word, then the first syllable). The other was a three-choice prompt (\"Is it a ___, a ___ or a ___?\"), first with choices the child already knew and then with unknown ones. Both taught every target in about the same time with few errors. Maintenance was slightly higher for the choice prompt."
+- authors: LaLonde, K. B., Dueñas, A. D., Neil, N., Wawrzonek, A., & Plavnick, J. B.
+  year: 2020
+  title: An evaluation of two tact-training procedures on acquired tacts and tacting during play
+  journal: The Analysis of Verbal Behavior
+  volume: "36"
+  issue: "2"
+  pages: 180–192
+  doi: 10.1007/s40616-020-00131-4
+  pmid: "33381379"
+  pmcid: PMC7736390
+  url: "https://pubmed.ncbi.nlm.nih.gov/33381379/"
+  role: Replication
+  summary: "Three children with autism (about 3.5 years) were taught 24 object names, half with the object alone and half with the object plus \"What is it?\", in 12-trial sessions with a growing echoic prompt delay. Two children learned faster with the question in most comparisons, and all three named more objects with the question at a 4-week check. After each set was learned, short play sessions checked naming without prompts: all three named objects there, though one child did so only from the second set on."
+- authors: Rajagopal, S., Nicholson, K., Putri, T. R., Addington, J., & Felde, A.
+  year: 2021
+  title: Teaching children with autism to tact private events based on public accompaniments
+  journal: Journal of Applied Behavior Analysis
+  volume: "54"
+  issue: "1"
+  pages: 270–286
+  doi: 10.1002/jaba.785
+  pmid: "33047309"
+  url: "https://pubmed.ncbi.nlm.nih.gov/33047309/"
+  role: Primary study
+  summary: Children with autism learned to say how a touch felt and where ("That feels prickly on my tummy") when objects such as a feather or pinecone touched a body part out of their view, with no question asked. Teaching started with an immediate spoken model for 2 sessions, then a 5-s wait. All children learned the 9 taught sensation-plus-body-part phrases. They used them with new objects, less often with new body parts, and not with new sensations. Two children needed small changes (a spoken rule, or extra discrimination practice before sessions).
+status: draft
+reviewedBy: "[PLACEHOLDER]"
+reviewedDate: "[PLACEHOLDER]"
+version: "0.1"
+---
+
+> **Run under the supervision of a BCBA.**
+
+## Goal
+
+The learner will name body parts when they are pointed to on themselves, others, dolls and pictures, and will use body-part names to say where they feel something.
+
+## Teaching procedure
+
+1. **Choose 3–5 body parts per set,** starting with easy-to-see parts on the face and hands ⚑.
+2. **Baseline.** Point to each part (on the learner, then on you or a doll) and ask "What is it?" or simply point. Record with no feedback.
+3. **Teach in short mixed blocks** (about 12 trials), using the general naming steps from Naming Objects and Pictures (LaLonde et al., 2020; Leaf et al., 2016). A question such as "What is it?" can help some learners and slow others; test both if progress stalls (LaLonde et al., 2020).
+4. **Rotate where you point:** the learner's own body, your body, a doll, a picture, the mirror ⚑.
+5. **Add new sets** once the first set is mastered; keep earlier parts in the mix.
+6. **Link to how it feels.** Once several body parts are known, the learner can use them in phrases about sensations, such as "That feels cold on my hand" (Rajagopal et al., 2021). See Telling How They Feel.
+
+## Prompting strategy
+
+- Spoken model of the name ("Nose"), faded with a growing delay (LaLonde et al., 2020).
+- A choice prompt ("Is it nose, ear or mouth?") worked about as well as a spoken model in Leaf et al. (2016) and may suit learners who echo prompts.
+
+## Error correction
+
+- Point again and model the name; have the learner repeat it, then present the next trial ⚑.
+- Re-present the missed part later in the block without a prompt ⚑.
+
+## Reinforcement
+
+- Praise and a preferred item for correct unprompted answers; praise for prompted answers ⚑.
+- Songs and games ("Where's your nose?") can serve as natural rewards ⚑.
+
+## Generalization
+
+- Different people, dolls, animals (animal "ears", "nose") ⚑
+- Bath time, dressing, doctor visits
+- Using body-part names to report hurt (see Telling How They Feel)
+- Maintenance probes at [PLACEHOLDER: intervals] ⚑
+
+## Simplified protocol
+
+### What you're teaching
+
+The learner names body parts when you point to them on themselves, others, dolls and pictures.
+
+### Get ready
+
+- A doll, pictures of people, a mirror
+- Your BCBA's set of 3–5 body parts (start with face and hands) ⚑
+- Preferred items, data sheet
+
+### Steps
+
+1. Point to a body part and ask "What is it?" (or just point).
+2. Wait. If they name it, praise and reward.
+3. If not, say the name ("Nose") for them to copy. Over time, wait longer before helping.
+4. Some learners do better with a choice: "Is it nose, ear or mouth?"
+5. Mix the body parts in short blocks (about 12 tries).
+6. Point on different places: their body, your body, a doll, a picture, the mirror. ⚑
+7. Add new parts when a set is learned. Keep old ones in the mix.
+
+### If they get it wrong or don't respond
+
+1. Point again and say the name. They repeat it. ⚑
+2. Ask that part again later in the block, without help. ⚑
+
+### Rewards
+
+- Praise plus a preferred item for answers on their own
+- Praise for helped answers ⚑
+- Songs and games like "Where's your nose?" ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when each part is named right on the first try for 3 sessions in a row, on the learner and on another person, doll or picture.
+
+## Notes for reviewers
+
+_Not published. Remove or resolve these before the program is marked reviewed._
+
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read for all three sources:** LaLonde 2020 on PMC (open access); Leaf 2016 and Rajagopal 2021 via BACB journal access (Wiley).
+- **Evidence gap:** no study found that taught body-part names as the main skill. Leaf 2016 and LaLonde 2020 support the general naming procedure; Rajagopal 2021 used body parts inside sensation phrases. Body-part-specific steps are proposed practice.

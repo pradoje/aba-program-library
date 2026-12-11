@@ -135,6 +135,48 @@ Fade prompts as soon as the learner responds correctly across consecutive trials
 - Imitating peers (see "Copying peers")
 - Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner copies your actions with toys and body movements (push a car, clap, arms up) within a few seconds, including new actions they weren't taught.
+
+### Get ready
+
+- Two of each toy, one for you and one for the learner (two cars, two drums, two shakers)
+- Open space for big movements
+- Your BCBA's list of actions (toy actions, body movements, gestures) ⚑
+- Preferred items, data sheet
+
+### Steps
+
+1. Get their attention: "Look at me," raise your hand, wait about 2 seconds for them to look. Then say "Ready" (or "Do this") and do the action. ⚑
+2. Wait about 6 seconds.
+3. They copy it: praise plus a small snack, sip, or tickle within 2 seconds.
+4. Mix actions and types. Don't do the same type more than twice in a row. Add actions they already know.
+5. In each session, try some new actions with no reward, to check if they copy new things. ⚑
+6. **Play version:** play on the floor with two of each toy. First just copy what they do and talk about it ("Push, push!"). Later, about once a minute, do an action with the same toy they're holding, up to 3 times. If they copy, praise and keep playing. If not, gently guide them, then praise. ⚑
+7. Later, add two-step actions and copying during songs and group games.
+
+### If they get it wrong or don't respond
+
+Your BCBA picks how to help. ⚑
+1. Simplest: no feedback, just go to the next action.
+2. Or: show the action again and guide them right away (full hand help, then at the elbow, then none). A second adult behind them can do the guiding.
+3. Then show it again with no help.
+4. Body movements they can't see: your BCBA may use a mirror. ⚑
+5. In play, keep help short and go back to following their lead. ⚑
+
+### Rewards
+
+- Praise plus a small snack, sip or physical fun within 2 seconds
+- In play, keeping the fun going and your excitement
+- More for copying on their own than with help ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner copies about 80–90% of actions on their own within 6 seconds, for 2–3 sessions with 2 adults, and copies new actions the first time.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

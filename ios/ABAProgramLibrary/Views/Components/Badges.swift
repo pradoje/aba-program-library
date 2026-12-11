@@ -36,7 +36,12 @@ struct BookmarkButton: View {
         Button {
             store.toggleSaved(program)
         } label: {
-            Image(systemName: saved ? "bookmark.fill" : "bookmark")
+            ZStack {
+                if saved {
+                    Image(systemName: "bookmark.fill").foregroundStyle(Theme.coral)
+                }
+                Image(systemName: "bookmark").foregroundStyle(Theme.indicator)
+            }
                 .imageScale(.large)
                 .frame(minWidth: 44, minHeight: 44)
                 .contentShape(Rectangle())

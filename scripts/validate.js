@@ -7,7 +7,9 @@
 // Checks:
 //   1. YAML front matter matches schema/program.schema.json
 //   2. slug matches the file name, domain matches the folder, ids and slugs are unique
-//   3. body has the required sections, in order, and the supervision disclaimer
+//   3. body has the required sections, in order, and the supervision disclaimer; the optional
+//      "Simplified protocol" (plain-language version for behavior technicians) uses its fixed
+//      "### " parts and has numbered steps
 //   4. a program marked "reviewed" has no [PLACEHOLDER], ⚑ or [REVIEW] markers left
 //   5. no PDF files anywhere in the repository
 //   6. every DOI resolves at doi.org
@@ -31,6 +33,16 @@ const SECTIONS = [
   "Generalization",
 ];
 const OPTIONAL_LAST_SECTION = "Notes for reviewers";
+// Optional plain-language version for behavior technicians. Comes right after Generalization.
+const SIMPLIFIED_SECTION = "Simplified protocol";
+const SIMPLIFIED_PARTS = [
+  "What you're teaching",
+  "Get ready",
+  "Steps",
+  "If they get it wrong or don't respond",
+  "Rewards",
+  "When it's learned",
+];
 const FOLDERS = {
   Language: "language",
   Social: "social",
@@ -39,6 +51,15 @@ const FOLDERS = {
   Academic: "academic",
 };
 const SKIP_DIRS = new Set([".git", "node_modules", "dist", "_site"]);
+
+/// Text under a heading, up to the next heading of the same level.
+function sectionText(markdown, title, level = "## ") {
+  const lines = markdown.split("\n");
+  const start = lines.findIndex((l) => l.trim() === level + title);
+  if (start < 0) return "";
+  const end = lines.findIndex((l, i) => i > start && l.startsWith(level));
+  return lines.slice(start + 1, end < 0 ? undefined : end).join("\n");
+}
 
 const errors = [];
 const fail = (file, msg) => errors.push(`${file}: ${msg}`);
@@ -127,7 +148,7 @@ for (const file of [...programFiles, templateFile]) {
 
   // 3. Body sections and disclaimer.
   const headings = [...parts.body.matchAll(/^## (.+?)\s*$/gm)].map((m) => m[1]);
-  const required = headings.filter((h) => h !== OPTIONAL_LAST_SECTION);
+  const required = headings.filter((h) => h !== OPTIONAL_LAST_SECTION && h !== SIMPLIFIED_SECTION);
   const missing = SECTIONS.filter((s) => !headings.includes(s));
   if (missing.length) fail(rel, `missing body section(s): ${missing.join(", ")}`);
   else if (required.join("|") !== SECTIONS.join("|")) {
@@ -135,6 +156,17 @@ for (const file of [...programFiles, templateFile]) {
   }
   if (headings.includes(OPTIONAL_LAST_SECTION) && headings.at(-1) !== OPTIONAL_LAST_SECTION) {
     fail(rel, `"${OPTIONAL_LAST_SECTION}" must be the last section`);
+  }
+  if (headings.includes(SIMPLIFIED_SECTION)) {
+    const after = headings[headings.indexOf(SIMPLIFIED_SECTION) - 1];
+    if (after !== SECTIONS.at(-1)) fail(rel, `"${SIMPLIFIED_SECTION}" must come right after ${SECTIONS.at(-1)}`);
+    const text = sectionText(parts.body, SIMPLIFIED_SECTION);
+    const subs = [...text.matchAll(/^### (.+?)\s*$/gm)].map((m) => m[1]);
+    if (subs.join("|") !== SIMPLIFIED_PARTS.join("|")) {
+      fail(rel, `"${SIMPLIFIED_SECTION}" must have these ### parts, in this order: ${SIMPLIFIED_PARTS.join(", ")}. Found: ${subs.join(", ") || "none"}`);
+    }
+    const steps = sectionText(text, "Steps", "### ");
+    if ((steps.match(/^\d+\. /gm) || []).length < 3) fail(rel, `"${SIMPLIFIED_SECTION}" > Steps needs at least 3 numbered steps`);
   }
   if (!parts.body.includes(DISCLAIMER)) {
     fail(rel, `body must include the disclaimer "${DISCLAIMER}"`);

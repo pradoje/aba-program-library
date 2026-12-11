@@ -122,6 +122,46 @@ The learner will use an activity schedule to move through several play or leisur
 - Different adults setting up the schedule
 - Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner follows a photo schedule on their own: opens the book, does each activity, puts it away, and turns the page, with no adult help.
+
+### Get ready
+
+- A small binder with one photo per page, one page per activity
+- 3 activities the learner can already finish, each with a clear end (puzzle, shape sorter, simple craft) ⚑
+- A favorite activity or item on the last page
+- Timer if an activity has a set length ⚑
+- Tablet version only if your BCBA picked it ⚑
+
+### Steps
+
+1. Set the activities on a shelf or table in the same spots. Put the binder where the learner starts.
+2. Give one general direction, like "Go play," and nothing else. ⚑
+3. Wait about 10 seconds. If they don't start, stand behind them and gently guide their hands to open the book, point to the photo, get the activity, do it, put it away, and turn the page.
+4. Don't talk, point, or make gestures during the schedule. The photos guide them, not you. ⚑
+5. As they do more alone, use less help: hand guiding, then a light touch, then shadowing your hands near theirs, then standing farther and farther away.
+6. Mix up the order of the photos between sessions so they follow the book, not a habit.
+7. Your BCBA will add new activities and longer schedules (3, then 5, then 7 or more). ⚑
+
+### If they get it wrong or don't respond
+
+1. Step in from behind with just enough hand help to get them to the right step, then back off again.
+2. Don't add spoken corrections. ⚑
+3. If they miss the same step often, give more help on that step and fade it more slowly. Tell your BCBA. ⚑
+
+### Rewards
+
+- The favorite activity at the end of the schedule
+- Praise after they finish the whole schedule, not during it ⚑
+- Small rewards between pages only if your BCBA says so, faded out later ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner stays on task and on the right page for almost the whole session, across several sessions, with no adult nearby.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

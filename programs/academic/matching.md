@@ -112,6 +112,46 @@ In Slocum et al. (2012) the only prompt was physical guidance after an error or 
 - Functional matching (socks, shoes, putting dishes away, matching items to a picture list)
 - Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner matches an object or picture to the same one from a group of choices ("Match"), and later matches things that are similar.
+
+### Get ready
+
+- Pairs of the same objects (two cups, two blocks) and the same picture cards
+- A mat or tray for the choices
+- Preferred items, data sheet
+
+### Steps
+
+1. Put out at least 3 choices, spaced apart. Change their spots every time.
+2. Hold up the sample where they can see it. Say "Match." Wait 5 seconds. ⚑
+3. Right match: praise plus a small preferred item.
+4. Start with very different items (a cup and a block). ⚑
+5. Run about 10 tries per session. Don't show the same sample more than 3 times in a row.
+6. If they keep picking the same item or spot, tell your BCBA. They may switch to using the same sample for a whole session, then go back to mixing.
+7. Make it harder step by step: more choices, items that look more alike, objects to pictures. ⚑
+8. When moving between table, floor and tablet, change only one thing at a time. ⚑
+9. Check new items often.
+
+### If they get it wrong or don't respond
+
+1. Wrong match or no match in 5 seconds: guide them to the right one. No reward.
+2. Do the same try again with no help. ⚑
+3. Move on, and come back to that sample later.
+4. Don't go back to only 2 choices. ⚑
+
+### Rewards
+
+- Praise plus a small preferred item for right matches
+- More for matching on their own than with help ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets about 90% right on their own with 3 or more choices for 2–3 sessions with 2 adults, and matches new items on the first try.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._

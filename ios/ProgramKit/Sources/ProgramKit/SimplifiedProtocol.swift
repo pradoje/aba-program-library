@@ -1,0 +1,63 @@
+import Foundation
+
+/// Which version of a protocol to show or export.
+public enum ProtocolVersion: String, CaseIterable, Identifiable, Sendable {
+    /// The full protocol, as written for the supervising BCBA.
+    case regular
+    /// The plain-language version for behavior technicians (RBTs).
+    case simplified
+
+    public var id: String { rawValue }
+
+    /// "Regular protocol" / "Simplified protocol"
+    public var label: String { self == .regular ? "Regular protocol" : "Simplified protocol" }
+
+    /// One line under the choice in the export sheet.
+    public var detail: String {
+        self == .regular
+            ? "Every section of the protocol, for the supervising BCBA."
+            : "Short, plain-language steps for behavior technicians."
+    }
+}
+
+/// The plain-language version of a protocol ("## Simplified protocol" in the program file).
+/// Its Markdown is split into parts by "### " headings, for example "What you're teaching",
+/// "Get ready", "Steps", "If they get it wrong or don't respond", "Rewards", "When it's learned".
+public enum SimplifiedProtocol {
+    public struct Part: Hashable, Sendable {
+        public var title: String
+        /// Markdown for `MarkdownBlocks.parse`.
+        public var markdown: String
+
+        public init(title: String, markdown: String) {
+            self.title = title
+            self.markdown = markdown
+        }
+    }
+
+    /// Splits the simplified Markdown on "### " headings. Text before the first heading becomes
+    /// an untitled part, so nothing written is lost.
+    public static func parts(_ markdown: String) -> [Part] {
+        var parts: [Part] = []
+        var title = ""
+        var lines: [String] = []
+
+        func flush() {
+            let body = lines.joined(separator: "\n").trimmingCharacters(in: .whitespacesAndNewlines)
+            if !body.isEmpty || !title.isEmpty { parts.append(Part(title: title, markdown: body)) }
+            lines = []
+        }
+
+        for line in markdown.replacingOccurrences(of: "\r\n", with: "\n").components(separatedBy: "\n") {
+            let trimmed = line.trimmingCharacters(in: .whitespaces)
+            if trimmed.hasPrefix("### ") {
+                flush()
+                title = String(trimmed.dropFirst(4)).trimmingCharacters(in: .whitespaces)
+            } else {
+                lines.append(line)
+            }
+        }
+        flush()
+        return parts
+    }
+}

@@ -164,6 +164,47 @@ Pretend play should stay fun, so error correction is light:
 - Object substitution with untaught objects. In Lee et al. (2019), only 3 of 5 children did this, and only with 1–2 ideas, after several objects were mastered. Teach several objects and check new ones, and check whether the learner starts this play on their own in free play (the study only tested answers to the adult's question) ⚑
 - Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑
 
+## Simplified protocol
+
+### What you're teaching
+
+The learner does simple pretend actions with toys, like feeding a doll, pouring pretend tea, or driving a car.
+
+### Get ready
+
+- Toy sets the learner likes, two of each (one for you, one for them)
+- Let them choose the toy set when you can ⚑
+- A short play video, real objects, or extra objects only if your BCBA picked that option ⚑
+
+### Steps
+
+1. Sit with the learner and set out both toy sets.
+2. Do a pretend action with your toy and say a short word ("Yum!").
+3. Wait about 5 seconds for them to do the same. ⚑
+4. If they don't, help with the next step: point to their toy, then gently guide their hands.
+5. Use less help as soon as you can. Wait a little before modeling as they get better. ⚑
+6. Do your BCBA's chosen option if there is one:
+   - **Video:** show the video twice right before play, then play. ⚑
+   - **Real objects:** do the action with the real thing first, then with the toy. ⚑
+   - **Using one thing as another:** "This bowl can be a hat!" ⚑
+7. Use more than one toy set so the play carries over to new toys.
+
+### If they get it wrong or don't respond
+
+1. Show the action again and help just enough.
+2. Accept close tries. Keep it fun. ⚑
+3. If they seem bored, switch to a different toy set they choose. ⚑
+
+### Rewards
+
+- The play itself and your excitement
+- Praise for tries, not only perfect copies ⚑
+- Other rewards only if your BCBA says so ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does the pretend actions with no help most of the time across several sessions, including with a new toy set.
+
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
