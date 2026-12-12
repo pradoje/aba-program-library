@@ -34,7 +34,7 @@ targets:
 - "Answer \"What's your phone number?\" or \"What's your mom's phone number?\""
 - Hand an ID card to a helper when asked "What's your name?" or "Are you lost?" ⚑
 - Answer the questions when asked by an unfamiliar helper (store worker, police officer) ⚑
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: the learner answers each question correctly within 3 seconds with no help on 100% of trials for 3 sessions in a row (Aguirre et al., 2019 used 100% across 3 sessions), with questions in mixed order, and then with at least 2 unfamiliar adults."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: the learner answers each question correctly within 3 seconds with no help on 100% of trials for 3 sessions in a row (Aguirre et al., 2019 used 100% across 3 sessions), with questions in mixed order, and then with at least 2 unfamiliar adults."
 sources:
 - authors: Aguirre, A. A., LeBlanc, L. A., Reavis, A., Shillingsburg, A. M., Delfs, C. H., Miltenberger, C. A., & Symer, K. B.
   year: 2019
@@ -76,8 +76,8 @@ sources:
   role: Review
   summary: A review of safety-skills research. Being able to say the right thing does not mean the child will do it in a real situation, so skills should be tested in realistic situations; generalization needs planning (several people and places), and maintenance checks should continue past 3 months.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -124,7 +124,7 @@ The learner will tell (or show, on an ID card) their name, a caregiver's name, t
 - Different askers, including unfamiliar adults and people in uniform ⚑
 - Different places (home, clinic, store, park)
 - In role-plays of being lost (Baruni & Miltenberger, 2022)
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑
+- Maintenance probes at intervals the BCBA sets (for example, 1, 3 and 6 months) ⚑
 
 ## Simplified protocol
 
@@ -169,7 +169,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner answers every
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read on PMC on 2026-12-10: Aguirre et al. (2019), Bergstrom et al. (2012), Baruni & Miltenberger (2022).
 - **Evidence gap:** no study was found that teaches children with autism their address or phone number. Aguirre et al. taught general intraverbal questions, not personal information; the procedure is extrapolated ⚑.
 - **Privacy:** the app and data sheets should not store a learner's real address or phone number ⚑.

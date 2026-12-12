@@ -31,7 +31,7 @@ materials:
 - Written task analysis for each utensil
 - Data sheet (step-by-step task analysis, or percent of bites with the utensil), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: every step of the cup or utensil task analysis done with no help on 3 consecutive meals, and at least 90% of bites (or drinks) during a typical meal taken with the utensil or open cup with little spilling ⚑ (O'Brien et al., 1972 measured the percent of bites eaten correctly with a spoon)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: every step of the cup or utensil task analysis done with no help on 3 consecutive meals, and at least 90% of bites (or drinks) during a typical meal taken with the utensil or open cup with little spilling ⚑ (O'Brien et al., 1972 measured the percent of bites eaten correctly with a spoon)."
 targets:
 - Drink from an open cup held with two hands, then one hand, and put it back on the table
 - Scoop thick foods with a spoon and bring the spoon to the mouth
@@ -80,8 +80,8 @@ sources:
   role: Primary study
   summary: Four 10–12-year-olds with learning or attention difficulties learned movement sequences by forward and by backward chaining. Both methods worked with small, inconsistent differences, and children chose both about equally. The tasks were arbitrary movement sequences, not eating.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -131,7 +131,7 @@ The learner will drink from an open cup and eat with a spoon and fork during mea
 - Different foods and textures
 - Breakfast, lunch, dinner and snacks; home, school and community
 - Different caregivers using the same steps
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑
+- Maintenance probes at intervals the BCBA sets (for example, 1, 3 and 6 months) ⚑
 
 ## Simplified protocol
 
@@ -176,9 +176,9 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner uses the spoo
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read 2026-12-10: O'Brien et al. (1972) via Wiley ePDF, Peterson et al. (2015) via Wiley (BACB access), Slocum & Tiger (2011) on PMC.
 - **Interruption procedure:** O'Brien et al. (1972) kept spoon use going by stopping the hand and wiping it whenever the child reached for food with her hand. The draft only uses a gentle redirect and leaves any blocking plan to the BCBA ⚑.
 - **Population:** Peterson et al. (2015) worked with children with feeding disorders who had earlier treatment that included escape extinction. Peterson, Volkert & Milnes (2017) Behav Anal Pract 10(2):167–171 (PMC5459763) taught cup drinking with practice using an empty cup, also with a feeding-disorder population and nonremoval; read but not cited because it relies on escape extinction.
 - **Evidence gap:** no fork or knife study was read. Thick handles, bowls with sides and the target order are common practice, not from the sources ⚑. Consider consulting an occupational therapist.
-- Not read: Kozlowski et al. (2024) Behav Anal Pract utensil fading (PMC11461397) [PLACEHOLDER: confirm citation]; Luiselli (1993) Behav Modif self-feeding in deaf-blind children [PLACEHOLDER]; Sisson & Dixon (1986) [PLACEHOLDER].
+- Not read: Kozlowski et al. (2024) Behav Anal Pract utensil fading (PMC11461397) (citation not yet verified); Luiselli (1993) Behav Modif self-feeding in deaf-blind children (not verified); Sisson & Dixon (1986) (not verified).

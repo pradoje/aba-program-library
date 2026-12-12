@@ -27,7 +27,7 @@ materials:
 - Token board and backup rewards
 - One or more peers for later steps
 - Data sheet or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: offers to share on 89% or more of share opportunities for 4 sessions in a row (Marzullo-Kerth et al., 2011), with items from at least one untrained group, then shares with peers in free play."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: offers to share on 89% or more of share opportunities for 4 sessions in a row (Marzullo-Kerth et al., 2011), with items from at least one untrained group, then shares with peers in free play."
 targets:
 - Hands an item to an adult or peer who asks for it
 - "Holds the item out and offers it (\"Want to try it?\", \"Do you want some?\", \"You can use it\")"
@@ -63,8 +63,8 @@ sources:
   role: Primary study
   summary: Thirty-two typical preschoolers were taught spoken sharing (asking a peer to share or offering to share), physical sharing (handing over or using items together), both, or nothing. Teaching used a reason for sharing, instructions, a child model and rehearsal, then prompts and praise during free play. Teaching spoken sharing raised physical sharing too, and these gains lasted and carried over to art time. Teaching physical sharing alone did not last. Refusals did not rise. The authors note that offers work best when other children are also taught to accept them.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -110,7 +110,7 @@ The learner will share toys, snacks and materials with adults and peers, both wh
 - Peers instead of adults (Marzullo-Kerth et al., 2011)
 - Art time, snack time and recess (Barton & Ascione, 1979)
 - New, unscripted offer phrases: reinforce them when they appear (Marzullo-Kerth et al., 2011)
-- Maintenance probes at [PLACEHOLDER: intervals]
+- Maintenance probes at intervals the BCBA sets
 
 ## Simplified protocol
 
@@ -158,7 +158,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner offers on abo
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Marzullo-Kerth et al. (2011) and Barton & Ascione (1979), both on PMC.
 - Barton & Ascione (1979) studied typical preschoolers, not autistic children. It is included for the spoken-versus-physical sharing finding and for teaching others to accept.
 - In Marzullo-Kerth et al. (2011), sharing was taught with adults; peer sharing was only probed. The 89% mastery figure comes from that study.

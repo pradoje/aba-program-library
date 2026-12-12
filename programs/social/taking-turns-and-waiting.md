@@ -26,7 +26,7 @@ materials:
 - Classroom or home rewards (praise, points, tokens)
 - One or more peers; for older children, typical classmates who can be coached
 - Data sheet or app, timer
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: completes 90% or more of the steps of a turn-taking game without prompts, including giving the turn and waiting, for 3 sessions in a row (Liber et al., 2008, used a 90–100% target), then takes turns with untrained peers at recess or free play."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: completes 90% or more of the steps of a turn-taking game without prompts, including giving the turn and waiting, for 3 sessions in a row (Liber et al., 2008, used a 90–100% target), then takes turns with untrained peers at recess or free play."
 targets:
 - Takes a turn with an adult in a back-and-forth game (rolling a ball)
 - Waits and watches while the other person has a turn
@@ -59,8 +59,8 @@ sources:
   role: Primary study
   summary: Two third-graders with autism, fully included in a general education class, spent recess alone and never took turns with peers. Six typical classmates were trained over 7 short sessions, using cue cards and role play, to get the child's attention, offer choices of activities, narrate their own play, praise attempts and offer turns. Two trained peers then played with each child at recess. Turns rose from none to about 12 per 10 minutes for one boy and to 1 to 2.5 for the other, and both started more interactions. Gains held when peers stopped using the strategies on purpose. One boy began waiting in line for handball on his own.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -105,7 +105,7 @@ The learner will take turns in games and play with adults and peers, giving up t
 - A different area of the classroom and the playground
 - Popular games at the learner's school (handball, kickball, basketball) (Harper et al., 2008)
 - Board games and group games (see Board and group games) ⚑
-- Maintenance probes at [PLACEHOLDER: intervals]
+- Maintenance probes at intervals the BCBA sets
 
 ## Simplified protocol
 
@@ -152,7 +152,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does about 90
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Liber et al. (2008) and Harper et al. (2008), both via BACB ProQuest.
 - Neither study isolated turn-taking. Liber taught a whole play routine that included turns; Harper measured turns and initiations after peer training. Both had 2 or 3 participants. Searches of JABA, BAP, Behav Interv and Behav Modif found no study that targeted turn-taking alone.
 - Waiting for an item an adult controls is already covered in "Accepting no and waiting" (Ghaemmaghami 2016, Hanley 2014).

@@ -24,7 +24,7 @@ materials:
 - Objects that differ in color and size (blocks, counting bears, balls)
 - Preferred items or tokens
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 90% or more correct across 5 blocks of 10 trials in a row (Belisle et al., 2023), with correct responding on the untaught test set."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: 90% or more correct across 5 blocks of 10 trials in a row (Belisle et al., 2023), with correct responding on the untaught test set."
 targets:
 - Find the odd one out in a row of identical items (Ming & Stewart, 2017)
 - Find the different picture
@@ -60,8 +60,8 @@ sources:
   role: Review
   summary: This review notes that learning "same" does not guarantee learning "different," and that few applied studies teach difference. It suggests a sequence that starts with picking the odd one out (easier with many identical items and one different one, placed close together), then choosing or saying "same" or "different" for pairs, then saying how two things are the same or different by feature, use or group, using many examples and mixing the two cues.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -143,7 +143,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets about 90
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on 2026-12-09** (Belisle et al. on PMC; Ming & Stewart through lalo's BACB journal access).
 - **ADDED 2026-12-09 (needs lalo's OK):** Ming & Stewart (2017), a review, supports the odd-one-out start and the "same or different?" step. It found no applied study teaching learners to *say* same or different, so those steps rest on its suggestions and on non-human and lab work.
 - **Evidence gap:** no study read teaches *telling* how two things are alike or different; step 8 and those spoken targets are still marked ⚑. lalo may want to move the first steps to "Matching" or "Sorting" in Academic.

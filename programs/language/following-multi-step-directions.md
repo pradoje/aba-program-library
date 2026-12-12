@@ -25,7 +25,7 @@ materials:
 - A table with a cover (cloth or cardboard) for the early teaching steps
 - Preferred items for reinforcement
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: each teaching step, 6 of 6 directions correct with correct repeating for 2 sessions in a row; final skill, at least 80% of new two-step directions done right on the first try (Vosters & Luczynski, 2020)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: each teaching step, 6 of 6 directions correct with correct repeating for 2 sessions in a row; final skill, at least 80% of new two-step directions done right on the first try (Vosters & Luczynski, 2020)."
 targets:
 - Two related steps ("Get your cup and put it in the sink")
 - Two unrelated steps ("Bring me the book; put the spoon in the bag")
@@ -58,8 +58,8 @@ sources:
   role: Review
   summary: A practice paper that draws on the research to give five recommendations for teaching listener skills. Make sure the learner is attending to the instruction and the materials. Remove accidental cues such as glances, hand position and voice tone. Teach several targets mixed together from the start (not one at a time), use short instructions, rotate positions evenly, and pick wrong choices that differ in the key feature. Choose a prompt that can be faded, and give better rewards for unprompted answers. Finally, check for and fix faulty stimulus control (such as position bias or answering before the instruction ends).
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -144,6 +144,6 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets all 6 ri
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Vosters & Luczynski (2020) via BACB journal access (Wiley); Grow & LeBlanc (2013) on PMC (open access).
 - One study, three children; one child needed a separate echoic program before step 3 (60 sessions). Three-step directions were not tested.

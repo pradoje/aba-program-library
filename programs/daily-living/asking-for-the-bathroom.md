@@ -19,14 +19,14 @@ disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Already voids in the toilet on a sit schedule (see the Toilet training program); most trips to the toilet end with a void ⚑
 - Has a way to ask for things (vocal words, sign, picture exchange or a speech-generating device)
-- Can stay dry for at least [PLACEHOLDER — BCBA to set, e.g., 30–60 min] between trips ⚑
+- Can stay dry for at least a length of time the BCBA sets for this learner (for example, 30–60 min) between trips ⚑
 materials:
 - "The learner's way to ask: a toilet picture (front of the picture book, on a card worn or posted near the learner), a toilet button on the home screen of their device, or a sign or word"
 - The current sit schedule and a timer
 - Underwear (not diapers or pull-ups) during teaching ⚑
 - Data sheet (asks, whether each ask was followed by a void, accidents, scheduled sits), pen or app
 - Reinforcers for voiding in the toilet
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: on 3 consecutive days, the learner asks on their own before at least [PLACEHOLDER] of voids, at least 80% of their asks are followed by a void (asks that match a real need), and there are no accidents; then confirmed with a second adult and in a second setting (home or a community restroom)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: on 3 consecutive days, the learner asks on their own before a share of voids that the BCBA sets, at least 80% of their asks are followed by a void (asks that match a real need), and there are no accidents; then confirmed with a second adult and in a second setting (home or a community restroom)."
 targets:
 - Asks with help (prompted) right before a scheduled trip
 - Asks on their own near a scheduled trip
@@ -73,8 +73,8 @@ sources:
   role: Primary study
   summary: Paraprofessionals in a public school toilet trained five 3–5-year-olds with autism or developmental delays using underwear, scheduled sits that grew from 30 to 120 minutes, immediate rewards for voiding and calm accident responses. All five became continent on a schedule; the program did not teach asking, which the authors name as a limit.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -88,7 +88,7 @@ The learner will tell or show an adult that they need the toilet, using their ow
 
 1. **Start from a working sit schedule.** Teach asking once the learner voids in the toilet on most scheduled trips (Toilet training program). Cagliani et al. (2021) added initiation training only after continence on a schedule; Cocchiola et al. (2012) note that a schedule alone did not teach asking ⚑.
 2. **Choose one way to ask** that the learner already uses to request items: a word ("potty", "bathroom"), a sign, a toilet picture or a toilet button on their device. Put the picture or button where it is always within reach: on the front of the picture book, on the device's home screen, or on a card near the learner (Cagliani et al., 2021).
-3. **Baseline.** For [PLACEHOLDER — e.g., 3 days], record every ask the learner makes on their own, whether a void followed, and every accident, while the sit schedule runs as usual.
+3. **Baseline.** For a number of days the BCBA sets (for example, 3 days), record every ask the learner makes on their own, whether a void followed, and every accident, while the sit schedule runs as usual.
 4. **Prompt the ask before scheduled trips.** Just before each scheduled trip, prompt the learner to ask (see Prompting strategy) and go right away after they ask. Cagliani et al. (2021) did this before every trip. Perez et al. (2021) warn that this can teach the learner to ask "because it's time" instead of "because I need to go", so plan to move quickly from scheduled prompts to asks between trips ⚑.
 5. **Honor every independent ask right away.** When the learner asks on their own, take them to the toilet at once and give a short sit (Cagliani et al. used 5 minutes) ⚑. Praise the ask on the way.
 6. **Reward voids after asks.** Give the strongest reward only when an ask is followed by a void in the toilet (Perez et al., 2021). An ask with no void gets calm praise for sitting and nothing more.
@@ -124,7 +124,7 @@ The learner will tell or show an adult that they need the toilet, using their ow
 - Different bathrooms (classroom, hallway, store)
 - Different times of day and activities (during play, during work, outings)
 - Caregivers trained to honor asks right away and run the same accident response
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑
+- Maintenance probes at intervals the BCBA sets (for example, 2, 4 and 8 weeks) ⚑
 
 ## Simplified protocol
 
@@ -171,7 +171,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks on their
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Authors, titles, volumes, pages and DOIs checked against PubMed on 2026-12-10. Full text read 2026-12-10: Cagliani et al. (2021, PMC), Cocchiola et al. (2012, PMC) and Perez et al. (2021, Wiley through lalo's BACB access).
 - **Evidence note:** No study found that teaches asking for the bathroom as a stand-alone skill. Both studies that report asks did so inside toilet-training packages, and self-initiation was modest (Perez et al., 2021: big gains for only 3 of 10 children; Cagliani et al., 2021: one child's asking did not last).
 - **Tension to decide:** Cagliani et al. prompted an ask before every scheduled trip; Perez et al. warn this may tie asking to the schedule. The draft keeps scheduled prompts but fades them quickly. Please confirm.

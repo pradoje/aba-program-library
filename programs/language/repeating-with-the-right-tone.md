@@ -24,7 +24,7 @@ materials:
 - Short scenes for tone practice (a toy given, a toy taken away)
 - Preferred items for reinforcement
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 80% of answers in the target range (or rated as fitting the situation) for 3 sessions in a row, with the meter hidden and with fewer rewards."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: at least 80% of answers in the target range (or rated as fitting the situation) for 3 sessions in a row, with the meter hidden and with fewer rewards."
 targets:
 - Conversational volume (not too quiet, not too loud)
 - Excited voice ("Cool!") and sad or quiet voice ⚑
@@ -58,8 +58,8 @@ sources:
   role: Review
   summary: Reviewed 15 behavioral studies that worked on how people with autism speak (volume, tone, intonation, speed, pauses, interrupting), mostly with verbal school-aged children and young adults. Modeling (including video modeling), behavioral skills training and differential reinforcement changed these features, and changes carried over to new people and places. Most studies relied on an observer's opinion of whether the voice sounded right, and few measured it directly. The authors recommend objective measures (such as voice apps), choosing targets with input from the person and speech-language pathologists, and teaching when each tone fits.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -146,7 +146,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when about 80% of answers are 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - **Evidence gap:** no study found teaches young learners to *copy* pitch, volume and speed as an echoic skill. Edgerton and Wine (2017) is one 11-year-old, working on volume while answering questions, with several parts combined (meter, wristband, rewards). Mann and Karsten (2021) is a review of mostly verbal, older learners; the "Cool!" tone example comes from a study it describes (Charlop et al., 2010), which was not read.
 - The program title promises copying tone; the procedure leans on using the right volume and tone. lalo may want to rename it or narrow its targets.

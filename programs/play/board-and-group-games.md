@@ -29,7 +29,7 @@ materials:
 - "Optional: linked schedule binders for each player, with photos of places and short scripts on a wrist strip (Brodhead et al., 2014)"
 - "Optional: a points chart or \"behavior thermometer\" for group feedback (Leaf et al., 2016)"
 - Data sheet (game steps done correctly without prompts)
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: does at least 80% of a game's steps without prompts on 3 checks in a row, with rules stated only at the start and no prompts or rewards during the check (Leaf et al., 2016 used 3 checks in a row; Brodhead et al., 2014 used 80%)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: does at least 80% of a game's steps without prompts on 3 checks in a row, with rules stated only at the start and no prompts or rewards during the check (Leaf et al., 2016 used 3 checks in a row; Brodhead et al., 2014 used 80%)."
 targets:
 - Plays a two-player board game from setup to cleanup (Betz et al., 2008)
 - Plays hide-and-seek as hider and seeker, saying the game lines ("Go hide!", "I found you!") (Brodhead et al., 2014)
@@ -76,8 +76,8 @@ sources:
   role: Primary study
   summary: "Three pairs of autistic preschoolers were first taught six two-player board-style games alone (turns, rules, setup, cleanup), then played them together from a shared photo schedule. Engagement rose to over 80% and mostly held with new orders and games."
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -126,7 +126,7 @@ The learner will play board games and group games with peers, following the rule
 - The classroom, recess and home (not tested in Leaf et al., 2016) ⚑
 - New games with similar rules ⚑
 - Fade schedules gradually; play dropped when they were removed (Brodhead et al., 2014) ⚑
-- Maintenance checks at [PLACEHOLDER: intervals] ⚑
+- Maintenance checks at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -174,7 +174,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does about 80
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Leaf et al. (2016) and Betz et al. (2008) on PMC; Brodhead et al. (2014) via Wiley with lalo's BACB access (nothing saved).
 - Leaf et al. (2016): the authors work at an organization that sells training products (disclosed in the paper). One child with more inattention mastered only one game. No checks in other settings or with other peers.
 - Brodhead et al. (2014) did not fade the schedules.

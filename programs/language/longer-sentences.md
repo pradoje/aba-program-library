@@ -25,7 +25,7 @@ materials:
 - Toys or pictures that can be paired with actions (for noun + action phrases)
 - Data sheet (trial-by-trial and probe), pen or app
 - Timer for 10-minute probes
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review, from Shillingsburg et al. (2020): average length of 4 or more words per request in 3 probes, without prompts. For noun + action phrases, 80% correct over 2 sessions (Jimenez-Gomez et al., 2019)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review, from Shillingsburg et al. (2020): average length of 4 or more words per request in 3 probes, without prompts. For noun + action phrases, 80% correct over 2 sessions (Jimenez-Gomez et al., 2019)."
 targets:
 - Two-word requests ("want ball", "more juice")
 - Three- to four-word requests ("I want the ball", "I want blue car")
@@ -59,8 +59,8 @@ sources:
   role: Replication
   summary: Three young boys with autism learned new play actions with toys they could already name, both to say them ("baby walking" when asked "What is it doing?") and to act them out on request ("Show me baby walking"). A 6 × 6 grid of toys and actions was used, teaching only the diagonal. Prompts were faded from 0 s to 2, 3 and 5 s. All three learned the taught pairs and used some untaught pairs, and later grids needed less teaching.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -144,7 +144,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner's requests ar
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - Shillingsburg et al. (2020) found that longer requests did not reliably bring more variety in sentence frames; the authors suggest a lag schedule for variety. They also recommend probe data rather than trial-by-trial data for this skill.
 - **Evidence gap:** neither study targets the little words "but" or "because". Those are left out of targets until a source is found.

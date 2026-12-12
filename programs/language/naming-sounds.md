@@ -24,7 +24,7 @@ materials:
 - Toys or pictures that match each sound (sound-making toys work well)
 - Preferred items for reinforcement
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 100% unprompted correct across 3 consecutive sessions with the sound alone (Hanney et al., 2019 acquisition criterion), while object names for the same items stay correct."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: 100% unprompted correct across 3 consecutive sessions with the sound alone (Hanney et al., 2019 acquisition criterion), while object names for the same items stay correct."
 targets:
 - Animal sounds (dog, cat, cow, bird)
 - Vehicles (car horn, siren, train)
@@ -45,8 +45,8 @@ sources:
   role: Primary study
   summary: Two young children with autism learned to name sounds ("What sound do you hear?"). Sounds played from a laptop with nothing to look at (isolated) were compared with sounds coming from a toy they could see (compound). The compound arrangement taught faster, but it disrupted names the children already knew for those objects. Mixing object-name trials in with the sound trials fixed that problem.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -85,7 +85,7 @@ The learner will name the source of everyday sounds ("dog", "doorbell") when hea
 - Real-life sounds: the actual doorbell, a dog outside, sirens on a walk
 - Different recordings of the same sound (different dog breeds, different phone ringtones)
 - Comment-style use: "I hear a plane!" ⚑
-- Maintenance probes at [PLACEHOLDER: intervals] ⚑
+- Maintenance probes at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -128,6 +128,6 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner names every s
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of Hanney et al. (2019) read via BACB journal access (Wiley) on 2026-12-09.**
 - Evidence is thin: one brief report with two children. The fade from object-in-view to sound alone is not from the study; it is proposed practice.

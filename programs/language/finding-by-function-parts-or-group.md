@@ -24,7 +24,7 @@ materials:
 - Arrays where no two pictures fit the same clue
 - Preferred items for reinforcement
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 13 of 15 unprompted correct for 3 blocks in a row, for both saying and pointing (Bao et al., 2017)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: at least 13 of 15 unprompted correct for 3 blocks in a row, for both saying and pointing (Bao et al., 2017)."
 targets:
 - What it does or what you do with it ("the one you read", "the one that flies")
 - What it has ("the one that has wings", "has wheels")
@@ -56,8 +56,8 @@ sources:
   role: Review
   summary: A practice paper that draws on the research to give five recommendations for teaching listener skills. Make sure the learner is attending to the instruction and the materials. Remove accidental cues such as glances, hand position and voice tone. Teach several targets mixed together from the start (not one at a time), use short instructions, rotate positions evenly, and pick wrong choices that differ in the key feature. Choose a prompt that can be faded, and give better rewards for unprompted answers. Finally, check for and fix faulty stimulus control (such as position bias or answering before the instruction ends).
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -96,7 +96,7 @@ The learner will pick the item that fits a clue about its function, a feature or
 - New pictures and real objects in the same group, with the same function or feature
 - Everyday clues: "Get the thing we eat soup with" ⚑
 - Answering without pictures is covered in "What things do and have" (Answering & conversation)
-- Maintenance probes at [PLACEHOLDER: intervals] ⚑
+- Maintenance probes at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -137,7 +137,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets about 13
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Bao et al. (2017) via BACB journal access (Wiley); Grow & LeBlanc (2013) on PMC (open access).
 - Bao et al. (2017) taught one clue type per child (feature, function or class); three children total. Some of their feature targets were advanced (e.g., "calcium"); pick everyday targets ⚑.
 - "Saying first" worked best in this study, but other studies have mixed results; the authors note some learners may do better another way.

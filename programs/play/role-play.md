@@ -27,7 +27,7 @@ materials:
 - "Optional: two linked tablets with matching slide schedules, one per partner (Campbell et al., 2026)"
 - "Optional: video of two adults acting out the theme (MacDonald et al., 2009)"
 - Data sheet (scripted and unscripted statements, role actions)
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: with scripts fully faded, the learner makes [PLACEHOLDER: number] fitting statements and role actions per 5-minute session, including unscripted ones, across 3 sessions, and with at least one untaught theme."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: with scripts fully faded, the learner makes a number (set with the learner and BCBA) of fitting statements and role actions per 5-minute session, including unscripted ones, across 3 sessions, and with at least one untaught theme."
 targets:
 - Starts the play with a script ("Let's play restaurant!")
 - Takes a role and does its actions (cooks and serves as the chef)
@@ -88,8 +88,8 @@ sources:
   role: Primary study
   summary: "Two autistic children, each paired with a typically developing peer, watched a video of two adults acting out a 14–17-step play theme (airport, zoo, grill) twice, then played for 4 minutes with no prompts. Both learned their roles and kept them about a month later; back-and-forth play and talk rose, but new unscripted play stayed limited."
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -135,7 +135,7 @@ The learner will take a role in pretend play with an adult, sibling or peer, doi
 - Untaught toy sets and themes (Reagon & Higbee, 2009 saw carry-over to 2 untaught sets)
 - Different partners: parents, siblings, peers (Campbell et al., 2026 found mixed carry-over at home)
 - Unscripted statements: track and praise them
-- Maintenance checks at [PLACEHOLDER: intervals] ⚑ (Akers et al., 2018 checked 4–11 weeks later)
+- Maintenance checks at intervals the BCBA sets ⚑ (Akers et al., 2018 checked 4–11 weeks later)
 
 ## Simplified protocol
 
@@ -181,7 +181,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner, with no line
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Reagon & Higbee (2009), Akers et al. (2018) and MacDonald et al. (2009) on PMC; Campbell et al. (2026) via Wiley with lalo's BACB access (nothing saved).
 - Reagon & Higbee (2009) and Akers et al. (2018) target play comments rather than playing a named role; using scripts for role lines extends them ⚑.
 - Campbell et al. (2026) took 21–26 sessions with 3 adults; it is resource heavy. It is also cited in "Cooperative play".

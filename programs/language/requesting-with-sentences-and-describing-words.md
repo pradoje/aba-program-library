@@ -24,7 +24,7 @@ materials:
 - "For describing words: two or more versions of the same item that differ by one feature (big/small car, red/blue cup)"
 - Optional voice-recorder button or written card for scripts (Betz et al., 2011)
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: framed requests on at least 80% of requests across 3 consecutive sessions, with framed requests also appearing for items never taught (Hernandez et al., 2007); for variety, at least 3 different frames used in a session without prompts (Betz et al., 2011)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: framed requests on at least 80% of requests across 3 consecutive sessions, with framed requests also appearing for items never taught (Hernandez et al., 2007); for variety, at least 3 different frames used in a session without prompts (Betz et al., 2011)."
 targets:
 - '"I want ___, please"'
 - '"Can I have ___?" / "May I have ___?"'
@@ -58,8 +58,8 @@ sources:
   role: Primary study
   summary: Three preschoolers with autism (3–4 years) who always asked for snacks the same way ("I want ___") were taught new frames ("Can I please have ___?", "I would like ___") with a recorded script on a button that was faded word by word. When each frame was rewarded only the first time it was used in a session, the children began using more different ways of asking.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -147,7 +147,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when about 80% of requests are
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - Describing words in requests (adjectives) are not directly tested in these sources. Owen et al. (2024, JABA, doi 10.1002/jaba.1026, qualifying autoclitics) and Sellers et al. (2016, AVB, PMC4883552) are candidates to add after reading.
 - Hernandez et al.'s participants were preschoolers at risk for language delay (not all autistic).

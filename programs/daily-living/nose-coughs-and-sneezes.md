@@ -22,7 +22,7 @@ materials:
 - Hand sanitizer or a sink (see Handwashing)
 - Data sheet (per step, per trial), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: nose blowing mastered when the learner blows into a tissue with one nostril pressed, with no cotton ball or model, on 3 consecutive days (Gajić et al., 2021); covering coughs and sneezes mastered at 80–100% of observed natural or role-played opportunities over 3 days, then seen with a second adult and setting."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: nose blowing mastered when the learner blows into a tissue with one nostril pressed, with no cotton ball or model, on 3 consecutive days (Gajić et al., 2021); covering coughs and sneezes mastered at 80–100% of observed natural or role-played opportunities over 3 days, then seen with a second adult and setting."
 targets:
 - Blows out through the mouth (cotton ball across cardboard)
 - Blows out through the nose with the mouth closed
@@ -55,8 +55,8 @@ sources:
   role: Review
   summary: A review of 13 single-case studies that taught personal care skills to people with autism. Most used video modeling or video prompting, alone or with prompting and reinforcement, and all reported gains. Cited here for general teaching methods; none of the reviewed studies taught nose blowing or covering coughs and sneezes.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -78,7 +78,7 @@ The learner will blow and wipe their nose with a tissue and throw it away, and c
 6. **Step 3:** cardboard just above the mouth; mouth closed, blow out through the nose (say "Blow your nose"). This was the hardest step in Gajić et al. (2021); use extra models and praise any nose breath that moves the cotton ball ⚑.
 7. **Step 4:** same, while the learner presses a tissue on one nostril.
 8. **Step 5:** same, pressing the other nostril. If the learner covers the whole nose, guide their finger to press one side only.
-9. **Move on** to the next step after the learner succeeds on [PLACEHOLDER — e.g., 3 consecutive days, as in Gajić et al., 2021] ⚑.
+9. **Move on** to the next step after the learner succeeds on the number of consecutive days the BCBA sets (Gajić et al., 2021 used 3) ⚑.
 10. **Fade the cotton ball.** Have the learner blow into a tissue with one nostril pressed, then wipe and throw the tissue away. Practice when the nose is actually runny.
 
 **Part B: Covering coughs and sneezes, and getting a tissue**
@@ -113,7 +113,7 @@ The learner will blow and wipe their nose with a tissue and throw it away, and c
 - Different tissue types and places (home, classroom, car, store)
 - Different adults prompting at first, then no adult cue
 - Covering with an elbow when no tissue is available
-- Maintenance probes at [PLACEHOLDER: intervals]; Gajić et al. (2021) reported that children kept using the skill daily ⚑
+- Maintenance probes at intervals the BCBA sets; Gajić et al. (2021) reported that children kept using the skill daily ⚑
 
 ## Simplified protocol
 
@@ -169,7 +169,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner blows into a 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Gajić et al. (2021) read in full 2026-12-10 from the journal's open-access PDF; it is not in PubMed. Wertalik & Kubina (2017) read in full through lalo's BACB ProQuest access.
 - **Source quality:** Gajić et al. (2021) is the only nose-blowing study I found. It is a small case study in a general humanities and social sciences journal, without an experimental design or reliability data. Please decide whether to keep it as the main source ⚑.
 - **Evidence gap:** I found no study that teaches covering coughs and sneezes or getting a tissue to autistic learners (searched PubMed and ProQuest, 2026-12-10). Part B follows general teaching methods only; the elbow-cover habit follows public-health advice, not research with this group ⚑.

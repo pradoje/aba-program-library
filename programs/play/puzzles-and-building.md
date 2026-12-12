@@ -30,10 +30,10 @@ materials:
 - Blocks, Lego or Duplo, train track; picture or built models of each target structure
 - A container of only the pieces needed for each structure
 - Data sheet (steps done without help per trial), preferred items
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: builds the whole structure or puzzle with no prompts on 2 trials in a row (Libby et al., 2008), then again with a new adult and room, and plays with the toy during free time without prompts."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: builds the whole structure or puzzle with no prompts on 2 trials in a row (Libby et al., 2008), then again with a new adult and room, and plays with the toy during free time without prompts."
 targets:
 - Finishes a 3- to 5-piece inset puzzle
-- "Finishes a jigsaw puzzle of [PLACEHOLDER: number] pieces"
+- "Finishes a jigsaw puzzle with a number of pieces the BCBA sets"
 - Builds a Lego structure of 8–10 pieces from a model (Libby et al., 2008)
 - Stacks blocks to copy a simple model (tower, bridge)
 - Connects a train track and runs the train on it (Edwards et al., 2018)
@@ -64,8 +64,8 @@ sources:
   role: Primary study
   summary: "Three minimally verbal autistic boys (4 to 7) were taught 8-step play with an inset puzzle, a train track and a light-up piano using backward chaining, fading prompts and a preferred item after the last step. In free play afterward, with no help or rewards, play rose from 0–9% of the time to 52–75%, and all three boys played with untaught toys too."
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -111,7 +111,7 @@ The learner will finish puzzles and build structures with blocks or construction
 - New puzzles and structures of similar difficulty
 - Free play with no adult nearby (Edwards et al., 2018)
 - Home, with puzzles or building sets the family owns
-- Maintenance checks at [PLACEHOLDER: intervals] ⚑
+- Maintenance checks at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -157,7 +157,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner builds the wh
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Libby et al. (2008) on PMC; Edwards et al. (2018) through Sage with lalo's BACB access (nothing saved).
 - Libby et al. (2008) studied older boys (9–15) in a residential school; Edwards et al. (2018) studied younger children (4–7). Neither tested jigsaw puzzles or block copying beyond these toys; those targets extend the findings ⚑.
 - No study read compared forward and backward chaining for play; step 4 leaves the choice to the BCBA.

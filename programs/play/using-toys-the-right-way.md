@@ -24,7 +24,7 @@ materials:
 - A matching second set for the adult to model with
 - Data sheet (number of different play actions, with and without a model), timer
 - "For the instructive-feedback option: picture cards or items already used in naming (tact) programs"
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: in a 5-minute check with the adult across the room and no prompts, the learner does at least [PLACEHOLDER: 5] different taught play actions with each taught set and some play actions with the test set, across 2 sessions in a row."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: in a 5-minute check with the adult across the room and no prompts, the learner does a number (set by the BCBA) of different taught play actions with each taught set and some play actions with the test set, across 2 sessions in a row."
 targets:
 - Rolls a car or train along the floor or a track
 - Stacks blocks into a tower
@@ -73,8 +73,8 @@ sources:
   role: Primary study
   summary: "An 8-year-old girl with autism who spun toys was taught play with child-led modeling, most-to-least prompts and praise. On days when she first had free time to spin objects until she stopped on her own, she played more and spun toys less in the following session. One child, pilot study."
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -93,7 +93,7 @@ The learner will play with common toys as they are meant to be used, with severa
    - If the learner doesn't reach for a toy within 3 s, pick one, get their attention, and model an action with a playful sound ("Vroom!").
    - If the learner holds a toy but doesn't play within 3 s, model an action with the same kind of toy.
    - If the learner stops for 3 s or repeats the same action 5 times, gently put the toy back, wait 3 s, and model a new action.
-5. **Add prompts only if needed.** If modeling alone doesn't work after [PLACEHOLDER: number] sessions, add most-to-least prompts and praise (Lang et al., 2009) ⚑.
+5. **Add prompts only if needed.** If modeling alone doesn't work after the number of sessions the BCBA sets, add most-to-least prompts and praise (Lang et al., 2009) ⚑.
 6. **Instructive-feedback option (Grow et al., 2017) ⚑.** During naming (tact) programs, after the reward, show a short play action with a related toy and a phrase. Don't ask the learner to copy. Check later whether the actions show up during play.
 7. **Test without help.** Sit across the room and give no prompts, using the taught sets and the test set.
 8. **Move up a level** once the learner plays at the current one, using the next emerging actions ⚑.
@@ -167,7 +167,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does several 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Pane et al. (2022) via Wiley with lalo's BACB access (nothing saved); Grow et al. (2017) and Lang et al. (2009) on PMC.
 - Pane et al. (2022) taught pretend-self actions (e.g., banana to ear as a phone). Using its modeling rules for basic toy actions is an extension ⚑.
 - In Pane et al. (2022), 3 of 4 children's play talk lagged behind play actions.

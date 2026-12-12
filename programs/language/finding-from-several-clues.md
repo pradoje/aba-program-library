@@ -23,7 +23,7 @@ materials:
 - A grid plan of clue combinations
 - Preferred items for reinforcement
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: taught combinations at least 80% unprompted for 2 sessions in a row, then at least 80% on untaught combinations."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: taught combinations at least 80% unprompted for 2 sessions in a row, then at least 80% on untaught combinations."
 targets:
 - Two features ("the big red one")
 - Group + feature ("the animal with a long neck")
@@ -70,8 +70,8 @@ sources:
   role: Review
   summary: A practice paper that draws on the research to give five recommendations for teaching listener skills. Make sure the learner is attending to the instruction and the materials. Remove accidental cues such as glances, hand position and voice tone. Teach several targets mixed together from the start (not one at a time), use short instructions, rotate positions evenly, and pick wrong choices that differ in the key feature. Choose a prompt that can be faded, and give better rewards for unprompted answers. Finally, check for and fix faulty stimulus control (such as position bias or answering before the instruction ends).
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -109,7 +109,7 @@ The learner will pick the item that fits a description with two or more parts, f
 - Untaught combinations and new grids
 - Everyday searches ("Find your blue jacket with the hood") ⚑
 - Riddles and "I spy" games ⚑
-- Maintenance probes at [PLACEHOLDER: intervals] ⚑
+- Maintenance probes at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -152,6 +152,6 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when taught combinations are a
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Jimenez-Gomez et al. (2019) and Grow & LeBlanc (2013) on PMC (open access); Bao et al. (2017) via BACB journal access (Wiley).
 - **Evidence gap:** no study read taught finding from several clues directly. Jimenez-Gomez et al. (2019) tested two-part listener directions (toy + action) in a grid; Bao et al. (2017) covers single clues. The steps here, including "what doesn't belong", are proposed practice.

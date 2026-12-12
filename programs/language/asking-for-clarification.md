@@ -27,7 +27,7 @@ materials:
 - A list of questions, sorted by pretest into known (always answered correctly) and unknown (never answered correctly)
 - Optional preferred items for correct answers (Ingvarsson & Hollobaugh, 2010 added edibles for one learner)
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: says the phrase after at least 80% of unknown questions and correctly answers known questions across 2 consecutive sessions; uses it with untaught unknown questions and with the classroom teacher (Ingvarsson & Hollobaugh, 2010)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: says the phrase after at least 80% of unknown questions and correctly answers known questions across 2 consecutive sessions; uses it with untaught unknown questions and with the classroom teacher (Ingvarsson & Hollobaugh, 2010)."
 targets:
 - '"I don''t know, please tell me" (unknown questions)'
 - '"What?" or "Can you say that again?" (did not hear) ⚑'
@@ -47,8 +47,8 @@ sources:
   role: Primary study
   summary: Four boys with autism were asked a mix of questions they knew and did not know (personal, general knowledge, school). After unknown questions, the adult prompted "I don't know, please tell me", then gave the answer for the boy to repeat, with praise. The prompt moved from immediate to a 5-s delay after two correct copies in a row. All four learned the phrase; for most it spread to untaught unknown questions and they learned the answers. One boy also needed edible rewards for correct answers, and another needed direct teaching of answers.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -92,7 +92,7 @@ When asked a question the learner does not know, or given an instruction they di
 - Untaught unknown questions
 - Other adults (a second instructor and the classroom teacher asked separate question sets in the study)
 - Real classroom and home moments (unfamiliar words, unclear directions)
-- Maintenance probes at [PLACEHOLDER: intervals] ⚑
+- Maintenance probes at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -137,7 +137,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner uses the phra
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Ingvarsson & Hollobaugh (2010) open access on PMC on 2026-12-09.
 - Ingvarsson et al. (2007, JABA, PMC1986689) is the earlier preschool study with "I don't know" and could be a second source after reading.
 - "What?" and "I don't understand" are listed but not tested in the source; no accessible study was found yet.

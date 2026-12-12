@@ -23,7 +23,7 @@ materials:
 - Picture cards of the answers (for prompting)
 - Tokens and preferred items
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 90% or more correct without prompts for 2 sessions in a row (Kodak & Paden, 2015), and correct answers on statements about untaught items."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: 90% or more correct without prompts for 2 sessions in a row (Kodak & Paden, 2015), and correct answers on statements about untaught items."
 targets:
 - What things are used for ("You wash with...", "What do you use to cut?")
 - Parts and features ("A cup has a...", "What has wheels?")
@@ -57,8 +57,8 @@ sources:
   role: Primary study
   summary: Three children with autism (4 to 7 years) practiced linked fill-in statements about everyday items, such as "Tell me a kitchen item with a handle" (cup), "A cup has a..." (handle), "A cup is something you..." (drink) and "A cup is a..." (kitchen item). Teaching used a picture and spoken answer at first, then a growing delay before the prompt. All three learned the taught items, and some correct answers appeared for untaught categories (school items, clothes).
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -137,7 +137,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets about 90
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - Small studies (2 and 3 children). Alzrayer (2020) did not collect maintenance data.
 - Shares sources with "Fill-ins"; the fill-in format is the main teaching format here.

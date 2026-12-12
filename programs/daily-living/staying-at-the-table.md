@@ -28,7 +28,7 @@ materials:
 - Small rewards for sitting (praise, tokens, a favorite bite or activity after the meal)
 - Data sheet (minutes seated, number of times out of seat), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: the learner stays seated until the meal ends, for a meal length the family chooses (for example, 15–20 minutes), leaving the seat no more than once, on 3 consecutive meals across at least two caregivers."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: the learner stays seated until the meal ends, for a meal length the family chooses (for example, 15–20 minutes), leaving the seat no more than once, on 3 consecutive meals across at least two caregivers."
 targets:
 - Sit at the table until a short timer ends at snack time
 - Sit through a whole snack
@@ -75,8 +75,8 @@ sources:
   role: Primary study
   summary: Two young children with feeding disorders began drinking from an open cup when each drink earned praise and about 30 s with a preferred toy, showing that short, immediate rewards for a mealtime behavior can work without forcing. Cited here only as support for rewarding a target mealtime behavior right away; it did not study sitting.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -95,7 +95,7 @@ The learner will stay seated at the table for the whole of a meal or snack of a 
 5. **Praise sitting often** ⚑. Give short praise or attention every so often while the learner is seated and eating calmly ("Nice sitting!"), not only at the end (Sharp et al., 2019 used praise and attention for good mealtime behavior).
 6. **End with a reward when the timer goes off** while the learner is still seated: they may say "all done" and leave for a preferred activity, or earn a token ⚑.
 7. **Teach a way to leave politely** ⚑. Prompt the learner to say, sign or touch "all done" or "break" before getting up. At first, honor it right away; later the BCBA may ask for a short wait or one more bite first ⚑.
-8. **Increase the time slowly** ⚑. After [PLACEHOLDER: e.g., 3] successful meals in a row, add a little time (for example, 30–60 seconds, or 10–20%). If the learner leaves the table at two meals in a row, go back to the last time that worked.
+8. **Increase the time slowly** ⚑. After the number of successful meals the BCBA sets (for example, 3) in a row, add a little time (for example, 30–60 seconds, or 10–20%). If the learner leaves the table at two meals in a row, go back to the last time that worked.
 9. **Work toward the family's meal length** and real family meals, with other people at the table.
 10. **Coach caregivers** to use the same timer, praise and rules at every meal (Sharp et al., 2019 used coached practice meals).
 11. **Review data weekly** and adjust the time step, rewards or setting ⚑.
@@ -128,7 +128,7 @@ The learner will stay seated at the table for the whole of a meal or snack of a 
 - Home, school lunch, relatives' homes and restaurants
 - Different chairs, tables and caregivers
 - With more people and more noise at the table
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑
+- Maintenance probes at intervals the BCBA sets (for example, 1, 3 and 6 months) ⚑
 
 ## Simplified protocol
 
@@ -177,8 +177,8 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner sits through 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read 2026-12-10: Sharp et al. (2019) on PMC (author manuscript); Burrell et al. (2023) via BACB ProQuest; Peterson et al. (2015) via Wiley (BACB access).
 - **Evidence gap:** no single-case study that teaches sitting through meals was found or could be read. The sources show that staying seated is a common problem and improves with a parent package that structures meals, but they do not describe step-by-step procedures. The timer, starting below baseline, gradual increases and the "all done" request are common practice (shaping, DRA, FCT), not from the sources ⚑.
 - **Function matters:** leaving the table to escape non-preferred foods versus to get attention or toys calls for different plans ⚑. Consider linking to Trying new foods and to the learner's behavior plan.
-- Not read: Ceyhun & Kaya (2026) Int J Dev Disabil 72(5):1146–1160, 10.1080/20473869.2026.2619833, PMID 43141965 (digital behavior contract with a visual timer to teach remaining seated during instruction; PMC copy embargoed until Feb 2027, not found on ProQuest in this session). Wilson et al. (1984) JABA family-style dining [PLACEHOLDER: confirm citation].
+- Not read: Ceyhun & Kaya (2026) Int J Dev Disabil 72(5):1146–1160, 10.1080/20473869.2026.2619833, PMID 43141965 (digital behavior contract with a visual timer to teach remaining seated during instruction; PMC copy embargoed until Feb 2027, not found on ProQuest in this session). Wilson et al. (1984) JABA family-style dining (citation not yet verified).

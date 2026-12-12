@@ -24,7 +24,7 @@ materials:
 - Open space for gross motor actions
 - Data sheet (trial-by-trial and probe), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 80–90% independent correct (within about 6 s of the model) across 2–3 consecutive sessions with two instructors for each target, and, for each imitation type taught (toy actions, gestures, sounds/words), correct imitation of new, untaught actions of that type on first presentation (generalized imitation probes)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: 80–90% independent correct (within about 6 s of the model) across 2–3 consecutive sessions with two instructors for each target, and, for each imitation type taught (toy actions, gestures, sounds/words), correct imitation of new, untaught actions of that type on first presentation (generalized imitation probes)."
 targets:
 - "Actions with objects: push a car, bang a drum, shake a shaker, put a block in a cup"
 - "Gross motor: clap hands, wave, stomp feet, arms up, touch head"
@@ -70,8 +70,8 @@ sources:
   role: Primary study
   summary: "A 2-year-old with autism who had not learned motor imitation was taught body movements he could not see himself do, such as touching his ear. He sat facing a mirror, with the adult behind him modeling and a second adult giving physical prompts. Prompts were faded from full guidance to a 2-s delay. Movements taught with the mirror reached mastery in about half the sessions of those taught face to face, and stayed accurate when the mirror was removed."
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -133,7 +133,7 @@ Fade prompts as soon as the learner responds correctly across consecutive trials
 - Different settings (home, classroom, playground)
 - Imitation in songs, circle time and games (e.g., "Simon says")
 - Imitating peers (see "Copying peers")
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑
+- Maintenance probes at intervals the BCBA sets (for example, 2, 4 and 8 weeks) ⚑
 
 ## Simplified protocol
 
@@ -181,7 +181,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner copies about 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Young et al. (1994) full text read 2026-12-08 (open access on PMC, PMC1297853, scanned PDF):** attending routine, 6-s wait, match scoring, session structure, unreinforced probes and the no-prompt approach now come from it. Ingersoll & Schreibman (2006) full text read 2026-12-08 through ProQuest via lalo's BACB access (nothing saved). The reciprocal imitation phases, model rate, three-model rule and physical prompt now come from it. **Added for lalo's OK ⚑:** Miller et al. (2015, JABA), read in full 2026-12-08 through lalo's BACB access (nothing saved). It supplies the prompt-delay steps and the mirror option. It is a single-child study. The prompt hierarchy and object-before-motor ordering are from common practice ⚑.
 - Vineland tag: Gross Motor is approximate; imitation is not a Vineland subdomain. Consider dropping the Vineland tag.
 - Domain fit: imitation sits in Academic > Copying actions per the goal list, though it is often thought of as an early learning skill.

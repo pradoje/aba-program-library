@@ -24,7 +24,7 @@ materials:
 - Groups of items for more/less ⚑
 - Preferred items or tokens
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review, from Speckman et al. (2012): 90% correct over 2 sessions or 100% in 1 session for each taught set, then correct '-er' words on untaught pictures."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review, from Speckman et al. (2012): 90% correct over 2 sessions or 100% in 1 session for each taught set, then correct '-er' words on untaught pictures."
 targets:
 - Regular "-er" comparatives (bigger, longer, taller) (Speckman et al., 2012)
 - Irregular comparatives (better, worse) (Speckman et al., 2012)
@@ -46,8 +46,8 @@ sources:
   role: Primary study
   summary: Six preschoolers with and without language delays were taught to name a feature in a picture ("long") and then the "-er" form when shown a contrasting picture ("longer"). Teaching just one example did not lead to new "-er" words. Teaching several sets of examples, including irregular and made-up words, led to correct "-er" words for untaught pictures. Wrong answers got a spoken model to repeat; correct answers earned praise with tokens or snacks.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -124,7 +124,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when a set is about 90% right 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of the source read on PMC (open access) on 2026-12-09.**
 - Results were weaker in Experiment 2 of Speckman et al. (2012), where other kinds of questions were mixed in. The study had 6 preschoolers, some without language delays.
 - **Evidence gap:** "-est" and more/less were not taught in the study and are marked ⚑.

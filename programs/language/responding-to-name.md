@@ -25,7 +25,7 @@ materials:
 - A preferred snack or toy to give for looking up
 - A list of other names to call (not rhyming with the learner's name)
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 80% unprompted looks to own name for 3 sessions in a row, with no rise in looks to other names (Conine et al., 2020)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: at least 80% unprompted looks to own name for 3 sessions in a row, with no rise in looks to other names (Conine et al., 2020)."
 targets:
 - Looks to the caller's face within 5 s of hearing their name
 - Responds from a distance and from behind
@@ -59,8 +59,8 @@ sources:
   role: Review
   summary: A practice paper that draws on the research to give five recommendations for teaching listener skills. Make sure the learner is attending to the instruction and the materials. Remove accidental cues such as glances, hand position and voice tone. Teach several targets mixed together from the start (not one at a time), use short instructions, rotate positions evenly, and pick wrong choices that differ in the key feature. Choose a prompt that can be faded, and give better rewards for unprompted answers. Finally, check for and fix faulty stimulus control (such as position bias or answering before the instruction ends).
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -108,7 +108,7 @@ Avoid always using the same tone of voice or the same position, so that the name
 - Calling from different positions and distances
 - Busy settings with other children present
 - Following the look with an instruction the learner can follow, so looking up leads to good things in everyday life ⚑
-- Maintenance probes at [PLACEHOLDER: intervals] ⚑
+- Maintenance probes at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -157,7 +157,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner looks on thei
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Conine et al. (2020) via BACB journal access (Wiley); Grow & LeBlanc (2013) on PMC (open access).
 - The study defined a correct response as looking at the adult's eye area for any length of time, and did not require direct or held eye contact. The draft follows that ⚑.
 - Candidate not read: Conine et al. (2025, JABA 10.1002/jaba.2931), on screening and caregiver training for response to name.

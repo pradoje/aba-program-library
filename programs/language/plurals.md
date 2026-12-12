@@ -24,7 +24,7 @@ materials:
 - A list of regular plurals (-s, -es) and a short list of irregular plurals
 - Preferred items or tokens
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review, from Guess et al. (1968): for each word, 3 singles in a row, then 3 plurals in a row, then 3 singles and 3 plurals mixed with no errors; the skill is in place when new words come out right in both forms the first time they are shown."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review, from Guess et al. (1968): for each word, 3 singles in a row, then 3 plurals in a row, then 3 singles and 3 plurals mixed with no errors; the skill is in place when new words come out right in both forms the first time they are shown."
 targets:
 - Regular plurals with -s and -z sounds (cups, hats, keys, balloons) (Guess et al., 1968)
 - Words ending in a vowel (shoes, trees) (Guess et al., 1968)
@@ -58,8 +58,8 @@ sources:
   role: Primary study
   summary: A 10-year-old girl with a severe intellectual disability, who named single objects but never used plurals, was taught one new object per session. First she named the single object, then a pair ("cups"), then singles and pairs in random order. Correct answers earned a bite of food. Errors got a "No" and the right word to repeat. After only three objects, she said singular and plural forms correctly for new objects without teaching, and later for groups of three. Irregular plurals were not learned this way ("mans", "childs"), and words ending in a vowel were harder.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -146,7 +146,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when new words come out right 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on 2026-12-09:** Speckman et al. (2012) on PMC; Guess et al. (1968) through lalo's BACB journal access (Wiley).
 - **ADDED 2026-12-09 (needs lalo's OK):** Guess et al. (1968) now supports the core teaching steps. It is one learner, from 1968 (the paper uses dated wording for disability, not repeated here), with a long history of imitation and naming training before the study.
 - **Evidence gap:** the "-es" ending and irregular plurals were not taught in either study; those targets are marked ⚑. Related older JABA studies not read: Sailor (1971, plural /s/ vs /z/ sounds) and Guess (1969, receptive vs spoken plurals).

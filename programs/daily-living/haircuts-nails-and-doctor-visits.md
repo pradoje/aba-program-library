@@ -27,7 +27,7 @@ materials:
 - Written step list (tolerance hierarchy) for this learner
 - Highly preferred items or small edibles, shown at the start of each session
 - Data sheet (step, duration, whether completed without interfering behavior), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: the learner completes the final step of their tolerance list (for example a full haircut, all nails trimmed, or all exam steps) without interfering behavior on 3 consecutive opportunities, then with a second adult or in the real setting (barber, clinic), and again at 1- and 2-month checks (Dowdy et al., 2018; Buckley et al., 2020)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: the learner completes the final step of their tolerance list (for example a full haircut, all nails trimmed, or all exam steps) without interfering behavior on 3 consecutive opportunities, then with a second adult or in the real setting (barber, clinic), and again at 1- and 2-month checks (Dowdy et al., 2018; Buckley et al., 2020)."
 targets:
 - "Haircut: tolerates clippers or scissors nearby, then touching hair, then for longer times, then a full haircut"
 - "Nails: holds out a hand or foot and lets each nail be trimmed"
@@ -72,8 +72,8 @@ sources:
   role: Primary study
   summary: Two boys with autism, aged 6 and 8, refused medical and dental checks. Before each exam request (open mouth, look in ears, cut toenails), their mothers gave three quick requests the boys almost always followed, such as "clap your hands", with praise for each. Following the exam requests rose from about 15–27% to about 90%, also when a medical professional ran the warm-up, and stayed high with less frequent rewards. The boys no longer needed sedation for exams.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -94,7 +94,7 @@ The learner will sit calmly through haircuts, nail trims, and routine medical an
 4. **Run short sessions, ideally daily** (Buckley et al. ran one brief session a day). Use a timer for duration steps.
 5. **Reward each completed step.** When the learner gets through the current step without interfering behavior, give praise and the reward right away. For nails, give a reward after each nail (Dowdy et al., 2018).
 6. **Do not force.** If the learner pulls away, pushes or gets up, stop or pause briefly instead of holding them still: Buckley et al. (2020) ended the session; Dowdy et al. (2018) paused 5 s, then offered the clippers again ⚑. Both studies avoided escape extinction because sharp tools raise the risk of injury.
-7. **Move up a step** after the learner completes the current step on [PLACEHOLDER — e.g., 3 consecutive sessions] ⚑. If they fail a step twice, go back one step or add a smaller step in between ⚑.
+7. **Move up a step** after the learner completes the current step on the number of consecutive sessions the BCBA sets (for example, 3) ⚑. If they fail a step twice, go back one step or add a smaller step in between ⚑.
 8. **Use an easy-request warm-up for exams.** Right before each exam request, give three quick requests the learner almost always follows (for example "clap your hands", "touch your nose", "do this"), praising each, then make the exam request (Riviere et al., 2011). Build the list of easy requests ahead of time from ones the learner follows at least 80% of the time.
 9. **Try a full routine (probe)** when the learner is close to the last step or the haircut or nail trim is really needed, keeping rewards and praise every minute or two (Buckley et al. gave them every 60–120 s) ⚑.
 10. **Move to the real setting.** Practice with the barber, nurse, dentist or another adult running the steps, and in the real place (Riviere et al. had a medical professional run the warm-up) ⚑.
@@ -124,7 +124,7 @@ The learner will sit calmly through haircuts, nail trims, and routine medical an
 - Different adults: parents, staff, barber, nurse, doctor, dentist
 - Real places: barbershop, salon, clinic, dental office ⚑
 - Different tools (clippers and scissors; different nail clippers; real medical tools)
-- Maintenance checks at the next real haircut, nail trim and checkup, and at [PLACEHOLDER: e.g., 1, 2, 4 and 6 months] ⚑
+- Maintenance checks at the next real haircut, nail trim and checkup, and at intervals the BCBA sets (for example, 1, 2, 4 and 6 months) ⚑
 
 ## Simplified protocol
 
@@ -171,7 +171,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets through 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read 2026-12-10 through lalo's BACB/Wiley access: Buckley et al. (2020), Dowdy et al. (2018), Riviere et al. (2011).
 - **No escape extinction:** All three studies avoided holding learners still; the draft follows them. If you want an escape-extinction option for some learners, it should be a BCBA-only decision with safety rules ⚑.
 - **Medical procedures:** Shots, blood draws and dental cleanings are left out of the targets because they need medical staff; consider whether to add them ⚑.

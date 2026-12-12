@@ -26,13 +26,13 @@ materials:
 - Preferred items or activities for rewards
 - Data sheet (target, prompt level, correct or incorrect), pen or app
 targets:
-- "Points to [PLACEHOLDER: number] community helpers when named (doctor, nurse, dentist, firefighter, police officer, teacher, cashier, mail carrier, bus driver, server)"
-- "Names [PLACEHOLDER: number] community helpers from photos and in person"
-- Points to and names [PLACEHOLDER] community places (home, school, store, park, library, hospital, restaurant, fire station, post office)
+- "Points to community helpers (how many is set by the BCBA) when named (doctor, nurse, dentist, firefighter, police officer, teacher, cashier, mail carrier, bus driver, server)"
+- "Names community helpers (how many is set by the BCBA) from photos and in person"
+- Points to and names community places (how many is set by the BCBA) (home, school, store, park, library, hospital, restaurant, fire station, post office)
 - Says what a helper does ("Who puts out fires?" "A firefighter") and fills in "The person who … is a …"
 - Says what you do at a place ("What do you do at the library?" "Read books")
 - Names helpers and places during real outings, with no question asked first
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: the learner answers at least 90% of trials correctly without prompts across 2 sessions with mixed targets, including photos not used in teaching, and then names the target during at least 2 community outings."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: the learner answers at least 90% of trials correctly without prompts across 2 sessions with mixed targets, including photos not used in teaching, and then names the target during at least 2 community outings."
 sources:
 - authors: Bak, M. Y. S., Dueñas, A. D., Avendaño, S. M., Graham, A. C., & Stanley, T.
   year: 2021
@@ -86,8 +86,8 @@ sources:
   role: Review
   summary: A practice paper with recommendations for teaching listener skills such as pointing to named pictures. Make sure the learner attends, remove accidental cues, teach several targets mixed together from the start, rotate picture positions, pick wrong choices that differ in the key feature, use a prompt that can be faded, give better rewards for unprompted answers, and check for problems such as always picking one position.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -136,7 +136,7 @@ The learner will point to and name common community helpers and places, say what
 - Real places on outings (store, library, park, doctor's office)
 - Different adults asking, with different questions or no question
 - Pretend play with helper costumes and toy sets
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑
+- Maintenance probes at intervals the BCBA sets (for example, 1, 3 and 6 months) ⚑
 
 ## Simplified protocol
 
@@ -181,7 +181,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner answers almos
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed. Bak et al. (2021) read in full on PMC on 2026-12-10. Kodak & Paden (2015), Marchese et al. (2012) and Grow & LeBlanc (2013) were read in full for the Language programs and are reused here.
 - **Evidence gap:** no behavior-analytic study was found that taught community helpers or community places specifically (searched PubMed and BACB ProQuest on 2026-12-10). The procedure applies general tact, listener and intraverbal teaching evidence to these targets. Kodak & Paden (2015) included job fill-ins ("The person who builds houses is a…").
 - Step 10 links helper names to safety; knowing the word "police officer" does not mean a learner will go to one when lost. See Getting lost and Strangers ⚑.

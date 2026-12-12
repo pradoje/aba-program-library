@@ -26,7 +26,7 @@ materials:
 - Step stool, seat insert, soap, towel
 - Data sheet (step-by-step task analysis), pen or app
 - Reinforcers identified by a recent preference assessment; tokens if used
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 100% of steps independent on 3 consecutive opportunities (Stokes et al., 2004 used 100% of steps plus a clean check on 3 consecutive sessions), then confirmed in a second bathroom (home, school or community) and with a second adult."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: 100% of steps independent on 3 consecutive opportunities (Stokes et al., 2004 used 100% of steps plus a clean check on 3 consecutive sessions), then confirmed in a second bathroom (home, school or community) and with a second adult."
 targets:
 - Go into the bathroom, turn on the light, close the door
 - Lift the lid (and seat, for standing urination if taught) ⚑
@@ -102,8 +102,8 @@ sources:
   role: Primary study
   summary: A survey of 74 parents of autistic children about wiping after bowel movements. Parents named strong reactions to the sight, smell or feel of stool, trouble tearing or folding toilet paper and reaching behind, constipation, and refusing to use toilets away from home. Things that helped included wet wipes, simple rules such as a set number of folded sheets, and toilet seat inserts. It describes barriers; it does not test a teaching method.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -126,11 +126,11 @@ The learner will complete the whole bathroom routine on their own, from going in
    - In the real routine, after each wipe the learner looks at the paper, says or signs "clean" or "dirty", wipes again if dirty, and tells the adult when done (Stokes et al., 2004).
 7. **Teach a set amount of paper.** Use a simple rule, such as a set number of squares folded once, to prevent too much or too little paper (Stacey et al., 2026, parent report) ⚑. Flushable wipes are an option if the family prefers them ⚑.
 8. **Practice different bathrooms and dispensers.** Once the routine is learned, give one practice in each kind of setup the learner will meet: paper on top of the tank, a covered double-roll dispenser, a new roll with a glued end, paper that hangs over or under (Stokes et al., 2004); also different flush handles, sinks and dryers.
-9. **Review data every few sessions.** If a step is stuck after [PLACEHOLDER — e.g., 3–5 sessions], change the prompt, teach that step on its own, or add a picture or video for it ⚑.
+9. **Review data every few sessions.** If a step is stuck for the number of sessions the BCBA sets (for example, 3–5 sessions), change the prompt, teach that step on its own, or add a picture or video for it ⚑.
 
 ## Prompting strategy
 
-- Use least-to-most prompts on missed steps: wait [PLACEHOLDER — e.g., 3 s], point to the picture, give a short verbal cue, then model, then physical guidance ⚑. Byra et al. (2018) used gesture, then partial physical, then full physical.
+- Use least-to-most prompts on missed steps: wait the time the BCBA sets (for example, 3 s), point to the picture, give a short verbal cue, then model, then physical guidance ⚑. Byra et al. (2018) used gesture, then partial physical, then full physical.
 - With a video model, replay the clip for that step (Son et al. used up to 2 replays) before using a more intrusive prompt ⚑.
 - For wiping on the learner's body, use the least physical help needed, protect the learner's privacy and dignity, and follow the family's and agency's rules for bathroom help ⚑.
 - Fade the adult out of the bathroom gradually: standing in the doorway, then outside a partly closed door, then nearby, so the learner can finish with no one watching ⚑.
@@ -156,7 +156,7 @@ The learner will complete the whole bathroom routine on their own, from going in
 - Different toilet paper holders, flush handles or sensors, sinks and dryers (Stokes et al., 2004)
 - Different adults, including caregivers who run home probes (Byra et al., 2018)
 - Both voiding and bowel movements, at the times they happen naturally
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months]; Byra et al. checked at 6 months and Stokes et al. at 1 and 9 months ⚑
+- Maintenance probes at intervals the BCBA sets (for example, 1, 3 and 6 months); Byra et al. checked at 6 months and Stokes et al. at 1 and 9 months ⚑
 
 ## Simplified protocol
 
@@ -206,7 +206,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every st
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Authors, titles, volumes, pages and DOIs checked against PubMed on 2026-12-10 (Stokes et al., 2004 is not indexed in PubMed; checked against the publisher PDF). Full text read 2026-12-10: Son et al. (2026), Byra et al. (2018), Cocchiola et al. (2012) and Stacey et al. (2026) on PMC; Stokes et al. (2004) through lalo's BACB/Wiley access.
 - **Evidence note:** The whole-routine evidence is small: one pilot app study (4 of 10 completed), one school study where the routine was part of toilet training, and two small wiping studies (2 children without an experimental design; 3 adults). Stacey et al. (2026) is a parent survey, used only for barriers and practical tips; please confirm you want it cited.
 - **Privacy and dignity:** physical prompting for wiping is sensitive. The draft defers to family and agency rules; you may want to add your own policy language ⚑.

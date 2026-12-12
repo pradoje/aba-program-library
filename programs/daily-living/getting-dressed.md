@@ -25,7 +25,7 @@ materials:
 - Clothes laid out the same way each time (for example, front side down, tag toward the learner) ⚑
 - Data sheet (step-by-step task analysis), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: each new step independent on 2–3 consecutive trials before the next step is added (Preas & Mathews, 2021 used 2), and the whole routine independent on 3 consecutive opportunities, then confirmed at home on a school or work morning."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: each new step independent on 2–3 consecutive trials before the next step is added (Preas & Mathews, 2021 used 2), and the whole routine independent on 3 consecutive opportunities, then confirmed at home on a school or work morning."
 targets:
 - Put on pants, shorts or a skirt (pick up by the waist, tag at the back, one leg, the other leg, stand and pull up)
 - Put on a pullover shirt (pick up by the bottom, thumbs inside, over the head, one arm, the other arm, pull down)
@@ -98,8 +98,8 @@ sources:
   role: Primary study
   summary: A 14-year-old with Dravet syndrome, autistic traits and motor difficulties could not put on a zip jacket hanging on a hook. The jacket was laid on a table instead, giving a 7-step routine he could start, and the step he could not do (reaching back for the second sleeve) was practiced on its own as a timed game of reaching behind his shoulder for a toy block. Correct steps per minute rose sharply and held up at home, though less a month later. Single case, no experimental control.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -152,7 +152,7 @@ Fade physical help from the hands to the wrist, elbow and shoulder. Fade the pho
 - Different caregivers using the same steps and prompts; train each caregiver on more than one item ⚑
 - Different clothes (shorts and pants, short and long sleeves, different shoes), then choosing clothes from a drawer for the weather ⚑
 - Standing and sitting; different rooms
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑
+- Maintenance probes at intervals the BCBA sets (for example, 1, 3 and 6 months) ⚑
 
 ## Simplified protocol
 
@@ -199,8 +199,8 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets dressed 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read 2026-12-10: Lim et al. (2021) through ProQuest via lalo's BACB access (nothing saved); Preas & Mathews (2021), Slocum & Tiger (2011) and Bryson & Zea (2024) on PMC; Vascelli & Iacomini (2025) through ProQuest via lalo's BACB access.
-- **Evidence note:** Both dressing studies are mainly parent-training studies. Child gains in Lim et al. (2021) were moderate (about half to two thirds of steps), and children in Preas & Mathews (2021) gained few jacket steps because the jacket was only a test skill. Slocum & Tiger (2011) used movement sequences, not clothing. Bryson & Zea (2024) and Vascelli & Iacomini (2025) are case studies without experimental control, and they come from precision teaching; the timed component practice is a clinical choice for lalo ⚑. Twarek, Cihon & Eshleman (2010), which they cite (component practice for socks, T-shirt and underwear in autistic children), was not found or read [PLACEHOLDER: confirm citation].
-- Preas & Mathews (2021) jacket task analysis is in their online supplement (not read); it was adapted from Sewell, Collins, Hemmeter & Schuster (1998, J Early Intervention) [PLACEHOLDER: confirm citation].
+- **Evidence note:** Both dressing studies are mainly parent-training studies. Child gains in Lim et al. (2021) were moderate (about half to two thirds of steps), and children in Preas & Mathews (2021) gained few jacket steps because the jacket was only a test skill. Slocum & Tiger (2011) used movement sequences, not clothing. Bryson & Zea (2024) and Vascelli & Iacomini (2025) are case studies without experimental control, and they come from precision teaching; the timed component practice is a clinical choice for lalo ⚑. Twarek, Cihon & Eshleman (2010), which they cite (component practice for socks, T-shirt and underwear in autistic children), was not found or read (citation not yet verified).
+- Preas & Mathews (2021) jacket task analysis is in their online supplement (not read); it was adapted from Sewell, Collins, Hemmeter & Schuster (1998, J Early Intervention) (citation not yet verified).
 - Not read (full text not reachable): Matson et al. (1990) Res Dev Disabil 11(4):361–378, 10.1016/0891-4222(90)90023-2 (whole-task teaching of pants, shirt and socks; ScienceDirect CAPTCHA); Sisson, Kilwein & Van Hasselt (1988) Res Dev Disabil 9(4):419–432, 10.1016/0891-4222(88)90035-2 (graduated guidance for socks, pants and shirt, with generalization to similar garments); Piccin et al. (2018) Epidemiol Psychiatr Sci 27(2):127–132, PMC6998956 (video modeling for hygiene skills, a commentary-style piece, not checked).

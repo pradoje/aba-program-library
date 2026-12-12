@@ -26,7 +26,7 @@ materials:
 - Small edible or other rewards picked by a preference assessment
 - Timer for 2-minute warnings ⚑
 - Data sheet or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: completes 90% or more of transitions without problem behavior and with no more than a spoken prompt, for 3 sessions in a row, including transitions from a liked to a less-liked activity, then across 2 adults and 2 settings."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: completes 90% or more of transitions without problem behavior and with no more than a spoken prompt, for 3 sessions in a row, including transitions from a liked to a less-liked activity, then across 2 adults and 2 settings."
 targets:
 - Moves from a neutral activity to a liked one when called
 - Moves from a liked activity to a less-liked one with a picture schedule (Waters et al., 2009)
@@ -62,8 +62,8 @@ sources:
   role: Review
   summary: Reviewed 19 experiments from six behavior-analytic journals on problem behavior during activity transitions. Warnings, schedules and other signals help when the problem is not knowing what comes next. When the problem is leaving something better for something worse, plans that change the payoff (rewarding calm transitions, not letting problem behavior end the transition, giving noncontingent access) worked better on average. Signals alone were often not enough; combining them with these plans was the suggested approach. The authors urge finding out why the behavior happens before picking a plan.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -108,7 +108,7 @@ The learner will stop an activity and move to the next one, including from a lik
 - Different activities, rooms and adults ⚑
 - Real routines at home and school (leaving the park, ending screen time, lining up) ⚑
 - Unplanned changes once planned ones are calm ⚑
-- Maintenance probes at [PLACEHOLDER: intervals]
+- Maintenance probes at intervals the BCBA sets
 
 ## Simplified protocol
 
@@ -157,7 +157,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when about 90% of changes happ
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed and PMC on 2026-12-09. **Full text read:** Waters et al. (2009) and Kim et al. (2026), both on PMC.
 - This program uses extinction (problem behavior no longer ends the transition). Waters et al. (2009) found it was needed for both children. It should only be used inside a BCBA-approved behavior plan ⚑.
 - Kim et al. (2026) found the overall effect was not statistically significant and studies varied a lot; the review did not rate study quality.

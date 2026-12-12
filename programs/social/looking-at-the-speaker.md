@@ -23,7 +23,7 @@ materials:
 - Preferred items and small snacks for reinforcement
 - A timer or silent count for the length of the look
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: looks within 5 s on at least 80% of chances over 3 sessions in a row, or 90% over 2 (the step-up rule in Fonger & Malott, 2019), with 2 or more adults and in 2 places. Set the target per learner: 100% eye contact may not be a fitting goal (Jeffries et al., 2016)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: looks within 5 s on at least 80% of chances over 3 sessions in a row, or 90% over 2 (the step-up rule in Fonger & Malott, 2019), with 2 or more adults and in 2 places. Set the target per learner: 100% eye contact may not be a fitting goal (Jeffries et al., 2016)."
 targets:
 - Turns body toward the adult
 - Turns face toward the adult
@@ -70,8 +70,8 @@ sources:
   role: Primary study
   summary: Two teenagers and one 8-year-old with autism were taught greeting and conversation skills with behavioral skills training and printed cue cards. Looking at the partner while listening was measured but not taught; it improved for two participants after other conversation skills were taught.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -118,7 +118,7 @@ The learner will turn toward and briefly look at the person they are communicati
 - New adults, then new places (Fonger & Malott, 2019)
 - A playroom and an hour later (Jeffries et al., 2016)
 - Everyday moments: asking for help, greetings, listening to a story ⚑
-- Maintenance probes at [PLACEHOLDER: intervals]; Fonger and Malott (2019) checked weekly for 3 to 4 weeks ⚑
+- Maintenance probes at intervals the BCBA sets; Fonger and Malott (2019) checked weekly for 3 to 4 weeks ⚑
 
 ## Simplified protocol
 
@@ -169,7 +169,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner looks within 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Fonger & Malott (2019) on PMC (open access); Jeffries et al. (2016) and Hood et al. (2017) via BACB/Wiley.
 - Ethics note: eye contact goals are debated in the autistic community. The goal list says "as fits the family's culture"; please confirm the wording in Goal and step 1.
 - Not used: Foxx (1977, JABA) and Hall et al. (2009, JABA) include overcorrection (aversive) procedures. Cook et al. (2017) and Rapp et al. (2019), Behav Modif, describe a larger practitioner model (praise → edibles → stimulus prompts → video) and are candidates to add if lalo wants more options; not yet read.

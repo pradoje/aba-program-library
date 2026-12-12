@@ -27,7 +27,7 @@ materials:
 - A short fact to add after each target (Leaf et al., 2017)
 - Praise and each child's usual token or reward system ⚑
 - Data sheet or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: in group probes, answers 100% of their own targets for 3 sessions in a row (Leaf et al., 2017), stays seated and attending for the whole lesson, and answers some peers' targets without direct teaching."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: in group probes, answers 100% of their own targets for 3 sessions in a row (Leaf et al., 2017), stays seated and attending for the whole lesson, and answers some peers' targets without direct teaching."
 targets:
 - Sits with 1 to 2 peers and attends for a short group lesson
 - Waits while the teacher works with another child ⚑
@@ -63,8 +63,8 @@ sources:
   role: Primary study
   summary: Three autistic boys (8 to 10 years) preparing for general education almost never raised a hand in group lessons. In a group of three, they were taught to raise one hand only when they had the asked-for item, had heard a whispered secret word, or knew the answer to a question, and to keep hands down otherwise. The group said a rule together before each session; correct responses were praised, and the child who raised a hand showed the item or gave the answer. Errors got the rule, a model and one practice. All three met mastery on all three tasks.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -108,7 +108,7 @@ The learner will take part in small-group lessons: sit with peers, attend, answe
 - Real classroom lessons with peers and teachers ⚑
 - New topics and kinds of questions ⚑
 - Larger groups; Leaf et al. (2017) note results with more than three children are unknown
-- Maintenance probes at [PLACEHOLDER: intervals]; Leaf et al. (2017) checked up to about 3 weeks
+- Maintenance probes at intervals the BCBA sets; Leaf et al. (2017) checked up to about 3 weeks
 
 ## Simplified protocol
 
@@ -155,7 +155,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner answers all t
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Leaf et al. (2017) on Wiley (BACB access) and Charania et al. (2010) on PMC.
 - Leaf et al. (2017) participants had strong language and a history of observational-learning teaching; results may differ for learners with fewer skills.
 - No study found taught following directions given to the whole group or staying seated as the main target; steps 6 and 8 extrapolate ⚑.

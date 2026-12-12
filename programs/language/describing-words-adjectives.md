@@ -24,7 +24,7 @@ materials:
 - Objects with different textures and temperatures (soft brush, cold pack, warm cloth)
 - Preferred items for reinforcement
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 80% unprompted correct across 2 consecutive sessions on taught describing word + object pairs, then correct answers on untaught pairs."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: at least 80% unprompted correct across 2 consecutive sessions on taught describing word + object pairs, then correct answers on untaught pairs."
 targets:
 - Size (big, little, long, short)
 - Touch (soft, hard, rough, smooth, prickly, wet, dry)
@@ -69,8 +69,8 @@ sources:
   role: Primary study
   summary: Three children with autism (3 to 4 years) learned 11 touch words (rough, smooth, bumpy, squishy, sticky, soft, warm, cold, pokey, grainy, hairy), two words per set with three objects each. They felt each object while seeing it, then heard "How does it feel?" with an immediate spoken model, later a 5-s wait. Correct answers earned praise and a preferred item. Regular checks with the object hidden in a box (felt but not seen) showed all three children named the feel without seeing it, without extra teaching, and kept the words for up to 4 weeks.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -108,7 +108,7 @@ The learner will describe objects with describing words, alone and combined with
 - New objects with the same feature (touch words generalized to new objects in Rajagopal et al., 2021)
 - New describing words generally need direct teaching (new sensations did not generalize in that study)
 - Everyday use: "The soup is hot", "My shirt is wet" ⚑
-- Maintenance probes at [PLACEHOLDER: intervals] ⚑
+- Maintenance probes at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -152,7 +152,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when taught pairs are about 80
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Rajagopal 2021 via BACB journal access (Wiley); Bergmann 2022 on PMC (open access).
 - ADDED 2026-12-09 (needs lalo's OK): Ruffo & Carroll (2025, Behav Interv, read in full via BACB/Wiley) for step 4: 11 touch words, rough, smooth, bumpy, squishy, sticky, soft, warm, cold, pokey, grainy, hairy. Not in PubMed; DOI checked on Crossref.
 - **Evidence gap:** size and state words (big, broken, full) were not studied in the sources read. Rajagopal covers touch words; Bergmann covers color + object combinations. Opposite-pair teaching is proposed practice. Comparisons (bigger, biggest) are in the Grammar subsection.

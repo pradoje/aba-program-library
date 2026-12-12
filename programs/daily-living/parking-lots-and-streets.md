@@ -31,7 +31,7 @@ targets:
 - Cross in a straight line to the other side, at a walking pace
 - Press the crosswalk button and wait for the walk signal ⚑
 - In a parking lot, hold an adult's hand or keep a hand on the car or cart, and walk along the side of the lane ⚑
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: the learner does every step of the street crossing on their own (adult right next to them, no prompts) on 3 crossings in a row, on each type of street they will use (Harriage et al., 2016 found the skill did not carry over to untrained street types)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: the learner does every step of the street crossing on their own (adult right next to them, no prompts) on 3 crossings in a row, on each type of street they will use (Harriage et al., 2016 found the skill did not carry over to untrained street types)."
 sources:
 - authors: Harriage, B., Blair, K.-S. C., & Miltenberger, R.
   year: 2016
@@ -72,8 +72,8 @@ sources:
   role: Primary study
   summary: Three boys with autism (4, 6 and 10 years) practiced with a virtual-reality headset showing 360-degree videos of their own local streets. Each trial taught three steps (look left and right, "Is there a car moving?", "Is it safe to cross?") with flexible prompting, praise and tokens. Short clips worked in the headset but not on real streets; adding street noise did not fix it; long 4–5 minute videos with several questions each did, and all three then judged correctly on real streets while an adult held their hand. Only judging safety was taught, not crossing.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -124,7 +124,7 @@ The learner will cross streets safely (stop at the curb, look, wait until it is 
 - Different adults (parents, therapists, teachers)
 - Parking lots of stores, school and home
 - Different times of day, traffic levels and weather ⚑
-- Checks where the learner does not know it is a test, and maintenance probes beyond 3 months (Baruni & Miltenberger, 2022) at [PLACEHOLDER: intervals] ⚑
+- Checks where the learner does not know it is a test, and maintenance probes beyond 3 months (Baruni & Miltenberger, 2022) at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -171,7 +171,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every st
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read: Harriage et al. (2016) via BACB ProQuest on 2026-12-10; Baruni & Miltenberger (2022) and Dixon et al. (2020) on PMC on 2026-12-10.
 - **Population and age:** Harriage et al. worked with two teens and one young adult who could follow directions and did not dart. Use with young children is extrapolation; for most young children the realistic goal is the routine with an adult, not crossing alone ⚑.
 - **Evidence gap:** parking-lot safety had no study found; step 10 is clinical judgment ⚑.

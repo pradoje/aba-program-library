@@ -24,7 +24,7 @@ materials:
 - Pictures of the answers (for prompting)
 - Preferred items or tokens
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 90% or more correct without prompts for 2 sessions in a row (Kodak & Paden, 2015), then correct with a new adult."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: 90% or more correct without prompts for 2 sessions in a row (Kodak & Paden, 2015), then correct with a new adult."
 targets:
 - Familiar routines ("Ready, set...", "1, 2...") ⚑
 - Song lines ("Twinkle, twinkle, little...") ⚑
@@ -59,8 +59,8 @@ sources:
   role: Primary study
   summary: Three children with autism (4 to 7 years) practiced linked fill-in statements about everyday items, such as "Tell me a kitchen item with a handle" (cup), "A cup has a..." (handle), "A cup is something you..." (drink) and "A cup is a..." (kitchen item). Teaching used a picture and spoken answer at first, then a growing delay before the prompt. All three learned the taught items, and some correct answers appeared for untaught categories (school items, clothes).
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -142,7 +142,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets about 90
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - **Evidence gap:** both studies teach fill-in statements about what things do, who does a job, and item features. No study read teaches songs or routine phrases ("Ready, set..."). Those targets are marked ⚑.
 - Kodak and Paden (2015) is 2 children; Alzrayer (2020) is 3 children, with some but not full carry-over to untaught categories.

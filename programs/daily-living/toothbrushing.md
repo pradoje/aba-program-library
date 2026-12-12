@@ -24,7 +24,7 @@ materials:
 - "Optional: timer or a song for brushing time; a toy or model of teeth for practice"
 - Data sheet (step-by-step task analysis), pen or app
 - Reinforcers identified by a recent preference assessment; tokens if used
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: all steps independent in 2 of 3 consecutive sessions (Horner & Keilitz, 1975) or 100% for 3 consecutive sessions, then confirmed at home with a caregiver."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: all steps independent in 2 of 3 consecutive sessions (Horner & Keilitz, 1975) or 100% for 3 consecutive sessions, then confirmed at home with a caregiver."
 targets:
 - Turn on water, pick up and wet the toothbrush
 - Take the cap off, put toothpaste on the brush, put the cap back on
@@ -76,8 +76,8 @@ sources:
   role: Primary study
   summary: Families of 18 children with autism received a one-minute video twice a day for 3 weeks, either a child modeling brushing each part of the mouth for 30 s or a control video. Plaque fell in both groups, more in the modeling group, but the difference was not significant and many families dropped out. The authors suggest the daily reminders themselves may have helped make brushing part of the routine.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -131,7 +131,7 @@ Start each new step at "no help". As the learner learns, fewer prompt levels are
 - Different caregivers using the same steps and prompts
 - Different toothbrushes (manual, electric), toothpastes, cups and sinks
 - Travel or overnight settings
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑
+- Maintenance probes at intervals the BCBA sets (for example, 1, 3 and 6 months) ⚑
 - Share progress with the learner's dentist if the family wishes ⚑
 
 ## Simplified protocol
@@ -185,7 +185,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every st
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read 2026-12-10: Horner & Keilitz (1975) through lalo's BACB/Wiley access (scanned PDF), Esposito et al. (2024) and Popple et al. (2016) on PMC.
 - **Evidence note:** The single-case JABA study is old (1975) and with adolescents with intellectual disability, not autism. Esposito et al. (2024) is with autistic children but is a pre-post study without reliability data. Popple et al. (2016) measured plaque, not independent steps, and lost most families.
 - **Dental guidance:** brushing time per area, toothpaste amount and electric vs manual brush are dental questions. The draft uses the study values; please confirm or point to the family's dentist ⚑.

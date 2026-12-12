@@ -25,7 +25,7 @@ materials:
 - Toy and action grid (rows of toys, columns of actions) for -ing phrases
 - Preferred items or tokens
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 80% correct over 2 sessions for -ing phrases (Jimenez-Gomez et al., 2019); 90% over 2 consecutive 20-trial sessions for each present/past verb set, then 80% or more on untaught verbs (Greer & Yuan, 2008)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: 80% correct over 2 sessions for -ing phrases (Jimenez-Gomez et al., 2019); 90% over 2 consecutive 20-trial sessions for each present/past verb set, then 80% or more on untaught verbs (Greer & Yuan, 2008)."
 targets:
 - Action happening now with -ing ("baby walking", "dog eating") (Jimenez-Gomez et al., 2019)
 - Present vs. regular past tense with -ed ("Today she jumps" / "She jumped last night") (Greer & Yuan, 2008)
@@ -72,8 +72,8 @@ sources:
   role: Primary study
   summary: Seven children aged 4 to 7 with language delays, developmental delays or autism were shown the same action picture with a daytime background ("Today she jumps") or a night background ("She jumped last night"). Teaching present and past tense in separate blocks did not lead to past tense on new verbs. Mixing present and past trials in the same session, across one or two sets of five verbs, did, and children then added "-ed" to untaught verbs, including irregular ones ("drinked"). Mastery was 90% over two 20-trial sessions; errors got the correct answer to repeat.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -156,7 +156,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when -ing phrases are about 80
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of all three sources read on PMC (open access) on 2026-12-09.**
 - **ADDED 2026-12-09 (needs lalo's OK):** Greer & Yuan (2008), 7 children aged 4 to 7, now supports the past-tense steps (3–6).
 - **Evidence gap:** irregular past and future tense were not taught in any source read; those steps are marked ⚑. Greer & Yuan used pictures only, not the learner's own past actions. Speckman et al. (2012) is kept as a second multiple-exemplar source.

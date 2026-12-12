@@ -23,7 +23,7 @@ materials:
 - "Optional: picture sequence of the steps or a short video model on a tablet"
 - Data sheet (step-by-step task analysis), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: each step counts as mastered after 2 consecutive independent trials (Preas & Mathews, 2021, forward chaining); the whole routine is mastered at 100% of steps independent on 3 consecutive opportunities (the child criterion in Griffen et al., 2024), then confirmed at a second sink and with a second adult."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: each step counts as mastered after 2 consecutive independent trials (Preas & Mathews, 2021, forward chaining); the whole routine is mastered at 100% of steps independent on 3 consecutive opportunities (the child criterion in Griffen et al., 2024), then confirmed at a second sink and with a second adult."
 targets:
 - Turn on the water
 - Wet hands
@@ -73,8 +73,8 @@ sources:
   role: Primary study
   summary: Eight parents of 3–5-year-olds with autism learned to teach a 10-step handwashing routine with forward chaining, a 2-s prompt delay, most-to-least prompting on the step being taught, guided completion of the remaining steps and a preferred toy only when the taught step was independent. Both live feedback and behavioral skills training got parents to accurate teaching that held up at home and over time; the paper reports caregiver accuracy rather than child progress.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -128,7 +128,7 @@ Griffen et al. (2024) found least-to-most worked for only one of four children a
 - Different faucets (handles, levers, motion-sensor), soap types and dryers (towel, paper, air dryer)
 - Different adults giving the instruction, then no instruction (washing at natural times)
 - Caregivers trained to run the same steps (live feedback or behavioral skills training both worked in Preas & Mathews, 2021)
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑
+- Maintenance probes at intervals the BCBA sets (for example, 2, 4 and 8 weeks) ⚑
 
 ## Simplified protocol
 
@@ -178,7 +178,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every st
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Full text read 2026-12-08 (open access on PMC):** Griffen et al. (2024, PMC11399164) and the newly added Preas & Mathews (2021, PMC8586411). Campbell et al. (2015) is paywalled with no open copy found; its summary is still from the abstract.
 - **New source added:** Preas & Mathews (2021) was added because the original two sources were weak (flagged earlier). It gives a clear forward-chaining procedure for handwashing, but it measured how accurately parents taught, not how much children learned. Please confirm you want it in.
 - **Evidence note:** Child outcomes are still thin. Griffen et al. had 1 of 4 children master the routine; Preas & Mathews did not report child progress. Consider adding a stronger handwashing or self-care chaining source if you know one.

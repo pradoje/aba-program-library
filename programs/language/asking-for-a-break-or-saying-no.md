@@ -28,7 +28,7 @@ materials:
 - Break card or device button, if non-vocal (Gerow et al., 2020 used colored picture cards)
 - Timer
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: independent break requests on at least 80% of opportunities across 2 consecutive sessions (the prompt-fading criterion in Gerow et al., 2020), with problem behavior at least 80% below baseline, then the work requirement raised step by step to the level the caregiver and BCBA set."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: independent break requests on at least 80% of opportunities across 2 consecutive sessions (the prompt-fading criterion in Gerow et al., 2020), with problem behavior at least 80% below baseline, then the work requirement raised step by step to the level the caregiver and BCBA set."
 targets:
 - '"Break, please"'
 - '"All done"'
@@ -62,8 +62,8 @@ sources:
   role: Primary study
   summary: "Three children with autism (ages 3 to 11) learned a simple request (e.g., \"my way, please\"), then a polite one, then to accept \"no\" or \"wait\", while the adult slowly raised what the child had to do before the request was honored. Problem behavior reached zero at home with parents, even though requests were honored only 20% to 50% of the time."
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -109,7 +109,7 @@ When the learner wants out of a task or activity, they will ask for a break, say
 - Different tasks and settings (class, home, therapy room)
 - Different adults, including parents and teachers
 - Cards or devices available everywhere the learner works
-- Maintenance probes at [PLACEHOLDER: intervals] ⚑
+- Maintenance probes at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -157,7 +157,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks on their
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Gerow et al. (2020) open access on PMC on 2026-12-09. Hanley et al. (2014) was read in full for the Accepting "No" and Waiting program (2026-12-08); its summary here is reused from that program.
 - This is functional communication training (FCT), which is a treatment for problem behavior. It should only be run under a BCBA's behavior plan, and extinction steps need a safety review.
 - The "No thanks" / "Stop" variation has no direct source here; a study of teaching rejecting (e.g., Sigafoos et al., 2004 tutorial; Choi et al., 2010) was not accessible. ⚑ Consider whether to keep "saying no" in this program or move it to its own.

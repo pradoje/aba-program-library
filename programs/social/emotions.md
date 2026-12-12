@@ -26,7 +26,7 @@ materials:
 - Photos and picture books with clear feelings ⚑
 - Token board and backup rewards
 - Data sheet or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: names the feeling correctly without prompts on 80% or more of trials for 3 blocks in a row (Schmick et al., 2018), including untrained items, situations and people."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: names the feeling correctly without prompts on 80% or more of trials for 3 blocks in a row (Schmick et al., 2018), including untrained items, situations and people."
 targets:
 - Names happy, sad, mad and tired from clear cues (a person or a picture)
 - "Names a feeling from what goes with it (bandage = hurt, pillow = tired) (Belisle et al., 2020)"
@@ -62,8 +62,8 @@ sources:
   role: Primary study
   summary: Three autistic teenagers (13 to 17 years) watched short video clips where the same action means different feelings in different places, such as crying at a wedding (happy) versus crying at a game (angry). They were taught to describe what was happening and how someone in that situation might feel, with praise for correct answers and a model to repeat after errors. Untaught questions, such as naming the feeling straight from the clip or saying where someone was from a feeling and action, then also improved. One teen needed teaching with extra clips. Gains mostly held at a 2-week check.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -107,7 +107,7 @@ The learner will name how others might feel from what they can see and from the 
 - New items and cues for the same feeling ⚑
 - New clips, places and feelings (Schmick et al., 2018)
 - Real people and real events at home and school ⚑
-- Maintenance probes at [PLACEHOLDER: intervals]; Schmick et al. (2018) checked at 2 weeks
+- Maintenance probes at intervals the BCBA sets; Schmick et al. (2018) checked at 2 weeks
 
 ## Simplified protocol
 
@@ -153,7 +153,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner is about 80% 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Belisle et al. (2020) and Schmick et al. (2018), both on PMC.
 - Both studies used PEAK curriculum programs (Belisle: PEAK-DT 14R; Schmick: PEAK-T 11H). The protocol describes the procedures without needing PEAK.
 - Neither study taught naming feelings from facial photos or naming one's own feelings; steps 4 and 8 extrapolate ⚑.

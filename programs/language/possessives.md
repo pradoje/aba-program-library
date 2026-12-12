@@ -25,7 +25,7 @@ materials:
 - Photos of familiar people with their belongings ⚑
 - Preferred items or tokens
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: for mine/yours, 100% correct across 3 consecutive 12-trial sessions, mixing listener and speaker trials (Morgenstern et al., 2019); for 's, 90% over 2 sessions or 100% in 1 for each set (Speckman et al., 2012)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: for mine/yours, 100% correct across 3 consecutive 12-trial sessions, mixing listener and speaker trials (Morgenstern et al., 2019); for 's, 90% over 2 sessions or 100% in 1 for each set (Speckman et al., 2012)."
 targets:
 - mine / yours (Morgenstern et al., 2019)
 - Name + 's for familiar people ("Mom's cup", "Sam's shoe") ⚑
@@ -56,8 +56,8 @@ sources:
   role: Primary study
   summary: Six preschoolers with and without language delays were taught to name a feature in a picture ("long") and then the "-er" form when shown a contrasting picture ("longer"). Teaching just one example did not lead to new "-er" words. Teaching several sets of examples, including irregular and made-up words, led to correct "-er" words for untaught pictures. Wrong answers got a spoken model to repeat; correct answers earned praise with tokens or snacks.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -134,7 +134,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner is right on e
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** Speckman et al. (2012) checked against PubMed and read in full on PMC (open access) on 2026-12-09. Morgenstern et al. (2019) citation copied from the Pronouns program; its full text was read 2026-12-08 through lalo's BACB journal access.
 - **Overlap:** mine/yours is also in the Pronouns program. Consider keeping it there and linking.
 - **Evidence gap:** no behavioral study teaching "'s" was found in PMC searches on 2026-12-09. The "'s" steps borrow methods from a pronoun study (single learner, age 16) and a suffix study ("-er"), and are marked ⚑.

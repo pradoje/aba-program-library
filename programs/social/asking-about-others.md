@@ -26,7 +26,7 @@ materials:
 - A self-recording sheet with boxes, and rewards the learner chooses
 - Peers and adults not involved in teaching, for probes
 - Data sheet or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: asks a correct, on-topic question about the partner after 80% or more of hint statements, across what, where and who, with an untrained partner and no card or sheet, for 3 sessions in a row."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: asks a correct, on-topic question about the partner after 80% or more of hint statements, across what, where and who, with an untrained partner and no card or sheet, for 3 sessions in a row."
 targets:
 - "Asks \"What did you get/eat/see?\" after a hint about a thing"
 - "Asks \"Where did you go?\" after a hint about a place"
@@ -62,8 +62,8 @@ sources:
   role: Primary study
   summary: Three autistic children (about 5, 9 and 15 years) who spoke in full sentences but gave short answers were taught a three-part conversation framework, answer the question, add more, then ask a question back, with a visual guide and a self-recording sheet. Children marked their own points and traded them for a chosen reward. Adult prompts were needed only in the first one or two sessions, and the sheet was then faded out. Added detail in answers and questions back to the partner rose for all three. Gains carried over, at lower levels, to new partners and lasted at a one-year check for two children. Naive raters judged the children more interested and more natural after teaching.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -108,7 +108,7 @@ The learner will ask others questions about themselves and their experiences dur
 - Peers and adults not involved in teaching, in another room or at home (Doggett et al., 2013)
 - New partners and settings (Koegel et al., 2014)
 - More question words (when, why, how) once what, where and who are steady ⚑
-- Maintenance probes at [PLACEHOLDER: intervals]; Doggett et al. (2013) checked at 6 months and 1 year
+- Maintenance probes at intervals the BCBA sets; Doggett et al. (2013) checked at 6 months and 1 year
 
 ## Simplified protocol
 
@@ -156,7 +156,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks a right 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Doggett et al. (2013) and Koegel et al. (2014), both on PMC.
 - Project notes called the first source "Koegel 2013"; PubMed lists the first author as Doggett, R. A.
 - Both studies were small (2 and 3 participants) and from one research group.

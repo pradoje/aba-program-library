@@ -25,7 +25,7 @@ materials:
 - Short picture books (for retelling)
 - Preferred items
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 75% correct on 30-minute questions for 3 sessions in a row (Gonzalez & Slocum, 2022); for retelling, at least 6 of 8 pages retold (Conine et al., 2023)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: at least 75% correct on 30-minute questions for 3 sessions in a row (Gonzalez & Slocum, 2022); for retelling, at least 6 of 8 pages retold (Conine et al., 2023)."
 targets:
 - What they watched or played with earlier
 - Who they saw, where they went, what they ate ⚑
@@ -59,8 +59,8 @@ sources:
   role: Primary study
   summary: Three school-aged boys with autism heard short 8-page picture stories read aloud, took a 1-min break, retold the story and then answered 8 simple who/what/where questions. For one boy, repeated reading with a reward for retelling was enough. The other two also needed a bigger reward for retelling the targeted pages, plus correction using the book's pages. For one boy, asking each question right after its page was read helped. Better retelling went along with more correct answers to the questions.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -148,7 +148,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner is about 75% 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - Gonzalez and Slocum (2022) is 2 children with limited experimental control. They did not prompt the learner to name the item during play, which might help ⚑. Conine et al. (2023) is with school-aged readers; see "Understanding a story" for the full retelling procedure.
 - Not read, possible additions: Shillingsburg et al. (2017) probe fading; "The effects of teaching a problem-solving strategy on recalling past events" (AVB 2022, PMC9747991).

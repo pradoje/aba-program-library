@@ -25,7 +25,7 @@ materials:
 - A few less preferred items as distractors
 - A peer partner (with or without disabilities) who will be taught to answer
 - Data sheet or app, timer
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: asks the peer without prompts on at least 90% of 10 chances in 2 sessions in a row (Doherty et al., 2018, used 90% over 2 sessions to fade prompts), then asks a new peer and asks in the classroom."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: asks the peer without prompts on at least 90% of 10 chances in 2 sessions in a row (Doherty et al., 2018, used 90% over 2 sessions to fade prompts), then asks a new peer and asks in the classroom."
 targets:
 - Hands a picture card or shows the device to a peer next to them
 - Asks a peer for an item instead of reaching for it or asking an adult
@@ -60,8 +60,8 @@ sources:
   role: Replication
   summary: Three preschoolers with autism who used picture cards learned to hand their cards to a peer, and three peers with autism learned to take a card and give the right item out of three. Help for the asker started with least-to-most prompts. Two children needed more support, including most-to-least help, a 5-second wait, and an extra treat for asking the peer on their own, which was then thinned out. Listeners were taught with full help that was faded. Most children kept the skill with new peers and at 1 month. One asker kept going to adults in the classroom when adults were there to honor requests.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -105,7 +105,7 @@ The learner will ask peers for items and turns using their usual way of communic
 - New peers, including untrained classmates (Doherty et al., 2018)
 - The classroom and other rooms with other adults around (Doherty et al., 2018)
 - Items needed during play (a turn on the swing, a missing piece) ⚑
-- Maintenance probes at [PLACEHOLDER: intervals] (Doherty et al. checked at 1 month)
+- Maintenance probes at intervals the BCBA sets (Doherty et al. checked at 1 month)
 
 ## Simplified protocol
 
@@ -152,7 +152,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks the peer
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Paden et al. (2012) and Doherty et al. (2018), both via PMC.
 - Both studies used picture exchange. No peer-reviewed study of spoken requests to peers was found in JABA, BAP, AVB, Behav Interv or Behav Modif, so step 7 and the vocal target are extrapolated (⚑). Kodak et al. (2012, AVB) also taught peer requests with picture cards and is already cited in the PECS program.
 - In Doherty et al. (2018), Study 1 (askers) had no experimental control; Study 2 (listeners) did.

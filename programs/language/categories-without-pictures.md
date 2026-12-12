@@ -24,7 +24,7 @@ materials:
 - Token board and preferred items
 - Optional visual reminder of the rule (for example, a card showing how many different answers are needed) ⚑
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 8 different correct members named in a 10-trial session for 2 sessions in a row, and the group named correctly for 90% of items, across 3 categories."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: at least 8 different correct members named in a 10-trial session for 2 sessions in a row, and the group named correctly for 90% of items, across 3 categories."
 targets:
 - Naming members ("Tell me an animal / a fruit / a vehicle")
 - Naming different members each time
@@ -58,8 +58,8 @@ sources:
   role: Primary study
   summary: Three children with autism (4 to 7 years) practiced linked fill-in statements about everyday items, such as "Tell me a kitchen item with a handle" (cup), "A cup has a..." (handle), "A cup is something you..." (drink) and "A cup is a..." (kitchen item). Teaching used a picture and spoken answer at first, then a growing delay before the prompt. All three learned the taught items, and some correct answers appeared for untaught categories (school items, clothes).
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -144,7 +144,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gives about 8
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - Wiskow et al. (2018) is two case studies with 6-year-olds who spoke in full sentences; results were not replicated within the study. Alzrayer (2020) found partial carry-over to untaught categories.
 - Overlaps with "Naming categories" (pictures present); this program is the no-picture version.

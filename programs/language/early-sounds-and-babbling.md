@@ -24,7 +24,7 @@ materials:
 - List of the sounds the learner already makes
 - Timer
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: the learner copies at least 8 of 10 modeled sounds or syllables from their own sound list, across 2 adults and 3 sessions in a row."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: the learner copies at least 8 of 10 modeled sounds or syllables from their own sound list, across 2 adults and 3 sessions in a row."
 targets:
 - More sounds overall during play
 - Vowel sounds (ah, oo, ee)
@@ -59,8 +59,8 @@ sources:
   role: Review
   summary: Reviewed 12 studies (2015 to 2024) in which an adult said a sound and then immediately gave the child something they liked, to make that sound more likely. Overall the procedure raised vocalizations, but results varied a lot between children. Features linked with better results included young children, sounds the child already made now and then, one sound per pairing, getting the child's attention first, preference assessments, and not delivering the item right after the child happened to say the sound.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -148,7 +148,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner copies about 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - Neimy et al. (2020) is a small study (3 infants, 7–11 months, at risk of autism) run by mothers. Use with older learners is not tested there.
 - Oliveira et al. (2025) found an overall effect for stimulus-stimulus pairing but with wide differences between children; some children did not improve. Pairing rate in the reviewed studies varied (about 1–6 pairings a minute). Exact numbers above are not prescribed by the review ⚑.

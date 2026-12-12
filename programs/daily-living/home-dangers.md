@@ -31,7 +31,7 @@ targets:
 - Same response for cleaning products (bleach, spray cleaner, detergent pods) ⚑
 - Same response with items in different containers (bottle, pill box, plastic bag) and different rooms
 - Brings the adult to the item ⚑
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: full safety response (no touching, leaves within 10 seconds, tells an adult) on 3 checks in a row where the learner does not know it is a test, at home and in one other place, with different containers (Morosohk & Miltenberger, 2022 used 3 in a row), maintained at checks 1 and 3 months later."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: full safety response (no touching, leaves within 10 seconds, tells an adult) on 3 checks in a row where the learner does not know it is a test, at home and in one other place, with different containers (Morosohk & Miltenberger, 2022 used 3 in a row), maintained at checks 1 and 3 months later."
 sources:
 - authors: Morosohk, E., & Miltenberger, R.
   year: 2022
@@ -71,8 +71,8 @@ sources:
   role: Review
   summary: Reviews safety-skills research, including poison and firearm safety. Only checks where the child does not know it is a test show real performance; practice (instructions, modeling, rehearsal, feedback) works for about half of children, and on-the-spot training after a failed check works for most of the rest. Use harmless look-alike items (empty capsules, disabled replicas) and keep checking past 3 months.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -124,7 +124,7 @@ When the learner finds a dangerous item at home, such as medicine or a cleaning 
 - Different rooms (kitchen, bathroom, bedroom, living room), at home and at relatives' homes or school
 - Different adults to tell
 - No adult in the room (Morosohk & Miltenberger, 2022)
-- Checks where the learner does not know it is a test, at 1 and 3 months and [PLACEHOLDER: later intervals] ⚑
+- Checks where the learner does not know it is a test, at 1 and 3 months and later intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -169,7 +169,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does all the 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read: Morosohk & Miltenberger (2022) via BACB ProQuest on 2026-12-10; Mortaş Kum & Bilmez (2025) and Baruni & Miltenberger (2022) on PMC on 2026-12-10.
 - **Evidence limits:** Morosohk & Miltenberger worked with 3 vocal children; Mortaş Kum & Bilmez had no experimental control of the father training and ran sessions in a clinic room. Video modeling alone failed for poison safety in King & Miltenberger (2017, not read) while it worked in Mortaş Kum & Bilmez; the BCBA should decide which to start with ⚑.
 - **Firearms, fire, knives and other dangers** were not covered by studies read for this program; the same response is extrapolated ⚑. Firearm safety needs disabled replicas and special care (Baruni & Miltenberger, 2022).

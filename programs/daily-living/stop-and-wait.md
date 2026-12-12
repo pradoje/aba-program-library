@@ -34,8 +34,8 @@ targets:
 - Stay in place for 3, then 10, then 30 seconds until told "Go" ⚑
 - Stop when told "Stop!" from farther away (1 m, 3 m, 5 m) ⚑
 - Stop on a walk outside or in a store
-- 'Wait without leaving when told "Wait" before getting something they want, up to [PLACEHOLDER: BCBA to set] minutes ⚑'
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: the learner stops within 2 seconds of \"Stop!\" and stays in place until released on at least 9 of 10 chances across 3 sessions, with at least 2 different adults, in at least 2 settings outside the practice space."
+- 'Wait without leaving when told "Wait" before getting something they want, up to a length of time the BCBA sets ⚑'
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: the learner stops within 2 seconds of \"Stop!\" and stays in place until released on at least 9 of 10 chances across 3 sessions, with at least 2 different adults, in at least 2 settings outside the practice space."
 sources:
 - authors: Phillips, L. A., Briggs, A. M., Fisher, W. W., & Greer, B. D.
   year: 2018
@@ -77,8 +77,8 @@ sources:
   role: Primary study
   summary: Three children with autism (9–11 years) did not follow an instruction to stop playing and put a favorite toy away. Making the task easier helped only one child. The others needed a reward for following the instruction, two-step guidance, or both, and the distance was then increased in small steps. Shows that what works to build following instructions differs between children.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -129,7 +129,7 @@ The learner will stop moving within 2 seconds when an adult says "Stop!", and wi
 - Different speeds and distances
 - Different voices and volumes of "Stop!" ⚑
 - Waiting in daily routines (before snacks, at the door, at the curb)
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑
+- Maintenance probes at intervals the BCBA sets (for example, 1, 3 and 6 months) ⚑
 
 ## Simplified protocol
 
@@ -174,7 +174,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner stops within 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read on PMC on 2026-12-10: Phillips et al. (2018), Stevenson et al. (2016), Fischetti et al. (2012).
 - **Evidence gap:** no study was found that directly teaches children to stop on a spoken "Stop!" while moving. The procedure here extrapolates from elopement treatment (FCT plus delay fading; Stevenson et al., 2016; Phillips et al., 2018) and instruction-following research (Fischetti et al., 2012) ⚑. Running off that already happens is problem behavior and needs a function-based plan from the BCBA, not just this program ⚑.
 - **Extinction:** Phillips et al. (2018) block running off so it no longer gets the child the item or attention. That is extinction of elopement (not escape extinction), but it should be a BCBA decision ⚑. Fischetti et al. found two-step guided compliance raised problem behavior for two of three children.

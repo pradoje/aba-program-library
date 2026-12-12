@@ -27,7 +27,7 @@ materials:
 - "Optional: a written script card with 5–10 invitations and comments, a pencil for check marks"
 - "Optional: a smart watch or vibrating device for quiet prompts (learners who read)"
 - Data sheet or app, timer
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: starts play or other social bids with a peer without adult prompts at a rate within the range of typical classmates in the same activity (Watkins et al., 2019, measured this), and says yes to peer invitations within 5 s on most chances, across 3 sessions and with a new peer."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: starts play or other social bids with a peer without adult prompts at a rate within the range of typical classmates in the same activity (Watkins et al., 2019, measured this), and says yes to peer invitations within 5 s on most chances, across 3 sessions and with a new peer."
 targets:
 - "Accepts an invitation: goes with, takes the toy, or says \"OK\" within 5 s when a peer says \"Let's play\""
 - Hands a peer a toy or leads a peer to the activity
@@ -74,8 +74,8 @@ sources:
   role: Primary study
   summary: Two 6-year-old boys with autism who could read played pretend with a peer for 15 minutes. They were first taught, in short sessions, to check a smart watch when it buzzed and say the text out loud ("Do you want this?", "I have the apples", "Here you go"). Then, if 30 s passed with no social bid, the adult sent a text that fit the play. Independent initiations went up a lot and came sooner in the session. One boy kept them up a month later with no prompts. Answers to the peer did not change much.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -120,7 +120,7 @@ The learner will start play with peers (by words, gestures or handing a toy) and
 - New peers, including peers who weren't trained (Watkins et al., 2019)
 - New rooms, adults, times of day and activities (Krantz & McClannahan, 1993)
 - Recess and free play without a set-up game ⚑
-- Maintenance probes at [PLACEHOLDER: intervals] (Watkins et al. checked at 6 weeks; Krantz & McClannahan at 2 months)
+- Maintenance probes at intervals the BCBA sets (Watkins et al. checked at 6 weeks; Krantz & McClannahan at 2 months)
 
 ## Simplified protocol
 
@@ -165,7 +165,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner starts play w
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Watkins et al. (2019) and Krantz & McClannahan (1993), both via BACB/Wiley; Lopez & Wiskow (2020) via PMC.
 - None of the three studies taught "Can I play?" to join a game that was already going, or measured accepting invitations on its own (Watkins counted all answers to peers). Target 5 and step 7 are extrapolated (⚑).
 - Krantz & McClannahan participants were 9 to 12 years old and readers; scripts were about art, snacks and outings rather than play invitations.

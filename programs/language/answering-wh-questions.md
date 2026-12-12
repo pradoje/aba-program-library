@@ -24,7 +24,7 @@ materials:
 - Picture cards of the answers, or a question bingo board with answer pictures ⚑
 - Preferred items, tokens
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 8 of 9 answers correct without prompts in a probe (LaLonde et al., 2020), or 80% across 3 sessions in random order (Ingvarsson & Hollobaugh, 2011), then again at a 1-month check."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: at least 8 of 9 answers correct without prompts in a probe (LaLonde et al., 2020), or 80% across 3 sessions in random order (Ingvarsson & Hollobaugh, 2011), then again at a 1-month check."
 targets:
 - What questions ("What do you wear on your head?")
 - Where questions ("Where do you sleep?")
@@ -72,8 +72,8 @@ sources:
   role: Primary study
   summary: Two young boys with autism who often repeated parts of questions instead of answering them were taught to answer simple questions (such as "What says moo?"). Saying the answer for the child to repeat, with a prompt delay that grew over sessions and repeated practice after each miss, worked best and also reduced repeating the question. Showing a picture of the answer worked for one boy. A procedure that asked the child to stay quiet and then point to a picture did not help.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -160,7 +160,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner answers a set
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of all three sources read on PMC (open access) on 2026-12-09.**
 - Small studies (2–3 children each). LaLonde et al. (2020) did not test which part of the game package mattered, and probes differed from baseline (imitation trials removed).
 - No source teaches who, why or how questions; those targets are ⚑.

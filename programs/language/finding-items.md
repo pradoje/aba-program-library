@@ -24,7 +24,7 @@ materials:
 - Pre-planned arrays so the correct item rotates evenly through left, middle and right
 - Preferred items for reinforcement
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 8 of 9 (89%) unprompted correct for 2 sessions in a row on a 3-item set (Fisher et al., 2019)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: at least 8 of 9 (89%) unprompted correct for 2 sessions in a row on a 3-item set (Fisher et al., 2019)."
 targets:
 - Common objects and foods
 - Familiar people (photos)
@@ -59,8 +59,8 @@ sources:
   role: Review
   summary: A practice paper that draws on the research to give five recommendations for teaching listener skills. Make sure the learner is attending to the instruction and the materials. Remove accidental cues such as glances, hand position and voice tone. Teach several targets mixed together from the start (not one at a time), use short instructions, rotate positions evenly, and pick wrong choices that differ in the key feature. Choose a prompt that can be faded, and give better rewards for unprompted answers. Finally, check for and fix faulty stimulus control (such as position bias or answering before the instruction ends).
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -148,6 +148,6 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets 8 of 9 r
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - Fisher et al. (2019) studied learners who had not yet learned any items by name but could copy words and match pictures; they recommend teaching those two skills first.

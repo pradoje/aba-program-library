@@ -24,7 +24,7 @@ materials:
 - 'Optional: picture sequence of the steps'
 - Data sheet (percent of steps done correctly without help), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 100% of chore steps done correctly with no help and no video on 3 consecutive opportunities (Schroeder et al., 2023 used 100% across 3 sessions; Shipley-Benamou et al., 2002 used two sessions at 100%), then again at home with the family's own materials."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: 100% of chore steps done correctly with no help and no video on 3 consecutive opportunities (Schroeder et al., 2023 used 100% across 3 sessions; Shipley-Benamou et al., 2002 used two sessions at 100%), then again at home with the family's own materials."
 targets:
 - Set a place at the table (mat, plate, cup, fork, spoon, napkin)
 - Feed a pet (scoop food into bowl, fill water)
@@ -72,8 +72,8 @@ sources:
   role: Primary study
   summary: Four autistic children aged 5 and 6 learned to offer help and then copy an adult doing small jobs such as wiping a table, putting items on a shelf, carrying things or passing out cups and napkins. A short peer video after no response, then a spoken or hands-on prompt, plus tokens or praise, taught all four, and helping spread to new jobs, a new room and a new adult and lasted about 2 months.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -124,7 +124,7 @@ The learner will complete short household chores the family chooses, from start 
 - Different versions of the chore (different plates, clothes, vacuum)
 - Different adults asking
 - Doing the chore at its usual time without being asked, using a schedule or a list
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑
+- Maintenance probes at intervals the BCBA sets (for example, 1, 3 and 6 months) ⚑
 
 ## Simplified protocol
 
@@ -168,9 +168,9 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every st
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed (Schroeder et al., Reeve et al.) and Crossref (Shipley-Benamou et al.) on 2026-12-10. Full text read 2026-12-10: Schroeder et al. (2023) and Reeve et al. (2007) on PMC; Shipley-Benamou et al. (2002) via BACB ProQuest.
 - **Population:** Schroeder et al. taught young adults (18–26) job-related chores; use with children extrapolates ⚑. Shipley-Benamou et al. had three 5-year-olds with good imitation and attention skills; learners without those skills may need more support.
 - **Error correction:** Schroeder et al. had the teacher complete a missed step out of the learner's view and used no physical prompts; the draft keeps that as an option and adds least-to-most prompting ⚑.
 - **Page numbers:** ProQuest lists Shipley-Benamou et al. as starting on p. 165; Crossref lists pp. 166–177. Crossref used.
-- Not read: Pierce & Schreibman (1994) JABA 27(3):471–481 (PMC1297828; picture self-management for chores such as setting the table and making the bed; scanned PDF, Wiley ePDF access not available in this session); Cannella-Malone et al. (2006) video modeling vs video prompting [PLACEHOLDER: confirm citation]; Sigafoos et al. video prompting for dishwashing [PLACEHOLDER: confirm citation].
+- Not read: Pierce & Schreibman (1994) JABA 27(3):471–481 (PMC1297828; picture self-management for chores such as setting the table and making the bed; scanned PDF, Wiley ePDF access not available in this session); Cannella-Malone et al. (2006) video modeling vs video prompting (citation not yet verified); Sigafoos et al. video prompting for dishwashing (citation not yet verified).

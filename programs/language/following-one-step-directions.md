@@ -24,7 +24,7 @@ materials:
 - Preferred items for reinforcement
 - A pre-planned list that rotates the directions evenly
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: each direction followed within 10 s without prompts on at least 80% of trials for 3 sessions in a row, with at least 2 adults."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: each direction followed within 10 s without prompts on at least 80% of trials for 3 sessions in a row, with at least 2 adults."
 targets:
 - Body actions (clap, stand up, sit down, wave, jump)
 - Directions with objects (give me ___, put it in, throw away)
@@ -57,8 +57,8 @@ sources:
   role: Primary study
   summary: Two 5-year-old boys with autism did not follow a hard direction ("Give me the iPad"). Neither three-step guided compliance (say it, then say and show it, then say it and guide) nor a snack for following the direction worked alone. Combined, giving a snack only when the boy followed the first spoken direction, they worked for both boys. The snack was then thinned to about every third time with no loss of compliance.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -104,7 +104,7 @@ Fade prompts quickly; time-delay or most-to-least prompting can be used for new 
 - Different adults (to check that your cues are not doing the work) (Grow & LeBlanc, 2013)
 - Different rooms and real routines
 - Directions given from across the room ⚑
-- Maintenance probes at [PLACEHOLDER: intervals] ⚑
+- Maintenance probes at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -151,6 +151,6 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner follows each 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Grow & LeBlanc (2013) on PMC (open access); Wilder et al. (2020) via BACB journal access (Wiley).
 - **Evidence gap:** Wilder et al. (2020) studied one hard direction with two boys who already understood it; it is about compliance more than learning new directions. Steps for teaching new directions come from Grow & LeBlanc's recommendations, not from a single study.

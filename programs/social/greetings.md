@@ -26,7 +26,7 @@ materials:
 - "Cue cards with the skill printed on them (e.g., \"Say hi\", \"Shake hands\", \"Ask a question\") for learners who read"
 - Several adults and, later, peers who can act as greeters
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: greets without prompts within 10 s on at least 85% of chances on 2 days in a row (Stokes et al., 1974, used this for a wave), then keeps greeting at that level with at least 2 untrained adults and in 2 settings."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: greets without prompts within 10 s on at least 85% of chances on 2 days in a row (Stokes et al., 1974, used this for a wave), then keeps greeting at that level with at least 2 untrained adults and in 2 settings."
 targets:
 - Waves when someone says hi or bye
 - Waves first when a familiar adult comes close
@@ -61,8 +61,8 @@ sources:
   role: Primary study
   summary: Two teenagers and one 8-year-old with autism who spoke in sentences were assessed in a planned greeting and conversation, then taught the missing skills. For greetings, a new adult walked in during a conversation and waited about 20 s for the learner to greet first. Skills included standing and shaking hands, saying hello, smiling, giving a fact about themselves and asking a question. Teaching used behavioral skills training (explain why, watch an adult model right and wrong examples, role-play), then a printed cue card held up after a mistake in real greetings. Skills carried over to new adults and lasted 1 to 4 months.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -107,7 +107,7 @@ The learner will answer and start greetings and goodbyes with familiar and new p
 - New adults and peers, in a new room (Hood et al., 2017)
 - Different times of day and places (hallway, playroom, outdoors, shops)
 - Goodbyes at the end of visits and sessions ⚑
-- Maintenance probes at [PLACEHOLDER: intervals] ⚑
+- Maintenance probes at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -154,7 +154,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner greets withou
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Stokes et al. (1974) via BACB/Wiley (PDF viewer); Hood et al. (2017) via BACB/Wiley.
 - Stokes et al. (1974) uses dated language in its title; participants were institutionalized children with intellectual disability, not autism specifically. Hood et al. (2017) participants were verbal and mostly teenagers.
 - Hood et al. also taught conversation skills; those are used in the Conversation programs.

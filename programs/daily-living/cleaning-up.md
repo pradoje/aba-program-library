@@ -29,7 +29,7 @@ materials:
 - Timer or clean-up song, if used ⚑
 - Data sheet (items put away, steps done without help, minutes to clean up), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: after one instruction or a schedule cue, the learner puts away all materials from an activity into the right places within [PLACEHOLDER: e.g., 2 minutes] with no further help, on 3 consecutive opportunities, in at least two settings."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: after one instruction or a schedule cue, the learner puts away all materials from an activity into the right places within a time limit the BCBA sets (for example, 2 minutes) with no further help, on 3 consecutive opportunities, in at least two settings."
 targets:
 - Put one item in a bin when handed it and told "In"
 - Put all pieces of one toy back in its own container
@@ -76,8 +76,8 @@ sources:
   role: Primary study
   summary: Three 5-year-olds with autism watched a short video, filmed over an adult's shoulder so that only the hands and materials showed, of a household task such as setting the table, feeding a pet, cleaning a fish bowl or mailing a letter. They watched it once before each try. All three learned their tasks, kept doing them without the video and a month later, and did them at home too. One child needed the screen lowered and a pointing cue to pay attention. The children already imitated, followed short directions and liked videos.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -128,7 +128,7 @@ The learner will put toys and materials back in their places when an activity en
 - Home, classroom, clinic and a friend's house
 - Different adults and peers giving the cue
 - Cleaning up without a cue at the end of activities
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑
+- Maintenance probes at intervals the BCBA sets (for example, 1, 3 and 6 months) ⚑
 
 ## Simplified protocol
 
@@ -174,7 +174,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner cleans up a w
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed (Reeve et al., Jimenez-Gomez et al.) and Crossref (Shipley-Benamou et al.) on 2026-12-10. Full text read: Reeve et al. (2007) on PMC 2026-12-10; Shipley-Benamou et al. (2002) via BACB ProQuest 2026-12-10; Jimenez-Gomez et al. (2021) via Wiley (BACB access) 2026-12-09 for the Social program Working on their own.
 - **Evidence gap:** no study teaching toy clean-up on its own was found. Reeve et al. taught helping in general (including putting items on a shelf and wiping), and Jimenez-Gomez et al. included clean-up as one schedule step. Picture-labeled bins and starting with one toy are common practice ⚑.
 - **Page numbers:** ProQuest lists Shipley-Benamou et al. as starting on p. 165; Crossref lists pp. 166–177. Crossref used.

@@ -24,7 +24,7 @@ materials:
 - Objects that can block a view or path (folder, clipboard, a person standing in front of the TV)
 - Communication board, device page or pictures for action words, if non-vocal
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: independent action requests on at least 9 of 10 consecutive opportunities when help is needed, with no requests on most trials where nothing is blocked (Shillingsburg et al., 2013), then the same with a new adult, setting and untaught item."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: independent action requests on at least 9 of 10 consecutive opportunities when help is needed, with no requests on most trials where nothing is blocked (Shillingsburg et al., 2013), then the same with a new adult, setting and untaught item."
 targets:
 - '"Open" (container, door, bag)'
 - '"Unlock" or "Turn on" (tablet, computer, toy)'
@@ -59,8 +59,8 @@ sources:
   role: Primary study
   summary: Five children with autism were watching or playing with something they liked when an adult "accidentally" blocked it (e.g., a folder dropped in front of the TV). Using a constant time delay (an immediate model of "Excuse me" or "Move please," then a 5-second wait after 8 of 10 correct), all five learned to ask for the obstruction to be moved. Requests happened when something was blocking and not when the same adult stood nearby without blocking.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -153,7 +153,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks on their
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - Carnett et al. used speech-generating devices with non-speaking learners aged 5–13; Shillingsburg et al. taught vocal "Move please" / "Excuse me". Both are small single-case studies.
 - Overlap: Asking for help covers the general "Help" request; Asking for missing items uses the same interrupted-routine setup.

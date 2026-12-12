@@ -26,7 +26,7 @@ materials:
 - Picture cards
 - List of fact questions the learner can already answer ("What does a cow say?")
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: correct on the daily first-trial probe for 3 days in a row (Shillingsburg et al., 2009), then correct on untaught items of the same kind."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: correct on the daily first-trial probe for 3 days in a row (Shillingsburg et al., 2009), then correct on untaught items of the same kind."
 targets:
 - Yes/no to offers ("Do you want a ___?")
 - Yes/no about pictures ("Is this a ___?")
@@ -47,8 +47,8 @@ sources:
   role: Primary study
   summary: Three boys with autism (about 3 to 7 years old) were taught to say yes and no in three situations, when offered a food ("Do you want...?"), about a picture ("Is this a dog?") and about a fact ("Does a dog say moo?"). Teaching used a full spoken model of the answer, then just the first sound, then no help. Learning one item usually spread to other items of the same kind, but learning yes or no in one situation did not spread to the other situations. Each had to be taught, and fact questions needed the most teaching.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -131,7 +131,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when an item is right on the f
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read on PMC (open access) on 2026-12-09.**
 - One study (3 boys). "No" to offers could not be taught for 2 of 3 because the "non-preferred" foods were not disliked enough, so use items the learner truly refuses ⚑. Generalization to everyday questions was not tested.
 - Holding a non-preferred food near the learner's mouth after a wrong "yes" (study procedure) may not be acceptable; lalo to decide whether to keep it ⚑.

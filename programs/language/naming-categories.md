@@ -25,7 +25,7 @@ materials:
 - More pictures from the same categories for tests
 - Preferred items and play activities for reinforcement
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 2 consecutive 9-trial blocks at 89% or higher unprompted (Miguel & Kobari-Wright, 2013), then correct answers with untaught pictures from the same categories."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: 2 consecutive 9-trial blocks at 89% or higher unprompted (Miguel & Kobari-Wright, 2013), then correct answers with untaught pictures from the same categories."
 targets:
 - Animals, food, vehicles
 - Clothes, toys, furniture
@@ -45,8 +45,8 @@ sources:
   role: Primary study
   summary: Two young boys with autism were taught to say the category name ("animal", "food", "vehicle") for 9 pictures from 3 categories, using a prompt delay that grew from 0 to 4 s. After training, both could pick pictures by category name and sort pictures into categories without being taught; one boy sorted correctly only after being asked to name the pictures first.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -87,7 +87,7 @@ Progressive prompt delay (Miguel & Kobari-Wright, 2013):
 - Finding and sorting tasks (check, do not need to teach if they emerge)
 - Everyday use: cleaning up by group, shopping lists ⚑
 - Naming members of a category without pictures is covered in "Categories without pictures" (Answering & conversation)
-- Maintenance probes at [PLACEHOLDER: intervals] ⚑
+- Maintenance probes at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -129,6 +129,6 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets about 89
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of Miguel & Kobari-Wright (2013) read via BACB journal access (Wiley) on 2026-12-09.**
 - Single brief report (2 children). The exact question wording used in the study is not reproduced; "What kind of thing is it?" is a suggested wording ⚑.

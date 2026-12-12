@@ -41,7 +41,7 @@ materials:
 - Photos or short videos of the learner and others doing actions (for later I/you and he/she extensions)
 - Data sheet (trial-by-trial and probe), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review, from Morgenstern et al. (2019): 100% independent correct across 3 consecutive 12-trial sessions (6 listener and 6 speaker trials mixed) for a pair, then a generalization probe with new materials, a different adult and a different room before moving on."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review, from Morgenstern et al. (2019): 100% independent correct across 3 consecutive 12-trial sessions (6 listener and 6 speaker trials mixed) for a pair, then a generalization probe with new materials, a different adult and a different room before moving on."
 targets:
 - my / your
 - mine / yours
@@ -74,7 +74,7 @@ sources:
   pmid: "422745"
   url: "https://pubmed.ncbi.nlm.nih.gov/422745/"
   role: Primary study
-  summary: "A child with a language delay was taught three pronouns and the verb \"are\" one at a time with modeling and reinforcement; trained responses generalized to untrained stimuli. Specific pronouns: [PLACEHOLDER]."
+  summary: "A child with a language delay was taught three pronouns and the verb \"are\" one at a time with modeling and reinforcement; trained responses generalized to untrained stimuli. The abstract does not list which pronouns were taught."
 - authors: Finnegan, E. G., Asaro-Saddler, K., & Zajic, M. C.
   year: 2021
   title: "Production and comprehension of pronouns in individuals with autism: A meta-analysis and systematic review"
@@ -88,8 +88,8 @@ sources:
   role: Review
   summary: Across 20 studies, autistic and typically developing groups differed in overall pronoun use but not significantly in personal or possessive pronouns; skills varied widely, so assessment should consider each person's language level and first language.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -151,7 +151,7 @@ Hegde and Gierut (1979) included a punishment procedure for incorrect responses.
 - Pronouns in requests (mands) as well as comments
 - Photos and videos of the learner and others
 - Everyday chances during play, snack, dressing and peer play
-- Maintenance probes at [PLACEHOLDER: intervals; Morgenstern et al. (2019) probed mastered pairs throughout the study] ⚑
+- Maintenance probes at intervals the BCBA sets (Morgenstern et al. (2019) probed mastered pairs throughout the study) ⚑
 
 ## Simplified protocol
 
@@ -201,8 +201,8 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner is right on e
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Morgenstern et al. (2019) full text read 2026-12-08 through lalo's BACB journal access (Behavioral Interventions; nothing saved). Teaching order and sessions to mastery confirmed from the graph in the copy lalo uploaded 2026-12-08 (not added to the repo). The setups, session structure, errorless start, 3-s delay, textual speaker prompts, error correction, mastery and generalization steps come from it, in original wording. The instructions are paraphrased, not copied from the paper's table.
 - **Evidence base:** still thin. The study had one 16-year-old participant with strong language (sentences of 4+ words, reading). The authors call for replication, and for testing whether mixing listener and speaker trials actually helps. Hegde and Gierut (1979) and Finnegan et al. (2021) are still from abstracts only: not in BACB journal access, and ProQuest (checked 2026-12-08) lists both but has no full text.
-- Hegde and Gierut (1979) taught three pronouns. Which ones is [PLACEHOLDER].
+- Hegde and Gierut (1979) taught three pronouns. Which ones is not confirmed (abstract only).
 - Targets marked "(extension)" are not covered by the cited intervention study. ⚑

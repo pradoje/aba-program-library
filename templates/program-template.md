@@ -42,8 +42,8 @@ sources:                           # at least one; each needs a DOI or a link
     summary: "[PLACEHOLDER] What the study found, in your own words."
 contributors: []                   # optional: names to credit
 status: draft                      # a BCBA reviewer changes this to "reviewed"
-reviewedBy: "[PLACEHOLDER]"        # filled in by the reviewer, e.g. "Jane Doe, BCBA"
-reviewedDate: "[PLACEHOLDER]"      # filled in by the reviewer, YYYY-MM-DD
+reviewedBy: pending                 # stays "pending" until a BCBA reviewer approves this content
+reviewedDate: pending               # the reviewer sets YYYY-MM-DD
 version: "0.1"
 ---
 

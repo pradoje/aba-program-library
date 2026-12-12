@@ -25,7 +25,7 @@ materials:
 - "For \"who\": 2–3 adults, each wearing a different colored shirt (Lechago et al., 2010)"
 - "For \"why\": simple surprise setups (a chair on the table, the adult wearing a silly hat) (Valentino et al., 2019)"
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: independent questions within 10 s on 5 consecutive chances across 2 days (Lechago et al., 2010), with no questions on trials where the answer is already known (Valentino et al., 2019 required 100% across 2 sessions), then in untaught situations."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: independent questions within 10 s on 5 consecutive chances across 2 days (Lechago et al., 2010), with no questions on trials where the answer is already known (Valentino et al., 2019 required 100% across 2 sessions), then in untaught situations."
 targets:
 - '"Where is ___?" (missing item)'
 - '"Who has ___?" (someone has the item)'
@@ -60,8 +60,8 @@ sources:
   role: Primary study
   summary: Three boys with autism saw something odd (the adult put a chair on the table or wore a silly hat). On half of trials the adult explained right away; on the other half the adult said nothing, and the boy was prompted to ask "Why?" (immediately, then after 3 s). Asking always got an interesting answer and often a fun activity. All three learned to ask "Why?" only when no reason had been given and used it in new situations.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -110,7 +110,7 @@ When the learner wants information they do not have (where something is, who has
 - Untaught routines and scenarios (both studies tested this)
 - Different adults and settings; in Lechago et al. (2010), questions generalized across different reasons for needing the item
 - Natural opportunities (a closed box, a new person, a lost shoe)
-- Maintenance probes (Valentino et al., 2019 ran them) at [PLACEHOLDER: intervals] ⚑
+- Maintenance probes (Valentino et al., 2019 ran them) at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -156,6 +156,6 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks on their
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - "What?" and "Which?" are listed as targets but not directly tested here. Candidates: Shillingsburg et al. (2014, JABA, "who?" and "which?", doi 10.1002/jaba.101); Lechago et al. (2013, JABA, "how?", doi 10.1002/jaba.71); Sundberg et al. (2002, AVB, PMC2755388, scanned PDF).

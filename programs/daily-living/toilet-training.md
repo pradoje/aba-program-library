@@ -27,7 +27,7 @@ materials:
 - Picture or sign for "bathroom", if the learner will request that way
 - Data sheet (scheduled sits, successes, accidents, self-initiations), pen or app
 - Cleaning supplies for accidents
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review, from Perez et al. (2020): 100% of urinations in the toilet (no accidents) for 3 days in a row at the current sit schedule. Then move to the next schedule step. Final goal: sits about every 90 to 120 minutes, or no schedule if the learner asks reliably, with praise only."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review, from Perez et al. (2020): 100% of urinations in the toilet (no accidents) for 3 days in a row at the current sit schedule. Then move to the next schedule step. Final goal: sits about every 90 to 120 minutes, or no schedule if the learner asks reliably, with praise only."
 targets:
 - Sits on the toilet when taken on schedule
 - Urinates in the toilet during a scheduled sit
@@ -62,8 +62,8 @@ sources:
   role: Replication
   summary: "Thirteen children with autism (ages 2 to 13) were trained at their ABA centers with a simple package: underwear instead of pull-ups, a 3-minute sit every 30 minutes, a pants check before each sit, and a snack plus 30 s with a toy for dry checks, toilet use and asking. Two children were already trained in baseline. Nine more met the goal (3 days with no accidents) with the package alone, some within 10 days and some after more than 20. One needed 15-minute sits and a potty chair in the room. One did not finish. Sits were then spread out to 90 minutes and the extra rewards removed step by step."
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -130,7 +130,7 @@ Note prompt levels on the data sheet.
 - Different adults taking the learner and responding to requests; give every adult a simple written routine (who checks, when, what to record), as Azrin & Foxx (1971) did for staff after training
 - Different clothing (pants with buttons, shorts, dresses)
 - Outings with fading of the schedule
-- Maintenance check at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑
+- Maintenance check at intervals the BCBA sets (for example, 1, 3 and 6 months) ⚑
 
 ## Simplified protocol
 
@@ -180,7 +180,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA after 3 days in a row with no 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Azrin & Foxx (1971) full text read 2026-12-08 (open access on PMC, PMC1310676, scanned PDF):** drink schedule, 30-minute sits, 5-minute dry checks, prompt fading, staying near the toilet and the punishment-based parts now come from it. That study was with institutionalized adults and electronic alarms; adapting it to young children at home is a clinical judgment ⚑. **Source swap for lalo's OK ⚑:** Cicero & Pfadt (2002) was replaced by Perez et al. (2020, JABA), read in full 2026-12-08 through lalo's BACB access (nothing saved). Cicero & Pfadt was paywalled and outside BACB coverage. It also mostly repeated the Azrin & Foxx approach with 3 children, while Perez et al. tested a lighter package with 13 children with autism. The procedure now starts with the lighter package and keeps Azrin & Foxx as the step-up option. Perez et al. ran training at ABA centers 3 to 8 hours a day, not at home.
 - Azrin & Foxx (1971) uses outdated language in its title; the citation keeps the original title, and the summary notes that.
 - The extra-fluids step needs medical caution (risk of overhydration); please decide whether the app should say "only with a doctor's OK" ⚑.

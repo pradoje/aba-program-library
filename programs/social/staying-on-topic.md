@@ -27,7 +27,7 @@ materials:
 - Token board and backup rewards
 - New adults and peers for probes
 - Data sheet or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: in conversation probes, responds to 4 of 5 bored-listener moments by asking a question or changing the topic within 10 s, and makes 2 related turns after 80% or more of partner topic changes, with a new partner and no cards, for 3 sessions in a row."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: in conversation probes, responds to 4 of 5 bored-listener moments by asking a question or changing the topic within 10 s, and makes 2 related turns after 80% or more of partner topic changes, with a new partner and no cards, for 3 sessions in a row."
 targets:
 - Tells whether a listener looks interested or bored
 - Asks the listener a question when they look bored
@@ -61,8 +61,8 @@ sources:
   role: Primary study
   summary: Two teenagers and one 8-year-old with autism, all in regular classes, were taught conversation skills chosen from a direct assessment and parent input. Skills included following a new topic with two related turns, changing the topic when the partner looked bored, and saying "thank you" after a compliment. Teaching was behavioral skills training (reason, models of right and wrong responses, 10-trial role play), then real conversations in which a printed card showing the skill was held up after a miss. Two participants also needed rewards for correct responses. Skills reached high levels with the trainer and generally carried over to new adults and, for the child, a new peer. Gains lasted up to 4 months.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -107,7 +107,7 @@ The learner will stay on the partner's topic with related turns, notice when a l
 - New adults and rooms (Peters & Thompson, 2015; Hood et al., 2017)
 - A new peer (Hood et al., 2017)
 - Peer conversations were not tested by Peters and Thompson (2015): probe them directly ⚑
-- Maintenance probes at [PLACEHOLDER: intervals]
+- Maintenance probes at intervals the BCBA sets
 
 ## Simplified protocol
 
@@ -152,7 +152,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner responds to 4
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Peters & Thompson (2015) and Hood et al. (2017), both via BACB/Wiley.
 - Peters and Thompson (2015) used an adult listener only and report no treatment-integrity data.
 - Candidates not read: Fisher, Rodriguez & Owen (2013, JABA, 10.1002/jaba.19, functional assessment and treatment of perseverative speech); Stocco et al. (2021, JABA, 10.1002/jaba.770); Joseph et al. (2021, Behav Modif, 10.1177/0145445520975174, on-topic small talk with audio coaching); Kronfli et al. (2022, BAP, PMC9582168, brief assessment of sensitivity to partner interest).

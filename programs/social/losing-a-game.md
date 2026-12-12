@@ -22,7 +22,7 @@ materials:
 - "A written list of the skill steps, including basic steps (face the person, calm voice, relaxed body, no crying or aggression) and skill steps (Leaf et al., 2012)"
 - Tickets or tokens and backup rewards (Leaf et al., 2012)
 - Data sheet or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: performs 100% of the skill steps in probes with no prompts or feedback for 3 sessions in a row (the criterion in Leaf et al., 2012), then shows the skill in real games with a known adult and a peer."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: performs 100% of the skill steps in probes with no prompts or feedback for 3 sessions in a row (the criterion in Leaf et al., 2012), then shows the skill in real games with a known adult and a peer."
 targets:
 - Names the skill, a reason for it and when to use it (Leaf et al., 2012)
 - Lists the steps of losing well in order (Leaf et al., 2012)
@@ -56,8 +56,8 @@ sources:
   role: Review
   summary: Reviewed 28 studies on sportsmanship for autistic people aged 3 to 24, including turn taking, following game rules, complimenting others and losing graciously (losing was a target in only 3 studies). One-to-one teaching such as the teaching interaction procedure, building in the learner's interests, and token or self-management systems had medium to large effects in the better-designed studies; social stories alone had weak effects. Most studies were rated weak in design. Skills often held over time but showed up less with new games and new adults, so the authors advise teaching across many games, places and peers.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -102,7 +102,7 @@ The learner will lose a game, or not be first, with a calm face and voice, say s
 - Known adults who did not teach the skill, then peers (Leaf et al., 2012)
 - Many games, places and peers; skills in the review showed up less with new games and adults (Glugatch et al., 2021)
 - Coach parents, siblings or teammates on how to praise the skill ⚑
-- Maintenance probes at [PLACEHOLDER: intervals]
+- Maintenance probes at intervals the BCBA sets
 
 ## Simplified protocol
 
@@ -148,7 +148,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every st
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** Leaf et al. (2012) checked on PMC. Glugatch et al. (2021) read in full via ProQuest (BACB access); the journal is not indexed in PubMed, so no PMID. **Full text read:** both.
 - Leaf et al. (2012) used probes for sportsmanship without multiple examples; the exact skill steps were available only from the authors, so the steps in this draft are an example ⚑.
 - Glugatch et al. (2021): only 3 of 28 studies targeted losing graciously, and most studies were rated weak.

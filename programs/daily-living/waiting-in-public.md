@@ -27,12 +27,12 @@ materials:
 - Data sheet (wait length, what the learner did while waiting, problem behavior), pen or app
 targets:
 - "Says or shows \"okay\" (or another calm response) when told \"wait\" or \"not right now\""
-- "Waits at a table for a preferred item for [PLACEHOLDER: seconds] seconds"
-- "Waits for a preferred item with a waiting activity for [PLACEHOLDER: minutes] minutes"
-- "Waits without a waiting activity for [PLACEHOLDER: minutes] minutes"
-- Waits in a line (store checkout, cafeteria, playground) for [PLACEHOLDER] minutes, staying in place
-- Waits in a waiting room (doctor, dentist, barber) for [PLACEHOLDER] minutes
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: the learner waits calmly for the target time, with no problem behavior and staying in place, in 3 sessions in a row, and then in at least 2 public places."
+- "Waits at a table for a preferred item for a time the BCBA sets"
+- "Waits for a preferred item with a waiting activity for a time the BCBA sets"
+- "Waits without a waiting activity for a time the BCBA sets"
+- Waits in a line (store checkout, cafeteria, playground) for a time the BCBA sets, staying in place
+- Waits in a waiting room (doctor, dentist, barber) for a time the BCBA sets
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: the learner waits calmly for the target time, with no problem behavior and staying in place, in 3 sessions in a row, and then in at least 2 public places."
 sources:
 - authors: Gokey, K. M., Wilder, D. A., Welch, T., Collier, A., & Mathisen, D.
   year: 2013
@@ -73,8 +73,8 @@ sources:
   role: Review
   summary: A systematic review of 23 studies that taught children to accept "wait" and "no" after learning to ask for things. Problem behavior came back at least once for most learners, in about one of every three steps toward longer waits. It came back least often, and less strongly, when learners were first taught to answer a denial calmly ("okay") and when waits ended after doing an activity rather than after time alone. The authors suggest planning for these setbacks and giving learners something to do during waits.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -95,7 +95,7 @@ The learner will accept being told to wait and will wait calmly, staying in plac
 7. **Shrink the activity slowly** (Gokey et al., 2013). Once the learner waits calmly for the goal time with the activity, shorten the activity in small steps so the last part of the wait is with nothing to do.
 8. **Move practice into public places.** Start with short, quiet waits (an empty line, a calm waiting room), then busier ones. On community walks, Stevenson et al. (2016) told the child "You have to wait for now, let's keep walking" and granted only the first request after the wait interval.
 9. **If problem behavior or running off appears, keep the learner safe and follow the BCBA's plan** ⚑. Do not end the wait or give the item because of problem behavior. Next session, go back to a shorter wait.
-10. **Expect setbacks** (Marshall et al., 2025). Problem behavior often comes back for a while when waits get longer. Record it, go back one step, and tell the BCBA if it continues for more than [PLACEHOLDER: sessions] sessions ⚑.
+10. **Expect setbacks** (Marshall et al., 2025). Problem behavior often comes back for a while when waits get longer. Record it, go back one step, and tell the BCBA if it continues for more than the number of sessions the BCBA sets ⚑.
 
 ## Prompting strategy
 
@@ -124,7 +124,7 @@ The learner will accept being told to wait and will wait calmly, staying in plac
 - Different adults (parents, teachers, store staff)
 - Different places: home, classroom, checkout lines, cafeteria, doctor's and dentist's waiting rooms, bus stops, restaurants
 - Waiting for different things (food, toys, turns, attention)
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑
+- Maintenance probes at intervals the BCBA sets (for example, 1, 3 and 6 months) ⚑
 
 ## Simplified protocol
 
@@ -173,7 +173,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner waits calmly 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read: Gokey et al. (2013) through BACB ProQuest; Stevenson et al. (2016) and Marshall et al. (2025) on PMC.
 - **Evidence gap:** no study was found that teaches waiting in real lines or waiting rooms. The steps come from table-top waiting studies (Gokey et al., 2013), a community-walk case study (Stevenson et al., 2016) and a review of delay-and-denial tolerance teaching after functional communication training (Marshall et al., 2025). Gokey et al. (2013) was a short translational study and could not separate the activity from the slowly growing delay.
 - **Problem behavior:** if waiting leads to severe problem behavior, this skill program is not enough; the BCBA should use a function-based plan (for example functional communication training with delay and denial tolerance). Step 9 says not to give the item because of problem behavior; this is a form of extinction for tangible-maintained behavior, which the BCBA should confirm ⚑.

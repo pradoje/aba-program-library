@@ -23,7 +23,7 @@ materials:
 - Mat or tray to hold the comparison items
 - Data sheet (trial-by-trial and probe), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 90% independent correct in mixed (not blocked) sessions of about 10 trials, across 2–3 consecutive sessions, with at least 3 comparison items in random positions and at least two instructors. Slocum et al. (2012) used 90% or better across 6 consecutive blocked sessions, then confirmed accuracy in mixed sessions. Final check: correct first-try matches with new, untaught items."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: at least 90% independent correct in mixed (not blocked) sessions of about 10 trials, across 2–3 consecutive sessions, with at least 3 comparison items in random positions and at least two instructors. Slocum et al. (2012) used 90% or better across 6 consecutive blocked sessions, then confirmed accuracy in mixed sessions. Final check: correct first-try matches with new, untaught items."
 targets:
 - Object to identical object
 - Picture to identical picture
@@ -58,8 +58,8 @@ sources:
   role: Primary study
   summary: A 5-year-old with autism matched spoken names to pictures well but failed picture-to-picture matching with four choices after training with two. Training with three choices, then four, fixed this and carried over to numbers, letters and new pictures. At the table he matched poorly until the cards were laid out like the computer screen, showing that small setup changes can break matching.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -110,7 +110,7 @@ In Slocum et al. (2012) the only prompt was physical guidance after an error or 
 - Different instructors and settings (table, floor, other rooms)
 - Different formats (tablet and tabletop) and array layouts and sizes
 - Functional matching (socks, shoes, putting dishes away, matching items to a picture list)
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑
+- Maintenance probes at intervals the BCBA sets (for example, 2, 4 and 8 weeks) ⚑
 
 ## Simplified protocol
 
@@ -156,7 +156,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets about 90
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Full text of both sources read 2026-12-08** (open access on PMC: Slocum et al. 2012, PMC3469304; Kelly et al. 1998, PMC1284114, scanned PDF). Session size, 5-s wait, blocked-trial method, number of choices and layout advice now come from those papers.
 - Both studies are still small (1 child each). Slocum et al. mention a published recommendation to use more than two choices and errorless methods; consider adding a review on matching-to-sample with autism if you know a good open one.
 - The instruction "Match" vs. no instruction: both studies used an instruction or a fixed routine. Flagged for your choice.

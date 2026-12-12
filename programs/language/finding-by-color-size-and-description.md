@@ -23,7 +23,7 @@ materials:
 - Pre-planned arrays that rotate the target's position
 - Preferred items for reinforcement
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 13 of 15 unprompted correct for 3 blocks in a row on a 3-item set (Bao et al., 2017), then correct with new items that have the same feature."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: at least 13 of 15 unprompted correct for 3 blocks in a row on a 3-item set (Bao et al., 2017), then correct with new items that have the same feature."
 targets:
 - Colors and shapes
 - Size (big, little, long, short)
@@ -56,8 +56,8 @@ sources:
   role: Primary study
   summary: Three children with autism learned features ("Point to the one that has wings"), functions ("Point to the one that you read") or groups ("Point to the one that is transportation") of pictures they could already name, in 15-trial blocks with 3 pictures. Teaching the child to say the answer first, and then checking whether they could point to it, was fastest for all three. Pointing usually came without extra teaching (11 of 12 sets). Teaching pointing first rarely produced saying it without extra teaching.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -96,7 +96,7 @@ The learner will pick the item that matches a spoken color, shape, size or descr
 
 - New items with the same feature, real objects and pictures
 - Everyday use: "Get the blue cup", "Bring me the wet towel" ⚑
-- Maintenance probes at [PLACEHOLDER: intervals] ⚑
+- Maintenance probes at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -141,6 +141,6 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets about 13
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Grow & LeBlanc (2013) on PMC (open access); Bao et al. (2017) via BACB journal access (Wiley).
 - **Evidence gap:** Bao et al. (2017) taught features such as "has wings", not color, size or describing words. No study read taught finding by size or describing words directly. Candidate not read: Lee et al. (2025, JABA 10.1002/jaba.70025), matrix training with listener tests.

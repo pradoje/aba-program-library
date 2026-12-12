@@ -31,8 +31,8 @@ targets:
 - Stay within arm's reach in a busy store
 - Stay next to the adult and hold hands in a parking lot ⚑
 - Ask for something seen on the walk ("Can I see the ball?") instead of running to it
-- 'Stay close for the whole outing, up to [PLACEHOLDER: BCBA to set] minutes ⚑'
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: the learner stays within arm's reach (or holding hands or the cart, as the target says) for the whole outing with no more than 1 reminder, for 3 outings in a row, with at least 2 adults and in at least 2 places."
+- 'Stay close for the whole outing, up to a length of time the BCBA sets ⚑'
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: the learner stays within arm's reach (or holding hands or the cart, as the target says) for the whole outing with no more than 1 reminder, for 3 outings in a row, with at least 2 adults and in at least 2 places."
 sources:
 - authors: Stevenson, M. T., Ghezzi, P. M., & Valenton, K. G.
   year: 2016
@@ -74,8 +74,8 @@ sources:
   role: Primary study
   summary: A 5-year-old boy with autism, who once ran into a lake, ran off to get to a favorite item and attention. Giving him the item for every 30 seconds he stayed put reduced running off only when adults also blocked his attempts so that running off never got him the item. When running off still paid off sometimes (half the time), it stayed high. The interval was then stretched to 2 minutes. Single-child study in a clinic.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -124,7 +124,7 @@ The learner will stay next to an adult during walks and outings (holding hands, 
 - Different places (sidewalks, parks, stores, malls, parking lots, school hallways)
 - Different times of day and crowd levels
 - Different supports (hand-holding, cart, stroller, walking alongside)
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑
+- Maintenance probes at intervals the BCBA sets (for example, 1, 3 and 6 months) ⚑
 
 ## Simplified protocol
 
@@ -169,7 +169,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner stays close f
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read on PMC on 2026-12-10: Stevenson et al. (2016), Phillips et al. (2018), Call et al. (2011).
 - **Evidence gap:** no study was found that teaches walking alongside an adult or keeping a hand on a cart as a skill. Both sources treat running off (elopement) as problem behavior with function-based treatment. This program applies those methods to building the skill of staying close ⚑. Elopement that already happens needs a BCBA's assessment and behavior plan.
 - **Extinction of elopement:** steps 1–2 of Error correction mean that running off no longer gets the item or chasing. That is extinction of elopement, not escape extinction, but it should be a BCBA decision ⚑. Stevenson et al. did not run an alone condition for safety reasons; any functional analysis of running off needs a safety plan ⚑.

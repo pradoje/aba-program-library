@@ -28,7 +28,7 @@ materials:
 - Family members, classmates or staff to act as the other person
 - Rewards the learner picks before each session
 - Data sheet or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: answers both the main and the why question correctly on 80% or more of trials, with new items, stories and people, for 3 sessions in a row."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: answers both the main and the why question correctly on 80% or more of trials, with new items, stories and people, for 3 sessions in a row."
 targets:
 - "Says whether a person knows something and how (\"Yes, because she can hear it\") (St. Clair et al., 2023)"
 - "Says when a person does not know something and why (\"No, because he can't see it\") (St. Clair et al., 2023)"
@@ -63,8 +63,8 @@ sources:
   role: Primary study
   summary: Three autistic children (6 to 8 years) who spoke in full sentences and already named emotions heard short stories in which someone got, or did not get, something they wanted or did not want. They were asked how the person would feel and why. Teaching used a stated rule, a model in the first session, checks that the child had followed the story, least-to-most prompts (rule reminder, leading question, partial and full model), many story examples and rewards. All three learned to predict the feeling and give the reason, including for new stories. Using this in real play needed extra teaching during play.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -107,7 +107,7 @@ The learner will tell what other people know and how they know it, and predict h
 - New people: parents, siblings and classmates never used in teaching (St. Clair et al., 2023)
 - New items and new stories (St. Clair et al., 2023; Persicke et al., 2023)
 - Real play with peers; plan direct teaching there (Persicke et al., 2023)
-- Maintenance probes at [PLACEHOLDER: intervals]
+- Maintenance probes at intervals the BCBA sets
 
 ## Simplified protocol
 
@@ -158,7 +158,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when both answers are right on
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** St. Clair et al. (2023) and Persicke et al. (2023), both on PMC.
 - Both studies come from one research group and had 3 participants each. Persicke et al. (2023) used stories only; real-life use needed extra teaching.
 - Candidates not read: LeBlanc et al. (2003, JABA, 10.1901/jaba.2003.36-253, video modeling of perspective-taking tasks; the Wiley page was blocked by a security check this session); Welsh et al. (2019, JABA, 10.1002/jaba.523, seeing leads to knowing in the natural environment); Dhadwal et al. (2021, BAP, PMC8149531, false-belief tasks); Najdowski et al. (2018, JABA, 10.1002/jaba.494, responding to others' preferences in play); Peters & Thompson (2018, BAP, PMC6269388, review of how perspective-taking training affects social skills).

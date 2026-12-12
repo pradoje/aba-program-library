@@ -26,7 +26,7 @@ materials:
 - Pictures of objects, colors and actions
 - Preferred items or tokens
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 90% correct over 2 sessions or 100% in 1 for each set (Speckman et al., 2012), then correct on untaught items."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: 90% correct over 2 sessions or 100% in 1 for each set (Speckman et al., 2012), then correct on untaught items."
 targets:
 - '"No" to offered items and wrong labels (Shillingsburg et al., 2009)'
 - '"Not" in short phrases ("not a dog", "not red") ⚑'
@@ -85,8 +85,8 @@ sources:
   role: Primary study
   summary: "Twenty-four 4-year-olds from Spanish and English speaking homes were taught to say what a toy did not have. The adult showed a whole toy (\"This is a car with wheels\"), then the same toy with a part removed, and asked \"What is wrong with this car?\" If the child did not answer within 10 s, the adult modeled \"It does not have wheels\" for the child to repeat, and praised correct answers. Children answered correctly with new, untaught toys. Children with weaker English did better when both languages were taught together."
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -168,7 +168,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when a set is about 90% right 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - ADDED 2026-12-09 (needs lalo's OK): Ming & Stewart (2017, JABA review, read in full via lalo's BACB access) for the listening-first "not" step.
 - ADDED 2026-12-09 (needs lalo's OK): Madrid & Torres (1986, JABA, read in full via BACB/Wiley) for step 6. Participants were typically developing bilingual 4-year-olds, not autistic learners.

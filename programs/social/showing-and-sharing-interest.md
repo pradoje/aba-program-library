@@ -25,7 +25,7 @@ materials:
 - A small button recorder or phone to play short scripts out of the learner's view
 - Preferred snacks or tokens, if social reactions are not yet enough
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: starts a full bid (looks or points, turns to the adult, comments, looks back at the item) on at least 83% (10 of 12) of chances in 2 sessions in a row with no scripts or snacks (Gomes et al., 2020), and on untaught items and in a new room."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: starts a full bid (looks or points, turns to the adult, comments, looks back at the item) on at least 83% (10 of 12) of chances in 2 sessions in a row with no scripts or snacks (Gomes et al., 2020), and on untaught items and in a new room."
 targets:
 - "Visual: points or looks at an interesting item, turns to an adult, comments (\"Look at that!\", \"That's silly!\"), looks back at the item"
 - "Sounds: turns to an adult and comments on a sound (\"I hear a dog\", \"What was that?\")"
@@ -58,8 +58,8 @@ sources:
   role: Primary study
   summary: Four children with autism (4 to 6 years) who spoke in short sentences learned to share interest in eye-catching toys, oddly placed objects, big posters and sounds. When a child walked past an item without a bid, an assistant guided them from behind to point, turn to the adult and look back while a short recorded comment played; the child then walked away and came back to try again. Comments came from what typically developing children said about the same items. The adult smiled, commented and looked at the item; two children also got a small snack, later faded. Scripts were faded from the last word back. All four learned, most used new words of their own, and three shared interest in a whole new kind of item. Gains lasted 6 months.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -103,7 +103,7 @@ When the learner notices something interesting, they will point or look at it, t
 - Hallways and new rooms; a classroom the learner has not used for teaching
 - Different adults, then peers ⚑
 - Real-life moments at home and outside (airplanes, animals, a sibling's drawing) ⚑
-- Maintenance probes at [PLACEHOLDER: intervals]; Gomes et al. (2020) checked at 3 weeks and 1, 2, 4 and 6 months ⚑
+- Maintenance probes at intervals the BCBA sets; Gomes et al. (2020) checked at 3 weeks and 1, 2, 4 and 6 months ⚑
 
 ## Simplified protocol
 
@@ -149,7 +149,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner makes the ful
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Taylor & Hoch (2008) on PMC (open access); Gomes et al. (2020) via BACB/Sage.
 - Overlap: the Language program "Asking for Attention" also uses Taylor & Hoch (2008) for "Look!" bids. Consider whether that program should focus on attention requests only.
 - The learner with the lowest language score in Gomes et al. did not generalize to an untaught kind of item.

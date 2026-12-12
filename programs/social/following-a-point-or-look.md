@@ -26,7 +26,7 @@ materials:
 - Pictures or posters on walls for later, at-a-distance targets
 - Data sheet (trial-by-trial and probe), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: in untaught probe sessions (about 6 bids each), the learner completes the whole sequence (looks at the item within 5 s, comments if a target, and looks back at the adult) on 100% of bids across 2–3 consecutive sessions, with at least two adults, for each bid type (point + look, look only). Taylor and Hoch (2008) suggest requiring all parts on every bid over several consecutive sessions, because looking back was the part that stayed inconsistent."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: in untaught probe sessions (about 6 bids each), the learner completes the whole sequence (looks at the item within 5 s, comments if a target, and looks back at the adult) on 100% of bids across 2–3 consecutive sessions, with at least two adults, for each bid type (point + look, look only). Taylor and Hoch (2008) suggest requiring all parts on every bid over several consecutive sessions, because looking back was the part that stayed inconsistent."
 targets:
 - Follows a point plus spoken cue ("Look!") to a nearby object
 - Follows a point to an object across the room
@@ -60,8 +60,8 @@ sources:
   role: Primary study
   summary: "Three learners with autism (ages 3, 13 and 14) learned to follow an adult's point and look: shift gaze from their own activity, look at the adult, then look back at the item. Teaching happened during each learner's strongest interest (books, cars, trains). The prompt was the learner's name or \"look\", faded from the full word to its first sound, then given after a 4-s wait. All three met mastery in 19 to 29 ten-minute sessions, and the skill carried over to other preferred activities."
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -123,7 +123,7 @@ Avoid repeated bids in a row that turn the activity into a demand.
 - New, unplanned items and real-world events (airplanes, animals, pictures in books)
 - Bids from peers
 - Move on to the learner starting their own bids ("Showing and sharing interest")
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑
+- Maintenance probes at intervals the BCBA sets (for example, 2, 4 and 8 weeks) ⚑
 
 ## Simplified protocol
 
@@ -171,7 +171,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every pa
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Taylor & Hoch (2008) full text read 2026-12-08 (open access on PMC, PMC2521872)**: bid set-up, 5 s / 2 s waits, prompt order, echoic comment prompt, social-only reinforcement and the mastery suggestion now come from that paper. **Source swap for lalo's OK ⚑:** Whalen & Schreibman (2003, J Child Psychol Psychiatry) was replaced by Kryzak et al. (2013, JABA), read in full 2026-12-08 through lalo's BACB access (nothing saved). Whalen & Schreibman was paywalled and not covered by BACB. Kryzak et al. teaches exactly this skill (responding to a point and look) and adds the interest-based setup and the name-prompt fading. Whalen & Schreibman also covered starting bids, which belongs in "Showing and sharing interest".
 - In Kryzak et al., one parent rated the child's special interest as slightly stronger afterward. Watch for this when using special interests ⚑.
 - In Taylor & Hoch, one learner only started bids after a written checklist and a tangible reward were added; that belongs in the "Showing and sharing interest" program.

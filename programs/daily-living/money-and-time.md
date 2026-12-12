@@ -18,7 +18,7 @@ summary: Teaches early money and time skills for daily life, from naming coins a
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - The learner matches, points to and names pictures and objects (see Finding items and Naming objects and pictures)
-- "The learner counts objects to at least [PLACEHOLDER: e.g., 10] and recognizes written numbers to the same amount ⚑"
+- "The learner counts objects to a number the BCBA sets (for example, 10) and recognizes written numbers to the same amount ⚑"
 - For paying in stores, the learner can take part in a store outing (see Stores and restaurants)
 materials:
 - Real coins and bills (or close copies), a wallet the learner can open ⚑
@@ -35,7 +35,7 @@ targets:
 - Reads the time on a digital clock and, later, an analog clock (hour, half hour, then 5-minute steps)
 - Says what comes next on the daily schedule from the clock ("At 12:00 it's lunch")
 - Finds today's date on a calendar and tells what day it is, what day comes next and when a planned event is
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 8 of 9 trials correct without prompts in 2 sessions in a row for each table skill (Keintz et al., 2011 used 8 of 9 in two 9-trial blocks), and 100% independent payments in 3 sessions in a row in real stores (Hsu et al., 2016)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: at least 8 of 9 trials correct without prompts in 2 sessions in a row for each table skill (Keintz et al., 2011 used 8 of 9 in two 9-trial blocks), and 100% independent payments in 3 sessions in a row in real stores (Hsu et al., 2016)."
 sources:
 - authors: Keintz, K. S., Miguel, C. F., Kao, B., & Finn, H. E.
   year: 2011
@@ -73,8 +73,8 @@ sources:
   role: Primary study
   summary: Three students with intellectual disability practiced ordering and paying with computer videos of real fast-food restaurants before going. To keep paying simple, each paid with one bill large enough for the meal, kept in a zip wallet, and put the change back in the wallet. Cited here for the single-large-bill strategy for learners who are not yet counting money.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -129,7 +129,7 @@ The learner will use money and time in daily life: naming coins and bills and th
 - Different prices and price tags (shelf labels, receipts, menus)
 - Different stores and cashiers (Hsu et al., 2016)
 - Different clocks (analog, digital, phone, oven, wall) and calendars (paper, phone)
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑
+- Maintenance probes at intervals the BCBA sets (for example, 1, 3 and 6 months) ⚑
 
 ## Simplified protocol
 
@@ -177,7 +177,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets almost a
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Keintz et al. (2011) checked against PubMed and read in full on PMC on 2026-12-10. Hsu et al. (2016) and Mechling & Cronin (2006) are not indexed in PubMed; checked against Crossref and read in full through BACB ProQuest on 2026-12-10.
 - **Evidence gaps:** no time-telling or calendar study with children with autism was readable; steps 8–10 apply the same matching and naming procedures used for coins and are extrapolated ⚑. Hsu et al. (2016) worked with teenagers with intellectual disability in Taiwan (one-more-than as "pay one more bill"); results for young children with autism are extrapolated.
 - **Scope:** this program combines several skills from the goal list (paying, telling time, calendar). The BCBA may want to split it into separate programs later.

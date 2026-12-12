@@ -25,7 +25,7 @@ materials:
 - Picture or body-chart support for learners who use pictures ⚑
 - Preferred items for reinforcement
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 80% unprompted correct for 2 consecutive days on the taught sensation and body-part set (Rajagopal et al., 2021), then correct answers with new objects."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: at least 80% unprompted correct for 2 consecutive days on the taught sensation and body-part set (Rajagopal et al., 2021), then correct answers with new objects."
 targets:
 - Sensation words (soft, prickly, cold, tickly, rough, wet)
 - Sensation + body part ("That feels cold on my hand")
@@ -58,8 +58,8 @@ sources:
   role: Review
   summary: A review of 10 studies on how autistic children show pain. Children used both words and nonverbal signs (behavior changes, sounds, facial expression), and these often differed from other children's. The authors recommend combining the child's own report with reports from parents and caregivers, and using picture supports.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -145,7 +145,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner is about 80% 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of Rajagopal et al. (2021) read via BACB journal access (Wiley); Johnson et al. (2023) read in full on PMC (open access), both on 2026-12-09.**
 - No behavior-analytic study taught pain reporting directly. Steps on "hurts" and pain scales are proposed practice. Emotions ("happy", "sad") are left to a social/emotion program.
 - Safety: avoid any procedure that causes real pain. Medical concerns go to the learner's doctor.

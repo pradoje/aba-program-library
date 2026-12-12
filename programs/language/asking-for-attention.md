@@ -27,7 +27,7 @@ materials:
 - Surprising or interesting things placed around the room (a toy in an odd place, an oversized balloon, a stuffed animal wearing a hat)
 - Preferred activities the learner can show off (building, drawing, jumping)
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: in a 1-minute probe with interesting items set out, the learner gets the adult's attention (word plus point or look back) for at least 5 of 6 items across 2 sessions, without prompts, then with a new adult and in a new room."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: in a 1-minute probe with interesting items set out, the learner gets the adult's attention (word plus point or look back) for at least 5 of 6 items across 2 sessions, without prompts, then with a new adult and in a new room."
 targets:
 - '"Look!" plus pointing to something interesting'
 - '"Watch me!" before showing a skill'
@@ -75,8 +75,8 @@ sources:
   role: Primary study
   summary: Four children with autism (4.5 to 6.5 years) who did not yet talk first had a test of what their gestures were for; for one child the gestures got adult attention. Each child then watched short phone videos of a peer asking an adult for something and getting it, right before the same situation was set up (for attention, the adult sat about a meter away doing paperwork while the child had low-interest toys). Children learned the requests whose videos matched what their gestures were for, and used them in class with new materials, but mostly did not learn the unmatched requests. The child whose gestures were for attention learned picture-exchange requests rather than spoken ones.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -127,7 +127,7 @@ When the learner wants an adult or peer to look at something, notice them, or li
 - Natural moments (an airplane overhead, a finished drawing)
 - Classrooms: find out how that teacher expects to be approached (hand up vs. going to the desk) and teach that form; if you can't, teach several (Craft et al., 1998)
 - Videos that include the learner's own teacher as the adult (Plavnick & Ferreri, 2011)
-- Maintenance probes at [PLACEHOLDER: intervals] ⚑
+- Maintenance probes at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -171,7 +171,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets your att
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Taylor & Hoch (2008) open access on PMC on 2026-12-09.
 - ADDED 2026-12-09 (needs lalo's OK): Craft et al. (1998, read in full via BACB/Wiley) for steps 10–11; Plavnick & Ferreri (2011, read on PMC) for step 9. Craft's learners were 10–11-year-olds with developmental disabilities, not autism specifically.
 - Evidence gap: no study found that teaches "Watch me," name-calling or shoulder taps as attention requests (step 8 stays ⚑).

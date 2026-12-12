@@ -27,7 +27,7 @@ materials:
 - Timer, if activities have a set length
 - Data sheet (on-schedule and on-task, steps done without help), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: the learner moves through the whole schedule with no prompts, on task and on schedule for at least 80% of the time, for 5 consecutive sessions (MacDuff et al., 1993 used 80% across 5 sessions), and keeps doing so when the order is changed or a new picture is added."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: the learner moves through the whole schedule with no prompts, on task and on schedule for at least 80% of the time, for 5 consecutive sessions (MacDuff et al., 1993 used 80% across 5 sessions), and keeps doing so when the order is changed or a new picture is added."
 targets:
 - Follow a 2–3 picture schedule for a short routine with an adult nearby
 - Follow a morning routine schedule (toilet, wash, dress, breakfast, brush teeth, backpack) ⚑
@@ -73,8 +73,8 @@ sources:
   role: Primary study
   summary: Three 5-year-olds with autism learned household tasks such as setting the table and feeding a pet from a short over-the-shoulder video watched before each try, and kept doing them without the video. Cited here as one way to teach a single activity before it goes on the schedule.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -124,7 +124,7 @@ The learner will use a picture or device schedule to complete a daily routine of
 - Home, school and clinic
 - Different schedule formats (binder, strip, tablet, watch)
 - No adult in the room ⚑
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑
+- Maintenance probes at intervals the BCBA sets (for example, 1, 3 and 6 months) ⚑
 
 ## Simplified protocol
 
@@ -168,7 +168,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner follows the w
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed (MacDuff et al., Jimenez-Gomez et al.) and Crossref (Shipley-Benamou et al.) on 2026-12-10. Full text read: MacDuff et al. (1993) on PMC 2026-12-08 (for Playing independently with activity schedules); Jimenez-Gomez et al. (2021) via Wiley (BACB access) 2026-12-09 (for Working on their own); Shipley-Benamou et al. (2002) via BACB ProQuest 2026-12-10.
 - **Overlap:** this program uses the same method as Play › Playing independently with activity schedules, applied to daily routines and chores. Consider cross-linking the two ⚑.
 - **Population:** MacDuff et al. worked with boys aged 9–14 in a group home with leisure and homework activities, not self-care routines. Jimenez-Gomez et al. tested the morning routine only with typically developing children. Use for self-care routines with autistic learners extrapolates ⚑.

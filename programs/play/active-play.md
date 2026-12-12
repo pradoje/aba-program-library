@@ -27,7 +27,7 @@ materials:
 - A small snack or preferred item for the last schedule page
 - Token board for the reward option (Goldman & DeLeon, 2022)
 - Data sheet (activities finished, time active)
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: during free time outside, finishes at least [PLACEHOLDER: 5] different active play activities without adult prompts across 3 sessions, including at least one activity shown only with a new photo."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: during free time outside, finishes a number of different active play activities without adult prompts across 3 sessions, including at least one activity shown only with a new photo."
 targets:
 - Goes up the stairs and down the slide
 - Climbs a ladder or rock wall
@@ -75,8 +75,8 @@ sources:
   role: Primary study
   summary: "A 13-year-old autistic boy whose family played basketball learned 9 basic skills (passing, dribbling, getting a teammate's attention) in short trial blocks, then linked them into offense, defense and a drill with forward chaining. Cones on the floor showed where to go and were faded. He learned all the skills and later joined a game without step-by-step cues. One learner."
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -90,7 +90,7 @@ The learner will use playground equipment and play active games on their own dur
 
 1. **Check safety and preferences.** Confirm with the family which equipment is safe for the learner ⚑. Try each activity for a few minutes to see which ones the learner likes (Goldman & DeLeon, 2022 used 5-minute tries).
 2. **Give each activity a clear end** (Akers et al., 2016): go down the slide 3 times, kick 2 balls in the goal, ride to the cone and back.
-3. **Baseline.** On the playground, say "Go play" and record which activities the learner does in [PLACEHOLDER: 10] minutes without help.
+3. **Baseline.** On the playground, say "Go play" and record which activities the learner does in a set time the BCBA chooses (for example, 10 minutes) without help.
 4. **Teach picture-to-place matching** if needed: show a photo, say "Go here", and guide the learner to that spot (Akers et al., 2016).
 5. **Photo schedule (Akers et al., 2016).** Make a binder with one activity photo per page (start with what the learner already does plus a few new ones, 5–8 total) and a snack picture last. Say "Go play." The learner opens the binder, points to the photo, goes there, does the activity, comes back, turns the page, and so on, then has the snack.
 6. **Guide without talking.** Stand behind the learner and use graduated guidance only when they don't start within 3 s. Move away as soon as possible.
@@ -123,7 +123,7 @@ The learner will use playground equipment and play active games on their own dur
 - Other playgrounds and parks; recess with peers
 - Family games (Lambert et al., 2016 involved the father and brother)
 - Fade the schedule over time; Akers et al. (2016) did not, and activity dropped when it was removed ⚑
-- Maintenance checks at [PLACEHOLDER: intervals] ⚑
+- Maintenance checks at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -169,7 +169,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does several 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Akers et al. (2016) and Goldman & DeLeon (2022) via Wiley with lalo's BACB access (nothing saved); Lambert et al. (2016) on PMC.
 - Akers et al. (2016) learners already followed schedules in class, but that skill didn't carry over to the playground without teaching.
 - Goldman & DeLeon (2022) did not measure heart rate or activity level, and gains without tokens did not last.

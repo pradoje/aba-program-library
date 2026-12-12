@@ -27,7 +27,7 @@ materials:
 - Optional picture cards showing the peer which action to do
 - One or more peers who follow simple directions and play with the materials
 - Data sheet or app, timer
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: in 10-minute play sessions, copies the peer without a prompt more often than with a prompt, at a steady level clearly above baseline, for 3 sessions in a row (Francis et al., 2020); then keeps copying with a new peer, new toys and a new adult."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: in 10-minute play sessions, copies the peer without a prompt more often than with a prompt, at a steady level clearly above baseline, for 3 sessions in a row (Francis et al., 2020); then keeps copying with a new peer, new toys and a new adult."
 targets:
 - Copies a peer's action with the same toy (rolls the dough, stacks a block, pushes a car)
 - Copies a peer's action after looking at the peer when told "Do what (name) is doing"
@@ -60,8 +60,8 @@ sources:
   role: Replication
   summary: Four toddlers and preschoolers (28 to 44 months) with developmental delays copied adults but not peers. They were taught to copy a peer during table play with matching toys using the same approach, with the delay before help growing from 0 to 3 to 6 seconds. Copying rose for all four and stayed up once help was faded while rewards continued. It took more sessions than in older children. Two children needed more reward for unprompted copies plus a token board, and one needed a change of reward. Copying in other classroom activities, with different peers, toys and adults and no rewards, stayed low, so carryover needs to be planned.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -106,7 +106,7 @@ The learner will watch a peer and copy what the peer does with toys during play,
 - New toys and activities (play dough, blocks, pretend food, construction toys)
 - Other adults and other areas of the classroom or home
 - Free play without the "Do what (name) is doing" cue ⚑
-- Maintenance probes at [PLACEHOLDER: intervals] ⚑
+- Maintenance probes at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -153,7 +153,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner copies on the
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Sweeney et al. (2023; online 2018) and Francis et al. (2020), both via BACB ProQuest.
 - Participants were preschoolers with a range of disabilities, not only autism. None of the peer imitation studies in BACB journals (JABA, BAP, Behav Interv, Behav Modif) taught copying peers directly. The closest are observational-learning studies, which are used in "Learning by watching".
 - Candidates not read: Carr & Darcy (1990, JADD, doi 10.1007/BF02206856), peers modeled Follow-the-Leader actions; Barton & Ledford (2018), reinforcement and peer imitation in small-group play; Garfinkle & Schwartz (2002, TECSE), Follow-the-Leader with least-to-most prompts.

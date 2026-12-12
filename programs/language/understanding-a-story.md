@@ -26,7 +26,7 @@ materials:
 - Optional picture supports or choice cards ⚑
 - Preferred items for reinforcement
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: all 8 questions answered correctly (from memory or retelling) and at least 6 of 8 pages retold, for 2–3 sessions in a row (Conine et al., 2023)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: all 8 questions answered correctly (from memory or retelling) and at least 6 of 8 pages retold, for 2–3 sessions in a row (Conine et al., 2023)."
 targets:
 - Answering literal who/what/where questions after a story
 - Retelling the main events
@@ -60,8 +60,8 @@ sources:
   role: Primary study
   summary: Fourteen autistic children in grades 1–3 took part in an 11-week, twice-weekly listening comprehension program over video. Each session read a storybook aloud with a guiding question, stops for questions, new story words and a drawing or writing activity. When a child could not answer, the adult gave two choices, then a model to repeat. Scores on a standard listening comprehension test improved; vocabulary and retelling did not. Adding parent read-alouds at home was practical but did not change results. There was no control group.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -149,6 +149,6 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner answers all q
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - Both studies are with school-aged children who could already talk in sentences; Conine et al. (2023) participants could also read. Henry et al. (2023) is a small group study with no control group. Steps for younger or minimally verbal learners are not from these sources.

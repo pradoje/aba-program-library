@@ -27,7 +27,7 @@ materials:
 - Timer, if some activities have a set length ⚑
 - Data sheet (on-task and on-schedule, prompts per step), pen or app
 - Reinforcers identified by a recent preference assessment, including one shown at the end of the schedule
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: on task and on the correct schedule page in at least 80% of observed intervals across 5 consecutive sessions with no adult nearby (the teaching-phase end point in MacDuff et al., 1993), then again with the photos reordered and with new photos."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: on task and on the correct schedule page in at least 80% of observed intervals across 5 consecutive sessions with no adult nearby (the teaching-phase end point in MacDuff et al., 1993), then again with the photos reordered and with new photos."
 targets:
 - Opens the schedule and looks at the first photo
 - Gets the matching materials
@@ -63,8 +63,8 @@ sources:
   role: Replication
   summary: "Three children with autism (ages 4 to 9) who played with only one tablet app learned to follow a picture schedule built into the tablet. Each step was: open the schedule, look at the picture, start a 2-minute timer, play the pictured app, close it when the timer ends, and go to the next page, with a favorite video app last. Teaching used physical guidance and no praise. All three moved through four apps per session, kept going with new apps, and fell back to one app when the schedule was removed."
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -120,7 +120,7 @@ The learner will use an activity schedule to move through several play or leisur
 - Written word schedules or checklists for learners who read ⚑
 - Tablet schedules and new apps (Brodhead et al., 2018). In that study, performance dropped when the schedule was removed, and the schedule itself was never faded. Plan for fading separately ⚑
 - Different adults setting up the schedule
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑
+- Maintenance probes at intervals the BCBA sets (for example, 2, 4 and 8 weeks) ⚑
 
 ## Simplified protocol
 
@@ -166,7 +166,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner stays on task
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **MacDuff et al. (1993) full text read 2026-12-08 (open access on PMC, PMC1297722, scanned PDF):** binder set-up, the single instruction and 10-s wait, guidance from behind with no spoken prompts, the fading steps, the 80% / 5-session criterion and the reorder and new-photo tests now come from it. **Source swap for lalo's OK ⚑:** Bryan & Gast (2000, J Autism Dev Disord) was replaced by Brodhead et al. (2018, JABA), read in full 2026-12-08 through lalo's BACB access (nothing saved). Bryan & Gast was paywalled and not covered by BACB. It was a classroom replication of the same graduated-guidance method already covered by MacDuff et al. Brodhead et al. adds a tablet version and an error-correction detail.
 - MacDuff et al. worked with boys aged 9–14 in a group home, in 60-minute sessions; adjust schedule length for younger learners ⚑.
 - Overlap: "Following a schedule" in Daily Living could reuse this procedure for chores and routines.

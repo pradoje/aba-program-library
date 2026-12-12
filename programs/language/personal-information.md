@@ -24,7 +24,7 @@ materials:
 - Family photos, written cards with answers (for learners who read) ⚑
 - Preferred items or tokens
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 80% of questions answered without prompts for 3 sessions in a row, in random order (Ingvarsson & Hollobaugh, 2011), and with an unfamiliar adult."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: at least 80% of questions answered without prompts for 3 sessions in a row, in random order (Ingvarsson & Hollobaugh, 2011), and with an unfamiliar adult."
 targets:
 - First and last name
 - Age
@@ -74,8 +74,8 @@ sources:
   role: Primary study
   summary: Two young boys with autism who often repeated parts of questions instead of answering them were taught to answer simple questions (such as "What says moo?"). Saying the answer for the child to repeat, with a prompt delay that grew over sessions and repeated practice after each miss, worked best and also reduced repeating the question. Showing a picture of the answer worked for one boy. A procedure that asked the child to stay quiet and then point to a picture did not help.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -159,7 +159,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner answers about
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of all three sources read on PMC (open access) on 2026-12-09.**
 - **Evidence gap:** none of the sources teaches personal information directly. They teach answering general questions with the same methods. The targets list and step 1 are not from these sources. Candidate found on 2026-12-09, NOT read: Akmanoglu, Kurt & Kapan (2015), Educational Sciences: Theory & Practice, doi 10.12738/estp.2015.3.2654, ERIC EJ1067416, comparing simultaneous prompting and constant time delay for answering personal-information questions with autistic children. The ERIC PDF is scanned images with no text, so it could not be read in full.
 - Safety-critical answers (address, phone number) belong in the Daily Living "Personal safety information" program; the targets here overlap ⚑.

@@ -33,7 +33,7 @@ targets:
 - Respond safely to a help lure ("Can you help me carry this to my car?")
 - Respond safely to an incentive lure ("I have toys in my car, want to see?")
 - "Go with a familiar trusted adult when they say it's time to go (say \"OK\" and walk with them) ⚑"
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: a score of 4 (said no, moved away, told an adult) on 3 checks in a row with different strangers and lure types in places where the learner does not know it is a test, AND going with familiar trusted adults on matched checks, maintained at a 1-month check."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: a score of 4 (said no, moved away, told an adult) on 3 checks in a row with different strangers and lure types in places where the learner does not know it is a test, AND going with familiar trusted adults on matched checks, maintained at a 1-month check."
 sources:
 - authors: Gunby, K. V., Carr, J. E., & LeBlanc, L. A.
   year: 2010
@@ -75,8 +75,8 @@ sources:
   role: Primary study
   summary: Three boys with autism (4–5 years) were taught to say "No," run and tell a familiar adult when a stranger used a lure. Training with instructions, videos and rehearsal worked for one child; the other two needed practice with many strangers in four new places. Then all three also ran from familiar adults who asked them to come along. Sorting pictures of strangers and familiar people did not fix this; live practice with both kinds of adults and feedback did, and it lasted 3 months, though checks in stores were mixed.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -128,7 +128,7 @@ When a stranger asks the learner to go somewhere with them, the learner will say
 - All four lure types (Gunby et al., 2010; Ledbetter-Cho et al., 2016)
 - Different places (clinic, playground, park, store, neighborhood)
 - Different trusted adults
-- Checks where the learner does not know it is a test, and maintenance checks at 1 and 3 months, then [PLACEHOLDER: intervals] ⚑
+- Checks where the learner does not know it is a test, and maintenance checks at 1 and 3 months, then at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -175,7 +175,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does all the 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read on PMC: Gunby et al. (2010) and Ledbetter-Cho et al. (2016) on 2026-12-09; Levesque-Wolfe et al. (2021) on 2026-12-10. Baruni & Miltenberger (2022) review also read (in situ assessment as the only valid test; move to in situ training after failed BST).
 - **Population:** participants had strong language (short sentences, multi-step instructions). Use with learners who have fewer words needs an adapted response (for example, moving to the trusted adult and handing a card) ⚑.
 - **Overgeneralization risk:** Levesque-Wolfe et al. found all three children ran from familiar adults after stranger-only training, and Ledbetter-Cho et al. (2021, not read) reported overgeneralization to police. Teach both sides of the discrimination ⚑.

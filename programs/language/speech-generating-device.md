@@ -25,7 +25,7 @@ materials:
 - Favorite items and activities found through a preference assessment
 - Favorite routines broken into steps, for action requests
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 80% unprompted requests over 3 sessions in a row (Lorah et al., 2026), or unprompted on every chance for 5 sessions in a row for action requests (Carnett et al., 2017), then a check with a new item, device or adult."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: 80% unprompted requests over 3 sessions in a row (Lorah et al., 2026), or unprompted on every chance for 5 sessions in a row for action requests (Carnett et al., 2017), then a check with a new item, device or adult."
 targets:
 - Requests for favorite items and activities, one button (Lorah et al., 2026)
 - Requests for actions inside a routine ("Unlock iPad", "Open") (Carnett et al., 2017)
@@ -85,8 +85,8 @@ sources:
   role: Primary study
   summary: Three learners with autism (3, 6 and 16 years) who used speech devices and already named animals and actions one at a time learned to name them together ("dog jumping") on their device. A 3 × 3 grid of animals and actions was built and only the three diagonal pairs were taught, with a full physical prompt after errors, then a transfer trial and a later trial without help. Two learners then named all untaught pairs and a new grid; the teenager needed four grids and some re-teaching before untaught pairs carried over.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -176,7 +176,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks on their
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of all four sources read on 2026-12-09** (three on PMC; Marya et al., 2021 through lalo's BACB journal access). Carnett et al. (2017) is also cited in the Requesting actions program.
 - Lorah et al. (2026) tested a research prototype that builds photo scenes with AI; the program describes only the teaching steps, which work with any photo-scene app. Each child learned only one or two requests, and one child's results were unclear.
 - **ADDED 2026-12-09 (needs lalo's OK):** Marya et al. (2021) now supports the naming step.

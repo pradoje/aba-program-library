@@ -114,8 +114,8 @@ sources:
   role: Primary study
   summary: "Two non-vocal boys with autism (5 and 9) who already used PECS Phases 1–3 with adults were taught to hand picture cards to a peer who had the items. During teaching, the adult ignored cards handed to them and silently guided the child to the peer. Both boys then requested from peers on their own. One carried this to a new peer right away and the other after brief teaching with that peer, and both later walked up to 7 m to a new peer playing with his back turned."
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 

@@ -28,7 +28,7 @@ materials:
 - Rewards the learner chooses
 - One or more peers or new adults for generalization
 - Data sheet or app, timer
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: in a 10-minute conversation with an untrained partner, adds detail to 80% or more of answers and asks 5 or more on-topic questions back, without the card or sheet, for 3 sessions in a row."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: in a 10-minute conversation with an untrained partner, adds detail to 80% or more of answers and asks 5 or more on-topic questions back, without the card or sheet, for 3 sessions in a row."
 targets:
 - Answers a question and adds one more piece of information
 - Asks a related question back ("What about you?", "Where did you go?")
@@ -75,8 +75,8 @@ sources:
   role: Primary study
   summary: Two teenagers and one 8-year-old with autism, all in regular classes, were taught conversation skills chosen from a direct assessment and parent input. Skills included following a new topic with two related turns, changing the topic when the partner looked bored, and saying "thank you" after a compliment. Teaching was behavioral skills training (reason, models of right and wrong responses, 10-trial role play), then real conversations in which a printed card showing the skill was held up after a miss. Two participants also needed rewards for correct responses. Skills reached high levels with the trainer and generally carried over to new adults and, for the child, a new peer. Gains lasted up to 4 months.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -124,7 +124,7 @@ The learner will keep a conversation going with adults and peers for several tur
 - New snacks and games (Sarokoff et al., 2001)
 - Without an adult in the room (Sarokoff et al., 2001)
 - Expect lower levels with new partners at first; Koegel et al. (2014) saw about half the trained level
-- Maintenance probes at [PLACEHOLDER: intervals]
+- Maintenance probes at intervals the BCBA sets
 
 ## Simplified protocol
 
@@ -178,7 +178,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when, with a new partner for 1
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Koegel et al. (2014) on PMC; Sarokoff et al. (2001) and Hood et al. (2017) via BACB/Wiley.
 - The "choose the route" split in step 2 is my suggestion, not from a study ⚑.
 - Sarokoff et al. (2001) had only 2 children; one made no unscripted comments in later probes.

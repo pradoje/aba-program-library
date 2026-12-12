@@ -25,14 +25,14 @@ materials:
 - Timer and data sheet (step reached, minutes worn, removals), pen or app
 targets:
 - Let the adult buckle the car seat harness or seatbelt and keep it buckled for the whole ride ⚑
-- "Wear a face mask over nose and mouth for [PLACEHOLDER: minutes, e.g., 10] minutes"
+- "Wear a face mask over nose and mouth for a time the BCBA sets (for example, 10 minutes)"
 - Put on and take off a face mask by the ear loops
-- Wear prescription glasses for [PLACEHOLDER] minutes, then all day
-- Wear a hearing aid for [PLACEHOLDER] minutes, then all day
-- Wear foot orthotics, splints or braces for [PLACEHOLDER] minutes ⚑
-- Keep a bandage or adhesive dressing on for [PLACEHOLDER] minutes ⚑
+- Wear prescription glasses for a time the BCBA sets, then all day
+- Wear a hearing aid for a time the BCBA sets, then all day
+- Wear foot orthotics, splints or braces for a time the BCBA sets ⚑
+- Keep a bandage or adhesive dressing on for a time the BCBA sets ⚑
 - Keep wearing the item in new places (car, store, classroom, outdoors)
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: the learner wears the item for the target time with no removals in 2 sessions in a row (Sivaraman et al., 2021 used 10 minutes of mask wearing in 2 sessions in a row), and then in at least 2 everyday settings."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: the learner wears the item for the target time with no removals in 2 sessions in a row (Sivaraman et al., 2021 used 10 minutes of mask wearing in 2 sessions in a row), and then in at least 2 everyday settings."
 sources:
 - authors: Sivaraman, M., Virues-Ortega, J., & Roeyers, H.
   year: 2021
@@ -74,8 +74,8 @@ sources:
   role: Primary study
   summary: Four people with intellectual disability (three with autism, 4–19 years) refused their glasses. Continuous access to preferred items and attention while wearing glasses worked for one. The others needed more, in different combinations; for some, losing the preferred items for 30 seconds after each removal plus a brief 5-second block of removal attempts. Practice started with lens-free frames before the real glasses, and sessions grew to 60–90 minutes.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -125,7 +125,7 @@ The learner will accept and keep wearing items needed for safety or health (seat
 - Different places (home, car, store, school, clinic, outdoors)
 - Different adults putting the item on
 - Longer times, up to the everyday goal
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑
+- Maintenance probes at intervals the BCBA sets (for example, 1, 3 and 6 months) ⚑
 
 ## Simplified protocol
 
@@ -172,7 +172,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner wears the ite
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read on PMC on 2026-12-10: Sivaraman et al. (2021), Richling et al. (2011), DeLeon et al. (2008). Also read: Halbur, Kodak, McKee, Carroll, Preas, Reidy & Cordeiro (2021) JABA 54(2):600–617 (PMC8250735; mask and face-shield tolerance in 12 children).
 - **Escape extinction:** this program avoids it, following the project rule. Halbur et al. (2021) included escape extinction (guiding hands down and putting the mask back on) for all but one child; DeLeon et al. (2008) used brief 5-second blocking and response cost for some participants. Those components are left out here; the BCBA can decide whether anything more is needed when the steps above are not enough ⚑.
 - **Seatbelts and car seats:** no behavior-analytic study was found on keeping children with autism buckled. The car-seat steps are extrapolated from the device and mask studies. Unbuckling while the car is moving is an immediate danger; families may need a car-seat technician's advice on special-needs restraints while teaching happens ⚑.

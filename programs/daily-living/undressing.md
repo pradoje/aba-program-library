@@ -24,7 +24,7 @@ materials:
 - Laundry basket or hamper, hook or shelf for the jacket and shoes
 - Data sheet (step-by-step task analysis), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: every step of the chain independent on 3 consecutive opportunities (Slocum & Tiger, 2011 used 3 in a row; Bancroft et al., 2011 used 2), then confirmed at a natural time at home with a caregiver."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: every step of the chain independent on 3 consecutive opportunities (Slocum & Tiger, 2011 used 3 in a row; Bancroft et al., 2011 used 2), then confirmed at a natural time at home with a caregiver."
 targets:
 - Take off hook-and-loop or slip-on shoes
 - Take off socks (push down from the top, pull off the toes)
@@ -73,8 +73,8 @@ sources:
   role: Primary study
   summary: Seven autistic children and teens learned 8-step building chains by forward chaining with most-to-least prompts. After the step being taught, the teacher either guided the child through the rest, did the rest while the child watched, or stopped. All three worked; guiding the child through the rest usually took the fewest trials, stopping took the least total time. The authors note that self-care chains such as washing often have to be finished, so the untaught steps are completed anyway.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -126,7 +126,7 @@ Fade physical help from the hands to the wrist, elbow and shoulder, then to a ge
 - Different caregivers using the same steps and prompts
 - Different clothing (shorts and pants, T-shirts and long sleeves, different shoes and socks) once the easy versions are learned
 - Standing and sitting; different rooms
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑
+- Maintenance probes at intervals the BCBA sets (for example, 1, 3 and 6 months) ⚑
 
 ## Simplified protocol
 
@@ -174,7 +174,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every st
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read 2026-12-10: Lim et al. (2021) through ProQuest via lalo's BACB access (nothing saved); Slocum & Tiger (2011) and Bancroft et al. (2011) on PMC.
 - **Evidence note:** No study found that teaches undressing on its own to autistic children. Lim et al. (2021) taught undressing and dressing together and is mainly a parent-training study; child gains were moderate. Slocum & Tiger (2011) and Bancroft et al. (2011) support the chaining choices but used movement sequences and building toys, not clothing.
-- Not read (full text not reachable): Matson et al. (1990) Res Dev Disabil 11(4):361–378, 10.1016/0891-4222(90)90023-2 (whole-task teaching of pants, shirt, socks; ScienceDirect CAPTCHA); Sisson, Kilwein & Van Hasselt (1988) Res Dev Disabil 9(4):419–432, 10.1016/0891-4222(88)90035-2 (graduated guidance for socks, pants and shirt); Azrin, Schaeffer & Wesolowski (1976) Mental Retardation 14(6) (rapid dressing and undressing method) [PLACEHOLDER: confirm citation].
+- Not read (full text not reachable): Matson et al. (1990) Res Dev Disabil 11(4):361–378, 10.1016/0891-4222(90)90023-2 (whole-task teaching of pants, shirt, socks; ScienceDirect CAPTCHA); Sisson, Kilwein & Van Hasselt (1988) Res Dev Disabil 9(4):419–432, 10.1016/0891-4222(88)90035-2 (graduated guidance for socks, pants and shirt); Azrin, Schaeffer & Wesolowski (1976) Mental Retardation 14(6) (rapid dressing and undressing method) (citation not yet verified).

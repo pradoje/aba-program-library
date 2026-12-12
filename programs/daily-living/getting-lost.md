@@ -21,7 +21,7 @@ prerequisites:
 materials:
 - Stores the family visits often (Bergstrom et al., 2012) ⚑
 - One or two helpers to watch the learner from a distance for safety during practice and checks ⚑
-- 'Optional: a card that says "I''m lost. Please call [PLACEHOLDER: caregiver phone]" for learners who do not speak ⚑'
+- 'Optional: a card that says "I''m lost. Please call my caregiver" plus a phone number that the family fills in (never on shared worksheets), for learners who do not speak ⚑'
 - Data sheet (called out for caregiver, found a worker, said "I'm lost"; 0–3), pen or app
 - Reinforcers identified by a recent preference assessment
 targets:
@@ -31,7 +31,7 @@ targets:
 - Stay with the worker until the caregiver comes ⚑
 - Give their name and caregiver's name when the worker asks (see Personal safety information) ⚑
 - Do the same in a new store
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: score of 3 (called out, found a worker, said \"I'm lost\") on 2 training trials in a row, then on a trial with no trainer present, and then on checks in at least 2 stores where the learner was not trained, where the learner does not know it is a test (Bergstrom et al., 2012)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: score of 3 (called out, found a worker, said \"I'm lost\") on 2 training trials in a row, then on a trial with no trainer present, and then on checks in at least 2 stores where the learner was not trained, where the learner does not know it is a test (Bergstrom et al., 2012)."
 sources:
 - authors: Bergstrom, R., Najdowski, A. C., & Tarbox, J.
   year: 2012
@@ -60,8 +60,8 @@ sources:
   role: Review
   summary: A review of safety-skills research. Skills should be tested in realistic situations where the child does not know it is a test; generalization needs planning (fading the trainer, many places and people); maintenance checks should continue past 3 months; parents can deliver training; and learners with developmental disabilities may need extra prompting, tangible rewards or video models.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -111,7 +111,7 @@ If the learner gets separated from their caregiver in a store or other public pl
 - Other public places (mall, park, library, airport) ⚑
 - Different caregivers
 - No trainer present (Bergstrom et al., 2012)
-- Checks where the learner does not know it is a test, at 1 and 3 months and [PLACEHOLDER: later intervals] ⚑
+- Checks where the learner does not know it is a test, at 1 and 3 months and later intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -157,7 +157,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does all the 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read on PMC on 2026-12-10: Bergstrom et al. (2012), Baruni & Miltenberger (2022).
 - **Population:** Bergstrom et al. had 3 boys aged 10–11 with good spoken language and rule-following; maintenance was not measured long-term. Use with younger or nonspeaking learners extrapolates ⚑.
 - **Option for nonspeaking learners** (card or device) is not from a study read for this program ⚑.

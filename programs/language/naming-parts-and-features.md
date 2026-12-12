@@ -24,7 +24,7 @@ materials:
 - Pictures of the same objects
 - Preferred items for reinforcement
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: each part named correctly without prompts on the first trial of 3 sessions in a row, on at least 2 different examples of the object."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: each part named correctly without prompts on the first trial of 3 sessions in a row, on at least 2 different examples of the object."
 targets:
 - Vehicle parts (wheel, door, window, steering wheel)
 - Animal parts (tail, wings, beak, paws, fur)
@@ -58,8 +58,8 @@ sources:
   role: Primary study
   summary: "Three children with autism (ages 5 to 7) learned picture names under two prompt types. One was an echoic prompt (the full word, then the first syllable). The other was a three-choice prompt (\"Is it a ___, a ___ or a ___?\"), first with choices the child already knew and then with unknown ones. Both taught every target in about the same time with few errors. Maintenance was slightly higher for the choice prompt."
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -97,7 +97,7 @@ The learner will name the parts of objects, animals and places when shown or poi
 - New examples of each object (real vs. toy vs. picture)
 - Books and outings: "Look, the bird has wings!" ⚑
 - Later: answering "What does a bird have?" without the picture is in "What things do and have" (Answering & conversation)
-- Maintenance probes at [PLACEHOLDER: intervals] ⚑
+- Maintenance probes at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -138,6 +138,6 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when each part is named right 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** LaLonde 2020 on PMC (open access); Leaf 2016 via BACB journal access (Wiley).
 - **Evidence gap:** no study found that taught part and feature names as the main skill. The sources support the general naming procedure only; part-specific steps are proposed practice. Second search on 2026-12-09 (PubMed, PMC, Crossref, ERIC, and the BACB journals via Wiley) still found no study of part names. Closest: Madrid & Torres (1986, JABA) used toys with a part removed ("It doesn't have wheels"); it is cited in Negatives.

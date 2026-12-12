@@ -26,7 +26,7 @@ materials:
 - "A picture schedule, or a watch or device that shows a picture for each activity and vibrates (Jimenez-Gomez et al., 2021)"
 - Timer
 - Data sheet or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: on task for 80% or more of a 10-minute session with 100% accuracy and no adult in the room (the step criterion in El-Boghdedy et al., 2023), for 3 sessions in a row, then with a new adult."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: on task for 80% or more of a 10-minute session with 100% accuracy and no adult in the room (the step criterion in El-Boghdedy et al., 2023), for 3 sessions in a row, then with a new adult."
 targets:
 - Works for 10 minutes with the adult close by
 - Keeps working as the adult moves farther away (El-Boghdedy et al., 2023)
@@ -61,8 +61,8 @@ sources:
   role: Primary study
   summary: A child's watch showed a picture for each activity at set times and vibrated every minute. In one experiment, two typically developing children used it for their morning routine. In a second, three autistic boys with VB-MAPP Level 2 skills used it to move through three 5-minute play activities and clean-up. With the watch, independent engagement was as high as or higher than with adult spoken prompts, and the children asked the adult for attention less often. Praise at the end was the only reward.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -106,7 +106,7 @@ The learner will work on known tasks at a table on their own, without an adult n
 - A new adult running sessions (El-Boghdedy et al., 2023)
 - New tasks, materials and rooms ⚑
 - Home, school and job settings ⚑
-- Maintenance probes at [PLACEHOLDER: intervals]; El-Boghdedy et al. (2023) checked one learner at 1 week
+- Maintenance probes at intervals the BCBA sets; El-Boghdedy et al. (2023) checked one learner at 1 week
 
 ## Simplified protocol
 
@@ -151,7 +151,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner is on task ab
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** El-Boghdedy et al. (2023) on PMC and Jimenez-Gomez et al. (2021) on Wiley (BACB access).
 - El-Boghdedy et al. (2023) was published online in 2022; volume 16 is 2023.
 - El-Boghdedy et al. (2023) worked with teens on job tasks; use with younger children extrapolates ⚑. Jimenez-Gomez et al. (2021) used a commercial watch; a picture schedule should work the same way but was not compared ⚑.

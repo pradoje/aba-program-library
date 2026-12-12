@@ -24,7 +24,7 @@ materials:
 - "Optional: waterproof picture sequence on the wall, or a short video model to watch before the bath"
 - Data sheet (step-by-step task analysis), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 100% of steps independent (with the adult only supervising for safety) on 3 consecutive baths, then confirmed with a second caregiver."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: 100% of steps independent (with the adult only supervising for safety) on 3 consecutive baths, then confirmed with a second caregiver."
 targets:
 - Gets bath or shower ready with help (water temperature checked by an adult) ⚑
 - Gets in safely
@@ -73,8 +73,8 @@ sources:
   role: Review
   summary: A review of 13 single-case studies that taught personal care (grooming, hygiene, dressing, eating) to people with autism. Most used video modeling or video prompting, alone or with prompting and reinforcement; others used in-person prompting packages, recorded audio cues or social stories, and all reported gains. Handwashing was studied most; no study taught bathing or showering.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -132,7 +132,7 @@ For private areas, use the least physical help possible and follow family and ag
 - Different caregivers following the same steps
 - Different bathrooms (relatives' homes, travel) and products
 - Morning and evening bath times
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑
+- Maintenance probes at intervals the BCBA sets (for example, 1, 3 and 6 months) ⚑
 
 ## Simplified protocol
 
@@ -185,7 +185,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every st
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed on 2026-12-10 (Wertalik & Kubina, 2017 is not in PubMed; checked against the publisher record in ProQuest). Full text read 2026-12-10: Roberts et al. (1995) and Horner & Keilitz (1975) through lalo's BACB/Wiley access; Wertalik & Kubina (2017) through lalo's BACB ProQuest access.
 - **Evidence gap:** I found no study that teaches bathing or showering step by step to autistic children that I could read. Roberts et al. (1995) is about reducing escape behavior during bathing, Horner & Keilitz (1975) is cited only for its self-care teaching method, and the 2017 review found no bathing studies. Please consider whether this program should be marked as "extrapolated" in the app ⚑.
 - Not read: Kang & Chang (2019), Developmental Neurorehabilitation 22(5):329–337, 10.1080/17518423.2018.1501778, PMID 30060690, a game-based shower training study with six autistic children. Neither Taylor & Francis nor ProQuest gave full text through lalo's access.

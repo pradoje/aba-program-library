@@ -27,7 +27,7 @@ materials:
 - A shared schedule binder with photos and the name of whose turn it is, or two linked tablets (Betz et al., 2008; Campbell et al., 2026)
 - "Optional: video of two people playing the theme (MacDonald et al., 2009)"
 - Data sheet (time engaged with the peer, games or steps finished)
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: the pair stays engaged together for at least 80% of the session with the adult at least 1.5 m away and no prompts, across 3 sessions, including a new order and a new game (Betz et al., 2008)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: the pair stays engaged together for at least 80% of the session with the adult at least 1.5 m away and no prompts, across 3 sessions, including a new order and a new game (Betz et al., 2008)."
 targets:
 - Invites the peer to play ("Let's play ___!") (Betz et al., 2008)
 - Takes turns in a shared game until it ends
@@ -74,8 +74,8 @@ sources:
   role: Primary study
   summary: "Two autistic children, each paired with a typically developing peer, watched a video of two adults acting out a play theme twice, then played for 4 minutes with no prompts. Both learned their part of three themes, kept them about a month later, and played and talked back and forth more with the peer."
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -119,7 +119,7 @@ The learner will play with a peer toward a shared goal, taking turns, doing thei
 - New game order and new games (Betz et al., 2008)
 - New partners: other classmates, siblings (Campbell et al., 2026 saw mixed results)
 - Home and recess
-- Maintenance checks at [PLACEHOLDER: intervals] ⚑
+- Maintenance checks at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -164,7 +164,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the pair plays together a
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Betz et al. (2008) and MacDonald et al. (2009) on PMC; Campbell et al. (2026) via Wiley with lalo's BACB access (nothing saved).
 - Game examples are described generically on purpose (no brand names). Betz et al. (2008) used commercial two-player games.
 - Campbell et al. (2026) and MacDonald et al. (2009) are also cited in "Role play"; Betz et al. (2008) in "Board and group games" and "Choosing activities".

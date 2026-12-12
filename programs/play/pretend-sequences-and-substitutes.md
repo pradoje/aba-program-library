@@ -71,8 +71,8 @@ sources:
   role: Primary study
   summary: "Three autistic boys (3 to 7) who spoke and played with toys as intended were taught to pretend with no object present (drawing, stacking blocks, bowling, blowing bubbles). The adult set up the pretend game with words and miming, asked \"What are you doing?\" and \"Can you tell me and show me how?\", and modeled a different idea each time. All learned 14 activities and kept them 7 weeks later. One boy also pretended with untaught activities; the other two improved but needed teaching. Pretend play in free play appeared or grew for all three, mostly as using one object as another."
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -126,7 +126,7 @@ The learner will link pretend actions into short play stories, vary them, use on
 - Free play with no adult questions (Lee et al., 2019b saw pretend play grow there)
 - Peers and family (see "Role play" and "Cooperative play")
 - Teach more examples if untaught items don't carry over (two of three children in Lee et al., 2019b needed this) ⚑
-- Maintenance checks at [PLACEHOLDER: intervals] ⚑ (Lee et al., 2019b checked at 1, 3 and 7 weeks)
+- Maintenance checks at intervals the BCBA sets ⚑ (Lee et al., 2019b checked at 1, 3 and 7 weeks)
 
 ## Simplified protocol
 
@@ -176,7 +176,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner plays out mos
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Dupere et al. (2013) via Wiley and Lee et al. (2019b, JADD) via ProQuest, both with lalo's BACB access (nothing saved); Lee et al. (2019a, Behavior Modification) read in full 2026-12-08 via Sage.
 - In-text "2019a" = Behavior Modification paper, "2019b" = JADD paper. The app shows plain author-year; please confirm this labeling is OK.
 - Lee et al. (2019a) is also cited in "Simple pretend play" for object substitution. Consider keeping the full routine in only one program.

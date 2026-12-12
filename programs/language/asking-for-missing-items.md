@@ -23,7 +23,7 @@ materials:
 - 3 preferred routines that end in something the learner wants (e.g., making a sandwich, listening to music, pouring juice)
 - All materials for each routine, plus a hiding place for the item that will go missing
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: unprompted requests for the missing item within 10 s on [PLACEHOLDER: e.g., 3 consecutive sessions] for each routine, then in routines with a new adult, new room and new materials (Albert et al., 2012)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: unprompted requests for the missing item within 10 s on the number of consecutive sessions the BCBA sets (for example, 3) for each routine, then in routines with a new adult, new room and new materials (Albert et al., 2012)."
 targets:
 - Utensils and dishes (spoon, cup, plate, knife)
 - Parts of a game or toy (puzzle piece, batteries, CD, headphones)
@@ -44,8 +44,8 @@ sources:
   role: Primary study
   summary: Three children with autism (5–8 years) who asked for things in view but not for things out of sight first learned three favorite routines (e.g., making a sandwich). Then one needed item was left out. When the child reached that step, the adult waited 10 s, then said the item's name for the child to copy, and handed it over. All three began asking for missing items on their own, did so with new adults, rooms and materials, and could also name the items afterward without being taught.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -90,7 +90,7 @@ When an item needed to finish an activity the learner wants is missing and out o
 - New adults, new rooms and new materials, one change at a time (Albert et al., 2012)
 - Real routines at home and school (no spoon at lunch, no crayons for coloring)
 - Later: combine with "Where is the ___?" (see Asking questions)
-- Maintenance probes at [PLACEHOLDER: intervals] ⚑
+- Maintenance probes at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -135,7 +135,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks on their
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Albert et al. (2012) open access on PMC on 2026-12-09.
 - Albert et al. replicated Hall & Sundberg (1987, The Analysis of Verbal Behavior, doi 10.1007/BF03392819), the original interrupted-chain study. That paper is on PMC only as a scanned PDF and was not read for this draft; consider adding it after a read.
 - Albert et al. did not give a numeric mastery criterion for mand training; the criterion above is a placeholder.

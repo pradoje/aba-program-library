@@ -25,7 +25,7 @@ materials:
 - Duplicate sets of favorite toys (one per area) and some less-liked toys
 - A peer or sibling who plays well and can be coached
 - Timer and data sheet (area chosen, time near the peer)
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: chooses the area with the peer on 80% of chances across 3 sessions when both areas have equally good toys, then stays and plays near the peer for [PLACEHOLDER: minutes] during free play."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: chooses the area with the peer on 80% of chances across 3 sessions when both areas have equally good toys, then stays and plays near the peer for a time the BCBA sets during free play."
 targets:
 - Goes to the play area where a peer or sibling is playing
 - Plays with similar toys next to a peer for a set time
@@ -60,8 +60,8 @@ sources:
   role: Primary study
   summary: "Older siblings were trained in about 30 minutes to play next to their autistic brother or sister with matching toys, comment on their own play, answer everything the child said, and avoid questions and directions, while fading play scripts. The autistic children's play comments rose and lasted weeks later."
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -109,7 +109,7 @@ The learner will choose to play near peers or siblings with similar toys and sta
 - The classroom and home (Hoch et al., 2002 checked both)
 - More than one child in the play area ⚑
 - Free play without the two-area setup ⚑
-- Maintenance checks at [PLACEHOLDER: intervals] ⚑
+- Maintenance checks at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -157,7 +157,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner picks the pee
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Hoch et al. (2002) via Wiley ePDF with lalo's BACB access (nothing saved); Akers et al. (2018) on PMC.
 - **Evidence gap:** searched PubMed and PMC (JABA, BAP, Behav Interv, Behav Modif, JADD, early-childhood special education journals) for "parallel play" and play near peers; Hoch et al. (2002) was the only direct study found. It measured choosing an area, not playing side by side or for how long. Akers et al. (2018) supports the partner's behavior, not the learner's choice.
 - Hoch et al. (2002) learners were 9–11; using this with preschoolers is an extension ⚑.

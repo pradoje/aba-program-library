@@ -26,12 +26,12 @@ materials:
 - Money or payment method (see Money and time), and a data sheet, pen or app
 targets:
 - Walks into the store, gets a cart or basket and stays with the adult
-- "Finds [PLACEHOLDER: number] items from a picture shopping list and puts them in the cart"
+- "Finds the items from a picture shopping list and puts them in the cart"
 - Waits in the checkout line, puts items on the counter and hands over payment
 - Orders food at a counter (by speech, picture or device) and answers the cashier's questions ("for here or to go?")
 - Carries the tray or waits at the table, eats the meal seated and uses the napkin
 - Leaves the store or restaurant when told it is time to go
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: the learner completes at least [PLACEHOLDER: e.g., 85%] of the task-analysis steps without help in 3 outings in a row (Gil et al., 2019 used 85% of steps and 5 of 6 list items across 3–5 sessions), and then in a second store or restaurant."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: the learner completes a share of the task-analysis steps that the BCBA sets (for example, 85%) without help in 3 outings in a row (Gil et al., 2019 used 85% of steps and 5 of 6 list items across 3–5 sessions), and then in a second store or restaurant."
 sources:
 - authors: Gil, V., Bennett, K. D., & Barbetta, P. M.
   year: 2019
@@ -82,8 +82,8 @@ sources:
   role: Primary study
   summary: Staff were doing simple community tasks for adults with severe autism, such as putting groceries in the cart and pushing it. After about 10–15 minutes of training, staff used a quick on-the-spot routine instead (say the instruction, wait and watch, show with a gesture, then guide by touch) with praise. The adults soon did the tasks themselves, some without being asked, and kept doing them for up to 33 weeks.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -135,7 +135,7 @@ The learner will take part as independently as possible in shopping and eating o
 - Different lists and menus (new order, new items) (Gil et al., 2019)
 - Different cashiers and questions, including unexpected ones ("Would you like a larger size?") (Mechling & Cronin, 2006)
 - Different adults (parents, siblings, staff), and caregivers coached to run the outing (Vaughn et al., 2002)
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑
+- Maintenance probes at intervals the BCBA sets (for example, 1, 3 and 6 months) ⚑
 
 ## Simplified protocol
 
@@ -184,7 +184,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does most of 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Gil et al. (2019) and Parsons et al. (2009) checked against PubMed and read in full on PMC on 2026-12-10. Mechling & Cronin (2006) and Vaughn et al. (2002) are not indexed in PubMed; checked against Crossref and read in full through BACB ProQuest on 2026-12-10.
 - **Participants:** three of the four studies were with teens or adults with intellectual disability (Gil et al., 2019; Mechling & Cronin, 2006; Parsons et al., 2009). Vaughn et al. (2002) was a single 7-year-old with autism. Results for young children are extrapolated ⚑.
 - **Sit-down restaurants:** no study on sit-down restaurant skills (waiting to be seated, ordering from a server, waiting for food) was found; those steps are extrapolated from the fast-food studies.

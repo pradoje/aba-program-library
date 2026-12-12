@@ -23,7 +23,7 @@ materials:
 - Small treats, praise and other rewards
 - Role-play situations (asking an adult who is busy, borrowing an item, bumping into someone)
 - Data sheet or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: says the target phrase without a model in 80% or more of chances for 3 sessions in a row (Matson et al., 1990, used 80% across 3 sessions before thinning food), with untrained items and people."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: says the target phrase without a model in 80% or more of chances for 3 sessions in a row (Matson et al., 1990, used 80% across 3 sessions before thinning food), with untrained items and people."
 targets:
 - "Says \"(item), please\" when asking for something"
 - "Says \"thank you\" when given something or paid a compliment"
@@ -70,8 +70,8 @@ sources:
   role: Primary study
   summary: Two teenagers and one 8-year-old with autism, all in regular classes, were taught conversation skills chosen from a direct assessment and parent input. Skills included following a new topic with two related turns, changing the topic when the partner looked bored, and saying "thank you" after a compliment. Teaching was behavioral skills training (reason, models of right and wrong responses, 10-trial role play), then real conversations in which a printed card showing the skill was held up after a miss. Two participants also needed rewards for correct responses. Skills reached high levels with the trainer and generally carried over to new adults and, for the child, a new peer. Gains lasted up to 4 months.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -117,7 +117,7 @@ The learner will use polite words (please, thank you, you're welcome, excuse me,
 - New tasks, people and the real workplace or classroom (Yamamoto & Isawa, 2020)
 - New adults and peers (Hood et al., 2017)
 - Home and community, with caregivers using the same wait-then-model method ⚑
-- Maintenance probes at [PLACEHOLDER: intervals]
+- Maintenance probes at intervals the BCBA sets
 
 ## Simplified protocol
 
@@ -164,7 +164,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner says the phra
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Matson et al. (1990), Yamamoto & Isawa (2020) and Hood et al. (2017), all via BACB/Wiley.
 - No study found that taught "sorry" (apologizing). Searches of PubMed (JABA, BAP, Behav Interv, Behav Modif, AVB, plus general autism terms) found none. The "sorry" target is extrapolated from the same methods ⚑.
 - Matson et al. (1990) is older and used food rewards; children were 9 and 11 with limited speech. Yamamoto and Isawa (2020) was in Japanese, in a simulated workplace.

@@ -10,7 +10,10 @@
 //   3. body has the required sections, in order, and the supervision disclaimer; the optional
 //      "Simplified protocol" (plain-language version for behavior technicians) uses its fixed
 //      "### " parts and has numbered steps
-//   4. a program marked "reviewed" has no [PLACEHOLDER], ⚑ or [REVIEW] markers left
+//   4. a program marked "reviewed" has no [PLACEHOLDER], ⚑ or [REVIEW] markers left, and its
+//      reviewedContentHash still matches its content (a substantive revision loses the approval)
+//   4b. no program (draft or reviewed) has a [PLACEHOLDER] or [REVIEW] marker in anything that is
+//      published (front matter or body, except the unpublished "Notes for reviewers")
 //   5. no PDF files anywhere in the repository
 //   6. every DOI resolves at doi.org
 
@@ -19,6 +22,7 @@ import { join, relative, basename, dirname, extname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { load as yamlLoad } from "js-yaml";
 import Ajv2020 from "ajv/dist/2020.js";
+import { contentHash, publishedBody, PLACEHOLDER_RE } from "./lib/review.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const OFFLINE = process.argv.includes("--offline");
@@ -177,6 +181,25 @@ for (const file of [...programFiles, templateFile]) {
     const whole = parts.header + "\n" + parts.body;
     for (const [marker, label] of [["[PLACEHOLDER", "[PLACEHOLDER]"], ["⚑", "⚑"], ["[REVIEW", "[REVIEW]"]]) {
       if (whole.includes(marker)) fail(rel, `marked reviewed but still contains ${label}`);
+    }
+  }
+
+  if (!isTemplate && data.status === "reviewed") {
+    const hash = contentHash(data, parts.body);
+    if (data.reviewedContentHash !== hash) {
+      fail(rel, `content changed after its review (reviewedContentHash ${data.reviewedContentHash || "missing"}, content is now ${hash}). ` +
+        `Set status: draft, reviewedBy: pending and reviewedDate: pending, move the old review into reviewHistory, and ask a BCBA to review the new version. ` +
+        `Only the reviewer records a new hash (npm run review:hash -- ${data.slug}).`);
+    }
+  }
+
+  // 4b. No unresolved placeholders in anything published.
+  if (!isTemplate) {
+    const header = JSON.stringify(data);
+    const body = publishedBody(parts.body);
+    for (const [where, text] of [["front matter", header], ["body", body]]) {
+      const m = text.match(PLACEHOLDER_RE);
+      if (m) fail(rel, `unresolved placeholder in published ${where}: "${m[0]}". Write in plain words what the supervising BCBA must decide instead.`);
     }
   }
 

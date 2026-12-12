@@ -22,8 +22,8 @@ materials:
 - Clear boxes or bins, one per activity (Ulke-Kurkcuoglu & Kircaali-Iftar, 2010)
 - Photo cards or a choice board with photos of the learner doing each activity (Goldman & DeLeon, 2022)
 - "Two kinds of materials for the same activity (e.g., crayons or colored pencils)"
-- Data sheet (chose without help, started within [PLACEHOLDER] s, time engaged)
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: when told \"Free time\" or shown the choice board, picks an activity and starts it within [PLACEHOLDER: 10] s, without prompts, on 80% of chances across 3 sessions, with at least 2 different adults."
+- Data sheet (chose without help, started within the time the BCBA set, time engaged)
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: when told \"Free time\" or shown the choice board, picks an activity and starts it within a time the BCBA sets (for example, 10 s), without prompts, on 80% of chances across 3 sessions, with at least 2 different adults."
 targets:
 - Picks between 2 activity bins and starts the chosen activity
 - Picks between 2 kinds of materials for an activity (e.g., markers or crayons)
@@ -70,8 +70,8 @@ sources:
   role: Primary study
   summary: "Three pairs of autistic preschoolers followed a shared photo schedule of games. Some pages were choice pages where a child picked a game from a choice board before starting. Engagement with each other rose from low to over 80% and mostly held when the order changed or new games were added."
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -86,7 +86,7 @@ The learner will pick a leisure activity from the choices available and start it
 1. **Pick activities the learner can already do.** Choosing works best when every option is something the learner can start without help ⚑. Teach new activities in other Play programs first.
 2. **Start with 2 choices.** Put two activities in clear bins in front of the learner and say "Pick one" or "What do you want to play?" (Ulke-Kurkcuoglu & Kircaali-Iftar, 2010).
 3. **Honor the choice right away.** Open the chosen bin and give the activity. Remove the other bin.
-4. **Prompt the start.** If the learner doesn't begin within [PLACEHOLDER: 5–10] s, prompt the first step of the activity and fade (see Prompting strategy).
+4. **Prompt the start.** If the learner doesn't begin within the time the BCBA sets (for example, 5–10 s), prompt the first step of the activity and fade (see Prompting strategy).
 5. **Add material choices.** Once activity choices are solid, offer two kinds of materials for one activity (markers or crayons, big or small ball). This lets the adult keep a planned activity while still giving a choice (Ulke-Kurkcuoglu & Kircaali-Iftar, 2010).
 6. **Move to pictures.** Replace bins with photo cards, ideally photos of the learner doing each activity (Goldman & DeLeon, 2022), then a choice board with 3–6 photos. After choosing, the learner gets the matching activity.
 7. **Build choices into schedules.** Add a choice page to an activity schedule, where the learner picks from the board and then goes on (Betz et al., 2008). See "Playing independently with activity schedules".
@@ -103,7 +103,7 @@ The learner will pick a leisure activity from the choices available and start it
 
 1. If the learner grabs both, block gently and say "Pick one," then present again ⚑.
 2. If the learner picks one and then reaches for the other, give a short time with the first, then offer the choice again ⚑.
-3. If the learner doesn't pick within [PLACEHOLDER] s, offer the choice again with one more favorite option ⚑. Don't choose for them unless the learner needs to move on.
+3. If the learner doesn't pick within the time the BCBA sets, offer the choice again with one more favorite option ⚑. Don't choose for them unless the learner needs to move on.
 
 ## Reinforcement
 
@@ -136,7 +136,7 @@ The learner picks a play activity from the choices and starts it on their own du
 1. Put two bins in front of them. Say "Pick one" or "What do you want to play?"
 2. Gesture to both and wait. Any choice counts. Don't steer them to one.
 3. Open the chosen bin right away and remove the other.
-4. If they don't start within the time your BCBA set, help with the first step, then fade your help. [PLACEHOLDER: wait time]
+4. If they don't start within the time your BCBA set, help with the first step, then fade your help.
 5. Later, offer two kinds of materials for one activity ("Markers or crayons?").
 6. Then use photo cards, then a choice board with 3–6 photos.
 7. Add a choice page to their activity schedule.
@@ -162,7 +162,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner picks and sta
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Ulke-Kurkcuoglu & Kircaali-Iftar (2010) and Betz et al. (2008) on PMC; Goldman & DeLeon (2022) via Wiley with lalo's BACB access (nothing saved).
 - Evidence gap: none of these studies teaches choosing itself from scratch. Ulke-Kurkcuoglu & Kircaali-Iftar (2010) children already chose independently, and the study was in one-to-one table work, not free play.
 - **Unread candidates (not cited):** Shan et al. (2024, Autism, 10.1177/13623613241245596), a visual support package for leisure and choice-making in autistic people with higher support needs (no access through BACB on Sage); Watanabe & Sturmey (2003, JADD, 10.1023/a:1025835729718), choice within activity schedules for autistic adults. Both could strengthen this program if lalo can get full text.

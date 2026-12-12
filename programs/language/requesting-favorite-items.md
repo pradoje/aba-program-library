@@ -25,7 +25,7 @@ materials:
 - Clear containers or a high shelf so items are visible but out of reach
 - Picture cards or a sign reference, if a non-vocal response form is used
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: independent (unprompted) requests on 18 of 20 consecutive opportunities, before the model at the longest delay (the criterion in Charlop et al., 1985), then at least 70% in a new setting with a new adult and with untaught items, before adding new targets."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: independent (unprompted) requests on 18 of 20 consecutive opportunities, before the model at the longest delay (the criterion in Charlop et al., 1985), then at least 70% in a new setting with a new adult and with untaught items, before adding new targets."
 targets:
 - Favorite snack (e.g., cracker, juice)
 - Favorite toy (e.g., ball, bubbles, car)
@@ -60,8 +60,8 @@ sources:
   role: Primary study
   summary: Seven boys with autism (about 6–12 years) were shown a favorite snack or drink and immediately heard "I want (item)". After 3 correct copies, the adult waited 2 s longer before modeling, up to 10 s. All seven learned to ask on their own (18 of 20 trials) and used the request with a new room, a new person and untaught items.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -116,7 +116,7 @@ If the learner shows problem behavior while waiting, consult the BCBA about a fu
 - Untaught examples of the same item (different brands, colors, sizes)
 - Requests across a room or after getting an adult's attention
 - Check that the request is tied to the item, not to the adult's questions: Charlop et al. (1985) asked unrelated questions (e.g., "What do you want?" and an off-topic phrase) and made sure the learner did not answer with a request
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑
+- Maintenance probes at intervals the BCBA sets (for example, 2, 4 and 8 weeks) ⚑
 
 ## Simplified protocol
 
@@ -167,6 +167,6 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks on their
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Full text of both sources read 2026-12-08 (open access on PMC: Charlop et al. 1985, PMC1308002, scanned PDF; Bourret et al. 2004, PMC1284489).** The delay steps, criterion, trial-ending error rule, 1-minute assessment and the three matched approaches now come from those papers. Both used food, drinks and leisure items with older children and teens.
 - Overlap: PECS covers picture-based requesting in depth. Later programs in this subsection (asking for actions, help, missing items) build on this one.

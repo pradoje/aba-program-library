@@ -27,7 +27,7 @@ materials:
 - A heavy and a light box; a high shelf with and without a step stool
 - Small preferred items or activities for finishing the task
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 100% correct across two sessions of 12 mixed trials (tries and then asks on 'can't do it' trials; tries and does not ask on 'can do it' trials), then the same with a set of tasks never taught (Rodriguez et al., 2017)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: 100% correct across two sessions of 12 mixed trials (tries and then asks on 'can't do it' trials; tries and does not ask on 'can do it' trials), then the same with a set of tasks never taught (Rodriguez et al., 2017)."
 targets:
 - Opening tight containers (jar, water bottle, glue stick)
 - Using a broken or empty tool (marker, pencil with no lead, scissors)
@@ -61,8 +61,8 @@ sources:
   role: Primary study
   summary: A 65-year-old man with severe intellectual disability and deaf-blindness was taught to press a pager button to call for help during his own daily routines when something was missing or not working (bidet switched off, no utensils at a meal, empty shirt drawer). Staff used most-to-least prompting, then a 1–3 s prompt delay, and mixed in trials where nothing was wrong. He learned to call for help on every "need help" trial and never when help wasn't needed, including in new problem situations.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -110,7 +110,7 @@ When the learner tries a task and cannot finish it alone, they will ask a nearby
 - Different adults, including caregivers and classroom staff
 - Real routines: snack containers, coats and zippers, homework, toys with dead batteries
 - Later, teach the learner to say what they need help with ("Open, please", "I need the stool"), because "help" alone does not tell the listener what to do (Rodriguez et al., 2017 discussion) ⚑
-- Maintenance probes at [PLACEHOLDER: e.g., 2, 4 and 8 weeks] ⚑
+- Maintenance probes at intervals the BCBA sets (for example, 2, 4 and 8 weeks) ⚑
 
 ## Simplified protocol
 
@@ -157,7 +157,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner is right on e
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Rodriguez et al. (2017) via BACB journal access in lalo's browser on 2026-12-09; Thompson & Hanson (2024) open access on PMC.
 - Thompson & Hanson is a single adult with deaf-blindness, included for the non-vocal (button/device) route and use inside daily routines. Rodriguez et al. is the main procedure.
 - "Teach the learner to try first" is the key design choice in both studies: requesting help without trying can reduce independence.

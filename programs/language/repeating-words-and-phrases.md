@@ -25,7 +25,7 @@ materials:
 - Tokens or preferred items
 - Optional sound-matching app or recorded sounds (for step 8)
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: each target word repeated clearly on at least 8 of 10 trials (Aravamudhan & Awasthi, 2020), and untrained words from the same set repeated clearly in probes."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: each target word repeated clearly on at least 8 of 10 trials (Aravamudhan & Awasthi, 2020), and untrained words from the same set repeated clearly in probes."
 targets:
 - One-syllable words
 - Two-syllable words
@@ -60,8 +60,8 @@ sources:
   role: Primary study
   summary: Five toddlers (27 to 36 months) whose repeated words were unclear practiced matching sounds on a tablet app, choosing which of two buttons made the same sound, word or phrase as a sample. Steps moved from very different sounds to words that differ only slightly. Each step was mastered after 3 correct in a row. Four of the five toddlers then repeated more of 20 two-syllable words clearly; one toddler who had only just started talking did not improve.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -151,7 +151,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when each word is clear on abo
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - Aravamudhan and Awasthi (2020) worked with 2 older children (11 and 15) on blends at the start of words. Sun et al. (2024) worked with 5 toddlers; one did not improve, and the authors suggest that learners who just started talking may also need work on making the sounds. Neither study teaches phrases; step 9 is not from these sources.
 - Speech sound work overlaps with speech-language pathology; coordinate with the learner's SLP ⚑.

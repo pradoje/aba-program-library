@@ -24,7 +24,7 @@ materials:
 - Doll or figure, pictures of people, mirror
 - Preferred items for reinforcement
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: each body part named correctly without prompts on the first trial of 3 sessions in a row, on self and on at least one other person, doll or picture."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: each body part named correctly without prompts on the first trial of 3 sessions in a row, on self and on at least one other person, doll or picture."
 targets:
 - Early parts (eyes, nose, mouth, ears, hair, hands, feet, tummy)
 - Later parts (arm, leg, knee, elbow, shoulder, fingers, toes, teeth, chin, back) ⚑
@@ -68,8 +68,8 @@ sources:
   role: Primary study
   summary: Children with autism learned to say how a touch felt and where ("That feels prickly on my tummy") when objects such as a feather or pinecone touched a body part out of their view, with no question asked. Teaching started with an immediate spoken model for 2 sessions, then a 5-s wait. All children learned the 9 taught sensation-plus-body-part phrases. They used them with new objects, less often with new body parts, and not with new sensations. Two children needed small changes (a spoken rule, or extra discrimination practice before sessions).
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -108,7 +108,7 @@ The learner will name body parts when they are pointed to on themselves, others,
 - Different people, dolls, animals (animal "ears", "nose") ⚑
 - Bath time, dressing, doctor visits
 - Using body-part names to report hurt (see Telling How They Feel)
-- Maintenance probes at [PLACEHOLDER: intervals] ⚑
+- Maintenance probes at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -151,6 +151,6 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when each part is named right 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read for all three sources:** LaLonde 2020 on PMC (open access); Leaf 2016 and Rajagopal 2021 via BACB journal access (Wiley).
 - **Evidence gap:** no study found that taught body-part names as the main skill. Leaf 2016 and LaLonde 2020 support the general naming procedure; Rajagopal 2021 used body parts inside sensation phrases. Body-part-specific steps are proposed practice.

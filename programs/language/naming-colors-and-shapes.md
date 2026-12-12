@@ -25,7 +25,7 @@ materials:
 - A 3 × 3 grid plan (3 colors × 3 shapes)
 - Preferred items for reinforcement
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: single colors and shapes, 3 correct probes in a row each; combinations, at least 8 of 9 correct for 2 consecutive sessions on taught cards, then at least 8 of 9 on 2 of 3 probe sessions for untaught grids (Frampton et al., 2019)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: single colors and shapes, 3 correct probes in a row each; combinations, at least 8 of 9 correct for 2 consecutive sessions on taught cards, then at least 8 of 9 on 2 of 3 probe sessions for untaught grids (Frampton et al., 2019)."
 targets:
 - Colors (red, blue, yellow, green, orange, purple, then less common colors)
 - Shapes (circle, square, triangle, star, heart, rectangle)
@@ -59,8 +59,8 @@ sources:
   role: Primary study
   summary: Three boys with autism learned color + object names (uncommon colors such as olive or moss) or animal + action names. Teaching the single words and the combinations together in the same session led to the most untaught combinations for two of three boys; teaching single words first needed more rounds. Teaching used an immediate model, then a 5-s wait, with richer rewards for unprompted answers once the learner was 40% correct.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -105,7 +105,7 @@ Frampton et al. (2019):
 - Untaught combinations and new grids (both studies)
 - Real objects, clothing, toys and books
 - New people and settings; telehealth sessions also worked in a later replication (Osos et al., 2024, not read) ⚑
-- Maintenance probes at [PLACEHOLDER: intervals] ⚑
+- Maintenance probes at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -150,7 +150,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when taught cards are 8 of 9 r
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - Neither study taught first colors from scratch; both started with known colors/shapes. Teaching a first color list uses the general naming procedure in Naming Objects and Pictures.
 - Osos et al. (2024, AVB, PMC11926282, telehealth color-shape matrix) not read; mentioned only as a candidate.

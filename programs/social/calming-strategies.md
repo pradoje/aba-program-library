@@ -25,7 +25,7 @@ materials:
 - "A ranked list of situations that upset the learner, from mild to strong (Wilson et al., 2015)"
 - Break card or calm-corner card (optional) ⚑
 - Data sheet or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: (1) does 90% or more of the relaxed behaviors on request without prompts in 2 probes in a row (Jiang et al., 2025); (2) does 80% or more of the routine steps during practice with mild, then medium, then strong upsetting events (Wilson et al., 2015); (3) starts the routine on their own in real situations on [PLACEHOLDER] of opportunities."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: (1) does 90% or more of the relaxed behaviors on request without prompts in 2 probes in a row (Jiang et al., 2025); (2) does 80% or more of the routine steps during practice with mild, then medium, then strong upsetting events (Wilson et al., 2015); (3) starts the routine on their own in real situations on a share of opportunities the BCBA sets."
 targets:
 - Names the body parts and actions used in the routine (Jiang et al., 2025)
 - Relaxes one body part on request and holds it for 30 s (Jiang et al., 2025)
@@ -62,8 +62,8 @@ sources:
   role: Primary study
   summary: A case study with one autistic adult whose aggression was linked to escape. He ranked 12 upsetting situations from most to least challenging, which were grouped as low, medium and high. He was taught a six-step routine (stand or sit with feet flat, breathe naturally, think of what upset you, shift attention to the soles of the feet, notice the feet, keep breathing until calm) with modeling and feedback, then practiced it while staff set up low, then medium, then high situations. Accuracy was good for low and medium events, lower for high and surprise events, and staff-reported aggression went down over 5 months.
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -109,7 +109,7 @@ The learner will use a short calm-down routine when asked, before hard tasks, an
 - Different places, chairs and positions (sitting, standing) ⚑
 - Teachers and caregivers run short sessions at school and home (Jiang et al., 2025 suggest this) ⚑
 - Real and unplanned upsetting events; skills were weaker with surprise events in Wilson et al. (2015)
-- Maintenance probes at [PLACEHOLDER: intervals]; Jiang et al. (2025) checked at 1, 2 and 4 weeks
+- Maintenance probes at intervals the BCBA sets; Jiang et al. (2025) checked at 1, 2 and 4 weeks
 
 ## Simplified protocol
 
@@ -159,7 +159,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does about 90
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed and PMC on 2026-12-09. **Full text read:** Jiang et al. (2025) and Wilson et al. (2015), both on PMC.
 - Evidence is thin: two studies with 2 and 1 participants. Wilson et al. (2015) is a case study without fidelity checks, and the learner took medication during the study. Jiang et al. (2025) also used physiological measures (EMG, pulse) that most programs will not have.
 - The body-focus routine in Wilson et al. (2015) was adapted from a mindfulness procedure by Singh et al. (2003).
