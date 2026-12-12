@@ -18,11 +18,10 @@ prerequisites:
 - Watches a short video or a person's model for at least a minute (for video modeling)
 - Home is child-proofed; this program adds to locks and safe storage, it does not replace them ⚑
 materials:
-- "Safe look-alike items only ⚑: empty pill bottles with empty capsules, empty and rinsed cleaning bottles refilled with water, kept in sight of the adult at all times"
-- 'Optional: a short video showing a person finding the item, not touching it, and telling an adult'
-- 'Optional: a red "danger" card with a big X for learners who do not speak (Mortaş Kum & Bilmez, 2025)'
-- Hidden camera or a hidden observer for checks ⚑
-- Reinforcers identified by a recent preference assessment
+- "Inert props only ⚑: oversized toy pill bottles and pill boxes too big to fit in the mouth, sealed shut and holding nothing that can be swallowed, and new, never-used spray or detergent bottles that have never held a product, sealed and labeled \"practice\"; or clear photos of the real products. Never empty capsules, real medicine, or rinsed product bottles."
+- "Optional: a short video showing a person finding the item, not touching it, and telling an adult"
+- "Optional: a red \"danger\" card with a big X for learners who do not speak (Mortaş Kum & Bilmez, 2025)"
+- "Reinforcers identified by a recent preference assessment"
 - "Data sheet (0–3 safety score: touched, stayed, left, left and told), pen or app"
 targets:
 - Does not touch pills or a pill bottle left out in a room
@@ -31,7 +30,7 @@ targets:
 - Same response for cleaning products (bleach, spray cleaner, detergent pods) ⚑
 - Same response with items in different containers (bottle, pill box, plastic bag) and different rooms
 - Brings the adult to the item ⚑
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: full safety response (no touching, leaves within 10 seconds, tells an adult) on 3 checks in a row where the learner does not know it is a test, at home and in one other place, with different containers (Morosohk & Miltenberger, 2022 used 3 in a row), maintained at checks 1 and 3 months later."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: full safety response (no touching, leaves within 10 seconds, tells an adult) on 3 supervised rehearsal checks in a row, at home and in one other place, with different props or photos, maintained at checks 1 and 3 months later. Morosohk & Miltenberger (2022) used 3 in a row on checks the child did not know were tests; this protocol uses agreed, directly supervised checks instead."
 sources:
 - authors: Morosohk, E., & Miltenberger, R.
   year: 2022
@@ -70,6 +69,20 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/36465597/"
   role: Review
   summary: Reviews safety-skills research, including poison and firearm safety. Only checks where the child does not know it is a test show real performance; practice (instructions, modeling, rehearsal, feedback) works for about half of children, and on-the-spot training after a failed check works for most of the rest. Use harmless look-alike items (empty capsules, disabled replicas) and keep checking past 3 months.
+- authors: Behavior Analyst Certification Board
+  year: 2020
+  title: Ethics Code for Behavior Analysts
+  journal: Behavior Analyst Certification Board (effective January 1, 2022)
+  url: "https://www.bacb.com/ethics-information/ethics-codes/"
+  role: Guideline
+  summary: "The professional ethics code for BCBAs and BCaBAs. Cited for the general duties it sets out, such as protecting client dignity, privacy and welfare, obtaining consent, and supervising the people who carry out services. It does not prescribe the specific steps in this protocol."
+- authors: National Capital Poison Center
+  year: 2026
+  title: Why container transfers are dangerous
+  journal: Poison Control (web page, accessed December 2026)
+  url: "https://www.poison.org/articles/container-transfers"
+  role: Guideline
+  summary: "Explains that cleaners and chemicals moved into food or drink containers are mistaken for drinks, and advises keeping products in their original labeled containers, away from food and medicine, in cabinets with child-resistant latches. Cited for keeping real products locked away and using props instead."
 status: draft
 reviewedBy: pending
 reviewedDate: pending
@@ -84,16 +97,16 @@ When the learner finds a dangerous item at home, such as medicine or a cleaning 
 
 ## Teaching procedure
 
-1. **Safety first** ⚑. Use only harmless look-alikes: empty capsules in pill bottles, pill boxes or bags (Morosohk & Miltenberger, 2022) and empty, rinsed cleaning bottles refilled with water (Mortaş Kum & Bilmez, 2025). Never use real medicine or chemicals, and keep real ones locked away (Baruni & Miltenberger, 2022). An adult always watches during checks.
+1. **Safety first** ⚑. Use only inert props: oversized, sealed toy pill bottles and boxes that are too big to fit in the mouth and hold nothing swallowable, new practice spray or detergent bottles that never held a product, or clear photos of the real products. Never use real medicine, empty capsules, or rinsed product bottles (residue can remain, and a learner may later treat a real bottle as harmless). Keep all real medicine and chemicals locked away in their original labeled containers, away from food (Poison Control). An adult watches the learner directly during every practice and check. The studies used empty capsules (Morosohk & Miltenberger, 2022) and rinsed bottles refilled with water (Mortaş Kum & Bilmez, 2025); this protocol does not.
 2. **Choose the items and the response with the family** ⚑. Start with the items most likely to be left out at home (pills, cleaning sprays). Decide the "tell" response: words ("I found pills") or handing over a red danger card (Mortaş Kum & Bilmez, 2025).
-3. **Baseline checks where the learner does not know it is a test** (Morosohk & Miltenberger, 2022; Baruni & Miltenberger, 2022). Put the item in plain sight in a room, then send the learner to that room on an errand or let them find it during a snack (Mortaş Kum & Bilmez, 2025). Watch from out of sight or by camera. If the learner touches it or does not leave within about 30 seconds, an adult calmly comes in and removes it without comment (Morosohk & Miltenberger, 2022). Score: 0 touched; 1 did not touch but stayed; 2 did not touch and left, or called the adult; 3 did not touch, left within 10 seconds and told an adult.
+3. **Baseline with an agreed, directly supervised rehearsal.** Tell the learner (and family) that you will practice finding things today. Put the prop in plain sight in a room, then send the learner to that room on an errand, with an adult in the room or doorway watching directly. No hidden cameras or concealed observers. If the learner touches it or does not leave within about 30 seconds, the adult calmly removes it. The studies used checks the child did not know were tests, watched from out of sight or by camera (Morosohk & Miltenberger, 2022; Baruni & Miltenberger, 2022); that is study history, not the default here. Score: 0 touched; 1 did not touch but stayed; 2 did not touch and left, or called the adult; 3 did not touch, left within 10 seconds and told an adult.
 4. **Teach with behavioral skills training** (Morosohk & Miltenberger, 2022), in one session of about 30 minutes:
    - **Instructions:** "Pills and cleaners can make you very sick. If you find them, don't touch, leave the room, and tell a grown-up."
    - **Model:** the trainer walks into a room, finds the item, does not touch it, leaves and tells an adult. Show this with each container in several rooms.
    - **Rehearsal and feedback:** the learner practices finding the item in each container in several rooms. Praise plus a preferred toy for a correct response; spoken feedback for errors; repeat until the learner does it without help with each container.
 5. **Or teach with a video model** (Mortaş Kum & Bilmez, 2025), especially for young learners who do not speak: watch a 1–2 minute video of an adult finding the item, not touching it, carrying the danger card to another adult and leading them back; then practice with the item set out right after the video.
-6. **Fade the trainer out of the room** during rehearsal (Morosohk & Miltenberger, 2022): next to the learner → 1 m away → farther → out of the room, so the learner does not rely on an adult being there.
-7. **Check again in the real setting** within a week, at home and one other place, without warning (Morosohk & Miltenberger, 2022). If the learner does not do the full response, give one short booster session, then check again.
+6. **Fade the trainer's closeness** during rehearsal (adapted from Morosohk & Miltenberger, 2022): next to the learner → 1 m away → farther → in the doorway. An adult keeps watching directly the whole time.
+7. **Check again in the real setting** within a week, at home and one other place, using agreed, directly supervised rehearsals (Morosohk & Miltenberger, 2022, checked without warning). If the learner does not do the full response, give one short booster session, then check again.
 8. **If BST and a booster are not enough, train on the spot** ⚑ (Baruni & Miltenberger, 2022): after a failed check, the trainer comes in right away and has the learner practice the full response several times in that place.
 9. **Add new items and places one at a time** ⚑ (liquid medicine, detergent pods, matches or lighters, sharp knives), with the same response.
 10. **Keep checking** at 1 and 3 months and beyond (Baruni & Miltenberger, 2022); the youngest child in Morosohk & Miltenberger (2022) touched the pills again at 6 weeks.
@@ -102,13 +115,13 @@ When the learner finds a dangerous item at home, such as medicine or a cleaning 
 
 - Instructions plus a live or video model before practice (Morosohk & Miltenberger, 2022; Mortaş Kum & Bilmez, 2025).
 - Spoken feedback and re-practice during rehearsal; the trainer moves farther away step by step (Morosohk & Miltenberger, 2022).
-- No prompts during checks.
+- No prompts during checks (the adult is present and watching, but does not hint).
 - Children may say the steps to themselves ("Stop, pills, don't touch, walk away"); this can be encouraged ⚑ (seen in Morosohk & Miltenberger, 2022).
 
 ## Error correction
 
 1. **Touches or picks up the item during practice:** calmly take it away, say what to do instead, model it and practice again.
-2. **Touches the item during a check:** the adult comes in and removes it without comment (Morosohk & Miltenberger, 2022); schedule a booster session, or practice right there (Baruni & Miltenberger, 2022) ⚑.
+2. **Touches the item during a check:** the watching adult calmly removes it (Morosohk & Miltenberger, 2022); schedule a booster session, or practice right there (Baruni & Miltenberger, 2022) ⚑.
 3. **Leaves but doesn't tell:** practice the "tell" step; the adult prompts "Did you find something?" and fades this prompt ⚑.
 4. **Asks the adult to give them the item:** count it as telling, but tell the BCBA; the item may be too interesting to the learner ⚑ (one child in Morosohk & Miltenberger, 2022 kept asking for the pills).
 
@@ -123,8 +136,8 @@ When the learner finds a dangerous item at home, such as medicine or a cleaning 
 - Different containers (bottles, pill boxes, bags) and products (pills, liquid medicine, sprays, pods) ⚑
 - Different rooms (kitchen, bathroom, bedroom, living room), at home and at relatives' homes or school
 - Different adults to tell
-- No adult in the room (Morosohk & Miltenberger, 2022)
-- Checks where the learner does not know it is a test, at 1 and 3 months and later intervals the BCBA sets ⚑
+- An adult farther away (in the doorway) but still watching directly
+- Supervised rehearsal checks at 1 and 3 months and later intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -134,8 +147,9 @@ If the learner finds something dangerous, like pills or a cleaning bottle, they 
 
 ### Get ready
 
-- Practice items ONLY: empty pill bottles with empty capsules, empty rinsed cleaner bottles with water ⚑
-- Keep real medicine and cleaners locked away
+- Practice props ONLY: big, sealed toy pill bottles that can't fit in the mouth, new "practice" spray bottles that never held anything, or photos ⚑
+- Never use real pills, empty capsules, or old cleaner bottles, even rinsed
+- Keep real medicine and cleaners locked away in their own labeled containers
 - The video or danger card, if your BCBA uses them
 - Rewards the learner picked
 - Data sheet
@@ -146,14 +160,14 @@ If the learner finds something dangerous, like pills or a cleaning bottle, they 
 2. Show them: walk into a room, see the pills, don't touch, walk out, and tell another adult.
 3. Have the learner practice with the item in different rooms and containers.
 4. When they do it right, give praise and their reward.
-5. As they get better, stand farther away, then step out of the room while they practice.
-6. Your BCBA will set up surprise checks. Put the item out, stay out of sight, and watch.
+5. As they get better, stand farther away, then in the doorway. Always keep watching them yourself.
+6. Your BCBA will set up practice checks. Tell them it's practice, put the prop out, and watch from the room or doorway. Never use a hidden camera or hide to watch.
 7. Write down what they did.
 
 ### If they get it wrong or don't respond
 
 1. Touches the item in practice: calmly take it, show them again, and practice again.
-2. Touches it during a surprise check: calmly take it away without saying anything about it. Tell your BCBA. ⚑
+2. Touches it during a check: calmly take it away. Tell your BCBA. ⚑
 3. Leaves but doesn't tell: ask "Did you find something?" and praise them for telling you.
 
 ### Rewards
@@ -163,7 +177,7 @@ If the learner finds something dangerous, like pills or a cleaning bottle, they 
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does all the steps on 3 surprise checks in a row, at home and one other place. Keep checking every few months, because this skill can fade.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does all the steps on 3 practice checks in a row, at home and one other place. Keep checking every few months, because this skill can fade.
 
 ## Notes for reviewers
 

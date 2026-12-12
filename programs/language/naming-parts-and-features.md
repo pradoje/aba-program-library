@@ -76,7 +76,9 @@ The learner will name the parts of objects, animals and places when shown or poi
 3. **Teach in short mixed blocks** (about 12 trials), using the general naming steps from Naming Objects and Pictures (LaLonde et al., 2020; Leaf et al., 2016).
 4. **Point clearly** to the part, and use several examples of the same part (different cars' wheels, a toy wheel, a picture) ⚑.
 5. **Mix parts of the same object** (wheel, door, window on one car) so the learner attends to the point, not just the object ⚑.
-6. **Add new sets,** keeping earlier parts in the mix.
+6. **Probe the part on something new** ⚑. Pointing to a car's wheel and getting "wheel" shows naming of that pointed part. Check that it carries over: probe the same part on a different kind of object (a bike wheel, a wheelbarrow wheel, a wheel on a toy train) and from a different viewpoint (the car seen from the front or from above, a photo instead of the toy). Record these probes separately.
+7. **Use an acceptable-word list** ⚑. Before teaching, list every word that correctly names each part for this learner's family and region (tire or tyre and wheel for a car wheel; trunk or boot; faucet or tap). Any word on the list counts as correct when it fits the part pointed to, in speech, sign or device. A word that names a nearby part (saying "tire" for the hubcap) is recorded as not yet.
+8. **Add new sets,** keeping earlier parts in the mix.
 
 ## Prompting strategy
 
@@ -114,11 +116,12 @@ The learner names parts of things (wheel, tail, handle, roof) when you point to 
 ### Steps
 
 1. Point clearly to the part. Ask "What's this?"
-2. Wait. If they name it, praise and reward.
+2. Wait. If they name it with any word on your BCBA's list (wheel or tire; trunk or boot), praise and reward.
 3. If not, say the name for them to copy, or give a choice: "Is it a wheel, a door or a window?" Over time, wait longer before helping.
 4. Mix parts of the same object (wheel, door, window on one car) so they look at where you point. ⚑
 5. Use several versions of each part (different cars, a toy, a picture). ⚑
 6. Work in short mixed blocks (about 12 tries). Add new sets when one is learned.
+7. Sometimes check the part on a different thing or from a different side (a bike wheel, the car from the front, a photo). Write these down separately.
 
 ### If they get it wrong or don't respond
 

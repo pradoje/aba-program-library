@@ -72,6 +72,13 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/34868809/"
   role: Primary study
   summary: Eight parents of 3–5-year-olds with autism learned to teach a 10-step handwashing routine with forward chaining, a 2-s prompt delay, most-to-least prompting on the step being taught, guided completion of the remaining steps and a preferred toy only when the taught step was independent. Both live feedback and behavioral skills training got parents to accurate teaching that held up at home and over time; the paper reports caregiver accuracy rather than child progress.
+- authors: Centers for Disease Control and Prevention
+  year: 2026
+  title: About Handwashing / Hand Hygiene Frequently Asked Questions
+  journal: CDC Clean Hands (web page, accessed December 2026)
+  url: "https://www.cdc.gov/clean-hands/faq/"
+  role: Guideline
+  summary: "Public-health guidance: scrub for 20 seconds, and scrub all areas of the hands, including the palms, backs, between the fingers and under the fingernails. Cited for the scrub areas and duration, not as a test of this protocol."
 status: draft
 reviewedBy: pending
 reviewedDate: pending
@@ -92,10 +99,11 @@ The learner will wash and dry their hands on their own at natural times (after t
 4. **Choose a chaining method** ⚑:
    - **Total task chaining** (prompt every step each time), as in Griffen et al. (2024).
    - **Forward chaining** (Preas & Mathews, 2021): steps the learner already does on their own are "mastered" steps; the first step they cannot do is the **training step**; the adult guides the learner through every later step. When the training step is independent on 2 consecutive trials, the next step becomes the training step.
-5. **Optional model.** Show a short video or picture sequence of the steps right before washing (Campbell et al., 2015) ⚑.
+5. **Optional model.** Show a short video or picture sequence of the steps right before washing (Campbell et al., 2015) ⚑. A picture guide posted at the sink can also stay as a long-term support the learner uses on their own.
+   **Rub step: what and how long.** CDC guidance is to scrub the backs of the hands, between the fingers and under the nails for at least 20 seconds. Teach the learner to rub palms, backs, between the fingers and under the nails (scratching the soapy fingertips on the other palm). Pick a duration cue the learner finds comfortable: counting to 20 together, a short song or rhyme the learner likes, a quiet visual sand timer, or a picture count strip. Avoid loud alarms. The cue is a support, not a rule about which song to sing.
 6. **Run the routine at natural times**, several times a day. Each run is one trial. Make sure everyone who helps the learner wash (home and school) uses the same steps and prompts, because Griffen et al. (2024) suspected inconsistent help between sessions slowed learning.
 7. **Get attention, then give the instruction** ("Wash your hands") once the learner is looking at you or oriented to the sink.
-8. **Prompt each step** as needed (see Prompting strategy) and record the prompt level for each step.
+8. **Prompt each step** as needed (see Prompting strategy) and record the prompt level for each step. Record "independent with picture guide" as its own level, separate from both "fully independent" and any adult prompt: a learner who follows the posted pictures with no adult help is doing the step on their own with a support, which is a real outcome, but it is different from an adult pointing to the picture (a gestural prompt).
 9. **Reinforce** as described below.
 10. **Review data every few sessions.** If there is no progress after 3–4 sessions, change something (for example switch prompt order, add model prompts, check prerequisites or strengthen reinforcement) instead of continuing as is (Griffen et al., 2024) ⚑.
 11. **Fade supports.** Remove the picture sequence or video once steps are independent ⚑.
@@ -103,7 +111,7 @@ The learner will wash and dry their hands on their own at natural times (after t
 ## Prompting strategy
 
 Pick one prompt plan and write it down so every adult runs it the same way ⚑:
-- **Least-to-most with a 3-s wait** (Griffen et al., 2024): wait 3 s; if the learner has not started the step, give a gestural prompt (point to the faucet, soap), then partial physical, then full physical, until the step is done.
+- **Least-to-most with a 3-s wait** (Griffen et al., 2024): wait 3 s; if the learner has not started the step, give a gestural prompt (point to the faucet, soap), then partial physical, then full physical, until the step is done. Physical prompts are used only if the learner accepts touch; otherwise use a model on your own hands.
 - **Most-to-least with a 2-s delay** (Preas & Mathews, 2021): on the training step, wait 2 s, then guide the learner hand-over-hand. Once the step is mastered, fade the prompt to a gesture. On steps the learner already knows, wait 2 s, then gesture, then physical if needed. Guide the learner hand-over-hand through the steps not yet taught.
 Griffen et al. (2024) found least-to-most worked for only one of four children and suggest trying most-to-least or model prompts when a learner is not progressing ⚑.
 
@@ -146,13 +154,15 @@ The learner washes and dries their hands on their own at the right times (after 
 
 ### Steps
 
-The steps: turn on water, wet hands, get soap, rub hands (front, back, between fingers) for about 20 seconds ⚑, rinse, turn off water, dry hands, throw away or hang up the towel.
+The steps: turn on water, wet hands, get soap, rub hands (front, back, between fingers and under the nails) for about 20 seconds ⚑, rinse, turn off water, dry hands, throw away or hang up the towel.
+
+For the 20 seconds, use the cue your BCBA picked that the learner likes: counting to 20 together, a short song they like, or a quiet sand timer. No loud alarms.
 
 1. At a natural time, wait until they look at you or the sink. Say "Wash your hands."
 2. If used, show the picture sequence or video first.
-3. Go through each step. Write down for each one: on their own, or what help you gave.
+3. Go through each step. Write down for each one: on their own, on their own using the picture guide, or what help you gave. If you point to the picture, that counts as your help, not "on their own".
 4. Help the way your BCBA picked: ⚑
-   - **Little to more help:** wait 3 seconds. Point, then guide a little, then guide fully.
+   - **Little to more help:** wait 3 seconds. Point, then show on your own hands, then guide a little, then guide fully. Guide only if they are OK with touch.
    - **Or the "training step" way:** steps they know, they do alone. On the first step they can't do, wait 2 seconds, then guide hand over hand. Guide them through all later steps. When they do the training step alone 2 times in a row, the next step becomes the training step.
 5. Practice several times a day at natural times.
 6. Remove the pictures or video once steps are learned. ⚑

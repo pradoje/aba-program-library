@@ -24,7 +24,7 @@ materials:
 - Doll or figure, pictures of people, mirror
 - Preferred items for reinforcement
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: each body part named correctly without prompts on the first trial of 3 sessions in a row, on self and on at least one other person, doll or picture."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: each body part named correctly (speech, sign or device) without prompts on the first trial of 3 sessions in a row, on a doll and on a picture, and on the learner's own body only if the learner chooses to point to it. Touching anyone is never required."
 targets:
 - Early parts (eyes, nose, mouth, ears, hair, hands, feet, tummy)
 - Later parts (arm, leg, knee, elbow, shoulder, fingers, toes, teeth, chin, back) ⚑
@@ -67,6 +67,13 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/33047309/"
   role: Primary study
   summary: Children with autism learned to say how a touch felt and where ("That feels prickly on my tummy") when objects such as a feather or pinecone touched a body part out of their view, with no question asked. Teaching started with an immediate spoken model for 2 sessions, then a 5-s wait. All children learned the 9 taught sensation-plus-body-part phrases. They used them with new objects, less often with new body parts, and not with new sensations. Two children needed small changes (a spoken rule, or extra discrimination practice before sessions).
+- authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
+  year: 2016
+  title: Communication Bill of Rights
+  journal: American Speech-Language-Hearing Association (web page; first published in Brady et al., 2016, American Journal on Intellectual and Developmental Disabilities)
+  url: "https://www.asha.org/NJC/Communication-Bill-of-Rights/"
+  role: Guideline
+  summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
 status: draft
 reviewedBy: pending
 reviewedDate: pending
@@ -82,11 +89,13 @@ The learner will name body parts when they are pointed to on themselves, others,
 ## Teaching procedure
 
 1. **Choose 3–5 body parts per set,** starting with easy-to-see parts on the face and hands ⚑.
-2. **Baseline.** Point to each part (on the learner, then on you or a doll) and ask "What is it?" or simply point. Record with no feedback.
+2. **Baseline.** Point to each part on a doll or a picture and ask "What is it?" or simply point. Record with no feedback.
+   **Pictures and dolls are the default; touch needs permission** ⚑. Teach on dolls, pictures and figures first. The learner may point to their own body part if they want to; the adult points to their own body (not the learner's) if helpful. Never touch the learner's body, or ask them to touch anyone else, without asking first and getting a clear yes; a "no" is respected and is not an error. Private body parts are taught only on pictures or dolls, using the words the family prefers.
 3. **Teach in short mixed blocks** (about 12 trials), using the general naming steps from Naming Objects and Pictures (LaLonde et al., 2020; Leaf et al., 2016). A question such as "What is it?" can help some learners and slow others; test both if progress stalls (LaLonde et al., 2020).
-4. **Rotate where you point:** the learner's own body, your body, a doll, a picture, the mirror ⚑.
+4. **Rotate where you point:** a doll, a picture, the mirror, your own body, and the learner's body only if they point to it themselves ⚑.
 5. **Add new sets** once the first set is mastered; keep earlier parts in the mix.
-6. **Link to how it feels.** Once several body parts are known, the learner can use them in phrases about sensations, such as "That feels cold on my hand" (Rajagopal et al., 2021). See Telling How They Feel.
+6. **Teach a way to show where it hurts without the exact word** ⚑. Learners need to tell someone about pain or discomfort even when they don't know the name of the part. Teach them to point to the place on themselves, on a body-outline picture or doll, or to use a device page with a body outline, and to say or show "It hurts here." Practice this on its own, and always respond to it as real communication: if a learner shows discomfort, stop the lesson and tell the caregiver or BCBA.
+7. **Link to how it feels.** Once several body parts are known, the learner can use them in phrases about sensations, such as "That feels cold on my hand" (Rajagopal et al., 2021). See Telling How They Feel.
 
 ## Prompting strategy
 
@@ -119,18 +128,20 @@ The learner names body parts when you point to them on themselves, others, dolls
 ### Get ready
 
 - A doll, pictures of people, a mirror
+- A body-outline picture (or device page) for showing "it hurts here"
 - Your BCBA's set of 3–5 body parts (start with face and hands) ⚑
 - Preferred items, data sheet
 
 ### Steps
 
-1. Point to a body part and ask "What is it?" (or just point).
+1. Point to a body part on a doll or picture and ask "What is it?" (or just point). Don't touch their body. Ask before you touch them for any reason, and respect a no.
 2. Wait. If they name it, praise and reward.
 3. If not, say the name ("Nose") for them to copy. Over time, wait longer before helping.
 4. Some learners do better with a choice: "Is it nose, ear or mouth?"
 5. Mix the body parts in short blocks (about 12 tries).
-6. Point on different places: their body, your body, a doll, a picture, the mirror. ⚑
-7. Add new parts when a set is learned. Keep old ones in the mix.
+6. Point on different places: a doll, a picture, the mirror, your own body. They can point to their own body if they want to. ⚑
+7. Practice "It hurts here": they point to the spot on themselves, on the body picture or on their device. If they ever show you something really hurts, stop and tell the family or your BCBA.
+8. Add new parts when a set is learned. Keep old ones in the mix.
 
 ### If they get it wrong or don't respond
 
@@ -145,7 +156,7 @@ The learner names body parts when you point to them on themselves, others, dolls
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when each part is named right on the first try for 3 sessions in a row, on the learner and on another person, doll or picture.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when each part is named right on the first try for 3 sessions in a row, on a doll and on a picture.
 
 ## Notes for reviewers
 

@@ -25,7 +25,7 @@ materials:
 - 2–3 different examples of each item (different colors, sizes, brands) for generalization
 - Data sheet (trial-by-trial and probe), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: all trials correct and independent within 3 s in 2 consecutive 9-trial sessions (3 targets × 3 trials), as in Marchese et al. (2012), or 100% on mixed probes with neutral feedback across 3 consecutive days, as in Leaf et al. (2016). Then confirm on first-trial probes with the object alone (no question), with a second instructor and with at least two untaught examples of each item."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: all trials correct and independent within the learner's response window (see step 5) in 2 consecutive 9-trial sessions (3 targets × 3 trials), adapted from Marchese et al. (2012), who used 3 s for spoken answers; or 100% on mixed probes with neutral feedback across 3 consecutive days, as in Leaf et al. (2016). Then confirm on first-trial probes with the object alone (no question), with a second instructor and with at least two untaught examples of each item. Accuracy and response time are recorded and reported separately."
 targets:
 - Familiar foods and drinks (e.g., apple, milk, cookie)
 - Toys (e.g., ball, car, blocks, bubbles)
@@ -87,10 +87,12 @@ The learner will say (or sign) the name of common objects, pictures and familiar
 ## Teaching procedure
 
 1. **Pick a small target set.** Start with about 3 items the learner sees often and that sound different from each other (e.g., *ball*, *shoe*, *apple*). Marchese et al. (2012) taught sets of 3 and accepted close approximations (e.g., "ook" for *book*) for a child with limited speech ⚑.
-2. **Baseline probe.** Hold up each item and wait 3 s, with no question and no prompts. Praise a correct name; otherwise remove the item and move on. Run 9-trial sessions (each item 3 times, mixed).
+2. **Baseline probe.** Hold up each item and wait for the learner's response window (see step 5), with no question and no prompts. Praise a correct name; otherwise remove the item and move on. Run 9-trial sessions (each item 3 times, mixed).
 3. **Find a reinforcer.** Run a short preference assessment. At the start of each session, let the learner pick one of their top 2–3 items to work for.
 4. **Decide whether to add a question.** Marchese et al. (2012) found that presenting the object alone vs. the object plus "What is this?" worked better for different children. Pick one for each learner and watch for the learner repeating the question ("What is this? Hat"); if that happens, drop or reduce the question ⚑. Test mastery with the object alone so naming does not depend on the question. A replication (LaLonde et al., 2020) found the question helped two of three younger learners and helped all three keep the names a month later. If you have no reason to choose either, starting with the question is reasonable ⚑.
-5. **Present the item.** Hold up the object or picture, wait for attention, and give the learner 3 s to name it.
+5. **Present the item.** Hold up the object or picture, wait for attention, and give the learner their response window to name it.
+   **Set the response window by how the learner communicates** ⚑. The 3 s in Marchese et al. (2012) was for spoken answers. A learner who signs, uses a picture board or navigates a device to find a word, or who needs time to move because of motor differences, needs a longer window, set by the BCBA from how long the learner takes to make a known response in that mode (for example, the time to find a well-known word on their device, plus a margin). Do not count slow access as a naming error.
+   **Record accuracy and response time separately.** Score whether the answer was correct, and, separately, about how long it took. Report both: a learner who is correct but slow is correct, and response speed is a separate goal if the team chooses one.
 6. **Prompt as needed** (see Prompting strategy).
 7. **Reinforce** correct naming right away (see Reinforcement).
 8. **Mix trials.** Rotate targets and intersperse mastered items so the answer is not predictable.
@@ -108,8 +110,8 @@ Two prompt types worked equally well in Leaf et al. (2016). Pick one for each le
 
 ## Error correction
 
-1. After an error or no response within 3 s, model the full name right away ("Say 'bear'").
-2. Wait up to 3 s for the learner to repeat it. If they do, acknowledge it neutrally ("That's right, it's a bear") with no preferred item, as in Marchese et al. (2012). If not, end the trial after that one prompt.
+1. After an error or no response within the response window, model the full name right away ("Say 'bear'", or show the sign or device location).
+2. Wait up to the response window for the learner to repeat it. If they do, acknowledge it neutrally ("That's right, it's a bear") with no preferred item, as in Marchese et al. (2012). If not, end the trial after that one prompt.
 3. Optional ⚑: present a transfer trial (the same item again without a prompt). Marchese et al. (2012) did not use one.
 4. Move on with a mixed trial and return to the missed item later in the session.
 
@@ -147,7 +149,7 @@ The learner says (or signs) the names of everyday things, pictures and familiar 
 ### Steps
 
 1. Hold up the item. Wait for them to look. Ask the question (if your BCBA said to).
-2. Give 3 seconds to name it.
+2. Give them the time your BCBA set for how they communicate (about 3 seconds for talking; longer for signing, pictures or a device). Write down if they were right, and separately, if they were slow.
 3. Right on their own: big praise. Give the preferred item about every 3rd right answer. ⚑
 4. If they need help, use the help your BCBA picked:
    - Say the word ("Ball"), then just the first sound ("Ba…"), then no help.
@@ -161,7 +163,7 @@ The learner says (or signs) the names of everyday things, pictures and familiar 
 ### If they get it wrong or don't respond
 
 1. Say the full name right away: "Say 'bear.'"
-2. Wait up to 3 seconds. If they repeat it, say calmly "That's right, it's a bear." No preferred item.
+2. Wait up to the same time. If they repeat it, say calmly "That's right, it's a bear." No preferred item.
 3. Move on, and ask that item again later in the session.
 
 ### Rewards
@@ -172,7 +174,7 @@ The learner says (or signs) the names of everyday things, pictures and familiar 
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner names all items right within 3 seconds for 2 sessions, then with the item alone, a new adult and new versions.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner names all items right within their response time for 2 sessions, then with the item alone, a new adult and new versions.
 
 ## Notes for reviewers
 

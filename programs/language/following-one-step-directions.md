@@ -143,8 +143,8 @@ The learner understands and follows simple one-step directions ("Clap", "Get you
 ### If they get it wrong or don't respond
 
 1. No response after 10 seconds: go to the next help step.
-3. A clear "no" is not a mistake. Write "declined" and move on.
-2. Starts before you finish talking, or does several actions: the directions may be too alike. Tell your BCBA.
+2. A clear "no" is not a mistake. Write "declined" and move on.
+3. Starts before you finish talking, or does several actions: the directions may be too alike. Tell your BCBA.
 
 ### Rewards
 

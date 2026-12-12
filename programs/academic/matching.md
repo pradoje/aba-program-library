@@ -1,6 +1,8 @@
 ---
 id: prog-matching-001
-title: Matching (Identical Objects and Pictures)
+title: Matching (Identical, then Similar Items)
+formerTitles:
+- Matching (Identical Objects and Pictures)
 slug: matching
 domain: Academic
 subsection: Matching & sorting
@@ -10,7 +12,7 @@ assessmentTags:
 - tool: VB-MAPP
   area: VP-MTS
   level: 1-2
-summary: Teaches the learner to match identical objects and pictures by placing an item with the one that is the same, starting with few choices and moving to larger arrays, then to similar (not identical) items.
+summary: "Teaches the learner to match identical objects and pictures by placing an item with the one that is the same, starting with few choices and moving to larger arrays. Matching similar (not identical) items is a separate, later goal with its own data and mastery."
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Sits at a table and attends to materials for short teaching trials
@@ -23,7 +25,7 @@ materials:
 - Mat or tray to hold the comparison items
 - Data sheet (trial-by-trial and probe), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: at least 90% independent correct in mixed (not blocked) sessions of about 10 trials, across 2–3 consecutive sessions, with at least 3 comparison items in random positions and at least two instructors. Slocum et al. (2012) used 90% or better across 6 consecutive blocked sessions, then confirmed accuracy in mixed sessions. Final check: correct first-try matches with new, untaught items."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner, separately for each goal. Draft suggestion pending review. Goal A, identical matching: at least 90% independent correct (for example, at least 9 of 10) in mixed (not blocked) sessions of about 10 trials, across 2–3 consecutive sessions, with at least 3 comparison items in random positions and at least two instructors, then correct first-try matches with new identical sets. Slocum et al. (2012) used 90% or better across 6 consecutive blocked sessions, then confirmed accuracy in mixed sessions. Goal B, similar-item matching: the same criterion, measured only on trials where sample and match are different examples (for example, two different red cups). Success on identical cards never counts toward Goal B."
 targets:
 - Object to identical object
 - Picture to identical picture
@@ -67,7 +69,7 @@ version: "0.1"
 
 ## Goal
 
-The learner will match an object or picture to the identical one in an array of several choices, and later match similar items, across new materials, instructors and settings.
+Goal A: the learner will match an object or picture to the identical one in an array of several choices, across new materials, instructors and settings. Goal B (separate, later): the learner will match items that are the same kind but not identical (two different spoons, a photo and a drawing of a dog).
 
 ## Teaching procedure
 
@@ -78,7 +80,8 @@ The learner will match an object or picture to the identical one in an array of 
 5. **Mixed-trial teaching.** As in baseline, but praise and give a small preferred item after correct matches, and guide the learner to the correct match after an error or no response within 5 s (see Error correction).
 6. **Switch to blocked trials if mixed trials stall** (Slocum et al., 2012). Use the same sample for all trials in a session and alternate samples between sessions. Watch for "always picking the same item"; blocked trials broke that pattern. Check that the first trial of each blocked session is correct, since later trials can be correct just from copying the earlier prompt.
 7. **Return to mixed trials** after blocked sessions are accurate. Try a short mixed probe before planning a gradual fade of block size; in Slocum et al. (2012), fading was not needed.
-8. **Increase difficulty in steps:** more items in the array, more similar-looking items, objects to pictures, then non-identical matching ⚑.
+8. **Increase difficulty in steps within Goal A:** more items in the array, more similar-looking distractors, objects to pictures ⚑.
+   **Goal B is a new goal** ⚑. Start a new data sheet headed "Goal B: similar items" with its own baseline. On Goal B trials the sample and the correct match are different examples of the same thing. Do not mix identical trials into Goal B data, and do not carry Goal A percentages over: a learner who matches identical cards perfectly may still need to learn Goal B from the start.
 9. **Keep the layout stable when changing format.** Kelly et al. (1998) found a child who matched well on a screen failed at the table until the table layout matched the screen. When moving between formats (tablet, table, floor), change one thing at a time ⚑.
 10. **Check new items regularly.** Teach several sets; matching new items on the first try usually needs many taught examples (Slocum et al., 2012).
 
@@ -133,6 +136,7 @@ The learner matches an object or picture to the same one from a group of choices
 5. Run about 10 tries per session. Don't show the same sample more than 3 times in a row.
 6. If they keep picking the same item or spot, tell your BCBA. They may switch to using the same sample for a whole session, then go back to mixing.
 7. Make it harder step by step: more choices, items that look more alike, objects to pictures. ⚑
+   Matching items that are similar but not the same (two different spoons) is a separate goal. Your BCBA gives you a new data sheet for it. Don't count same-item matches on that sheet.
 8. When moving between table, floor and tablet, change only one thing at a time. ⚑
 9. Check new items often.
 
@@ -150,7 +154,7 @@ The learner matches an object or picture to the same one from a group of choices
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets about 90% right on their own with 3 or more choices for 2–3 sessions with 2 adults, and matches new items on the first try.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets about 9 of 10 right on their own with 3 or more choices for 2–3 sessions with 2 adults, and matches new items on the first try. Same-item matching and similar-item matching are checked separately.
 
 ## Notes for reviewers
 

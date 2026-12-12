@@ -73,15 +73,16 @@ If the learner gets separated from their caregiver in a store or other public pl
 
 ## Teaching procedure
 
-1. **Plan safety** ⚑. During every practice and check, one or two helpers the learner doesn't notice keep the learner in sight (Bergstrom et al., 2012). Avoid areas with things the learner loves (toys, video games), which compete with the skill (Bergstrom et al., 2012).
+1. **Plan safety** ⚑. During every practice, a named adult keeps the learner in sight at all times and close enough to reach them quickly; write down who that is before each session. The caregiver comes back immediately if the learner is upset, heads for an exit, a parking lot or a street, or if anything unsafe happens. Agree a way for the learner to signal for help that works for them (calling out, an "I'm lost" card, a device message, or a wristband or card with the caregiver's number that the family fills in) and keep it on the learner in every practice. Avoid areas with things the learner loves (toys, video games), which compete with the skill (Bergstrom et al., 2012).
+   **Planned role-play is the default.** The learner is told it is practice ("Let's practice what to do if you get lost"). Bergstrom et al. (2012) used hidden safety observers and checks the child did not know were tests; that is the study procedure, described in Sources. An unannounced check is used only if the BCBA and the family decide on it in writing for this learner, with the same continuous supervision and immediate reunion.
 2. **Pick the rules with the family** ⚑ (Bergstrom et al., 2012): (a) "If you get lost, yell 'Mom!' or 'Dad!'" (b) "If that doesn't work, find a worker." (c) "Tell the worker 'I'm lost.'" Teach the learner how to spot a worker in each store (uniform, vest, name tag, at the register) ⚑.
-3. **Baseline checks where the learner does not know it is a test** (Bergstrom et al., 2012). In a store, the parent gives the learner a small task ("Go pick out a toothbrush and come back"), then quietly moves out of sight. Watch from a distance for up to 5 minutes and score: called out (1), went to a worker (1), told them "I'm lost" (1). Finding a worker and saying "I'm lost" counts as 3 even without calling out. Then the parent returns calmly.
+3. **Baseline with a planned role-play.** Tell the learner you are going to practice. In a store, the parent steps a short way off (still watched by the named adult), and the adult asks "Pretend you can't find Mom. What do you do?" Score: called out (1), went to a worker (1), told them "I'm lost" or showed the card (1). Finding a worker and saying "I'm lost" counts as 3 even without calling out. The parent returns as soon as the trial ends, or at once if the learner is upset. Bergstrom et al. (2012) instead had the parent quietly move out of sight for up to 5 minutes without the child knowing.
 4. **Review the rules before each training trial** (Bergstrom et al., 2012). Have the learner say them back if they can.
 5. **Role-play in the real store** (Bergstrom et al., 2012). While the learner looks at something, the parent quietly walks away. The therapist says, "Oh no! Where's Mom? Uh-oh, we're lost. What should you do?"
 6. **Prompt from least to most** (Bergstrom et al., 2012): first ask "What are you supposed to do first (next)?"; if that doesn't work, ask about a wrong choice ("Should you leave the store?" "Should you just stand here?"); if that doesn't work, tell them ("Yell 'Mom!'" "Go find a worker").
 7. **Praise after the learner tells the worker** they are lost (Bergstrom et al., 2012). Tell store staff about practice trials ahead of time, if possible ⚑.
-8. **Fade the trainer** (Bergstrom et al., 2012). After 1–2 trials without help, run a trial where the learner knows they will "get lost" but the therapist is not with them; the therapist watches from afar and praises afterward.
-9. **Check in new stores** without warning, as in baseline (Bergstrom et al., 2012). If the learner misses a step, run one more training trial in that store, then check again.
+8. **Fade the trainer** (Bergstrom et al., 2012). After 1–2 trials without help, run a trial where the learner knows they will "get lost" but the therapist is not right beside them; the named adult still keeps them in sight, and the therapist praises afterward.
+9. **Check in new stores** with a planned role-play. If the learner misses a step, run one more training trial in that store, then check again. Bergstrom et al. (2012) checked new stores without warning.
 10. **Add the next steps** ⚑: stay with the worker, answer "What's your name?" and "What's your mom's name?" (see Personal safety information), and practice in other places (park, mall, library).
 11. **Check again later** (Baruni & Miltenberger, 2022) at 1 and 3 months and beyond; parents can run the checks with the BCBA's plan ⚑.
 
@@ -89,15 +90,15 @@ If the learner gets separated from their caregiver in a store or other public pl
 
 - **Rule review** before each trial (Bergstrom et al., 2012).
 - **Least-to-most spoken prompts:** "What do you do first?" → a question about a wrong choice → a direct instruction (Bergstrom et al., 2012).
-- No prompts during checks. If the learner does nothing for 5 minutes in a check, an adult approaches and asks "Are you lost? What are you supposed to do?" (Bergstrom et al., 2012).
+- No prompts during checks. If the learner does nothing for about a minute, or sooner if they seem worried, an adult approaches and asks "What are you supposed to do?" (Bergstrom et al., 2012, waited up to 5 minutes).
 - For learners who do not speak: guide them to hand the "I'm lost" card to a worker and fade the guidance ⚑.
 
 ## Error correction
 
-1. **Stands still or keeps shopping:** in training, use the next prompt level; in a check, wait up to 5 minutes, then prompt and schedule another training trial (Bergstrom et al., 2012).
+1. **Stands still or keeps shopping:** in training, use the next prompt level; in a check, prompt after about a minute and schedule another training trial.
 2. **Leaves the store or goes to a shopper instead of a worker:** stop them safely, go back to the rules, and practice spotting workers ⚑.
 3. **Gets distracted by something they like:** move practice away from favorite items, then add them back gradually (Bergstrom et al., 2012 needed one extra session when a child played a video game instead).
-4. **Seems upset when "lost":** the caregiver returns right away; tell the BCBA ⚑ (Bergstrom et al., 2012 saw no distress).
+4. **Seems upset when "lost":** the caregiver returns right away and the trial ends; tell the BCBA ⚑ (Bergstrom et al., 2012 saw no distress in their three children, which does not mean a given learner will not be upset).
 
 ## Reinforcement
 
@@ -111,7 +112,7 @@ If the learner gets separated from their caregiver in a store or other public pl
 - Other public places (mall, park, library, airport) ⚑
 - Different caregivers
 - No trainer present (Bergstrom et al., 2012)
-- Checks where the learner does not know it is a test, at 1 and 3 months and later intervals the BCBA sets ⚑
+- Planned role-play checks at 1 and 3 months and later intervals the BCBA sets; unannounced checks only by written BCBA and family decision ⚑
 
 ## Simplified protocol
 
@@ -122,19 +123,19 @@ If the learner can't find their parent in a store, they call out "Mom!" or "Dad!
 ### Get ready
 
 - A store the family uses
-- A helper to watch the learner from a distance the whole time ⚑
-- The "I'm lost" card, if the learner doesn't talk
+- A named adult who keeps the learner in sight and close enough to reach them the whole time ⚑
+- Their way to ask for help: the "I'm lost" card, their device, or a card or wristband with the number the family fills in
 - Data sheet
 
 ### Steps
 
-1. Before each practice, go over the rules: "Yell 'Mom!' If that doesn't work, find a worker. Tell the worker 'I'm lost.'"
+1. Tell them it is practice. Before each practice, go over the rules: "Yell 'Mom!' If that doesn't work, find a worker. Tell the worker 'I'm lost.'"
 2. Show them how to spot a worker (vest, name tag, at the register).
-3. While the learner looks at something, the parent quietly walks away.
+3. The parent steps a short way off. The named adult always keeps the learner in sight. If the learner gets upset or heads for an exit or the parking lot, the parent comes back right away and practice stops.
 4. Say, "Oh no! Where's Mom? What should you do?"
 5. If they don't know, ask "What do you do first?" Then ask "Should you leave the store?" If they still don't know, tell them what to do.
 6. When they tell a worker "I'm lost," praise them. The parent comes back.
-7. Later, practice without you right next to them. Watch from far away.
+7. Later, practice without you right next to them. Someone still keeps them in sight the whole time.
 8. Write down which steps they did.
 
 ### If they get it wrong or don't respond
@@ -142,7 +143,8 @@ If the learner can't find their parent in a store, they call out "Mom!" or "Dad!
 1. Doesn't do anything: use the next hint ("What do you do first?").
 2. Goes toward the exit or to a shopper: stop them safely and go over the rules again.
 3. Gets distracted by toys or games: practice in a different part of the store.
-4. Seems upset: the parent comes back right away. Tell your BCBA. ⚑
+4. Seems upset: the parent comes back right away and practice stops. Tell your BCBA. ⚑
+5. Never run a surprise "lost" test unless your BCBA gives you the family's written plan for it.
 
 ### Rewards
 

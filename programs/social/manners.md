@@ -23,14 +23,14 @@ materials:
 - Small treats, praise and other rewards
 - Role-play situations (asking an adult who is busy, borrowing an item, bumping into someone)
 - Data sheet or app
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: says the target phrase without a model in 80% or more of chances for 3 sessions in a row (Matson et al., 1990, used 80% across 3 sessions before thinning food), with untrained items and people."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: uses the family's chosen courtesy phrase (in speech, sign or device) without a model in at least 80% of practice chances for 3 sessions in a row (for example, at least 8 of 10), with untrained items and people (Matson et al., 1990, used 80% across 3 sessions before thinning food). Requests are always honored when the item is available, whether or not a courtesy phrase is used; the phrase is scored separately and never decides whether the learner gets the item."
 targets:
-- "Says \"(item), please\" when asking for something"
-- "Says \"thank you\" when given something or paid a compliment"
+- "Adds the family's chosen courtesy word to a request (for example \"please\") ⚑"
+- "Says or signs \"thank you\" when given something or paid a compliment"
 - "Says \"you're welcome\" when thanked"
 - "Says \"excuse me\" or \"Do you have a minute?\" before interrupting someone who is busy"
 - "Says \"thank you for your help\" when ending a request for help"
-- "Says \"sorry\" after bumping into someone or making a mistake that affects them ⚑"
+- "After bumping into someone or causing a problem, makes a repair: checks they are OK, helps fix it, gives it back, or says sorry ⚑"
 sources:
 - authors: Matson, J. L., Sevin, J. A., Fridley, D., & Love, S. R.
   year: 1990
@@ -69,6 +69,13 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/28500642/"
   role: Primary study
   summary: Two teenagers and one 8-year-old with autism, all in regular classes, were taught conversation skills chosen from a direct assessment and parent input. Skills included following a new topic with two related turns, changing the topic when the partner looked bored, and saying "thank you" after a compliment. Teaching was behavioral skills training (reason, models of right and wrong responses, 10-trial role play), then real conversations in which a printed card showing the skill was held up after a miss. Two participants also needed rewards for correct responses. Skills reached high levels with the trainer and generally carried over to new adults and, for the child, a new peer. Gains lasted up to 4 months.
+- authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
+  year: 2016
+  title: Communication Bill of Rights
+  journal: American Speech-Language-Hearing Association (web page; first published in Brady et al., 2016, American Journal on Intellectual and Developmental Disabilities)
+  url: "https://www.asha.org/NJC/Communication-Bill-of-Rights/"
+  role: Guideline
+  summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
 status: draft
 reviewedBy: pending
 reviewedDate: pending
@@ -83,30 +90,31 @@ The learner will use polite words (please, thank you, you're welcome, excuse me,
 
 ## Teaching procedure
 
-1. **Pick targets and situations.** Choose the phrases that matter most to the family and setting. Write down the moment that calls for each (shown an item, handed an item, thanked, someone busy, paid a compliment) (Matson et al., 1990; Hood et al., 2017).
+1. **Pick targets and situations.** Choose the phrases, and the exact words, that matter most to the family and setting (for example "please" or "may I", "thank you" or "thanks", in the family's language). Write down the moment that calls for each (shown an item, handed an item, thanked, someone busy, paid a compliment) (Matson et al., 1990; Hood et al., 2017).
 2. **Baseline.** Set up each moment and wait 10 s without a model. Record whether the learner says the phrase on their own (Matson et al., 1990).
-3. **Early speakers: teach please with time delay.** Hold up a liked item. After 2 s, model "(item), please". Give the item, a small treat and praise for an imitation or an unprompted phrase. After 2 sessions with 4 of 5 correct, wait 2 s longer before the model, up to 10 s (Matson et al., 1990).
-4. **Teach thank you, then you're welcome, the same way.** Hand the learner an item and model "thank you" after the delay. Then ask for an item back, say "thank you", and model "you're welcome". Teach one phrase at a time (Matson et al., 1990).
+3. **Requests are honored first; courtesy words are modeled separately** ⚑. When the learner asks for an available item in any clear way (word, sign, picture, device, point), give it. Do not hold an item back until "please" is said. Then, or in a separate short practice game, model the family's phrase ("Ball, please") and praise an imitation or an unprompted phrase. If the item is not available, acknowledge the request and say when it can happen or offer a choice. In Matson et al. (1990), the adult held up a liked item, modeled "(item), please" after a 2-s delay (increased by 2 s after 2 sessions with 4 of 5 correct, up to 10 s), and gave the item only after the phrase; that is the study procedure, described in Sources.
+4. **Teach thank you, then you're welcome.** Hand the learner an item and model "thank you" after a short wait; the item is theirs either way. Then ask for an item back, say "thank you", and model "you're welcome". Teach one phrase at a time (Matson et al., 1990).
 5. **Older learners: teach with cue sheets.** Before a real or role-play task (asking for help, borrowing, passing on a message), have the learner read a short sheet listing the steps, such as "Say 'Do you have a minute?'" and "Say 'Thank you for your time' when you leave" (Yamamoto & Isawa, 2020).
 6. **Give feedback after each task.** Show the learner a mark for each step (done well, or needs work) right after the task (Yamamoto & Isawa, 2020).
-7. **Teach thank you for compliments with role play.** Give a reason, show right and wrong examples, then practice 10 trials. In real conversation, give compliments and hold up a "Say thank you" card after a miss (Hood et al., 2017).
-8. **Fade.** Thin food rewards once the learner uses a phrase in 80% of chances for 3 sessions (Matson et al., 1990). Remove the sheets and feedback, and vary tasks and people (Yamamoto & Isawa, 2020).
+7. **Teach repair as well as "sorry"** ⚑. After the learner bumps into someone, breaks or takes something, or upsets someone, a genuine repair counts as fully as a scripted apology: checking "Are you OK?", helping pick things up or fix it, giving the item back, or getting help. Teach these with short role plays, and do not require a learner to say "sorry" when they do not mean it or do not understand what happened; talk it through instead.
+8. **Teach thank you for compliments with role play.** Give a reason, show right and wrong examples, then practice 10 trials. In real conversation, give compliments and hold up a "Say thank you" card after a miss (Hood et al., 2017).
+9. **Fade.** Thin food rewards once the learner uses a phrase in 80% of chances for 3 sessions (Matson et al., 1990). Remove the sheets and feedback, and vary tasks and people (Yamamoto & Isawa, 2020).
 
 ## Prompting strategy
 
-- Graduated time delay with a full spoken model: 2 s, then 4, 6, 8, 10 s (Matson et al., 1990).
+- A model of the courtesy phrase after (or apart from) honoring the request; in practice games, graduated time delay with a full spoken model: 2 s, then 4, 6, 8, 10 s (Matson et al., 1990).
 - A written step sheet read before the task (Yamamoto & Isawa, 2020).
 - A printed card held up after a miss in conversation (Hood et al., 2017).
 
 ## Error correction
 
-- No phrase before the model: give the model; reinforce the imitation but score it as prompted (Matson et al., 1990).
-- Reaching or grabbing for the item: hold it until the end of the wait, then model (Matson et al., 1990).
+- No phrase before the model: still honor the request; give the model and score the phrase as prompted.
+- Reaching or grabbing for an available item: treat reaching as a request and give it, then model the words; if grabbing from a person, model asking. Matson et al. (1990) held the item until the end of the wait.
 - Missed phrase in a role-play task: mark it "needs work" on the feedback sheet and practice again in the next task (Yamamoto & Isawa, 2020).
 
 ## Reinforcement
 
-- The requested item, a small treat and praise, with food thinned to an intermittent schedule (Matson et al., 1990).
+- Praise for the courtesy phrase (the requested item is given anyway). Matson et al. (1990) gave the item, a small treat and praise after the phrase, with food thinned to an intermittent schedule.
 - If a learner does not improve after several trials, add a second, stronger reward; Matson et al. (1990) added a picture book for one child.
 - Positive marks on the feedback sheet (Yamamoto & Isawa, 2020).
 - Break time or tokens if needed (Hood et al., 2017).
@@ -135,24 +143,27 @@ The learner uses polite words (please, thank you, you're welcome, excuse me, sor
 
 ### Steps
 
-1. Teach one phrase at a time, in the order your BCBA picked.
-2. **Please:** hold up an item they like. Wait 2 seconds, then say "Ball, please" for them to copy. Give the item, a small treat and praise.
-3. After 2 sessions with 4 of 5 right, wait 2 seconds longer before saying it, up to 10 seconds.
-4. **Thank you:** hand them something and say "thank you" for them to copy after the wait.
+When they ask for something you have, in any way (word, sign, picture, device, pointing), give it. Never hold it back until they say "please". If you don't have it, tell them and offer a choice or say when.
+
+1. Teach one phrase at a time, in the words the family picked.
+2. **Please:** after you give the item, or in a short practice game, say "Ball, please" for them to copy. Praise when they copy it or say it on their own.
+3. In practice games, after 2 sessions with 4 of 5 right, wait 2 seconds longer before saying it, up to 10 seconds.
+4. **Thank you:** hand them something and say "thank you" for them to copy after a short wait. The item is theirs either way.
 5. **You're welcome:** ask for an item back, say "thank you", then say "you're welcome" for them to copy.
 6. **Older learners:** before a task (asking for help, borrowing), they read the cue sheet ("Say 'Do you have a minute?'", "Say 'Thank you for your time'"). Right after, show a mark for each step: done well or needs work.
 7. **Thank you for compliments:** give a reason, show right and wrong examples, practice 10 tries. In real talk, give compliments and hold up a "Say thank you" card after a miss.
-8. Once a phrase is used about 80% of the time for 3 sessions, give treats less often. Remove the sheets and vary people and tasks.
+8. **Fixing a problem:** if they bump someone or knock something over, helping fix it, giving it back or asking "Are you OK?" counts as much as "sorry". Don't make them say sorry if they don't mean it; talk about what happened instead.
+9. Once a phrase is used about 80% of the time for 3 sessions, give treats less often. Remove the sheets and vary people and tasks.
 
 ### If they get it wrong or don't respond
 
-1. No phrase before you say it: say it. Reward the copy, but count it as helped.
-2. Reaches or grabs: hold the item until the wait is over, then say the phrase.
+1. No phrase before you say it: still give them what they asked for. Then say the phrase for them to copy, and count it as helped.
+2. Reaches for something you can give: give it, then say the words. Grabs from a person: show them how to ask.
 3. Missed phrase in role play: mark "needs work" and practice it next time.
 
 ### Rewards
 
-- The item, a small treat and praise; treats given less often over time
+- Praise for the polite word (they get the item either way); treats given less often over time
 - Your BCBA may add a stronger reward if there's no progress
 - Good marks on the feedback sheet, break time or tokens
 

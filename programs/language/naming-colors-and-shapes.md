@@ -13,7 +13,7 @@ assessmentTags:
 - tool: Vineland-3
   domain: Communication
   subdomain: Expressive
-summary: Teaches the learner to name colors and basic shapes, and then to combine them ("red triangle", "blue car") so that untaught combinations come for free.
+summary: "Teaches the learner to name colors and basic shapes, and then to combine them (\"red triangle\", \"blue car\"), and tests whether untaught combinations appear without direct teaching."
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Names common objects (see Naming Objects and Pictures)
@@ -76,7 +76,9 @@ The learner will name colors and shapes of pictures and objects, and will name b
 2. **Plan a 3 × 3 grid.** Colors on one side, shapes on the other. The 3 diagonal cells (e.g., red triangle, blue circle, yellow square) are taught; the other 6 are tests. Plan 1–2 extra grids with different colors and shapes to test spread.
 3. **Baseline every cell.** Show each card once, ask "What is it?", wait 5 s, give neutral feedback ("Okay"). Mix in 1–2 easy known tasks between probes and reinforce those (Frampton et al., 2019).
 4. **Teach the diagonal.** 9-trial sessions: each diagonal card 3 times, mixed. Allow 3 s for an answer. Reinforce correct answers with praise and the chosen item.
-5. **Re-test all grids** with no prompts or feedback. If the untaught cells are not yet correct, run booster sessions on the same diagonal and test again (Frampton et al., 2019).
+5. **Re-test all grids** with no prompts or feedback, and record each untaught cell separately. Untaught combinations may or may not appear for a given learner; this is something to test, not to assume. If the untaught cells are not yet correct, run booster sessions on the same diagonal and test again, or teach those cells directly (Frampton et al., 2019).
+   **Vary the examples.** Use different sizes, materials and shades of each color and shape (a light and a dark blue, a big and a small triangle, a paper and a wooden one), so the learner names the feature, not one card.
+   **Decide what "What is it?" asks for, before scoring** ⚑. "What is it?" is a general question; "Triangle", "Red" and "Red triangle" are all true answers. On single-feature cards, any correct name counts. In the combination phase, either ask a question that asks for both ("What color and shape?" or "Tell me about it") or count a single correct feature as partially correct (record it as "partial", not as wrong). Write the rule on the data sheet so every adult scores the same way.
 6. **If the learner struggles to combine,** try teaching the single words and the combinations in the same session: ask for the color, then the object, then both ("What color?" → "What is it?" → "What is it?" for the whole) (Bergmann et al., 2022 "simultaneous" arrangement) ⚑.
 7. **Move to objects** (colored blocks, cars, cups) and to everyday colors ("Your shirt is ___") ⚑.
 
@@ -123,11 +125,12 @@ The learner names colors and shapes, and both together ("red triangle", "blue ca
 
 1. First teach single colors and shapes. Show a color card or shape card and ask "What is it?"
 2. Then teach the color-shape cards your BCBA marked. Each card 3 times in 9 tries, mixed.
-3. Show the card, ask "What is it?" Give 3 seconds.
-4. Right answer ("Red triangle"): praise and give the preferred item.
-5. Test all the cards with no help and no feedback. If the untaught ones aren't right yet, do more practice on the taught ones and test again.
-6. If combining is hard, ask in a row: "What color?", "What is it?", then "What is it?" for the whole. ⚑
-7. Later, use objects and everyday colors ("Your shirt is ___"). ⚑
+3. Show the card and ask the question on your BCBA's sheet ("What color and shape?" or "What is it?"). Give 3 seconds.
+4. Right answer ("Red triangle"): praise and give the preferred item. If they name only one part ("Triangle") and you asked "What is it?", write "partial", not wrong, and ask "What color?"
+5. Test all the cards with no help and no feedback. Mark each untaught card right or not yet; they may or may not come on their own. If they aren't right yet, your BCBA will add practice or teach them directly.
+6. Use different shades, sizes and materials (light and dark blue, big and small triangles).
+7. If combining is hard, ask in a row: "What color?", "What is it?", then "What is it?" for the whole. ⚑
+8. Later, use objects and everyday colors ("Your shirt is ___"). ⚑
 
 ### If they get it wrong or don't respond
 
