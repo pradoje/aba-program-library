@@ -111,12 +111,17 @@ The learner will (a) respond correctly as a listener to instructions with first-
 4. **Run 12-trial sessions: 6 listener and 6 speaker, mixed.** Randomize the order so the same trial never comes up more than twice in a row, and switch item positions at least twice per session (Morgenstern et al., 2019). Mixing listener and speaker trials is the main difference from common practice. The authors think it helps the learner tell the two apart, but they did not test this directly ⚑.
    - **Listener trial:** an instruction with the target pronoun, such as asking the learner to touch or match the one that is *mine* or *yours*, or the one *I* or *you* get. The learner touches or matches the right item.
    - **Speaker trial:** ask the learner to tell which one is yours, the learner's, on you, or on them. The learner answers in a full sentence from their own point of view (e.g., "The watch is **yours**", "The backpack is **mine**", "**I** get the cup", "The car is on **me**").
-5. **Start errorless.** For the first 2 sessions of each pair, prompt every trial right away (0-s delay) and praise the prompted answer (see Prompting strategy).
-6. **Then use a 3-s delay.** Give the instruction and wait 3 s. Praise correct answers and correct errors as described below.
-7. **Avoid pronouns in your feedback.** Say "Nice!" or "That's right", not "Yes, that's yours", so the feedback doesn't model the wrong perspective (Morgenstern et al., 2019) ⚑.
-8. **Move to the next pair** when the current pair meets mastery. Keep probing mastered pairs to check maintenance.
-9. **Probe generalization** with new materials, a different adult and a different room (the learner in Morgenstern et al. moved from the kitchen table to the couch). Then build in chances during play, snack and routines.
-10. **Plan the next steps.** The authors warn that this teaching may not carry over to sentences with two pronouns (e.g., "Can you give me my ___?"). It is one step in a longer pronoun curriculum. They taught pronouns as tacts and expected use in requests to follow with little extra teaching. Check for that and teach it directly if needed ⚑.
+5. **Label every data row with speaker, addressee and owner** ⚑. Mixed sessions are only readable if each row says who is talking, who they are talking to, and who owns the item. A scored example, with the learner's own backpack on the table:
+   - Row 1, listener trial. Speaker: adult. Addressee: learner. Owner: learner. Adult says "Touch the backpack that is yours." Correct: learner touches their own backpack.
+   - Row 2, speaker trial. Speaker: learner. Addressee: adult. Owner: learner. Adult asks "Tell me whose backpack this is." Correct answer: "The backpack is mine." Same backpack, but now the learner is talking, so it is "mine".
+   - Row 3, speaker trial. Speaker: learner. Addressee: adult. Owner: adult (the adult's watch). Correct answer: "The watch is yours."
+   Score each row correct or incorrect from that row's speaker, addressee and owner, and report listener rows and speaker rows separately as well as the session total.
+6. **Start errorless.** For the first 2 sessions of each pair, prompt every trial right away (0-s delay) and praise the prompted answer (see Prompting strategy).
+7. **Then use a 3-s delay.** Give the instruction and wait 3 s. Praise correct answers and correct errors as described below.
+8. **Avoid pronouns in your feedback.** Say "Nice!" or "That's right", not "Yes, that's yours", so the feedback doesn't model the wrong perspective (Morgenstern et al., 2019) ⚑.
+9. **Move to the next pair** when the current pair meets mastery. Keep probing mastered pairs to check maintenance.
+10. **Probe generalization** with new materials, a different adult and a different room (the learner in Morgenstern et al. moved from the kitchen table to the couch). Then build in chances during play, snack and routines.
+11. **Plan the next steps.** The authors warn that this teaching may not carry over to sentences with two pronouns (e.g., "Can you give me my ___?"). It is one step in a longer pronoun curriculum. They taught pronouns as tacts and expected use in requests to follow with little extra teaching. Check for that and teach it directly if needed ⚑.
 
 ## Prompting strategy
 
@@ -173,12 +178,13 @@ The learner uses pronouns from their own point of view: "my / your", "mine / you
 2. Each session has 12 tries: 6 listening and 6 talking, mixed.
    - Listening: "Touch the one that is mine." They touch it.
    - Talking: "Tell me which one is yours." They answer from their side: "The watch is yours."
-3. First 2 sessions: help right away on every try.
-4. Then wait 3 seconds before helping.
-5. **Never just say the answer for them to copy.** If you say "your shoe", they should say "my shoe". Use the written card. For learners who don't read, a second adult behind them says it as if they were the learner. ⚑
-6. For listening, point to or guide them to the right item.
-7. Praise without pronouns: say "Nice!" not "Yes, that's yours." ⚑
-8. When a pair is learned, test with new things, another adult and another room. Then move to the next pair.
+3. On the data sheet, each row says who is talking, who they are talking to, and whose item it is. Example: their backpack. When you ask "Touch the one that is yours," they touch their backpack. When they tell you about it, the right answer is "The backpack is mine." Same backpack, different word, because the speaker changed.
+4. First 2 sessions: help right away on every try.
+5. Then wait 3 seconds before helping.
+6. **Never just say the answer for them to copy.** If you say "your shoe", they should say "my shoe". Use the written card. For learners who don't read, a second adult behind them says it as if they were the learner. ⚑
+7. For listening, point to the right item (guide only if they are OK with touch).
+8. Praise without pronouns: say "Nice!" not "Yes, that's yours." ⚑
+9. When a pair is learned, test with new things, another adult and another room. Then move to the next pair.
 
 ### If they get it wrong or don't respond
 

@@ -78,7 +78,8 @@ The learner will tell what other people know and how they know it, and predict h
 
 1. **Check prerequisites.** Make sure the learner can name the items used, answer "What does (person) see/hear?", use "don't", answer why questions, and say what someone wants (St. Clair et al., 2023; Persicke et al., 2023).
 2. **Baseline for knowing.** In real rooms, set up 20 trials where a person 6–8 ft away senses something the learner cannot (a song in headphones, a damp towel that does not look wet). Ask "Does (name) know (information)?" then "How does (name) know?" or "Why doesn't (name) know?" Mix people, senses, and known or unknown. No feedback (St. Clair et al., 2023).
-3. **Teach knowing with a rule and many examples.** Start each session with the rule: people know things because they can see, taste, feel, hear or smell them, and do not know when they cannot. Use only the learner and one adult in teaching, and a new item every trial. Give the chosen reward when both answers are right (St. Clair et al., 2023).
+3. **Teach knowing with a rule and many examples.** Start each session with the rule: people can know things because they see, taste, feel, hear or smell them, or because someone told them, they read or got a message about it, or they remember it from before; people do not know when none of these happened. St. Clair et al. (2023) taught the five-senses part of this rule; the "told, message, memory" part is a project addition ⚑. Include trials where the person learns through a message ("Dad texted Mom that the pizza is here. Does Mom know?"), from another person, or from memory ("Grandma was here yesterday when we hid the toy").
+   **"I can't tell" is a correct answer** when the learner really cannot know what the other person knows (for example, the person might have been told). Teach and praise checking with the person: "I can't tell. I could ask her." Use only the learner and one adult in teaching, and a new item every trial. Give the chosen reward when both answers are right (St. Clair et al., 2023).
 4. **Drop the rule and thin rewards.** After one session at 80% or more, stop giving the rule at the start and use it only in error correction. When all five senses are mastered, check with a new person, then reward about every third correct trial (St. Clair et al., 2023).
 5. **Baseline for feelings from wants.** Read short stories for four cases: wants it and gets it, wants it and does not, does not want it and gets it, does not want it and does not. Ask "How will (name) feel?" and "Why?" (Persicke et al., 2023).
 6. **Teach feelings from wants.** For the first three sessions of each case, say the rule first ("When someone wants something and gets it, they feel happy because they got what they wanted"). Ask quick questions to check the learner followed the story. Model the answer the first time, then prompt from least to most (Persicke et al., 2023).
@@ -125,10 +126,12 @@ The learner says what other people know and how they know it ("Yes, because she 
 ### Steps
 
 **Knowing:**
-1. Start each session with the rule: "People know things when they can see, taste, feel, hear or smell them. They don't know when they can't."
+1. Start each session with the rule: "People know things when they see, taste, feel, hear or smell them, or when someone tells them, they get a message, or they remember it. If none of those happened, they don't know."
 2. Set it up so the other person senses something the learner can't (a song in headphones). Ask "Does Mom know the song?" then "How does she know?" (or "Why doesn't she know?").
 3. Use a new item every try. Give the reward only when both answers are right.
 4. After one session at about 80%, stop saying the rule at the start. Use it only to help after mistakes.
+5. Include some tries where the person learned by a message, from someone else, or from memory ("Dad texted Mom. Does Mom know?").
+6. "I can't tell" is a right answer when they really can't know. Praise "I could ask her."
 
 **Feelings:**
 1. Read a short story (wants it and gets it, wants it and doesn't, and so on).

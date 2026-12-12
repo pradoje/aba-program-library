@@ -25,7 +25,7 @@ materials:
 - A preferred snack or toy to give for looking up
 - A list of other names to call (not rhyming with the learner's name)
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: at least 80% unprompted looks to own name for 3 sessions in a row, with no rise in looks to other names (Conine et al., 2020)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: the learner acknowledges their own name without prompts within 5 s on at least 80% of trials (for example, at least 8 of 10) for 3 sessions in a row. Acknowledging counts in any clear, accessible form: looking or turning toward the caller, pausing their activity, answering (\"What?\", \"Yes\"), a sign, a wave or a device message. Responses to other children's names are recorded separately as information; a glance toward another voice is not scored as an error (Conine et al., 2020, used looks to the adult and tracked looks to other names)."
 targets:
 - Looks to the caller's face within 5 s of hearing their name
 - Responds from a distance and from behind
@@ -73,9 +73,10 @@ The learner will look at the person who says their name within 5 s, during play 
 ## Teaching procedure
 
 1. **Set up play.** Give the learner access to several toys. Sit nearby and do not interact between trials (about 20 s), so the learner is busy and not already looking at you (Conine et al., 2020).
-2. **Mix in other names.** In each session, say the learner's name on about two thirds of trials and another child's name on the rest, in random order. Respond only to looks after the learner's own name (Conine et al., 2020).
-3. **Start with a natural reply.** When the learner looks after their name, smile and give a short social reply (a greeting plus a comment, question or simple direction). Check whether looking increases.
-4. **Add a prompt if needed.** If the learner does not look within 5 s, say the name again with the least intrusive prompt that works for them (see Prompting strategy), up to a few times.
+2. **Mix in other names.** In each session, say the learner's name on about two thirds of trials and another child's name on the rest, in random order. Reply warmly to any acknowledgement after the learner's own name (Conine et al., 2020, replied only to looks). After another child's name, just carry on; a glance toward a voice is natural and is recorded, not corrected.
+   **What counts as acknowledging** ⚑: looking or turning toward the caller, pausing what they are doing, answering ("What?", "Yes?"), signing, waving, or a device message. Eye contact is not required. Record the form used.
+3. **Start with a natural reply.** When the learner acknowledges their name, smile and give a short social reply (a greeting plus a comment, question or simple direction). Check whether looking increases.
+4. **Add a prompt if needed.** If the learner does not acknowledge within 5 s, say the name again with the least intrusive prompt that works for them (see Prompting strategy), up to a few times.
 5. **Add a tangible reward if social replies are not enough.** In the study, all four children needed a preferred snack or toy after looking up before responding increased. Some needed snack plus toy, or bigger rewards for unprompted looks (Conine et al., 2020).
 6. **Thin the tangible reward** once mastered, step by step (every 2nd, then about every 3rd, 5th and 10th look), and keep the social reply after every look (Conine et al., 2020).
 7. **Teach in new places and with new people** (another adult, calling from behind or across the room, a busy playroom). Responding was best once the same procedure was also used in those places (Conine et al., 2020).
@@ -84,17 +85,17 @@ The learner will look at the person who says their name within 5 s, during play 
 
 Test a few prompts briefly before teaching and pick the least intrusive one that gets a look (Conine et al., 2020). Options from least to most intrusive:
 - Spoken "Look at me"
-- Tap on the shoulder
-- Moving fingers from in front of the learner's eyes to your eyes
-- Moving the toy they are playing with up to your eyes
-- Moving a preferred snack up to your eyes
+- Tap on the shoulder (only if the learner is comfortable with touch)
+- Moving fingers from in front of the learner's eyes toward you
+- Moving the toy they are playing with toward you
+- Moving a preferred snack toward you
 
 Avoid always using the same tone of voice or the same position, so that the name itself, not the setup, signals the response (Grow & LeBlanc, 2013).
 
 ## Error correction
 
-- If the learner does not look within 5 s, repeat the name with the chosen prompt (Conine et al., 2020).
-- If the learner looks after another child's name, look away briefly and start the next trial; give no reward (Conine et al., 2020).
+- If the learner does not acknowledge within 5 s, repeat the name with the chosen prompt (Conine et al., 2020).
+- If the learner glances after another child's name, carry on to the next trial and record it; it is not an error (Conine et al., 2020, looked away and gave no reward).
 
 ## Reinforcement
 
@@ -128,20 +129,20 @@ The learner looks at the person who says their name within 5 seconds, and doesn'
 1. Let them play. Sit nearby and don't talk to them between tries (about 20 seconds).
 2. Say their name on about 2 out of 3 tries. Say another child's name on the rest, in random order.
 3. Change your voice and where you stand, so the name is the signal, not the setup.
-4. They look within 5 seconds: smile and say something short ("Hi! Cool tower!").
+4. They respond within 5 seconds in any way (look, turn, stop what they're doing, "What?", a sign or wave, their device): smile and say something short ("Hi! Cool tower!"). They don't have to look at your eyes.
 5. If that isn't enough, also give a favorite snack or toy after they look.
-6. No look within 5 seconds: say the name again with the help your BCBA picked. From least to most:
-   - "Look at me"
-   - Tap their shoulder
-   - Move your fingers from their eyes to your eyes
-   - Move their toy, or a snack, up to your eyes
+6. No response within 5 seconds: say the name again with the help your BCBA picked. From least to most:
+   - "Look at me" or "Sam, over here"
+   - Tap their shoulder (only if they're OK with touch)
+   - Move your fingers from their eyes toward you
+   - Move their toy, or a snack, toward you
 7. After it's learned, give the snack or toy less often (every 2nd, 3rd, 5th, 10th look). Always keep the friendly reply.
 8. Practice with other adults, from behind, across the room and in busy places.
 
 ### If they get it wrong or don't respond
 
-1. No look: say the name again with the help.
-2. Looks at another child's name: look away briefly, no reward, start the next try.
+1. No response: say the name again with the help.
+2. Glances when another child's name is called: that's natural. Just go on and write it down.
 
 ### Rewards
 
@@ -151,7 +152,7 @@ The learner looks at the person who says their name within 5 seconds, and doesn'
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner looks on their own about 80% of the time for 3 sessions and doesn't look more for other names.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner responds to their name on their own (any way) about 8 of 10 times for 3 sessions.
 
 ## Notes for reviewers
 

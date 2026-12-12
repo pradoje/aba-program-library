@@ -30,7 +30,7 @@ materials:
 - Blocks, Lego or Duplo, train track; picture or built models of each target structure
 - A container of only the pieces needed for each structure
 - Data sheet (steps done without help per trial), preferred items
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: builds the whole structure or puzzle with no prompts on 2 trials in a row (Libby et al., 2008), then again with a new adult and room, and plays with the toy during free time without prompts."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: builds the whole structure or puzzle with no prompts on 2 trials in a row (Libby et al., 2008), then on a final probe with the pieces rearranged (mixed layout, with a longer wait so the learner has time to look for each piece), then again with a new adult and room, and plays with the toy during free time without prompts."
 targets:
 - Finishes a 3- to 5-piece inset puzzle
 - "Finishes a jigsaw puzzle with a number of pieces the BCBA sets"
@@ -84,12 +84,12 @@ The learner will finish puzzles and build structures with blocks or construction
    - **Forward chaining (Libby et al., 2008):** teach step 1 until it's done alone, then steps 1–2, and so on. After the learner does the taught steps and gets the reward, the adult builds the rest while the learner watches.
    - **Backward chaining (Edwards et al., 2018):** the adult does everything except the last step, and the learner finishes it, so each trial ends with a done puzzle or a working train. Add earlier steps one by one. This may suit learners with little interest in toys ⚑.
 5. **Run about 10 short teaching trials a session** after the check trial (Libby et al., 2008) ⚑.
-6. **Fade the materials.** Mix the piece layout, then add extra pieces that aren't needed, then use new puzzles and models ⚑.
+6. **Fade the materials.** Mix the piece layout, then add extra pieces that aren't needed, then use new puzzles and models ⚑. Before calling a puzzle learned, run a final probe with the pieces rearranged, and allow a longer wait (set by the BCBA, for example 10 s) so the learner has time to search visually for each piece; a learner who finds the piece slowly but correctly is correct.
 7. **Move to free play.** Put the learned puzzles and building toys in the free-play area and record if the learner picks and finishes them without prompts (Edwards et al., 2018).
 
 ## Prompting strategy
 
-- Default: most-to-least with a 2-s wait (Libby et al., 2008): hand-over-hand → guide at the forearm → guide at the upper arm → shadow → none. Give the learner 2 s to start before each prompt.
+- Default in this protocol ⚑: start with the least intrusive help that works. Point to the piece or its spot, or model placing a matching piece, before any touch. If the learner has trouble gripping, offer an accessible version first (pieces with knobs or larger handles, bigger blocks, a non-slip mat). Use hand guidance only if those have not worked and the learner accepts touch; stop if they pull away. Give the learner time to look and start (2 s in Libby et al., 2008, which used most-to-least: hand-over-hand → guide at the forearm → guide at the upper arm → shadow → none; longer for learners who need search time).
 - Fade one level after 2 correct trials in a row; go back one level after 2 errors (Libby et al., 2008).
 - Least-to-most can be faster for some learners but brings more errors; try it if the learner's history shows they do well with it (Libby et al., 2008) ⚑.
 - Avoid spoken prompts during building so the learner doesn't wait for them ⚑.
@@ -133,14 +133,15 @@ The learner finishes a puzzle or builds a toy structure, like a block tower or t
 3. Teach in the order your BCBA picked:
    - **Start to end:** they do the first step, you help with the rest.
    - **End first:** you do everything except the last step, and they finish it. Add earlier steps one at a time.
-4. For each step, wait 2 seconds. If they don't do it, help with your hands.
-5. Give less help after 2 correct tries in a row: hands, then a light touch, then pointing.
+4. For each step, wait a few seconds (your BCBA sets how long). If they don't do it, point to the piece or show them with a piece of your own. If gripping is hard, try the bigger or knobbed pieces your BCBA picked. Guide their hands only if that hasn't worked and they are OK with touch.
+5. Give less help after 2 correct tries in a row.
 6. Don't use spoken hints while they build. ⚑
 7. Later, mix the piece layout, add extra pieces they don't need, and use new puzzles. ⚑
+8. Last check: mix up the pieces and give them longer to look for each one. Slow but right is right.
 
 ### If they get it wrong or don't respond
 
-1. Gently stop a wrong piece and help them place the right one.
+1. Wrong piece: point to the right one or show them, then let them place it.
 2. If they make 2 mistakes in a row, go back to more help.
 3. Tell your BCBA if a step stays hard.
 

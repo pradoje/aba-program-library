@@ -62,6 +62,13 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/29359369/"
   role: Replication
   summary: "Three children with autism (ages 4 to 9) who played with only one tablet app learned to follow a picture schedule built into the tablet. Each step was: open the schedule, look at the picture, start a 2-minute timer, play the pictured app, close it when the timer ends, and go to the next page, with a favorite video app last. Teaching used physical guidance and no praise. All three moved through four apps per session, kept going with new apps, and fell back to one app when the schedule was removed."
+- authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
+  year: 2016
+  title: Communication Bill of Rights
+  journal: American Speech-Language-Hearing Association (web page; first published in Brady et al., 2016, American Journal on Intellectual and Developmental Disabilities)
+  url: "https://www.asha.org/NJC/Communication-Bill-of-Rights/"
+  role: Guideline
+  summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
 status: draft
 reviewedBy: pending
 reviewedDate: pending
@@ -79,7 +86,8 @@ The learner will use an activity schedule to move through several play or leisur
 1. **Choose activities** the learner can already finish with some help and that have a clear end (puzzles, shape sorters, simple crafts) ⚑. Put a preferred activity or item at the end of the schedule.
 2. **Build the schedule.** One photo per page, in a binder or app. MacDuff et al. (1993) used six photos, each in the middle of its own page in a plastic sleeve, showing the materials on a plain background (e.g., a snack shown as a plate with two cookies). Store materials where the learner can get them, including in other rooms. Define what "finished" means for each activity (e.g., all puzzle pieces placed, all worksheet items done).
 3. **Baseline.** Give one general instruction ("Please find something to do") with the schedule present, then give no more prompts. Record on-task behavior and whether the learner is on the right page.
-4. **Teach with graduated guidance from behind** (MacDuff et al., 1993). Give the same general instruction and wait about 10 s. If the learner does not start, stand behind them and guide them by the hands through each step: get the binder, open it, point to the photo, get the materials, do the activity to its end, put things away, turn the page. Give no spoken prompts, gestures or praise during the chain ⚑. MacDuff et al. stopped guiding during an activity only when it was finished, or when time ran out.
+4. **Orient first, then use the least help that works** ⚑. Before teaching, go through the schedule with the learner where they can see you, and agree how they can ask for help or a break (word, sign, card, device). Then give the general instruction and wait about 10 s. If the learner does not start, point to the schedule, then model the step. If more help is needed and the learner accepts touch, guide gently; stop if they pull away. MacDuff et al. (1993) used silent graduated guidance from behind from the start, guiding by the hands through each step: get the binder, open it, point to the photo, get the materials, do the activity to its end, put things away, turn the page. Give no spoken prompts, gestures or praise during the chain ⚑. MacDuff et al. stopped guiding during an activity only when it was finished, or when time ran out.
+   **Choosing to finish or change is not losing their place** ⚑. If the learner clearly chooses to stop an activity early, skip it, or swap it for another (says or signs "done", "no", "change", puts it away and turns the page, or picks another choice), honor it and record "chose to change". Record "off schedule" only when the learner has lost their place (wandering, on the wrong page, stuck between steps). Tell the BCBA if an activity is often changed; it may need replacing.
 5. **Fade physical guidance** as fast as the learner allows: full guidance → lighter guidance → moving the hand contact up the arm (spatial fading) → shadowing (hands close but not touching). Return to guidance if the learner goes off task or stops for a long time.
 6. **Fade adult presence.** Once the learner stays on task with shadowing, step back gradually and finally leave the room. In MacDuff et al. (1993) the adult had faded completely within each setting (living room, then bedrooms).
 7. **Reorder and replace photos** once the learner is independent, so they follow the schedule rather than memorizing the order.
@@ -91,7 +99,7 @@ The learner will use an activity schedule to move through several play or leisur
    - Open and use the pictured app until the timer ends.
    - Close it and return to the schedule.
 
-   Put a favorite app (e.g., videos) last. Shuffle the app order and icon positions every session. Before starting, pre-teach two skills to 80% over 2 sessions: opening the app that matches a picture, and closing an app when the timer sounds. Then teach the whole chain with physical guidance.
+   Put a favorite app (e.g., videos) last. Vary the order of the leisure apps in the schedule between sessions (Brodhead et al., 2018, also shuffled icon positions every session). **Never move the learner's communication app or its vocabulary** ⚑: if the learner uses the same tablet to communicate, keep the communication app in one fixed, easy-to-reach spot on the home screen (or the dock), keep its pages and words where they always are, and let the learner open it at any point in the schedule. Only leisure choices are varied. Before starting, pre-teach two skills to 80% over 2 sessions: opening the app that matches a picture, and closing an app when the timer sounds. Then teach the whole chain with physical guidance.
 
 ## Prompting strategy
 
@@ -140,15 +148,18 @@ The learner follows a photo schedule on their own: opens the book, does each act
 
 1. Set the activities on a shelf or table in the same spots. Put the binder where the learner starts.
 2. Give one general direction, like "Go play," and nothing else. ⚑
-3. Wait about 10 seconds. If they don't start, stand behind them and gently guide their hands to open the book, point to the photo, get the activity, do it, put it away, and turn the page.
-4. Don't talk, point, or make gestures during the schedule. The photos guide them, not you. ⚑
-5. As they do more alone, use less help: hand guiding, then a light touch, then shadowing your hands near theirs, then standing farther and farther away.
-6. Mix up the order of the photos between sessions so they follow the book, not a habit.
-7. Your BCBA will add new activities and longer schedules (3, then 5, then 7 or more). ⚑
+3. Before you start, go through the schedule with them and remind them how to ask for help or a break.
+4. Wait about 10 seconds. If they don't start, point to the schedule. Still not: show them the step. Guide their hands only if your BCBA says so and they are OK with it.
+5. Keep talking to a minimum during the schedule. The photos guide them, not you. ⚑
+6. As they do more alone, use less help: pointing, then standing close, then farther and farther away.
+7. If they choose to stop an activity, skip it or swap it ("done", "change"), that's OK. Write "chose to change", not "off schedule". Write "off schedule" only if they seem lost.
+8. On a tablet: never move their talking (communication) app or its words. Only change the order of the play apps.
+9. Mix up the order of the photos between sessions so they follow the book, not a habit.
+10. Your BCBA will add new activities and longer schedules (3, then 5, then 7 or more). ⚑
 
 ### If they get it wrong or don't respond
 
-1. Step in from behind with just enough hand help to get them to the right step, then back off again.
+1. Lost their place: point to the right step, or show it, then back off again.
 2. Don't add spoken corrections. ⚑
 3. If they miss the same step often, give more help on that step and fade it more slowly. Tell your BCBA. ⚑
 

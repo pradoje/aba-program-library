@@ -24,7 +24,7 @@ materials:
 - 'Optional: picture sequence of the steps'
 - Data sheet (percent of steps done correctly without help), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: 100% of chore steps done correctly with no help and no video on 3 consecutive opportunities (Schroeder et al., 2023 used 100% across 3 sessions; Shipley-Benamou et al., 2002 used two sessions at 100%), then again at home with the family's own materials."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: 100% of chore steps done correctly with no help from another person on 3 consecutive opportunities (Schroeder et al., 2023, used 100% across 3 sessions; Shipley-Benamou et al., 2002, used two sessions at 100%), then again at home with the family's own materials. If a picture or video clip is an effective everyday support the learner chooses to keep, completion with it counts as independent use of a support and is recorded as such; any need for another person's prompts is reported separately."
 targets:
 - Set a place at the table (mat, plate, cup, fork, spoon, napkin)
 - Feed a pet (scoop food into bowl, fill water)
@@ -95,7 +95,7 @@ The learner will complete short household chores the family chooses, from start 
 5. **Teach the tablet first** if using step-by-step video: practice opening the first clip, watching it and swiping to the next with an unrelated task until the learner does it alone twice (Schroeder et al., 2023).
 6. **Run the chore** with the video, using the real materials in the place the chore is done. Put the screen at the learner's eye level, and point to it if they look away (Shipley-Benamou et al., 2002).
 7. **Correct errors with the video first** (see Error correction).
-8. **Fade the video** once the learner does all steps correctly: run the chore without it and check that the steps hold up (both studies found the skills kept going without the video).
+8. **Try fading the video** once the learner does all steps correctly: run the chore without it and check that the steps hold up (both studies found the skills kept going without the video). If the learner does better with a picture list or a clip they start themselves, that support can stay: record "independent with support (pictures or video)" separately from "independent, no support" and from "needed a person's prompt".
 9. **Move the chore into daily life** at home: the same time each day, the family's own materials, and a place on the learner's schedule (see Following a schedule).
 10. **Review data every few sessions** and adjust the steps, video or materials; simplify materials for a while if one feature is confusing the learner (Schroeder et al., 2023 used same-color shirts for one learner, then went back to mixed colors) ⚑.
 
@@ -162,7 +162,7 @@ The learner does a short household chore from start to finish by themselves, lik
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every step of the chore correctly without help and without the video, 3 times in a row.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every step of the chore correctly with no help from a person, 3 times in a row. Using their own picture list or video counts as doing it on their own with a support; write down which.
 
 ## Notes for reviewers
 

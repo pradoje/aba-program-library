@@ -25,7 +25,7 @@ materials:
 - A small button recorder or phone to play short scripts out of the learner's view
 - Preferred snacks or tokens, if social reactions are not yet enough
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: starts a full bid (looks or points, turns to the adult, comments, looks back at the item) on at least 83% (10 of 12) of chances in 2 sessions in a row with no scripts or snacks (Gomes et al., 2020), and on untaught items and in a new room."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: makes a spontaneous bid that establishes shared attention on at least 10 of 12 chances (83%) in 2 sessions in a row with no scripts or snacks, and on untaught items and in a new room. A bid counts when it gets the partner's attention onto the thing, in any form: pointing, showing or bringing a toy to the adult, a comment, a sign, a device message, or a look between the thing and the adult. The particular gestures and words used (point, look back, comment) are recorded separately and are not each required. Gomes et al. (2020) required a four-part bid (look or point, turn to the adult, comment, look back at the item) at the same 83%."
 targets:
 - "Visual: points or looks at an interesting item, turns to an adult, comments (\"Look at that!\", \"That's silly!\"), looks back at the item"
 - "Sounds: turns to an adult and comments on a sound (\"I hear a dog\", \"What was that?\")"
@@ -73,12 +73,13 @@ When the learner notices something interesting, they will point or look at it, t
 
 1. **Build a big set of "worth sharing" items.** Use several kinds: eye-catching toys, familiar things in odd places, big pictures and everyday sounds. Gomes et al. (2020) used 12 items per kind. Keep some items, and one whole kind, out of teaching to test later. Change items often; one child lost interest after seeing the same things many times.
 2. **Write short comments that other children would say.** Gomes et al. (2020) watched typically developing children with the same items and used what they said ("Look at that!", "That's silly!", "Who did that?", "I hear a dog barking"). Make about three per item.
-3. **Baseline.** Walk the learner past items (within 2–3 m) or play a sound while they are busy with a toy. Wait 5 s. If they make a bid, smile, comment and look at the item with them. Give no prompts.
-4. **Teach with prompting from behind.** If the learner walks past without a bid, a second adult guides them from behind: point to the item, turn the head toward the adult, then back to the item, while the comment plays from a hidden recorder. Then lead the learner away and walk back past the item, until they do it on their own (Gomes et al., 2020) ⚑.
-5. **With one adult only:** use most-to-least prompts (guide the hand to point, model "Look!", prompt the look back) and start with a 5 s wait, adding 2 s after two correct bids in a row, up to 13 s (Taylor & Hoch, 2008).
-6. **Fade the script from the end.** After 83% correct on 2 sessions in a row: full comment → drop the last word → drop the last two → first word only → no recording. Move on after one session at 83%. If the learner stops, play the full comment once, then the short one again (Gomes et al., 2020).
-7. **Teach sounds too.** For a sound, the bid is turning from the activity to the adult and commenting ("What was that?"). Children in Gomes et al. (2020) generalized least to sounds, so teach them directly.
-8. **Teach "when not to".** If the learner points out ordinary things (a book on its shelf), say it's not something to talk about and steer them to something that is (Taylor & Hoch, 2008) ⚑.
+3. **What counts as a bid** ⚑. Any spontaneous act that gets the adult to attend to the thing with the learner: pointing, holding up or bringing the item, pulling the adult over, a comment ("Look!"), a sign, a device message, or looking between the item and the adult. If the adult then joins in, it was an effective bid. Record the form (point, show, bring, comment, look back) on separate columns; looking back and commenting are not required.
+4. **Baseline.** Walk the learner past items (within 2–3 m) or play a sound while they are busy with a toy. Wait 5 s. If they make a bid, smile, comment and look at the item with them. Give no prompts.
+5. **Teach with prompting from behind.** If the learner walks past without a bid, a second adult prompts from behind: point to the item and model a look toward the adult (do not turn the learner's head by hand), while the comment plays from a hidden recorder. Gomes et al. (2020) physically guided the point and head turns. Then lead the learner away and walk back past the item, until they do it on their own (Gomes et al., 2020) ⚑.
+6. **With one adult only:** use most-to-least prompts (model the point, or guide the hand only if the learner accepts touch; model "Look!"; a look back is prompted only if it is one of the learner's chosen goals) and start with a 5 s wait, adding 2 s after two correct bids in a row, up to 13 s (Taylor & Hoch, 2008).
+7. **Fade the script from the end.** After 83% correct on 2 sessions in a row: full comment → drop the last word → drop the last two → first word only → no recording. Move on after one session at 83%. If the learner stops, play the full comment once, then the short one again (Gomes et al., 2020).
+8. **Teach sounds too.** For a sound, the bid is turning from the activity to the adult and commenting ("What was that?"). Children in Gomes et al. (2020) generalized least to sounds, so teach them directly.
+9. **Respond warmly to every bid.** If the learner points out ordinary things (a book on its shelf), still respond warmly; you may then show them something more surprising. Taylor & Hoch (2008) told learners an ordinary item was not something to talk about; this protocol does not discourage bids ⚑.
 
 ## Prompting strategy
 
@@ -122,12 +123,12 @@ When the learner notices something interesting, they point or look at it, turn t
 ### Steps
 
 1. Walk the learner past an item (within 2–3 meters), or play a sound while they play. Wait 5 seconds.
-2. If they point, turn to you and comment: smile, comment, and look at it with them.
-3. **Two adults:** if they walk past with no bid, the second adult guides them from behind: point to the item, turn their head to you, then back to the item, while the comment plays from the hidden recorder. Lead them away and walk past again until they do it on their own. ⚑
-4. **One adult:** guide their hand to point, say "Look!", help the look back. Start with a 5-second wait, adding 2 seconds after 2 good bids in a row, up to 13 seconds.
+2. If they show you in any way (point, bring it to you, pull you over, comment, sign, use their device, look between it and you): smile, comment, and look at it with them. Write down which way they used.
+3. **Two adults:** if they walk past with no bid, the second adult helps from behind: points to the item and shows a look toward you (never turns their head by hand), while the comment plays from the hidden recorder. Lead them away and walk past again until they do it on their own. ⚑
+4. **One adult:** show them how to point (guide their hand only if they're OK with touch), say "Look!". Help with looking back only if your BCBA made it a goal. Start with a 5-second wait, adding 2 seconds after 2 good bids in a row, up to 13 seconds.
 5. Fade the recorded comment from the end: full comment, drop the last word, drop two, first word only, nothing.
 6. Teach sounds too: they turn from their play to you and comment ("What was that?").
-7. If they point out ordinary things (a book on its shelf), say it's not something to talk about and steer them to something that is. ⚑
+7. If they point out ordinary things (a book on its shelf), still answer warmly. You can then show them something fun. ⚑
 
 ### If they get it wrong or don't respond
 
@@ -143,7 +144,7 @@ When the learner notices something interesting, they point or look at it, turn t
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner makes the full bid on about 10 of 12 chances for 2 sessions, with no recording or snacks, with new items and in a new room.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner shows you something on their own (pointing, bringing it to you, a comment, a sign, their device) on about 10 of 12 chances for 2 sessions, with no recording or snacks, with new items and in a new room. Write down which ways they used; they don't need every part.
 
 ## Notes for reviewers
 

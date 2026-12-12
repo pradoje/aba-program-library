@@ -25,7 +25,7 @@ materials:
 - Everyday objects for substitution (bowl, block, stick, cup) and picture cards of look-alike things (Lee et al., 2019a)
 - Token board and preferred items
 - Data sheet (script actions and phrases, new characters used, new ideas, free-play intervals with pretend play)
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestions for review: sequences, 80% of scripted actions and phrases without the video in 2 sessions (Dupere et al., 2013); substitution, 5 or more ideas per object on 3 checks in a row (Lee et al., 2019a); imaginary objects, all parts of the trial correct (action, answer, show-and-tell) across checks (Lee et al., 2019b). Also check for pretend play in free play."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestions pending review, recorded as separate measures: (1) sequences, 80% of scripted actions and phrases without the video in 2 sessions (Dupere et al., 2013), with original actions and improvised sequences that make sense in the play counted and recorded on their own line, not as errors; (2) substitution, 5 or more ideas per object on 3 checks in a row (Lee et al., 2019a); (3) imaginary objects, all parts of the trial correct (action, answer, show-and-tell) across checks (Lee et al., 2019b); and (4) pretend play started in free play, including new ideas not shown in teaching."
 targets:
 - Links 3 or more pretend actions in a sequence (load animals on a boat, sail, unload)
 - Repeats a play sequence with different characters, including untaught ones (Dupere et al., 2013)
@@ -90,6 +90,8 @@ The learner will link pretend actions into short play stories, vary them, use on
    - Film it from the player's point of view, showing only hands and toys. Show 3 characters doing the loop; leave 3 more in the set without showing them.
    - Show the video twice, say "It's time to play", and give 3 minutes of play with no prompts or rewards.
    - Count scripted actions and phrases and which characters went through the loop. Prefer scripts that go around in a circle (a boat trip, a train ride) ⚑.
+   - **Also record the learner's own ideas.** On a separate line, write down original actions, substitutions and improvised sequences that make sense in the play (the boat sinks and the animals swim, a new character joins), even when they differ from the video. These are a good sign, not errors.
+   - **The learner decides when the play is finished.** The 3 minutes is the most time offered, not a minimum: if the learner says or shows they are done, end the play and record the time.
 3. **Object substitution (Lee et al., 2019a).** Hold up an object: "What is this? What do you do with it?" Then: "What can you pretend this is? Show me." Wait 3 s. Prompt with a picture card of a look-alike thing, then with a spoken model and action ("You can pretend the bowl is a hat," and put it on). Aim for 5 ideas per object. See "Simple pretend play," step 10, for the full routine.
 4. **Imaginary objects (Lee et al., 2019b).** Use activities the learner can already name.
    - Set up: "Let's play a pretend game. This is a pencil, and this is paper. Here you go!" while miming handing them over. Wait 3 s for the pretend action.
@@ -147,7 +149,8 @@ The learner plays out short pretend stories with toys and uses one object as ano
 
 1. Show the learner the short video twice, right before play.
 2. Give them the same toys and say "Let's play."
-3. Don't help or correct during play. Just watch and note what they say and do.
+3. Don't help or correct during play. Just watch and note what they say and do. Write their own new ideas (not in the video) on a separate line. They are good, not mistakes.
+   When they say or show they are done, the play is done.
 4. Your BCBA will stop the video once the learner does most of the story without it. ⚑
 
 **Using one thing as another**

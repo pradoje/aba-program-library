@@ -81,6 +81,8 @@ The learner will pick out what is the same and what is different, sort objects b
 6. **Teach sorting by one feature.** Put two example objects apart that differ only in color or only in size, give 4 objects, and say "Sort." The learner groups objects with the matching example (Belisle et al., 2023).
 7. **Say "same" or "different."** Hold up a pair and ask "Same or different?" Teach with many pairs and mix same and different pairs in random order (Ming & Stewart, 2017) ⚑.
 8. **Move to talking about it.** Hold up two items and ask "How are they the same?" and "How are they different?" Model short answers using the features already sorted (color, size), then features like use or group ⚑.
+   **Example with two dimensions:** a big red ball and a small red ball are the same in color and different in size. Correct answers include "Both are red" (same) and "One is big, one is small" (different). Ask about both, and accept any true dimension the learner names.
+9. **Score sorting and explaining separately** ⚑. Keep separate rows for: sorting (did the objects go in the right groups), the same/different judgment, and the explanation. For explanations, record which dimension the learner named (color, size, shape, use, group). A learner may sort correctly before they can explain, and may name a true dimension other than the one you had in mind; that is correct.
 
 ## Prompting strategy
 
@@ -124,6 +126,8 @@ The learner finds what's the same and what's different, sorts things by one feat
 6. Sorting: put two examples apart that differ only in color (or only size). Hand over 4 objects. Say "Sort."
 7. Hold up a pair and ask "Same or different?" Mix pairs randomly. ⚑
 8. Later, ask "How are they the same?" and "How are they different?" Say short answers for them to copy ("Both are red"). ⚑
+   Example: a big red ball and a small red ball. Same: both red. Different: one big, one small. Any true answer counts.
+9. Write sorting, "same or different", and explaining on separate lines. For explaining, write which thing they named (color, size, shape, use).
 
 ### If they get it wrong or don't respond
 

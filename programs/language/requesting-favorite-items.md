@@ -59,6 +59,13 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/4019351/"
   role: Primary study
   summary: Seven boys with autism (about 6–12 years) were shown a favorite snack or drink and immediately heard "I want (item)". After 3 correct copies, the adult waited 2 s longer before modeling, up to 10 s. All seven learned to ask on their own (18 of 20 trials) and used the request with a new room, a new person and untaught items.
+- authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
+  year: 2016
+  title: Communication Bill of Rights
+  journal: American Speech-Language-Hearing Association (web page; first published in Brady et al., 2016, American Journal on Intellectual and Developmental Disabilities)
+  url: "https://www.asha.org/NJC/Communication-Bill-of-Rights/"
+  role: Guideline
+  summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
 status: draft
 reviewedBy: pending
 reviewedDate: pending
@@ -80,7 +87,8 @@ The learner will ask for wanted items and activities (by word, sign or picture, 
    - Says only part of the word, even after a full model → **shaping**: reinforce a first sound, then gradually require closer versions ("t" → "tu" → "tune" → "tunes").
    - Says the full word, but only after a prompt → **prompt fading**: drop the model and give only the general prompt, then let the learner ask before it.
    Choose a short word, approximation, sign or picture the learner can produce.
-4. **Set up the opportunity.** Wait until the learner is sitting quietly and looking, then show or hold the item in sight but out of reach. Do not ask "What do you want?" as part of the routine, so the request stays under the control of wanting the item ⚑.
+4. **Set up the opportunity.** When the learner is near and interested, show or hold the item in sight but out of reach. The learner does not need to be sitting still, quiet or looking at you.
+   **Every clear request counts, whenever it happens** ⚑. A clear word, sign, point, reach toward the item with a look or sound, picture or device message is a request, including when the learner is upset. Honor it (give the item if available, or say when it can happen and offer a choice), and record it with its form and the prompt level. Prompt level is recorded on its own; eye contact is never part of the score. Do not ask "What do you want?" as part of the routine, so the request stays under the control of wanting the item ⚑.
 5. **Prompt as needed** (see Prompting strategy), starting with an immediate model.
 6. **Deliver the item right away** after the request (a small piece or brief access), then take it back gently to create the next opportunity. Charlop et al. (1985) ran about 15 trials in a 30-minute session, alternating two items.
 7. **Run many short opportunities** through play, snacks and routines rather than long blocks at a table.
@@ -98,9 +106,8 @@ Note the prompt level on every opportunity.
 ## Error correction
 
 Two options, flagged for your choice ⚑:
-- **End the trial** (Charlop et al., 1985): if the learner does not respond or says something else after the model, say "No," put the item away and start the next trial.
-- **Model and deliver** (common practice): keep the item in view, give an immediate model of the correct request, and deliver the item when the learner copies it (possibly a smaller amount than for independent requests). On the next opportunity, use a slightly shorter delay before the model.
-If the learner shows problem behavior while waiting, consult the BCBA about a function-based plan ⚑.
+- **Model and deliver** (default): keep the item in view, give an immediate model of the correct request, and deliver the item when the learner copies it (possibly a smaller amount than for independent requests). On the next opportunity, use a slightly shorter delay before the model.
+If the learner shows problem behavior while waiting, shorten the wait and consult the BCBA about a function-based plan ⚑. Charlop et al. (1985) instead said "No," put the item away and started the next trial after no response; that is the study procedure, described in Sources, not an option here because it withholds an item the learner clearly wants.
 
 ## Reinforcement
 
@@ -135,23 +142,23 @@ The learner asks for things they want (by word, sign or picture, as your BCBA ch
 ### Steps
 
 1. Do a quick check of what they want right now. Let them sample items.
-2. Wait until they're calm and looking. Hold the item in view but out of reach.
+2. When they are near and interested, hold the item in view but out of reach. They don't have to be still or look at you.
+   Any clear word, sign, point, picture or device message is a request, even if they are upset. Give it (or say when they can have it). Write down how they asked and how much help you gave.
 3. Don't ask "What do you want?" ⚑
 4. At first, say the word right away ("Cookie"). When they copy it, give the item.
 5. After 3 right in a row, wait 2 seconds before saying the word.
 6. Each time they get 3 in a row, wait 2 seconds longer, up to 10 seconds.
 7. If they ask before you say it, give the item right away. That's the goal.
-8. Give a small piece or short turn, then gently take it back for the next chance.
+8. Give a small piece or short turn. When the turn is over, the next chance starts.
 9. Practice lots of short chances in play, snacks and routines, not just at the table.
 10. For signs: guide their hands fully, then partly, then just show them.
-11. Over time, wait for a clearer word or sign before giving the item, as your BCBA says. ⚑
+11. Over time, your BCBA may ask you to model a clearer word or sign after you give the item. Never hold the item back for a "better" request once they have clearly asked. ⚑
 
 ### If they get it wrong or don't respond
 
-Your BCBA picks one: ⚑
-1. Say "No," put the item away, and start the next chance.
-2. Or keep the item in view, say the word right away, and give the item (maybe a smaller amount) when they copy it. Next time, wait a little less before helping.
-3. Problem behavior while waiting: tell your BCBA. ⚑
+1. Keep the item in view, say the word right away, and give the item (maybe a smaller amount) when they copy it, or when they ask any clear way. Next time, wait a little less before helping. ⚑
+2. Never say "No" and put it away when they want it.
+3. Upset or problem behavior while waiting: shorten the wait, and tell your BCBA. ⚑
 
 ### Rewards
 

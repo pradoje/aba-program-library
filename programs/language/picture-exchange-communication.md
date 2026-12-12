@@ -16,18 +16,18 @@ assessmentTags:
 summary: The learner hands a picture of a preferred item to a communication partner to request it, then builds toward finding the right picture, traveling to a partner, building short sentences, and answering or commenting.
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
-- Identified set of strong preferences (a recent preference assessment is available).
-- Learner can pick up and release a small flat object (card) with at least one hand.
-- Two adults are available for the first phase (one communication partner, one physical prompter).
-- "No vocal speech or matching skills are required to start. `[REVIEW: confirm for this app's audience]`"
-- "Team has reviewed the published PECS training protocol; formal PECS training is recommended before implementation. `[REVIEW: clinical recommendation]`"
+- "Identified set of strong preferences (a recent preference assessment is available)."
+- "Learner can pick up and release a small flat object (card) with at least one hand."
+- "Two adults are available for the first phase (one communication partner, one physical prompter)."
+- "⚑ No speech or picture-matching skills are needed to start (draft wording, pending BCBA review)."
+- "⚑ The team has read the published PECS training materials; formal PECS training is recommended before running this program (draft recommendation, pending BCBA review)."
 materials:
 - Picture symbols (photos, line drawings, or printed symbols) of preferred items, about 2 in x 2 in, laminated with hook-and-loop backing.
 - A communication book or binder with a detachable sentence strip.
 - "\"I want\" sentence-starter card (and later \"I see\", \"I have\" cards)."
 - Highly preferred items and activities, kept in view but out of reach.
 - Data sheet (trial-by-trial), pen or app.
-masteryCriteria: "`[PLACEHOLDER: lalo to set.]` Published studies use different mastery rules, and a recent review found that what counts as \"mastery\" varies a lot across PECS studies (Forbes et al., 2024). Charlop-Christy et al. (2002) moved to the next phase after 80% correct unprompted exchanges in one 10-trial block. Suggested starting point for review: Each phase: 80% or more independent correct exchanges across 3 consecutive sessions `[PLACEHOLDER]`, with at least 2 partners and 2 settings `[PLACEHOLDER]`. Phase III: correct picture choice with correspondence checks from an array of at least `[PLACEHOLDER]` pictures."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner and each phase. Published studies use different mastery rules, and a recent review found that what counts as \"mastery\" varies a lot across PECS studies (Forbes et al., 2024). Charlop-Christy et al. (2002) moved to the next phase after 80% correct unprompted exchanges in one 10-trial block (8 of 10). Draft suggestion pending review: each phase, at least 8 of 10 self-started (not physically guided) correct exchanges in each of 3 consecutive sessions, with at least 2 partners and 2 settings. For Phase III, the BCBA writes the array size the learner must choose from, with correspondence checks. Guided exchanges are recorded separately and never count toward mastery."
 targets:
 - cracker
 - juice
@@ -48,7 +48,7 @@ targets:
 - "\"I see\" (sentence starter)"
 - "\"I have\" (sentence starter)"
 - "\"I hear\" (sentence starter)"
-- big / little, colors (Phase IV+ expansion) [REVIEW]
+- big / little, colors (Phase IV+ expansion, beyond the six core phases) ⚑
 sources:
 - authors: Charlop-Christy, M. H., Carpenter, M., Le, L., LeBlanc, L. A., & Kellet, K.
   year: 2002
@@ -113,6 +113,13 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/22754109/"
   role: Primary study
   summary: "Two non-vocal boys with autism (5 and 9) who already used PECS Phases 1–3 with adults were taught to hand picture cards to a peer who had the items. During teaching, the adult ignored cards handed to them and silently guided the child to the peer. Both boys then requested from peers on their own. One carried this to a new peer right away and the other after brief teaching with that peer, and both later walked up to 7 m to a new peer playing with his back turned."
+- authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
+  year: 2016
+  title: Communication Bill of Rights
+  journal: American Speech-Language-Hearing Association (web page; first published in Brady et al., 2016, American Journal on Intellectual and Developmental Disabilities)
+  url: "https://www.asha.org/NJC/Communication-Bill-of-Rights/"
+  role: Guideline
+  summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
 status: draft
 reviewedBy: pending
 reviewedDate: pending
@@ -123,28 +130,30 @@ version: "0.1"
 
 ## Goal
 
-The learner will independently and spontaneously request preferred items and activities by giving picture symbols (single pictures, then a sentence strip) to a variety of communication partners across settings. `[REVIEW: goal wording is clinical; confirm]`
+The learner will independently and spontaneously request preferred items and activities by giving picture symbols (single pictures, then a sentence strip) to a variety of communication partners across settings, while keeping every other way they communicate. ⚑ (Goal wording pending BCBA review.)
 
 ## Teaching procedure
 
 The published PECS approach is taught in six sequential phases. The steps below are an original, simplified summary. They are not a substitute for the official training manual.
 
-1. **Set up motivation.** Before each session, confirm what the learner wants right now (brief preference check). Hold the item in view but out of reach. Do not ask "What do you want?" in early phases; the learner should start the exchange.
-2. **Phase I: The physical exchange.** One picture in front of the learner. When the learner reaches for the item, the prompter (behind the learner) physically guides them to pick up the picture, reach toward the partner, and release it into the partner's open hand. The partner gives the item immediately and names it. Fade the prompter's help step by step (backward chaining), then fade the partner's open-hand cue.
-3. **Phase II: Distance and persistence.** Move the communication book and the partner farther away, a little at a time, so the learner must go get the picture, walk to the partner, and get the partner's attention to complete the exchange. Practice with different partners, rooms, and items.
-4. **Phase III: Picking the right picture.** Teach the learner to choose between pictures. Start with one preferred and one non-preferred (or blank) picture, then move to two or more preferred pictures, checking that the item they take matches the picture they gave (correspondence check). Gradually increase the number of pictures on the page.
-5. **Phase IV: Sentence structure.** Teach the learner to put an "I want" card and the item picture on a sentence strip and hand over the whole strip. The partner reads the sentence aloud while pointing to each card, pausing briefly before the item word to give the learner a chance to say it, then names the item and delivers it. Add extra praise if the learner says the word during the pause (Charlop-Christy et al., 2002 used a time delay like the one in "Requesting favorite items").
-6. **Phase V: Answering "What do you want?"** Begin asking "What do you want?" while pointing to the "I want" card, then gradually delay the point so the learner answers the question with the sentence strip. Keep plenty of spontaneous (unasked) requests too.
-7. **Phase VI: Commenting.** Introduce new sentence starters ("I see", "I have", "I hear") and questions ("What do you see?"). Mix these with "What do you want?" so the learner must pick the right starter. Reinforce comments socially (praise, shared attention) rather than giving the item.
-8. **Advance phases only when the current phase meets mastery** (see Mastery criteria). If performance drops, return to the last mastered phase.
-9. **Session size and materials.** Charlop-Christy et al. (2002) used short sessions (about 15 minutes, 2–3 times a week), a small binder with Velcro strips, "I want" and "I see" cards, and black-and-white picture cards that started at about 5 cm and were later shrunk to about 2.5 cm. They chose items with a multiple-stimulus preference assessment and rechecked preference with a quick 3–5 item choice before sessions. Expect Phases II and IV to take the most practice.
+1. **Keep every other way to communicate open, in every phase** ⚑. Pictures add a way to communicate; they never replace the learner's other ways. Speech, sounds, signs, gestures, pointing, leading an adult, and any speech device stay available and are answered in every phase. When the learner clearly asks for something another way, respond to it (give the item if it is available), even during a PECS session. The communication book is available all day, not only in sessions.
+2. **Set up motivation.** Before each session, confirm what the learner wants right now (brief preference check). Hold the item in view but out of reach. Do not ask "What do you want?" in early phases; the learner should start the exchange.
+3. **Phase I: The physical exchange.** One picture in front of the learner. When the learner reaches for the item, the prompter (behind the learner) physically guides them to pick up the picture, reach toward the partner, and release it into the partner's open hand. The partner gives the item immediately and names it. Fade the prompter's help step by step (backward chaining), then fade the partner's open-hand cue. Physical guidance is light and stops if the learner pulls away or protests.
+   **Record guided and self-started exchanges separately.** On every trial, mark whether the exchange was physically guided (any help from the prompter) or self-started (the learner picked up and gave the picture with no physical help). Only self-started exchanges count toward mastery.
+4. **Phase II: Distance and persistence.** Move the communication book and the partner farther away, a little at a time, so the learner must go get the picture, walk to the partner, and get the partner's attention to complete the exchange. Practice with different partners, rooms, and items.
+5. **Phase III: Picking the right picture.** Teach the learner to choose between pictures. Start with one preferred and one non-preferred (or blank) picture, then move to two or more preferred pictures, checking that the item they take matches the picture they gave (correspondence check). Gradually increase the number of pictures on the page.
+6. **Phase IV: Sentence structure.** Teach the learner to put an "I want" card and the item picture on a sentence strip and hand over the whole strip. The partner reads the sentence aloud while pointing to each card, pausing briefly before the item word to give the learner a chance to say it, then names the item and delivers it. Add extra praise if the learner says the word during the pause (Charlop-Christy et al., 2002 used a time delay like the one in "Requesting favorite items").
+7. **Phase V: Answering "What do you want?"** Begin asking "What do you want?" while pointing to the "I want" card, then gradually delay the point so the learner answers the question with the sentence strip. Keep plenty of spontaneous (unasked) requests too.
+8. **Phase VI: Commenting.** Introduce new sentence starters ("I see", "I have", "I hear") and questions ("What do you see?"). Mix these with "What do you want?" so the learner must pick the right starter. Reinforce comments socially (praise, shared attention) rather than giving the item.
+9. **Advance phases only when the current phase meets mastery** (see Mastery criteria). If performance drops, return to the last mastered phase.
+10. **Session size and materials.** Charlop-Christy et al. (2002) used short sessions (about 15 minutes, 2–3 times a week), a small binder with Velcro strips, "I want" and "I see" cards, and black-and-white picture cards that started at about 5 cm and were later shrunk to about 2.5 cm. They chose items with a multiple-stimulus preference assessment and rechecked preference with a quick 3–5 item choice before sessions. Expect Phases II and IV to take the most practice.
 
 ## Prompting strategy
 
 - **Phases I–II:** Two-person prompting. The physical prompter stands behind the learner and gives the least help needed to complete the exchange, fading from the end of the chain backward. The partner does not give verbal prompts ("Give me the picture") so that the learner doesn't wait for a cue.
 - **Phase III and up:** Use the error-correction sequence below instead of physical guidance for wrong picture choices.
 - **Phase V:** Use a time-delay fade on the point to the "I want" card.
-- Avoid verbal prompts in Phases I–IV. `[REVIEW: confirm prompt hierarchy for app]`
+- Avoid verbal prompts in Phases I–IV ⚑ (prompt plan pending BCBA review).
 
 ## Error correction
 
@@ -154,7 +163,7 @@ Used mainly from Phase III onward, when the learner gives the wrong picture or c
 3. Give praise for the prompted response, but not the item.
 4. Have the learner switch to a brief, unrelated task (a "switch" step), then give a new opportunity right away for an independent exchange.
 5. Deliver the item and praise when the learner exchanges independently.
-After 3 to 4 errors in a row, simplify (fewer pictures or move pictures farther apart) `[PLACEHOLDER: confirm threshold]`.
+After a number of errors in a row that the BCBA sets (draft suggestion pending review: 3), simplify (fewer pictures or move pictures farther apart) ⚑.
 
 ## Reinforcement
 
@@ -180,7 +189,7 @@ After 3 to 4 errors in a row, simplify (fewer pictures or move pictures farther 
   - **Two errors in a row:** guide the right card on the next try.
   - **Move on** to the next card type after 3 probe sessions in a row at 85% or more.
   - **Avoid overuse:** if the learner keeps using the same card for the same item, remove that card for a while.
-- Probe maintenance at 2 and 4 weeks after mastery `[PLACEHOLDER]`. The PECS meta-analysis found that only about half of the single-case studies checked maintenance or generalization, and one large study saw gains fade after teaching stopped, so plan for both explicitly (Flippin et al., 2010).
+- Probe maintenance at intervals the BCBA sets (for example, 2 and 4 weeks after mastery) ⚑. The PECS meta-analysis found that only about half of the single-case studies checked maintenance or generalization, and one large study saw gains fade after teaching stopped, so plan for both explicitly (Flippin et al., 2010).
 - Run at least one probe with a new partner (for example a teacher or caregiver) and one in a new setting, without extra prompts. In the studies that tested a new partner, learners kept exchanging at near-training levels, while a home probe after school-only teaching showed very few requests (Flippin et al., 2010) ⚑.
 
 ## Simplified protocol
@@ -194,19 +203,22 @@ The learner asks for things they want by handing a picture (later a sentence str
 - Picture cards of favorite items, the communication book and sentence strip
 - "I want" card (later "I see", "I have")
 - Favorite items in view but out of reach. Check what they want right now before each session.
+- Their other ways to communicate (speech, signs, gestures, a device) stay available. Answer them every time, even during picture practice.
 - Your BCBA tells you which phase the learner is on. Don't skip phases. This is a short summary, not the official PECS manual.
 - Data sheet
 
 ### Steps
 
 1. Early phases: don't ask "What do you want?" and don't say "Give me the picture." Let the learner start.
-2. **Phase I:** one picture. When they reach for the item, the helper behind them guides them to pick up the picture and put it in your open hand. Give the item right away and name it ("Ball!").
+2. **Phase I:** one picture. When they reach for the item, the helper behind them gently guides them to pick up the picture and put it in your open hand. Give the item right away and name it ("Ball!"). Stop guiding if they pull away.
+   On the data sheet, mark each exchange as "guided" (any hand help) or "on their own." Only "on their own" counts toward learning it.
 3. **Phase II:** move the book and yourself farther away, a little at a time. They go get the picture and bring it to you. Use different people, rooms and items.
 4. **Phase III:** two or more pictures. They pick the right one. Check that what they take matches the picture they gave.
 5. **Phase IV:** they put "I want" + the item picture on the strip and hand you the strip. Read it aloud, pointing to each card. Pause before the item word so they can say it.
 6. **Phase V:** ask "What do you want?" and point to "I want." Over time, wait longer before pointing.
 7. **Phase VI:** add "I see", "I have." Mix questions so they pick the right starter. For comments, give praise and shared excitement, not the item.
 8. If they slip, go back to the last phase they had learned.
+9. If they ask another way (say the word, sign, point, use their device), answer that too. Pictures are an extra way, not the only way.
 
 ### If they get it wrong or don't respond
 
@@ -214,7 +226,7 @@ The learner asks for things they want by handing a picture (later a sentence str
 2. Help them give it (point or light touch). Praise, but don't give the item.
 3. Do a quick, different task.
 4. Give a new chance right away. When they give the right picture on their own, give the item and praise.
-5. After 3–4 mistakes in a row, make it easier (fewer pictures, farther apart). [PLACEHOLDER: confirm number]
+5. After the number of mistakes in a row your BCBA sets (often 3), make it easier (fewer pictures, farther apart). ⚑
 
 ### Rewards
 
@@ -224,7 +236,7 @@ The learner asks for things they want by handing a picture (later a sentence str
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ [PLACEHOLDER] Tell your BCBA when the learner exchanges correctly on their own about 80% of the time, across several sessions, partners and places.
+Your BCBA sets the exact rule for each phase. ⚑ Tell your BCBA when the learner exchanges correctly on their own (not guided) about 8 of 10 times, across several sessions, partners and places.
 
 ## Notes for reviewers
 
