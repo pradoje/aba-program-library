@@ -11,7 +11,7 @@ assessmentTags:
 - tool: Vineland-3
   domain: Socialization
   subdomain: Coping Skills
-summary: Teaches the learner a short, observable calm-down routine (relaxed body, slow breathing, a body-focus step), first when calm, then while practicing with mildly upsetting events, and finally on their own before hard tasks or when upset.
+summary: "Offers the learner calming strategies they choose (such as slow breathing, a relaxed-body routine, a body-focus step, a break or a calm space), practiced first when calm, with a simple way for the learner to say whether each one helped. Any exercise that increases discomfort is stopped."
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Follows one-step directions and imitates simple body movements (see Copying actions)
@@ -23,12 +23,16 @@ materials:
 - A comfortable chair or beanbag
 - "A written or picture list of the routine steps (Wilson et al., 2015)"
 - "A ranked list of situations that upset the learner, from mild to strong (Wilson et al., 2015)"
-- Break card or calm-corner card (optional) ⚑
+- Break card or calm-corner card ⚑
+- A "How do you feel now?" card or device page (better / same / worse, or faces) for the learner's own report
+- A choice board of calming strategies the learner can pick from
 - Data sheet or app
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: (1) does 90% or more of the relaxed behaviors on request without prompts in 2 probes in a row (Jiang et al., 2025); (2) does 80% or more of the routine steps during practice with mild, then medium, then strong upsetting events (Wilson et al., 2015); (3) starts the routine on their own in real situations on a share of opportunities the BCBA sets."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review, three separate measures: (1) does the steps of their chosen strategy on request without prompts on at least 9 of 10 steps in 2 probes in a row (adapted from Jiang et al., 2025, who scored relaxed positions); (2) uses a chosen strategy, or asks for a break or calm space, on their own in real situations on a share of opportunities the BCBA sets; (3) after each use, reports whether it helped (for example, on a 3-point \"better / same / worse\" card or device page). The steps are observable, but only the learner's report says whether they feel calmer: a relaxed-looking position is not scored as calm."
 targets:
 - Names the body parts and actions used in the routine (Jiang et al., 2025)
-- Relaxes one body part on request and holds it for 30 s (Jiang et al., 2025)
+- Relaxes one body part on request for a short time, if comfortable (Jiang et al., 2025 used 30 s)
+- Chooses a calming strategy from a few options
+- Says or shows whether a strategy helped (better, same, worse)
 - Does the whole relaxed-body routine in order (Jiang et al., 2025)
 - "Does slow breathing plus a body-focus step (\"feel your feet on the floor\") while thinking of something upsetting (Wilson et al., 2015)"
 - Uses the routine before a hard task (Jiang et al., 2025)
@@ -71,19 +75,20 @@ version: "0.1"
 
 ## Goal
 
-The learner will use a short calm-down routine when asked, before hard tasks, and when upset, and will start it on their own in daily life.
+The learner will choose and use calming strategies that work for them (and can stop using ones that don't), before hard tasks and when upset, will say or show whether a strategy helped, and will start using them on their own. Doing the steps is observable; only the learner can say whether they feel calmer.
 
 ## Teaching procedure
 
-1. **Pick the routine.** Choose a short, observable routine that fits the learner. For younger or less verbal learners, use relaxed-body positions (Jiang et al., 2025). For learners who can follow a short script, add a body-focus step (feet flat, attention on the feet, breathe until calm) (Wilson et al., 2015) ⚑.
+1. **Offer choices, and let the learner pick** ⚑. Show a few strategies (slow breathing, relaxed-body positions, a body-focus step, squeezing a cushion, a break or a calm space, music) and try each briefly while calm. The learner chooses the ones to practice. Choose a short, observable routine for each. For younger or less verbal learners, use relaxed-body positions (Jiang et al., 2025). For learners who can follow a short script, add a body-focus step (feet flat, attention on the feet, breathe until calm) (Wilson et al., 2015) ⚑.
 2. **Teach the words.** Show each body-part or action card and ask "What is this?" Praise correct answers; model the answer after errors and ask again. Continue until all cards are named in a mixed probe (Jiang et al., 2025).
-3. **Teach each position.** For one body part at a time, describe the tense and relaxed forms, model the relaxed form, then say "Relax your (hands). Hold it until I talk again." Praise holding it for 30 s. After an error, show the video model and prompt until correct (Jiang et al., 2025).
+3. **Teach each position.** For one body part at a time, describe the tense and relaxed forms, model the relaxed form, then say "Relax your (hands). Hold it until I talk again." Praise holding it briefly (Jiang et al., 2025 used 30 s; shorter is fine). After an error, show the video model and prompt until correct (Jiang et al., 2025).
 4. **Chain the routine.** Have the learner name the steps in order, then do the whole routine with step-by-step directions. Show the video model after any missed step. Move on when the learner does 90% or more of the steps in a probe with no help (Jiang et al., 2025).
-5. **Practice while calm, daily.** Run a short guided session (about 10 minutes, with praise or a prompt every 30 s), then a few minutes on their own (Jiang et al., 2025) ⚑.
+5. **Practice while calm, daily, and ask how it felt.** Run a short guided session (Jiang et al. 2025 used about 10 minutes, with praise or a prompt every 30 s), then a few minutes on their own ⚑. Afterward, ask "How do you feel now?" with the better / same / worse card. Record the answer exactly; never tell the learner how they feel.
+   **Stop the exercise right away** if it seems to increase discomfort (the learner says it feels worse, looks more tense, cries, wants to stop, or a breathing or body-focus step makes them dizzy or upset). Offer a different strategy another time and tell the BCBA. Drop any strategy the learner reports as unhelpful.
 6. **Use it before hard tasks.** Have the learner relax before work or other activities that usually cause tension, then start the activity (Jiang et al., 2025).
-7. **Make an upset ladder.** With the learner, rank everyday situations from least to most upsetting and group them as mild, medium and strong (Wilson et al., 2015) ⚑.
-8. **Practice with mild, then stronger events.** Tell the learner what is about to happen, set up a mild event, and have them do the routine with no prompts. Move up to medium and then strong events once accuracy is 80% or more (Wilson et al., 2015).
-9. **Add surprise events.** Mix in events the learner did not choose or did not expect, to move the skill toward real life (Wilson et al., 2015).
+7. **Make an upset ladder, only with the learner's agreement.** With the learner, rank everyday situations from least to most upsetting and group them as mild, medium and strong (Wilson et al., 2015) ⚑.
+8. **Practice with mild, then stronger events.** Tell the learner what is about to happen, check they agree to practice, set up a mild event, and invite them to use their chosen strategy. They may stop the practice at any time. Move up to medium and then strong events once accuracy is 80% or more (Wilson et al., 2015).
+9. **Real-life use.** Wilson et al. (2015) mixed in surprise events the learner did not choose; here, use the real upsetting moments that happen anyway rather than creating extra surprises, unless the BCBA and the learner agree to a plan ⚑.
 10. **Teach asking for a break.** Teach the learner to ask for a break or calm space as another option when upset, and honor it ⚑.
 
 ## Prompting strategy
@@ -94,7 +99,8 @@ The learner will use a short calm-down routine when asked, before hard tasks, an
 
 ## Error correction
 
-- Missed or wrong position: show the video model and prompt until the learner does it correctly (Jiang et al., 2025).
+- Missed or wrong position: show the video model and invite them to try again (Jiang et al., 2025). Don't insist if it's uncomfortable.
+- The learner says or shows it feels worse: stop, offer another option, and record it. This is useful information, not an error.
 - Missed step during practice with an upsetting event: go back to the last level of events where accuracy was 80% or more ⚑.
 - Problem behavior while upset: follow the learner's behavior plan; practice the routine later when calm ⚑.
 
@@ -102,7 +108,7 @@ The learner will use a short calm-down routine when asked, before hard tasks, an
 
 - Specific praise for each relaxed position held (Jiang et al., 2025).
 - Access to a preferred activity or topic of talk after practice (Wilson et al., 2015).
-- Natural reward: the upsetting feeling eases and the hard task goes better (Jiang et al., 2025) ⚑.
+- Natural reward: the upsetting feeling eases and the hard task goes better, if the learner reports it does (Jiang et al., 2025) ⚑.
 
 ## Generalization
 
@@ -119,6 +125,8 @@ The learner uses a short calm-down routine when asked, before hard tasks, and wh
 
 ### Get ready
 
+- A choice board of calming strategies, so they can pick
+- A "How do you feel now?" card (better / same / worse)
 - Picture cards for each step (hands, shoulders, feet, quiet, breathing) and short videos of each relaxed position
 - A comfortable chair or beanbag
 - A list of the routine steps
@@ -128,22 +136,23 @@ The learner uses a short calm-down routine when asked, before hard tasks, and wh
 
 ### Steps
 
-1. Teach the words: show each card and ask "What is this?" Say it for them after a mistake.
-2. Teach one position at a time: show tense and relaxed, show the relaxed one, then say "Relax your hands. Hold it until I talk again." Praise holding it for 30 seconds.
-3. Put it together: they name the steps in order, then do the whole routine with your directions.
-4. Practice every day while calm: about 10 minutes guided (praise every 30 seconds), then a few minutes on their own. ⚑
-5. Use it before hard tasks, then start the task.
-6. Practice with upsetting events, starting with mild ones. Tell them what's coming, set it up, and they do the routine with no help.
-7. Move to medium, then strong events once they do about 80% of steps.
-8. Later, add events they didn't expect.
+1. Let them try a few strategies while calm and pick the ones they like.
+2. Teach the words: show each card and ask "What is this?" Say it for them after a mistake.
+3. Teach one position or step at a time: show it, then say "Relax your hands." Praise them for trying it.
+4. Put it together: they do their chosen routine with your directions.
+5. Practice every day while calm, then ask "How do you feel now?" with the card. Write down exactly what they say. Don't tell them how they feel.
+6. **Stop right away** if it seems to make them feel worse (they say so, look more tense, cry, feel dizzy, or want to stop). Try something else another day and tell your BCBA.
+7. Use it before hard tasks, then start the task.
+8. Practice with mild upsetting events only if they agree; tell them what's coming. They can stop any time. Move up only as your BCBA says. ⚑
 9. Teach them to ask for a break or calm space too, and honor it. ⚑
 10. Over time, cut your directions down to "Time to relax", then nothing. ⚑
 
 ### If they get it wrong or don't respond
 
-1. Wrong position: show the video and help until it's right.
-2. Misses steps during upsetting events: go back to the easier level. ⚑
-3. Problem behavior while upset: follow the behavior plan. Practice the routine later when calm. ⚑
+1. Wrong position: show the video and invite them to try again. Don't push if it's uncomfortable.
+2. Says it feels worse: stop, offer something else, write it down.
+3. Misses steps during upsetting events: go back to the easier level. ⚑
+4. Problem behavior while upset: follow the behavior plan. Practice the routine later when calm. ⚑
 
 ### Rewards
 
@@ -153,7 +162,7 @@ The learner uses a short calm-down routine when asked, before hard tasks, and wh
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does about 90% of the routine without help, about 80% during upsetting events, and starts using it on their own.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does their chosen routine without help, starts using a strategy (or asks for a break) on their own, and tells you whether it helped. Only their report tells you if they feel calmer.
 
 ## Notes for reviewers
 

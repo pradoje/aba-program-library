@@ -11,7 +11,7 @@ assessmentTags:
 - tool: Vineland-3
   domain: Daily Living Skills
   subdomain: Personal
-summary: Teaches the learner to take part in, and then do more and more of, a bath or shower on their own (water, washing body and hair, rinsing, drying), using a task analysis, prompts that fade, picture or video steps, and short breaks earned for cooperation when bathing has been hard.
+summary: Teaches the learner to take part in, and then do more and more of, a bath or shower on their own (water, washing body and hair, rinsing, drying), using a task analysis, prompts that fade, picture or video steps, and short breaks, with a pause routine that stops practice when the learner withdraws and asks how they want help.
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Tolerates being in the bath or shower with water for at least a short time ⚑ (if not, start with tolerance steps; see Haircuts, nails and doctor visits)
@@ -72,6 +72,20 @@ sources:
   url: "https://doi.org/10.1007/s40489-016-0097-6"
   role: Review
   summary: A review of 13 single-case studies that taught personal care (grooming, hygiene, dressing, eating) to people with autism. Most used video modeling or video prompting, alone or with prompting and reinforcement; others used in-person prompting packages, recorded audio cues or social stories, and all reported gains. Handwashing was studied most; no study taught bathing or showering.
+- authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
+  year: 2016
+  title: Communication Bill of Rights
+  journal: American Speech-Language-Hearing Association (web page; first published in Brady et al., 2016, American Journal on Intellectual and Developmental Disabilities)
+  url: "https://www.asha.org/NJC/Communication-Bill-of-Rights/"
+  role: Guideline
+  summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
+- authors: Behavior Analyst Certification Board
+  year: 2020
+  title: Ethics Code for Behavior Analysts
+  journal: Behavior Analyst Certification Board (effective January 1, 2022)
+  url: "https://www.bacb.com/ethics-information/ethics-codes/"
+  role: Guideline
+  summary: "The professional ethics code for BCBAs and BCaBAs. Cited for the general duties it sets out, such as protecting client dignity, privacy and welfare, obtaining consent, and supervising the people who carry out services. It does not prescribe the specific steps in this protocol."
 status: draft
 reviewedBy: pending
 reviewedDate: pending
@@ -92,13 +106,17 @@ The learner will complete their bath or shower with less and less help, washing 
 4. **Check for problem behavior.** If bathing triggers crying, self-injury or running away, ask the BCBA to assess why before teaching. In Roberts et al. (1995), self-injury was a way to escape bathing ⚑.
 5. **Teach the whole routine at every bath** (total task chaining), prompting only the steps the learner misses (see Prompting strategy). The least-to-most order follows a well-tested self-care routine (Horner & Keilitz, 1975) ⚑.
 6. **Use visual or video supports.** Video modeling and video prompting were the most common ways personal care was taught in the studies Wertalik & Kubina (2017) reviewed. Consider a waterproof picture sequence on the wall, or a short video watched just before the bath ⚑.
-7. **If the learner tries to escape bathing** (with the BCBA's plan) ⚑:
-   - Problem behavior no longer ends the bath.
-   - Give a short break (for example 15 s) after each step the learner does when asked, as in Roberts et al. (1995). During breaks only bath items are available.
-   - Guide steps the learner does not start within about 3 s, and stretch the work between breaks as cooperation grows.
-8. **Teach hair washing as its own small chain** if needed: practice tilting the head back, using a cup or a hand-held shower, and a dry washcloth over the eyes ⚑.
-9. **Fade the adult.** Move from hands-on help, to standing beside the tub, to nearby supervision, as the family and BCBA decide is safe ⚑.
-10. **Review data every few baths** and change prompts or reinforcers for steps that are not improving ⚑.
+7. **If bathing is hard for the learner** (with the BCBA's plan) ⚑: give a short break (for example 15 s) after each step the learner does, as in Roberts et al. (1995), and stretch the work between breaks slowly. In that study problem behavior no longer ended the bath (escape extinction) and steps not started within about 3 s were physically guided; those study conditions are described in Sources and are not used here. Instead, use the pause routine (step 8) at any withdrawal.
+8. **Pause routine** (use it whenever the learner pulls away, says or signs stop, cries, hits, tries to get out, or seems in pain or scared) ⚑:
+   1. Stop washing and take your hands away.
+   2. Keep them safe: turn off the water or move the shower head away, check the water temperature again, and stay within reach (the learner is never left alone in the bath).
+   3. Give privacy and warmth: hand them a towel or wrap one around them, close the door or curtain, and keep other people out.
+   4. Ask, in the learner's own communication form, how they want to go on: "Do you want a break, want to do it yourself, want me to help with ___, or are you all done?" Offer a choice board or device if they use one.
+   5. Resume only when they show they are ready, in the way they chose. If they want to stop, end the bath calmly, rinse off any soap, and dry off. Practice steps are optional and can wait for another day.
+   6. Record what happened and tell the BCBA. If hygiene needs can't wait (for example, after a toileting accident), the family and BCBA agree in advance on the quickest, gentlest way to get clean, which is part of the learner's care plan, not of this teaching program.
+9. **Teach hair washing as its own small chain** if needed: practice tilting the head back, using a cup or a hand-held shower, and a dry washcloth over the eyes ⚑.
+10. **Fade the adult.** Move from hands-on help, to standing beside the tub, to nearby supervision, as the family and BCBA decide is safe ⚑.
+11. **Review data every few baths** and change prompts or reinforcers for steps that are not improving ⚑.
 
 ## Prompting strategy
 
@@ -107,16 +125,16 @@ Least-to-most on each step, adapted from Horner & Keilitz (1975) ⚑:
 2. General cue ("What's next?") or point to the picture.
 3. Short instruction ("Wash your legs").
 4. Show and tell: model the action.
-5. Physical help to start the step, then let the learner finish.
+5. Physical help to start the step, only after asking ("Can I help you with your back?") and only if the learner accepts, then let the learner finish.
 
-For private areas, use the least physical help possible and follow family and agency policy on personal care ⚑. Fade pictures or video once steps are independent.
+For private areas, the learner washes themselves where they can; any help comes from the person the family has authorized for intimate care, uses the least physical help possible, and follows family and agency policy on personal care ⚑. Keep the door closed and other people out. Fade pictures or video once steps are independent.
 
 ## Error correction
 
 1. If the learner skips a step or misses a body part, point to it and prompt at the next level, then continue.
 2. If soap or shampoo is left on, prompt "Rinse again" and point to the spot.
-3. If the learner starts problem behavior, follow the BCBA's plan; do not end the bath because of it unless safety requires ⚑.
-4. If water on the face or head causes distress, go back to smaller steps for hair washing and tell the BCBA ⚑.
+3. If the learner pulls away, says stop, cries, hits, tries to get out or seems scared or in pain, use the pause routine (Teaching procedure step 8) ⚑. Do not continue washing through it.
+4. If water on the face or head causes distress, pause, then go back to smaller steps for hair washing next time and tell the BCBA ⚑.
 
 ## Reinforcement
 
@@ -146,7 +164,8 @@ The learner does more and more of their own bath or shower: washing every body p
 - Soap, washcloth, shampoo, towel, clean clothes
 - Your BCBA's written step list, and pictures or a short video if used
 - Data sheet (one line per step), a reward for after the bath
-- Know the family's words for body parts and their rules for private areas ⚑
+- Know the family's words for body parts, their rules for private areas, and who is allowed to help with private areas ⚑
+- Door closed, other people out, a towel within reach
 
 ### Steps
 
@@ -158,7 +177,7 @@ The steps: get in safely, wet body, soap on cloth, wash each body part in order,
    - Tell them the step ("Wash your legs").
    - Show them.
    - Guide their hands to start, then let them finish.
-3. For private areas, use as little hands-on help as possible and follow the family's rules. ⚑
+3. Before any hands-on help, ask ("Want help with your back?"). For private areas, they wash themselves where they can; only the person the family has approved helps, with as little hands-on help as possible. ⚑
 4. Write down each step: on their own, or what help you gave.
 5. If your BCBA set up breaks: give a short break (about 15 seconds) after each step they do when asked. ⚑
 6. Over time, step back: beside the tub, then nearby, as your BCBA and the family decide is safe. ⚑
@@ -167,14 +186,19 @@ The steps: get in safely, wet body, soap on cloth, wash each body part in order,
 
 1. Missed a body part: point to it and help them wash there.
 2. Soap left on: say "Rinse again" and point.
-3. Crying, hitting or trying to get out: follow your BCBA's plan. Don't end the bath because of it unless someone could get hurt. ⚑
-4. Very upset by water on the face or head: tell your BCBA. ⚑
+3. **Pulls away, says stop, cries, hits, tries to get out, or seems scared or hurt: pause.** ⚑
+   - Stop washing, hands off.
+   - Water off or away from them. Check the water temperature again. Stay within reach; never leave them alone in the bath.
+   - Give them a towel and privacy.
+   - Ask how they want to go on: a break, do it themselves, help with one part, or all done.
+   - Go on only when they're ready. If they're done, rinse off soap, dry off, and stop. Tell your BCBA.
+4. Very upset by water on the face or head: pause, and tell your BCBA. ⚑
 
 ### Rewards
 
 - Short praise after each step ("Great job washing your arms!")
 - Something they like right after the bath
-- Short breaks for each step done when asked, if your BCBA set that up ⚑
+- Short breaks after steps, if your BCBA set that up ⚑
 - Over time, being clean and the next fun thing are the reward ⚑
 
 ### When it's learned

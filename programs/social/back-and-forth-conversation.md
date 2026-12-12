@@ -27,14 +27,16 @@ materials:
 - "Fluent speakers: a visual \"answer, tell more, ask back\" card and a self-recording sheet (Koegel et al., 2014)"
 - Rewards the learner chooses
 - One or more peers or new adults for generalization
+- A short partner rating card ("Did you enjoy it? Did you understand them?" 1 = not really, 2 = somewhat, 3 = yes)
 - Data sheet or app, timer
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: in a 10-minute conversation with an untrained partner, adds detail to 80% or more of answers and asks 5 or more on-topic questions back, without the card or sheet, for 3 sessions in a row."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: in a 10-minute conversation with an untrained partner, without the card or sheet, for 3 sessions in a row: (1) the partner rates the exchange on a short 1–3 scale for \"I enjoyed it\" and \"I understood them\" and gives at least 2 on both; (2) the learner makes relevant turns (answers with detail, related comments, or on-topic questions, counted together), with comments counted as fully as questions; and (3) the conversation ends in a clear, friendly way (either person may end it). Asking many questions without sharing does not meet the goal on its own."
 targets:
 - Answers a question and adds one more piece of information
 - Asks a related question back ("What about you?", "Where did you go?")
 - Makes a related comment on what the partner said
 - Keeps 3, then 5, then 10 or more back-and-forth turns on one topic
 - Talks with peers about snacks, games and activities in play settings
+- Ends a conversation in a friendly way ("I have to go, bye!") and accepts when the partner ends it
 sources:
 - authors: Koegel, L. K., Park, M. N., & Koegel, R. L.
   year: 2014
@@ -88,7 +90,7 @@ The learner will keep a conversation going with adults and peers for several tur
 
 ## Teaching procedure
 
-1. **Assess first.** Hold a few 5- to 10-minute conversations on common topics with a familiar adult and a new partner. Ask at least 10 open questions, then give a short reply and wait 3–5 s after each of the learner's turns. Count added detail and questions back (Koegel et al., 2014). Ask parents which conversation problems matter most (Hood et al., 2017).
+1. **Assess first.** Hold a few 5- to 10-minute conversations on common topics with a familiar adult and a new partner. Ask at least 10 open questions, then give a short reply and wait 3–5 s after each of the learner's turns. Count added detail, related comments and questions back (Koegel et al., 2014), and ask the partner the two rating questions afterward. Ask parents which conversation problems matter most (Hood et al., 2017).
 2. **Choose the route.** For early readers with few conversation turns, use scripts (steps 3–4). For learners who speak in sentences but give short answers, use the self-check framework (steps 5–7) ⚑.
 3. **Script route: teach the script.** Write 6–7 lines per activity (a snack, a game) for each child, with lines that answer each other. Teach each child to read their lines. During the activity, set the scripts in front of the children and point to the script if needed; do not give spoken models (Sarokoff et al., 2001).
 4. **Script route: fade the script.** After the children read the script for 2 sessions, fade it in steps: remove the last quarter of each line, then half, then all but the first letter, then a blank page, then no page (Sarokoff et al., 2001). Praise and keep any new, unscripted comments.
@@ -96,7 +98,8 @@ The learner will keep a conversation going with adults and peers for several tur
 6. **Self-check route: practice in conversation.** Talk about common topics. When the learner does all three steps in order, they mark a point. Prompt the steps and the marking only in the first 1–2 sessions, then let the learner run it (Koegel et al., 2014).
 7. **Self-check route: fade.** Once the learner uses the framework and marks points correctly on 75% or more of turns for 2 sessions, reduce reminders, raise the points needed, and then remove the sheet (Koegel et al., 2014).
 8. **Teach missing pieces with role play.** If a part stays low (for example following the partner's new topic), teach it with a reason, adult models of right and wrong turns, and 10 role-play trials, then hold up a printed reminder card in real conversation after a miss (Hood et al., 2017).
-9. **Practice with new partners.** Run conversations with new adults and peers who are not part of teaching, in new rooms (Hood et al., 2017; Koegel et al., 2014).
+9. **Balance the turns and teach endings.** Check that the learner shares as well as asks: a learner who only asks questions is interviewing, not conversing. Coach a comment or something about themselves after the partner answers. Teach a friendly way to end ("I'm going to go play now, bye!"), and accept it when the learner ends a conversation.
+10. **Practice with new partners.** Run conversations with new adults and peers who are not part of teaching, in new rooms (Hood et al., 2017; Koegel et al., 2014).
 
 ## Prompting strategy
 
@@ -107,6 +110,7 @@ The learner will keep a conversation going with adults and peers for several tur
 
 ## Error correction
 
+- Many questions in a row with no sharing: after the partner answers, point to "tell more" or model a comment about yourself.
 - Short answer with no detail or question: point to the card ("Tell more", "Ask back") and wait (Koegel et al., 2014; Hood et al., 2017).
 - In role play, after an error, show the right response and have the learner try again (Hood et al., 2017).
 - Off-topic turn: see Staying on topic ⚑.
@@ -156,6 +160,9 @@ The learner keeps a conversation going for several turns: answers, adds more, co
 
 **Both ways:**
 - After they talk, wait 3–5 seconds before you say anything, so they can add more.
+- Comments count as much as questions. If they only ask questions, help them share something too ("Tell me about yours").
+- Either of you can end the chat. Show a friendly ending ("I'm going to play now, bye!").
+- After a practice chat with a new partner, ask the partner: "Did you enjoy it? Did you understand them?" (1, 2 or 3).
 - Practice with new adults and peers in new rooms.
 
 ### If they get it wrong or don't respond
@@ -172,7 +179,7 @@ The learner keeps a conversation going for several turns: answers, adds more, co
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when, with a new partner for 10 minutes, the learner adds detail to about 80% of answers and asks 5 or more questions back, with no card, for 3 sessions.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when, with a new partner for 10 minutes and no card, for 3 sessions, the partner says they enjoyed it and understood the learner, the learner makes relevant comments and questions (not only questions), and the chat ends in a friendly way.
 
 ## Notes for reviewers
 

@@ -22,14 +22,16 @@ materials:
 - Clear boxes or bins, one per activity (Ulke-Kurkcuoglu & Kircaali-Iftar, 2010)
 - Photo cards or a choice board with photos of the learner doing each activity (Goldman & DeLeon, 2022)
 - "Two kinds of materials for the same activity (e.g., crayons or colored pencils)"
-- Data sheet (chose without help, started within the time the BCBA set, time engaged)
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: when told \"Free time\" or shown the choice board, picks an activity and starts it within a time the BCBA sets (for example, 10 s), without prompts, on 80% of chances across 3 sessions, with at least 2 different adults."
+- A "None / Later / Something else" card or device button, always on the choice board
+- Data sheet with separate columns: chose without help (including none/later/other), started within the time the BCBA set or needed help to start, time engaged
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review, two separate measures across 3 sessions with at least 2 different adults: (1) Choosing: when told \"Free time\" or shown the choice board, makes a choice without prompts on at least 80% of chances. Choosing \"none\", \"later\" or \"something else\" counts as a choice. (2) Getting started: starts the chosen activity within a time the BCBA sets (for example, 10 s) without help; needing help to start is recorded here, not as a failure to choose."
 targets:
 - Picks between 2 activity bins and starts the chosen activity
 - Picks between 2 kinds of materials for an activity (e.g., markers or crayons)
 - Picks from a choice board of 3–6 photos and gets the matching activity
 - Picks a physical activity some of the time when seated activities are also offered (Goldman & DeLeon, 2022) ⚑
 - Picks a new activity after finishing one ⚑
+- Chooses "none", "later" or "something else" and has it respected
 sources:
 - authors: Ulke-Kurkcuoglu, B., & Kircaali-Iftar, G.
   year: 2010
@@ -85,8 +87,8 @@ The learner will pick a leisure activity from the choices available and start it
 
 1. **Pick activities the learner can already do.** Choosing works best when every option is something the learner can start without help ⚑. Teach new activities in other Play programs first.
 2. **Start with 2 choices.** Put two activities in clear bins in front of the learner and say "Pick one" or "What do you want to play?" (Ulke-Kurkcuoglu & Kircaali-Iftar, 2010).
-3. **Honor the choice right away.** Open the chosen bin and give the activity. Remove the other bin.
-4. **Prompt the start.** If the learner doesn't begin within the time the BCBA sets (for example, 5–10 s), prompt the first step of the activity and fade (see Prompting strategy).
+3. **Honor the choice right away.** Open the chosen bin and give the activity. Remove the other bin. Always include a visible "None / Later / Something else" option (a card, a device button, or the words). If the learner picks it, accept it: they can rest, watch, or show you what they'd rather do, and you offer the choice again later. If they ask for something that isn't available, acknowledge it ("You want the swing. It's raining"), and offer what is.
+4. **Prompt the start, and record it separately.** If the learner doesn't begin within the time the BCBA sets (for example, 5–10 s), prompt the first step of the activity and fade (see Prompting strategy). A learner who chose clearly but needs help starting has met the choosing goal; the help goes on the "getting started" line.
 5. **Add material choices.** Once activity choices are solid, offer two kinds of materials for one activity (markers or crayons, big or small ball). This lets the adult keep a planned activity while still giving a choice (Ulke-Kurkcuoglu & Kircaali-Iftar, 2010).
 6. **Move to pictures.** Replace bins with photo cards, ideally photos of the learner doing each activity (Goldman & DeLeon, 2022), then a choice board with 3–6 photos. After choosing, the learner gets the matching activity.
 7. **Build choices into schedules.** Add a choice page to an activity schedule, where the learner picks from the board and then goes on (Betz et al., 2008). See "Playing independently with activity schedules".
@@ -103,7 +105,7 @@ The learner will pick a leisure activity from the choices available and start it
 
 1. If the learner grabs both, block gently and say "Pick one," then present again ⚑.
 2. If the learner picks one and then reaches for the other, give a short time with the first, then offer the choice again ⚑.
-3. If the learner doesn't pick within the time the BCBA sets, offer the choice again with one more favorite option ⚑. Don't choose for them unless the learner needs to move on.
+3. If the learner doesn't pick within the time the BCBA sets, offer the choice again with one more favorite option and point to "None / Later" ⚑. If it is time to move on, say so ("Free time is over, we'll choose again after lunch"); don't choose an activity for them and record it as their choice.
 
 ## Reinforcement
 
@@ -129,14 +131,15 @@ The learner picks a play activity from the choices and starts it on their own du
 - 2–6 activities the learner can already do, each in a clear bin
 - Photo cards or a choice board (photos of the learner doing each activity)
 - Two kinds of materials for one activity (markers or crayons)
-- Data sheet
+- A "None / Later / Something else" card or button on the board
+- Data sheet with separate lines for choosing and for getting started
 
 ### Steps
 
 1. Put two bins in front of them. Say "Pick one" or "What do you want to play?"
-2. Gesture to both and wait. Any choice counts. Don't steer them to one.
+2. Gesture to both and to the "None / Later" card, and wait. Any choice counts, including none, later or something else. Don't steer them to one.
 3. Open the chosen bin right away and remove the other.
-4. If they don't start within the time your BCBA set, help with the first step, then fade your help.
+4. If they don't start within the time your BCBA set, help with the first step, then fade your help. Write that on the "getting started" line. They still chose on their own.
 5. Later, offer two kinds of materials for one activity ("Markers or crayons?").
 6. Then use photo cards, then a choice board with 3–6 photos.
 7. Add a choice page to their activity schedule.
@@ -147,7 +150,9 @@ The learner picks a play activity from the choices and starts it on their own du
 
 1. Grabs both: block gently, "Pick one," and offer again. ⚑
 2. Picks one then reaches for the other: a short time with the first, then offer the choice again. ⚑
-3. Doesn't pick: offer again with one more favorite added. Don't choose for them unless they need to move on. ⚑
+3. Doesn't pick: offer again with one more favorite added, and point to "None / Later." If it's time to move on, say so; don't pick for them. ⚑
+4. Picks "none" or "later": that's a choice. Accept it and offer again later.
+5. Asks for something that isn't there: say you heard them, explain, and offer what you have.
 
 ### Rewards
 
@@ -156,7 +161,7 @@ The learner picks a play activity from the choices and starts it on their own du
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner picks and starts an activity without help on about 80% of chances for 3 sessions, with 2 adults.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner makes a choice without help (none and later count) on about 80% of chances for 3 sessions, with 2 adults. Report getting started separately.
 
 ## Notes for reviewers
 

@@ -16,7 +16,7 @@ assessmentTags:
 - tool: Vineland-3
   domain: Socialization
   subdomain: Coping Skills
-summary: Teaches the learner to try a task first and, only when it truly cannot be done alone, ask for help ("Help, please") instead of giving up, crying or waiting.
+summary: "Teaches the learner to ask for help (\"Help, please\", a sign, card or device message) when stuck, and to finish tasks they can do. Help is always given right away for pain, uncertainty, tiredness or danger. Doing tasks independently and asking reasonably are scored separately."
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Asks for wanted items, ideally with 2–3 word phrases (all learners in Rodriguez et al., 2017 used three- to five-word requests) ⚑
@@ -27,7 +27,7 @@ materials:
 - A heavy and a light box; a high shelf with and without a step stool
 - Small preferred items or activities for finishing the task
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: 100% correct across two sessions of 12 mixed trials (tries and then asks on 'can't do it' trials; tries and does not ask on 'can do it' trials), then the same with a set of tasks never taught (Rodriguez et al., 2017)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review, two separate measures across two sessions of 12 mixed trials, then on a set of tasks never taught (adapted from Rodriguez et al., 2017): (1) Asking: on 'can't do it' trials, asks for help on at least 11 of 12 opportunities (any form). (2) Independent performance: on 'can do it' trials, completes the task on their own on at least 80% of trials. A request for help on a 'can do it' trial is recorded, but it is not an error and is always honored; it lowers only measure (2) if the learner then did not do the task."
 targets:
 - Opening tight containers (jar, water bottle, glue stick)
 - Using a broken or empty tool (marker, pencil with no lead, scissors)
@@ -60,6 +60,13 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/38962522/"
   role: Primary study
   summary: A 65-year-old man with severe intellectual disability and deaf-blindness was taught to press a pager button to call for help during his own daily routines when something was missing or not working (bidet switched off, no utensils at a meal, empty shirt drawer). Staff used most-to-least prompting, then a 1–3 s prompt delay, and mixed in trials where nothing was wrong. He learned to call for help on every "need help" trial and never when help wasn't needed, including in new problem situations.
+- authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
+  year: 2016
+  title: Communication Bill of Rights
+  journal: American Speech-Language-Hearing Association (web page; first published in Brady et al., 2016, American Journal on Intellectual and Developmental Disabilities)
+  url: "https://www.asha.org/NJC/Communication-Bill-of-Rights/"
+  role: Guideline
+  summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
 status: draft
 reviewedBy: pending
 reviewedDate: pending
@@ -70,7 +77,7 @@ version: "0.1"
 
 ## Goal
 
-When the learner tries a task and cannot finish it alone, they will ask a nearby adult for help (vocally, or with a sign, picture, device or call button chosen by the BCBA). When the learner can do the task, they will finish it without asking. This holds across different tasks, adults and settings, including tasks never taught.
+When the learner is stuck, unsure, tired, hurt or in danger, they will ask a nearby adult for help (vocally, or with a sign, picture, device or call button chosen by the BCBA). As a separate goal, the learner will do more of the tasks they can do on their own. A request for help is always a reasonable message and is never punished. This holds across different tasks, adults and settings, including tasks never taught.
 
 ## Teaching procedure
 
@@ -78,10 +85,10 @@ When the learner tries a task and cannot finish it alone, they will ask a nearby
 2. **Build matched pairs of tasks.** For each task, prepare a "can't do it" version and a "can do it" version that look the same (tight vs. loose lid, glued vs. working scissors, heavy vs. light box). Set them up out of the learner's sight so nothing gives away which one it is.
 3. **Plan 12-trial sessions.** Use 3 tasks, each presented 4 times: 2 "can't" and 2 "can" trials, in random order, spread through the learner's day (Rodriguez et al., 2017). Thompson & Hanson (2024) used the learner's real routines (meals, dressing, bathroom) the same way.
 4. **Give the task instruction** ("Color the circle", "Put the box on the table") and allow 5 s for the learner to start trying.
-5. **Require a real try first.** A try is at least two attempts or about 2 s of effort (two twists of the lid). If the learner does not try, prompt the try with partial physical guidance (Rodriguez et al., 2017).
+5. **Invite a try, but never require one before help** ⚑. On teaching trials, say "Give it a try" and model a try if the learner seems unsure. Rodriguez et al. (2017) required at least two attempts or about 2 s of effort before prompting a request, and guided the try physically; that is a study condition, described in Sources. Here, **help is given right away, with no try needed,** if the learner shows or says they are in pain, unsure what to do, tired, frustrated, or in danger (sharp tools, heat, heights, heavy loads), or asks for help in any form.
 6. **"Can't do it" trials:** after a try, prompt the help request (see Prompting). When the learner asks, help right away by doing the stuck step (open the jar, swap in working scissors out of sight), then let them finish and get the reward.
-7. **"Can do it" trials:** the learner finishes alone. Give praise and the reward for finishing without asking. If they ask for help, end the trial and remove the materials (Rodriguez et al., 2017) ⚑.
-8. **Expect some extra "help" at first.** Two of three children in Rodriguez et al. (2017) began asking on tasks they could do; continued mixed practice fixed this without extra procedures. Keep the mix even.
+7. **"Can do it" trials:** if the learner finishes alone, give praise and the reward. If they ask for help, honor it: help a little (show the first step, or ask "Want to try together?"), and record "asked, helped". Rodriguez et al. (2017) ended the trial and removed the materials when learners asked on tasks they could do; that study condition is not used here ⚑.
+8. **Expect some extra "help" at first.** Two of three children in Rodriguez et al. (2017) began asking on tasks they could do; continued mixed practice reduced this. Keep the mix even, and look at the two measures separately: more independent work is the goal, but a reasonable request is never a failure.
 9. **Test untaught tasks.** Once one set is mastered, check a new set of tasks with no prompting before teaching it.
 
 ## Prompting strategy
@@ -89,14 +96,14 @@ When the learner tries a task and cannot finish it alone, they will ask a nearby
 - **Step 1:** prompt the help phrase immediately after a try on "can't do it" trials (0-s delay), using an echoic model ("Say 'help, please'") or a written card for readers (Rodriguez et al., 2017).
 - **Step 2:** once correct, wait 2 s after the try before prompting, and prompt right away if the learner says something else.
 - For a non-vocal learner: most-to-least physical guidance to the device or button, then a progressive delay of 1, 2, then 3 s, lengthened after 10 trials without resistance (Thompson & Hanson, 2024).
-- Never prompt "help" before the learner has tried.
+- Prompt the request once the learner seems stuck; there is no required try. Respond at once to pain, uncertainty, tiredness or danger.
 
 ## Error correction
 
-- **Asks without trying:** do not help; prompt a try first, then prompt the request if still stuck.
-- **Asks on a "can do it" trial:** end the trial with no help and no reward; present a new trial later (Rodriguez et al., 2017) ⚑.
+- **Asks without trying:** help. If the task is one they can usually do, help with just the first step and invite them to finish. Record it on the independent-performance line.
+- **Asks on a "can do it" trial:** not an error. Help a little and let them finish. Record it so the BCBA can see the independence data ⚑.
 - **Does not ask on a "can't do it" trial:** prompt at the next level; deliver help after the prompted request.
-- **Problem behavior while stuck:** wait for a few seconds of calm before prompting so problem behavior is not followed by help ⚑.
+- **Upset or problem behavior while stuck:** treat it first as a sign they need help. Make things safe, help, and model the request ("Help, please"). Any further plan for problem behavior comes from the learner's own behavior plan ⚑.
 
 ## Reinforcement
 
@@ -116,7 +123,7 @@ When the learner tries a task and cannot finish it alone, they will ask a nearby
 
 ### What you're teaching
 
-The learner tries a task first. If they can't do it, they ask for help. If they can do it, they finish without asking.
+The learner asks for help when they're stuck. Separately, they do more of the tasks they can do on their own. Asking for help is never wrong.
 
 ### Get ready
 
@@ -128,20 +135,20 @@ The learner tries a task first. If they can't do it, they ask for help. If they 
 ### Steps
 
 1. Give the instruction ("Color the circle"). Give 5 seconds to start.
-2. They must really try first (at least 2 tries or about 2 seconds of effort). If they don't try, guide them to try.
+2. Say "Give it a try." **Help right away, no try needed,** if they seem hurt, unsure, tired, frustrated or in danger (sharp, hot, high, heavy), or if they ask.
 3. **"Can't do it" task:** after they try, help them ask: "Say 'help, please'" (or guide them to their device).
 4. When they ask, help right away by doing only the stuck part. Then let them finish and give the reward.
-5. **"Can do it" task:** they finish on their own. Praise and reward.
-6. Once they ask with your help, wait 2 seconds after the try before helping them ask.
-7. Never help them ask before they have tried.
-8. Some learners start asking on easy tasks at first. Keep mixing tasks evenly; this usually fades.
+5. **"Can do it" task:** if they finish on their own, praise and reward. If they ask for help, help a little (show the first step) and let them finish.
+6. Once they ask with your help, wait about 2 seconds before helping them ask.
+7. Write down two things on separate lines: did they ask when stuck, and did they do the "can do" tasks on their own.
+8. Some learners ask on easy tasks at first. That's okay. Keep mixing tasks evenly.
 
 ### If they get it wrong or don't respond
 
-1. Asks without trying: don't help. Guide a try first.
-2. Asks on a "can do it" task: end that try with no help and no reward. Try again later. ⚑
+1. Asks without trying: help. On a task they usually do, help with the first step and let them finish.
+2. Asks on a "can do it" task: not a mistake. Help a little, let them finish, write it down. ⚑
 3. Doesn't ask on a "can't do it" task: help them ask, then help with the task.
-4. Problem behavior while stuck: wait for a few seconds of calm before helping them ask. ⚑
+4. Upset while stuck: help first and make things safe. Then show "Help, please." Follow the behavior plan for anything more. ⚑
 
 ### Rewards
 
@@ -151,7 +158,7 @@ The learner tries a task first. If they can't do it, they ask for help. If they 
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner is right on every try for two sessions (asks only when stuck), then on new tasks.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks for help almost every time they're stuck, and does most "can do" tasks on their own, for two sessions, then on new tasks. The two are scored separately.
 
 ## Notes for reviewers
 

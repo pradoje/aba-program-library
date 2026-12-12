@@ -23,8 +23,9 @@ materials:
 - Question sets grouped by type (what, where, when, then who, why, how)
 - Picture cards of the answers, or a question bingo board with answer pictures ⚑
 - Preferred items, tokens
-- Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: at least 8 of 9 answers correct without prompts in a probe (LaLonde et al., 2020), or 80% across 3 sessions in random order (Ingvarsson & Hollobaugh, 2011), then again at a 1-month check."
+- Data sheet with one row per question form, recording the first unprompted answer on each trial (trial-by-trial and probe), pen or app
+- A list of acceptable answers for each question, written before teaching (most questions have several right answers)
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review, scored separately for each question form being taught (for example what, where, when, then who, why, how): the learner's first unprompted answer is correct on at least 8 of 9 probe questions of that form (adapted from LaLonde et al., 2020), or on at least 80% of that form's trials across 3 sessions in mixed random order (adapted from Ingvarsson & Hollobaugh, 2011), then again at a 1-month check. A form is mastered only on its own data; a high overall score cannot hide a weak form. Any plausible, accurate answer counts (\"Where do you sleep?\" bed, my room, at home)."
 targets:
 - What questions ("What do you wear on your head?")
 - Where questions ("Where do you sleep?")
@@ -86,12 +87,13 @@ The learner will answer what, where, when, who, why and how questions about ever
 ## Teaching procedure
 
 1. **Test first.** Ask each question on a few days with no help. Pick missed questions whose answers the learner can already name or repeat (Ingvarsson & Hollobaugh, 2011).
-2. **Group questions by type.** Teach sets of about 3–5 questions of one type (for example, 3 "where" questions), then move to the next type (LaLonde et al., 2020).
-3. **Teach with prompts and a wait.** Ask the question, wait 5 seconds, and prompt if needed with a picture of the answer or a spoken model. Picture prompts were faster for all three children in Ingvarsson and Hollobaugh (2011).
-4. **Or teach through a game** for learners who resist table work. Play question bingo: the learner covers the picture that answers each question. Praise with the full answer ("You do wear a hat on your head!") and act it out briefly in pretend play. Then ask the questions without the board (LaLonde et al., 2020).
-5. **Probe without pictures.** Ask the questions with no board or pictures and no help. Return to teaching for any set that is not answered (LaLonde et al., 2020).
-6. **Mix question types** in random order once each type is steady ⚑.
-7. **Add who, why and how** once what, where and when are steady ⚑.
+2. **List acceptable answers.** Before teaching, write the plausible answers for each question ("When do you eat breakfast?" in the morning, before school, at 7). Score any accurate answer as correct, even if it is not the one you taught.
+3. **Group questions by type.** Teach sets of about 3–5 questions of one type (for example, 3 "where" questions), then move to the next type (LaLonde et al., 2020).
+4. **Teach with prompts and a wait.** Ask the question, wait 5 seconds, and prompt if needed with a picture of the answer or a spoken model. Picture prompts were faster for all three children in Ingvarsson and Hollobaugh (2011).
+5. **Or teach through a game** for learners who resist table work. Play question bingo: the learner covers the picture that answers each question. Praise with the full answer ("You do wear a hat on your head!") and act it out briefly in pretend play. Then ask the questions without the board (LaLonde et al., 2020).
+6. **Probe without pictures.** Ask the questions with no board or pictures and no help. Record the learner's first answer on each trial, by question form. Return to teaching for any form that is not answered (LaLonde et al., 2020).
+7. **Mix question types** in random order once each type is steady ⚑.
+8. **Add who, why and how** once what, where and when are steady ⚑.
 
 ## Prompting strategy
 
@@ -136,7 +138,7 @@ The learner answers what, where, when, who, why and how questions out loud, with
 3. If they answer right, praise and repeat the full answer ("Yes, you sleep in your bed!").
 4. If they don't answer, show the picture of the answer or say the answer for them to copy.
 5. For learners who don't like table work, play question bingo: they cover the picture that answers your question.
-6. Check without pictures: ask the questions with no board and no help. Write down what they get right.
+6. Check without pictures: ask the questions with no board and no help. Write down their **first** answer, on the row for that question type (what, where, when…). Any answer that makes sense counts as right ("Where do you sleep?" "bed", "my room").
 7. When one type is steady, mix types in random order. Your BCBA tells you when to add who, why and how. ⚑
 
 ### If they get it wrong or don't respond
@@ -154,7 +156,7 @@ The learner answers what, where, when, who, why and how questions out loud, with
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner answers a set right without pictures or help across sessions.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner answers right on the first try, without pictures or help, across sessions. Each question type is checked on its own; one strong type doesn't make up for a weak one.
 
 ## Notes for reviewers
 

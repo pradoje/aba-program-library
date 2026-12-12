@@ -25,7 +25,7 @@ materials:
 - "For \"who\": 2–3 adults, each wearing a different colored shirt (Lechago et al., 2010)"
 - "For \"why\": simple surprise setups (a chair on the table, the adult wearing a silly hat) (Valentino et al., 2019)"
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: independent questions within 10 s on 5 consecutive chances across 2 days (Lechago et al., 2010), with no questions on trials where the answer is already known (Valentino et al., 2019 required 100% across 2 sessions), then in untaught situations."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: on 5 consecutive chances across 2 days, the learner asks a question within 10 s that gets them the information they need (Lechago et al., 2010), then in untaught situations. Scored by whether the learner ended up with the information they needed. Asking again after the answer was given is not an error when it confirms a change, repairs a misunderstanding or helps the learner remember; it is only noted if the same question repeats many times without a need, and then reviewed by the BCBA."
 targets:
 - '"Where is ___?" (missing item)'
 - '"Who has ___?" (someone has the item)'
@@ -69,7 +69,7 @@ version: "0.1"
 
 ## Goal
 
-When the learner wants information they do not have (where something is, who has it, why something happened, what something is), they will ask a matching question, and will not ask when the information has already been given. This happens across people, routines and settings.
+When the learner wants information they do not have (where something is, who has it, why something happened, what something is), they will ask a matching question, and will get the information they need. Asking again is fine when it helps (checking a change, fixing a misunderstanding, or remembering). This happens across people, routines and settings.
 
 ## Teaching procedure
 
@@ -82,7 +82,7 @@ When the learner wants information they do not have (where something is, who has
    - Add a control routine that does not need the item. If the learner asks about the spoon there, the question is not yet tied to needing it.
 3. **"Why?" with surprising events.**
    - Create 6 scenarios with an odd event (work materials in a strange place, the adult in a silly hat). Each time, have a different interesting reason ready ("Because I lost my keys and need to find them!") (Valentino et al., 2019).
-   - Run sessions of 12 trials: on 6, give the reason right away (no need to ask); on 6, say nothing (Valentino et al., 2019).
+   - Run sessions of 12 trials: on 6, give the reason right away; on 6, say nothing (Valentino et al., 2019). Record whether the learner got the information they needed on each trial.
    - When the learner asks "Why?", give the reason and, where it fits, a fun activity linked to it.
    - Mix these trials with other learning targets; never run two in a row.
 4. **Teach one scenario or routine at a time.** Move to the next only after the learner asks reliably in the current one.
@@ -97,7 +97,7 @@ When the learner wants information they do not have (where something is, who has
 ## Error correction
 
 - **No question within the delay:** model the question and answer once the learner copies it.
-- **Asks when the information was already given:** end the trial without answering (Valentino et al., 2019) or point back to what was said ⚑.
+- **Asks when the information was already given:** answer again, briefly and kindly. Asking again can be useful: to confirm a change ("Is the spoon still in the drawer?" after someone moved things), to repair a misunderstanding ("The green drawer or the blue one?"), or because the learner forgot. Record it, but do not score it as an error ⚑. Valentino et al. (2019) ended the trial without answering when a learner asked after the reason was given; that study condition is described in Sources and is not used here. If the same question repeats many times with no clear need, tell the BCBA (it may be a way to get attention, or worry), rather than refusing to answer.
 - **Wrong question word** ("Where?" when "Who?" is needed): repeat the prior answer ("One of your teachers has it") and model the correct question.
 
 ## Reinforcement
@@ -116,7 +116,7 @@ When the learner wants information they do not have (where something is, who has
 
 ### What you're teaching
 
-When the learner wants information they don't have, they ask a question ("Where is ___?", "Who has ___?", "Why?"). They don't ask when you already told them.
+When the learner wants information they don't have, they ask a question ("Where is ___?", "Who has ___?", "Why?") and get what they need. Asking again is okay.
 
 ### Get ready
 
@@ -140,7 +140,7 @@ When the learner wants information they don't have, they ask a question ("Where 
 ### If they get it wrong or don't respond
 
 1. No question: say the question for them to copy. Answer once they copy it.
-2. Asks when you already told them: don't answer, or point back to what you said. ⚑
+2. Asks when you already told them: answer again, short and kind. They may be checking something changed, fixing a mix-up, or just remembering. Write it down. If the same question repeats a lot, tell your BCBA. ⚑
 3. Wrong question word: repeat what you last said and help them ask the right question.
 
 ### Rewards
@@ -150,7 +150,7 @@ When the learner wants information they don't have, they ask a question ("Where 
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks on their own several times in a row across 2 days, doesn't ask when they already know, and asks in new situations.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks on their own several times in a row across 2 days, and asks in new situations. What counts is that they got the information they needed.
 
 ## Notes for reviewers
 

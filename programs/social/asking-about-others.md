@@ -21,18 +21,20 @@ prerequisites:
 - Asks at least some questions to get things or information (see Asking questions)
 - Speaks in sentences of about 4 words or more
 materials:
-- "A list of hint statements for each question word (\"I went somewhere fun\", \"I saw someone nice\", \"I ate something yummy\")"
+- "A list of hint statements for each question word (\"I went somewhere fun\", \"I saw someone nice\", \"I ate something yummy\"), with several good replies written next to each"
 - "A card that says what each question word is for (what = a thing, where = a place, who = a person) (Doggett et al., 2013)"
 - A self-recording sheet with boxes, and rewards the learner chooses
 - Peers and adults not involved in teaching, for probes
 - Data sheet or app
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: asks a correct, on-topic question about the partner after 80% or more of hint statements, across what, where and who, with an untrained partner and no card or sheet, for 3 sessions in a row."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: after at least 80% of hint statements, across what, where and who hints, the learner responds with an on-topic question or interested comment that the partner can answer or build on naturally (scored by asking: could the partner reply in a normal way?), with an untrained partner and no card or sheet, for 3 sessions in a row. Using the exact question word taught is not required."
 targets:
 - "Asks \"What did you get/eat/see?\" after a hint about a thing"
 - "Asks \"Where did you go?\" after a hint about a place"
 - "Asks \"Who did you see?\" after a hint about a person"
 - "Asks a question back after answering (\"What about you?\", \"What did you do this weekend?\")"
 - Asks follow-up questions about what the partner just said
+- Makes an interested comment instead of a question when it fits ("Cool!", "I love the beach too")
+- Ends or changes the conversation politely ("I'm going to play now"), and accepts when the partner does
 - Uses these questions with peers and new adults
 sources:
 - authors: Doggett, R. A., Krasno, A. M., Koegel, L. K., & Koegel, R. L.
@@ -75,11 +77,11 @@ The learner will ask others questions about themselves and their experiences dur
 
 ## Teaching procedure
 
-1. **Baseline.** In a natural conversation, give about equal numbers of hint statements for what, where and who ("I went somewhere really fun this weekend"). Wait about 3 s after each. Record whether the learner asks the right, on-topic question, a wrong question word, a rote question, or nothing (Doggett et al., 2013).
+1. **Baseline.** In a natural conversation, give about equal numbers of hint statements for what, where and who ("I went somewhere really fun this weekend"). Wait about 3 s after each. Record whether the learner's reply is on topic and something the partner can answer or build on naturally, a rote question, or nothing (adapted from Doggett et al., 2013, who scored the question word).
 2. **Explain the question words.** Tell the learner that what is for a thing, where is for a place and who is for a person, and show the card that says the same (Doggett et al., 2013).
-3. **Practice with hints.** Say a hint and ask "What would you ask?" Correct the question word if it is wrong. Teach the learner to wait until the partner finishes the hint. Mix the three question types. Move on when the learner shows they know when to use each (Doggett et al., 2013).
-4. **Set up self-management.** Let the learner choose a reward and how many boxes to earn. Each correct question to a hint earns one check on the sheet (Doggett et al., 2013).
-5. **Practice in conversation.** Hold a conversation with about equal hints for each question type, in mixed order, and at least 2 of each. Remind the learner to check boxes as needed. Answer each question with a real, relevant reply (Doggett et al., 2013).
+3. **Practice with hints, and show that more than one reply works.** Say a hint and ask "What would you ask?" The card's question word is a starting point, not the only right answer. For example, after "I went somewhere fun," "Where did you go?", "What did you do there?", "Who did you go with?" and "Fun! Tell me about it" all let the partner reply naturally. After "I ate something yummy," "What was it?" or "Yum, I'm hungry now!" both work. A reply that doesn't fit ("Who did you go with?" after "I saw someone nice" can work; "Where is it?" after "I ate something yummy" does not) gets a quick explanation. Teach the learner to wait until the partner finishes the hint. Mix the three question types. Move on when the learner shows they know when to use each (Doggett et al., 2013).
+4. **Set up self-management.** Let the learner choose a reward and how many boxes to earn. Each on-topic question or comment that the partner can reply to earns one check on the sheet (adapted from Doggett et al., 2013).
+5. **Practice in conversation.** Hold a conversation with about equal hints for each question type, in mixed order, and at least 2 of each. Remind the learner to check boxes as needed. Answer each question with a real, relevant reply (Doggett et al., 2013). Either partner may end the conversation at any time ("I'm done talking, I'm going to play"); model ending politely and accept it when the learner ends it.
 6. **Add questions back.** When the learner answers a question, teach them to add more and then ask a question back, using the "answer, tell more, ask back" card and points (Koegel et al., 2014).
 7. **Fade supports.** Reduce reminders, then remove the sheet and card once the learner asks correctly on 75% or more of chances for 2 sessions (Koegel et al., 2014).
 8. **Probe with new partners.** Have peers and adults who were not part of teaching talk about their weekend and give hints, with no card, sheet or rewards (Doggett et al., 2013).
@@ -93,7 +95,7 @@ The learner will ask others questions about themselves and their experiences dur
 
 ## Error correction
 
-- Wrong question word: name the right one ("That was a place, so ask where") and give another hint of the same type (Doggett et al., 2013).
+- Reply that doesn't fit the hint (the partner can't answer it naturally): say why in a sentence ("I didn't say a place yet, so 'where' is hard to answer. You could ask what I ate") and give another hint of the same type. A different question word or a comment that fits is not an error.
 - Rote question said before the hint is finished: remind the learner to wait for the whole sentence (Doggett et al., 2013).
 - No question back: point to the card and wait (Koegel et al., 2014).
 
@@ -126,19 +128,19 @@ The learner asks people about themselves in conversation, using the right questi
 
 ### Steps
 
-1. Explain the card: what is for a thing, where is for a place, who is for a person.
-2. Practice: say a hint, ask "What would you ask?" Fix the question word if it's wrong. Mix the three types.
+1. Explain the card: what is for a thing, where is for a place, who is for a person. It's a helper, not the only right answer.
+2. Practice: say a hint, ask "What would you ask?" Mix the three types. More than one reply can be right. After "I went somewhere fun": "Where did you go?", "What did you do?" or "Fun! Tell me about it" all work. Ask yourself: can I answer that naturally? If yes, it counts.
 3. Teach them to wait until you finish the hint.
 4. Let them pick a reward and how many boxes to earn it.
-5. Have a real conversation with hints of each type mixed in (at least 2 of each). Each right question = one check on their sheet.
-6. Always give a real answer to their question.
+5. Have a real conversation with hints of each type mixed in (at least 2 of each). Each question or comment you can answer naturally = one check on their sheet.
+6. Always give a real answer to their question. Either of you can end the chat: show how ("I'm going to play now, bye!"), and let them end it too.
 7. Add asking back: when they answer a question, they add more, then ask you back ("What about you?"). Use the "answer, tell more, ask back" card.
 8. Once they're right on about 75% of chances for 2 sessions, remove reminders, then the sheet and card.
 9. Practice with peers and adults who weren't part of teaching.
 
 ### If they get it wrong or don't respond
 
-1. Wrong question word: "That was a place, so ask where." Give another hint of the same type.
+1. Reply you can't answer naturally: say why in one sentence ("I haven't said a place yet. You could ask what I ate"). Give another hint of the same type. A different question word that fits is not a mistake.
 2. Asks before you finish: remind them to wait for the whole sentence.
 3. No question back: point to the card and wait.
 4. If needed, say the start of the question ("Where…?"). ⚑
@@ -150,7 +152,7 @@ The learner asks people about themselves in conversation, using the right questi
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks a right question after about 80% of hints with a new partner, with no card or sheet, for 3 sessions.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner replies with a question or comment the partner can answer naturally after about 80% of hints, with a new partner, no card or sheet, for 3 sessions.
 
 ## Notes for reviewers
 

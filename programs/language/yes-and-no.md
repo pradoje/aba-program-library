@@ -46,7 +46,7 @@ sources:
   pmcid: PMC2695327
   url: "https://pubmed.ncbi.nlm.nih.gov/19949510/"
   role: Primary study
-  summary: Three boys with autism (about 3 to 7 years old) were taught to say yes and no in three situations, when offered a food ("Do you want...?"), about a picture ("Is this a dog?") and about a fact ("Does a dog say moo?"). Teaching used a full spoken model of the answer, then just the first sound, then no help. Learning one item usually spread to other items of the same kind, but learning yes or no in one situation did not spread to the other situations. Each had to be taught, and fact questions needed the most teaching.
+  summary: Three boys with autism (about 3 to 7 years old) were taught to say yes and no in three situations, when offered a food ("Do you want...?"), about a picture ("Is this a dog?") and about a fact ("Does a dog say moo?"). For offers, a "yes" to a food the child did not want was scored as an error and the food stayed close for a few seconds. Teaching used a full spoken model of the answer, then just the first sound, then no help. Learning one item usually spread to other items of the same kind, but learning yes or no in one situation did not spread to the other situations. Each had to be taught, and fact questions needed the most teaching.
 - authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
   year: 2016
   title: Communication Bill of Rights

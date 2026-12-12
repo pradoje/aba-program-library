@@ -23,8 +23,8 @@ materials:
 - Picture cards of category members (for a warm-up)
 - Token board and preferred items
 - Optional visual reminder of the rule (for example, a card showing how many different answers are needed) ⚑
-- Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: at least 8 different correct members named in a 10-trial session for 2 sessions in a row, and the group named correctly for 90% of items, across 3 categories."
+- Data sheet with two columns per trial: valid member (yes/no) and new this session (yes/no), pen or app
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review, two separate measures in a 10-trial session for 2 sessions in a row, across 3 categories: (1) category accuracy, at least 9 of 10 answers are valid members of the category (a repeated valid member counts as correct here); (2) variety, at least 8 different valid members named. The group name is also given correctly for at least 9 of 10 items."
 targets:
 - Naming members ("Tell me an animal / a fruit / a vehicle")
 - Naming different members each time
@@ -73,7 +73,7 @@ The learner will name several different members of a group, and name the group a
 
 1. **Check what the learner says now.** Run a 10-trial session of "Tell me a [category]" and reward any correct answer. Many learners give the same one or two answers every time (Wiskow et al., 2018).
 2. **Tell the rule at the start.** For example, "Tell me different animals; you can't say the same one twice," with a visual reminder on the table (Wiskow et al., 2018).
-3. **Reward only new answers.** Give a token and praise when the answer is correct and different from the ones already said this session. If it repeats an earlier answer, say "You already told me [item]. Tell me a different [category]" (Wiskow et al., 2018).
+3. **Score accuracy and variety separately.** Every valid member is a correct answer and is marked correct for accuracy, even when it repeats. During the variety exercise, give a token for answers that are both valid and new this session; for a valid repeat, say "Yes, a dog is an animal! You told me dog already. Can you tell me a different one?" and mark it correct for accuracy and not new for variety (adapted from Wiskow et al., 2018, who withheld the token for repeats).
 4. **Raise the requirement step by step.** Start by requiring an answer different from the last one, then the last 2, then 4, and so on. Starting with "every answer must be new" was faster for one child but upset him, so step up gradually if the learner gets frustrated (Wiskow et al., 2018).
 5. **If answers stay few, add a picture warm-up.** Before the session, have the learner name about 9 pictures from the category, then put the pictures away and begin. Fade the warm-up once answers stay varied (Wiskow et al., 2018).
 6. **Teach naming the group.** Use short linked statements about one item ("Tell me a kitchen item with a handle", "A cup has a...", "A cup is something you...", "A cup is a...") with a picture and spoken prompt at first, then a growing wait (Alzrayer, 2020).
@@ -88,12 +88,12 @@ The learner will name several different members of a group, and name the group a
 
 ## Error correction
 
-- Repeated answer: "You already told me [item]. Tell me a different [category]," no token (Wiskow et al., 2018).
+- Repeated valid answer: not an error. Confirm it ("Yes, a dog is an animal!"), then invite a different one; no variety token. Mark it correct on the accuracy line (Wiskow et al., 2018 withheld reinforcement for repeats).
 - Wrong member: "Nice try! [Item] is not a [category]," then the next trial (Wiskow et al., 2018).
 
 ## Reinforcement
 
-- A token per rewarded answer, each worth a short time with a chosen activity after the session (Wiskow et al., 2018).
+- Praise for every valid member; during the variety exercise, a token for each new valid member, each worth a short time with a chosen activity after the session (Wiskow et al., 2018).
 - Watch for frustration when the requirement rises, and step back if needed (Wiskow et al., 2018).
 
 ## Generalization
@@ -119,7 +119,7 @@ The learner names different things in a group ("Tell me an animal") without pict
 
 1. Say the rule at the start: "Tell me different animals. You can't say the same one twice." Show the rule card.
 2. Ask "Tell me an animal." Wait.
-3. Give a token and praise only when the answer is right **and** new.
+3. Any real animal is a right answer: say so ("Yes, a dog is an animal!"). Give a token when it's right **and** new this session. Write down two things: right or not, and new or not.
 4. Make it harder in small steps, as your BCBA says: different from the last answer, then the last 2, then the last 4. Step back if they get upset.
 5. If they keep running out of answers, do a warm-up first: they name about 9 pictures from the group, then you put the pictures away and start.
 6. To teach the group name, ask short linked questions about one thing: "Tell me a kitchen item with a handle", "A cup is something you…", "A cup is a…". Show a picture and say the answer at first, then wait longer before helping.
@@ -127,7 +127,7 @@ The learner names different things in a group ("Tell me an animal") without pict
 
 ### If they get it wrong or don't respond
 
-1. Same answer again: "You already told me dog. Tell me a different animal." No token.
+1. Same right answer again: it's still right. "Yes! You told me dog already. Can you think of a different one?" Mark it right, not new. No token.
 2. Wrong answer: "Nice try! A car is not an animal." Go to the next question.
 3. Stuck: put a picture of an answer they haven't said in a while on the table, then fade it out.
 
@@ -138,7 +138,7 @@ The learner names different things in a group ("Tell me an animal") without pict
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gives about 8 different right answers in 10 tries, two sessions in a row, across several categories.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when almost all answers are right (repeats count as right) and the learner gives about 8 different ones in 10 tries, two sessions in a row, across several categories.
 
 ## Notes for reviewers
 

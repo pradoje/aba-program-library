@@ -25,17 +25,18 @@ prerequisites:
 - "For the cool versus not cool option: talks in sentences and can say why something is or isn't OK (Leaf et al., 2016)"
 materials:
 - Board games with a clear start and end, and group games the learner's classmates play
-- A step list (task analysis) for each game
+- A step list (task analysis) for each game, with essential rules (needed to play: taking a turn, moving the piece, tagging, running when your group is called) marked separately from optional social conventions (celebration phrases, high-fives, cheering)
 - "Optional: linked schedule binders for each player, with photos of places and short scripts on a wrist strip (Brodhead et al., 2014)"
 - "Optional: a points chart or \"behavior thermometer\" for group feedback (Leaf et al., 2016)"
 - Data sheet (game steps done correctly without prompts)
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: does at least 80% of a game's steps without prompts on 3 checks in a row, with rules stated only at the start and no prompts or rewards during the check (Leaf et al., 2016 used 3 checks in a row; Brodhead et al., 2014 used 80%)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: in games the learner chose to join, does at least 80% of the game's essential rule steps without prompts on 3 checks in a row, with rules stated only at the start and no prompts or rewards during the check (Leaf et al., 2016 used 3 checks in a row; Brodhead et al., 2014 used 80%). Optional social conventions (celebration phrases, high-fives) are recorded separately and are not required. Choosing to watch a round, pass, or not play is not scored as failure."
 targets:
 - Plays a two-player board game from setup to cleanup (Betz et al., 2008)
 - Plays hide-and-seek as hider and seeker, saying the game lines ("Go hide!", "I found you!") (Brodhead et al., 2014)
 - Plays a circle or call-and-run game (runs to the middle when their group is called) (Leaf et al., 2016)
 - Plays a parachute game (runs under when their name is called) (Leaf et al., 2016)
 - Follows rules for winning and losing politely (see "Losing a game") ⚑
+- Chooses to join, watch a round first, pass a turn, or not play this time
 sources:
 - authors: Brodhead, M. T., Higbee, T. S., Pollard, J. S., Akers, J. S., & Gerencser, K. R.
   year: 2014
@@ -90,17 +91,18 @@ The learner will play board games and group games with peers, following the rule
 ## Teaching procedure
 
 1. **Pick games the learner's peers actually play** at school, at home and at recess ⚑.
-2. **Write a step list for each game** (Leaf et al., 2016). For a call-and-run game: listen for your group, run to the middle, high-five, sit down within 5 s.
-3. **Check first.** State the rules only, play the game, and record each step done without prompts. Give no prompts or rewards during checks (Leaf et al., 2016).
-4. **Board games: teach alone, then with a peer.** Teach turns, rules, setup and cleanup one-on-one first, then play from a shared schedule with a peer (Betz et al., 2008). See "Cooperative play".
-5. **Cool versus not cool (Leaf et al., 2016) ⚑.** For learners who talk in sentences:
+2. **Write a step list for each game** (Leaf et al., 2016), and mark which steps are essential rules and which are optional social conventions. For a call-and-run game: listen for your group, run to the middle, sit down within 5 s (essential); high-five (optional). Score optional steps on a separate line.
+3. **Joining is the learner's choice** ⚑. Before each game, offer: play, watch a round first, or not now. During a game, the learner may pass a turn or leave. These are not failures, are never scored against the learner, and do not cost points.
+4. **Check first.** State the rules only, play the game, and record each step done without prompts. Give no prompts or rewards during checks (Leaf et al., 2016).
+5. **Board games: teach alone, then with a peer.** Teach turns, rules, setup and cleanup one-on-one first, then play from a shared schedule with a peer (Betz et al., 2008). See "Cooperative play".
+6. **Cool versus not cool (Leaf et al., 2016) ⚑.** For learners who talk in sentences:
    - Name the game and the skill.
    - Show the "cool" way (all steps) and the "not cool" way (copy a real mistake seen in the check), 2–5 times.
    - Ask the learner whether each was cool or not cool, and why.
-   - Have each learner role-play the game in front of the group, with feedback and points up or down.
-6. **Linked schedules for structured games (Brodhead et al., 2014) ⚑.** For hide-and-seek: give each child a binder whose pages switch between hider and seeker. The seeker page shows the lines and counting ("Go hide!", count to 20, search two pictured places, "I found you!"); the hider page shows where to hide (or a choice of 2). Pre-teach the lines and counting. Fade the scripts from the last word once read alone for 2 sessions.
-7. **Change the order, places and partners** once the learner plays well (Brodhead et al., 2014).
-8. **Check again** with rules only, no prompts or rewards.
+   - Offer role-play privately with an adult first. A learner may role-play in front of the group if they want to, watch others, or pass. In Leaf et al. (2016) each learner role-played in front of the group with points going up or down; public role-play and point loss are not defaults here.
+7. **Linked schedules for structured games (Brodhead et al., 2014) ⚑.** For hide-and-seek: give each child a binder whose pages switch between hider and seeker. The seeker page shows the lines and counting ("Go hide!", count to 20, search two pictured places, "I found you!"); the hider page shows where to hide (or a choice of 2). Pre-teach the lines and counting. Fade the scripts from the last word once read alone for 2 sessions.
+8. **Change the order, places and partners** once the learner plays well (Brodhead et al., 2014).
+9. **Check again** with rules only, no prompts or rewards.
 
 ## Prompting strategy
 
@@ -117,7 +119,7 @@ The learner will play board games and group games with peers, following the rule
 ## Reinforcement
 
 - The game itself and playing with peers.
-- Points on a group chart during teaching, not during checks (Leaf et al., 2016).
+- Points on a group chart during teaching, not during checks (Leaf et al., 2016). Points are only added, never taken away, and never for joining or not joining.
 - Praise and a small treat after the session (Brodhead et al., 2014) ⚑.
 
 ## Generalization
@@ -137,22 +139,23 @@ The learner plays board games and group games with peers, following the rules fr
 ### Get ready
 
 - Games the learner's peers actually play ⚑
-- Your BCBA's step list for each game
+- Your BCBA's step list for each game, with "must-do" rules marked apart from "extras" (cheers, high-fives)
 - Schedule binders and script wrist strips (for games like hide-and-seek), if used
 - A points chart for group teaching, data sheet
 
 ### Steps
 
-1. **Check:** say the rules only, play, and write down each step done without help. No help or rewards during checks.
-2. **Board games:** teach turns, rules, setup and cleanup one-on-one first. Then play with a peer from a shared schedule. See Cooperative Play.
-3. **Cool / not cool (learners who talk in sentences):** ⚑
+1. Before each game, offer a choice: play, watch a round first, or not now. They can pass a turn or stop. That's never a mistake and never costs points.
+2. **Check:** say the rules only, play, and write down each must-do step done without help. Extras go on a separate line. No help or rewards during checks.
+3. **Board games:** teach turns, rules, setup and cleanup one-on-one first. Then play with a peer from a shared schedule. See Cooperative Play.
+4. **Cool / not cool (learners who talk in sentences):** ⚑
    - Name the game and the skill.
    - Show the "cool" way (all steps) and the "not cool" way (copy a real mistake from the check).
    - Ask "Cool or not cool? Why?"
-   - Each learner role-plays in front of the group. Give feedback and points.
-4. **Schedule binders (hide-and-seek):** pages switch between hider and seeker. The seeker page shows the lines ("Go hide!", count to 20, "I found you!"). Practice the lines first. Fade the scripts from the last word. ⚑
-5. Change the order, places and partners once they play well.
-6. Check again with rules only.
+   - Let each learner practice privately with you first. They can role-play in front of the group only if they want to, or watch, or pass. Give feedback; points only go up.
+5. **Schedule binders (hide-and-seek):** pages switch between hider and seeker. The seeker page shows the lines ("Go hide!", count to 20, "I found you!"). Practice the lines first. Fade the scripts from the last word. ⚑
+6. Change the order, places and partners once they play well.
+7. Check again with rules only.
 
 ### If they get it wrong or don't respond
 
@@ -168,7 +171,7 @@ The learner plays board games and group games with peers, following the rules fr
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does about 80% of a game's steps without help on 3 checks in a row.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does about 80% of a game's must-do steps without help on 3 checks in a row, in games they chose to join.
 
 ## Notes for reviewers
 

@@ -24,9 +24,9 @@ materials:
 - "The learner's way to ask: a toilet picture (front of the picture book, on a card worn or posted near the learner), a toilet button on the home screen of their device, or a sign or word"
 - The current sit schedule and a timer
 - Underwear (not diapers or pull-ups) during teaching ⚑
-- Data sheet (asks, whether each ask was followed by a void, accidents, scheduled sits), pen or app
+- Data sheet with separate columns: asks (time, prompted or independent), what happened after each ask (void, bowel movement, nothing, other need), accidents, scheduled sits; pen or app
 - Reinforcers for voiding in the toilet
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: on 3 consecutive days, the learner asks on their own before a share of voids that the BCBA sets, at least 80% of their asks are followed by a void (asks that match a real need), and there are no accidents; then confirmed with a second adult and in a second setting (home or a community restroom)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: on 3 consecutive days, the learner asks on their own before a share of voids that the BCBA sets and there are no accidents; then confirmed with a second adult and in a second setting (home or a community restroom). Every ask is honored right away. Whether an ask was followed by a void is logged on a separate line to inform schedule and health review; it is not used to judge whether an ask was \"real\" and is not part of mastery."
 targets:
 - Asks with help (prompted) right before a scheduled trip
 - Asks on their own near a scheduled trip
@@ -72,6 +72,13 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/23730467/"
   role: Primary study
   summary: Paraprofessionals in a public school toilet trained five 3–5-year-olds with autism or developmental delays using underwear, scheduled sits that grew from 30 to 120 minutes, immediate rewards for voiding and calm accident responses. All five became continent on a schedule; the program did not teach asking, which the authors name as a limit.
+- authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
+  year: 2016
+  title: Communication Bill of Rights
+  journal: American Speech-Language-Hearing Association (web page; first published in Brady et al., 2016, American Journal on Intellectual and Developmental Disabilities)
+  url: "https://www.asha.org/NJC/Communication-Bill-of-Rights/"
+  role: Guideline
+  summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
 status: draft
 reviewedBy: pending
 reviewedDate: pending
@@ -91,8 +98,8 @@ The learner will tell or show an adult that they need the toilet, using their ow
 3. **Baseline.** For a number of days the BCBA sets (for example, 3 days), record every ask the learner makes on their own, whether a void followed, and every accident, while the sit schedule runs as usual.
 4. **Prompt the ask before scheduled trips.** Just before each scheduled trip, prompt the learner to ask (see Prompting strategy) and go right away after they ask. Cagliani et al. (2021) did this before every trip. Perez et al. (2021) warn that this can teach the learner to ask "because it's time" instead of "because I need to go", so plan to move quickly from scheduled prompts to asks between trips ⚑.
 5. **Honor every independent ask right away.** When the learner asks on their own, take them to the toilet at once and give a short sit (Cagliani et al. used 5 minutes) ⚑. Praise the ask on the way.
-6. **Reward voids after asks.** Give the strongest reward only when an ask is followed by a void in the toilet (Perez et al., 2021). An ask with no void gets calm praise for sitting and nothing more.
-7. **Handle asks with no void.** If the learner asked and did not void, answer later asks in the same interval with a calm "We'll go in a little bit" and take them at the next scheduled time (Cagliani et al., 2021) ⚑. Watch for more than about one ask per hour that is not followed by a void: it may be asking to leave work or get items (Perez et al., 2021) ⚑.
+6. **Reward voids in the toilet.** Give the strongest reward when the learner voids in the toilet (Perez et al., 2021 tied it to voids after asks). An ask with no void still got the bathroom; give calm praise for telling you. Never treat an ask as false.
+7. **Asks with no void are still honored, every time** ⚑. Take the learner right away even if they just went. Cagliani et al. (2021) answered later asks in the same interval with "We'll go in a little bit"; that study condition is not used here, because withholding the bathroom can cause accidents, discomfort and health risks. Log every ask and its outcome separately. If asks without a void become frequent, the BCBA reviews the log with the family: it can point to a health issue (for example, urgency, discomfort or infection, which go to the learner's doctor), a schedule that needs changing, or a need to get away from a task or setting (Perez et al., 2021 noted this), which is then addressed by teaching a break request, not by limiting bathroom access.
 8. **Thin the schedule.** Stretch the time between scheduled trips as the learner stays dry (for example +15 minutes after 3 days of 100% dry, as in Cocchiola et al., 2012) ⚑. Longer gaps give the learner more chances to feel the need and ask, and asks rose as the schedule thinned in Perez et al. (2021).
 9. **Fade prompts to asks.** Move from prompting before every trip, to waiting a few seconds at the bathroom door, to no prompt at all, so that the learner's own body, not the adult, starts the ask ⚑.
 10. **Review data every few days.** If asks are not increasing, or accidents rise, check the schedule, the reward and the way to ask with the BCBA ⚑.
@@ -107,7 +114,7 @@ The learner will tell or show an adult that they need the toilet, using their ow
 
 - **Accident:** stay calm and neutral ("We pee in the potty"), take the learner to the toilet to finish, and have them help change, as in Cocchiola et al. (2012) and Cagliani et al. (2021). Next time, prompt the ask earlier in the interval ⚑.
 - **Learner goes to the bathroom door without asking:** treat it as an ask in the making. Prompt the word, sign, picture or button at the door, then go right away.
-- **Ask with no void:** brief sit, calm return, no big reward (see step 7).
+- **Ask with no void:** not an error. Brief sit, calm return, log it (see step 7).
 - **Same error repeats:** tell the BCBA. The way to ask may not fit the learner, or the schedule may be too long ⚑.
 
 ## Reinforcement
@@ -145,8 +152,8 @@ The learner tells or shows you they need the toilet (word, sign, picture or devi
 1. Right before each scheduled trip, help them ask: guide their hand to the picture or button, or say the word for them to copy. Then go right away.
 2. Any time they ask on their own, stop what you're doing and go right away. Praise the ask: "You told me! Let's go."
 3. Let them sit for a short time (your BCBA sets how long) ⚑.
-4. Pee in the toilet after an ask: give the big reward. Asked but no pee: calm praise for sitting, nothing big.
-5. If they asked and didn't pee, later asks before the next scheduled time get a calm "We'll go in a little bit." ⚑
+4. Pee in the toilet: give the big reward. Asked but no pee: calm praise for telling you. An ask is never "false".
+5. **Every ask gets the bathroom right away**, even if they just went and didn't pee. Write down every ask and what happened (pee, poop, nothing) on the data sheet. ⚑
 6. Give less help over time: guide, then point, then just wait by the bathroom door, then nothing. Don't keep asking "Do you need to go?"
 7. Your BCBA will stretch the time between scheduled trips as they stay dry. ⚑
 
@@ -154,7 +161,7 @@ The learner tells or shows you they need the toilet (word, sign, picture or devi
 
 1. Accident: stay calm. Say "We pee in the potty," take them to the toilet, and have them help change.
 2. Walks to the bathroom door without asking: help them ask right there, then go.
-3. Asks a lot and doesn't pee: tell your BCBA. They may be asking to get out of work. ⚑
+3. Asks a lot and doesn't pee: keep taking them every time, and tell your BCBA. It could be a health issue, the schedule, or wanting a break; your BCBA and the family look into it. ⚑
 4. More accidents, or no asking after a few days: tell your BCBA. ⚑
 
 ### Rewards
@@ -165,7 +172,7 @@ The learner tells or shows you they need the toilet (word, sign, picture or devi
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks on their own before most pees, most asks end with a pee, and they have no accidents for 3 days in a row, then with another adult and in another place.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks on their own before most pees and has no accidents for 3 days in a row, then with another adult and in another place.
 
 ## Notes for reviewers
 
