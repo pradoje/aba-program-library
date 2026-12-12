@@ -14,7 +14,7 @@ assessmentTags:
 - tool: Vineland-3
   domain: Communication
   subdomain: Expressive
-summary: Teaches the learner to describe actions happening now ("baby walking"), then actions that already happened ("jumped") and will happen ("will jump").
+summary: "Teaches the learner to describe actions happening now with the progressive -ing form (\"The baby is walking\"), then actions that already happened (\"She jumped last night\") and will happen (\"He will jump next\"), in the form that matches the learner's language or dialect."
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Names many objects and common actions (tact)
@@ -25,12 +25,12 @@ materials:
 - Toy and action grid (rows of toys, columns of actions) for -ing phrases
 - Preferred items or tokens
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: 80% correct over 2 sessions for -ing phrases (Jimenez-Gomez et al., 2019); 90% over 2 consecutive 20-trial sessions for each present/past verb set, then 80% or more on untaught verbs (Greer & Yuan, 2008)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: progressive -ing phrases correct on at least 8 of 10 probe trials in each of 2 sessions (Jimenez-Gomez et al., 2019 reported 80% correct; the trials per session here are a project choice); each present/past verb set correct on at least 18 of 20 trials in 2 consecutive 20-trial sessions, then at least 4 of 5 untaught verbs correct (Greer & Yuan, 2008). A form that is correct in the learner's home dialect counts as correct."
 targets:
-- Action happening now with -ing ("baby walking", "dog eating") (Jimenez-Gomez et al., 2019)
+- Action happening now with the progressive -ing form ("The baby is walking", "The dog is eating now"); Jimenez-Gomez et al. (2019) taught shorter toy-action phrases ("baby walking") as a first step
 - Present vs. regular past tense with -ed ("Today she jumps" / "She jumped last night") (Greer & Yuan, 2008)
 - Common irregular past tense ("ate", "ran", "fell") ⚑
-- Future ("will jump", "going to eat") ⚑
+- Future ("I will jump next", "She is going to eat soon") ⚑
 sources:
 - authors: Jimenez-Gomez, C., Rajagopal, S., Nastri, R., & Chong, I. M.
   year: 2019
@@ -81,19 +81,20 @@ version: "0.1"
 
 ## Goal
 
-The learner will describe actions that are happening now, that already happened and that will happen with the correct verb form, including untaught verbs, with different materials and adults.
+The learner will describe actions that are happening now, that already happened and that will happen with a verb form that marks the time, including untaught verbs, with different materials and adults. The -ing form marks an action in progress (progressive); in standard English it needs a helping verb ("is walking") to show present or past ("was walking"). Teach complete, time-anchored sentences where that matches the learner's language or dialect. In some dialects, such as African American English, "The baby walking" is a correct sentence; the BCBA and the family (and a speech-language pathologist if involved) decide which form is the target, and a correct dialect form is never scored as an error ⚑.
 
 ## Teaching procedure
 
-1. **Build a toy and action grid for -ing.** Use toys and actions the learner can already name. Teach the pairs along the diagonal ("What is it doing?" "Baby walking") and test the rest (Jimenez-Gomez et al., 2019).
+1. **Build a toy and action grid for the progressive -ing form.** Use toys and actions the learner can already name. Teach the pairs along the diagonal and test the rest (Jimenez-Gomez et al., 2019). In the study, toddlers and preschoolers answered "What is it doing?" with two-word phrases such as "baby walking"; that is a step toward the full sentence. Model the target form the BCBA chose, for example "The baby is walking."
 2. **Teach -ing pairs with a growing delay.** Start with an immediate spoken model, then wait 2, 3 and 5 seconds before the model as the learner succeeds (Jimenez-Gomez et al., 2019).
-3. **Make "now" and "before" pictures for past tense.** Use the same action picture twice: once with a daytime background for "Today he ___" and once with a night background for "He ___ last night" (Greer & Yuan, 2008).
+3. **Make "now" and "before" pictures for present and past.** Use the same action picture twice: once with a daytime background for "Today he ___" and once with a night background for "He ___ last night" (Greer & Yuan, 2008).
 4. **Pick sets of five regular verbs.** Keep one or two sets for teaching and others only for testing (e.g., jump, wave, brush, climb, dig) (Greer & Yuan, 2008).
 5. **Mix present and past in the same session.** Alternate "today" and "last night" trials, using a different verb on the past trial than on the present trial just before it. Teaching present and past in separate blocks did not lead to past tense on new verbs; mixing them did (Greer & Yuan, 2008).
 6. **Test untaught verbs after each set.** If fewer than 4 of 5 untaught verbs are right, teach a second set; several children needed two sets (Greer & Yuan, 2008).
 7. **Teach irregular past forms as their own words.** After mixed teaching, children said "drinked" and "singed", so expect this and teach ate, ran and fell directly once "-ed" is steady (Greer & Yuan, 2008) ⚑.
-8. **Move to real events.** Do an action, stop, and ask "What did you do?" for "jumped" ⚑.
-9. **Add future last.** Before an action, ask "What will you do?" for "will jump" or "going to jump" ⚑.
+8. **Move to real events.** Do an action, stop, and ask "What did you do?" for "I jumped" ⚑.
+9. **Add future last.** Before an action, ask "What will you do next?" for "I will jump" or "I'm going to jump" ⚑.
+10. **Respect the learner's dialect and communication form.** Accept forms that are correct in the learner's home dialect. Learners who use AAC answer with their device; make sure it has the verb forms and helping words (is, was, will) needed ⚑.
 
 ## Prompting strategy
 
@@ -102,7 +103,8 @@ The learner will describe actions that are happening now, that already happened 
 
 ## Error correction
 
-- After an error, say the correct answer and have the learner repeat it while looking at the picture; the repeated answer is not rewarded (Greer & Yuan, 2008).
+- A form that is correct in the learner's home dialect is not an error.
+- After an error, say the correct answer and have the learner repeat it (or select it on their device) while looking at the picture; the repeated answer is not rewarded (Greer & Yuan, 2008).
 - On grid trials, model the correct phrase and present the next trial (Jimenez-Gomez et al., 2019) ⚑.
 
 ## Reinforcement
@@ -118,7 +120,7 @@ The learner will describe actions that are happening now, that already happened 
 
 ### What you're teaching
 
-The learner uses the right verb form for now ("dog eating"), the past ("she jumped") and later the future ("will jump").
+The learner uses a verb form that shows when something happens: now with -ing ("The dog is eating"), the past ("She jumped last night") and later the future ("He will jump next"). Your BCBA tells you which form to model. If the learner's family speaks a dialect where "The dog eating" is correct, that counts as right.
 
 ### Get ready
 
@@ -130,19 +132,21 @@ The learner uses the right verb form for now ("dog eating"), the past ("she jump
 
 ### Steps
 
-1. **-ing:** make a toy do an action and ask "What is it doing?" ("Baby walking"). At first, say the answer right away; then wait 2, 3, then 5 seconds before helping.
+1. **-ing (happening now):** make a toy do an action and ask "What is it doing?" Model the form your BCBA chose (for example, "The baby is walking"; early on it may be a short "baby walking"). At first, say the answer right away; then wait 2, 3, then 5 seconds before helping.
 2. **Past tense:** use sets of 5 regular verbs (jump, wave, brush). Show the daytime picture for "Today he jumps" and the night picture for "He jumped last night."
 3. Mix "today" and "last night" in the same session, with a different verb each time. Don't do all of one kind in a row.
 4. After each set, test verbs that weren't taught. If fewer than 4 of 5 are right, teach another set.
 5. Expect "drinked" or "singed." Teach ate, ran, fell as their own words once "-ed" is steady. ⚑
-6. Real life: do an action, stop, ask "What did you do?" ("jumped"). ⚑
-7. Future comes last: before an action, ask "What will you do?" ⚑
+6. Real life: do an action, stop, ask "What did you do?" ("I jumped"). ⚑
+7. Future comes last: before an action, ask "What will you do next?" ("I will jump"). ⚑
+8. Answers on an AAC device count the same as spoken ones.
 
 ### If they get it wrong or don't respond
 
-1. Say the right answer.
-2. They repeat it while looking at the picture. No reward for the repeat.
-3. Go to the next try.
+1. If the answer is right in the learner's home dialect, it's correct. Don't fix it.
+2. Otherwise, say the right answer.
+3. They repeat it (or tap it on their device) while looking at the picture. No reward for the repeat.
+4. Go to the next try.
 
 ### Rewards
 
@@ -150,7 +154,7 @@ The learner uses the right verb form for now ("dog eating"), the past ("she jump
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when -ing phrases are about 80% right over 2 sessions, past-tense sets are about 90% right, and untaught verbs are mostly right.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when -ing answers are right on at least 8 of 10 tries in 2 sessions, a past-tense set is right on at least 18 of 20 tries in 2 sessions in a row, and at least 4 of 5 untaught verbs are right.
 
 ## Notes for reviewers
 

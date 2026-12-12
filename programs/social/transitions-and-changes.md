@@ -13,7 +13,7 @@ assessmentTags:
 - tool: Vineland-3
   domain: Socialization
   subdomain: Coping Skills
-summary: Teaches the learner to stop a liked activity and move to the next one, and to handle changes in the plan, without problem behavior, using a picture schedule and reinforcement for calm transitions.
+summary: "Teaches the learner to finish one activity, move to the next and start it, and to handle changes in the plan, using a picture schedule, reinforcement for successful transitions, and a way to ask for more time, help or a break."
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Follows one-step directions such as "come here" and "sit down" (see Following one-step directions)
@@ -26,11 +26,12 @@ materials:
 - Small edible or other rewards picked by a preference assessment
 - Timer for 2-minute warnings ⚑
 - Data sheet or app
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: completes 90% or more of transitions without problem behavior and with no more than a spoken prompt, for 3 sessions in a row, including transitions from a liked to a less-liked activity, then across 2 adults and 2 settings."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: at least 9 of 10 transitions per session are successful (finished card put away or done signaled, moves to the next spot, and starts the next activity within the time the BCBA sets) with no more than a spoken prompt, for 3 sessions in a row, including transitions from a liked to a less-liked activity, then across 2 adults and 2 settings. A communicated request for more time, help or a break is recorded separately and is not counted as a failed transition."
 targets:
 - Moves from a neutral activity to a liked one when called
 - Moves from a liked activity to a less-liked one with a picture schedule (Waters et al., 2009)
 - Moves the finished card off the schedule and carries the next card to the new place (Waters et al., 2009)
+- Asks for more time, help or a break (word, sign, card or device) when a transition is hard ⚑
 - Transitions with a 2-minute warning ⚑
 - Accepts a change in the schedule shown with a "change" card ⚑
 - Transitions with the schedule faded ⚑
@@ -61,6 +62,13 @@ sources:
   url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13053881/"
   role: Review
   summary: Reviewed 19 experiments from six behavior-analytic journals on problem behavior during activity transitions. Warnings, schedules and other signals help when the problem is not knowing what comes next. When the problem is leaving something better for something worse, plans that change the payoff (rewarding calm transitions, not letting problem behavior end the transition, giving noncontingent access) worked better on average. Signals alone were often not enough; combining them with these plans was the suggested approach. The authors urge finding out why the behavior happens before picking a plan.
+- authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
+  year: 2016
+  title: Communication Bill of Rights
+  journal: American Speech-Language-Hearing Association (web page; first published in Brady et al., 2016, American Journal on Intellectual and Developmental Disabilities)
+  url: "https://www.asha.org/NJC/Communication-Bill-of-Rights/"
+  role: Guideline
+  summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
 status: draft
 reviewedBy: pending
 reviewedDate: pending
@@ -71,87 +79,97 @@ version: "0.1"
 
 ## Goal
 
-The learner will stop an activity and move to the next one, including from a liked activity to a less-liked one, and will accept planned changes, without problem behavior.
+The learner will finish an activity, move to the next spot and start the next activity, including from a liked activity to a less-liked one, and will accept planned changes. A successful transition is observable: the learner puts the finished card away or signals "done" in any form, moves to the next spot, and starts the next activity within the time the BCBA sets. The learner can also ask for more time, help or a break in any form (speech, sign, picture card or device), and that request is honored and recorded separately, not counted as a failure.
 
 ## Teaching procedure
 
 1. **Find out why transitions are hard.** With the BCBA, check whether problem behavior happens because the next step is unclear (a signal may help) or because the learner is leaving something better (the payoff needs to change). A brief test of transitions to and from liked and less-liked activities can show this (Waters et al., 2009; Kim et al., 2026) ⚑.
 2. **Set up the schedule.** Make a card for each activity in the session. At each transition, show the card for what is ending and what is next, and say it plainly ("Music is finished, it's time to work") (Waters et al., 2009).
-3. **Have the learner handle the cards.** The learner puts the finished card away (pocket, bag or envelope) and carries the next card to the new spot, with physical guidance at first (Waters et al., 2009).
-4. **Reward calm transitions.** Give praise and a small reward right after each transition with no problem behavior. Start with short, easy transitions so the learner earns often (Waters et al., 2009).
-5. **Keep the transition going.** Use a three-step prompt (say, show, guide) to complete the move. Do not let problem behavior end the transition or return the liked activity (Waters et al., 2009) ⚑.
-6. **Build to harder transitions.** Move from neutral-to-liked transitions, to liked-to-neutral, to liked-to-less-liked. Require a short period of work in the new activity before the liked one comes back (Waters et al., 2009 used 2 minutes).
-7. **Add warnings if they help.** Try a 2-minute warning before transitions. Keep it only if data show it helps this learner; warnings alone made things worse for some people in the studies reviewed by Kim et al. (2026) ⚑.
-8. **Teach changes to the plan.** Once transitions are calm, insert a "change" card and swap one activity for another, starting with a swap to something equally liked ⚑.
-9. **Thin rewards and fade supports.** Gradually require more calm transitions per reward and fade physical handling of cards, as in the schedule thinning described by Kim et al. (2026) ⚑.
+3. **Have the learner handle the cards.** The learner puts the finished card away (pocket, bag or envelope) and carries the next card to the new spot, with help at first. Waters et al. (2009) used physical guidance; in this program, touch is used only if the learner accepts it and the BCBA's plan allows it. If the learner pulls away or signals no, stop touching and use spoken, gesture or model help instead.
+4. **Reward successful transitions.** Give praise and a small reward right after each successful transition. Start with short, easy transitions so the learner earns often (Waters et al., 2009).
+5. **Teach asking for more time, help or a break.** Teach a request the learner can use at any transition: "more time," "help" or "break," in speech, sign, a picture card or a device. Honor it and record it separately as a communicated request, not a failed transition. Example: Sam is building with blocks when the card shows "work." Sam taps the "more time" card. The adult says, "Okay, 2 more minutes," sets a timer, and when it rings shows the "work" card again; Sam puts the blocks card away and goes. Another time the adult may change the plan, for example swapping the order so a liked activity comes next. The BCBA decides how many extra-time requests a session allows ⚑.
+6. **Keep the transition going.** Use a three-step prompt (say, show, then model) to complete the move, with gentle guidance only if the learner accepts touch. In Waters et al. (2009), problem behavior did not end the transition or return the liked activity (extinction). Whether and how to use this for a learner is the BCBA's decision in the behavior plan ⚑. Distress or a request for help is not the same as refusing: stop, acknowledge it, and respond to the request.
+7. **Build to harder transitions.** Move from neutral-to-liked transitions, to liked-to-neutral, to liked-to-less-liked. Require a short period of work in the new activity before the liked one comes back (Waters et al., 2009 used 2 minutes).
+8. **Add warnings if they help.** Try a 2-minute warning before transitions. Keep it only if data show it helps this learner; warnings alone made things worse for some people in the studies reviewed by Kim et al. (2026) ⚑.
+9. **Teach changes to the plan.** Once transitions are calm, insert a "change" card and swap one activity for another, starting with a swap to something equally liked ⚑.
+10. **Thin rewards and fade supports.** Gradually require more successful transitions per reward and fade physical handling of cards, as in the schedule thinning described by Kim et al. (2026) ⚑.
 
 ## Prompting strategy
 
-- Three-step prompt to complete the move: spoken direction, then gesture or model, then gentle physical guidance (Waters et al., 2009).
-- Physical guidance to grasp and move the schedule cards at first, then fade (Waters et al., 2009).
+- Three-step prompt to complete the move: spoken direction, then gesture or model, then gentle physical guidance only if the learner accepts touch (Waters et al., 2009 used physical guidance).
+- Help with the schedule cards at first (Waters et al., 2009 guided the learner's hands), then fade. If touch is declined, point to or model the move instead.
+- Keep the "more time / help / break" card or device within reach at every transition.
 - Fade the schedule only after transitions are steady ⚑.
 
 ## Error correction
 
-- Problem behavior during a transition: keep calm, continue the three-step prompt, and finish the transition. No reward for that transition (Waters et al., 2009) ⚑.
+- Problem behavior during a transition: keep calm and follow the BCBA's plan. In Waters et al. (2009) the adult continued the three-step prompt and finished the transition, with no reward for that transition ⚑.
+- Distress, crying or a request for help: this is not a wrong response. Acknowledge it ("You're upset. Do you need help or a break?"), offer the request card, and honor what the learner asks for.
+- Asks for more time, help or a break: honor it and record it as a request, not an error.
 - Problem behavior that is unsafe: follow the learner's behavior plan ⚑.
 - Stops moving partway: repeat the spoken prompt, then model, then guide (Waters et al., 2009).
 
 ## Reinforcement
 
-- Praise and a preferred snack for each transition with no problem behavior (Waters et al., 2009).
-- Access to the liked activity again after a short, calm work period (Waters et al., 2009).
+- Praise and a preferred snack for each successful transition (Waters et al., 2009).
+- Access to the liked activity again after a short work period in the new activity (Waters et al., 2009).
+- Acknowledge every request for more time, help or a break, even when it can't be granted right now; explain or offer a choice.
 - Thin the schedule over time ⚑.
 
 ## Generalization
 
 - Different activities, rooms and adults ⚑
 - Real routines at home and school (leaving the park, ending screen time, lining up) ⚑
-- Unplanned changes once planned ones are calm ⚑
+- Unplanned changes once planned ones go smoothly ⚑
 - Maintenance probes at intervals the BCBA sets
 
 ## Simplified protocol
 
 ### What you're teaching
 
-The learner stops an activity and moves to the next one, even from something fun to something less fun, and accepts changes to the plan, without problem behavior.
+The learner finishes an activity, moves to the next spot and starts the next activity, even from something fun to something less fun, and accepts changes to the plan. The learner can also ask for more time, help or a break.
 
 ### Get ready
 
 - Picture cards for each activity and a schedule strip or binder
 - A pocket or "finished" envelope for done cards
 - Small rewards
+- A "more time / help / break" card, sign or device button the learner can reach
 - Timer for 2-minute warnings, only if your BCBA says ⚑
 - Your BCBA's behavior plan for this learner ⚑
 - Data sheet
 
 ### Steps
 
-1. At each change, show the card for what's ending and what's next. Say it plainly: "Music is finished. It's time to work."
-2. The learner puts the finished card in the pocket and carries the next card to the new spot. Guide their hands at first.
-3. Calm change: praise and a small reward right away.
-4. Start with easy changes (to something fun), then from fun to neutral, then from fun to less fun.
-5. Use 3-step help to finish the move: say it, show it, then gently guide.
-6. Problem behavior doesn't end the change or bring back the fun activity. ⚑
-7. After a short calm work time in the new activity (for example 2 minutes), the fun one can come back.
-8. Try a 2-minute warning only if your BCBA says; keep it only if data show it helps. ⚑
-9. Once changes are calm, use a "change" card to swap one activity for another, starting with something just as fun. ⚑
-10. Over time, give rewards less often and help less with the cards. ⚑
+1. A successful change means: the learner puts the finished card away (or signals "done"), goes to the next spot, and starts the next activity within the time your BCBA sets.
+2. At each change, show the card for what's ending and what's next. Say it plainly: "Music is finished. It's time to work."
+3. The learner puts the finished card in the pocket and carries the next card to the new spot. Help at first. Only guide their hands if they accept touch; if they pull away or say no, point or show instead.
+4. Successful change: praise and a small reward right away.
+5. If the learner asks for more time, help or a break (words, sign, card or device), say yes in the way your BCBA has set. Example: "Okay, 2 more minutes," set a timer, then show the next card again. You can also change the plan, like swapping the order. Write it down as a request, not a mistake. ⚑
+6. Start with easy changes (to something fun), then from fun to neutral, then from fun to less fun.
+7. Use 3-step help to finish the move: say it, show it, then gently guide only if they accept touch.
+8. If problem behavior happens, follow your BCBA's behavior plan for whether the change still goes ahead. ⚑
+9. After a short work time in the new activity (for example 2 minutes), the fun one can come back.
+10. Try a 2-minute warning only if your BCBA says; keep it only if data show it helps. ⚑
+11. Once changes go smoothly, use a "change" card to swap one activity for another, starting with something just as fun. ⚑
+12. Over time, give rewards less often and help less with the cards. ⚑
 
 ### If they get it wrong or don't respond
 
-1. Problem behavior: stay calm, keep going with the 3-step help, and finish the change. No reward for that change. ⚑
-2. Unsafe behavior: follow the behavior plan. ⚑
-3. Stops partway: say it again, then show, then guide.
+1. Upset, crying or asking for help: this is not a wrong answer. Say what you see ("You're upset. Do you need help or a break?"), offer the request card, and give what they ask for if you can. If you can't, say why and offer a choice.
+2. Problem behavior: stay calm and follow your BCBA's behavior plan. No reward for that change. ⚑
+3. Unsafe behavior: follow the behavior plan and tell your BCBA. ⚑
+4. Stops partway: say it again, then show. Guide only if they accept touch.
 
 ### Rewards
 
-- Praise and a small snack for each calm change
-- Getting back to the fun activity after a short calm work time
+- Praise and a small snack for each successful change
+- Getting back to the fun activity after a short work time
+- Always answer a request for more time, help or a break, even when the answer is "not now"
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when about 90% of changes happen with no problem behavior and no more than spoken help, for 3 sessions, with 2 adults and in 2 places.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when at least 9 of 10 changes in a session are successful with no more than spoken help, for 3 sessions in a row, with 2 adults and in 2 places. Count requests for more time, help or a break separately; they are not mistakes.
 
 ## Notes for reviewers
 

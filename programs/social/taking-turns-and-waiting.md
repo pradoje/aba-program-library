@@ -72,11 +72,13 @@ The learner will take turns in games and play with adults and peers, giving up t
 
 ## Teaching procedure
 
-1. **Pick a game and write the steps.** Choose a game the learner likes and break it into steps that include turns (for example "Roll the ball", "Say 'Your turn'", "Let go", "Watch (name) roll", "Take your turn") (Liber et al., 2008).
+1. **Pick a game and write the steps.** Choose a game the learner likes and break it into steps that include turns (for example "Roll the ball", "Give the turn", "Let go", "Wait for (name)'s turn", "Take your turn") (adapted from Liber et al., 2008).
+   **Any clear way of giving the turn counts** ⚑. Saying "Your turn", handing over the ball or game piece, sliding the dice across, pointing to the partner, a sign or a device message all count for "Give the turn". Watching the partner is not required; waiting without taking the partner's turn counts.
+   **Either partner can pass, ask for more time or end the game.** Teach and honor "Pass" or "Skip me", "Wait, I'm not ready" and "I'm done" (in any form) for both the learner and the peer. These are correct responses, not missed steps; record them.
 2. **Baseline.** Set up the game with a peer and say "Let's play (game)". For 5 minutes, give no prompts and note which steps happen. In Harper et al. (2008) the children took no turns with peers at baseline.
 3. **Teach with an adult first.** Play the game with an adult as the partner, using the picture-and-word list of steps and spoken prompts, until the learner does each step with help (Liber et al., 2008).
 4. **Move to a peer with time delay.** With the peer, give the prompt for each step right away (0-s delay: say what to do, model what to say, or point) for at least 2 sessions. Then wait 2 s before prompting. Add 2 s more after 3 good sessions, until the learner does 90% or more of the steps before the prompt (Liber et al., 2008).
-5. **Teach waiting as a step.** Count "waits and watches while the peer has a turn" as a correct step (Harper et al., 2008). Start with short turns and lengthen them ⚑.
+5. **Teach waiting as a step.** Count "waits while the peer has a turn" as a correct step, whether or not the learner watches (Harper et al., 2008, counted waiting and watching). Start with short turns and lengthen them ⚑.
 6. **Coach peers.** For school-age learners, teach 2 or 3 classmates in short sessions, with role play and cue cards, to get the learner's attention, offer choices of games, narrate their own play, praise attempts and offer turns (Harper et al., 2008).
 7. **Take it to recess or free play.** Have the coached peers play with the learner during real recess or free play, with an adult nearby but not leading (Harper et al., 2008).
 8. **Fade the supports.** Remove the picture list and the adult prompts, and leave the game in the shared toy area for free play with other peers (Liber et al., 2008).
@@ -123,11 +125,13 @@ The learner takes turns in games: gives the turn ("Your turn"), waits and watche
 
 ### Steps
 
-1. Use your BCBA's step list for the game (for example: roll the ball, say "Your turn", let go, watch Sam roll, take your turn).
+1. Use your BCBA's step list for the game (for example: roll the ball, give the turn, let go, wait for Sam's turn, take your turn).
+   Giving the turn can be saying "Your turn", handing over the piece, pointing or using their device. They don't have to watch the other player.
+   Either player can say "pass", "wait, not ready" or "I'm done". That's allowed. Write it down; it isn't a mistake.
 2. First play with an adult, using the picture list and spoken help, until they can do each step with help.
 3. Then play with a peer. Help each step right away for at least 2 sessions: say what to do, say the words for them to copy, or point.
 4. Then wait 2 seconds before helping. After 3 good sessions, add 2 more seconds (up to 10).
-5. Waiting and watching during the peer's turn counts as a step. Start with short turns. ⚑
+5. Waiting during the peer's turn counts as a step (watching is not required). Start with short turns. ⚑
 6. For school-age learners, coach 2–3 classmates to get the learner's attention, offer games, praise tries, and offer turns.
 7. Then play at real recess or free play, with you nearby but not leading.
 8. Remove the picture list and your help. Leave the game in the toy area for free play.

@@ -26,7 +26,7 @@ materials:
 - Theme sets for pretend play (restaurant, firefighter, superhero) (Campbell et al., 2026)
 - A shared schedule binder with photos and the name of whose turn it is, or two linked tablets (Betz et al., 2008; Campbell et al., 2026)
 - "Optional: video of two people playing the theme (MacDonald et al., 2009)"
-- Data sheet (time engaged with the peer, games or steps finished, and for each child: choices made, contributions to the shared outcome)
+- "Data sheet (time engaged with the peer, games or steps finished, and for each child: choices made, contributions to the shared outcome)"
 masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: the pair stays engaged together for at least 80% of the session with the adult at least 1.5 m away and no prompts, across 3 sessions, including a new order and a new game (Betz et al., 2008). In addition, recorded for each child separately: they made at least one choice the partner followed, or contributed to the shared outcome (built part of it, took a role, added an idea). A session where one child only follows prompts does not meet the goal for that child."
 targets:
 - Invites the peer to play ("Let's play ___!") (Betz et al., 2008)

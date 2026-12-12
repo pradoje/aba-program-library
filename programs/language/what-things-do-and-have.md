@@ -19,13 +19,13 @@ prerequisites:
 - Names the items and parts to be used as answers
 - Finds items by function, part or group in pictures (see "Finding by function, parts or group") ⚑
 materials:
-- Lists of function, feature and job statements with their answers
+- "Lists of function, feature and job questions with a context and every acceptable answer (\"You cut paper with...\": scissors; \"You cut your food with...\": a knife, a fork) ⚑"
 - Picture cards of the answers (for prompting)
 - Tokens and preferred items
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: 90% or more correct without prompts for 2 sessions in a row (Kodak & Paden, 2015), and correct answers on statements about untaught items."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: at least 9 of 10 trials correct without prompts for 2 sessions in a row (Kodak & Paden, 2015 used 90% correct; the 10-trial session is a project choice), scored separately for fill-in statements (\"You cut paper with...\") and open questions (\"What do you use to cut paper?\"), plus correct answers to open questions about untaught items. Any answer on the acceptable list counts, in any form."
 targets:
-- What things are used for ("You wash with...", "What do you use to cut?")
+- What things are used for ("You wash your hands with...", "What do you use to cut paper?")
 - Parts and features ("A cup has a...", "What has wheels?")
 - Who does a job ("The person who builds houses is a...")
 - Several facts about one item ("Tell me about a cup") ⚑
@@ -66,16 +66,18 @@ version: "0.1"
 
 ## Goal
 
-The learner will say what things are used for, what parts they have, and who does a job, when asked without pictures, including for items not directly taught.
+The learner will say what things are used for, what parts they have, and who does a job, when asked without pictures, including for items not directly taught. Answering an open question ("What do you use to cut paper?") is tested separately from finishing a practiced phrase ("You cut paper with..."). Any answer that fits the context counts, in speech, sign or an AAC device.
 
 ## Teaching procedure
 
-1. **Test first.** Present each statement or question 3 times with no help. Choose ones the learner misses but whose answers they can name (Kodak & Paden, 2015).
-2. **Teach the spoken answer first.** Teaching the learner to say the answer was as fast or faster than teaching them to point to it, and saying it also led to pointing correctly without extra teaching (Kodak & Paden, 2015).
-3. **Start with immediate prompts,** then lengthen the wait by about 1 second each session (Kodak & Paden, 2015; Alzrayer, 2020).
-4. **Link statements about one item:** the item from a feature, then its part, its use, and its group (Alzrayer, 2020).
-5. **Reward unprompted answers more** once the learner answers on their own on at least half the trials (Kodak & Paden, 2015).
-6. **Probe untaught items and categories** without differential feedback (Alzrayer, 2020).
+1. **Write each item with its context and acceptable answers.** Many items have more than one right answer: "You cut with..." fits scissors, a knife and other tools. Add context so the answer is clear ("You cut paper with...") and list every answer that fits (for "What has wheels?": a car, a bike, a bus, a stroller) ⚑.
+2. **Test first.** Present each statement or question 3 times with no help. Choose ones the learner misses but whose answers they can name (Kodak & Paden, 2015).
+3. **Teach the spoken answer first.** Teaching the learner to say the answer was as fast or faster than teaching them to point to it, and saying it also led to pointing correctly without extra teaching (Kodak & Paden, 2015).
+4. **Start with immediate prompts,** then lengthen the wait by about 1 second each session (Kodak & Paden, 2015; Alzrayer, 2020).
+5. **Link statements about one item:** the item from a feature, then its part, its use, and its group (Alzrayer, 2020).
+6. **Reward unprompted answers more** once the learner answers on their own on at least half the trials (Kodak & Paden, 2015).
+7. **Probe untaught items and categories** without differential feedback (Alzrayer, 2020).
+8. **Test open questions separately.** A learner can finish a practiced phrase ("You cut paper with...") without being able to answer a new question about the same fact. Probe open questions ("What do you use to cut paper?", "Tell me something with wheels") on their own and record them separately ⚑.
 
 ## Prompting strategy
 
@@ -84,6 +86,7 @@ The learner will say what things are used for, what parts they have, and who doe
 
 ## Error correction
 
+- An answer that fits the context but isn't on your list (for example "a saw" for cutting wood) is not an error; praise it and add it to the list if the BCBA agrees.
 - After an error, repeat the statement with the answer given right away, do a short easy task, then present the statement again (Alzrayer, 2020).
 
 ## Reinforcement
@@ -101,11 +104,11 @@ The learner will say what things are used for, what parts they have, and who doe
 
 ### What you're teaching
 
-The learner says what things are used for ("You cut with… scissors"), what parts they have ("A cup has a… handle"), and who does a job ("A builder").
+The learner says what things are used for ("You cut paper with… scissors"), what parts they have ("A cup has a… handle"), and who does a job ("A builder"). Any answer that fits counts, in words, sign or a device.
 
 ### Get ready
 
-- Your BCBA's list of questions and statements with answers
+- Your BCBA's list of questions and statements, with every answer that fits (for "What has wheels?": car, bike, bus, stroller)
 - Picture cards of the answers, for helping
 - Tokens and preferred items, data sheet
 
@@ -117,12 +120,14 @@ The learner says what things are used for ("You cut with… scissors"), what par
 4. Link questions about one thing: what it has, what it's for, what group it's in.
 5. Once they answer on their own at least half the time: praise + item for answers on their own, praise only for helped ones.
 6. Check items that weren't taught, with no help.
+7. Also ask open questions ("What do you use to cut paper?") on their own, not just fill-ins. Write those down separately.
 
 ### If they get it wrong or don't respond
 
-1. Say the statement again and give the answer right away.
-2. Do a short easy task.
-3. Say the statement again and wait.
+1. An answer that makes sense but isn't on your list ("a saw" for cutting wood): that's right. Praise it and tell your BCBA.
+2. Otherwise, say the statement again and give the answer right away.
+3. Do a short easy task.
+4. Say the statement again and wait.
 
 ### Rewards
 
@@ -131,7 +136,7 @@ The learner says what things are used for ("You cut with… scissors"), what par
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets about 90% right without help for 2 sessions, and answers about untaught items.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets at least 9 of 10 right without help for 2 sessions in a row, on fill-ins and on open questions (counted separately), and answers open questions about untaught items.
 
 ## Notes for reviewers
 

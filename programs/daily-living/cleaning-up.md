@@ -27,7 +27,7 @@ materials:
 - 'Optional: a short video of an adult or peer cleaning up the same area, filmed from the learner''s view ⚑'
 - 'Optional: picture schedule or watch with a "clean up" picture after each activity'
 - Timer or clean-up song, if used ⚑
-- A written clean-up task for each setting: the agreed items, where each goes, and the final cue
+- "A written clean-up task for each setting: the agreed items, where each goes, and the final cue"
 - A "save for later" spot (a shelf, tray or labeled bin) for unfinished work
 - Data sheet (agreed items put away independently, steps done without help; time is optional), pen or app
 - Reinforcers identified by a recent preference assessment

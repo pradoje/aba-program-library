@@ -26,7 +26,7 @@ materials:
 - Preferred items for reinforcement (small snacks, stickers, tokens toward a short video)
 - Optional picture cards showing the peer which action to do
 - One or more peers who follow simple directions and play with the materials
-- Data sheet or app, timer (record each opportunity: independent copy, prompted copy, or no copy; plus a tally of the learner's own new play ideas)
+- "Data sheet or app, timer (record each opportunity: independent copy, prompted copy, or no copy; plus a tally of the learner's own new play ideas)"
 masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: in 10-minute play sessions with about 10 copying opportunities (cued peer actions) each, the learner copies without a prompt on at least 7 of 10 opportunities (reported as independent copies per opportunity, for example 7/10), for 3 sessions in a row, clearly above baseline; then with a new peer, new toys and a new adult. The learner's own creative play (new actions not shown by the peer) is counted on a separate line and is welcome. Francis et al. (2020) used \"more unprompted than prompted copies\"; that comparison is not used here because it could be met with one unprompted copy and no prompts."
 targets:
 - Copies a peer's action with the same toy (rolls the dough, stacks a block, pushes a car)

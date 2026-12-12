@@ -1,6 +1,8 @@
 ---
 id: prog-using-toys-the-right-way-001
-title: Using Toys the Right Way
+title: "Exploring new ways to play"
+formerTitles:
+- "Using Toys the Right Way"
 slug: using-toys-the-right-way
 domain: Play
 subsection: Playing alone
@@ -13,7 +15,7 @@ assessmentTags:
 - tool: Vineland-3
   domain: Socialization
   subdomain: Play and Leisure
-summary: Teaches the learner to play with toys as they are meant to be used (rolls cars, stacks blocks, puts food in a toy pot), picking actions that match the learner's play level and teaching them through playful adult models.
+summary: "Adds new play actions with toys (rolls cars, stacks blocks, puts food in a toy pot) alongside the learner's own safe, enjoyable play, picking actions that match the learner's play level and showing them through playful adult models. Lining up or spinning toys is not treated as wrong; unsafe mouthing is handled separately."
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Copies a one-step action with an object when shown ⚑
@@ -33,6 +35,7 @@ targets:
 - Brushes a doll's hair or puts on a hat
 - Puts a shape in a shape sorter
 - Talks or makes sounds while playing (e.g., "vroom", "yum") ⚑
+- Adds a new action to their own way of playing (lines up cars, then drives one down the line) ⚑
 sources:
 - authors: Pane, H. M., Sidener, T. M., Reeve, S. A., Kisamore, A., & Nirgudkar, A.
   year: 2022
@@ -82,7 +85,7 @@ version: "0.1"
 
 ## Goal
 
-The learner will play with common toys as they are meant to be used, with several different actions per toy, on their own and with untaught toys.
+The learner will add new play actions with common toys, with several different actions per toy, on their own and with untaught toys, while keeping the safe ways of playing they already enjoy. Lining up, spinning or sorting toys is not an error; the goal is more options, not replacing the learner's play.
 
 ## Teaching procedure
 
@@ -92,7 +95,7 @@ The learner will play with common toys as they are meant to be used, with severa
 4. **Model in play (Pane et al., 2022).** Sit on the floor with a matching set. Do not say "do this". In 5-minute sessions:
    - If the learner doesn't reach for a toy within 3 s, pick one, get their attention, and model an action with a playful sound ("Vroom!").
    - If the learner holds a toy but doesn't play within 3 s, model an action with the same kind of toy.
-   - If the learner stops for 3 s or repeats the same action 5 times, gently put the toy back, wait 3 s, and model a new action.
+   - If the learner stops for 3 s or repeats the same action 5 times, model a new action next to them with your own toy, or join their play and add one step (if they line up cars, drive your car along the line and say "Beep beep!"). Let them keep their toy. In Pane et al. (2022) the adult put the toy back after 5 repeats; this program does not take toys away from safe play ⚑.
 5. **Add prompts only if needed.** If modeling alone doesn't work after the number of sessions the BCBA sets, add most-to-least prompts and praise (Lang et al., 2009) ⚑.
 6. **Instructive-feedback option (Grow et al., 2017) ⚑.** During naming (tact) programs, after the reward, show a short play action with a related toy and a phrase. Don't ask the learner to copy. Check later whether the actions show up during play.
 7. **Test without help.** Sit across the room and give no prompts, using the taught sets and the test set.
@@ -101,14 +104,16 @@ The learner will play with common toys as they are meant to be used, with severa
 ## Prompting strategy
 
 - First choice: adult model with a matching toy and a playful sound, no instruction (Pane et al., 2022).
-- If needed: most-to-least (physical → model → verbal), faded quickly (Lang et al., 2009) ⚑.
+- If needed: most-to-least (physical → model → verbal), faded quickly (Lang et al., 2009), with physical help only if the learner accepts touch ⚑.
 - Instructive feedback: model only, no prompt to copy (Grow et al., 2017).
 
 ## Error correction
 
-1. If the learner uses a toy in a repetitive or non-play way, take the toy back calmly, wait 3 s, and model a different action (Pane et al., 2022).
-2. If prompts are in use, go back one prompt level and praise the action.
-3. Don't correct new, reasonable ways of playing; they show variety ⚑.
+1. Repetitive safe play (lining up, spinning, sorting) is not an error. Join in or model one additional action next to it, and let the learner choose. Pane et al. (2022) removed the toy after 5 repeats; that study procedure is not used here ⚑.
+2. **Unsafe mouthing** (small parts, choking risk, broken or dirty toys) is a separate safety issue: calmly swap the item for a safe one, offer a safe chewable if the BCBA's plan includes one, and tell the BCBA. Choose toys too large to swallow for this learner ⚑.
+3. If prompts are in use, go back one prompt level and praise the action. Hands-on prompts only if the learner accepts touch.
+4. Don't correct new, reasonable ways of playing; they show variety ⚑.
+5. If the learner pushes away your toy or moves away, they are saying no to joining right now; respect it and try later.
 
 ## Reinforcement
 
@@ -128,13 +133,14 @@ The learner will play with common toys as they are meant to be used, with severa
 
 ### What you're teaching
 
-The learner plays with toys the way they are made to be used, like rolling a car or stacking blocks, instead of only spinning, lining up, or mouthing them.
+The learner adds new ways to play with toys, like rolling a car or stacking blocks, alongside the safe play they already enjoy. Lining up or spinning toys is fine; you're adding options, not stopping their play.
 
 ### Get ready
 
 - Toys at the learner's play level (your BCBA picks the actions to teach)
 - A matching toy for you
 - Untaught toys for check sessions
+- Toys too big to swallow for this learner
 
 ### Steps
 
@@ -142,8 +148,8 @@ The learner plays with toys the way they are made to be used, like rolling a car
 2. Show one play action and say a short word ("Vroom!"). Don't tell them to copy.
 3. Wait about 3 seconds to see if they do it with their toy.
 4. Keep playing and showing actions. Follow their lead and interest.
-5. If they use the toy in a repetitive way (spinning, lining up), take it back gently, show the right action, and give it back.
-6. Add hands-on help only if your BCBA says so. Fade it quickly. ⚑
+5. If they line up, spin or sort toys, let them keep going. Join in and add one new action next to them (drive your car down their line: "Beep beep!"). Don't take their toy.
+6. Add hands-on help only if your BCBA says so and the learner accepts touch. Fade it quickly. ⚑
 7. Your BCBA may also add short play models after naming practice. ⚑
 8. Your BCBA will move up a level once they play at this one. ⚑
 
@@ -151,7 +157,9 @@ The learner plays with toys the way they are made to be used, like rolling a car
 
 1. Show the action again with your toy.
 2. Don't correct new, reasonable ways of playing. That's good variety. ⚑
-3. Tell your BCBA if they keep doing the repetitive play.
+3. Mouthing a toy with small parts or that isn't safe: calmly swap it for a safe one and tell your BCBA. This is a safety issue, not a play mistake. ⚑
+4. They push your toy away or move away: they're saying no for now. Respect it and try later.
+5. Tell your BCBA if they never try the new actions.
 
 ### Rewards
 
@@ -161,7 +169,7 @@ The learner plays with toys the way they are made to be used, like rolling a car
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does several different taught play actions with no help while you stay across the room, including with untaught toys.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does several different taught play actions with no help while you stay across the room, including with untaught toys. Their own safe play still counts as play.
 
 ## Notes for reviewers
 

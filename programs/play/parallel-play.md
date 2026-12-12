@@ -17,7 +17,7 @@ assessmentTags:
 summary: Teaches the learner to choose to play near a peer or sibling with similar toys, and to stay and play there, by pairing the peer's play area with better or longer access to favorite toys and having the partner comment on their own play.
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
-- Plays on their own with at least a few toys (see "Using toys the right way") ⚑
+- Plays on their own with at least a few toys (see "Exploring new ways to play") ⚑
 - Can move to a play area when told "Go play" ⚑
 - A current preference assessment for toys
 materials:

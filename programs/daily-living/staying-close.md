@@ -91,7 +91,7 @@ The learner will stay next to an adult during walks and outings (holding hands, 
 2. **Define "close" for each target** ⚑, such as "holding hands," "one hand on the cart" or "within arm's reach (about 1 m)" (Stevenson et al., 2016 counted more than 1 m away as running off). Record it the same way every time.
 3. **Find out why the learner leaves** ⚑. The BCBA looks at what leaving gets the learner: things they see, attention (being chased), or a break from walking or shopping (Phillips et al., 2018). The teaching plan matches that reason.
 4. **Baseline.** On a short walk or store trip, give one reminder at the start ("Stay with me") and record how long the learner stays close and how often they leave.
-5. **Teach asking for what they want** (Stevenson et al., 2016; Phillips et al., 2018). When the learner looks at or moves toward something, prompt a request ("Ball, please" or a picture card). At first, honor the request right away and let them see or hold the item for a short time while staying with you. If they leave to get it, calmly bring them back to where they left and prompt the request there.
+5. **Teach asking for what they want** (Stevenson et al., 2016; Phillips et al., 2018). When the learner looks at or moves toward something, prompt a request ("Ball, please" or a picture card). At first, honor the request right away and let them see or hold the item for a short time while staying with you. If they leave to get it, calmly bring them back to where they left (or, near traffic or another hazard, to the nearest safe place; see Error correction) and prompt the request there.
 6. **Reward staying close often at first** ⚑. Every short stretch (for example, every 10–20 steps, every aisle or every 30 seconds) that the learner stays close, give praise and a small reward. Make the stretches longer as they succeed (Call et al., 2011 started at 30 seconds and added 15 seconds after two sessions with no running off, up to 2 minutes).
 7. **Teach waiting for what they ask for** (Stevenson et al., 2016; Phillips et al., 2018). Once asking is steady, sometimes say "You have to wait for now, let's keep walking," then give the item after a short wait. Make waits longer slowly ⚑.
 8. **Build up the setting** ⚑: quiet hallway → quiet sidewalk → small store at a quiet time → busy store → parking lot (always holding hands in parking lots until the BCBA says otherwise).
@@ -106,7 +106,10 @@ The learner will stay next to an adult during walks and outings (holding hands, 
 
 ## Error correction
 
-1. **Leaves the adult:** catch up calmly, with little talk or eye contact ⚑, guide the learner back to where they left, and prompt the request or "Stay with me" there (Stevenson et al., 2016).
+1. **Leaves the adult:** catch up calmly, with little talk or eye contact ⚑.
+   - **Near a hazard first** (a parking lot, street, driveway, water, a store exit): make the learner safe right away, by taking their hand or stopping them, and move to the nearest safe spot (the sidewalk, inside the store doors). Do not walk back to the exact spot they left if it is in or near the hazard. Continue the teaching from the safe spot, and tell the BCBA.
+   - **In a protected place** (a hallway, a fenced yard, inside a quiet store away from the doors): guide the learner back to where they left, and prompt the request or "Stay with me" there (Stevenson et al., 2016).
+   The full return sequence is rehearsed only in protected places; in hazardous places, safety comes first and teaching continues from safety.
 2. **Leaving does not get them the thing:** if they ran to an item, they do not get it right then; they can ask for it once they are back and staying close (Phillips et al., 2018; Stevenson et al., 2016). In Call et al. (2011), rewarding staying close worked only when running off was blocked every time; if it paid off even half the time, it continued. This is a BCBA decision ⚑.
 3. **Leaves to get attention (wants to be chased):** keep the response calm and boring, and give lots of attention while the learner is close ⚑.
 4. **Leaves to get away from walking or shopping:** tell the BCBA; teach asking for a break and keep outings short at first ⚑.
@@ -150,7 +153,9 @@ The learner stays next to you on walks and in stores (holding your hand, holding
 
 ### If they get it wrong or don't respond
 
-1. Leaves you: calmly catch up, say little, and walk them back to the spot where they left.
+1. Leaves you: calmly catch up and say little.
+   - Near cars, a street, water or an exit: get them safe first (take their hand) and go to the nearest safe spot. Don't go back to where they left. Keep going from the safe spot and tell your BCBA.
+   - Somewhere safe (hallway, fenced yard, inside the store): walk them back to the spot where they left and practice there.
 2. Ran to get something: they don't get it right then. Back with you, help them ask for it.
 3. Seems to want to be chased: stay calm and boring when bringing them back, and give lots of attention when they stay close.
 4. Leaves a lot, or gets upset: tell your BCBA. ⚑
