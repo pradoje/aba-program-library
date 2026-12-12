@@ -436,6 +436,8 @@
       (sheet.querySelector("input[type=search], textarea") || sheet).focus();
     }
     function closeSheets() {
+      var ta = document.getElementById("paste-text");
+      if (ta) ta.value = "";
       document.querySelectorAll(".sheet").forEach(function (s) { s.hidden = true; });
       backdrop.hidden = true;
       document.body.classList.remove("sheet-open");
@@ -446,12 +448,31 @@
     });
     document.querySelectorAll(".sheet [data-close]").forEach(function (b) { b.addEventListener("click", closeSheets); });
     backdrop.addEventListener("click", closeSheets);
-    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !backdrop.hidden) closeSheets(); });
+    document.addEventListener("keydown", function (e) {
+      if (backdrop.hidden) return;
+      if (e.key === "Escape") { closeSheets(); return; }
+      if (e.key !== "Tab") return;
+      // Keep keyboard focus inside the open sheet (it is a modal dialog).
+      var sheet = document.querySelector(".sheet:not([hidden])");
+      if (!sheet) return;
+      var items = Array.prototype.filter.call(
+        sheet.querySelectorAll("button, input, textarea, a[href], [tabindex]:not([tabindex='-1'])"),
+        function (el) { return !el.disabled && el.offsetParent !== null; }
+      );
+      if (!items.length) return;
+      var first = items[0], last = items[items.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    });
+    // Pasted text is never kept when the page is left or hidden.
+    window.addEventListener("pagehide", function () { var ta = document.getElementById("paste-text"); if (ta) ta.value = ""; });
 
     // Paste a list: match each line to a program title.
     var candidates = boxes.map(function (b) {
       var title = b.dataset.title;
       var names = [norm(title), norm(title.replace(/\([^)]*\)/g, "")), norm(b.value.replace(/-/g, " "))];
+      // Earlier titles of renamed programs, so an old progress report still matches.
+      (b.dataset.former || "").split("\n").forEach(function (f) { if (f) names.push(norm(f)); });
       var paren = title.match(/\(([^)]*)\)/);
       if (paren) names.push(norm(paren[1]));
       return { slug: b.value, names: names.filter(Boolean) };
@@ -467,40 +488,35 @@
       });
       return loose.length === 1 ? loose[0].slug : null;
     }
+    // Pasted text can hold client details. Only matched program slugs are kept; every other line
+    // is dropped as soon as it is read, and the box is emptied even if something goes wrong.
     document.getElementById("paste-add").addEventListener("click", function () {
       var ta = document.getElementById("paste-text");
-      var lines = ta.value.split(/\r?\n/).map(function (l) { return l.trim(); }).filter(Boolean);
-      var added = 0, already = 0, missed = [];
-      lines.forEach(function (l) {
-        var slug = match(l);
-        if (!slug) missed.push(l);
-        else if (list.indexOf(slug) >= 0) already++;
-        else { list.push(slug); added++; }
-      });
-      save();
-      render();
       var out = document.getElementById("paste-result");
-      out.textContent = "";
-      var p = document.createElement("p");
-      p.textContent = "Added " + added + (added === 1 ? " program" : " programs") + (already ? " (" + already + " already in the report)" : "") + ".";
-      out.appendChild(p);
-      if (missed.length) {
-        var h = document.createElement("p");
-        h.className = "paste-missed-title";
-        h.textContent = "Not found (" + missed.length + "). Add these with Add programs, or request them:";
-        out.appendChild(h);
-        var ul = document.createElement("ul");
-        ul.className = "bullets";
-        missed.forEach(function (m) {
-          var li = document.createElement("li");
-          var span = document.createElement("span");
-          span.textContent = m;
-          li.appendChild(span);
-          ul.appendChild(li);
+      var added = 0, already = 0, missed = 0, failed = false;
+      try {
+        var lines = ta.value.split(/\r?\n/).map(function (l) { return l.trim(); }).filter(Boolean);
+        ta.value = "";
+        lines.forEach(function (l) {
+          var slug = match(l);
+          if (!slug) missed++;
+          else if (list.indexOf(slug) >= 0) already++;
+          else { list.push(slug); added++; }
         });
-        out.appendChild(ul);
+        lines = null;
+        save();
+        render();
+      } catch (e) {
+        failed = true;
+      } finally {
+        ta.value = "";
       }
-      ta.value = missed.join("\n");
+      out.textContent = failed
+        ? "Something went wrong. Nothing you pasted was kept. Try again or use Add programs."
+        : "Added " + added + (added === 1 ? " program" : " programs") +
+          (already ? " (" + already + " already in the report)" : "") + "." +
+          (missed ? " " + missed + (missed === 1 ? " line didn't" : " lines didn't") +
+            " match a program and " + (missed === 1 ? "was" : "were") + " discarded. Add those with Add programs, or request them." : "");
     });
 
     document.getElementById("report-clear").addEventListener("click", function () {

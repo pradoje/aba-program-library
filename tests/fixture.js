@@ -1,0 +1,67 @@
+// Builds a throwaway copy of the repository for tests, with only the programs a test names.
+// "Reviewed" programs made here are synthetic test fixtures in a temp folder: they never touch
+// programs/ and never stand for a real BCBA approval.
+
+import { cpSync, mkdtempSync, readFileSync, writeFileSync, symlinkSync, readdirSync, rmSync, statSync } from "node:fs";
+import { join, dirname } from "node:path";
+import { tmpdir } from "node:os";
+import { fileURLToPath } from "node:url";
+import { execFileSync, spawnSync } from "node:child_process";
+import { load as yamlLoad, dump as yamlDump } from "js-yaml";
+import { contentHash } from "../scripts/lib/review.js";
+
+export const REPO = join(dirname(fileURLToPath(import.meta.url)), "..");
+
+export function makeFixture(slugs) {
+  const root = mkdtempSync(join(tmpdir(), "aba-fixture-"));
+  for (const d of ["scripts", "schema", "templates", "website", "programs"]) cpSync(join(REPO, d), join(root, d), { recursive: true });
+  cpSync(join(REPO, "package.json"), join(root, "package.json"));
+  symlinkSync(join(REPO, "node_modules"), join(root, "node_modules"), "dir");
+  for (const domain of readdirSync(join(root, "programs"))) {
+    const dir = join(root, "programs", domain);
+    if (!statSync(dir).isDirectory()) continue;
+    for (const f of readdirSync(dir)) if (!slugs.includes(f.replace(/\.md$/, ""))) rmSync(join(dir, f));
+  }
+  return root;
+}
+
+export function programPath(root, slug) {
+  for (const domain of readdirSync(join(root, "programs"))) {
+    const f = join(root, "programs", domain, `${slug}.md`);
+    try { statSync(f); return f; } catch {}
+  }
+  throw new Error(`no program ${slug}`);
+}
+
+export function readProgram(root, slug) {
+  const text = readFileSync(programPath(root, slug), "utf8");
+  const m = text.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
+  return { data: yamlLoad(m[1]), body: m[2] };
+}
+
+export function writeProgram(root, slug, data, body) {
+  writeFileSync(programPath(root, slug), `---\n${yamlDump(data, { lineWidth: -1 })}---\n${body}`);
+}
+
+/// Turns a program into a synthetic "reviewed" fixture: removes ⚑ markers, labels the title as a
+/// test fixture and records the matching content hash.
+export function markSyntheticReviewed(root, slug) {
+  let { data, body } = readProgram(root, slug);
+  const strip = (v) => (typeof v === "string" ? v.replace(/ ?⚑/g, "") : Array.isArray(v) ? v.map(strip) : v && typeof v === "object" ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, strip(x)])) : v);
+  data = strip(data);
+  body = body.replace(/ ?⚑/g, "");
+  data.title = `Test fixture ${data.title}`;
+  data.status = "reviewed";
+  data.reviewedBy = "BCBA";
+  data.reviewedDate = "2000-01-01";
+  data.reviewedContentHash = contentHash(data, body);
+  writeProgram(root, slug, data, body);
+  return data;
+}
+
+export function run(root, script, args = []) {
+  const r = spawnSync(process.execPath, [join(root, "scripts", script), ...args], { cwd: root, encoding: "utf8" });
+  return { code: r.status, out: (r.stdout || "") + (r.stderr || "") };
+}
+
+export { execFileSync };

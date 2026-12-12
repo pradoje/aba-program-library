@@ -58,7 +58,7 @@ final class SimplifiedProtocolTests: XCTestCase {
         p.simplifiedProtocol = Self.sample
         let html = ProtocolDocument.html(for: p, exportDate: Date(), version: .simplified)
         for needle in ["Simplified protocol", "What you're teaching", "<h2>Steps</h2>", "<ol start=\"1\">",
-                       "Run under the supervision of a BCBA.", "BCBA review pending", "Sources", "McGee", "Reviewed by"] {
+                       "Run under the supervision of a BCBA.", "BCBA review pending", "Sources", "McGee", "Review status: BCBA review pending"] {
             XCTAssertTrue(html.contains(needle), "missing \(needle)")
         }
         XCTAssertFalse(html.contains("Prompting strategy"), "regular sections are not in the simplified PDF")

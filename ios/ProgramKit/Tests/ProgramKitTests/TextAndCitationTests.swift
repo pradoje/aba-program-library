@@ -103,7 +103,7 @@ final class ProtocolDocumentTests: XCTestCase {
         let html = ProtocolDocument.html(for: p, exportDate: date)
         for needle in ["Pronouns (Personal and Possessive)", "Run under the supervision of a BCBA.", "Teaching procedure",
                        "Prompting strategy", "Error correction", "Reinforcement", "Mastery criteria", "Generalization",
-                       "Sources", "https://doi.org/10.1002/bin.1685", "Reviewed by", "BCBA review pending", "<ol start=\"1\">"] {
+                       "Sources", "https://doi.org/10.1002/bin.1685", "Review status: BCBA review pending", "BCBA review pending", "<ol start=\"1\">"] {
             XCTAssertTrue(html.contains(needle), "missing \(needle)")
         }
         XCTAssertFalse(html.contains("VB-MAPP"), "assessment tags are not exported")

@@ -1,0 +1,88 @@
+// Website output: review status survives every view, placeholders never ship, renamed programs
+// stay findable under their old name and old link.
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync, existsSync } from "node:fs";
+import { join } from "node:path";
+import { makeFixture, markSyntheticReviewed, readProgram, writeProgram, run } from "./fixture.js";
+
+function build(root, drafts = true) {
+  const r = run(root, "build-site.js", drafts ? ["--include-drafts", "--out", "out"] : ["--out", "out"]);
+  return { ...r, read: (f) => readFileSync(join(root, "out", f), "utf8") };
+}
+
+test("report and program pages keep each program's own review status", () => {
+  const root = makeFixture(["handwashing", "using-toys-the-right-way"]);
+  markSyntheticReviewed(root, "handwashing");
+  const b = build(root);
+  assert.equal(b.code, 0, b.out);
+  const report = b.read("report.html");
+  const art = (slug) => report.slice(report.indexOf(`id="r-${slug}"`), report.indexOf("</article>", report.indexOf(`id="r-${slug}"`)));
+  const reviewed = art("handwashing");
+  const pending = art("using-toys-the-right-way");
+  assert.match(reviewed, /Status:<\/strong> BCBA reviewed \(version [^,]+, 2000-01-01\)/);
+  assert.doesNotMatch(reviewed, /review pending/);
+  assert.match(pending, /Status:<\/strong> Draft, BCBA review pending/);
+  for (const a of [reviewed, pending]) {
+    assert.match(a, /Version /);
+    assert.match(a, /Run under the supervision of a BCBA\./);
+    assert.match(a, /Safety and stopping:/);
+  }
+  assert.match(report, /latest content on this site/);
+
+  const page = b.read("programs/using-toys-the-right-way.html");
+  assert.match(page, /BCBA review pending/);
+  assert.doesNotMatch(page, /Reviewed by pending|Date pending/);
+  assert.doesNotMatch(b.read("programs/handwashing.html"), /review pending/);
+});
+
+test("the public build lists only reviewed programs", () => {
+  const root = makeFixture(["handwashing", "using-toys-the-right-way"]);
+  markSyntheticReviewed(root, "handwashing");
+  const b = build(root, false);
+  assert.equal(b.code, 0, b.out);
+  assert.ok(existsSync(join(root, "out/programs/handwashing.html")));
+  assert.ok(!existsSync(join(root, "out/programs/using-toys-the-right-way.html")));
+});
+
+test("earlier approvals are shown with the version they covered, never as current", () => {
+  const root = makeFixture(["accepting-no-and-waiting"]);
+  const b = build(root);
+  assert.equal(b.code, 0, b.out);
+  const page = b.read("programs/accepting-no-and-waiting.html");
+  assert.match(page, /BCBA review pending/);
+  assert.match(page, /Earlier reviews \(they do not cover this version\)/);
+  assert.match(page, /Version 1\.0: reviewed by BCBA on 2026-12-10/);
+});
+
+test("the build refuses to publish an unresolved placeholder", () => {
+  const root = makeFixture(["handwashing"]);
+  const { data, body } = readProgram(root, "handwashing");
+  writeProgram(root, "handwashing", data, body.replace("## Goal\n\n", "## Goal\n\n[PLACEHOLDER] "));
+  const b = build(root);
+  assert.notEqual(b.code, 0);
+  assert.match(b.out, /PLACEHOLDER/);
+});
+
+test("a renamed program keeps its id and link, and its old title still finds it", () => {
+  const root = makeFixture(["using-toys-the-right-way"]);
+  const { data } = readProgram(root, "using-toys-the-right-way");
+  assert.equal(data.id, "prog-using-toys-the-right-way-001");
+  assert.equal(data.title, "Exploring new ways to play");
+  assert.deepEqual(data.formerTitles, ["Using Toys the Right Way"]);
+  const b = build(root);
+  assert.equal(b.code, 0, b.out);
+  assert.match(b.read("programs/using-toys-the-right-way.html"), /<h1>Exploring new ways to play<\/h1>/);
+  assert.match(b.read("index.html"), /data-search="[^"]*Using Toys the Right Way/);
+  assert.match(b.read("report.html"), /data-former="Using Toys the Right Way"/);
+  const json = JSON.parse(b.read("programs.json"));
+  assert.deepEqual(json.programs[0].formerTitles, ["Using Toys the Right Way"]);
+});
+
+test("the Report page tells users what is shared and what pasted text is kept", () => {
+  const root = makeFixture(["handwashing"]);
+  const report = build(root).read("report.html");
+  assert.match(report, /Sharing sends a link with only the program names/);
+  assert.match(report, /Everything else you paste is discarded right away/);
+  assert.match(report, /textarea id="paste-text" aria-describedby="paste-help" autocomplete="off"/);
+});

@@ -49,7 +49,10 @@ struct ReviewedLine: View {
     let program: Program
 
     var body: some View {
-        MarkdownText("Reviewed by \(program.reviewedBy) · Date \(program.reviewedDate) · Version \(program.version)")
+        // A pending review shows its status, never "Reviewed by pending".
+        Text(program.status == .reviewed
+             ? "Review status: reviewed by \(program.reviewedBy) on \(program.reviewedDate). Covers version \(program.version)."
+             : "Review status: BCBA review pending. Version \(program.version).")
             .font(.footnote)
             .foregroundStyle(.secondary)
             .padding(.horizontal, 4)

@@ -77,6 +77,12 @@ export function parseProgram(file) {
     reviewedBy: String(data.reviewedBy),
     reviewedDate: String(data.reviewedDate),
     version: String(data.version),
+    // Earlier titles (so old links, saved lists and pasted names still find a renamed program)
+    // and earlier approvals, each tied to the version it covered. Left out when empty.
+    ...(data.formerTitles?.length ? { formerTitles: data.formerTitles.map(String) } : {}),
+    ...(data.reviewHistory?.length
+      ? { reviewHistory: data.reviewHistory.map((h) => ({ ...h, version: String(h.version), reviewedDate: String(h.reviewedDate) })) }
+      : {}),
     ...sections,
   };
 }

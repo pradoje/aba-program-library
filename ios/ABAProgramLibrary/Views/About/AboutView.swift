@@ -48,7 +48,7 @@ struct AboutScreen: View {
             }
 
             Section("Contact") {
-                MarkdownText("[PLACEHOLDER] contact email")
+                Text("Questions and corrections go through GitHub issues for now. Corrections are public: describe the protocol problem only and never include client details.")
             }
 
             Section {

@@ -1,0 +1,186 @@
+// Browser checks for the Report page and program pages, with synthetic data only.
+// Needs Playwright (not a project dependency): run with `node tests/browser/report-checks.mjs`
+// where Playwright and Chromium are installed. Prints one line per check and exits 1 on failure.
+
+import { createRequire } from "node:module";
+import { createServer } from "node:http";
+import { readFileSync, existsSync, mkdirSync } from "node:fs";
+import { join, extname } from "node:path";
+import { makeFixture, markSyntheticReviewed, run } from "../fixture.js";
+
+const require = createRequire(import.meta.url);
+let chromium;
+try { ({ chromium } = require("playwright")); } catch { console.log("SKIP: Playwright is not installed."); process.exit(0); }
+
+const SHOTS = process.env.SHOTS_DIR || null;
+const root = makeFixture(["handwashing", "using-toys-the-right-way", "accepting-no-and-waiting"]);
+markSyntheticReviewed(root, "handwashing");
+const b = run(root, "build-site.js", ["--include-drafts", "--out", "out"]);
+if (b.code) { console.error(b.out); process.exit(1); }
+const OUT = join(root, "out");
+
+const requests = [];
+const server = createServer((req, res) => {
+  requests.push(req.url);
+  const f = join(OUT, decodeURIComponent(req.url.split("?")[0]).replace(/\/$/, "/index.html"));
+  if (!existsSync(f)) { res.writeHead(404); return res.end(); }
+  const type = { ".html": "text/html", ".css": "text/css", ".js": "text/javascript", ".json": "application/json", ".svg": "image/svg+xml", ".png": "image/png" }[extname(f)] || "application/octet-stream";
+  res.writeHead(200, { "content-type": type });
+  res.end(readFileSync(f));
+}).listen(0);
+const BASE = `http://localhost:${server.address().port}/`;
+
+const CLIENT = "Jordan Fakeperson";
+const NOTE = "made-up note: 3 tantrums at recess";
+let failures = 0;
+const check = (name, ok, detail = "") => { console.log(`${ok ? "PASS" : "FAIL"}  ${name}${detail ? " — " + detail : ""}`); if (!ok) failures++; };
+
+const browser = await chromium.launch();
+try {
+  // ---------- Paste privacy ----------
+  const ctx = await browser.newContext();
+  const page = await ctx.newPage();
+  const outbound = [];
+  page.on("request", (r) => { if (!r.url().startsWith(BASE)) outbound.push(r.url()); });
+  await page.goto(BASE + "report.html");
+  await page.click('[data-open="paste"]');
+  await page.fill("#paste-text", [CLIENT, NOTE, "Handwashing", "Using Toys the Right Way"].join("\n"));
+  const reqBefore = requests.length;
+  await page.click("#paste-add");
+  const stored = await page.evaluate(() => JSON.stringify(Object.assign({}, localStorage)) + JSON.stringify(Object.assign({}, sessionStorage)));
+  const ta = await page.inputValue("#paste-text");
+  const result = await page.textContent("#paste-result");
+  const html = await page.content();
+  const list = await page.evaluate(() => JSON.parse(localStorage.getItem("aba.report")));
+  check("paste keeps only matched programs (old title matched)", JSON.stringify(list) === '["handwashing","using-toys-the-right-way"]', JSON.stringify(list));
+  check("pasted client text not in browser storage", !stored.includes("Fakeperson") && !stored.includes("tantrum"));
+  check("paste box emptied", ta === "");
+  check("unmatched text not echoed on the page", !html.includes("Fakeperson") && !html.includes("tantrum"), result);
+  check("result tells how many lines were discarded", /2 lines didn't match a program and were discarded/.test(result), result);
+  check("paste sent no network requests", requests.length === reqBefore && outbound.length === 0, outbound.join(", "));
+
+  await page.keyboard.press("Escape");
+  const share = await page.evaluate(() => {
+    let url = null;
+    const orig = navigator.clipboard && navigator.clipboard.writeText;
+    return new Promise((resolve) => {
+      if (navigator.clipboard) navigator.clipboard.writeText = (t) => { url = t; resolve(url); return Promise.resolve(); };
+      document.querySelector("[data-share-toggle]").click();
+      document.querySelector("[data-copy-link]").click();
+      setTimeout(() => resolve(url), 500);
+    });
+  });
+  check("share link carries only program slugs", !!share && /report\.html\?p=handwashing,using-toys-the-right-way$/.test(share) && !/Fakeperson|tantrum/i.test(share), share);
+
+  // Error path: saving throws, nothing is kept.
+  await page.keyboard.press("Escape");
+  await page.click('[data-open="paste"]');
+  await page.evaluate(() => { const s = Storage.prototype.setItem; Storage.prototype.setItem = function () { throw new Error("boom"); }; window.__restore = () => (Storage.prototype.setItem = s); });
+  await page.fill("#paste-text", CLIENT + "\nMatching");
+  await page.click("#paste-add");
+  const ta2 = await page.inputValue("#paste-text");
+  const stored2 = await page.evaluate(() => { window.__restore(); return JSON.stringify(Object.assign({}, localStorage)); });
+  check("error path: paste box emptied and client text not stored", ta2 === "" && !stored2.includes("Fakeperson"));
+  await page.keyboard.press("Escape");
+
+  // Reload: still only slugs.
+  await page.reload();
+  check("after reload, no client text anywhere on the page", !(await page.content()).includes("Fakeperson"));
+
+  // Report contents: each program shows title, version and status in text.
+  const articles = await page.$$eval(".report-program:not([hidden])", (as) => as.map((a) => a.innerText));
+  check("two programs shown", articles.length === 2);
+  check("reviewed fixture shows reviewed status in words", /Status: BCBA reviewed \(version/.test(articles[0]));
+  check("pending program shows pending status in words", /Status: Draft, BCBA review pending/.test(articles[1]));
+  check("each program shows the supervision line and safety note", articles.every((a) => /Run under the supervision of a BCBA\./.test(a) && /Safety and stopping:/.test(a)));
+  check("renamed program shows its new title", /Exploring new ways to play/.test(articles[1]));
+
+  // Print preview (print media): status survives in black text.
+  await page.emulateMedia({ media: "print" });
+  const printText = await page.evaluate(() => document.body.innerText);
+  check("print keeps both review statuses", /BCBA reviewed \(version/.test(printText) && /Draft, BCBA review pending/.test(printText));
+  if (SHOTS) { mkdirSync(SHOTS, { recursive: true }); await page.pdf({ path: join(SHOTS, "report-print.pdf") }); }
+  await page.emulateMedia({ media: "screen" });
+
+  // Decorative bullets out of the accessibility tree.
+  await page.goto(BASE + "report.html");
+  const snap = await page.locator("body").ariaSnapshot();
+  check("no decorative '•' in the accessibility tree", !snap.includes("•"));
+
+  // ---------- Fresh session: shared link and old saved entry ----------
+  const ctx2 = await browser.newContext();
+  const p2 = await ctx2.newPage();
+  await p2.goto(share);
+  const l2 = await p2.evaluate(() => JSON.parse(localStorage.getItem("aba.report") || "[]"));
+  check("shared link reopens the same list in a fresh session", JSON.stringify(l2) === '["handwashing","using-toys-the-right-way"]');
+  check("reopened link shows statuses", /Draft, BCBA review pending/.test(await p2.evaluate(() => document.body.innerText)));
+  const ctx3 = await browser.newContext();
+  const p3 = await ctx3.newPage();
+  await p3.goto(BASE + "report.html");
+  await p3.evaluate(() => { localStorage.setItem("aba.report", '["using-toys-the-right-way"]'); localStorage.setItem("aba.saved", '["using-toys-the-right-way"]'); });
+  await p3.reload();
+  check("old saved Report entry opens the renamed program", /Exploring new ways to play/.test(await p3.locator(".report-program:not([hidden])").innerText()));
+  await p3.goto(BASE + "saved.html");
+  check("old bookmark shows the renamed program", /Exploring new ways to play/.test(await p3.evaluate(() => document.body.innerText)));
+  await p3.goto(BASE + "report.html?p=using-toys-the-right-way");
+  check("old share link for the renamed program works", /Exploring new ways to play/.test(await p3.locator(".report-program:not([hidden])").innerText()));
+  await p3.goto(BASE + "index.html?q=" + encodeURIComponent("using toys the right way"));
+  const visible = await p3.$$eval(".program-card", (cs) => cs.filter((c) => !c.hidden && c.offsetParent).map((c) => c.dataset.slug));
+  check("searching the old title finds the renamed program", visible.includes("using-toys-the-right-way"), visible.join(","));
+
+  // ---------- Keyboard ----------
+  const k = await (await browser.newContext()).newPage();
+  await k.goto(BASE + "index.html");
+  await k.focus("#q");
+  await k.keyboard.type("wash");
+  const label = await k.textContent("#result-label");
+  check("keyboard search updates the announced result count", /1 program/.test(label), label);
+  await k.goto(BASE + "programs/using-toys-the-right-way.html");
+  await k.focus("#tab-protocol");
+  await k.keyboard.press("ArrowRight");
+  const sel1 = await k.evaluate(() => document.activeElement.id + ":" + document.activeElement.getAttribute("aria-selected"));
+  await k.keyboard.press("ArrowRight");
+  const sel2 = await k.evaluate(() => document.activeElement.id + ":" + document.activeElement.getAttribute("aria-selected"));
+  check("arrow keys move Protocol → Simplified → Sources", sel1 === "tab-simplified:true" && sel2 === "tab-sources:true", sel1 + " " + sel2);
+  const pending = await k.evaluate(() => document.body.innerText);
+  check("program page says review pending and never 'Reviewed by pending'", /BCBA review pending/.test(pending) && !/Reviewed by pending/.test(pending));
+  await k.goto(BASE + "report.html");
+  const opener = k.locator('[data-open="picker"]');
+  await opener.focus();
+  await k.keyboard.press("Enter");
+  const inSheet = await k.evaluate(() => document.activeElement.id);
+  check("opening the picker moves focus to its search", inSheet === "picker-q", inSheet);
+  await k.keyboard.type("handwash");
+  for (let i = 0; i < 40; i++) {
+    await k.keyboard.press("Tab");
+    if (await k.evaluate(() => document.activeElement.type === "checkbox" && !document.activeElement.closest("[hidden]"))) break;
+  }
+  await k.keyboard.press("Space");
+  const added = await k.evaluate(() => JSON.parse(localStorage.getItem("aba.report") || "[]"));
+  check("keyboard adds a program from the picker", added.includes("handwashing"), JSON.stringify(added));
+  let escaped = true;
+  for (let i = 0; i < 30; i++) {
+    await k.keyboard.press("Tab");
+    if (!(await k.evaluate(() => !!document.activeElement.closest("#picker")))) { escaped = false; break; }
+  }
+  check("focus stays inside the open picker", escaped);
+  await k.keyboard.press("Escape");
+  const back = await k.evaluate(() => [document.getElementById("picker").hidden, document.activeElement.dataset.open]);
+  check("Escape closes the picker and returns focus to its button", back[0] === true && back[1] === "picker", JSON.stringify(back));
+  const ring = await k.evaluate(() => getComputedStyle(document.activeElement).outlineStyle);
+  check("focused button has a visible focus ring", ring !== "none", ring);
+
+  // ---------- Narrow phone ----------
+  const phone = await (await browser.newContext({ viewport: { width: 320, height: 640 } })).newPage();
+  for (const path of ["index.html", "report.html?p=handwashing,using-toys-the-right-way", "programs/using-toys-the-right-way.html", "about.html"]) {
+    await phone.goto(BASE + path);
+    const overflow = await phone.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+    check(`no sideways scrolling at 320 px: ${path}`, overflow <= 1, `${overflow}px`);
+    if (SHOTS) await phone.screenshot({ path: join(SHOTS, `phone-${path.split("?")[0].replace(/\W+/g, "-")}.png`), fullPage: false });
+  }
+} finally {
+  await browser.close();
+  server.close();
+}
+console.log(failures ? `${failures} check(s) failed.` : "All browser checks passed.");
+process.exit(failures ? 1 : 0);

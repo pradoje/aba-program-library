@@ -153,7 +153,10 @@ public enum ProtocolDocument {
 
     private static func footer(_ p: Program, date: String, note: String? = nil) -> String {
         var body = ""
-        body += "<p class=\"footer\">Reviewed by \(InlineMarkdown.html(p.reviewedBy)) · Date \(InlineMarkdown.html(p.reviewedDate)) · Version \(e(p.version)) · Exported \(e(date))<br>"
+        let review = p.status == .reviewed
+            ? "Review status: reviewed by \(e(p.reviewedBy)) on \(e(p.reviewedDate)), covers version \(e(p.version))"
+            : "Review status: BCBA review pending · Version \(e(p.version))"
+        body += "<p class=\"footer\">\(review) · Exported \(e(date))<br>"
         if let note { body += "\(e(note)) " }
         body += "Original summary of published research. No article text is reproduced. \(e(Program.supervisionDisclaimer))</p>"
         return body

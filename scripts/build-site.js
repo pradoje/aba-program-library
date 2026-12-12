@@ -13,10 +13,11 @@
 // The site also publishes programs.json (same format as the app's bundled copy) so the app
 // can check it for updates later.
 
-import { writeFileSync, mkdirSync, rmSync, cpSync } from "node:fs";
+import { writeFileSync, mkdirSync, rmSync, cpSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { createHash } from "node:crypto";
 import { ROOT, DOMAIN_ORDER, loadPrograms } from "./lib/programs.js";
+import { PLACEHOLDER_RE } from "./lib/review.js";
 
 const args = process.argv.slice(2);
 const INCLUDE_DRAFTS = args.includes("--include-drafts");
@@ -193,6 +194,20 @@ const reviewBadge = (p) =>
     ? `<span class="badge badge-reviewed">${ICON.seal}BCBA reviewed</span>`
     : `<span class="badge badge-pending">${ICON.clock}BCBA review pending</span>`;
 
+/// Review record shown under the protocol. A pending review never shows "Reviewed by pending";
+/// earlier approvals are listed with the version they covered.
+function reviewRecord(p) {
+  const now = isReviewed(p)
+    ? `Reviewed by ${esc(p.reviewedBy)} on ${esc(p.reviewedDate)}. Covers version ${esc(p.version)}.`
+    : `Version ${esc(p.version)}. BCBA review pending.`;
+  const history = (p.reviewHistory || [])
+    .map((h) => `<li>Version ${esc(h.version)}: reviewed by ${esc(h.reviewedBy)} on ${esc(h.reviewedDate)}.${h.note ? " " + esc(h.note) : ""}</li>`)
+    .join("");
+  return `<div class="reviewed-line"><p><strong>Review status:</strong> ${now}</p>${
+    history ? `<p>Earlier reviews (they do not cover this version):</p><ul class="history">${history}</ul>` : ""
+  }</div>`;
+}
+
 const studies = (p) => `<span class="studies">${ICON.book}${studiesLabel(p)}</span>`;
 
 const bookmarkButton = (p) =>
@@ -201,7 +216,7 @@ const bookmarkButton = (p) =>
 const programHref = (p, base) => `${base}programs/${p.slug}.html`;
 
 function searchText(p) {
-  return [p.title, p.summary, p.domain, p.subsection, ...p.skillType, ...p.targets].join(" \n ");
+  return [p.title, ...(p.formerTitles || []), p.summary, p.domain, p.subsection, ...p.skillType, ...p.targets].join(" \n ");
 }
 
 /// Result card used on Search and Saved (ProgramCard in the app).
@@ -375,6 +390,9 @@ function aboutPage(programs, contentVersion) {
   const body = `
 <div class="grouped-card accent-row">${ICON.shield}<strong>Run under the supervision of a BCBA.</strong></div>
 
+<h2 class="group-header">Who this library is for</h2>
+<div class="grouped-card"><p>Behavior analysts (BCBAs and BCaBAs), the behavior technicians they supervise, and caregivers working with a BCBA. Each program has a regular protocol for supervisors and a plain-language simplified protocol for technicians. It is not a self-guided treatment plan.</p></div>
+
 <h2 class="group-header">Disclaimer</h2>
 <div class="grouped-card"><p>Protocols summarize published research for trained practitioners. They are a starting point, not a substitute for individualized assessment and clinical judgment.</p></div>
 
@@ -382,8 +400,10 @@ function aboutPage(programs, contentVersion) {
 <div class="grouped-card">${bulletList([
     "Every protocol is an original, plain-language summary. No journal articles or passages are included on this site.",
     "Every source links to its DOI, PubMed or publisher page.",
-    "A BCBA reviews each protocol before it is published; the reviewer and date appear on the protocol.",
-    "Programs marked **BCBA review pending** are drafts. Their wording can still change.",
+    "A BCBA review covers one version of a program: its regular protocol, its simplified protocol and its sources. It checks that the steps are safe, match the cited research, and mark the decisions a supervising BCBA must make for each learner. It is not a review of any individual learner's plan.",
+    "If a reviewed program's content changes, its review no longer applies and it is marked **BCBA review pending** again until a BCBA reviews the new version. Earlier reviews stay listed with the version they covered.",
+    "Programs marked **BCBA review pending** are drafts. Their wording can still change. Items marked ⚑ are clinical decisions waiting for BCBA approval.",
+    `Reviewed programs on this site right now: ${programs.filter(isReviewed).length} of ${programs.length}.`,
   ])}</div>
 
 <h2 class="group-header">For BCBAs</h2>
@@ -400,11 +420,11 @@ function aboutPage(programs, contentVersion) {
 <div class="grouped-card">${bulletList([
     `Every program is a Markdown file on GitHub. Use **Suggest an edit** on any program, or read the [contributing guide](${REPO_URL}/blob/main/CONTRIBUTING.md).`,
     "Need a program that isn't here? [Request a program](request.html).",
-    `Found a mistake? [Report a correction](${REPO_URL}/issues/new?template=correction.md).`,
+    `Found a mistake? [Report a correction](${REPO_URL}/issues/new?template=correction.md). Corrections are public. Describe the problem with the protocol only. Never include a client's name, initials, age, location, school, diagnosis details, photos or session notes.`,
   ])}</div>
 
 <h2 class="group-header">Contact</h2>
-<div class="grouped-card"><p>${inline("[PLACEHOLDER] contact email")}</p></div>
+<div class="grouped-card"><p>Questions and corrections go through <a href="${REPO_URL}/issues">GitHub issues</a> for now (a GitHub account is needed to post). Please don't send client details.</p></div>
 
 <p class="group-footer center">${programs.length} programs · content ${esc(contentVersion)} · <a href="programs.json">programs.json</a></p>`;
   return page({
@@ -512,7 +532,7 @@ function programParts(p, prefix = "") {
 
   const draftBanner = isReviewed(p)
     ? ""
-    : `<div class="draft-banner" role="note">${ICON.clock}<div><strong>Draft · BCBA review pending</strong><br>This protocol has not been reviewed by a BCBA yet. Highlighted items are still open. Wording may change.</div></div>`;
+    : `<div class="draft-banner" role="note">${ICON.clock}<div><strong>Draft · BCBA review pending</strong><br>This version has not been reviewed by a BCBA yet. Wording may change. Items marked ⚑ are clinical decisions still waiting for BCBA approval.</div></div>`;
 
   const sectionTitles = ["Goal", "Prerequisites", "Materials", "Teaching procedure", "Prompting strategy",
     "Error correction", "Reinforcement", "Mastery criteria", "Generalization", "Example targets"];
@@ -555,7 +575,7 @@ function programParts(p, prefix = "") {
   return { tags, draftBanner, sectionTitles, protocol, simplified, simplifiedTitles, sources };
 }
 
-function reportPage(programs) {
+function reportPage(programs, contentVersion) {
   const sorted = [...programs].sort((a, b) => a.title.localeCompare(b.title, "en"));
   const picker = DOMAIN_ORDER.map((domain) => {
     const inDomain = sorted.filter((p) => p.domain === domain);
@@ -563,7 +583,7 @@ function reportPage(programs) {
     return `<h3 class="group-header">${esc(domain)}</h3><ul class="grouped">${inDomain
       .map(
         (p) => `<li class="pick" data-search="${esc(searchText(p))}"><label class="check-row">
-  <input type="checkbox" value="${esc(p.slug)}" data-title="${esc(p.title)}" data-meta="${esc([p.subsection, skillsLabel(p)].filter(Boolean).join(" · "))}">
+  <input type="checkbox" value="${esc(p.slug)}" data-title="${esc(p.title)}" data-former="${esc((p.formerTitles || []).join("\n"))}" data-status="${isReviewed(p) ? "reviewed" : "pending"}" data-meta="${esc([p.subsection, skillsLabel(p)].filter(Boolean).join(" · "))}">
   <span class="row-text"><span class="row-title">${esc(p.title)}</span><span class="row-sub">${esc(metaLine(p))}</span></span>
 </label></li>`
       )
@@ -582,20 +602,22 @@ function reportPage(programs) {
   <h2>${esc(p.title)}</h2>
   <p class="meta">${esc(metaLine(p))}</p>
   ${tags}
-  <p class="badges">${reviewBadge(p)}<span class="version">v${esc(p.version)}</span>${studies(p)}</p>
+  <p class="badges">${reviewBadge(p)}<span class="version">Version ${esc(p.version)}</span>${studies(p)}</p>
+  <p class="status-text"><strong>Status:</strong> ${isReviewed(p) ? `BCBA reviewed (version ${esc(p.version)}, ${esc(p.reviewedDate)})` : `Draft, BCBA review pending (version ${esc(p.version)})`}</p>
   ${draftBanner}
   <p class="summary">${inline(p.summary)}</p>
   <p class="disclaimer">${ICON.shield}<span>${esc(p.disclaimer)}</span></p>
+  <p class="safety-note"><strong>Safety and stopping:</strong> Follow this program's steps for when to stop, when the learner says no or is upset, and when to tell the BCBA. They are in Error correction (regular protocol) and "If they get it wrong or don't respond" (simplified protocol), both included below.</p>
 </header>
 <div class="panel${p.simplifiedProtocol ? " version-regular" : ""}">
 ${fallback}
 ${protocol}
-<p class="reviewed-line">${inline(`Reviewed by ${p.reviewedBy} · Date ${p.reviewedDate} · Version ${p.version}`)}</p>
+${reviewRecord(p)}
 </div>
 ${p.simplifiedProtocol ? `<div class="panel version-simplified">
 <h3 class="print-only">Simplified protocol</h3>
 ${simplified}
-<p class="reviewed-line">${inline(`Reviewed by ${p.reviewedBy} · Date ${p.reviewedDate} · Version ${p.version}`)}</p>
+${reviewRecord(p)}
 </div>` : ""}
 <details class="report-sources"><summary>Sources · ${esc(studiesLabel(p))}</summary><div class="panel">${sources}</div></details>
 <p class="report-open"><a href="${programHref(p, "")}">Open the program page ›</a></p>
@@ -611,7 +633,7 @@ ${simplified}
   <span class="toolbar-spacer"></span>
   ${shareMenu()}
 </div>
-<p class="fine report-note">Only program names are kept, in this browser. Don't add client names or details.</p>
+<p class="fine report-note" id="share-note">Sharing sends a link with only the program names in this list. Anyone who opens it sees the latest version of each program on this site when they open it, with its version number and review status. Nothing about a client is in the link. Your list is kept only in this browser. Don't add client names or details.</p>
 
 <div class="import-banner" id="report-import" role="alert" hidden>
   <p id="report-import-text"></p>
@@ -626,6 +648,7 @@ ${simplified}
 
 <section id="report-contents" hidden>
   <h2 class="group-header">In this report · <span id="report-count"></span></h2>
+  <p class="fine">Shows the latest content on this site (content ${esc(contentVersion)}). Each program shows the version and review status you are seeing.</p>
   <ol class="grouped report-list" id="report-list"></ol>
   <p class="report-clear"><button type="button" class="link-button danger" id="report-clear">Clear list</button></p>
 </section>
@@ -642,8 +665,8 @@ ${articles}
 </div>
 <div class="sheet" id="paste" role="dialog" aria-modal="true" aria-labelledby="paste-title" hidden>
   <div class="sheet-head"><h2 id="paste-title">Paste a list</h2><button type="button" class="link-button strong" data-close>Done</button></div>
-  <p class="fine">One program per line, for example copied from a progress report. Numbers and bullets are fine.</p>
-  <label class="field"><span class="sr-only">Program names</span><textarea id="paste-text" rows="8" placeholder="Requesting favorite items&#10;Handwashing&#10;Matching"></textarea></label>
+  <p class="fine" id="paste-help">One program per line, for example copied from a progress report. Numbers and bullets are fine. Only lines that match a program are kept, as program names. Everything else you paste is discarded right away: it is not saved, not put in links and not sent anywhere.</p>
+  <label class="field"><span class="sr-only">Program names</span><textarea id="paste-text" aria-describedby="paste-help" autocomplete="off" spellcheck="false" rows="8" placeholder="Requesting favorite items&#10;Handwashing&#10;Matching"></textarea></label>
   <button type="button" class="primary-button" id="paste-add">Add to report</button>
   <p id="paste-result" aria-live="polite"></p>
 </div>`;
@@ -664,7 +687,7 @@ function programPage(p) {
 
   const { tags, draftBanner, sectionTitles, protocol, simplified, simplifiedTitles, sources } = programParts(p);
 
-  const reviewed = `<p class="reviewed-line">${inline(`Reviewed by ${p.reviewedBy} · Date ${p.reviewedDate} · Version ${p.version}`)}</p>`;
+  const reviewed = reviewRecord(p);
 
   const navBar = `<div class="nav-bar">
   <a class="back" href="${base}index.html">${ICON.chevronLeft}<span>Programs</span></a>
@@ -766,7 +789,7 @@ writeFileSync(join(OUT, ".nojekyll"), "");
 writeFileSync(join(OUT, "index.html"), searchPage(programs));
 writeFileSync(join(OUT, "browse.html"), browsePage(programs));
 writeFileSync(join(OUT, "saved.html"), savedPage(programs));
-writeFileSync(join(OUT, "report.html"), reportPage(programs));
+writeFileSync(join(OUT, "report.html"), reportPage(programs, contentVersion));
 writeFileSync(join(OUT, "about.html"), aboutPage(programs, contentVersion));
 writeFileSync(join(OUT, "request.html"), requestPage());
 for (const p of programs) writeFileSync(join(OUT, "programs", `${p.slug}.html`), programPage(p));
@@ -786,6 +809,21 @@ writeFileSync(
     body: `<div class="unavailable">${ICON.search}<h2>This page doesn't exist</h2><p><a href="/${REPO.split("/")[1]}/index.html">Search all programs</a></p></div>`,
   })
 );
+
+// Unresolved template placeholders must never reach a published page (validate.js checks the
+// sources; this checks what was actually written, including text that comes from this script).
+const leaks = [];
+(function scan(dir) {
+  for (const name of readdirSync(dir)) {
+    const f = join(dir, name);
+    if (statSync(f).isDirectory()) scan(f);
+    else if (/\.(html|json)$/.test(name) && PLACEHOLDER_RE.test(readFileSync(f, "utf8"))) leaks.push(f.replace(OUT + "/", ""));
+  }
+})(OUT);
+if (leaks.length) {
+  console.error(`Unresolved [PLACEHOLDER] or [REVIEW] marker in: ${leaks.join(", ")}`);
+  process.exit(1);
+}
 
 const drafts = programs.filter((p) => !isReviewed(p)).length;
 console.log(

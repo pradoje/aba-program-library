@@ -441,7 +441,8 @@ h2.group-header { margin-top: 24px; }
 .section p + p, .section p + ul, .section ul + p, .section ol + p, .section p + ol { margin-top: 10px; }
 .bullets { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
 .bullets li { display: flex; gap: 8px; }
-.bullets li::before { content: "•"; color: var(--secondary); }
+/* Decorative bullet: the "/ ''" alt text keeps it out of the accessibility tree. */
+.bullets li::before { content: "•"; content: "•" / ""; color: var(--secondary); }
 .steps { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
 .steps li { display: flex; gap: 10px; align-items: baseline; }
 .step-num {
@@ -462,6 +463,13 @@ h2.group-header { margin-top: 24px; }
 .tags-card .chip-flow { gap: 6px; }
 .pill { font-size: 15px; padding: 5px 10px; border-radius: 999px; background: var(--fill); }
 .reviewed-line { font-size: 13px; color: var(--secondary); padding: 0 4px; }
+.reviewed-line p { margin: 4px 0; }
+.reviewed-line .history { margin: 4px 0 0; padding-left: 18px; }
+.status-text, .safety-note { font-size: 14px; margin: 6px 0; }
+.safety-note { border-left: 3px solid currentColor; padding-left: 8px; }
+@media print {
+  .status-text, .safety-note, .reviewed-line { color: #000; }
+}
 
 .source { display: flex; flex-direction: column; gap: 8px; }
 .source-top { display: flex; justify-content: space-between; align-items: center; }
