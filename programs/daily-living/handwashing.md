@@ -1,0 +1,186 @@
+---
+id: prog-handwashing-001
+title: Handwashing
+slug: handwashing
+domain: Daily Living
+subsection: Hygiene
+skillType:
+- Self-care
+assessmentTags:
+- tool: Vineland-3
+  domain: Daily Living Skills
+  subdomain: Personal
+summary: Teaches the learner to wash and dry their hands on their own, using a step-by-step task analysis, prompts that fade, and optional video or picture models.
+disclaimer: Run under the supervision of a BCBA.
+prerequisites:
+- Can stand at a sink (with a step stool if needed) for a minute or two
+- Tolerates water and soap on hands ⚑
+- Basic hand use (grasp, pump soap, rub hands together); imitates simple actions ⚑ (Griffen et al., 2024 thought missing imitation and fine motor skills may explain why some children made little progress)
+materials:
+- Sink reachable by the learner (step stool if needed)
+- Soap (pump or bar) and towel or paper towels
+- Written task analysis for this learner
+- "Optional: picture sequence of the steps or a short video model on a tablet"
+- Data sheet (step-by-step task analysis), pen or app
+- Reinforcers identified by a recent preference assessment
+masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: each step counts as mastered after 2 consecutive independent trials (Preas & Mathews, 2021, forward chaining); the whole routine is mastered at 100% of steps independent on 3 consecutive opportunities (the child criterion in Griffen et al., 2024), then confirmed at a second sink and with a second adult."
+targets:
+- Turn on the water
+- Wet hands
+- Get soap (pump or press dispenser)
+- Rub hands together (front, back, between fingers) for about 20 s ⚑
+- Rinse hands
+- Turn off the water
+- Dry hands with a towel
+- Throw paper towel away or hang up towel
+sources:
+- authors: Campbell, J. E., Morgan, M., Barnett, V., & Spreat, S.
+  year: 2015
+  title: Handheld devices and video modeling to enhance the learning of self-help skills in adolescents with autism spectrum disorder
+  journal: "OTJR: Occupation, Participation and Health"
+  volume: "35"
+  issue: "2"
+  pages: 95–100
+  doi: 10.1177/1539449215570040
+  pmid: "26460472"
+  url: "https://pubmed.ncbi.nlm.nih.gov/26460472/"
+  role: Primary study
+  summary: Three adolescents with autism watched a handwashing video model on a handheld player; the results suggested video modeling improved their learning of the handwashing routine.
+- authors: Griffen, B., Lorah, E. R., Caldwell, N., Hantula, D. A., Nosek, J., Tincani, M., & Lemley, S.
+  year: 2024
+  title: The effects of artificial intelligence on implementors' fidelity of instructional strategies during handwashing acquisition in children with autism
+  journal: Journal of Developmental and Physical Disabilities
+  volume: "36"
+  issue: "5"
+  pages: 793–819
+  doi: 10.1007/s10882-023-09937-1
+  pmid: "39280780"
+  pmcid: PMC11399164
+  url: "https://pubmed.ncbi.nlm.nih.gov/39280780/"
+  role: Primary study
+  summary: Four RBTs taught an 11-step handwashing routine to 5–6-year-olds with autism at natural times (1–4 times a day) using total task chaining, a 3-s wait and least-to-most prompts. A tablet job aid raised staff accuracy to over 90%, but only one child mastered the routine; the authors point to missing prerequisite skills, too few practice opportunities, unplanned reinforcement and not switching prompts when progress stalled.
+- authors: Preas, E. J., & Mathews, T. L.
+  year: 2021
+  title: Evaluation of caregiver training procedures to teach activities of daily living skills
+  journal: Behavior Analysis in Practice
+  volume: "14"
+  issue: "4"
+  pages: 958–973
+  doi: 10.1007/s40617-020-00513-z
+  pmid: "34868809"
+  pmcid: PMC8586411
+  url: "https://pubmed.ncbi.nlm.nih.gov/34868809/"
+  role: Primary study
+  summary: Eight parents of 3–5-year-olds with autism learned to teach a 10-step handwashing routine with forward chaining, a 2-s prompt delay, most-to-least prompting on the step being taught, guided completion of the remaining steps and a preferred toy only when the taught step was independent. Both live feedback and behavioral skills training got parents to accurate teaching that held up at home and over time; the paper reports caregiver accuracy rather than child progress.
+status: draft
+reviewedBy: "[PLACEHOLDER]"
+reviewedDate: "[PLACEHOLDER]"
+version: "0.1"
+---
+
+> **Run under the supervision of a BCBA.**
+
+## Goal
+
+The learner will wash and dry their hands on their own at natural times (after toileting, before meals, when hands are dirty), across different sinks, people and settings.
+
+## Teaching procedure
+
+1. **Write a task analysis** of about 10–11 steps for this learner (see Targets), adjusted to the sinks they use most. Both studies built theirs from published handwashing steps (Griffen et al., 2024 used CDC guidance).
+2. **Baseline.** At a natural time, give the instruction ("Wash your hands") and let the learner do as much as they can with no prompts or rewards. End the probe after about 30 s of no response or off-task behavior (Preas & Mathews, 2021) ⚑. Record each step as independent or not. Run at least 3 baseline probes.
+3. **Find preferred items** with a short preference assessment and keep the top choices nearby for the end of the routine.
+4. **Choose a chaining method** ⚑:
+   - **Total task chaining** (prompt every step each time), as in Griffen et al. (2024).
+   - **Forward chaining** (Preas & Mathews, 2021): steps the learner already does on their own are "mastered" steps; the first step they cannot do is the **training step**; the adult guides the learner through every later step. When the training step is independent on 2 consecutive trials, the next step becomes the training step.
+5. **Optional model.** Show a short video or picture sequence of the steps right before washing (Campbell et al., 2015) ⚑.
+6. **Run the routine at natural times**, several times a day. Each run is one trial. Make sure everyone who helps the learner wash (home and school) uses the same steps and prompts, because Griffen et al. (2024) suspected inconsistent help between sessions slowed learning.
+7. **Get attention, then give the instruction** ("Wash your hands") once the learner is looking at you or oriented to the sink.
+8. **Prompt each step** as needed (see Prompting strategy) and record the prompt level for each step.
+9. **Reinforce** as described below.
+10. **Review data every few sessions.** If there is no progress after 3–4 sessions, change something (for example switch prompt order, add model prompts, check prerequisites or strengthen reinforcement) instead of continuing as is (Griffen et al., 2024) ⚑.
+11. **Fade supports.** Remove the picture sequence or video once steps are independent ⚑.
+
+## Prompting strategy
+
+Pick one prompt plan and write it down so every adult runs it the same way ⚑:
+- **Least-to-most with a 3-s wait** (Griffen et al., 2024): wait 3 s; if the learner has not started the step, give a gestural prompt (point to the faucet, soap), then partial physical, then full physical, until the step is done.
+- **Most-to-least with a 2-s delay** (Preas & Mathews, 2021): on the training step, wait 2 s, then guide the learner hand-over-hand. Once the step is mastered, fade the prompt to a gesture. On steps the learner already knows, wait 2 s, then gesture, then physical if needed. Guide the learner hand-over-hand through the steps not yet taught.
+Griffen et al. (2024) found least-to-most worked for only one of four children and suggest trying most-to-least or model prompts when a learner is not progressing ⚑.
+
+## Error correction
+
+1. If the learner skips a step, does it wrong, or does not start within the wait time, prompt right away at the next level for that step, before they move on.
+2. Continue the routine from that step.
+3. For a prompted training step, finish the routine with guidance but hold back praise and the preferred item (see Reinforcement).
+4. If the same step is missed often, teach it separately or use a more intrusive prompt first for that step ⚑.
+
+## Reinforcement
+
+- **Right after an independent training step:** short, specific praise ("Nice rubbing with soap!") (Preas & Mathews, 2021).
+- **At the end of the routine:** praise plus a preferred toy or activity, but only if the training step was done independently; give neither for a prompted training step ⚑.
+- In total task chaining, praise each independent step briefly and give a preferred item at the end.
+- Check that praise actually works as a reinforcer for this learner; Griffen et al. (2024) note that unplanned praise may have been too weak for some children ⚑.
+- Thin reinforcement to natural consequences (eating, going to play) as the skill becomes fluent ⚑.
+
+## Generalization
+
+- Different sinks (home, school, public restrooms, kitchen sink); Preas & Mathews (2021) checked at home or in a community bathroom
+- Different faucets (handles, levers, motion-sensor), soap types and dryers (towel, paper, air dryer)
+- Different adults giving the instruction, then no instruction (washing at natural times)
+- Caregivers trained to run the same steps (live feedback or behavioral skills training both worked in Preas & Mathews, 2021)
+- Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑
+
+## Simplified protocol
+
+### What you're teaching
+
+The learner washes and dries their hands on their own at the right times (after the toilet, before meals, when dirty).
+
+### Get ready
+
+- A sink they can reach (step stool if needed), soap, towel or paper towels
+- Your BCBA's written step list for this learner
+- Picture sequence or short video, if used ⚑
+- Preferred items, data sheet (one line per step)
+- Your BCBA's choice of method and help plan. Everyone (home and school) uses the same one. ⚑
+
+### Steps
+
+The steps: turn on water, wet hands, get soap, rub hands (front, back, between fingers) for about 20 seconds ⚑, rinse, turn off water, dry hands, throw away or hang up the towel.
+
+1. At a natural time, wait until they look at you or the sink. Say "Wash your hands."
+2. If used, show the picture sequence or video first.
+3. Go through each step. Write down for each one: on their own, or what help you gave.
+4. Help the way your BCBA picked: ⚑
+   - **Little to more help:** wait 3 seconds. Point, then guide a little, then guide fully.
+   - **Or the "training step" way:** steps they know, they do alone. On the first step they can't do, wait 2 seconds, then guide hand over hand. Guide them through all later steps. When they do the training step alone 2 times in a row, the next step becomes the training step.
+5. Practice several times a day at natural times.
+6. Remove the pictures or video once steps are learned. ⚑
+
+### If they get it wrong or don't respond
+
+1. Skips a step, does it wrong or doesn't start: help right away at the next level, before they move on.
+2. Keep going from that step.
+3. If the training step needed help, finish with guidance but no praise or preferred item.
+4. Same step missed a lot, or no progress after 3–4 sessions: tell your BCBA. ⚑
+
+### Rewards
+
+- Short, specific praise right after doing the training step alone ("Nice rubbing with soap!")
+- At the end: praise plus a favorite toy or activity, only if the training step was done alone ⚑
+- Over time, the natural next thing (eating, playing) is the reward ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every step alone 3 times in a row, then at another sink and with another adult.
+
+## Notes for reviewers
+
+_Not published. Remove or resolve these before the program is marked reviewed._
+
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Full text read 2026-12-08 (open access on PMC):** Griffen et al. (2024, PMC11399164) and the newly added Preas & Mathews (2021, PMC8586411). Campbell et al. (2015) is paywalled with no open copy found; its summary is still from the abstract.
+- **New source added:** Preas & Mathews (2021) was added because the original two sources were weak (flagged earlier). It gives a clear forward-chaining procedure for handwashing, but it measured how accurately parents taught, not how much children learned. Please confirm you want it in.
+- **Evidence note:** Child outcomes are still thin. Griffen et al. had 1 of 4 children master the routine; Preas & Mathews did not report child progress. Consider adding a stronger handwashing or self-care chaining source if you know one.
+- Total task vs forward chaining and least-to-most vs most-to-least are left as your choice; the program lists both with their sources.
+- The "20 seconds" scrub time follows public-health guidance, not these papers ⚑.

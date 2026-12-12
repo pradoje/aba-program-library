@@ -1,0 +1,161 @@
+---
+id: prog-asking-questions-001
+title: Asking Questions
+slug: asking-questions
+domain: Language
+subsection: Asking for things
+skillType:
+- Mand
+assessmentTags:
+- tool: VB-MAPP
+  area: Mand
+  level: "2-3"
+- tool: Vineland-3
+  domain: Communication
+  subdomain: Expressive
+summary: Teaches the learner to ask what, where, who, which and why questions to get information they want, such as where a missing item is or why something unusual happened.
+disclaimer: Run under the supervision of a BCBA.
+prerequisites:
+- Asks for items and missing items with phrases (see Asking for missing items)
+- Copies short questions ("Where is spoon?")
+- Follows simple directions to find things when told where they are
+materials:
+- Favorite routines with an item that can be hidden (e.g., making a volcano with a spoon, chocolate milk with a spoon)
+- Hiding places (colored boxes, drawers)
+- "For \"who\": 2–3 adults, each wearing a different colored shirt (Lechago et al., 2010)"
+- "For \"why\": simple surprise setups (a chair on the table, the adult wearing a silly hat) (Valentino et al., 2019)"
+- Data sheet (trial-by-trial and probe), pen or app
+masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: independent questions within 10 s on 5 consecutive chances across 2 days (Lechago et al., 2010), with no questions on trials where the answer is already known (Valentino et al., 2019 required 100% across 2 sessions), then in untaught situations."
+targets:
+- '"Where is ___?" (missing item)'
+- '"Who has ___?" (someone has the item)'
+- '"What is that?" / "What''s in there?" ⚑'
+- '"Which one?" ⚑'
+- '"Why?" / "Why did you do that?" (unusual event)'
+sources:
+- authors: Lechago, S. A., Carr, J. E., Grow, L. L., Love, J. R., & Almason, S. M.
+  year: 2010
+  title: Mands for information generalize across establishing operations
+  journal: Journal of Applied Behavior Analysis
+  volume: "43"
+  issue: "3"
+  pages: 381–395
+  doi: 10.1901/jaba.2010.43-381
+  pmid: "21358900"
+  pmcid: PMC2938936
+  url: "https://pubmed.ncbi.nlm.nih.gov/21358900/"
+  role: Primary study
+  summary: Three children with autism learned favorite routines that needed a spoon (making a volcano, chocolate milk, a doll game). The spoon was hidden, and at that step the adult prompted "Where is spoon?" (or, after "One of your teachers has it", "Who has spoon?") and answered with the location or the person ("Blue has the spoon"). A prompt delay of 2 s was always enough. After learning in one routine, the children asked in the other routines too, but not in a routine that did not need the spoon.
+- authors: Valentino, A. L., Fu, S. B., & Padover, J. L.
+  year: 2019
+  title: Teaching mands for information using "why" to children with autism
+  journal: The Analysis of Verbal Behavior
+  volume: "35"
+  issue: "2"
+  pages: 245–257
+  doi: 10.1007/s40616-019-00113-1
+  pmid: "31976233"
+  pmcid: PMC6877683
+  url: "https://pubmed.ncbi.nlm.nih.gov/31976233/"
+  role: Primary study
+  summary: Three boys with autism saw something odd (the adult put a chair on the table or wore a silly hat). On half of trials the adult explained right away; on the other half the adult said nothing, and the boy was prompted to ask "Why?" (immediately, then after 3 s). Asking always got an interesting answer and often a fun activity. All three learned to ask "Why?" only when no reason had been given and used it in new situations.
+status: draft
+reviewedBy: "[PLACEHOLDER]"
+reviewedDate: "[PLACEHOLDER]"
+version: "0.1"
+---
+
+> **Run under the supervision of a BCBA.**
+
+## Goal
+
+When the learner wants information they do not have (where something is, who has it, why something happened, what something is), they will ask a matching question, and will not ask when the information has already been given. This happens across people, routines and settings.
+
+## Teaching procedure
+
+1. **Teach one question word at a time.** "Where" and "who" fit missing-item routines; "why" fits surprising events (Lechago et al., 2010; Valentino et al., 2019) ⚑ order to be set by the BCBA.
+2. **"Where?" and "Who?" with a hidden item.**
+   - Teach routines the learner enjoys that need one item (e.g., a spoon).
+   - Hide the item. When the learner reaches that step, the target is "Where is spoon?". Answer with the location ("It's in the green drawer") and let them get it and finish (Lechago et al., 2010).
+   - For "Who?": when the learner asks "Where?", answer "One of your teachers has it." The target is then "Who has spoon?" Answer with the person ("Blue has the spoon") (Lechago et al., 2010).
+   - Mix in completed routines with nothing missing, so the learner keeps enjoying the routines (Lechago et al., 2010).
+   - Add a control routine that does not need the item. If the learner asks about the spoon there, the question is not yet tied to needing it.
+3. **"Why?" with surprising events.**
+   - Create 6 scenarios with an odd event (work materials in a strange place, the adult in a silly hat). Each time, have a different interesting reason ready ("Because I lost my keys and need to find them!") (Valentino et al., 2019).
+   - Run sessions of 12 trials: on 6, give the reason right away (no need to ask); on 6, say nothing (Valentino et al., 2019).
+   - When the learner asks "Why?", give the reason and, where it fits, a fun activity linked to it.
+   - Mix these trials with other learning targets; never run two in a row.
+4. **Teach one scenario or routine at a time.** Move to the next only after the learner asks reliably in the current one.
+5. **Test the untaught scenarios or routines** without teaching, to see whether the question carries over before teaching each one directly.
+
+## Prompting strategy
+
+- Echoic prompt of the full question at the moment the information is needed (0-s delay), then a short prompt delay: 2 s in Lechago et al. (2010), 3 s in Valentino et al. (2019) after the first two sessions.
+- Accept the key word as correct ("Why?") even if the full question was modeled (Valentino et al., 2019).
+- Do not praise the question itself; the answer is the reinforcer (Valentino et al., 2019) ⚑.
+
+## Error correction
+
+- **No question within the delay:** model the question and answer once the learner copies it.
+- **Asks when the information was already given:** end the trial without answering (Valentino et al., 2019) or point back to what was said ⚑.
+- **Wrong question word** ("Where?" when "Who?" is needed): repeat the prior answer ("One of your teachers has it") and model the correct question.
+
+## Reinforcement
+
+- The answer and what it leads to (finding the spoon, finishing the routine, a fun activity) are the reinforcers.
+- Make the information genuinely useful or interesting; questions are only maintained when answers matter to the learner.
+
+## Generalization
+
+- Untaught routines and scenarios (both studies tested this)
+- Different adults and settings; in Lechago et al. (2010), questions generalized across different reasons for needing the item
+- Natural opportunities (a closed box, a new person, a lost shoe)
+- Maintenance probes (Valentino et al., 2019 ran them) at [PLACEHOLDER: intervals] ⚑
+
+## Simplified protocol
+
+### What you're teaching
+
+When the learner wants information they don't have, they ask a question ("Where is ___?", "Who has ___?", "Why?"). They don't ask when you already told them.
+
+### Get ready
+
+- Favorite routines with one item you can hide (a spoon), and hiding places
+- For "who": 2–3 adults in different colored shirts
+- For "why": silly surprises (a chair on the table, you wearing a funny hat) and a fun reason ready for each
+- Data sheet
+
+### Steps
+
+1. Teach one question word at a time, in the order your BCBA sets. ⚑
+2. **"Where?":** hide the item. When they need it, say the question for them to copy: "Where is spoon?" Answer ("It's in the green drawer") and let them get it.
+3. **"Who?":** when they ask "Where?", say "One of your teachers has it." Help them ask "Who has spoon?" Answer ("Blue has the spoon").
+4. Mix in routines where nothing is missing, so the routines stay fun.
+5. **"Why?":** set up a surprise. On half the tries, give the reason right away. On the other half, say nothing and wait.
+6. When they ask "Why?", give the reason and, if it fits, a fun activity that goes with it.
+7. After they copy you a few times, wait 2–3 seconds before helping. "Why?" on its own counts as correct.
+8. Don't praise the question. The answer is the reward. ⚑
+9. Teach one situation at a time. Check new situations without help before teaching them.
+
+### If they get it wrong or don't respond
+
+1. No question: say the question for them to copy. Answer once they copy it.
+2. Asks when you already told them: don't answer, or point back to what you said. ⚑
+3. Wrong question word: repeat what you last said and help them ask the right question.
+
+### Rewards
+
+- The answer and what it leads to (finding the spoon, the fun activity)
+- Make answers useful or interesting so asking stays worth it
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks on their own several times in a row across 2 days, doesn't ask when they already know, and asks in new situations.
+
+## Notes for reviewers
+
+_Not published. Remove or resolve these before the program is marked reviewed._
+
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
+- "What?" and "Which?" are listed as targets but not directly tested here. Candidates: Shillingsburg et al. (2014, JABA, "who?" and "which?", doi 10.1002/jaba.101); Lechago et al. (2013, JABA, "how?", doi 10.1002/jaba.71); Sundberg et al. (2002, AVB, PMC2755388, scanned PDF).

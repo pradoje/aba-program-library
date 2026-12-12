@@ -1,0 +1,172 @@
+---
+id: prog-requesting-favorite-items-001
+title: Requesting Favorite Items (Early Mands)
+slug: requesting-favorite-items
+domain: Language
+subsection: Asking for things
+skillType:
+- Mand
+assessmentTags:
+- tool: VB-MAPP
+  area: Mand
+  level: "1"
+- tool: Vineland-3
+  domain: Communication
+  subdomain: Expressive
+summary: Teaches the learner to ask for items and activities they want, using words, signs or pictures, and to do so without waiting for an adult's question or model.
+disclaimer: Run under the supervision of a BCBA.
+prerequisites:
+- Shows clear preferences for some items, snacks or activities
+- Tolerates an adult holding or controlling access to a preferred item for a few seconds
+- "For vocal mands: some echoic or vocal imitation (whole or partial words) ⚑"
+- "For sign or picture mands: no vocal prerequisite; chosen response form set by the BCBA ⚑"
+materials:
+- 5–10 highly preferred items, snacks or activities from a recent preference assessment
+- Clear containers or a high shelf so items are visible but out of reach
+- Picture cards or a sign reference, if a non-vocal response form is used
+- Data sheet (trial-by-trial and probe), pen or app
+masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: independent (unprompted) requests on 18 of 20 consecutive opportunities, before the model at the longest delay (the criterion in Charlop et al., 1985), then at least 70% in a new setting with a new adult and with untaught items, before adding new targets."
+targets:
+- Favorite snack (e.g., cracker, juice)
+- Favorite toy (e.g., ball, bubbles, car)
+- Favorite activity (e.g., swing, tickles, song)
+- Screen or device time, if used as a reinforcer
+- "Generalized words: more, again ⚑"
+sources:
+- authors: Bourret, J., Vollmer, T. R., & Rapp, J. T.
+  year: 2004
+  title: Evaluation of a vocal mand assessment and vocal mand training procedures
+  journal: Journal of Applied Behavior Analysis
+  volume: "37"
+  issue: "2"
+  pages: 129–144
+  doi: 10.1901/jaba.2004.37-129
+  pmid: "15293633"
+  pmcid: PMC1284489
+  url: "https://pubmed.ncbi.nlm.nih.gov/15293633/"
+  role: Primary study
+  summary: Three learners (6–18 years) went through 1-minute trials with a preferred item in view and three timed prompts (a general "If you want this, ask me for it," then a full-word model, then a first-sound model). The pattern showed what was missing for each. One began asking once asking paid off, one only copied the first sound and needed shaping, and one said the word only after a prompt and needed prompt fading. Each matched approach produced the target requests.
+- authors: Charlop, M. H., Schreibman, L., & Thibodeau, M. G.
+  year: 1985
+  title: Increasing spontaneous verbal responding in autistic children using a time delay procedure
+  journal: Journal of Applied Behavior Analysis
+  volume: "18"
+  issue: "2"
+  pages: 155–166
+  doi: 10.1901/jaba.1985.18-155
+  pmid: "4019351"
+  pmcid: PMC1308002
+  url: "https://pubmed.ncbi.nlm.nih.gov/4019351/"
+  role: Primary study
+  summary: Seven boys with autism (about 6–12 years) were shown a favorite snack or drink and immediately heard "I want (item)". After 3 correct copies, the adult waited 2 s longer before modeling, up to 10 s. All seven learned to ask on their own (18 of 20 trials) and used the request with a new room, a new person and untaught items.
+status: draft
+reviewedBy: "[PLACEHOLDER]"
+reviewedDate: "[PLACEHOLDER]"
+version: "0.1"
+---
+
+> **Run under the supervision of a BCBA.**
+
+## Goal
+
+The learner will ask for wanted items and activities (by word, sign or picture, as chosen by the BCBA) when the item is present and wanted, without an adult first asking "What do you want?" or modeling the word, across different adults, settings and items. ⚑ Response form (vocal, sign, picture or device) set by the supervising BCBA for each learner.
+
+## Teaching procedure
+
+1. **Find what the learner wants right now.** Run a quick preference check before each session and let the learner sample items. Teaching only works when the learner is motivated for the item.
+2. **Baseline and quick assessment** (Bourret et al., 2004). Run a few 1-minute trials with a wanted item in view but out of reach. If the learner asks with the target word at any point, give the item for the rest of the minute. If not, give prompts at set times: at 10 s, a general prompt ("If you want this, ask me for it"); at 20 s, a full model ("If you want this, say 'chip'"); at 30 s, a first-sound model ("say 'ch'"). Record which prompt, if any, gets a full or partial word.
+3. **Pick the response form, target word and approach from the pattern** (Bourret et al., 2004) ⚑:
+   - Asks without prompts once asking has paid off → keep the prompt-and-reinforce routine (most learners).
+   - Says only part of the word, even after a full model → **shaping**: reinforce a first sound, then gradually require closer versions ("t" → "tu" → "tune" → "tunes").
+   - Says the full word, but only after a prompt → **prompt fading**: drop the model and give only the general prompt, then let the learner ask before it.
+   Choose a short word, approximation, sign or picture the learner can produce.
+4. **Set up the opportunity.** Wait until the learner is sitting quietly and looking, then show or hold the item in sight but out of reach. Do not ask "What do you want?" as part of the routine, so the request stays under the control of wanting the item ⚑.
+5. **Prompt as needed** (see Prompting strategy), starting with an immediate model.
+6. **Deliver the item right away** after the request (a small piece or brief access), then take it back gently to create the next opportunity. Charlop et al. (1985) ran about 15 trials in a 30-minute session, alternating two items.
+7. **Run many short opportunities** through play, snacks and routines rather than long blocks at a table.
+8. **Shape the response.** Over time, require a clearer word or full sign before delivering the item ⚑.
+9. **Add new targets** once current ones are independent, and rotate items so requests stay tied to what the learner wants at that moment.
+
+## Prompting strategy
+
+Use a progressive time delay (Charlop et al., 1985): show the item and model the request right away ("I want cookie"). After 3 correct copies in a row, wait 2 s before the model. Each time the learner gets 3 in a row right (copied or asked before the model), add 2 s, up to 10 s. Accept and reinforce independent requests that occur before the model.
+- Vocal: full model ("Ball") → partial model ("Ba…") → time delay → independent.
+- Sign: full physical guidance → partial physical → model → independent.
+- Picture: see the PECS program for picture exchange.
+Note the prompt level on every opportunity.
+
+## Error correction
+
+Two options, flagged for your choice ⚑:
+- **End the trial** (Charlop et al., 1985): if the learner does not respond or says something else after the model, say "No," put the item away and start the next trial.
+- **Model and deliver** (common practice): keep the item in view, give an immediate model of the correct request, and deliver the item when the learner copies it (possibly a smaller amount than for independent requests). On the next opportunity, use a slightly shorter delay before the model.
+If the learner shows problem behavior while waiting, consult the BCBA about a function-based plan ⚑.
+
+## Reinforcement
+
+- The reinforcer is the item or activity requested. Deliver it within about 1–2 s ⚑, along with brief praise.
+- Differential reinforcement: give more of the item or longer access for independent requests than for prompted ones ⚑.
+- Keep amounts small so motivation stays high across many opportunities.
+- Every correct request is reinforced while the skill is new; do not thin this schedule early ⚑.
+
+## Generalization
+
+- Different adults (caregivers, siblings, other staff) holding the items
+- Different settings (kitchen, playground, car)
+- Untaught examples of the same item (different brands, colors, sizes)
+- Requests across a room or after getting an adult's attention
+- Check that the request is tied to the item, not to the adult's questions: Charlop et al. (1985) asked unrelated questions (e.g., "What do you want?" and an off-topic phrase) and made sure the learner did not answer with a request
+- Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑
+
+## Simplified protocol
+
+### What you're teaching
+
+The learner asks for things they want (by word, sign or picture, as your BCBA chose) without you asking "What do you want?" first.
+
+### Get ready
+
+- 5–10 favorite items, snacks or activities
+- Clear containers or a high shelf (items in view but out of reach)
+- Picture cards or sign guide, if used
+- Your BCBA's target word for each item and how to help ⚑
+- Data sheet
+
+### Steps
+
+1. Do a quick check of what they want right now. Let them sample items.
+2. Wait until they're calm and looking. Hold the item in view but out of reach.
+3. Don't ask "What do you want?" ⚑
+4. At first, say the word right away ("Cookie"). When they copy it, give the item.
+5. After 3 right in a row, wait 2 seconds before saying the word.
+6. Each time they get 3 in a row, wait 2 seconds longer, up to 10 seconds.
+7. If they ask before you say it, give the item right away. That's the goal.
+8. Give a small piece or short turn, then gently take it back for the next chance.
+9. Practice lots of short chances in play, snacks and routines, not just at the table.
+10. For signs: guide their hands fully, then partly, then just show them.
+11. Over time, wait for a clearer word or sign before giving the item, as your BCBA says. ⚑
+
+### If they get it wrong or don't respond
+
+Your BCBA picks one: ⚑
+1. Say "No," put the item away, and start the next chance.
+2. Or keep the item in view, say the word right away, and give the item (maybe a smaller amount) when they copy it. Next time, wait a little less before helping.
+3. Problem behavior while waiting: tell your BCBA. ⚑
+
+### Rewards
+
+- The item they asked for, within 1–2 seconds, with quick praise ⚑
+- More or longer for asking on their own than for helped asks ⚑
+- Reward every right request while the skill is new ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks on their own about 18 of 20 times, then in a new place, with a new adult and new items.
+
+## Notes for reviewers
+
+_Not published. Remove or resolve these before the program is marked reviewed._
+
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Full text of both sources read 2026-12-08 (open access on PMC: Charlop et al. 1985, PMC1308002, scanned PDF; Bourret et al. 2004, PMC1284489).** The delay steps, criterion, trial-ending error rule, 1-minute assessment and the three matched approaches now come from those papers. Both used food, drinks and leisure items with older children and teens.
+- Overlap: PECS covers picture-based requesting in depth. Later programs in this subsection (asking for actions, help, missing items) build on this one.

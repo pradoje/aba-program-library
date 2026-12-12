@@ -27,7 +27,7 @@ materials:
 - "\"I want\" sentence-starter card (and later \"I see\", \"I have\" cards)."
 - Highly preferred items and activities, kept in view but out of reach.
 - Data sheet (trial-by-trial), pen or app.
-masteryCriteria: "`[PLACEHOLDER: lalo to set.]` Published studies use different mastery rules, and a recent review found that what counts as \"mastery\" varies a lot across PECS studies (Forbes et al., 2024). Suggested starting point for review: Each phase: 80% or more independent correct exchanges across 3 consecutive sessions `[PLACEHOLDER]`, with at least 2 partners and 2 settings `[PLACEHOLDER]`. Phase III: correct picture choice with correspondence checks from an array of at least `[PLACEHOLDER]` pictures."
+masteryCriteria: "`[PLACEHOLDER: lalo to set.]` Published studies use different mastery rules, and a recent review found that what counts as \"mastery\" varies a lot across PECS studies (Forbes et al., 2024). Charlop-Christy et al. (2002) moved to the next phase after 80% correct unprompted exchanges in one 10-trial block. Suggested starting point for review: Each phase: 80% or more independent correct exchanges across 3 consecutive sessions `[PLACEHOLDER]`, with at least 2 partners and 2 settings `[PLACEHOLDER]`. Phase III: correct picture choice with correspondence checks from an array of at least `[PLACEHOLDER]` pictures."
 targets:
 - cracker
 - juice
@@ -62,7 +62,7 @@ sources:
   pmcid: PMC1284381
   url: "https://pubmed.ncbi.nlm.nih.gov/12365736/"
   role: Primary study
-  summary: "Multiple-baseline study with 3 children with autism: all learned PECS to criterion, speech increased alongside training, social-communicative behavior rose and problem behavior fell."
+  summary: "Multiple-baseline study with 3 boys with autism (about 3–12 years): in 15-minute sessions 2–3 times a week, all three reached the 80% criterion in every phase after about 170 minutes (about 250 trials) in total. Phases II and IV took the most trials. Spontaneous and imitated speech rose in play and table sessions, social-communicative behavior rose and problem behavior fell."
 - authors: Flippin, M., Reszka, S., & Watson, L. R.
   year: 2010
   title: "Effectiveness of the Picture Exchange Communication System (PECS) on communication and speech for children with autism spectrum disorders: A meta-analysis"
@@ -74,7 +74,7 @@ sources:
   pmid: "20181849"
   url: "https://pubmed.ncbi.nlm.nih.gov/20181849/"
   role: Review
-  summary: "Pooled 8 single-case and 3 group studies: PECS was promising for communication with small to moderate gains; speech gains were small or absent; maintenance and generalization were weak spots."
+  summary: "Meta-analysis of 8 single-case studies (18 children) and 3 group studies of standard PECS for children with autism aged 1–11. Gains in requesting and initiating were small to moderate, so PECS was judged promising but not yet established. Speech gains were negligible on average and varied widely between children. Few studies checked maintenance or generalization, and one group study found communication gains faded at follow-up. Speech rose mostly in Phase IV, where the sentence strip and a short pause first appear. Children with little joint attention, weaker motor imitation and more toy exploration seemed to do best, though this rests on very few studies."
 - authors: Forbes, H. J., Travers, J. C., & Vickers Johnson, J.
   year: 2024
   title: A systematic review of acquisition and mastery of skills taught using the Picture Exchange Communication System
@@ -87,6 +87,32 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/38300727/"
   role: Review
   summary: Most participants in single-case PECS studies mastered only Phases I and II; Phases I, II and IV took longest; mastery definitions varied; Phase III arrays averaged about three pictures.
+- authors: Ben Chaabane, D. B., Alber-Morgan, S. R., & DeBar, R. M.
+  year: 2009
+  title: The effects of parent-implemented PECS training on improvisation of mands by children with autism
+  journal: Journal of Applied Behavior Analysis
+  volume: "42"
+  issue: "3"
+  pages: 671–677
+  doi: 10.1901/jaba.2009.42-671
+  pmid: "20190927"
+  pmcid: PMC2741078
+  url: "https://pubmed.ncbi.nlm.nih.gov/20190927/"
+  role: Primary study
+  summary: "Two boys with autism (ages 5 and 6) who already requested with PECS were taught by their mothers at home. When the picture of a wanted item was missing, they learned to ask with describing cards instead (its color, then shape, then use, such as \"brown\" or \"eat\" for a cracker). The mothers learned the steps through explanation, modeling, practice and feedback. Both boys used describing cards on most tries and with new items, and the mothers found it easy to do."
+- authors: Kodak, T., Paden, A., & Dickes, N.
+  year: 2012
+  title: Training and generalization of peer-directed mands with non-vocal children with autism
+  journal: The Analysis of Verbal Behavior
+  volume: "28"
+  issue: "1"
+  pages: 119–124
+  doi: 10.1007/BF03393112
+  pmid: "22754109"
+  pmcid: PMC3363405
+  url: "https://pubmed.ncbi.nlm.nih.gov/22754109/"
+  role: Primary study
+  summary: "Two non-vocal boys with autism (5 and 9) who already used PECS Phases 1–3 with adults were taught to hand picture cards to a peer who had the items. During teaching, the adult ignored cards handed to them and silently guided the child to the peer. Both boys then requested from peers on their own. One carried this to a new peer right away and the other after brief teaching with that peer, and both later walked up to 7 m to a new peer playing with his back turned."
 status: draft
 reviewedBy: "[PLACEHOLDER]"
 reviewedDate: "[PLACEHOLDER]"
@@ -107,10 +133,11 @@ The published PECS approach is taught in six sequential phases. The steps below 
 2. **Phase I: The physical exchange.** One picture in front of the learner. When the learner reaches for the item, the prompter (behind the learner) physically guides them to pick up the picture, reach toward the partner, and release it into the partner's open hand. The partner gives the item immediately and names it. Fade the prompter's help step by step (backward chaining), then fade the partner's open-hand cue.
 3. **Phase II: Distance and persistence.** Move the communication book and the partner farther away, a little at a time, so the learner must go get the picture, walk to the partner, and get the partner's attention to complete the exchange. Practice with different partners, rooms, and items.
 4. **Phase III: Picking the right picture.** Teach the learner to choose between pictures. Start with one preferred and one non-preferred (or blank) picture, then move to two or more preferred pictures, checking that the item they take matches the picture they gave (correspondence check). Gradually increase the number of pictures on the page.
-5. **Phase IV: Sentence structure.** Teach the learner to put an "I want" card and the item picture on a sentence strip and hand over the whole strip. The partner reads the sentence aloud while pointing to each card, pausing briefly before the item word to give the learner a chance to say it. Then deliver the item.
+5. **Phase IV: Sentence structure.** Teach the learner to put an "I want" card and the item picture on a sentence strip and hand over the whole strip. The partner reads the sentence aloud while pointing to each card, pausing briefly before the item word to give the learner a chance to say it, then names the item and delivers it. Add extra praise if the learner says the word during the pause (Charlop-Christy et al., 2002 used a time delay like the one in "Requesting favorite items").
 6. **Phase V: Answering "What do you want?"** Begin asking "What do you want?" while pointing to the "I want" card, then gradually delay the point so the learner answers the question with the sentence strip. Keep plenty of spontaneous (unasked) requests too.
 7. **Phase VI: Commenting.** Introduce new sentence starters ("I see", "I have", "I hear") and questions ("What do you see?"). Mix these with "What do you want?" so the learner must pick the right starter. Reinforce comments socially (praise, shared attention) rather than giving the item.
 8. **Advance phases only when the current phase meets mastery** (see Mastery criteria). If performance drops, return to the last mastered phase.
+9. **Session size and materials.** Charlop-Christy et al. (2002) used short sessions (about 15 minutes, 2–3 times a week), a small binder with Velcro strips, "I want" and "I see" cards, and black-and-white picture cards that started at about 5 cm and were later shrunk to about 2.5 cm. They chose items with a multiple-stimulus preference assessment and rechecked preference with a quick 3–5 item choice before sessions. Expect Phases II and IV to take the most practice.
 
 ## Prompting strategy
 
@@ -143,8 +170,61 @@ After 3 to 4 errors in a row, simplify (fewer pictures or move pictures farther 
 - Practice in multiple settings (home, school, community, snack time, play).
 - Rotate items and pictures often; add new vocabulary as preferences change.
 - Have the communication book available all day, not only during sessions.
-- Train caregivers to respond consistently to exchanges at home.
-- Probe maintenance at 2 and 4 weeks after mastery `[PLACEHOLDER]`. The PECS meta-analysis raised concerns about maintenance and generalization, so plan for these explicitly (Flippin et al., 2010).
+- **Requesting from peers (Kodak et al., 2012) ⚑.** Once the learner exchanges with adults (Phase III), give a peer the wanted items. Teach the peer to take the card and hand over the item. If the learner hands the card to an adult, the adult waits 5 s without responding, then guides the learner to the peer silently. Give 10 s with the item, then return it to the peer. Then move the peer farther away, try a new peer, and finally a peer who is playing with their back turned.
+- Train caregivers to respond consistently to exchanges at home. Ben Chaabane et al. (2009) taught mothers with written steps, explanation, modeling, practice and feedback. Mothers ran sessions once they were 90% accurate on 3 practice trials in a row, and were retrained if accuracy fell below 80%.
+- **Extension: asking when the picture is missing (Ben Chaabane et al., 2009) ⚑.** Once the learner can pick among pictures (Phase III), teach them to ask with describing cards: color first, then shape, then what it's for.
+  - **Setup:** put a wanted item and a neutral item out, each with its describing card.
+  - **Right card:** give a small piece or short access to the item, and name the feature ("You asked with brown!").
+  - **Reaches without a card:** guide the learner's hand to the right card, then give the item.
+  - **Neutral card:** hand over the neutral item, then guide the right card.
+  - **Two errors in a row:** guide the right card on the next try.
+  - **Move on** to the next card type after 3 probe sessions in a row at 85% or more.
+  - **Avoid overuse:** if the learner keeps using the same card for the same item, remove that card for a while.
+- Probe maintenance at 2 and 4 weeks after mastery `[PLACEHOLDER]`. The PECS meta-analysis found that only about half of the single-case studies checked maintenance or generalization, and one large study saw gains fade after teaching stopped, so plan for both explicitly (Flippin et al., 2010).
+- Run at least one probe with a new partner (for example a teacher or caregiver) and one in a new setting, without extra prompts. In the studies that tested a new partner, learners kept exchanging at near-training levels, while a home probe after school-only teaching showed very few requests (Flippin et al., 2010) ⚑.
+
+## Simplified protocol
+
+### What you're teaching
+
+The learner asks for things they want by handing a picture (later a sentence strip) to a partner, on their own, with different people and places.
+
+### Get ready
+
+- Picture cards of favorite items, the communication book and sentence strip
+- "I want" card (later "I see", "I have")
+- Favorite items in view but out of reach. Check what they want right now before each session.
+- Your BCBA tells you which phase the learner is on. Don't skip phases. This is a short summary, not the official PECS manual.
+- Data sheet
+
+### Steps
+
+1. Early phases: don't ask "What do you want?" and don't say "Give me the picture." Let the learner start.
+2. **Phase I:** one picture. When they reach for the item, the helper behind them guides them to pick up the picture and put it in your open hand. Give the item right away and name it ("Ball!").
+3. **Phase II:** move the book and yourself farther away, a little at a time. They go get the picture and bring it to you. Use different people, rooms and items.
+4. **Phase III:** two or more pictures. They pick the right one. Check that what they take matches the picture they gave.
+5. **Phase IV:** they put "I want" + the item picture on the strip and hand you the strip. Read it aloud, pointing to each card. Pause before the item word so they can say it.
+6. **Phase V:** ask "What do you want?" and point to "I want." Over time, wait longer before pointing.
+7. **Phase VI:** add "I see", "I have." Mix questions so they pick the right starter. For comments, give praise and shared excitement, not the item.
+8. If they slip, go back to the last phase they had learned.
+
+### If they get it wrong or don't respond
+
+1. Wrong picture (Phase III and up): show the right picture.
+2. Help them give it (point or light touch). Praise, but don't give the item.
+3. Do a quick, different task.
+4. Give a new chance right away. When they give the right picture on their own, give the item and praise.
+5. After 3–4 mistakes in a row, make it easier (fewer pictures, farther apart). [PLACEHOLDER: confirm number]
+
+### Rewards
+
+- The item they asked for, within 1–2 seconds, and say its name
+- Small amounts, so you get lots of chances
+- If they say the word out loud, give the item with extra excitement
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ [PLACEHOLDER] Tell your BCBA when the learner exchanges correctly on their own about 80% of the time, across several sessions, partners and places.
 
 ## Notes for reviewers
 
@@ -159,4 +239,5 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - **Trademark / naming.** "PECS" and "Picture Exchange Communication System" are trademarks of Pyramid Educational Consultants. Draft title uses "Picture Exchange Communication (PECS-based mand training)". Consider whether to use the name in the app title, add a trademark notice, or use a generic title such as "Picture exchange requesting".
 - **Manual.** The phases above are described in my own words at a summary level. The official manual's scripts, data sheets and specific criteria are not reproduced.
 - **Clinical wording to approve:** the Goal, the "formal PECS training is recommended" prerequisite, the prompting rules, the error-correction threshold, mastery criteria, and maintenance probe timing.
-- **Evidence note:** speech outcomes are mixed in the literature; the app should not claim PECS increases speech.
+- **Evidence note:** speech outcomes are mixed in the literature; the app should not claim PECS increases speech. Flippin et al. (2010) found speech rose mainly in Phase IV for the children who began talking, and suggest that weaker motor imitation and joint attention may predict a better response to PECS than to sign. Consider whether to add a short "who this tends to suit" line to the Goal ⚑.
+- **Verification note:** Charlop-Christy et al. (2002) full text read 2026-12-08 (open access on PMC, PMC1284381). Session size, materials, the 80%/10-trial phase criterion, the Phase IV delay and the time-to-criterion now come from it. Flippin et al. (2010) full text read 2026-12-08 through BACB ProQuest access; its summary, the maintenance and generalization probes and the speech note now come from it. Forbes et al. (2024) has no full text on ProQuest (abstract only), so its summary is still from the abstract. **Added for lalo's OK ⚑:** Kodak et al. (2012, The Analysis of Verbal Behavior, open access, PMC3363405), read in full 2026-12-08, for the peer-requesting step. Ben Chaabane et al. (2009, JABA, open access, PMC2741078), read in full 2026-12-08. It supplies the caregiver-training standard and the "missing picture" extension.

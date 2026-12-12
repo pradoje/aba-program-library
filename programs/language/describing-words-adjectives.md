@@ -1,0 +1,158 @@
+---
+id: prog-describing-words-adjectives-001
+title: Describing Words (Adjectives)
+slug: describing-words-adjectives
+domain: Language
+subsection: Naming things
+skillType:
+- Tact
+assessmentTags:
+- tool: VB-MAPP
+  area: Tact
+  level: "3"
+- tool: Vineland-3
+  domain: Communication
+  subdomain: Expressive
+summary: Teaches the learner to describe things with words such as big, little, hot, cold, soft, wet and broken, and to combine a describing word with an object name ("big ball").
+disclaimer: Run under the supervision of a BCBA.
+prerequisites:
+- Names many common objects (see Naming Objects and Pictures)
+- Names colors (see Naming Colors and Shapes)
+- Copies 2–3 word phrases
+materials:
+- Pairs of objects that differ in one feature (big and little ball, wet and dry sock, full and empty cup)
+- Objects with different textures and temperatures (soft brush, cold pack, warm cloth)
+- Preferred items for reinforcement
+- Data sheet (trial-by-trial and probe), pen or app
+masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 80% unprompted correct across 2 consecutive sessions on taught describing word + object pairs, then correct answers on untaught pairs."
+targets:
+- Size (big, little, long, short)
+- Touch (soft, hard, rough, smooth, prickly, wet, dry)
+- Temperature (hot, cold)
+- State (full, empty, broken, clean, dirty, open, closed) ⚑
+- Describing word + object ("soft blanket", "broken car")
+sources:
+- authors: Rajagopal, S., Nicholson, K., Putri, T. R., Addington, J., & Felde, A.
+  year: 2021
+  title: Teaching children with autism to tact private events based on public accompaniments
+  journal: Journal of Applied Behavior Analysis
+  volume: "54"
+  issue: "1"
+  pages: 270–286
+  doi: 10.1002/jaba.785
+  pmid: "33047309"
+  url: "https://pubmed.ncbi.nlm.nih.gov/33047309/"
+  role: Primary study
+  summary: Children with autism learned to say how a touch felt and where ("That feels prickly on my tummy") when objects such as a feather or pinecone touched a body part out of their view, with no question asked. Teaching started with an immediate spoken model for 2 sessions, then a 5-s wait. All children learned the 9 taught sensation-plus-body-part phrases. They used them with new objects, less often with new body parts, and not with new sensations. Two children needed small changes (a spoken rule, or extra discrimination practice before sessions).
+- authors: Bergmann, S., Van Den Elzen, G., Kodak, T., Niland, H., & Dawson, D.
+  year: 2022
+  title: Comparing matrix-training procedures with children with autism spectrum disorder
+  journal: The Analysis of Verbal Behavior
+  volume: "38"
+  issue: "1"
+  pages: 24–53
+  doi: 10.1007/s40616-022-00167-8
+  pmid: "35719426"
+  pmcid: PMC9170853
+  url: "https://pubmed.ncbi.nlm.nih.gov/35719426/"
+  role: Primary study
+  summary: Three boys with autism learned color + object names (uncommon colors such as olive or moss) or animal + action names. Teaching the single words and the combinations together in the same session led to the most untaught combinations for two of three boys; teaching single words first needed more rounds. Teaching used an immediate model, then a 5-s wait, with richer rewards for unprompted answers once the learner was 40% correct.
+- authors: Ruffo, M. L., & Carroll, R. A.
+  year: 2025
+  title: Teaching tacts of tactile stimuli to children with autism spectrum disorder
+  journal: Behavioral Interventions
+  volume: "40"
+  issue: "3"
+  pages: e70023
+  doi: 10.1002/bin.70023
+  url: "https://onlinelibrary.wiley.com/doi/10.1002/bin.70023"
+  role: Primary study
+  summary: Three children with autism (3 to 4 years) learned 11 touch words (rough, smooth, bumpy, squishy, sticky, soft, warm, cold, pokey, grainy, hairy), two words per set with three objects each. They felt each object while seeing it, then heard "How does it feel?" with an immediate spoken model, later a 5-s wait. Correct answers earned praise and a preferred item. Regular checks with the object hidden in a box (felt but not seen) showed all three children named the feel without seeing it, without extra teaching, and kept the words for up to 4 weeks.
+status: draft
+reviewedBy: "[PLACEHOLDER]"
+reviewedDate: "[PLACEHOLDER]"
+version: "0.1"
+---
+
+> **Run under the supervision of a BCBA.**
+
+## Goal
+
+The learner will describe objects with describing words, alone and combined with the object name, including combinations that were not directly taught.
+
+## Teaching procedure
+
+1. **Teach in pairs of opposites** (big/little, wet/dry) using two objects that differ only in that feature, so the learner must attend to the feature ⚑.
+2. **Ask a feature question** ("What size?" "How does it feel?") or present the object and wait.
+3. **Touch words: let the learner feel it.** Rajagopal et al. (2021) taught words such as soft and prickly from touch alone, with the object out of view, so the answer depended on the feel rather than the look.
+4. **Touch words while seeing the object also work.** Ruffo and Carroll (2025) taught two touch words at a time (for example squishy and bumpy, three objects each): the learner felt the object for about 3 s while seeing it, then heard "How does it feel?". Check every few sessions with the object hidden in a box the learner reaches into; in that study the children named the feel without seeing it, with no extra teaching. Keep warm and cold objects in separate hot/cold bags.
+5. **Combine with object names using a grid.** Set up a small grid (describing words × objects) and teach only some cells, then test the rest. Teaching single words and combinations in the same session produced the most untaught combinations for two of three learners in Bergmann et al. (2022), who used color words with objects ⚑.
+6. **Probe untaught combinations** without prompts before adding new words.
+
+## Prompting strategy
+
+- Spoken model, immediate at first, then a 5-s wait (Rajagopal et al., 2021; Bergmann et al., 2022; Ruffo & Carroll, 2025, who moved to the 5-s wait after two sessions with at least 90% correct repeats).
+- For combinations, model the full phrase ("big ball").
+
+## Error correction
+
+- Model the correct word or phrase and have the learner repeat it ⚑.
+- For touch words, briefly pause and restart the touch, then model (Rajagopal et al., 2021).
+
+## Reinforcement
+
+- Praise and a preferred item for correct unprompted answers; praise for prompted answers (Bergmann et al., 2022, used this split once unprompted answers reached about 40%).
+
+## Generalization
+
+- New objects with the same feature (touch words generalized to new objects in Rajagopal et al., 2021)
+- New describing words generally need direct teaching (new sensations did not generalize in that study)
+- Everyday use: "The soup is hot", "My shirt is wet" ⚑
+- Maintenance probes at [PLACEHOLDER: intervals] ⚑
+
+## Simplified protocol
+
+### What you're teaching
+
+The learner describes things with describing words (big, soft, wet, cold, broken), alone and with the thing's name ("soft blanket").
+
+### Get ready
+
+- Pairs of objects that differ in one way (big and little ball, wet and dry sock, full and empty cup)
+- Objects to touch (soft brush, cold pack, warm cloth). Keep warm and cold ones in separate bags.
+- A box the learner can reach into without seeing
+- Preferred items, data sheet
+
+### Steps
+
+1. Teach opposites together (big/little, wet/dry) with two objects that differ only in that way. ⚑
+2. Ask a question about it: "What size?" or "How does it feel?" Wait.
+3. For touch words, let them feel the object for about 3 seconds, then ask "How does it feel?"
+4. Every few sessions, check touch words with the object hidden in the box.
+5. Then combine describing words with object names ("big ball"). Teach only the pairs your BCBA picked and test the rest.
+6. Check untaught pairs without help before adding new words.
+
+### If they get it wrong or don't respond
+
+1. Say the right word or phrase.
+2. Have them repeat it. ⚑
+3. For touch words, pause, let them feel it again, then say the word.
+
+### Rewards
+
+- Praise plus a preferred item for answers without help
+- Praise for answers with help
+- At first help right away; after they're doing well, wait 5 seconds before helping
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when taught pairs are about 80% right without help for 2 sessions and untaught pairs are right.
+
+## Notes for reviewers
+
+_Not published. Remove or resolve these before the program is marked reviewed._
+
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Rajagopal 2021 via BACB journal access (Wiley); Bergmann 2022 on PMC (open access).
+- ADDED 2026-12-09 (needs lalo's OK): Ruffo & Carroll (2025, Behav Interv, read in full via BACB/Wiley) for step 4: 11 touch words, rough, smooth, bumpy, squishy, sticky, soft, warm, cold, pokey, grainy, hairy. Not in PubMed; DOI checked on Crossref.
+- **Evidence gap:** size and state words (big, broken, full) were not studied in the sources read. Rajagopal covers touch words; Bergmann covers color + object combinations. Opposite-pair teaching is proposed practice. Comparisons (bigger, biggest) are in the Grammar subsection.

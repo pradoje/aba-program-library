@@ -221,10 +221,17 @@ struct ReportActions: ViewModifier {
                         Image(systemName: "ellipsis.circle")
                     }
                     .accessibilityLabel("More report options")
-                    Button { share() } label: { Image(systemName: "square.and.arrow.up") }
-                        .disabled(store.reportPrograms.isEmpty)
-                        .accessibilityLabel("Share report")
-                        .accessibilityHint("Shares every protocol in the report as one PDF")
+                    Menu {
+                        Section("Share as one PDF") {
+                            Button("Regular protocols", systemImage: "doc.text") { share(.regular) }
+                            Button("Simplified protocols", systemImage: "list.number") { share(.simplified) }
+                        }
+                    } label: {
+                        Image(systemName: "square.and.arrow.up")
+                    }
+                    .disabled(store.reportPrograms.isEmpty)
+                    .accessibilityLabel("Share report")
+                    .accessibilityHint("Shares every protocol in the report as one PDF, regular or simplified")
                     Button { sheets.showingPicker = true } label: { Image(systemName: "plus") }
                         .accessibilityLabel("Add programs")
                 }
@@ -250,11 +257,12 @@ struct ReportActions: ViewModifier {
 }
 
 extension ReportActions {
-    /// Makes the combined PDF (same as Preview PDF) and opens the share sheet with it.
+    /// Makes the combined PDF (same as Preview PDF) in the chosen version and opens the share sheet with it.
+    /// Programs without a simplified version use their regular protocol in the simplified PDF.
     @MainActor
-    private func share() {
+    private func share(_ version: ProtocolVersion) {
         do {
-            sheets.share = ShareFile(url: try ProtocolPDFRenderer.render(store.reportPrograms))
+            sheets.share = ShareFile(url: try ProtocolPDFRenderer.render(store.reportPrograms, version: version))
         } catch {
             sheets.shareFailed = true
         }
