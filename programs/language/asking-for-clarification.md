@@ -25,7 +25,7 @@ prerequisites:
 - Repeats a short answer after hearing it
 materials:
 - A list of questions, sorted by pretest into known (always answered correctly) and unknown (never answered correctly)
-- A few paired examples for each skill (see Teaching procedure step 9): the same topic asked once in a way the learner can't hear or understand, and once as a clear question they don't know the answer to
+- "A few paired examples for each skill (see Teaching procedure step 9): the same topic asked once in a way the learner can't hear or understand, and once as a clear question they don't know the answer to"
 - A card or device page with "I don't know, please tell me", "Can you say that again?" and "What does ___ mean?", for learners who use them
 - Optional preferred items for correct answers (Ingvarsson & Hollobaugh, 2010 added edibles for one learner)
 - Data sheet (trial-by-trial and probe), pen or app

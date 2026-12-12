@@ -76,6 +76,7 @@ The learner will describe pictures, scenes and live events with phrases that nam
 4. **Test the untaught cells** without prompts. If they are not yet correct, keep teaching the diagonal or add a second grid; later grids usually need less teaching (Jimenez-Gomez et al., 2019).
 5. **Move to real pictures and books** with one clear action, then to busier scenes where the learner picks something to describe ⚑.
 6. **Lengthen the phrase** (who + action + object) once 2-word descriptions are steady ⚑.
+7. **Score meaning, not the modeled words** ⚑. A description is correct when it names the right who and the right action in any accurate words. For example, a picture of a dog drinking from a bowl can be described as "dog drinking" or "puppy having water"; both are correct even though the model was "dog drinking". Record two things separately for each answer: (a) content, meaning the right who and the right action (and object, when taught), in any words, sign or device message; and (b) form, meaning the word order and grammar the BCBA is targeting. A learner who gets the content right with different words is not marked wrong. Repeating the model is only for answers whose content is wrong or missing.
 
 ## Prompting strategy
 
@@ -85,7 +86,7 @@ The learner will describe pictures, scenes and live events with phrases that nam
 
 ## Error correction
 
-Frampton et al. (2016):
+Use correction only when the content is wrong or missing (see step 7 of the teaching procedure). Frampton et al. (2016):
 - Model the phrase and have the learner repeat it.
 - Ask again without the model (check trial), then later in the session (re-check).
 
@@ -115,15 +116,16 @@ The learner describes what's happening in pictures and scenes: who is there and 
 ### Steps
 
 1. Show the picture (or act it out with toy figures). Ask "What's happening?"
-2. Wait 2 seconds. If they say it right ("dog sleeping"), praise and reward.
+2. Wait 2 seconds. If they name the right who and the right action in any words ("dog sleeping" or "puppy taking a nap"), praise and reward. Different words from yours are still right.
 3. If not, say the phrase for them to copy.
 4. Teach only the combinations your BCBA marked. Test the others without help.
 5. When the test ones are right, move to real pictures and books with one clear action, then busier scenes. ⚑
 6. When 2-word phrases are steady, add the object ("girl eating apple"). ⚑
+7. On the data sheet, mark two things for each answer: was the meaning right (who and what they are doing), and was the grammar the way your BCBA asked. Score them separately.
 
 ### If they get it wrong or don't respond
 
-1. Say the phrase and have them repeat it.
+1. Only if the meaning is wrong or missing: say the phrase and have them repeat it.
 2. Ask again with no help.
 3. Ask that picture again later in the session.
 

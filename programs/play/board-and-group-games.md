@@ -25,7 +25,7 @@ prerequisites:
 - "For the cool versus not cool option: talks in sentences and can say why something is or isn't OK (Leaf et al., 2016)"
 materials:
 - Board games with a clear start and end, and group games the learner's classmates play
-- A step list (task analysis) for each game, with essential rules (needed to play: taking a turn, moving the piece, tagging, running when your group is called) marked separately from optional social conventions (celebration phrases, high-fives, cheering)
+- "A step list (task analysis) for each game, with essential rules (needed to play: taking a turn, moving the piece, tagging, running when your group is called) marked separately from optional social conventions (celebration phrases, high-fives, cheering)"
 - "Optional: linked schedule binders for each player, with photos of places and short scripts on a wrist strip (Brodhead et al., 2014)"
 - "Optional: a points chart or \"behavior thermometer\" for group feedback (Leaf et al., 2016)"
 - Data sheet (game steps done correctly without prompts)

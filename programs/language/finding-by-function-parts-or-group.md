@@ -17,14 +17,14 @@ assessmentTags:
 summary: Teaches the learner to find an item from a clue about what it does ("what you drink with"), what it has ("has wheels") or what group it belongs to ("an animal").
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
-- Names the items used (see Naming Objects and Pictures)
-- Finds many items by name (see Finding Items)
+- "Finds many items by name (see Finding Items)"
+- "Recognizes the items used (finds each one when it is named)"
 materials:
-- Pictures of items the learner can already name, in sets of 3
-- Arrays where no two pictures fit the same clue
-- Preferred items for reinforcement
-- Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: at least 13 of 15 unprompted correct for 3 blocks in a row, for both saying and pointing (Bao et al., 2017)."
+- "Pictures of items the learner already recognizes, in sets of 3"
+- "Arrays where no two pictures fit the same clue"
+- "Preferred items for reinforcement"
+- "Data sheet (trial-by-trial and probe), pen or app"
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: at least 13 of 15 unprompted correct selections (pointing, touching, handing or eye-gaze) for 3 blocks in a row, then correct with new pictures. Saying the answer is a separate goal with its own criterion, only if the team has chosen it."
 targets:
 - What it does or what you do with it ("the one you read", "the one that flies")
 - What it has ("the one that has wings", "has wheels")
@@ -65,22 +65,23 @@ version: "0.1"
 
 ## Goal
 
-The learner will pick the item that fits a clue about its function, a feature or its group from a set of at least 3, and will also say the answer when asked about the item.
+The learner will pick the item that fits a clue about its function, a feature or its group from a set of at least 3. Saying, signing or typing the answer is a separate, optional goal (see step 8).
 
 ## Teaching procedure
 
-1. **Check that the learner can name every picture.** Bao et al. (2017) taught the missing names first.
-2. **Pre-test both ways.** Ask "Point to the one that ___" (3 pictures) and "What does a ___ do?" / "Tell me something about a ___" / "What group does a ___ belong to?" (one picture). Use items the learner misses both ways.
+1. **Check that the learner recognizes every picture** (can find it when it is named). In Bao et al. (2017), the children could also name every picture before teaching.
+2. **Pre-test selection directly.** Ask "Point to the one that ___" (3 pictures) with no help. Use the clues the learner misses.
 3. **Build sets of 3** where no two pictures fit the same clue (no eagle and ladybug together for "wings") (Bao et al., 2017).
-4. **Teach the saying response first** in 15-trial blocks, each picture 5 times. Bao et al. (2017) found this fastest for all three children.
-5. **Then test pointing** without teaching. In the study, pointing reached mastery without extra teaching for 11 of 12 sets.
-6. **Teach pointing directly** only for the sets that did not carry over.
+4. **Teach selection directly** in 15-trial blocks, each picture 5 times. Pointing, touching, handing over the picture or a clear eye-gaze all count.
+5. **What the study found, and its limits.** Bao et al. (2017) taught three children to say the answer first and then tested pointing; pointing reached mastery without extra teaching for 11 of 12 sets. That was three children who could already name every picture, so do not assume pointing will follow from saying for a given learner: test and teach selection directly.
+6. **Probe new pictures** for the same clues before adding more sets.
 7. **Rotate picture positions** so the same picture is never in one spot more than twice in a row (Bao et al., 2017).
+8. **Saying the answer is a separate goal** ⚑. Add it only when the team has chosen it as a goal for this learner, using the learner's preferred way to communicate (speech, sign, pictures or a device). Ask "What does a bird do?" with one picture, record it separately, and give it its own criterion. A learner who cannot yet say the answer is not held back on selection.
 
 ## Prompting strategy
 
-- Saying: repeat the question with a spoken model ("What does a bird do? Fly.") (Bao et al., 2017).
-- Pointing: hands in a ready position, repeat the instruction and point to the correct picture; guide physically if needed (Bao et al., 2017).
+- Selection: hands in a ready position, repeat the instruction and point to the correct picture; guide physically only if the learner accepts touch (Bao et al., 2017).
+- Saying (only if it is a separate goal): repeat the question with a model in the learner's mode ("What does a bird do? Fly.") (Bao et al., 2017).
 
 ## Error correction
 
@@ -102,26 +103,26 @@ The learner will pick the item that fits a clue about its function, a feature or
 
 ### What you're teaching
 
-The learner picks the item that fits a clue: what it does ("the one you read"), what it has ("the one with wings"), or its group ("the one that's an animal"). They also say the answer when asked.
+The learner picks the item that fits a clue: what it does ("the one you read"), what it has ("the one with wings"), or its group ("the one that's an animal").
 
 ### Get ready
 
-- Pictures of things the learner can already name, in sets of 3
+- Pictures of things the learner already knows, in sets of 3
 - No two pictures in a set fit the same clue (no eagle and ladybug together for "wings")
 - Preferred items, data sheet
 
 ### Steps
 
-1. Teach the talking part first. Show one picture and ask: "What does a bird do?" Wait for "Fly."
+1. Show 3 pictures and say "Point to the one that flies." Pointing, touching, handing it to you or looking at it all count.
 2. Run blocks of 15 tries, each picture 5 times.
-3. Then check pointing without teaching: show 3 pictures and say "Point to the one that flies."
-4. Most learners can point once they can say it. Teach pointing only for sets that don't carry over.
+3. Wait. If they pick right, big praise and a preferred item.
+4. Only if your BCBA has added a talking goal: show one picture and ask "What does a bird do?" They can answer by talking, signing, pictures or their device. Write it down separately.
 5. Move the pictures around. Don't put the same picture in the same spot more than twice in a row.
 
 ### If they get it wrong or don't respond
 
-1. Talking: ask again and say the answer for them to copy ("What does a bird do? Fly.").
-2. Pointing: hands in ready position, say the instruction again, and point to the right picture. Guide if needed.
+1. Hands in ready position, say the instruction again, and point to the right picture. Guide their hand only if they are OK with touch.
+2. Talking goal only: ask again and show the answer for them to copy ("What does a bird do? Fly.").
 3. Keep helping until they get it right.
 
 ### Rewards
@@ -131,7 +132,7 @@ The learner picks the item that fits a clue: what it does ("the one you read"), 
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets about 13 of 15 right without help, 3 blocks in a row, for both saying and pointing.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner picks the right one about 13 of 15 times without help, 3 blocks in a row, and with new pictures. A talking goal, if there is one, is checked separately.
 
 ## Notes for reviewers
 

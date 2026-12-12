@@ -76,13 +76,14 @@ The learner will name how others might feel from what they can see and from the 
 ## Teaching procedure
 
 1. **Pick feelings and cues.** Start with 4 feelings that have clear, visible cues (tired, hurt, sad, mad). Choose one everyday cue for each (Belisle et al., 2020).
+   **Write the accepted answers for each cue before teaching** ⚑. Most cues fit more than one feeling: a bandage can mean hurt, sad or scared; resting on a pillow can mean tired, sick or bored. List every answer that fits the cue and counts as correct, plus the main target the adult models. Accept an answer that fits the cue, especially when the learner names the cue ("hurt, because you have a bandage"), and accept honest uncertainty ("maybe tired", "I'm not sure, sleepy?").
 2. **Baseline.** Show the cue (put on a bandage, rest your head on a pillow) without saying "ouch" or acting it out, and ask "How might I be feeling right now?" Wait 3–5 s. Mix all four cues, two of each per 8-trial block. No prompts or feedback (Belisle et al., 2020).
 3. **Teach with most-to-least prompts.** Show the cue, ask, and wait 5 s. If wrong or no answer, model the full word and have the learner repeat it. On the next misses, give only the first sound ("ti..."), and go back to the full word if needed. Give a token and praise only for unprompted answers (Belisle et al., 2020).
 4. **Add pictures and real moments.** Once the learner meets mastery with the adult, use photos, books and real events (a classmate who fell, a sibling who is laughing) ⚑.
 5. **Teach feelings in context (older or advanced learners).** Show short clips or role plays where the same action means different feelings in different places. First teach "What is happening?", then "If someone is (crying at a wedding), how might they feel?" (Schmick et al., 2018).
 6. **Test untaught questions.** Without teaching, check whether the learner can name the feeling straight from the clip, and answer "I felt happy and I was crying, where was I?" (Schmick et al., 2018).
 7. **Use more examples if needed.** If untaught questions stay low, teach a few new clips with other feelings (scared, excited), then test again (Schmick et al., 2018).
-8. **Connect to the learner's own feelings.** In the same situations, ask "How do you feel?" and accept the learner's own answer. See also Telling how they feel (Language) for body sensations ⚑.
+8. **Connect to the learner's own feelings.** In the same situations, you may ask "How do you feel?" The learner's own feelings are theirs to share or keep private: accept whatever they say, including "I don't know" or "I don't want to say", and never correct, score, prompt or reward it as right or wrong. Never tell a learner what they feel. See also Telling how they feel (Language) for body sensations ⚑.
 
 ## Prompting strategy
 
@@ -94,7 +95,7 @@ The learner will name how others might feel from what they can see and from the 
 
 - Wrong or no answer within 5 s: give the prompt, require a repeat, and praise without a token (Belisle et al., 2020).
 - Repeated errors on one feeling: go back to the full model on the next trial (Belisle et al., 2020).
-- Lists several feelings or asks "Are you sad?": score as incorrect and model one word (Belisle et al., 2020).
+- Answers that fit the cue are correct, even if they differ from the modeled word; record the word used. In Belisle et al. (2020) listing several feelings or answering with a question was scored incorrect; this protocol instead counts a fitting answer or a guess with uncertainty ("Maybe sad?") as correct, and models one fitting word only if none of the answers fit ⚑.
 
 ## Reinforcement
 
@@ -126,19 +127,19 @@ The learner names how others might feel from what they see and the situation, an
 
 1. Start with 4 feelings: tired, hurt, sad, mad.
 2. Show the cue silently (put on a bandage, rest your head on a pillow). Don't say "ouch" or make a face yet.
-3. Ask "How might I be feeling right now?" Wait 5 seconds.
-4. Right on their own: praise and a token.
-5. Wrong or no answer: say the word ("Tired"). They repeat it. Next time, help with just the first sound ("Ti…").
+3. Ask "How might I be feeling right now?" Wait 5 seconds. Your BCBA gives you a list of the answers that fit each cue (a bandage can mean hurt, sad or scared).
+4. Any answer on the list, on their own: praise and a token. A guess like "maybe tired" or "sad, because of the bandage" also counts.
+5. An answer that doesn't fit, or no answer: say the word ("Tired"). They repeat it. Next time, help with just the first sound ("Ti…").
 6. Mix the feelings: two of each in a block of 8.
 7. Later, use photos, books and real moments (a classmate who fell). ⚑
 8. Older learners: show clips where the same action means different feelings (crying at a wedding). First ask "What's happening?", then "How might they feel?"
-9. In real situations, ask "How do you feel?" and accept their own answer. ⚑
+9. In real situations, you can ask "How do you feel?" Whatever they say is their answer: never mark it wrong, never correct it, and never tell them what they feel. "I don't want to say" is fine. ⚑
 
 ### If they get it wrong or don't respond
 
 1. Say the answer. They repeat it. Praise, but no token.
 2. Keeps missing one feeling: say the full word next time.
-3. Lists several feelings or asks "Are you sad?": that counts as wrong. Say one word.
+3. Names a feeling that fits the cue but isn't the one you modeled: that counts as right. Only answers that don't fit the cue get help.
 
 ### Rewards
 

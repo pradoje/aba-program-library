@@ -73,12 +73,13 @@ The learner will touch, point to or give the item or picture an adult names, fro
 ## Teaching procedure
 
 1. **Teach 3 items together from the start.** Show all 3 on every trial and change which one you ask for. Do not teach one item alone first (Grow & LeBlanc, 2013; Fisher et al., 2019).
-2. **Plan the layout ahead.** Each item should be the target 3 times in a 9-trial session and sit in each position (left, middle, right) equally. Set up the pictures out of the learner's view or use a pre-made board (Grow & LeBlanc, 2013).
+2. **Plan the order and layout ahead.** Each item should be the target 3 times in a 9-trial session and sit in each position (left, middle, right) equally. Use a balanced, unpredictable order that sometimes asks for the same item twice in a row (for example: cup, cup, shoe, ball, shoe, cup, ball, ball, shoe). Do not simply switch to a different item each time: a strict "never the same twice" pattern lets the learner rule out the last answer without listening. Rotate positions on a separate plan, so the target's position does not follow the order of names. Set up the pictures out of the learner's view or use a pre-made board (Grow & LeBlanc, 2013).
 3. **Keep the instruction short:** just the item name ("Cup"), not "Touch the cup" (Grow & LeBlanc, 2013).
-4. **Make sure the learner listens.** After you say the name, hold their hands gently and have them repeat the word before choosing. Fisher et al. (2019) used this for learners who could copy words.
+4. **Make sure the learner listens.** Fisher et al. (2019) had learners who could copy words repeat the name before choosing, with their hands gently held. This is optional: use the repeat only for a learner who can and wants to copy words, and hold hands only if the learner accepts it. Otherwise, wait until the learner is looking and quiet before you say the name.
 5. **Keep your eyes on the learner,** not the target, and keep your hands in the same place every trial (Grow & LeBlanc, 2013).
 6. **Add new sets** once a set is mastered, and mix in mastered items.
-7. **Check whether naming comes for free.** Show each learned picture and ask "What is it?". In Fisher et al. (2019), two children began naming most pictures without teaching.
+7. **Optionally check naming.** Show each learned picture and ask "What is it?". In Fisher et al. (2019), two children began naming most pictures without teaching; do not count on this for a given learner.
+8. **Record the first choice for each item.** On every trial, record the learner's first choice before any prompt or repeat. Keep a running first-choice accuracy for each item separately (for example, cup 3/3, shoe 1/3), so a single hard item is visible even when the session total looks good.
 
 ## Prompting strategy
 
@@ -120,14 +121,16 @@ The learner touches, points to or gives you the item you name ("Cup") from a gro
 
 ### Steps
 
-1. Put all 3 items out every time. Ask for a different one each time. Never teach one item alone.
+1. Put all 3 items out every time. Ask for them in the mixed order on your BCBA's sheet. Sometimes the same item comes twice in a row; that is on purpose. Never teach one item alone.
 2. Say just the name: "Cup." Look at the learner, not the item. Keep your hands in the same place.
-3. If your BCBA says so, gently hold their hands and have them repeat the word before they choose.
+3. If your BCBA says so, have them repeat the word before they choose. Only hold their hands if they are OK with it.
 4. Wait for them to look at all the items.
 5. **Helping:** hold up a matching copy of the right item in the middle (not next to it).
 6. Start by helping right away. After each session with 8 of 9 right, wait longer before helping: 2, then 5, 10, 20 seconds.
 7. Never help by moving the right item closer to them.
 8. Add new sets when a set is learned, and mix in old ones.
+9. Write down their first pick every time, before any help, for each item. If one item keeps getting missed, tell your BCBA.
+10. Move the items to new spots using your BCBA's position plan, not in the same pattern as the names.
 
 ### If they get it wrong or don't respond
 

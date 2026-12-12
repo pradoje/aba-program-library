@@ -23,7 +23,7 @@ materials:
 - Photo cards or a choice board with photos of the learner doing each activity (Goldman & DeLeon, 2022)
 - "Two kinds of materials for the same activity (e.g., crayons or colored pencils)"
 - A "None / Later / Something else" card or device button, always on the choice board
-- Data sheet with separate columns: chose without help (including none/later/other), started within the time the BCBA set or needed help to start, time engaged
+- "Data sheet with separate columns: chose without help (including none/later/other), started within the time the BCBA set or needed help to start, time engaged"
 masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review, two separate measures across 3 sessions with at least 2 different adults: (1) Choosing: when told \"Free time\" or shown the choice board, makes a choice without prompts on at least 80% of chances. Choosing \"none\", \"later\" or \"something else\" counts as a choice. (2) Getting started: starts the chosen activity within a time the BCBA sets (for example, 10 s) without help; needing help to start is recorded here, not as a failure to choose."
 targets:
 - Picks between 2 activity bins and starts the chosen activity

@@ -72,6 +72,20 @@ sources:
   url: "https://doi.org/10.1177/10983007020040030501"
   role: Primary study
   summary: Three 5-year-olds with autism learned household tasks such as setting the table and feeding a pet from a short over-the-shoulder video watched before each try, and kept doing them without the video. Cited here as one way to teach a single activity before it goes on the schedule.
+- authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
+  year: 2016
+  title: Communication Bill of Rights
+  journal: American Speech-Language-Hearing Association (web page; first published in Brady et al., 2016, American Journal on Intellectual and Developmental Disabilities)
+  url: "https://www.asha.org/NJC/Communication-Bill-of-Rights/"
+  role: Guideline
+  summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
+- authors: Behavior Analyst Certification Board
+  year: 2020
+  title: Ethics Code for Behavior Analysts
+  journal: Behavior Analyst Certification Board (effective January 1, 2022)
+  url: "https://www.bacb.com/ethics-information/ethics-codes/"
+  role: Guideline
+  summary: "The professional ethics code for BCBAs and BCaBAs. Cited for the general duties it sets out, such as protecting client dignity, privacy and welfare, obtaining consent, and supervising the people who carry out services. It does not prescribe the specific steps in this protocol."
 status: draft
 reviewedBy: pending
 reviewedDate: pending
@@ -89,24 +103,26 @@ The learner will use a picture or device schedule to complete a daily routine of
 1. **Choose the routine with the family** ⚑, such as getting ready in the morning or after-school time. Make sure the learner can already do each activity, or teach it first in its own program.
 2. **Make the schedule** ⚑. One photo or picture per page (binder) or per slot (strip, tablet or watch), in the order of the routine. Start with 2–3 activities and add more over time. A preferred activity can be the last picture ⚑.
 3. **Baseline.** Give one instruction ("Check your schedule" or "Time for your morning routine") and record, without prompting, whether the learner opens the schedule, looks at the picture, gets the materials, does the activity, puts it away and goes to the next picture.
-4. **Teach with graduated guidance from behind, with no spoken prompts** (MacDuff et al., 1993). Stand behind the learner and guide their hands to open the schedule, point to the picture, get the materials and start the activity. Do not talk during guidance, so the learner learns to follow the schedule, not your words.
-5. **Fade the guidance** (MacDuff et al., 1993): from full hand guidance to a light touch, then shadowing with your hands near theirs, then standing close behind, then farther away, then out of the room ⚑. Move to the next level once the learner stays on schedule at the current one.
-6. **Keep spoken reminders to one** ⚑. If the learner wanders off or stops, restate the first instruction once ("Check your schedule") or guide silently back to the schedule (Jimenez-Gomez et al., 2021).
-7. **Test flexibility.** Once the learner follows the schedule alone, change the order of the pictures and swap in new activities; if they follow the new order, the pictures are guiding them (MacDuff et al., 1993).
-8. **Move to a more portable or typical format when ready** ⚑: a smaller book, a phone or tablet app, or a watch that shows the next activity and vibrates (Jimenez-Gomez et al., 2021).
-9. **Use the schedule every day** in the real routine and coach caregivers to use the same steps.
-10. **Review data weekly** and add activities, change the format or fade the adult further ⚑.
+4. **Start with orientation and an agreed cue.** Before teaching, sit or stand where the learner can see you and the schedule. Show the schedule, go through the pictures together, and say what each one means. Agree on the cue that starts the routine ("Check your schedule", a tap on the book, or a timer) and on how the learner can ask for help or a break (a word, sign, help card or device message). Honor those requests whenever they are made.
+5. **Teach with the least help that works, starting with modeling or pointing** ⚑. After the cue, wait; if the learner does not start, point to the picture, then model the step on your own (open the schedule, point to the picture, get the materials). Use hand guidance only if the learner accepts it and less help has not worked, and stop at once if they pull away. Keep spoken prompts few, so the schedule, not your words, becomes the cue. MacDuff et al. (1993) instead used silent graduated guidance from behind the learner from the start; that is the study procedure, described in Sources, not the default here.
+6. **Fade your help** (adapted from MacDuff et al., 1993): from modeling or pointing (or, where used, hand guidance) to a light gesture, then standing close, then farther away, then out of the room ⚑. Move to the next level once the learner stays on schedule at the current one.
+7. **Record which steps the schedule alone supports.** For each step (open schedule, look at picture, get materials, do activity, put away, go to next), record whether the learner did it with the schedule only, or which help they needed. This shows which steps the pictures carry and which still depend on an adult.
+8. **Keep spoken reminders to one** ⚑. If the learner wanders off or stops, restate the first instruction once ("Check your schedule") or guide silently back to the schedule (Jimenez-Gomez et al., 2021).
+9. **Test flexibility.** Once the learner follows the schedule alone, change the order of the pictures and swap in new activities; if they follow the new order, the pictures are guiding them (MacDuff et al., 1993).
+10. **Move to a more portable or typical format when ready** ⚑: a smaller book, a phone or tablet app, or a watch that shows the next activity and vibrates (Jimenez-Gomez et al., 2021).
+11. **Use the schedule every day** in the real routine and coach caregivers to use the same steps.
+12. **Review data weekly** and add activities, change the format or fade the adult further ⚑.
 
 ## Prompting strategy
 
-- **Graduated guidance from behind, with no spoken prompts**, faded to shadowing and then distance (MacDuff et al., 1993).
+- **Least help first:** pointing to the picture or modeling the step, then (only if accepted and needed) light hand guidance, faded to standing close and then distance. MacDuff et al. (1993) used silent guidance from behind, faded to shadowing and then distance.
 - **Visual prompts from the schedule itself**, not adult reminders; repeated spoken reminders may become the learner's cue to move and add chances for adult attention (Jimenez-Gomez et al., 2021).
 - If a single activity is not yet learned, teach it separately, for example with a short video (Shipley-Benamou et al., 2002) ⚑.
 
 ## Error correction
 
-1. **Skips a picture or goes out of order:** silently guide back to the schedule and the missed picture.
-2. **Stops or wanders off:** restate the opening instruction once, or guide back to the schedule without talking (Jimenez-Gomez et al., 2021).
+1. **Skips a picture or goes out of order:** point to the schedule and the missed picture.
+2. **Stops or wanders off:** restate the opening instruction once, or point back to the schedule (Jimenez-Gomez et al., 2021). If the learner asks for help or a break, give it; that is not an error.
 3. **Can't do an activity:** take that activity off the schedule for now and teach it in its own program ⚑.
 4. **Problem behavior at a certain activity:** tell the BCBA; consider moving a preferred activity right after it ⚑.
 
@@ -141,24 +157,26 @@ The learner uses a picture schedule (or a tablet or watch) to do a routine, like
 
 ### Steps
 
-1. Give one instruction: "Check your schedule."
-2. Stand behind them. Don't talk. Gently guide their hands to look at the picture, get the materials and start the activity.
-3. When the activity is done, guide them to put things away and go back to the schedule for the next picture.
-4. Use less help as your BCBA says: light touch, then hands near theirs, then standing close, then farther away. ⚑
-5. At the end, praise them for finishing the whole schedule.
-6. Write down which parts they did without help.
+1. Before you start, sit where they can see you and the schedule. Go through the pictures together and say what each one means. Remind them how to ask for help or a break (word, sign, card or device).
+2. Give the cue your BCBA chose: "Check your schedule."
+3. Wait. If they don't start, point to the picture. Still not: show them the step yourself (open the book, point, get the materials). Use your hands on theirs only if your BCBA says so and they are OK with it. Stop if they pull away. Keep talking to a minimum. ⚑
+4. When the activity is done, point them to put things away and go back to the schedule for the next picture.
+5. Use less help as your BCBA says: pointing, then standing close, then farther away. ⚑
+6. At the end, praise them for finishing the whole schedule.
+7. For each step, write down whether the schedule alone was enough or what help you gave.
+8. If they ask for help or a break, give it. That is not a mistake.
 
 ### If they get it wrong or don't respond
 
-1. Skips a picture: without talking, guide them back to the right picture.
-2. Stops or walks away: say "Check your schedule" once, or guide them back without talking.
+1. Skips a picture: point to the right picture.
+2. Stops or walks away: say "Check your schedule" once, or point to the schedule.
 3. Can't do one of the activities, or gets upset at one: tell your BCBA. ⚑
 
 ### Rewards
 
 - Praise when the whole schedule is done
 - The favorite activity at the end of the schedule ⚑
-- Don't praise while you are guiding; let the pictures do the work ⚑
+- Keep praise for the end; let the pictures do the work ⚑
 
 ### When it's learned
 

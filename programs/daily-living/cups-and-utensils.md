@@ -23,7 +23,7 @@ prerequisites:
 - Brings a hand or finger food to the mouth
 - Grasps a thick-handled object
 materials:
-- The learner's usual meal or snack foods (thick foods that stay on a spoon, like yogurt or applesauce, and soft pieces that are easy to stab, like banana)
+- The learner's usual meal or snack foods, in the textures and amounts the learner's existing feeding plan allows (for example, foods that stay on a spoon and soft pieces that are easy to stab)
 - "Spoon and fork, with thick or built-up handles at first if helpful ⚑"
 - Small open cup, filled with only a small amount of liquid at first ⚑
 - Bowl with sides or a plate with a lip; non-slip mat
@@ -79,6 +79,13 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/22219530/"
   role: Primary study
   summary: Four 10–12-year-olds with learning or attention difficulties learned movement sequences by forward and by backward chaining. Both methods worked with small, inconsistent differences, and children chose both about equally. The tasks were arbitrary movement sequences, not eating.
+- authors: American Speech-Language-Hearing Association
+  year: 2026
+  title: Pediatric Feeding and Swallowing (Practice Portal)
+  journal: American Speech-Language-Hearing Association (web page, accessed December 2026)
+  url: "https://www.asha.org/practice-portal/clinical-topics/pediatric-feeding-and-swallowing/"
+  role: Guideline
+  summary: "Professional guidance on feeding and swallowing disorders in children. Lists coughing or choking during or after swallowing, gagging, a wet voice and breathing changes among the possible signs, and describes evaluation by a team usually led by a speech-language pathologist with medical and other professionals. Cited for those signs and for referring symptoms to the feeding team, not as a test of this protocol."
 status: draft
 reviewedBy: pending
 reviewedDate: pending
@@ -94,7 +101,7 @@ The learner will drink from an open cup and eat with a spoon and fork during mea
 ## Teaching procedure
 
 1. **Check safety first** ⚑. Confirm with caregivers (and the learner's doctor or feeding team where needed) that the learner eats and drinks safely. If the learner has a feeding disorder, gags, chokes or refuses most foods, stop and refer to a feeding specialist before running this program ⚑.
-2. **Pick the first target** ⚑. A common order is open cup with a little liquid, spoon with thick foods, fork with soft pieces, then spoon with runnier foods and fork with harder foods. Teach one utensil at a time.
+2. **Pick the first target** ⚑. Food and drink textures always follow the learner's existing feeding plan; this program never changes them. Within that plan, a common order is open cup with a little liquid, spoon with thick foods, fork with soft pieces, then spoon with runnier foods and fork with harder foods. Teach one utensil at a time.
 3. **Write a short task analysis.** For a spoon: pick up the spoon, scoop, lift, bring to the mouth, take the food off, put the spoon down (O'Brien et al., 1972 used six steps like these). For a cup: pick up with both hands, bring to the lips, tip, sip, put the cup down.
 4. **Baseline.** During a normal meal, put the utensil or cup in place and say "Time to eat" (or "Get a drink"). Record which steps the learner does without help and the percent of bites or drinks taken with the utensil or cup.
 5. **Set up for success** ⚑: a non-slip mat, a bowl with sides, thick-handled utensils, foods that stay on the spoon, and a cup with only a little liquid. Teach during real meals or snacks when the learner is hungry, not right after eating.
@@ -116,7 +123,8 @@ The learner will drink from an open cup and eat with a spoon and fork during mea
 1. **Reaches for food with fingers (when a utensil is the target):** gently block or redirect the hand to the utensil and help them finish the bite with it ⚑. Do not remove the plate or end the meal.
 2. **Spills or tips the cup:** stay calm, wipe it up, refill with a small amount, and help with the step that went wrong.
 3. **Same step wrong twice in a row:** give more help on that step for the next few bites.
-4. **Pushes the utensil or cup away, cries or refuses to eat:** do not force the utensil, cup or food; make the task easier (more help, thicker food, less liquid) and tell the BCBA ⚑. This program does not use escape extinction.
+4. **Pushes the utensil or cup away, cries or refuses to eat:** do not force the utensil, cup or food. Offer more help with the utensil, or end the practice and let the learner finish the meal their usual way, and tell the BCBA ⚑. Do not change food or drink textures or amounts on your own; those follow the feeding team's existing plan. This program does not use escape extinction.
+5. **Coughs, chokes, gags, has a wet or gurgly voice, or has trouble breathing while eating or drinking:** stop the practice right away and follow the learner's safety or emergency plan. Record what happened and tell the BCBA and caregivers the same day so the feeding team can review it before practice starts again. ASHA lists these among the possible signs of a swallowing problem, so treat them as a stop, not a wrong answer.
 
 ## Reinforcement
 
@@ -141,7 +149,7 @@ The learner drinks from an open cup and eats with a spoon and fork by themselves
 
 ### Get ready
 
-- The learner's food (thick foods like yogurt for spoons, soft pieces like banana for forks)
+- The learner's food, in the textures their feeding plan allows (never change textures yourself)
 - Spoon, fork, small cup with only a little drink in it
 - Bowl with sides, non-slip mat, napkin
 - Your BCBA's written step list
@@ -160,7 +168,8 @@ The learner drinks from an open cup and eats with a spoon and fork by themselves
 
 1. Grabs food with fingers: gently guide the hand back to the spoon or fork and help them finish that bite with it. ⚑
 2. Spills: stay calm, wipe it up, add a little more, and help with that step.
-3. Pushes it away, cries or won't eat: never force the food, cup or spoon. Make it easier and tell your BCBA. ⚑
+3. Pushes it away, cries or won't eat: never force the food, cup or spoon. Give more help with the spoon or cup, or stop practice and let them eat their usual way. Do not make the food thicker or thinner yourself. Tell your BCBA. ⚑
+4. Coughs, chokes, gags, sounds wet or gurgly, or has trouble breathing: stop right away and follow their safety plan. Write down what happened and tell your BCBA and the family today. Do not start practice again until your BCBA says the feeding team has checked.
 
 ### Rewards
 

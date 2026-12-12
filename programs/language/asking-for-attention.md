@@ -21,7 +21,7 @@ summary: Teaches the learner to get someone's attention in an appropriate way ("
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Looks toward an object when an adult points to it (see Following a Point or Look)
-- Has some way to get attention: short words ("Look!", "Wow!"), a wave or gesture, a sign, or a device message
+- "Has some way to get attention: short words (\"Look!\", \"Wow!\"), a wave or gesture, a sign, or a device message"
 - Enjoys adult attention, praise or physical play (tickles, high fives) ⚑
 materials:
 - Surprising or interesting things placed around the room (a toy in an odd place, an oversized balloon, a stuffed animal wearing a hat)

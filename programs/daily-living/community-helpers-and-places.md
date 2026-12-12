@@ -21,7 +21,7 @@ prerequisites:
 - The learner can point to and name common objects and pictures (see Finding items and Naming objects and pictures)
 - The learner can repeat words or use another reliable response form (sign, picture, device)
 materials:
-- Photos of real helpers and places from the learner's own community, several of each (different people, uniforms, buildings) ⚑
+- Photos of real helpers and places from the learner's own community, several of each (different people, uniforms, buildings), including helpers in ordinary clothes (a librarian, a store worker with only a name tag, a teacher) and photos of one place with several helpers (a store with a cashier, a stocker and a manager) ⚑
 - Picture books, short videos or toy figures of helpers (optional)
 - Preferred items or activities for rewards
 - Data sheet (target, prompt level, correct or incorrect), pen or app
@@ -32,7 +32,8 @@ targets:
 - Says what a helper does ("Who puts out fires?" "A firefighter") and fills in "The person who … is a …"
 - Says what you do at a place ("What do you do at the library?" "Read books")
 - Names helpers and places during real outings, with no question asked first
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: the learner answers at least 90% of trials correctly without prompts across 2 sessions with mixed targets, including photos not used in teaching, and then names the target during at least 2 community outings."
+- Finds a person who can help at a place (behind the counter, wearing a name tag or lanyard, at the help desk), even without a uniform
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review, three separate measures, each at least 9 of 10 trials correct without prompts across 2 sessions with mixed targets, including photos not used in teaching: (1) identifying (points to the helper or place when named), (2) naming, and (3) describing what the helper does or what happens at the place. Then, on at least 2 community outings, the learner finds someone who can help (a worker at a counter, a cashier, a staff member with a name tag) even when no one is in uniform."
 sources:
 - authors: Bak, M. Y. S., Dueñas, A. D., Avendaño, S. M., Graham, A. C., & Stanley, T.
   year: 2021
@@ -101,14 +102,15 @@ The learner will point to and name common community helpers and places, say what
 
 1. **Choose targets from the learner's own life** ⚑ (Bak et al., 2021). Ask the family which helpers and places the learner meets (their doctor's office, their school, the store they use). Start with 3–5 helpers or places.
 2. **Collect varied photos.** Use several photos of each target: different people, uniforms and buildings, including photos of the actual places in the learner's town (Bak et al., 2021).
-3. **Baseline.** Show each photo and ask "Who is this?" or "What place is this?", and ask the learner to point to each one in a set of 3 ("Show me the firefighter"). Record answers without help.
+3. **Baseline, three separate measures.** Record identifying (pointing), naming and describing on separate lines; one does not stand in for another. Show each photo and ask "Who is this?" or "What place is this?", and ask the learner to point to each one in a set of 3 ("Show me the firefighter"). Record answers without help.
 4. **Teach pointing (listener) with mixed targets** (Grow & LeBlanc, 2013). Put 3 photos on the table, say the name once ("Firefighter"), and wait. Mix targets from the start, rotate positions, and avoid looking at or pointing to the answer by accident.
 5. **Teach naming (tact).** Show the photo and give an immediate spoken prompt ("Firefighter"), then fade with a short time delay so the learner says it before the prompt. Sometimes ask "Who is this?" and sometimes just show the photo with no question (Marchese et al., 2012; Bak et al., 2021). If the learner starts repeating the question, use the photo alone ⚑.
 6. **Teach what helpers do and what happens at places.** Use fill-ins and questions ("The person who puts out fires is a…", "Who helps you when you're sick?", "What do you do at the park?"). Teaching the spoken answer can also produce pointing without extra teaching (Kodak & Paden, 2015).
-7. **Mix all mastered and new targets** in each session so the learner must listen to and look at each item carefully (Grow & LeBlanc, 2013).
-8. **Test with new photos** not used in teaching. If the learner fails, add more examples (Bak et al., 2021).
-9. **Teach in natural settings** (Bak et al., 2021). Look at books and videos about helpers together, play pretend with toy figures (see Role-play), and on outings point out real helpers and places ("Look, a mail carrier!"), giving the learner time to name them first.
-10. **Link to safety.** Once the learner knows helpers, connect the names to safety programs (police officer, store worker with a name tag; see Getting lost) ⚑.
+7. **Include helpers without uniforms and places with several helpers.** Many helpers wear ordinary clothes (a librarian, a teacher, a store worker with a name tag), and one place can have several helpers (a cashier, a stocker and a manager in a store). Teach cues other than uniforms: standing behind a counter or at a help desk, a name tag or lanyard, doing the job. The point is that the learner can find someone to ask for help without having to recognize a uniform.
+8. **Mix all mastered and new targets** in each session so the learner must listen to and look at each item carefully (Grow & LeBlanc, 2013).
+9. **Test with new photos** not used in teaching. If the learner fails, add more examples (Bak et al., 2021).
+10. **Teach in natural settings** (Bak et al., 2021). Look at books and videos about helpers together, play pretend with toy figures (see Role-play), and on outings point out real helpers and places ("Look, a mail carrier!"), giving the learner time to name them first.
+11. **Link to safety.** Once the learner knows helpers, connect the names to safety programs (police officer, store worker with a name tag; see Getting lost) ⚑.
 
 ## Prompting strategy
 
@@ -146,7 +148,7 @@ The learner learns to point to and name community helpers (like a doctor or fire
 
 ### Get ready
 
-- Photos of helpers and places (several of each, from your BCBA) ⚑
+- Photos of helpers and places (several of each, from your BCBA), including helpers in everyday clothes and places with more than one helper ⚑
 - Small rewards
 - Data sheet
 
@@ -158,8 +160,9 @@ The learner learns to point to and name community helpers (like a doctor or fire
 4. Sometimes ask "Who is this?" and sometimes just show the photo.
 5. Ask what helpers do: "The person who puts out fires is a…" or "Who helps you when you're sick?"
 6. Mix all the photos together, and move them around each time.
-7. On outings, point out helpers and places and give them time to name them.
-8. Write down each answer and how much help you gave.
+7. Include helpers who don't wear uniforms. Point out other clues: behind the counter, a name tag, at the help desk. "Who could help you here?"
+8. On outings, point out helpers and places and give them time to name them.
+9. Write down each answer and how much help you gave, on separate lines for pointing, naming and saying what they do.
 
 ### If they get it wrong or don't respond
 
@@ -175,7 +178,7 @@ The learner learns to point to and name community helpers (like a doctor or fire
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner answers almost all trials right with no help, with new photos too, and then names helpers or places on at least 2 outings.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner points, names and says what helpers do (each checked on its own) almost all the time with no help, with new photos too, and then finds someone who could help on at least 2 outings, even if no one is in uniform.
 
 ## Notes for reviewers
 

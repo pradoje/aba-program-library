@@ -98,8 +98,8 @@ The learner will open and close the fasteners on their own clothes and shoes (st
 3. **Baseline.** On the learner's own clothing, say "Button your shirt" (or the fastener) and record which steps they do with no help and, for buttons, how many they finish in a minute (Vascelli et al., 2020).
 4. **Start on a practice board or large version if needed** ⚑, with the fastener in front of the learner at the table, then move to the garment on a lap or table, then to the garment the learner is wearing. Watching their own hands is harder when the fastener is on their own body ⚑.
 5. **Choose a chaining method** ⚑. Forward and backward chaining were about equally fast in Slocum & Tiger (2011). Backward chaining suits buttoning and zipping: you do the early steps, the learner does the last pull and sees the result. Guide the learner through untaught steps so the fastener ends up closed (Bancroft et al., 2011) ⚑.
-6. **Find and practice the hard movement** if the learner knows the steps but is slow or gives up ⚑. Watch which step stalls, name the hand movement behind it (pinching, pushing through, pulling a tab), and practice it on its own as a short timed game a few times a day: Vascelli et al. (2020) had the learner pick up coins from a table edge and push coins into a piggy-bank slot in 15-s bursts, with goals set from how fast peers did them. Then try the fastener again. Check with an occupational therapist where one is involved ⚑.
-7. **Use clothing and setup that help at first** ⚑: bigger buttons, a ring or loop on the zipper pull, two-colored or thicker laces, the garment laid flat on a table.
+6. **Find and practice the hard movement** if the learner knows the steps but is slow or gives up ⚑. Watch which step stalls, name the hand movement behind it (pinching, pushing through, pulling a tab), and practice it on its own as a short timed game a few times a day: Vascelli et al. (2020) had the learner pick up coins from a table edge and push coins into a piggy-bank slot in 15-s bursts, with goals set from how fast peers did them. Then try the fastener again. Faster movement drills do not prove better dressing: after each block of practice games, check transfer on an actual clothing fastener (the learner's own shirt, coat or shoes) and judge progress by that check, not by the game counts. Check with an occupational therapist where one is involved ⚑.
+7. **Use clothing and setup that help** ⚑: bigger buttons, a ring or larger tab on the zipper pull, two-colored or thicker laces, the garment laid flat on a table. Adapted closures (magnetic or hook-and-loop closures, elastic or no-tie laces, pull-on clothing) are a valid long-term choice, not only a step on the way, when they better serve the learner's daily goal. The learner, family and BCBA (with an occupational therapist where involved) decide which fasteners are worth teaching.
 8. **Teach in short daily sessions plus natural times** (getting dressed, putting on a coat for recess, packing a backpack) ⚑.
 9. **Move toward real speed.** Once the steps are independent, check how long a fastener takes in daily life; Vascelli et al. (2020) measured buttons per minute and set goals from peers ⚑.
 10. **Review data every few sessions** and adjust the step size, prompt, practice game or reinforcer for any step that is not improving ⚑.
@@ -146,6 +146,7 @@ The learner opens and closes the fasteners on their own clothes and shoes: strap
 
 - The learner's own clothes or shoes with the fastener you are teaching
 - Practice board or big buttons or zipper, if your BCBA uses one ⚑
+- Bigger zipper tabs or adapted closures (magnetic, hook-and-loop, no-tie laces), if the family and BCBA chose them
 - Coins and a piggy bank or small blocks, and a timer, if there are practice games
 - Your BCBA's written step list
 - Data sheet, praise and a reward
@@ -156,7 +157,7 @@ The learner opens and closes the fasteners on their own clothes and shoes: strap
 2. Say "Button your shirt" (or "Zip your coat"). Your BCBA will tell you which step you are teaching; often it is the last one (like pulling the button through), and you help with the earlier steps.
 3. On the step you are teaching, give the help your BCBA chose: guide their hands at first, then use less touch, then just point or show. Stand or sit beside them, facing the same way, when you show. ⚑
 4. Praise right away when they do the step.
-5. If you have practice games (like picking up coins or pushing coins into a piggy bank), run each one for the time your BCBA says, count only correct ones, then praise and show the right way once. ⚑
+5. If you have practice games (like picking up coins or pushing coins into a piggy bank), run each one for the time your BCBA says, count only correct ones, then praise and show the right way once. Afterward, always try a real fastener on their own clothes and write down how it went; that is the check that counts. ⚑
 6. Give the reward when the fastener is done.
 7. Write down each step (on their own, or what help you gave) and any game counts.
 

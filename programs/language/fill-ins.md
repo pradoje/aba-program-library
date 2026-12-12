@@ -78,7 +78,9 @@ The learner will finish familiar phrases, song lines and simple statements out l
 4. **Add a delay.** Wait 1 second longer each session (up to about 6–10 seconds) before prompting, so the learner can answer first. If most errors are wrong answers rather than no answer, do not lengthen the wait yet (Kodak & Paden, 2015).
 5. **Reward unprompted answers more.** Once the learner answers on their own on half the trials, give praise plus a preferred item for unprompted answers and praise only for prompted ones (Kodak & Paden, 2015).
 6. **Check the listener side.** After the learner says the answers, check whether they can also point to the right picture for the same statements; it often comes without extra teaching (Kodak & Paden, 2015).
-7. **Link fill-ins together.** For known items, chain short statements about the same thing ("A cup has a...", "A cup is something you...", "A cup is a...") (Alzrayer, 2020).
+7. **Decide what counts as correct before teaching** ⚑. Many everyday fill-ins have more than one right answer: "You wash with..." can be soap, water, a washcloth or a sponge; "A cow says..." can be moo or a mooing sound. For each statement, list the acceptable answers on the data sheet and count any of them as correct, by speech, sign or device. Use exact-word scoring only for a fixed text, such as the next word of a specific song line ("Twinkle, twinkle, little... star") or a quotation.
+8. **Record the first answer separately.** On each trial, record the learner's first answer (correct, other answer, or none) before any model. A correct repeat after a model is recorded as "prompted", never as a first-answer correct.
+9. **Link fill-ins together.** For known items, chain short statements about the same thing ("A cup has a...", "A cup is something you...", "A cup is a...") (Alzrayer, 2020).
 
 ## Prompting strategy
 
@@ -89,7 +91,7 @@ The learner will finish familiar phrases, song lines and simple statements out l
 
 ## Error correction
 
-- After a wrong answer or no answer, repeat the statement, give the answer right away, do a short easy task (copy an action), then present the statement again (Alzrayer, 2020).
+- Correction is only for an answer that is not on the acceptable list, or no answer. After one of those, repeat the statement, give the answer right away, do a short easy task (copy an action), then present the statement again (Alzrayer, 2020).
 
 ## Reinforcement
 
@@ -110,7 +112,7 @@ The learner finishes familiar phrases when you pause ("Ready, set… go!", "A co
 
 ### Get ready
 
-- Your BCBA's list of 4–6 fill-ins (songs, routines, animal sounds, what things are for)
+- Your BCBA's list of 4–6 fill-ins (songs, routines, animal sounds, what things are for), with all the answers that count for each one
 - Pictures of the answers, for helping
 - Preferred items or tokens, data sheet
 
@@ -122,10 +124,12 @@ The learner finishes familiar phrases when you pause ("Ready, set… go!", "A co
 4. If most mistakes are wrong answers (not silence), don't make the wait longer yet. Tell your BCBA.
 5. Once they answer on their own about half the time: praise + item for answers on their own, praise only for helped answers.
 6. For songs and routines, pause and lean in. Help with just the first sound if needed. ⚑
+7. Any answer on your BCBA's list counts as right (for "You wash with…", soap, water or a washcloth). Only exact song lines need the exact word.
+8. Write down their first answer before you help. If they get it right only after you said it, mark it as helped.
 
 ### If they get it wrong or don't respond
 
-1. Say the start again and give the answer right away.
+1. Only if the answer is not on the list, or no answer: say the start again and give the answer right away.
 2. Have them do a quick easy task (copy an action).
 3. Say the start again and wait.
 

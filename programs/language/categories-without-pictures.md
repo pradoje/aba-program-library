@@ -23,7 +23,7 @@ materials:
 - Picture cards of category members (for a warm-up)
 - Token board and preferred items
 - Optional visual reminder of the rule (for example, a card showing how many different answers are needed) ⚑
-- Data sheet with two columns per trial: valid member (yes/no) and new this session (yes/no), pen or app
+- "Data sheet with two columns per trial: valid member (yes/no) and new this session (yes/no), pen or app"
 masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review, two separate measures in a 10-trial session for 2 sessions in a row, across 3 categories: (1) category accuracy, at least 9 of 10 answers are valid members of the category (a repeated valid member counts as correct here); (2) variety, at least 8 different valid members named. The group name is also given correctly for at least 9 of 10 items."
 targets:
 - Naming members ("Tell me an animal / a fruit / a vehicle")

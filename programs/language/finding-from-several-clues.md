@@ -13,7 +13,7 @@ assessmentTags:
 - tool: Vineland-3
   domain: Communication
   subdomain: Receptive
-summary: Teaches the learner to find an item from a description with two or more parts ("the animal that has stripes", "the red one you drink from"), using a grid so untaught combinations come for free.
+summary: "Teaches the learner to find an item from a description with two or more parts (\"the animal that has stripes\", \"the red one you drink from\"), using a grid where some combinations are taught and every untaught one is checked."
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Finds items by one clue (see Finding by Color, Size and Description; Finding by What It Does, Its Parts, or Its Group)
@@ -23,7 +23,7 @@ materials:
 - A grid plan of clue combinations
 - Preferred items for reinforcement
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: taught combinations at least 80% unprompted for 2 sessions in a row, then at least 80% on untaught combinations."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: taught combinations at least 80% unprompted for 2 sessions in a row, and each untaught combination probed and recorded separately. Untaught combinations that are not yet correct are taught directly; they are not assumed to come without teaching."
 targets:
 - Two features ("the big red one")
 - Group + feature ("the animal with a long neck")
@@ -84,10 +84,15 @@ The learner will pick the item that fits a description with two or more parts, f
 ## Teaching procedure
 
 1. **Build the set so one clue is never enough.** If the clue is "the red cup", include a red ball and a blue cup, so the learner must use both parts (Grow & LeBlanc, 2013) ⚑.
-2. **Use a grid.** Put one clue type on each side (e.g., 3 colors × 3 objects). Teach only the diagonal cells; test the others (as in Jimenez-Gomez et al., 2019, who used toys × actions with "Show me ___") ⚑.
+2. **Use a grid.** Put one clue type on each side (e.g., 3 colors × 3 objects). Teach only the diagonal cells; test the others (as in Jimenez-Gomez et al., 2019, who used toys × actions with "Show me ___") ⚑. A simple taught-versus-untaught grid for the reviewer, using red and blue with cup and ball:
+   - red cup: taught
+   - blue ball: taught
+   - red ball: untaught, probe
+   - blue cup: untaught, probe
+   On every trial all four items are on the table, so each wrong choice shares exactly one feature with the target (for "red cup", the red ball shares the color and the blue cup shares the object). A 3 × 3 grid works the same way, with 3 taught and 6 untaught cells.
 3. **Baseline every cell** without feedback.
 4. **Teach the diagonal** in mixed sessions, with prompts faded over time.
-5. **Test untaught cells.** In Jimenez-Gomez et al. (2019), children responded to some untaught pairs, and later grids needed less teaching.
+5. **Probe every untaught cell, one by one,** without help, and record each pair on the grid as correct or not yet. In Jimenez-Gomez et al. (2019), three children responded correctly to some, not all, untaught pairs, and later grids needed less teaching. Teach any untaught pair that is not yet correct.
 6. **Add a third clue** or new grids once two-part clues are steady ⚑.
 7. **"What doesn't belong":** show 3–4 items where all but one share a group or feature, and ask which one does not fit ⚑.
 
@@ -129,7 +134,7 @@ The learner picks the item that fits a description with two or more parts ("the 
 2. Wait. If they pick right, praise and reward.
 3. If they need help, point to the right one. Over time, wait 2–5 seconds before helping.
 4. Teach only the combinations your BCBA marked. Mix them in each session.
-5. Test the other combinations without help.
+5. Test each of the other combinations without help, one at a time, and mark each one on the grid: right, or not yet. Your BCBA will tell you which "not yet" ones to teach.
 6. If they keep picking an item that fits only one clue, practice each single clue for a bit in the same session. ⚑
 7. Later, your BCBA may add a third clue or "Which one doesn't belong?" ⚑
 

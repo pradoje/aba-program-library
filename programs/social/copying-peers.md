@@ -26,8 +26,8 @@ materials:
 - Preferred items for reinforcement (small snacks, stickers, tokens toward a short video)
 - Optional picture cards showing the peer which action to do
 - One or more peers who follow simple directions and play with the materials
-- Data sheet or app, timer
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: in 10-minute play sessions, copies the peer without a prompt more often than with a prompt, at a steady level clearly above baseline, for 3 sessions in a row (Francis et al., 2020); then keeps copying with a new peer, new toys and a new adult."
+- Data sheet or app, timer (record each opportunity: independent copy, prompted copy, or no copy; plus a tally of the learner's own new play ideas)
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: in 10-minute play sessions with about 10 copying opportunities (cued peer actions) each, the learner copies without a prompt on at least 7 of 10 opportunities (reported as independent copies per opportunity, for example 7/10), for 3 sessions in a row, clearly above baseline; then with a new peer, new toys and a new adult. The learner's own creative play (new actions not shown by the peer) is counted on a separate line and is welcome. Francis et al. (2020) used \"more unprompted than prompted copies\"; that comparison is not used here because it could be met with one unprompted copy and no prompts."
 targets:
 - Copies a peer's action with the same toy (rolls the dough, stacks a block, pushes a car)
 - Copies a peer's action after looking at the peer when told "Do what (name) is doing"
@@ -74,13 +74,14 @@ The learner will watch a peer and copy what the peer does with toys during play,
 ## Teaching procedure
 
 1. **Check the starting point.** Both studies chose children who copied adult actions with toys but seldom copied peers. Check adult imitation first. If it is not there yet, teach Imitating Actions before this program ⚑.
-2. **Baseline.** Seat the learner across a small table from a peer, each with the same set of toys. Run a 10-minute play session. About once a minute, say the learner's name, "Look at (peer)", "Do what (peer) is doing", and give no help. Count copies: the same action with the same kind of toy, lasting at least 1 second, starting within about 6 seconds of the peer's action, with the learner looking at the peer (Sweeney et al., 2023; Francis et al., 2020).
+2. **Baseline.** Seat the learner across a small table from a peer, each with the same set of toys. Run a 10-minute play session. About once a minute, say the learner's name, "Look at (peer)", "Do what (peer) is doing", and give no help. Record the number of opportunities (cues) and count copies per opportunity: the same action with the same kind of toy, lasting at least 1 second, starting within about 6 seconds of the peer's action, with the learner looking at the peer (Sweeney et al., 2023; Francis et al., 2020).
 3. **Teach with help right away (0-second delay).** Give the same cue, then right away physically guide the learner to copy the peer's action. Praise and give the reinforcer for every copy. Run at least 5, and about 10, cues per 10-minute session.
 4. **Wait a little longer before helping.** After about 3 sessions of guided copies with no errors, wait 3 seconds after the cue before helping. After more good sessions, wait 6 seconds. Reinforce any copy, whether prompted or not, and any copy the learner makes on their own between cues.
 5. **Make the peer easy to copy.** If progress is slow, give the peer a picture card of a clear action to do. Use the same peer for a while, and pick peers who play in a clear, lively way (Sweeney et al., 2023).
 6. **Reward copying on their own more.** If the learner waits for help or reaches for the adult's hands, reinforce only copies made before the prompt. Or give a token for each one, cashed in for a short video (Sweeney et al., 2023; Francis et al., 2020).
 7. **Thin the rewards, don't stop them.** Once copying is steady, reward every second copy and then every third. Copying held this way, but it dropped when rewards stopped altogether (Sweeney et al., 2023).
-8. **Plan carryover.** Run short sessions in other play areas with new peers, new toys and other adults, and keep some reward there. In Francis et al. (2020), copying taught at one table did not carry over on its own ⚑.
+8. **Count creative play separately.** If the learner does their own thing with the toys (a new action the peer didn't show), that is not a missed copy. Note it on the creative-play line and enjoy it with them; offer the copy again at the next opportunity.
+9. **Plan carryover.** Run short sessions in other play areas with new peers, new toys and other adults, and keep some reward there. In Francis et al. (2020), copying taught at one table did not carry over on its own ⚑.
 
 ## Prompting strategy
 
@@ -90,7 +91,8 @@ The learner will watch a peer and copy what the peer does with toys during play,
 
 ## Error correction
 
-- No copy, or a different action, before the prompt: give the prompt at the current delay, then reinforce the guided copy.
+- No copy before the prompt: give the prompt at the current delay, then reinforce the guided copy.
+- A different, creative action: not an error. Note it as the learner's own play; offer the copy again at the next cue.
 - Errors after the prompt as well: go back to a shorter delay for a session or two ⚑.
 - Learner keeps waiting for help: reinforce only unprompted copies and check that the reinforcer is still wanted (Sweeney et al., 2023; Francis et al., 2020).
 
@@ -120,7 +122,7 @@ The learner watches a peer and copies what the peer does with toys, first when t
 - A peer who plays in a clear, lively way
 - Picture cards to show the peer what to do (optional)
 - Small snacks, stickers or tokens (check what the learner wants often)
-- Timer, data sheet
+- Timer, data sheet (for each cue: copied alone, copied with help, or no copy; plus a tally of their own new ideas)
 
 ### Steps
 
@@ -131,12 +133,14 @@ The learner watches a peer and copies what the peer does with toys, first when t
 5. Reward any copy, with or without help, and any copy they do on their own between cues.
 6. Make the peer easy to copy: give the peer a picture card of a clear action.
 7. If they wait for your help, reward only copies made before you help.
-8. Once copying is steady, reward every 2nd, then every 3rd copy. Don't stop rewards completely.
-9. Practice in other play areas with new peers, toys and adults. ⚑
+8. If they do their own new thing with the toys, that's fine: mark it on the "own ideas" line, not as a miss.
+9. Once copying is steady, reward every 2nd, then every 3rd copy. Don't stop rewards completely.
+10. Practice in other play areas with new peers, toys and adults. ⚑
 
 ### If they get it wrong or don't respond
 
-1. No copy, or a different action: help at the current wait time, then reward the helped copy.
+1. No copy: help at the current wait time, then reward the helped copy.
+   - A different action they made up: not a mistake. Note it and try again at the next cue.
 2. Mistakes even with help: go back to a shorter wait for a session or two. ⚑
 3. Pushes back against hand help: point to the peer's toy, then theirs, instead.
 
@@ -147,7 +151,7 @@ The learner watches a peer and copies what the peer does with toys, first when t
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner copies on their own more than with help, for 3 sessions, then with a new peer, toys and adult.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner copies on their own on about 7 of every 10 cues for 3 sessions, then with a new peer, toys and adult. Always write down how many cues you gave.
 
 ## Notes for reviewers
 

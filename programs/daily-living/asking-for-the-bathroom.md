@@ -24,7 +24,7 @@ materials:
 - "The learner's way to ask: a toilet picture (front of the picture book, on a card worn or posted near the learner), a toilet button on the home screen of their device, or a sign or word"
 - The current sit schedule and a timer
 - Underwear (not diapers or pull-ups) during teaching ⚑
-- Data sheet with separate columns: asks (time, prompted or independent), what happened after each ask (void, bowel movement, nothing, other need), accidents, scheduled sits; pen or app
+- "Data sheet with separate columns: asks (time, prompted or independent), what happened after each ask (void, bowel movement, nothing, other need), accidents, scheduled sits; pen or app"
 - Reinforcers for voiding in the toilet
 masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: on 3 consecutive days, the learner asks on their own before a share of voids that the BCBA sets and there are no accidents; then confirmed with a second adult and in a second setting (home or a community restroom). Every ask is honored right away. Whether an ask was followed by a void is logged on a separate line to inform schedule and health review; it is not used to judge whether an ask was \"real\" and is not part of mastery."
 targets:

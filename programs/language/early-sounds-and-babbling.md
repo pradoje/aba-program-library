@@ -23,8 +23,9 @@ materials:
 - Preferred toys, snacks or activities (from a preference assessment)
 - List of the sounds the learner already makes
 - Timer
+- The learner's usual ways to communicate (gestures, signs, pictures or a speech device), within reach the whole session
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: the learner copies at least 8 of 10 modeled sounds or syllables from their own sound list, across 2 adults and 3 sessions in a row."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner, as two separate measures. Draft suggestion pending review: (1) self-started sounds, meaning sounds the learner makes on their own during a short play sample, stay at or above their starting level and include more different sounds than at baseline; and (2) copying, meaning the learner copies at least 8 of 10 modeled sounds or syllables from their own sound list, across 2 adults and 3 sessions in a row. Copying does not count as met if self-started sounds have dropped."
 targets:
 - More sounds overall during play
 - Vowel sounds (ah, oo, ee)
@@ -58,6 +59,13 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/41427073/"
   role: Review
   summary: Reviewed 12 studies (2015 to 2024) in which an adult said a sound and then immediately gave the child something they liked, to make that sound more likely. Overall the procedure raised vocalizations, but results varied a lot between children. Features linked with better results included young children, sounds the child already made now and then, one sound per pairing, getting the child's attention first, preference assessments, and not delivering the item right after the child happened to say the sound.
+- authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
+  year: 2016
+  title: Communication Bill of Rights
+  journal: American Speech-Language-Hearing Association (web page; first published in Brady et al., 2016, American Journal on Intellectual and Developmental Disabilities)
+  url: "https://www.asha.org/NJC/Communication-Bill-of-Rights/"
+  role: Guideline
+  summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
 status: draft
 reviewedBy: pending
 reviewedDate: pending
@@ -78,12 +86,14 @@ The learner will make sounds more often, use more different sounds, and copy sim
 4. **Take turns.** Pause after copying, so the learner has a chance to make another sound. Keep the back-and-forth going.
 5. **Start saying the sound first.** Once the learner makes sounds often, say a sound from their list and wait a few seconds. Praise and play when the learner copies it, even roughly at first (Neimy et al., 2020) ⚑.
 6. **If the learner makes few sounds, add pairing.** Get the learner's attention, say one target sound 1–3 times, and then hand over a preferred item right away. Use one sound per pairing, and let the learner start trials when possible (for example by reaching for the item) (Oliveira et al., 2025).
-7. **Check after pairing.** Right after a block of pairings, watch for a few minutes without prompting and count how often the learner says the paired sound (Oliveira et al., 2025).
-8. **Shape closer copies.** Over time, praise only copies that sound more and more like the model, then move to new sounds and two-syllable strings (ba-ba) ⚑.
+7. **Keep two counts, always separate** ⚑. In a short play sample with no models (for example, the first 2 minutes of a session), count the sounds the learner makes on their own and how many different ones. In the copying part, count copies of modeled sounds. Graph them separately. If copying goes up while self-started sounds go down, tell the BCBA; more copying should not replace the learner starting their own sounds.
+8. **Check after pairing.** Right after a block of pairings, watch for a few minutes without prompting and count how often the learner says the paired sound (Oliveira et al., 2025).
+9. **Keep every way of communicating open.** This program adds sounds; it never takes away other ways to communicate. Gestures, signs, pictures and a speech device stay available all session, and a request in any of those forms is honored right away. Never hold back a device or ignore a gesture to get a sound.
+10. **Shape closer copies.** Over time, praise only copies that sound more and more like the model, then move to new sounds and two-syllable strings (ba-ba) ⚑.
 
 ## Prompting strategy
 
-- Exaggerate the sound and your mouth movements, and say it close to the learner's face ⚑.
+- Exaggerate the sound and your mouth movements, at a distance the learner is comfortable with (close to the face only if the learner likes that) ⚑.
 - Use sounds the learner already says on their own before trying new ones (Oliveira et al., 2025).
 - Do not physically prompt mouth movements. If no copies appear, return to steps 3–4 and pairing ⚑.
 
@@ -115,6 +125,7 @@ The learner makes more sounds, more kinds of sounds, and copies simple sounds yo
 - Favorite toys, snacks or activities
 - Your BCBA's list of sounds the learner already makes
 - Timer, data sheet
+- Their gestures, signs, pictures or speech device, within reach the whole time
 
 ### Steps
 
@@ -125,12 +136,14 @@ The learner makes more sounds, more kinds of sounds, and copies simple sounds yo
 5. If they copy you, even roughly, praise and play. ⚑
 6. If they make very few sounds: get their attention, say one target sound 1–3 times, then hand over a favorite item right away. ⚑
 7. After those pairings, watch for a few minutes without helping and count how often they say that sound.
+   Keep two separate counts every session: sounds they make on their own (during a short play time with no models from you), and sounds they copy from you. Tell your BCBA if their own sounds go down.
+   If they point, sign, use pictures or their device to ask for something, give it. Never take these away to get a sound.
 8. Over time, praise only copies that sound closer to yours, then try new sounds and doubles (ba-ba), as your BCBA says. ⚑
 
 ### If they get it wrong or don't respond
 
 1. Never say "no" or correct. Keep playing and try again later.
-2. Exaggerate the sound and your mouth, close to their face. ⚑
+2. Exaggerate the sound and your mouth, at a distance they are comfortable with. ⚑
 3. Don't move their mouth with your hands. ⚑
 4. During pairing, if they say the sound just as you're about to pair, hold the item back for about 20 seconds.
 
@@ -142,7 +155,7 @@ The learner makes more sounds, more kinds of sounds, and copies simple sounds yo
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner copies about 8 of 10 sounds from their list, with 2 adults, across several sessions.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner copies about 8 of 10 sounds from their list, with 2 adults, across several sessions, and their own sounds have not gone down.
 
 ## Notes for reviewers
 

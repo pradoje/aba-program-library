@@ -76,10 +76,11 @@ The learner will pick the item that matches a spoken color, shape, size or descr
 5. **Use 15-trial blocks** (each target 5 times) for feature targets (Bao et al., 2017).
 6. **Change the items often** so the learner responds to the feature, not a particular object ⚑.
 7. **For size words, teach with pairs or groups where size is the only difference,** then vary the items so "big" means bigger than the others, not one fixed size ⚑.
+8. **Check that the spoken cue controls the choice** ⚑. Keep the same items on the table and change only the instruction across trials. For example, with a small red ball, a big blue ball and a small yellow car: the red ball is correct for "Red" and a distractor for "Blue" or "Find big". Once a feature is mixed with another (color and size), include trials where one item is correct for one instruction and wrong for the next. Rotate positions independently of the instruction, so neither a position nor a favorite item predicts the answer. If the learner picks the same item or the same spot whatever you say, the cue is not yet in control: tell the BCBA.
 
 ## Prompting strategy
 
-- Point to the correct item right after the instruction; if needed, guide the learner's hand (Bao et al., 2017).
+- Point to the correct item right after the instruction; if needed and the learner accepts touch, guide the learner's hand (Bao et al., 2017). If the learner pulls away, use pointing or a matching item instead.
 - A matching prompt (holding up an identical item) is a good option for learners who match well (Grow & LeBlanc, 2013).
 - Fade with a growing delay; avoid placing the right item closer to the learner (Grow & LeBlanc, 2013).
 
@@ -116,10 +117,11 @@ The learner picks the item you describe by color, shape, size or a describing wo
 2. Lay out the items. Move the right one to a different spot each time.
 3. Keep the instruction short: "Red" or "Find big."
 4. Wait. If they pick right, praise big and give a preferred item.
-5. If they need help, point to the right one, or hold up a matching item. Guide their hand only if needed.
+5. If they need help, point to the right one, or hold up a matching item. Guide their hand only if needed and they are OK with touch.
 6. Over time, wait longer before helping.
 7. Run blocks of 15 tries (each target 5 times).
 8. Change the items often so they learn the color or size, not one object. For size, make sure "big" means bigger than the others. ⚑
+9. Sometimes keep the same items and change only what you say. The red ball is right for "Red" and wrong for "Find big" if it is the small one. Move items to new spots in a mixed order. If they pick the same item or spot no matter what you say, tell your BCBA.
 
 ### If they get it wrong or don't respond
 
