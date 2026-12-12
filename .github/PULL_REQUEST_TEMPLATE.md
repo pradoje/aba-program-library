@@ -19,4 +19,4 @@
 
 - [ ] Procedure is clinically accurate and safe
 - [ ] Source summaries match the cited papers
-- [ ] `status: reviewed`, `reviewedBy` (name, BCBA) and `reviewedDate` are set, and no `[PLACEHOLDER]`, ⚑ or `[REVIEW]` markers remain
+- [ ] `status: reviewed`, `reviewedBy: BCBA`, `reviewedDate` and `reviewedContentHash` (from `npm run review:hash -- <slug>`) are set, any earlier review is kept in `reviewHistory`, and no `[PLACEHOLDER]`, ⚑ or `[REVIEW]` markers remain
