@@ -15,7 +15,7 @@ assessmentTags:
 - tool: Vineland-3
   domain: Communication
   subdomain: Expressive
-summary: Teaches the learner to answer yes and no correctly when offered things ("Want juice?"), about what they see ("Is this a dog?"), and about facts ("Does a dog say moo?").
+summary: "Teaches yes and no as separate skills. For offers, the learner's answer is honored (they may change their mind) and is never scored right or wrong. Answers about pictures and facts, which can be checked, are scored for accuracy."
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Asks for items by name
@@ -26,12 +26,13 @@ materials:
 - Picture cards
 - List of fact questions the learner can already answer ("What does a cow say?")
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: correct on the daily first-trial probe for 3 days in a row (Shillingsburg et al., 2009), then correct on untaught items of the same kind."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review, kept separate for each use. Offers: the learner answers yes or no (by word, nod or shake, sign or device) to at least 8 of 10 offers across 2 sessions, and the answer is honored every time; nothing is scored correct or incorrect, because the learner decides. Pictures and facts (verifiable): correct on the daily first-trial probe for 3 days in a row (Shillingsburg et al., 2009), then correct on untaught items of the same kind. Each use is probed on its own."
 targets:
-- Yes/no to offers ("Do you want a ___?")
-- Yes/no about pictures ("Is this a ___?")
-- Yes/no about facts ("Does a dog say moo?")
-- Yes/no about real-life facts ("Do you live in ___?") ⚑
+- "Yes/no to offers (\"Do you want a ___?\"), honored, not scored as right or wrong"
+- "Changing their mind (\"No\" then \"Yes\", or the reverse), honored"
+- "Yes/no about pictures (\"Is this a ___?\"), scored against what the picture shows"
+- "Yes/no about facts (\"Does a dog say moo?\"), scored against the fact"
+- "\"Yes/no about real-life facts the adult can check (\\\"Is it raining?\\\") ⚑\""
 sources:
 - authors: Shillingsburg, M. A., Kelley, M. E., Roane, H. S., Kisamore, A., & Brown, M. R.
   year: 2009
@@ -46,6 +47,13 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/19949510/"
   role: Primary study
   summary: Three boys with autism (about 3 to 7 years old) were taught to say yes and no in three situations, when offered a food ("Do you want...?"), about a picture ("Is this a dog?") and about a fact ("Does a dog say moo?"). Teaching used a full spoken model of the answer, then just the first sound, then no help. Learning one item usually spread to other items of the same kind, but learning yes or no in one situation did not spread to the other situations. Each had to be taught, and fact questions needed the most teaching.
+- authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
+  year: 2016
+  title: Communication Bill of Rights
+  journal: American Speech-Language-Hearing Association (web page; first published in Brady et al., 2016, American Journal on Intellectual and Developmental Disabilities)
+  url: "https://www.asha.org/NJC/Communication-Bill-of-Rights/"
+  role: Guideline
+  summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
 status: draft
 reviewedBy: pending
 reviewedDate: pending
@@ -56,31 +64,35 @@ version: "0.1"
 
 ## Goal
 
-The learner will answer yes and no correctly to offers, to questions about what they see, and to questions about facts, with items that were not taught.
+The learner will answer yes and no in three separate uses, each taught and probed on its own: (1) to offers, where the answer tells adults what the learner wants right now and is always honored, including a change of mind; (2) about what they see; and (3) about facts. Only (2) and (3) have correct answers that an adult can check. The learner may answer by speech, a nod or shake, a sign or a device.
 
 ## Teaching procedure
 
-1. **Check each kind separately.** Test yes and no in all three kinds of questions (offers, pictures, facts), mixing yes and no items. A learner who says yes and no well for offers may not do so for pictures or facts (Shillingsburg et al., 2009).
-2. **Pick items the learner knows.** Use foods they clearly want and clearly don't want for offers; pictures they can name; and fact questions they already answer ("What does a cow say?" before "Does a cow say moo?") (Shillingsburg et al., 2009).
-3. **Teach one yes item and one no item at a time** in the kind that is missing (Shillingsburg et al., 2009).
-4. **Prompt and fade within the session.** In a 10-trial session, say the full answer ("yes") right away on the first 3 trials, then just the first sound ("y...") on the 4th, then no prompt. After any error, go back to the full prompt on the next trial (Shillingsburg et al., 2009).
-5. **Probe once a day before teaching** with one unprompted trial. Count the item as learned after 3 correct days in a row (Shillingsburg et al., 2009).
-6. **Test untaught items of the same kind.** If they do not come, teach a second item or re-teach the first, then test again (Shillingsburg et al., 2009).
-7. **Move to the next kind** (for example, from offers to pictures to facts). Fact questions usually need the most teaching (Shillingsburg et al., 2009).
+1. **Check each use separately.** Test yes and no for offers, pictures and facts, mixing yes and no items. A learner who answers offers may not answer pictures or facts, and the reverse (Shillingsburg et al., 2009).
+2. **Offers: the learner decides** ⚑. Offer items one at a time ("Want juice?"). Whatever the learner answers is their answer: give the item after yes, remove it right away after no, and accept a change of mind ("No... yes!") by doing what they say now. Don't keep an unwanted item nearby after a no. Never score an offer as wrong, even if you thought they wanted it (NJC Communication Bill of Rights: the right to refuse and to choose). If you can't tell what they mean, ask again or show both choices.
+3. **Teaching offers:** to help a learner who doesn't yet say yes or no, model the answer that matches what they are clearly showing (reaching eagerly: "Yes!"; pushing away: "No!") and do it. This is a model, not a test. Track only whether the learner answered on their own.
+4. **Pictures and facts: pick items the learner knows.** Use pictures they can name, and fact questions they already answer ("What does a cow say?" before "Does a cow say moo?") (Shillingsburg et al., 2009). These answers can be checked, so they are scored correct or incorrect.
+5. **Teach one yes item and one no item at a time** in the use that is missing (Shillingsburg et al., 2009).
+6. **Prompt and fade within the session** (pictures and facts). In a 10-trial session, say the full answer right away on the first 3 trials, then just the first sound ("y...") on the 4th, then no prompt. After any error, go back to the full prompt on the next trial (Shillingsburg et al., 2009).
+7. **Probe once a day before teaching** with one unprompted trial per use (Shillingsburg et al., 2009).
+8. **Test untaught items of the same kind**, and move to the next use. Fact questions usually need the most teaching (Shillingsburg et al., 2009).
+9. **Keep the probes separate.** Report offers, pictures and facts on separate lines; success in one is not evidence for another (Shillingsburg et al., 2009).
 
 ## Prompting strategy
 
-- Full spoken model ("yes"/"no"), then first-sound prompt, then no prompt (Shillingsburg et al., 2009).
+- Pictures and facts: full spoken model ("yes"/"no"), then first-sound prompt, then no prompt (Shillingsburg et al., 2009).
+- Offers: model the answer that matches what the learner is clearly showing, then follow their lead. Accept a nod, shake, sign or device answer the same as speech.
 
 ## Error correction
 
-- Go back to the full spoken model on the next trial and work through the prompt steps again (Shillingsburg et al., 2009).
-- For offers, a wrong "yes" to a non-preferred food means the food stays close for a few seconds; a wrong "no" to a preferred food means it is taken away (Shillingsburg et al., 2009).
+- **Offers: there is no error.** Honor the answer. If it seems to surprise the learner (they say yes, then push the item away), treat the new response as a change of mind and do what it says.
+- **Pictures and facts:** go back to the full spoken model on the next trial and work through the prompt steps again (Shillingsburg et al., 2009).
+- In Shillingsburg et al. (2009), a "yes" to a non-preferred food was treated as an error and the food stayed close for a few seconds. That study condition is described in Sources and is not used here.
 
 ## Reinforcement
 
-- Offers: a correct "yes" gets the item and praise; a correct "no" gets the item removed and praise (Shillingsburg et al., 2009).
-- Pictures and facts: about 10 seconds of praise (Shillingsburg et al., 2009).
+- Offers: the answer itself is honored (the item for yes, removal for no), with a friendly acknowledgment ("Okay, no juice").
+- Pictures and facts: about 10 seconds of praise for correct answers (Shillingsburg et al., 2009).
 
 ## Generalization
 
@@ -92,40 +104,48 @@ The learner will answer yes and no correctly to offers, to questions about what 
 
 ### What you're teaching
 
-The learner answers "yes" and "no" correctly to offers ("Do you want chips?"), pictures ("Is this a dog?") and facts ("Does a dog say moo?").
+Yes and no for three different things, taught and checked separately:
+
+- **Offers** ("Want chips?"): they decide. Whatever they say is right, and they can change their mind.
+- **Pictures** ("Is this a dog?") and **facts** ("Does a dog say moo?"): these have answers you can check.
 
 ### Get ready
 
-- Foods or items they clearly want and clearly don't want
+- Items to offer
 - Picture cards they can name
 - Fact questions they already know ("What does a cow say?")
-- Data sheet
+- Their device or signs, if they use them
+- Data sheet with separate lines for offers, pictures and facts
 
 ### Steps
 
-1. Teach one "yes" item and one "no" item at a time, in the kind of question your BCBA picked.
-2. Each day, before teaching, ask each item once with no help. Write down right or wrong.
-3. Teaching session (10 tries):
-   - First 3 tries: say the answer right away ("yes").
-   - 4th try: say just the first sound ("y…").
-   - Then no help.
-4. After a mistake, go back to the full answer on the next try.
-5. Test items that weren't taught. If they don't come, teach another item and test again.
-6. Then move to the next kind: offers, then pictures, then facts. Facts usually take longest.
+**Offers**
+1. Offer one thing: "Want chips?"
+2. Yes (word, nod, sign or button): give it. No: take it away right away and say "Okay, no chips." Don't leave it nearby.
+3. If they change their mind, do what they say now.
+4. Never mark an offer wrong. Write down only whether they answered on their own.
+5. If they don't answer yet, say the answer that matches what they're clearly showing (reaching: "Yes!") and do it.
+
+**Pictures and facts**
+6. Teach one "yes" item and one "no" item at a time, in the kind your BCBA picked.
+7. Each day, before teaching, ask each item once with no help. Write down right or wrong.
+8. Teaching session (10 tries): first 3 tries, say the answer right away; 4th try, say just the first sound ("y…"); then no help.
+9. After a mistake, go back to the full answer on the next try.
+10. Test items that weren't taught, then move to the next kind. Facts usually take longest.
 
 ### If they get it wrong or don't respond
 
-1. Go back to saying the full answer next try, then work down the help steps again.
-2. Offers: a wrong "yes" to something they don't want means it stays close for a few seconds. A wrong "no" to something they want means it goes away.
+1. Offers: there's no wrong answer. Do what they said.
+2. Pictures and facts: go back to saying the full answer next try, then work down the help steps again.
 
 ### Rewards
 
-- Offers: right "yes" gets the item and praise. Right "no" takes the item away, with praise.
-- Pictures and facts: about 10 seconds of praise
+- Offers: doing what they said is the reward ("Okay, here you go" or "Okay, no chips")
+- Pictures and facts: about 10 seconds of praise for right answers
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when an item is right on the first daily check for 3 days in a row, and untaught items of the same kind are right.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner answers offers on their own most of the time, and when picture and fact items are right on the first daily check for 3 days in a row, including untaught items. Report each kind separately.
 
 ## Notes for reviewers
 
