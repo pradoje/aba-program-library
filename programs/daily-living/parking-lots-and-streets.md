@@ -11,7 +11,7 @@ assessmentTags:
 - tool: Vineland-3
   domain: Daily Living Skills
   subdomain: Community
-summary: Teaches the learner the steps for crossing a street (stop at the curb, look left, right and left, wait until it is safe or the signal says walk, then cross straight across) and for moving through parking lots safely, taught on real streets with an adult right next to them.
+summary: Teaches the learner the steps for crossing a street (stop at the curb, look left, right and left, wait until the path is clear; at a walk signal, wait for the walk signal and a clear path, including turning cars; then cross straight across while still watching for cars) and for moving through parking lots safely, taught on real streets with an adult right next to them.
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Stops on "Stop!" and stays close to an adult (see Stop and wait and Staying close) ⚑
@@ -27,11 +27,13 @@ targets:
 - Stop at the curb or the edge of the parking lot without being told
 - Look left, right and left again
 - Wait at the curb until no cars are coming or traffic has stopped
+- "At a crossing with a walk signal, wait until the signal shows walk **and** no car is coming or turning into the crosswalk ⚑"
+- Keep looking for cars while crossing
 - Start crossing within 5 seconds once it is safe
 - Cross in a straight line to the other side, at a walking pace
-- Press the crosswalk button and wait for the walk signal ⚑
+- Press the crosswalk button, if there is one, and wait for the walk signal ⚑
 - In a parking lot, hold an adult's hand or keep a hand on the car or cart, and walk along the side of the lane ⚑
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: the learner does every step of the street crossing on their own (adult right next to them, no prompts) on 3 crossings in a row, on each type of street they will use (Harriage et al., 2016 found the skill did not carry over to untrained street types)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: the learner does every step of the street crossing on their own (adult right next to them, no prompts) on 3 crossings in a row, on each type of street they will use (Harriage et al., 2016 found the skill did not carry over to untrained street types). At signal crossings, a crossing counts only if the learner waited for the walk signal and a clear path. Mastery never means crossing alone: an adult stays within reach on every crossing."
 sources:
 - authors: Harriage, B., Blair, K.-S. C., & Miltenberger, R.
   year: 2016
@@ -71,6 +73,13 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/32953391/"
   role: Primary study
   summary: Three boys with autism (4, 6 and 10 years) practiced with a virtual-reality headset showing 360-degree videos of their own local streets. Each trial taught three steps (look left and right, "Is there a car moving?", "Is it safe to cross?") with flexible prompting, praise and tokens. Short clips worked in the headset but not on real streets; adding street noise did not fix it; long 4–5 minute videos with several questions each did, and all three then judged correctly on real streets while an adult held their hand. Only judging safety was taught, not crossing.
+- authors: National Highway Traffic Safety Administration
+  year: 2026
+  title: Pedestrian Safety
+  journal: NHTSA (web page, accessed December 2026)
+  url: "https://www.nhtsa.gov/road-safety/pedestrian-safety"
+  role: Guideline
+  summary: "U.S. public-safety guidance for pedestrians. Advises crossing at crosswalks or intersections, waiting for the walk signal before crossing, and not letting children under 10 cross the street alone, and describes crashes where a turning vehicle moves into a pedestrian's path without yielding. Cited for those points, not as a test of this protocol."
 status: draft
 reviewedBy: pending
 reviewedDate: pending
@@ -85,9 +94,9 @@ The learner will cross streets safely (stop at the curb, look, wait until it is 
 
 ## Teaching procedure
 
-1. **Plan safety first** ⚑. Every practice happens with an adult within reach of the learner, ready to stop them, and ideally a second adult watching traffic (Harriage et al., 2016 had the researcher act as a safety watcher). Do not practice with a learner who darts until the BCBA says it is safe ⚑.
+1. **Plan safety first** ⚑. Every practice and every real crossing happens with an adult within reach of the learner, ready to stop them, and the adult checks traffic the whole time, from the curb to the far side, and ideally a second adult watching traffic (Harriage et al., 2016 had the researcher act as a safety watcher). Do not practice with a learner who darts until the BCBA says it is safe ⚑.
 2. **Choose streets with the family** ⚑ (Harriage et al., 2016): places the learner will really use, where the family is comfortable, at corners, not mid-block. Include each type the learner will meet: no signs, stop sign with crosswalk, walk signal.
-3. **Write the task analysis** for each street type ⚑ (Harriage et al., 2016): stop at the curb; look left, right, left; wait until no cars are coming or traffic has stopped; start crossing within 5 seconds; cross in a straight line at a walking pace. Add "press the button" and "wait for the walk signal" for signal crossings.
+3. **Write the task analysis** for each street type ⚑ (Harriage et al., 2016): stop at the curb; look left, right, left; wait until no cars are coming or traffic has stopped; start crossing within 5 seconds; cross in a straight line at a walking pace. For signal crossings, the wait step has two parts that must both be true before stepping off: the pedestrian signal shows walk, **and** no car is coming or turning into the crosswalk. A walk signal alone is not enough, because turning drivers do not always yield (NHTSA describes crashes where a turning vehicle moves into a pedestrian's path). Add "press the button, if there is one" before it. Keep looking for cars while crossing.
 4. **Baseline** on each street type. Walk to the corner and see what the learner does at each step without help. Stop them if any step is unsafe.
 5. **Explain and show (behavioral skills training)** ⚑ (Baruni & Miltenberger, 2022). Briefly tell the learner the steps, model them at the corner, then have the learner do them with you. Talking or videos alone are not enough (Baruni & Miltenberger, 2022).
 6. **Teach on the real street with most-to-least help** (Harriage et al., 2016). On the first two crossings, give full physical help for each step right away while saying the step ("Stop at the curb," "Look left"). Then give the learner 3 seconds to do each step before helping, and use the least help needed: words → pointing → light touch → full physical help ⚑.
@@ -102,14 +111,15 @@ The learner will cross streets safely (stop at the curb, look, wait until it is 
 
 - **Most-to-least prompting**: full physical help with no delay on the first crossings, then a 3-second wait before each level of help (Harriage et al., 2016).
 - Short spoken labels for each step ("Stop," "Look," "Wait," "Go") that fade out as the learner does the steps alone ⚑.
-- The adult stays within reach on every crossing, even after mastery ⚑.
+- The adult stays within reach and keeps checking traffic on every crossing, even after mastery ⚑. NHTSA advises that children under 10 should not cross the street alone; for any learner, when an adult may stop supervising is a separate, individual decision by the family and BCBA, not a result of this program.
 
 ## Error correction
 
 1. **Steps off the curb too early:** stop the learner right away (hand on arm or shoulder), bring them back to the curb, and redo the crossing with more help.
-2. **Skips the looking step:** at the next crossing, use more help for that step (point and say "Look left").
-3. **Stops in the middle of the street:** keep the learner moving to the other side with you, then practice that step again at the next crossing ⚑.
-4. **Misses steps on a new street type:** teach that street type with the full procedure (Harriage et al., 2016).
+2. **Starts to cross on the walk signal while a car is turning:** stop them at the curb (or bring them back if they have stepped off), point to the car, say "Walk sign and no cars," wait until the car has passed, and redo the step with more help.
+3. **Skips the looking step:** at the next crossing, use more help for that step (point and say "Look left").
+4. **Stops in the middle of the street:** keep the learner moving to the other side with you, then practice that step again at the next crossing ⚑.
+5. **Misses steps on a new street type:** teach that street type with the full procedure (Harriage et al., 2016).
 
 ## Reinforcement
 
@@ -124,6 +134,7 @@ The learner will cross streets safely (stop at the curb, look, wait until it is 
 - Different adults (parents, therapists, teachers)
 - Parking lots of stores, school and home
 - Different times of day, traffic levels and weather ⚑
+- Adult supervision on outings stays the same however well the learner scores
 - Checks where the learner does not know it is a test, and maintenance probes beyond 3 months (Baruni & Miltenberger, 2022) at intervals the BCBA sets ⚑
 
 ## Simplified protocol
@@ -141,12 +152,14 @@ The learner crosses the street safely: stop at the curb, look left, right and le
 
 ### Steps
 
-1. Walk to the corner holding hands or staying within reach.
+1. Walk to the corner holding hands or staying within reach. Stay within reach and keep watching traffic yourself for the whole crossing.
 2. Help them stop at the curb. Say "Stop."
 3. Help them look left, right, and left again. Say "Look."
-4. Help them wait until no cars are coming or the signal says walk. Say "Wait."
+4. Help them wait until it is safe. Say "Wait."
+   - No signal: wait until no cars are coming or traffic has stopped.
+   - Walk signal: wait until the signal says walk **and** no car is coming or turning into the crosswalk. Both must be true. A walk signal alone is not enough.
 5. When it's safe, help them start crossing. Say "Go."
-6. Walk across together in a straight line.
+6. Walk across together in a straight line. Keep looking for cars, including turning cars.
 7. Praise each step. Give extra praise for steps they do on their own.
 8. At first, help with every step right away. Later, wait 3 seconds before helping, and help only as much as needed.
 9. Write down which steps they did alone.
@@ -155,8 +168,9 @@ The learner crosses the street safely: stop at the curb, look left, right and le
 
 1. Steps off the curb too early: stop them right away, go back to the curb, and try again with more help.
 2. Forgets to look: next time, point and say "Look left."
-3. Stops in the middle of the street: keep walking together to the other side.
-4. Always stay within reach, even when they are doing well. ⚑
+3. Starts on the walk signal while a car is turning: stop them (bring them back to the curb if they stepped off), point to the car, say "Walk sign and no cars," and wait until it has passed.
+4. Stops in the middle of the street: keep walking together to the other side.
+5. Always stay within reach and watch traffic yourself, even when they are doing well. This never changes, whatever the data say. ⚑
 
 ### Rewards
 
@@ -165,7 +179,7 @@ The learner crosses the street safely: stop at the curb, look left, right and le
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every step alone on 3 crossings in a row on each kind of street they use. A new kind of street needs its own practice.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every step alone on 3 crossings in a row on each kind of street they use. At a signal, that means waiting for the walk sign and no cars. A new kind of street needs its own practice. Learning the skill does not mean they can cross alone: you still stay within reach.
 
 ## Notes for reviewers
 

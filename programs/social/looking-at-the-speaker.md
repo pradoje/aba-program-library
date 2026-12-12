@@ -14,7 +14,7 @@ assessmentTags:
 - tool: Vineland-3
   domain: Socialization
   subdomain: Interpersonal Relationships
-summary: Teaches the learner to turn toward and briefly look at the person they are talking with, when asking for things, during breaks in teaching and while listening, in a way that fits the family's culture and the learner's comfort.
+summary: "Offers learners who want it a way to show or check that a partner is listening (turning toward the person, saying their name, a gesture, a device message or, if the learner and family choose it, a brief look). Requests are always honored whether or not the learner looks."
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Sits with an adult for a few minutes
@@ -23,14 +23,13 @@ materials:
 - Preferred items and small snacks for reinforcement
 - A timer or silent count for the length of the look
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: looks within 5 s on at least 80% of chances over 3 sessions in a row, or 90% over 2 (the step-up rule in Fonger & Malott, 2019), with 2 or more adults and in 2 places. Set the target per learner: 100% eye contact may not be a fitting goal (Jeffries et al., 2016)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner, only if the learner and family chose this goal. Draft suggestion pending review: when the learner wants to check that a partner is listening, they use their chosen way (name, tap or gesture, turning toward the person, a device message, or a brief look) on at least 80% of observed chances over 3 sessions, with 2 or more adults and in 2 places. Looking is never a condition for getting a requested item, so request data and attention-checking data are recorded separately. 100% eye contact is not a goal (Jeffries et al., 2016)."
 targets:
-- Turns body toward the adult
-- Turns face toward the adult
-- Brief eye contact, then 1, 2 and 3 seconds
-- Looks at the adult when asking for something
-- Looks again after an easy task during a teaching break
-- "Older learners: looks at the speaker while listening in conversation ⚑"
+- "Turns body or face toward the person they are talking with, if they choose to"
+- "Says the partner's name, taps, waves or uses a device message to check the partner is listening"
+- "Asks \"Are you listening?\" or a similar device message"
+- "Brief look toward the partner, only if the learner and family chose it as a goal ⚑"
+- "\"Older learners: shows listening in a way the partner can recognize (nodding, turning toward, short replies) ⚑\""
 sources:
 - authors: Fonger, A. M., & Malott, R. W.
   year: 2019
@@ -69,6 +68,13 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/28500642/"
   role: Primary study
   summary: Two teenagers and one 8-year-old with autism were taught greeting and conversation skills with behavioral skills training and printed cue cards. Looking at the partner while listening was measured but not taught; it improved for two participants after other conversation skills were taught.
+- authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
+  year: 2016
+  title: Communication Bill of Rights
+  journal: American Speech-Language-Hearing Association (web page; first published in Brady et al., 2016, American Journal on Intellectual and Developmental Disabilities)
+  url: "https://www.asha.org/NJC/Communication-Bill-of-Rights/"
+  role: Guideline
+  summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
 status: draft
 reviewedBy: pending
 reviewedDate: pending
@@ -79,39 +85,36 @@ version: "0.1"
 
 ## Goal
 
-The learner will turn toward and briefly look at the person they are communicating with, when asking for things, during teaching and while listening, with different people and places. ⚑ The form and amount of looking should fit the family's culture and the learner's comfort; some families and autistic people prefer orienting without direct eye contact.
+When the learner wants to know that a partner is listening, or to show that they are, they will use a way that is comfortable for them: turning toward the person, saying their name, a tap or gesture, a device message, or, if the learner and family choose it, a brief look. ⚑ This is optional. Eye contact is not required for communication, and some families and autistic people prefer orienting without direct eye contact. A request is always honored whether or not the learner looks.
 
 ## Teaching procedure
 
-1. **Agree on the target with the family first.** Decide whether the goal is turning toward the person, brief eye contact, or eye contact for a few seconds, and when it matters (asking, listening, before instructions) ⚑.
-2. **Learners who ask for things: make the look part of asking.** Have the learner choose a few favorite items, keep them in view but out of reach, and wait for a request. Give the item only when the learner looks at you while asking; if they ask without looking, wait until they ask again with a look, then praise the look ("I like the way you looked at me") and hand it over (Jeffries et al., 2016).
-3. **Learners who avoid looking: shape it in small steps.** Take away a favorite item and wait. Give it back with a small snack as soon as the learner shows the current step within 5 s; if the step takes longer, give the item back briefly with no snack (Fonger & Malott, 2019). Steps:
-   - turns body toward you,
-   - turns face toward you,
-   - any eye contact,
-   - eye contact for 1 s, then 2 s, then 3 s.
-4. **Move up a step** after 3 sessions in a row at 80% or more, or 2 at 90% (Fonger & Malott, 2019). Sessions were 5 minutes with 3 to 20 tries.
-5. **Use it during breaks in teaching.** Once 3-s looks are steady, ask for an easy, well-known response (high five, copy an action) between looks, then two, so each look earns less and the routine looks like real teaching (Fonger & Malott, 2019).
-6. **Watch for side habits.** If the learner adds something odd to the look (pointing at your face, opening their mouth), reinforce only looks without it (Fonger & Malott, 2019).
-7. **Older, talking learners:** teach other conversation skills first; looking at the speaker while listening improved without direct teaching for two of three participants in Hood et al. (2017). If it doesn't, teach it like other conversation skills (see Back-and-Forth Conversation) ⚑.
+1. **Decide with the learner and family whether to teach this at all** ⚑, and which form fits: turning toward the person, using their name, a tap or gesture, a device message ("Are you listening?"), or a brief look. Write down what the goal is for (for example, "so classmates know he's talking to them").
+2. **Honor requests whatever the learner's gaze** ⚑. When the learner asks for something in any understandable way, give it if it is available. Do not wait for a look, and do not ask "Look at me" before giving it (NJC Communication Bill of Rights: communication is acknowledged and responded to). This changes the procedure in Jeffries et al. (2016), where the item was given only after the learner looked while asking; that study condition is described in Sources and is not used here.
+3. **Teach the chosen way as its own skill, in play.** Set up moments when the learner wants your attention and you are turned away or busy (for example, you are looking at a book). Model the chosen way once ("Sam!" or a shoulder tap or the device button), then turn toward the learner right away with interest. The natural reinforcer is your attention.
+4. **Teach checking.** Sometimes keep talking to someone else. Model the chosen check ("Are you listening?" or the learner's name for you), then stop, turn and answer.
+5. **If the learner chose brief looking as a goal**, it can be practiced with small steps (body toward you, face toward you, brief look) in a game the learner enjoys, using praise and fun, never by taking an item away. Fonger and Malott (2019) shaped looking by removing a favorite item and returning it after a look; that study procedure is described in Sources and is not the default here.
+6. **Older, talking learners:** teach other conversation skills first; looking at the speaker while listening improved without direct teaching for two of three participants in Hood et al. (2017). Count other clear signs of listening (nodding, short replies, turning toward) as success ⚑.
+7. **Stop** if practice seems to make the learner uncomfortable, and tell the BCBA.
 
 ## Prompting strategy
 
-- No physical or spoken prompts are needed: the shaping and wait-for-the-look methods both rely on waiting and reinforcing (Fonger & Malott, 2019; Jeffries et al., 2016).
-- Avoid repeated "Look at me" commands as the main cue; Fonger and Malott (2019) taught looking before teaching response to name ⚑.
+- Model the chosen way once, then respond as soon as the learner uses it.
+- Do not use "Look at me" as a cue or a condition for anything ⚑.
+- Keep the learner's AAC device, cards or signs available all the time.
 - A tablet app about finding numbers in a photo's eyes did not help (Jeffries et al., 2016).
 
 ## Error correction
 
-- No look: do not give the item yet; wait for the learner to try again with a look (Jeffries et al., 2016).
-- Shaping: if the step comes late (after 5 s), give the item back only briefly and with no snack, then try again (Fonger & Malott, 2019).
-- If skills drop after a break from teaching (a vacation), step back to an earlier level and move up again; this happened for two children in Fonger and Malott (2019).
+- There is no "wrong" for not looking. If the learner asks without looking, give the item.
+- If the learner doesn't use the chosen way to get your attention, turn to them anyway when you notice they want you, and model the way once.
+- If skills drop after a break (a vacation), model again; Fonger and Malott (2019) saw drops after breaks.
 
 ## Reinforcement
 
-- The requested item plus praise for looking while asking (Jeffries et al., 2016).
-- A small snack plus 15 s with the favorite item for an on-time look while shaping (Fonger & Malott, 2019). Plan to keep some snack reinforcement; trying to drop it failed for one child.
-- Thin by adding easy tasks between looks (Fonger & Malott, 2019).
+- Your attention and a quick, interested response are the reinforcers for getting or checking attention.
+- Requested items are given for the request itself, never for looking.
+- Praise for the chosen way, if the learner likes praise ⚑.
 
 ## Generalization
 
@@ -124,46 +127,42 @@ The learner will turn toward and briefly look at the person they are communicati
 
 ### What you're teaching
 
-The learner turns toward and briefly looks at the person they're communicating with. Your BCBA and the family decide what this looks like (turning toward you, brief eye contact, or a few seconds). ⚑
+Some learners want a way to show or check that you are listening: saying your name, a tap, turning toward you, a device message, or a brief look. Your BCBA and the family decide whether to teach this and which way. ⚑
+
+**Always give them what they ask for, whether or not they look at you.**
 
 ### Get ready
 
-- Favorite items and small snacks
-- A timer or silent count
-- Your BCBA's target and current step
+- The way the learner will use (name, tap, turning toward, device button, or brief look) ⚑
+- Their talker, cards or signs, always within reach
+- Toys or a game they like
 - Data sheet
 
 ### Steps
 
-**Learners who ask for things:**
-1. They pick a few favorite items. Keep them in view but out of reach.
-2. Wait for them to ask. Give the item only when they look at you while asking.
-3. If they ask without looking, wait until they ask again with a look. Then praise ("I like the way you looked at me") and hand it over.
-
-**Learners who avoid looking (small steps):**
-1. Take a favorite item away and wait.
-2. When they do the current step within 5 seconds, give it back with a small snack. The steps are: body toward you, face toward you, any eye contact, then 1, 2 and 3 seconds.
-3. Your BCBA moves them up a step after a few good sessions.
-4. Once 3-second looks are steady, ask for an easy task (high five) between looks.
-5. If they add something odd to the look (pointing at your face), reward only looks without it.
-
-Don't keep saying "Look at me" as the main cue. ⚑
+1. When they ask for something in any way you understand, give it. Don't wait for a look. Don't say "Look at me."
+2. Set up moments when you are busy or turned away and they want you.
+3. Show the chosen way once (say "Sam!", tap, or press the button).
+4. As soon as they use it, turn to them with interest and answer.
+5. Sometimes talk to someone else, show the "Are you listening?" check, then stop and answer them.
+6. If the family chose brief looking, practice it only as a fun game. Never take an item away to get a look.
+7. Write down attention-checking and requests on separate lines.
 
 ### If they get it wrong or don't respond
 
-1. No look: don't give the item yet. Wait for them to try again with a look.
-2. Look comes late (after 5 seconds): give the item back only briefly, no snack. Try again.
-3. Skill drops after a break (vacation): tell your BCBA; you may go back a step.
+1. Asks without looking: give the item. That is not a mistake.
+2. Doesn't use the chosen way: turn to them anyway and show the way once.
+3. Seems uncomfortable: stop and tell your BCBA.
 
 ### Rewards
 
-- The item they asked for, plus praise for looking
-- A small snack plus 15 seconds with the item, for on-time looks
-- Keep some snack rewards; stopping them all at once may not work
+- Your attention and a quick answer
+- What they asked for, for asking (never for looking)
+- Praise, if they like it
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner looks within 5 seconds on about 80% of chances for 3 sessions, with 2 or more adults and in 2 places.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner uses their chosen way to get or check your attention on about 80% of chances for 3 sessions, with 2 or more adults and in 2 places.
 
 ## Notes for reviewers
 

@@ -364,10 +364,12 @@
           }
         },
         "role": {
+          "description": "Guideline = a professional, public-health or ethics guidance page (cite it only for what it says, not as a study of this protocol).",
           "enum": [
             "Primary study",
             "Replication",
-            "Review"
+            "Review",
+            "Guideline"
           ]
         },
         "summary": {
