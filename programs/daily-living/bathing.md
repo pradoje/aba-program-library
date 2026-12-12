@@ -108,12 +108,12 @@ The learner will complete their bath or shower with less and less help, washing 
 6. **Use visual or video supports.** Video modeling and video prompting were the most common ways personal care was taught in the studies Wertalik & Kubina (2017) reviewed. Consider a waterproof picture sequence on the wall, or a short video watched just before the bath ⚑.
 7. **If bathing is hard for the learner** (with the BCBA's plan) ⚑: give a short break (for example 15 s) after each step the learner does, as in Roberts et al. (1995), and stretch the work between breaks slowly. In that study problem behavior no longer ended the bath (escape extinction) and steps not started within about 3 s were physically guided; those study conditions are described in Sources and are not used here. Instead, use the pause routine (step 8) at any withdrawal.
 8. **Pause routine** (use it whenever the learner pulls away, says or signs stop, cries, hits, tries to get out, or seems in pain or scared) ⚑:
-   1. Stop washing and take your hands away.
-   2. Keep them safe: turn off the water or move the shower head away, check the water temperature again, and stay within reach (the learner is never left alone in the bath).
-   3. Give privacy and warmth: hand them a towel or wrap one around them, close the door or curtain, and keep other people out.
-   4. Ask, in the learner's own communication form, how they want to go on: "Do you want a break, want to do it yourself, want me to help with ___, or are you all done?" Offer a choice board or device if they use one.
-   5. Resume only when they show they are ready, in the way they chose. If they want to stop, end the bath calmly, rinse off any soap, and dry off. Practice steps are optional and can wait for another day.
-   6. Record what happened and tell the BCBA. If hygiene needs can't wait (for example, after a toileting accident), the family and BCBA agree in advance on the quickest, gentlest way to get clean, which is part of the learner's care plan, not of this teaching program.
+   - Stop washing and take your hands away.
+   - Keep them safe: turn off the water or move the shower head away, check the water temperature again, and stay within reach (the learner is never left alone in the bath).
+   - Give privacy and warmth: hand them a towel or wrap one around them, close the door or curtain, and keep other people out.
+   - Ask, in the learner's own communication form, how they want to go on: "Do you want a break, want to do it yourself, want me to help with ___, or are you all done?" Offer a choice board or device if they use one.
+   - Resume only when they show they are ready, in the way they chose. If they want to stop, end the bath calmly, rinse off any soap, and dry off. Practice steps are optional and can wait for another day.
+   - Record what happened and tell the BCBA. If hygiene needs can't wait (for example, after a toileting accident), the family and BCBA agree in advance on the quickest, gentlest way to get clean, which is part of the learner's care plan, not of this teaching program.
 9. **Teach hair washing as its own small chain** if needed: practice tilting the head back, using a cup or a hand-held shower, and a dry washcloth over the eyes ⚑.
 10. **Fade the adult.** Move from hands-on help, to standing beside the tub, to nearby supervision, as the family and BCBA decide is safe ⚑.
 11. **Review data every few baths** and change prompts or reinforcers for steps that are not improving ⚑.
