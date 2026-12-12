@@ -76,6 +76,36 @@ version: "0.1"
 - [PLACEHOLDER] New materials and settings
 - [PLACEHOLDER] Maintenance probes
 
+## Simplified protocol
+
+_Optional. A plain-language version of the protocol above for behavior technicians (RBTs): short sentences, no jargon, one action per step. It must say the same thing as the full protocol; flag any wording that changes clinical meaning with ⚑. Keep these six parts, in this order._
+
+### What you're teaching
+
+[PLACEHOLDER] One or two sentences on what the learner will do.
+
+### Get ready
+
+- [PLACEHOLDER] Materials and set-up
+
+### Steps
+
+1. [PLACEHOLDER] First thing you do.
+2. [PLACEHOLDER] Next thing you do.
+3. [PLACEHOLDER] Next thing you do.
+
+### If they get it wrong or don't respond
+
+1. [PLACEHOLDER] What you do right away.
+
+### Rewards
+
+- [PLACEHOLDER] What to give, and when
+
+### When it's learned
+
+[PLACEHOLDER] The mastery rule in plain words, and when to tell your BCBA.
+
 ## Notes for reviewers
 
 _Optional. Not published. Use this for open questions, anything you could not verify, and wording that reads like a clinical recommendation (mark those lines with ⚑)._

@@ -27,7 +27,7 @@ materials:
 - Picture or sign for "bathroom", if the learner will request that way
 - Data sheet (scheduled sits, successes, accidents, self-initiations), pen or app
 - Cleaning supplies for accidents
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: no more than one accident per day and at least one self-initiated toilet trip per day, for 5 consecutive school or home days, across at least two settings."
+masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review, from Perez et al. (2020): 100% of urinations in the toilet (no accidents) for 3 days in a row at the current sit schedule. Then move to the next schedule step. Final goal: sits about every 90 to 120 minutes, or no schedule if the learner asks reliably, with praise only."
 targets:
 - Sits on the toilet when taken on schedule
 - Urinates in the toilet during a scheduled sit
@@ -45,21 +45,22 @@ sources:
   pages: 89–99
   doi: 10.1901/jaba.1971.4-89
   pmid: "16795291"
+  pmcid: PMC1310676
   url: "https://pubmed.ncbi.nlm.nih.gov/16795291/"
   role: Primary study
-  summary: An intensive package (extra drinks, reinforcement for correct toileting, shaping independent toileting and staff reinforcement) reduced daytime accidents by about 90% within days for nine adults with profound intellectual disability. (The 1971 title uses outdated language.)
-- authors: Cicero, F. R., & Pfadt, A.
-  year: 2002
-  title: Investigation of a reinforcement-based toilet training procedure for children with autism
-  journal: Research in Developmental Disabilities
-  volume: "23"
-  issue: "5"
-  pages: 319–331
-  doi: 10.1016/s0891-4222(02)00136-1
-  pmid: "12401483"
-  url: "https://pubmed.ncbi.nlm.nih.gov/12401483/"
-  role: Primary study
-  summary: Positive reinforcement, scheduled sits, graduated guidance and practice trials after accidents brought accidents to zero for three children with autism within 7–11 days; the children learned to ask for the bathroom and gains held at 6-month and 1-year follow-ups.
+  summary: Nine adults with profound intellectual disability living in an institution were trained for about 8 hours a day (median 4 days) with extra drinks every half hour, sits every half hour, a small treat and praise right after toilet use, treats and praise every 5 minutes for dry pants, moisture alarms, and gradual fading of prompts so they walked to the toilet on their own. Accidents fell by about 90% right away and to near zero later. The package also included reprimands, a cleanup routine with a shower and a 1-hour timeout after accidents, which most current practice would not use. (The 1971 title uses outdated language.)
+- authors: Perez, B. C., Bacotti, J. K., Peters, K. P., & Vollmer, T. R.
+  year: 2020
+  title: An extension of commonly used toilet-training procedures to children with autism spectrum disorder
+  journal: Journal of Applied Behavior Analysis
+  volume: "53"
+  issue: "4"
+  pages: 2360–2375
+  doi: 10.1002/jaba.727
+  pmid: "32452531"
+  url: "https://pubmed.ncbi.nlm.nih.gov/32452531/"
+  role: Replication
+  summary: "Thirteen children with autism (ages 2 to 13) were trained at their ABA centers with a simple package: underwear instead of pull-ups, a 3-minute sit every 30 minutes, a pants check before each sit, and a snack plus 30 s with a toy for dry checks, toilet use and asking. Two children were already trained in baseline. Nine more met the goal (3 days with no accidents) with the package alone, some within 10 days and some after more than 20. One needed 15-minute sits and a potty chair in the room. One did not finish. Sits were then spread out to 90 minutes and the extra rewards removed step by step."
 status: draft
 reviewedBy: "[PLACEHOLDER]"
 reviewedDate: "[PLACEHOLDER]"
@@ -75,22 +76,37 @@ The learner will urinate in the toilet and stay dry during the day, then request
 ## Teaching procedure
 
 1. **Check readiness and get medical clearance** before starting ⚑.
-2. **Baseline.** For 3–5 days, check the learner every 30 minutes ⚑ and record wet/dry and any toilet voids. Look for typical void times.
-3. **Pick a start day** when caregivers can follow the plan for several full days. Switch to underwear during training hours ⚑.
-4. **Increase drinks** in the morning to create more chances to practice ⚑.
-5. **Scheduled sits.** Take the learner to the toilet on a fixed schedule (e.g., every 15–30 minutes at first ⚑). Use the same short cue each time ("Time for potty") and the learner's request form (word, sign, picture).
-6. **Sit for a short time** (e.g., up to 3–5 minutes ⚑) with calm, low-key attention. If the learner voids, reinforce immediately (see Reinforcement). If not, end the sit calmly and return to activities.
-7. **Dry checks.** Between sits, check the learner's pants every few minutes ⚑ and praise being dry.
-8. **Accidents.** Respond calmly (see Error correction).
-9. **Lengthen the interval** between sits as the learner has successes and few accidents (e.g., 15 → 30 → 60 → 90 minutes ⚑).
-10. **Teach requesting.** Before each scheduled trip, prompt the learner's request ("Bathroom") and fade this prompt so the learner starts asking on their own.
+2. **Baseline (at least 5 days).** Keep the learner in pull-ups or diapers. Offer a 3-minute sit every 90 minutes and check pants every 30 minutes. Record dry checks, toilet voids and accidents. Some learners are already trained here: 2 of 13 in Perez et al. (2020) ⚑.
+3. **Start with the simple package (Perez et al., 2020; first tested with typically developing toddlers by Greer et al., 2016).** ⚑ For training hours:
+   - **Underwear, not pull-ups.** In the toddler study, underwear was the part most often tied to improvement.
+   - **A sit every 30 minutes, for up to 3 minutes.** End the sit early if the learner voids.
+   - **A pants check before every sit**, with a reward for dry pants.
+   - **Before every trip**, prompt the learner's request ("Potty") in their communication form (word, sign, picture, device).
+4. **If the simple package isn't working** (no upward trend after about 10 days of data ⚑), look at when accidents happen. Add extra sits (e.g., every 15 minutes) at the times accidents cluster, then all day if needed. A potty chair in the teaching room can cut the trip time (Perez et al., 2020).
+5. **If that still isn't working, use the intensive package ⚑** (Azrin & Foxx, 1971, the BCBA's call):
+   - **Extra drinks:** a favorite drink every half hour. Check with the learner's doctor first.
+   - **Longer sits:** up to 20 minutes, or until the learner voids.
+   - **Dry checks** about every 5 minutes, with a treat.
+   - **Moisture alarms ⚑**
+   - **Keep the learner near the toilet:** about a meter away, with competing activities removed.
+6. **Accidents.** Respond calmly (see Error correction).
+7. **Spread out the sits (Perez et al., 2020).** After 3 accident-free days at 30 minutes, try a 90-minute day.
+   - If the learner stays dry, keep going at 90 minutes.
+   - If accidents return (fewer than half of voids in the toilet), go back to 30 minutes. Then add 5 minutes every 3 accident-free days, and retry 90 minutes after each 15-minute gain.
+8. **Thin the extra rewards (Perez et al., 2020).** After 5 accident-free days at 90 minutes, make these changes in order, each after 5 more accident-free days:
+   - First, drop the extra dry checks.
+   - Next, reward toilet use only.
+   - Last, give praise only.
+9. **Last step:** drop the schedule if the learner asks reliably. Otherwise keep about four sits a day at natural times: arrival, lunch, snack and before leaving. One learner in Perez et al. (2020) needed to keep a schedule.
+10. **Teach requesting.** Prompt the request before each trip (step 3). Use least-to-most prompting for asking on their own, and reward every self-started trip that ends in toilet use (Perez et al., 2020).
 11. **Teach the full routine** (pants, flush, handwashing) with chaining once voiding in the toilet is consistent ⚑. See the Handwashing program.
 
 ## Prompting strategy
 
-- Walking to the bathroom and sitting: graduated guidance, faded to gestures and then to the learner going alone (Cicero & Pfadt, 2002).
+- Walking to the bathroom and sitting: Azrin & Foxx (1971) used the least prompt that worked on each trip and made it lighter on the next (full physical → touch → hand motion → slight gesture → none), and stopped all prompts once the learner went alone for the first time.
+- Pulling pants down and up: start with the least prompt that works (no prompt, then pointing, then a spoken instruction, then touching the pants, then guiding the learner's hands), and fade across trips (Azrin & Foxx, 1971).
 - Requesting: an immediate model of the request before each scheduled trip, then a time delay so the learner says it on their own ⚑.
-- Undressing and dressing: least-to-most prompting, faded across days ⚑.
+- Learners may also learn by watching others use the toilet; Azrin & Foxx (1971) trained several people at once so they could see each other ⚑.
 Note prompt levels on the data sheet.
 
 ## Error correction
@@ -98,30 +114,74 @@ Note prompt levels on the data sheet.
 1. If an accident happens, interrupt calmly with a neutral statement (e.g., "Pee goes in the potty").
 2. Take the learner to the toilet right away to finish, if possible.
 3. Have the learner help with changing and cleanup as much as they can, without scolding ⚑.
-4. Some procedures add several practice trips from the accident spot to the toilet; whether to use this is the BCBA's call ⚑.
-5. Shorten the sit interval for the rest of the day if accidents cluster ⚑.
+4. Some procedures add several practice trips from the accident spot to the toilet; whether to use this is the BCBA's call ⚑. The original Azrin & Foxx (1971) package also used a reprimand, a full cleanup and shower routine, and a 1-hour pause in treats and drinks after an accident. These punishment-based parts are not recommended here without a clear reason and BCBA approval ⚑.
+5. Do not reset the schedule after an accident. Change the learner with little attention and keep the next sit at its planned time (Perez et al., 2020). If accidents cluster at certain times, add sits at those times (see step 4) ⚑.
 
 ## Reinforcement
 
-- Give a powerful reinforcer, saved only for toilet use, within seconds of voiding in the toilet ⚑.
-- Praise dry checks briefly.
-- Give extra reinforcement for self-initiated requests or trips.
-- Thin reinforcement for toilet voids gradually once accidents are rare, moving toward praise and natural consequences ⚑.
+- **What to give:** praise, one small snack and 30 s with a favorite toy for each of these: dry pants at a check, toilet use, and asking and then using the toilet (Perez et al., 2020). Pick the items in a short preference check each week, and keep them for toileting only ⚑.
+- **Self-started trips:** after a self-started trip that ends in toilet use, restart the sit timer from that trip (Perez et al., 2020).
+- **Intensive package:** Azrin & Foxx (1971) also gave a treat for dry pants every 5 minutes.
+- **Thinning:** follow the order in step 8 (drop extra dry checks, then reward toilet use only, then praise only).
 
 ## Generalization
 
 - Different bathrooms (school, relatives' homes, public restrooms) ⚑
-- Different adults taking the learner and responding to requests
+- Different adults taking the learner and responding to requests; give every adult a simple written routine (who checks, when, what to record), as Azrin & Foxx (1971) did for staff after training
 - Different clothing (pants with buttons, shorts, dresses)
 - Outings with fading of the schedule
 - Maintenance check at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑
+
+## Simplified protocol
+
+### What you're teaching
+
+The learner pees in the toilet and stays dry during the day, then asks to go or goes on their own. (Poop training and nighttime are separate goals.)
+
+### Get ready
+
+- Toilet with child seat and step stool if needed
+- Underwear (not pull-ups) during training hours ⚑
+- Favorite rewards used **only** for toilet successes
+- Timer for the sitting schedule
+- Picture or sign for "bathroom" if they use one
+- Cleaning supplies, data sheet (sits, successes, accidents, asking)
+- Your BCBA has confirmed medical clearance and gives you the current schedule ⚑
+
+### Steps
+
+1. Every 30 minutes (or the schedule your BCBA set): check their pants first. Dry = reward.
+2. Before each trip, help them ask ("Potty") their way (word, sign, picture, device).
+3. Walk to the bathroom. Help with pants as little as needed: point, then say it, then touch the pants, then guide their hands.
+4. Sit for up to 3 minutes. If they pee, end the sit and reward right away.
+5. If they ask or go on their own and pee in the toilet, reward and restart the timer from then.
+6. Your BCBA spreads the sits out as they stay dry (for example, to 90 minutes). ⚑
+7. Your BCBA then fades the extra rewards step by step, down to praise only. ⚑
+8. Don't add anything your BCBA hasn't set (extra drinks, longer sits, alarms). ⚑
+
+### If they get it wrong or don't respond
+
+1. Accident: stay calm. Say something neutral: "Pee goes in the potty."
+2. Take them to the toilet right away to finish, if possible.
+3. They help with changing and cleanup as much as they can. No scolding. ⚑
+4. Change them with little attention. Don't reset the timer; keep the next sit at its planned time.
+5. Write down when accidents happen so your BCBA can see patterns.
+
+### Rewards
+
+- Praise, one small snack and 30 seconds with a favorite toy for: dry pants at a check, peeing in the toilet, and asking then using the toilet
+- Keep these rewards just for toileting ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA after 3 days in a row with no accidents at the current schedule. The final goal is sits every 90–120 minutes (or none if they ask reliably) with praise only.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
-- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. Summaries are from the abstracts only. Specific sit intervals, sit length and dry-check frequency come from common practice, not these papers.
+- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Azrin & Foxx (1971) full text read 2026-12-08 (open access on PMC, PMC1310676, scanned PDF):** drink schedule, 30-minute sits, 5-minute dry checks, prompt fading, staying near the toilet and the punishment-based parts now come from it. That study was with institutionalized adults and electronic alarms; adapting it to young children at home is a clinical judgment ⚑. **Source swap for lalo's OK ⚑:** Cicero & Pfadt (2002) was replaced by Perez et al. (2020, JABA), read in full 2026-12-08 through lalo's BACB access (nothing saved). Cicero & Pfadt was paywalled and outside BACB coverage. It also mostly repeated the Azrin & Foxx approach with 3 children, while Perez et al. tested a lighter package with 13 children with autism. The procedure now starts with the lighter package and keeps Azrin & Foxx as the step-up option. Perez et al. ran training at ABA centers 3 to 8 hours a day, not at home.
 - Azrin & Foxx (1971) uses outdated language in its title; the citation keeps the original title, and the summary notes that.
 - The extra-fluids step needs medical caution (risk of overhydration); please decide whether the app should say "only with a doctor's OK" ⚑.
 - Positive practice after accidents is a punishment-based component in the original Azrin & Foxx package; flagged for your decision.

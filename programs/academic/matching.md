@@ -23,7 +23,7 @@ materials:
 - Mat or tray to hold the comparison items
 - Data sheet (trial-by-trial and probe), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 80–90% independent correct across 2–3 consecutive sessions with an array of at least 3 items and randomized positions, with at least two instructors."
+masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 90% independent correct in mixed (not blocked) sessions of about 10 trials, across 2–3 consecutive sessions, with at least 3 comparison items in random positions and at least two instructors. Slocum et al. (2012) used 90% or better across 6 consecutive blocked sessions, then confirmed accuracy in mixed sessions. Final check: correct first-try matches with new, untaught items."
 targets:
 - Object to identical object
 - Picture to identical picture
@@ -40,9 +40,10 @@ sources:
   pages: 619–624
   doi: 10.1901/jaba.2012.45-619
   pmid: "23060677"
+  pmcid: PMC3469304
   url: "https://pubmed.ncbi.nlm.nih.gov/23060677/"
   role: Primary study
-  summary: Presenting the same sample several times in a row (blocked trials) before mixing helped a child with autism learn identity matching; fading the block size was not needed to keep accurate matching.
+  summary: A 2-year-old with autism failed to learn three two-choice identity matches (colors, shapes, X/O) when samples were mixed, often always picking the same card. Sessions that used one sample for all 10 trials, switching samples between sessions, fixed this; when mixed trials returned, accuracy held without gradually fading block size. He did not yet match new items on the first try.
 - authors: Kelly, S., Green, G., & Sidman, M.
   year: 1998
   title: "Visual identity matching and auditory-visual matching: A procedural note"
@@ -52,9 +53,10 @@ sources:
   pages: 237–243
   doi: 10.1901/jaba.1998.31-237
   pmid: "9652102"
+  pmcid: PMC1284114
   url: "https://pubmed.ncbi.nlm.nih.gov/9652102/"
   role: Primary study
-  summary: A child with autism who could match spoken names to pictures still struggled with picture-to-picture matching until the number of choices was increased and the tabletop layout was made like the computer task, showing that small setup details matter.
+  summary: A 5-year-old with autism matched spoken names to pictures well but failed picture-to-picture matching with four choices after training with two. Training with three choices, then four, fixed this and carried over to numbers, letters and new pictures. At the table he matched poorly until the cards were laid out like the computer screen, showing that small setup changes can break matching.
 status: draft
 reviewedBy: "[PLACEHOLDER]"
 reviewedDate: "[PLACEHOLDER]"
@@ -69,50 +71,93 @@ The learner will match an object or picture to the identical one in an array of 
 
 ## Teaching procedure
 
-1. **Set up the array.** Place comparison items in a row on the mat, spaced apart. Change their positions on every trial so the learner cannot use position.
-2. **Baseline.** Hand the learner a sample item, say "Match" ⚑, and wait about 3–5 s ⚑. Record correct, incorrect or no response.
-3. **Start simple.** Begin with very different items (e.g., a cup vs. a block) and a small array ⚑.
-4. **Use blocked trials if needed.** If the learner has trouble, present the same sample several times in a row before switching, then mix samples (Slocum et al., 2012) ⚑.
-5. **Present a trial.** Give the sample, say "Match", and wait for the learner to place it on or next to the identical item.
-6. **Prompt as needed** (see Prompting strategy).
-7. **Reinforce** correct matches right away.
+1. **Set up the array.** Place comparison items in a row or around the sample, spaced apart. Change their positions randomly on every trial so the learner cannot use position.
+2. **Use three or more choices early.** Kelly et al. (1998) found that a child trained with only two choices failed once four were used, and Slocum et al. (2012) saw a child pick the same card every time with two choices. Moving to three choices fixed matching for Kelly's learner ⚑.
+3. **Baseline.** Put out the array, hold the sample where the learner can see it, say "Match" ⚑, and wait 5 s. Give no feedback. Record correct, incorrect or no response. About 10 trials per session, with no sample shown more than 3 times in a row.
+4. **Start simple.** Begin with very different items (e.g., a cup vs. a block) ⚑.
+5. **Mixed-trial teaching.** As in baseline, but praise and give a small preferred item after correct matches, and guide the learner to the correct match after an error or no response within 5 s (see Error correction).
+6. **Switch to blocked trials if mixed trials stall** (Slocum et al., 2012). Use the same sample for all trials in a session and alternate samples between sessions. Watch for "always picking the same item"; blocked trials broke that pattern. Check that the first trial of each blocked session is correct, since later trials can be correct just from copying the earlier prompt.
+7. **Return to mixed trials** after blocked sessions are accurate. Try a short mixed probe before planning a gradual fade of block size; in Slocum et al. (2012), fading was not needed.
 8. **Increase difficulty in steps:** more items in the array, more similar-looking items, objects to pictures, then non-identical matching ⚑.
-9. **Check setup details.** Kelly et al. (1998) found that the number of choices and the layout affected accuracy; if accuracy drops when moving from one format to another, keep the layout consistent and change one thing at a time ⚑.
+9. **Keep the layout stable when changing format.** Kelly et al. (1998) found a child who matched well on a screen failed at the table until the table layout matched the screen. When moving between formats (tablet, table, floor), change one thing at a time ⚑.
+10. **Check new items regularly.** Teach several sets; matching new items on the first try usually needs many taught examples (Slocum et al., 2012).
 
 ## Prompting strategy
 
-Use most-to-least prompting for new sets, then a progressive time delay (0 s → 2 s → 4 s ⚑):
-- Full physical guidance → partial physical → gestural (point to the correct item) → independent.
-- Optional: start with only the correct item, then add distractors (fading in an array) ⚑.
-Fade prompts as soon as the learner responds correctly across consecutive trials ⚑. Note the prompt level on every trial.
+Draft: start with errorless teaching for new sets, then fade ⚑:
+- Full physical guidance → partial physical → gestural (point to the correct item) → independent, or a progressive time delay (0 s → 2 s → 4 s ⚑).
+- Optional within-stimulus fading (Kelly et al., 1998 used a brief delay before the wrong choices appeared, then shortened it), or start with only the correct item and fade in distractors ⚑.
+In Slocum et al. (2012) the only prompt was physical guidance after an error or no response within 5 s. Note the prompt level on every trial.
 
 ## Error correction
 
-1. After an incorrect match, remove the item without reinforcement.
-2. Re-present the same trial with an immediate prompt to the correct item.
-3. Present a transfer trial with no prompt.
-4. Move on with a mixed trial; return to the missed sample later in the session.
-5. If errors continue, go back to a smaller array or blocked trials ⚑.
+1. After an incorrect match or no response within 5 s, guide the learner to the correct match without reinforcement (Slocum et al., 2012).
+2. Present a transfer trial with no prompt ⚑.
+3. Move on with a mixed trial; return to the missed sample later in the session.
+4. If the learner always picks the same item or position, switch to blocked trials (above).
+5. If errors continue, add a choice or check the layout rather than going back to two choices ⚑.
 
 ## Reinforcement
 
-- Praise plus a preferred item or token right after correct matches.
+- Praise plus a small preferred item right after correct matches; use a paired-item preference assessment to choose items (Slocum et al., 2012).
 - Richer reinforcement for independent than for prompted matches ⚑.
 - Start every correct match reinforced; thin toward intermittent as accuracy improves ⚑.
 
 ## Generalization
 
-- New items and pictures not used in teaching
+- New items and pictures not used in teaching, presented on the first try
+- Probe with a new item among the choices now and then, to check the learner is matching to the sample and not just avoiding one item (suggested by Slocum et al., 2012)
 - Different instructors and settings (table, floor, other rooms)
+- Different formats (tablet and tabletop) and array layouts and sizes
 - Functional matching (socks, shoes, putting dishes away, matching items to a picture list)
-- Different array layouts and sizes
 - Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑
+
+## Simplified protocol
+
+### What you're teaching
+
+The learner matches an object or picture to the same one from a group of choices ("Match"), and later matches things that are similar.
+
+### Get ready
+
+- Pairs of the same objects (two cups, two blocks) and the same picture cards
+- A mat or tray for the choices
+- Preferred items, data sheet
+
+### Steps
+
+1. Put out at least 3 choices, spaced apart. Change their spots every time.
+2. Hold up the sample where they can see it. Say "Match." Wait 5 seconds. ⚑
+3. Right match: praise plus a small preferred item.
+4. Start with very different items (a cup and a block). ⚑
+5. Run about 10 tries per session. Don't show the same sample more than 3 times in a row.
+6. If they keep picking the same item or spot, tell your BCBA. They may switch to using the same sample for a whole session, then go back to mixing.
+7. Make it harder step by step: more choices, items that look more alike, objects to pictures. ⚑
+8. When moving between table, floor and tablet, change only one thing at a time. ⚑
+9. Check new items often.
+
+### If they get it wrong or don't respond
+
+1. Wrong match or no match in 5 seconds: guide them to the right one. No reward.
+2. Do the same try again with no help. ⚑
+3. Move on, and come back to that sample later.
+4. Don't go back to only 2 choices. ⚑
+
+### Rewards
+
+- Praise plus a small preferred item for right matches
+- More for matching on their own than with help ⚑
+
+### When it's learned
+
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets about 90% right on their own with 3 or more choices for 2–3 sessions with 2 adults, and matches new items on the first try.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
-- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. Summaries are from the abstracts only. Both studies are small (1 child each); consider adding a review on matching-to-sample with autism if you know a good one.
-- The instruction "Match" vs. no instruction: some programs give no spoken cue in matching. Flagged for your choice.
+- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Full text of both sources read 2026-12-08** (open access on PMC: Slocum et al. 2012, PMC3469304; Kelly et al. 1998, PMC1284114, scanned PDF). Session size, 5-s wait, blocked-trial method, number of choices and layout advice now come from those papers.
+- Both studies are still small (1 child each). Slocum et al. mention a published recommendation to use more than two choices and errorless methods; consider adding a review on matching-to-sample with autism if you know a good open one.
+- The instruction "Match" vs. no instruction: both studies used an instruction or a fixed routine. Flagged for your choice.
 - No Vineland tag is set; matching has no clear Vineland subdomain.

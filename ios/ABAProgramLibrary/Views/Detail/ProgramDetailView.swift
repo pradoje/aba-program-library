@@ -6,6 +6,7 @@ struct ProgramDetailView: View {
 
     enum Tab: String, CaseIterable, Identifiable {
         case protocolSteps = "Protocol"
+        case simplified = "Simplified"
         case sources = "Sources"
         var id: String { rawValue }
     }
@@ -25,10 +26,13 @@ struct ProgramDetailView: View {
 
                 switch tab {
                 case .protocolSteps: ProtocolView(program: program)
+                case .simplified: SimplifiedProtocolView(program: program)
                 case .sources: SourcesView(sources: program.sources)
                 }
             }
             .padding(16)
+            .frame(maxWidth: 760)   // readable line length on iPad; no effect on iPhone widths
+            .frame(maxWidth: .infinity)
         }
         .background(Color(.systemGroupedBackground))
         .navigationBarTitleDisplayMode(.inline)
@@ -40,11 +44,13 @@ struct ProgramDetailView: View {
                     Image(systemName: "square.and.arrow.up")
                 }
                 .accessibilityLabel("Export protocol as PDF")
+                .accessibilityHint("Choose the regular or simplified protocol")
+                ReportToggleButton(program: program)
                 BookmarkButton(program: program)
             }
         }
         .sheet(isPresented: $showingPDF) {
-            PDFExportSheet(program: program)
+            PDFExportSheet(program: program, version: tab == .simplified ? .simplified : .regular)
         }
     }
 }
@@ -56,7 +62,7 @@ struct ProgramHeader: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
             Text(program.title)
-                .font(.title.bold())
+                .font(.title2.bold())
                 .accessibilityAddTraits(.isHeader)
             Text(program.metaLine)
                 .font(.subheadline)

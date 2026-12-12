@@ -161,6 +161,9 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
     public var errorCorrection: String
     public var reinforcement: String
     public var generalization: String
+    /// Plain-language version for behavior technicians ("### " parts; see `SimplifiedProtocol`).
+    /// Nil until one is written for this program.
+    public var simplifiedProtocol: String?
 
     public init(id: String, title: String, slug: String, domain: Domain, subsection: String, skillType: [String],
                 assessmentTags: [AssessmentTag] = [], summary: String,
@@ -168,7 +171,7 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
                 masteryCriteria: String, targets: [String], sources: [Source], contributors: [String] = [],
                 status: ReviewStatus, reviewedBy: String, reviewedDate: String, version: String, goal: String,
                 teachingProcedure: String, promptingStrategy: String, errorCorrection: String,
-                reinforcement: String, generalization: String) {
+                reinforcement: String, generalization: String, simplifiedProtocol: String? = nil) {
         self.id = id
         self.title = title
         self.slug = slug
@@ -194,12 +197,14 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
         self.errorCorrection = errorCorrection
         self.reinforcement = reinforcement
         self.generalization = generalization
+        self.simplifiedProtocol = simplifiedProtocol
     }
 
     private enum CodingKeys: String, CodingKey {
         case id, title, slug, domain, subsection, skillType, assessmentTags, summary, disclaimer, prerequisites,
              materials, masteryCriteria, targets, sources, contributors, status, reviewedBy, reviewedDate, version,
-             goal, teachingProcedure, promptingStrategy, errorCorrection, reinforcement, generalization
+             goal, teachingProcedure, promptingStrategy, errorCorrection, reinforcement, generalization,
+             simplifiedProtocol
     }
 
     public init(from decoder: Decoder) throws {
@@ -230,6 +235,9 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
         errorCorrection = try c.decode(String.self, forKey: .errorCorrection)
         reinforcement = try c.decode(String.self, forKey: .reinforcement)
         generalization = try c.decode(String.self, forKey: .generalization)
+        let simplified = try c.decodeIfPresent(String.self, forKey: .simplifiedProtocol)?
+            .trimmingCharacters(in: .whitespacesAndNewlines)
+        simplifiedProtocol = simplified?.isEmpty == false ? simplified : nil
     }
 }
 
@@ -249,6 +257,17 @@ public extension Program {
 
     /// The name used for the exported file.
     var pdfFileName: String { "\(slug)-protocol.pdf" }
+
+    /// True when the program has a plain-language version for behavior technicians.
+    var hasSimplifiedProtocol: Bool { simplifiedProtocol != nil }
+
+    /// The simplified version split into its parts, or [] when there is none.
+    var simplifiedParts: [SimplifiedProtocol.Part] { simplifiedProtocol.map(SimplifiedProtocol.parts) ?? [] }
+
+    /// The name used for the exported file in the chosen version.
+    func pdfFileName(_ version: ProtocolVersion) -> String {
+        version == .simplified ? "\(slug)-simplified-protocol.pdf" : pdfFileName
+    }
 }
 
 /// Decodes a value, or nil if it fails, so one bad element doesn't fail an array.
