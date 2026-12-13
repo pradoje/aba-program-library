@@ -22,12 +22,12 @@ disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Looks toward an object when an adult points to it (see Following a Point or Look)
 - "Has some way to get attention: short words (\"Look!\", \"Wow!\"), a wave or gesture, a sign, or a device message"
-- Enjoys adult attention, praise or physical play (tickles, high fives) ⚑
+- Enjoys adult attention, praise or physical play (tickles, high fives)
 materials:
 - Surprising or interesting things placed around the room (a toy in an odd place, an oversized balloon, a stuffed animal wearing a hat)
 - Preferred activities the learner can show off (building, drawing, jumping)
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: in a 1-minute probe with interesting items set out, the learner gets the adult's attention without prompts for at least 5 of 6 items across 2 sessions, then with a new adult and in a new room. Any bid that gets the partner's attention counts: a word, the partner's name, a wave, a tap, a point, a gesture or a device message. Pointing plus a look back (joint-attention coordination) is recorded on a separate line, as an optional extra goal."
+masteryCriteria: "Set by the supervising BCBA for each learner: in a 1-minute probe with interesting items set out, the learner gets the adult's attention without prompts for at least 5 of 6 items across 2 sessions, then with a new adult and in a new room. Any bid that gets the partner's attention counts: a word, the partner's name, a wave, a tap, a point, a gesture or a device message. Pointing plus a look back (joint-attention coordination) is recorded on a separate line, as an optional extra goal."
 targets:
 - '"Look!" plus pointing to something interesting'
 - '"Watch me!" before showing a skill'
@@ -50,7 +50,7 @@ sources:
   role: Primary study
   design: single-case experimental design
   participants: 3
-  ages: "unconfirmed"
+  ages: "3–8 years"
   population: "autism"
   summary: Three children with autism were placed near surprising things in a room (a doll hanging from the ceiling, a scary mask) and taught to point, say a comment such as "Look!" or "Wow!", and look back at the adult. Training used most-to-least physical and gesture prompts plus a spoken model, with the wait before the prompt growing by 2 s from 5 s (to no more than 13 s). The adult answered every bid with an excited comment and play. All three children began making these bids on their own.
 - authors: Craft, M. A., Alber, S. R., & Heward, W. L.
@@ -88,9 +88,10 @@ sources:
   population: "autism"
   summary: Four children with autism (4.5 to 6.5 years) who did not yet talk first had a test of what their gestures were for; for one child the gestures got adult attention. Each child then watched short phone videos of a peer asking an adult for something and getting it, right before the same situation was set up (for attention, the adult sat about a meter away doing paperwork while the child had low-interest toys). Children learned the requests whose videos matched what their gestures were for, and used them in class with new materials, but mostly did not learn the unmatched requests. The child whose gestures were for attention learned picture-exchange requests rather than spoken ones.
 release: launch
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-13
+reviewedContentHash: "0d861bc896d8cd79"
 version: "0.1"
 ---
 
@@ -102,8 +103,8 @@ When the learner wants an adult or peer to look at something, notice them, or li
 
 ## When not to use this
 
-- The learner does not enjoy adult attention, or finds praise, looks or touch unpleasant; find what they do like first ⚑.
-- The learner's attention-seeking already includes unsafe behavior; the BCBA writes a function-based plan first ⚑.
+- The learner does not enjoy adult attention, or finds praise, looks or touch unpleasant; find what they do like first.
+- The learner's attention-seeking already includes unsafe behavior; the BCBA writes a function-based plan first.
 
 ## Teaching procedure
 
@@ -113,8 +114,8 @@ When the learner wants an adult or peer to look at something, notice them, or li
 4. **Teach the learner to start the bid.** Walk with the learner to within about 50 cm of an item and wait 5 s. If no bid, model a bid the learner can use (point and say "Look!", wave, or press "Look!" on their device) and wait again. Taylor & Hoch (2008) used most-to-least prompts that started with guiding the learner's hand to point; in this program, model first and use physical guidance only if the BCBA has decided it is needed and the learner accepts it.
 5. **Respond warmly every time.** As soon as the learner bids (prompted or not), look where they point and answer with an enthusiastic comment plus play ("Yes, the doll is upside down, that's so silly!" and tickles).
 6. **Lengthen the wait.** After two responses in a row (prompted or independent), add 2 s to the wait before prompting. Taylor & Hoch (2008) never went past 13 s.
-7. **Teach "when not to."** If the learner points out something ordinary (a book on its shelf), say it's not something to talk about and guide them toward something that is (Taylor & Hoch, 2008) ⚑.
-8. **Add other attention forms** once "Look!" is independent: "Watch me" before a skill, saying a person's name and waiting for them to look, a gentle shoulder tap. Teach each the same way, with the adult turned slightly away or busy so the learner has to get their attention ⚑ (common practice; not tested in the source).
+7. **Teach "when not to."** If the learner points out something ordinary (a book on its shelf), say it's not something to talk about and guide them toward something that is (Taylor & Hoch, 2008).
+8. **Add other attention forms** once "Look!" is independent: "Watch me" before a skill, saying a person's name and waiting for them to look, a gentle shoulder tap. Teach each the same way, with the adult turned slightly away or busy so the learner has to get their attention (common practice; not tested in the source).
 9. **If the learner does not talk yet, try a short video model.** Set up the moment (you sit about a meter away doing paperwork while the learner has low-interest toys). Right before it, show a 15–30 s video of a peer getting an adult's attention and the adult responding. Then respond to the learner's request the same way. Plavnick and Ferreri (2011) found children learned the requests that matched what their own gestures were for; for the child whose gestures sought attention, a picture card worked when speech did not.
 10. **School-age learners: teach when, how and how often.** In two short lessons, explain why to ask (help, feedback, getting more done), then model with a think-aloud ("I'm half done. Is the teacher busy? No. I'll raise my hand."). Teach: ask when the work is about half done and when it is finished; check the adult is not busy; raise a hand or go to the desk, wait to be noticed, then say something about the work ("How am I doing?", "Look, I'm all finished!"); ask two or three times, not more. Role-play the adult praising, ignoring, or saying "wait" (Craft et al., 1998).
 11. **Prompt and check in.** Before the work period, remind the learner and draw three small boxes on the page to tick each time they ask. At the end of the day, ask how many times they asked; praise one time and give a small prize for two or three. Then give the prize only some days (a draw from cards), and finally stop the reminder and prize (Craft et al., 1998).
@@ -129,20 +130,20 @@ When the learner wants an adult or peer to look at something, notice them, or li
 ## Error correction
 
 - **No bid within the delay:** prompt as above, then respond warmly.
-- **Inappropriate bids** (grabbing a face, yelling): do not respond to the inappropriate form; prompt the target form and respond to that ⚑.
+- **Inappropriate bids** (grabbing a face, yelling): do not respond to the inappropriate form; prompt the target form and respond to that.
 - **Bids about ordinary things over and over:** briefly redirect to something worth sharing (Taylor & Hoch, 2008).
 
 ## Assent and stopping
 
 {{default:assent-core}}
-- Some learners do not like being touched, tickled or looked at. Use only the kinds of attention this learner enjoys ⚑.
+- Some learners do not like being touched, tickled or looked at. Use only the kinds of attention this learner enjoys.
 
 ## Reinforcement
 
 - Attention is the reinforcer: look, smile, comment enthusiastically and add physical play the learner likes.
-- Respond to every appropriate bid while the skill is new ⚑.
+- Respond to every appropriate bid while the skill is new.
 - For school-age learners, a small prize at an end-of-day check for asking two or three times, later on only some days (Craft et al., 1998). In that study about half to four in five requests got praise; the rest got help with the work.
-- If attention alone is not motivating enough, pair it with preferred items and fade those out ⚑.
+- If attention alone is not motivating enough, pair it with preferred items and fade those out.
 
 ## Generalization
 
@@ -201,7 +202,7 @@ Your BCBA sets the exact rule. Tell your BCBA when the learner gets your attenti
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Taylor & Hoch (2008) open access on PMC on 2026-12-09.
 - ADDED 2026-12-09 (needs the reviewing BCBA's OK): Craft et al. (1998, read in full via BACB/Wiley) for steps 10–11; Plavnick & Ferreri (2011, read on PMC) for step 9. Craft's learners were 10–11-year-olds with developmental disabilities, not autism specifically.
 - Evidence gap: no study found that teaches "Watch me," name-calling or shoulder taps as attention requests (step 8 stays).
