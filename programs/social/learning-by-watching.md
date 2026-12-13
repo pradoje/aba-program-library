@@ -25,7 +25,7 @@ materials:
 - Rewards to give the model and the learner, kept in view (DeQuinzio & Taylor, 2015)
 - Token board
 - Data sheet or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: in tests 10 minutes after the session, with no model, prompts or rewards, names 80% or more of the items the model was praised for and says \"I don't know\" for items the model got wrong, for 3 sessions in a row, then with a new set of items."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: in tests 10 minutes after the session, with no model, prompts or rewards, names 80% or more of the items the model was praised for (for example, at least 4 of 5), and does not copy the model's error on items the model got wrong (answers correctly on their own or says \"I don't know\"), for 3 sessions in a row, then with a new set of items. On wrong-model items, a correct answer and \"I don't know\" both count; copying the model's error is recorded separately."
 targets:
 - Repeats what a peer just said when asked "What did he say?" (Taylor et al., 2012)
 - Points to or marks the item the peer just named (Taylor et al., 2012)
@@ -71,9 +71,10 @@ sources:
   url: "https://doi.org/10.1002/jaba.375"
   role: Primary study
   summary: Nine autistic children with conversational language were taught in groups of three, each with their own picture targets and an added fact after each answer. All nine also learned the other children's targets and facts just by being in the group, without being taught them directly.
+release: backlog
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -90,8 +91,9 @@ The learner will learn new information by watching others being taught, copying 
 3. **Teach "What did he say?"** The teacher shows an item to the peer and says "Read" without saying the word. After the peer answers and is praised, remove the item and ask the learner "What did he say?" If the learner says the word, praise (Taylor et al., 2012).
 4. **Add a matching response.** Show the item again and have the learner put a chip under the same word on their matching board. Give a token for a correct repeat plus match (Taylor et al., 2012).
 5. **Test later, without the model.** About 10 minutes after the session, show each item and ask, with no prompts or feedback. If the learner cannot do it at 10 minutes, test at 1 minute first and lengthen the delay later (Taylor et al., 2012; DeQuinzio & Taylor, 2015).
-6. **Add right and wrong answers.** Have an adult model give right answers on some items (praised, gets the reward) and wrong answers on others ("That's wrong," reward removed). After each, ask the learner "What's this?" Reward copying a praised answer and saying "I don't know" after a wrong one (DeQuinzio & Taylor, 2015).
-7. **Use a rule after errors.** If the learner errs, say "Say what she says when she gets it right" or "Say 'I don't know' when she gets it wrong," have the model answer again, and ask the learner again (DeQuinzio & Taylor, 2015).
+6. **Add right and wrong answers.** Have an adult model give right answers on some items (praised, gets the reward) and wrong answers on others ("That's wrong," reward removed). After each, ask the learner "What's this?" Reward copying a praised answer. After a wrong model, either the correct answer (the learner may already know it, or work it out) or "I don't know" is right; reward both. DeQuinzio & Taylor (2015) taught "I don't know" as the response after a wrong model.
+   **Record wrong-model items in three ways:** correct on their own, "I don't know", or copied the model's error. The key measure is whether the learner copied the error.
+7. **Use a rule after errors.** If the learner copies a wrong model, or misses a praised one, say "Say what she says when she gets it right" or "Say 'I don't know' when she gets it wrong," have the model answer again, and ask the learner again (DeQuinzio & Taylor, 2015).
 8. **Check new items.** Run sessions with a new set of items and no teaching. If the learner does not show the pattern, teach with that set too, and consider mixing more items into training (DeQuinzio & Taylor, 2015).
 9. **Use it in group lessons.** In small-group teaching, test whether the learner picks up targets taught to peers (Leaf et al., 2017).
 
@@ -106,13 +108,13 @@ The learner will learn new information by watching others being taught, copying 
 
 - Cannot repeat after the second model: skip the matching step and move to the next trial (Taylor et al., 2012).
 - Matching needs a prompt: guide it and give no token (Taylor et al., 2012).
-- Wrong answer in the right-and-wrong phase: state the rule, repeat the model, ask again; praise but no reward for a corrected answer (DeQuinzio & Taylor, 2015).
+- Copies the model's error, or misses a praised answer, in the right-and-wrong phase: state the rule, repeat the model, ask again; praise but no reward for a corrected answer (DeQuinzio & Taylor, 2015).
 - Learner keeps an old wrong name for an item: have the model use that same wrong name on a "wrong" trial (DeQuinzio & Taylor, 2015) ⚑.
 
 ## Reinforcement
 
 - Praise and a token for correct repeat-and-match responses (Taylor et al., 2012).
-- Praise and the reward for correctly copying or saying "I don't know" (DeQuinzio & Taylor, 2015).
+- Praise and the reward for correctly copying a praised answer, and for either a correct answer or "I don't know" after a wrong model (adapted from DeQuinzio & Taylor, 2015).
 - Tokens every 30 s for sitting quietly during sessions and tests (Taylor et al., 2012; DeQuinzio & Taylor, 2015).
 
 ## Generalization
@@ -120,7 +122,7 @@ The learner will learn new information by watching others being taught, copying 
 - New item sets; generalization to new pictures was limited in DeQuinzio & Taylor (2015)
 - Peer models, adult models and group lessons (Leaf et al., 2017)
 - Other kinds of tasks (motor, social) ⚑
-- Maintenance probes at [PLACEHOLDER: intervals]; Taylor et al. (2012) checked up to 2 months
+- Maintenance probes at intervals the BCBA sets; Taylor et al. (2012) checked up to 2 months
 
 ## Simplified protocol
 
@@ -143,7 +145,7 @@ The learner learns new things by watching someone else be taught, copying right 
 4. Show the item again. They put a chip under the same word on their board. Token for repeat + match.
 5. About 10 minutes after the session, show each item to the learner alone. No help, no feedback. (If 10 minutes is too hard, start at 1 minute.)
 6. Next phase: the adult model gets some right (praised, gets the reward) and some wrong ("That's wrong," reward taken away). After each, ask the learner "What's this?"
-7. Reward them for copying a right answer, and for saying "I don't know" after a wrong one.
+7. Reward them for copying a right answer. After a wrong one, the right answer (if they know it) or "I don't know" both earn the reward. Write down which one, and write down if they copied the wrong answer.
 8. Try a new set of items with no teaching to see if they learned the pattern.
 9. In group lessons, check if they pick up what peers were taught.
 
@@ -151,23 +153,23 @@ The learner learns new things by watching someone else be taught, copying right 
 
 1. Can't repeat: have the model answer again and ask again. Still can't: skip the matching and go on.
 2. Needs help to match: guide it, no token.
-3. Wrong in the right-and-wrong phase: say the rule ("Say what she says when she gets it right" / "Say 'I don't know' when she gets it wrong"), model again, ask again. Praise, no reward.
+3. Copies the wrong answer, or misses a right one, in the right-and-wrong phase: say the rule ("Say what she says when she gets it right" / "Say 'I don't know' when she gets it wrong"), model again, ask again. Praise, no reward.
 
 ### Rewards
 
 - Praise and a token for right repeat + match
-- Praise and the reward for copying right answers or saying "I don't know"
+- Praise and the reward for copying right answers, and for a right answer or "I don't know" after a wrong one
 - A token every 30 seconds for sitting quietly
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when, 10 minutes later, the learner names about 80% of the items the model got right and says "I don't know" for the wrong ones, for 3 sessions, then with new items.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when, 10 minutes later, the learner names about 80% of the items the model got right, and doesn't copy the wrong answers (says the right answer or "I don't know"), for 3 sessions, then with new items.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Taylor et al. (2012) on PMC; DeQuinzio & Taylor (2015) and Leaf et al. (2017) on Wiley (BACB access).
 - Taylor et al. (2012) is described by its authors as preliminary. DeQuinzio & Taylor (2015) used an adult model so right and wrong answers could be controlled.
 - Candidates not read in full: MacDonald & Ahearn (2015, JABA, 10.1002/jaba.257, teaching observational learning); Blowers, Luczynski & McKeown (2021, JABA, 10.1002/jaba.844, differential observing responses); DeQuinzio et al. (2018, JABA, known and unknown stimuli).

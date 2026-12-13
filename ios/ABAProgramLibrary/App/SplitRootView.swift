@@ -3,6 +3,7 @@ import ProgramKit
 
 /// The iPad layout: sections in a sidebar, the section's programs in the middle, the protocol on the right.
 struct SplitRootView: View {
+    @Environment(ProgramStore.self) private var store
     @Binding var section: AppSection
     @Binding var selectedProgram: Program?
     @State private var columnVisibility: NavigationSplitViewVisibility = .all
@@ -33,6 +34,10 @@ struct SplitRootView: View {
             NavigationStack {
                 if section == .report {
                     ReportDetailPane(jumpTo: $reportJump)
+                } else if store.programs.isEmpty && store.loadError == nil {
+                    EmptyLibraryView()
+                        .frame(maxWidth: .infinity, maxHeight: .infinity)
+                        .background(Color(.systemGroupedBackground))
                 } else if let selectedProgram {
                     ProgramDetailView(program: selectedProgram)
                         .id(selectedProgram.id)

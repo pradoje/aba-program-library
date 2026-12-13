@@ -25,7 +25,7 @@ materials:
 - Clear containers or a high shelf so items are visible but out of reach
 - Picture cards or a sign reference, if a non-vocal response form is used
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: independent (unprompted) requests on 18 of 20 consecutive opportunities, before the model at the longest delay (the criterion in Charlop et al., 1985), then at least 70% in a new setting with a new adult and with untaught items, before adding new targets."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: independent (unprompted) requests on 18 of 20 consecutive opportunities, before the model at the longest delay (the criterion in Charlop et al., 1985), then at least 70% in a new setting with a new adult and with untaught items, before adding new targets."
 targets:
 - Favorite snack (e.g., cracker, juice)
 - Favorite toy (e.g., ball, bubbles, car)
@@ -45,6 +45,11 @@ sources:
   pmcid: PMC1284489
   url: "https://pubmed.ncbi.nlm.nih.gov/15293633/"
   role: Primary study
+  design: single-case experimental design
+  participants: 3
+  ages: "6–18 years"
+  population: "developmental disabilities"
+  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
   summary: Three learners (6–18 years) went through 1-minute trials with a preferred item in view and three timed prompts (a general "If you want this, ask me for it," then a full-word model, then a first-sound model). The pattern showed what was missing for each. One began asking once asking paid off, one only copied the first sound and needed shaping, and one said the word only after a prompt and needed prompt fading. Each matched approach produced the target requests.
 - authors: Charlop, M. H., Schreibman, L., & Thibodeau, M. G.
   year: 1985
@@ -58,10 +63,27 @@ sources:
   pmcid: PMC1308002
   url: "https://pubmed.ncbi.nlm.nih.gov/4019351/"
   role: Primary study
+  design: single-case experimental design
+  participants: 7
+  ages: "about 6–12 years"
+  population: "autism (boys)"
+  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
   summary: Seven boys with autism (about 6–12 years) were shown a favorite snack or drink and immediately heard "I want (item)". After 3 correct copies, the adult waited 2 s longer before modeling, up to 10 s. All seven learned to ask on their own (18 of 20 trials) and used the request with a new room, a new person and untaught items.
+- authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
+  year: 2016
+  title: Communication Bill of Rights
+  journal: American Speech-Language-Hearing Association (web page; first published in Brady et al., 2016, American Journal on Intellectual and Developmental Disabilities)
+  url: "https://www.asha.org/NJC/Communication-Bill-of-Rights/"
+  role: Guideline
+  design: other
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "not applicable (guidance page, not a study)"
+  summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
+release: launch
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -70,6 +92,12 @@ version: "0.1"
 ## Goal
 
 The learner will ask for wanted items and activities (by word, sign or picture, as chosen by the BCBA) when the item is present and wanted, without an adult first asking "What do you want?" or modeling the word, across different adults, settings and items. ⚑ Response form (vocal, sign, picture or device) set by the supervising BCBA for each learner.
+
+## When not to use this
+
+- The learner has no item or activity they clearly want right now; run a preference assessment first ⚑.
+- The learner has serious problem behavior when an adult holds an item; the BCBA writes a function-based plan before practice starts ⚑.
+- The item is a basic need (food at mealtimes, water, the bathroom, comfort); those are never held back for practice ⚑.
 
 ## Teaching procedure
 
@@ -80,7 +108,8 @@ The learner will ask for wanted items and activities (by word, sign or picture, 
    - Says only part of the word, even after a full model → **shaping**: reinforce a first sound, then gradually require closer versions ("t" → "tu" → "tune" → "tunes").
    - Says the full word, but only after a prompt → **prompt fading**: drop the model and give only the general prompt, then let the learner ask before it.
    Choose a short word, approximation, sign or picture the learner can produce.
-4. **Set up the opportunity.** Wait until the learner is sitting quietly and looking, then show or hold the item in sight but out of reach. Do not ask "What do you want?" as part of the routine, so the request stays under the control of wanting the item ⚑.
+4. **Set up the opportunity.** When the learner is near and interested, show or hold the item in sight but out of reach. The learner does not need to be sitting still, quiet or looking at you.
+   **Every clear request counts, whenever it happens** ⚑. A clear word, sign, point, reach toward the item with a look or sound, picture or device message is a request, including when the learner is upset. Honor it (give the item if available, or say when it can happen and offer a choice), and record it with its form and the prompt level. Prompt level is recorded on its own; eye contact is never part of the score. Do not ask "What do you want?" as part of the routine, so the request stays under the control of wanting the item ⚑.
 5. **Prompt as needed** (see Prompting strategy), starting with an immediate model.
 6. **Deliver the item right away** after the request (a small piece or brief access), then take it back gently to create the next opportunity. Charlop et al. (1985) ran about 15 trials in a 30-minute session, alternating two items.
 7. **Run many short opportunities** through play, snacks and routines rather than long blocks at a table.
@@ -98,9 +127,13 @@ Note the prompt level on every opportunity.
 ## Error correction
 
 Two options, flagged for your choice ⚑:
-- **End the trial** (Charlop et al., 1985): if the learner does not respond or says something else after the model, say "No," put the item away and start the next trial.
-- **Model and deliver** (common practice): keep the item in view, give an immediate model of the correct request, and deliver the item when the learner copies it (possibly a smaller amount than for independent requests). On the next opportunity, use a slightly shorter delay before the model.
-If the learner shows problem behavior while waiting, consult the BCBA about a function-based plan ⚑.
+- **Model and deliver** (default): keep the item in view, give an immediate model of the correct request, and deliver the item when the learner copies it (possibly a smaller amount than for independent requests). On the next opportunity, use a slightly shorter delay before the model.
+If the learner shows problem behavior while waiting, shorten the wait and consult the BCBA about a function-based plan ⚑. Charlop et al. (1985) instead said "No," put the item away and started the next trial after no response; that is the study procedure, described in Sources, not an option here because it withholds an item the learner clearly wants.
+
+## Assent and stopping
+
+{{default:assent-core}}
+- Holding an item out of reach is only for a few seconds. If the learner becomes upset while waiting, give the item and tell the BCBA ⚑.
 
 ## Reinforcement
 
@@ -116,7 +149,7 @@ If the learner shows problem behavior while waiting, consult the BCBA about a fu
 - Untaught examples of the same item (different brands, colors, sizes)
 - Requests across a room or after getting an adult's attention
 - Check that the request is tied to the item, not to the adult's questions: Charlop et al. (1985) asked unrelated questions (e.g., "What do you want?" and an off-topic phrase) and made sure the learner did not answer with a request
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑
+- {{default:maintenance-probes}}
 
 ## Simplified protocol
 
@@ -129,44 +162,50 @@ The learner asks for things they want (by word, sign or picture, as your BCBA ch
 - 5–10 favorite items, snacks or activities
 - Clear containers or a high shelf (items in view but out of reach)
 - Picture cards or sign guide, if used
-- Your BCBA's target word for each item and how to help ⚑
+- Your BCBA's target word for each item and how to help
 - Data sheet
 
 ### Steps
 
 1. Do a quick check of what they want right now. Let them sample items.
-2. Wait until they're calm and looking. Hold the item in view but out of reach.
-3. Don't ask "What do you want?" ⚑
+2. When they are near and interested, hold the item in view but out of reach. They don't have to be still or look at you.
+   Any clear word, sign, point, picture or device message is a request, even if they are upset. Give it (or say when they can have it). Write down how they asked and how much help you gave.
+3. Don't ask "What do you want?"
 4. At first, say the word right away ("Cookie"). When they copy it, give the item.
 5. After 3 right in a row, wait 2 seconds before saying the word.
 6. Each time they get 3 in a row, wait 2 seconds longer, up to 10 seconds.
 7. If they ask before you say it, give the item right away. That's the goal.
-8. Give a small piece or short turn, then gently take it back for the next chance.
+8. Give a small piece or short turn. When the turn is over, the next chance starts.
 9. Practice lots of short chances in play, snacks and routines, not just at the table.
 10. For signs: guide their hands fully, then partly, then just show them.
-11. Over time, wait for a clearer word or sign before giving the item, as your BCBA says. ⚑
+11. Over time, your BCBA may ask you to model a clearer word or sign after you give the item. Never hold the item back for a "better" request once they have clearly asked.
 
 ### If they get it wrong or don't respond
 
-Your BCBA picks one: ⚑
-1. Say "No," put the item away, and start the next chance.
-2. Or keep the item in view, say the word right away, and give the item (maybe a smaller amount) when they copy it. Next time, wait a little less before helping.
-3. Problem behavior while waiting: tell your BCBA. ⚑
+1. Keep the item in view, say the word right away, and give the item (maybe a smaller amount) when they copy it, or when they ask any clear way. Next time, wait a little less before helping.
+2. Never say "No" and put it away when they want it.
+3. Upset or problem behavior while waiting: shorten the wait, and tell your BCBA.
+
+### When to stop and tell your BCBA
+
+{{default:stop-core-simplified}}
+- If they get upset while you hold the item, give it to them and tell your BCBA.
+- Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards
 
-- The item they asked for, within 1–2 seconds, with quick praise ⚑
-- More or longer for asking on their own than for helped asks ⚑
-- Reward every right request while the skill is new ⚑
+- The item they asked for, within 1–2 seconds, with quick praise
+- More or longer for asking on their own than for helped asks
+- Reward every right request while the skill is new
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks on their own about 18 of 20 times, then in a new place, with a new adult and new items.
+Your BCBA sets the exact rule. Tell your BCBA when the learner asks on their own about 18 of 20 times, then in a new place, with a new adult and new items.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Full text of both sources read 2026-12-08 (open access on PMC: Charlop et al. 1985, PMC1308002, scanned PDF; Bourret et al. 2004, PMC1284489).** The delay steps, criterion, trial-ending error rule, 1-minute assessment and the three matched approaches now come from those papers. Both used food, drinks and leisure items with older children and teens.
 - Overlap: PECS covers picture-based requesting in depth. Later programs in this subsection (asking for actions, help, missing items) build on this one.

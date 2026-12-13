@@ -20,11 +20,10 @@ prerequisites:
 - Has a reliable response form (vocal words, sign, picture exchange or speech-generating device) chosen by the BCBA ⚑
 - Can complete a short, preferred routine (e.g., getting out a tablet and turning it on) with little help
 materials:
-- 3–5 preferred activities that need an adult's action to continue (tablet with lock screen, video, music player, toy in a tight container, swing)
-- Objects that can block a view or path (folder, clipboard, a person standing in front of the TV)
-- Communication board, device page or pictures for action words, if non-vocal
-- Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: independent action requests on at least 9 of 10 consecutive opportunities when help is needed, with no requests on most trials where nothing is blocked (Shillingsburg et al., 2013), then the same with a new adult, setting and untaught item."
+- "3–5 preferred activities that need an adult's action to continue (a leisure-only tablet or toy with a lock or cover, video, music player, toy in a tight container or closed toy box, swing). Never lock or block a device the learner uses to communicate."
+- "Objects that can block a view or path (folder, clipboard, a person standing in front of the TV)"
+- "Communication board, device page or pictures for action words, if non-vocal"
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: independent action requests on at least 9 of 10 consecutive opportunities when help is needed, with no requests on most trials where nothing is blocked (Shillingsburg et al., 2013), then the same with a new adult, setting and untaught item."
 targets:
 - '"Open" (container, door, bag)'
 - '"Unlock" or "Turn on" (tablet, computer, toy)'
@@ -58,9 +57,17 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/23814366/"
   role: Primary study
   summary: Five children with autism were watching or playing with something they liked when an adult "accidentally" blocked it (e.g., a folder dropped in front of the TV). Using a constant time delay (an immediate model of "Excuse me" or "Move please," then a 5-second wait after 8 of 10 correct), all five learned to ask for the obstruction to be moved. Requests happened when something was blocking and not when the same adult stood nearby without blocking.
+- authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
+  year: 2016
+  title: Communication Bill of Rights
+  journal: American Speech-Language-Hearing Association (web page; first published in Brady et al., 2016, American Journal on Intellectual and Developmental Disabilities)
+  url: "https://www.asha.org/NJC/Communication-Bill-of-Rights/"
+  role: Guideline
+  summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
+release: backlog
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -74,22 +81,23 @@ When something the learner wants is out of reach because an action is needed (a 
 
 1. **Pick activities the learner already wants.** Use a short caregiver interview plus a paired-choice preference check (Carnett et al., 2017). Choose activities where an adult's action is a natural step (open, unlock, turn on, push, move).
 2. **Teach the routine first.** Before teaching the request, teach the learner to complete the routine with nothing missing (e.g., take the tablet out of the bin, open the cover, select the game), using least-to-most prompting and praise for each step. Carnett et al. (2017) did this until the routine was independent (within 12 sessions).
-3. **Plan the "need" point.** Choose one step where the learner cannot go on without help: the screen is locked, the lid is tight, the swing stops, or an adult "accidentally" blocks the TV with a folder (Shillingsburg et al., 2013).
+3. **Plan the "need" point.** Choose one step where the learner cannot go on without help: a leisure-only tablet's screen is locked, a toy box lid is closed tight, the swing stops, or an adult "accidentally" blocks the TV with a folder (Shillingsburg et al., 2013).
+   **Never block the learner's communication** ⚑. If the learner communicates with a tablet or speech device, do not use that device for the locked-screen example: use a separate leisure-only tablet or a closed toy box instead. Their communication app or device stays unlocked, charged and within reach the whole time, including during blocks, so they can ask for the action with it.
 4. **Mix in "no need" trials.** On about half of opportunities, set up the same activity with nothing blocked (the adult stands in the same place holding the folder but does not block). These trials check that the learner asks only when help is needed (Shillingsburg et al., 2013) ⚑.
-5. **Run the trial.** Start the routine ("Let's play a game on the iPad"). At the blocked step, wait briefly (see Prompting). When the learner asks, do the action right away ("Sure, I'll unlock it") so the routine continues.
+5. **Run the trial.** Start the routine ("Let's play a game on the tablet"). At the blocked step, wait briefly (see Prompting). When the learner asks, do the action right away ("Sure, I'll unlock it") so the routine continues.
 6. **Keep sessions short and natural.** One routine is one opportunity (about 5 minutes in Carnett et al., 2017). Shillingsburg et al. (2013) ran 7–12 opportunities a day, at least 30 s apart, mixed into regular activities.
 7. **Add new actions and items** once the first action is independent. Rotate which activity is blocked so the request stays tied to the need, not to one object.
 
 ## Prompting strategy
 
 Two tested options; choose one per learner ⚑:
-- **Least-to-most** (Carnett et al., 2017): wait 5 s at the blocked step. If no request, prompt in this order: gesture (point to the device or symbol) → spoken ("Press unlock") → partial physical → full physical. For learners who make many errors, add up to 5 errorless warm-up trials before each session and stop them after 3 independent requests in a row.
+- **Least-to-most** (Carnett et al., 2017): wait 5 s at the blocked step. If no request, prompt in this order: gesture (point to the device or symbol) → spoken ("Press unlock") → model on the device → partial physical → full physical, with physical prompts only if the learner accepts touch. For learners who make many errors, add up to 5 errorless warm-up trials before each session and stop them after 3 independent requests in a row.
 - **Constant time delay** (Shillingsburg et al., 2013): block, then give the full model right away ("Move, please"). After 8 of 10 correct with the last 3 correct, wait 5 s before modeling.
 Record the prompt level on every opportunity.
 
 ## Error correction
 
-- If the learner asks for the item instead of the action ("TV!"), do not act; keep the block in place and give the action model on the next step of the prompt sequence (Shillingsburg et al., 2013 recorded and ignored item requests).
+- If the learner asks for the item instead of the action ("TV!"), acknowledge it ("You want TV!"), model the action word once ("Move, please"), and then do the action so they get back to it; record it as an item request. Shillingsburg et al. (2013) recorded item requests and kept the block in place without acting; that is the study procedure.
 - If no correct request occurs within the prompt sequence, end the block after a short interval (5–10 s in the sources) so the activity continues and the learner stays motivated ⚑.
 - If the learner uses the request on a "no need" trial, record it and give no action (Shillingsburg et al., 2013).
 - If problem behavior occurs during blocks, wait at least a few seconds of calm before prompting, and consult the BCBA ⚑.
@@ -116,7 +124,8 @@ When the learner needs someone to do something (open, unlock, turn on, push, mov
 
 ### Get ready
 
-- 3–5 favorite activities that need an adult's help (locked tablet, tight container, swing)
+- 3–5 favorite activities that need an adult's help (a play-only tablet that locks, a closed toy box, swing)
+- Never lock their talking device or app. It stays open and within reach the whole time.
 - Something to block a view (a folder, you standing in front of the TV)
 - Communication board or device page, if the learner doesn't talk
 - Data sheet
@@ -124,20 +133,20 @@ When the learner needs someone to do something (open, unlock, turn on, push, mov
 ### Steps
 
 1. Make sure they can do the activity on their own first, with nothing missing.
-2. Start the activity ("Let's play a game on the iPad"). At one step, block it: the screen is locked, the lid is tight, the swing stops, or you "accidentally" stand in front of the TV.
+2. Start the activity ("Let's play a game on the tablet"). At one step, block it: the screen is locked, the lid is tight, the swing stops, or you "accidentally" stand in front of the TV.
 3. On about half of the tries, don't block anything. These check that they only ask when they need help. ⚑
 4. At the block, wait. When they ask ("Unlock", "Move, please"), do it right away ("Sure!").
 5. Help them ask using the method your BCBA picked: ⚑
-   - Wait 5 seconds, then help in steps: point to the device or symbol, then say the word, then guide their hand a little, then fully.
+   - Wait 5 seconds, then help in steps: point to the device or symbol, then say the word, then show it on the device, then guide their hand only if they are OK with touch.
    - Or say the word right away; after 8 of 10 right, wait 5 seconds before saying it.
 6. Keep it natural: one activity = one chance. Spread chances through the day, at least 30 seconds apart.
 7. Add new actions when the first is learned. Change which activity is blocked.
 
 ### If they get it wrong or don't respond
 
-1. Asks for the item ("TV!") instead of the action: keep the block and help with the action word.
+1. Asks for the item ("TV!") instead of the action: say "You want TV!", show the action word once ("Move, please"), then do it.
 2. No request after all the help: end the block after a few seconds so the activity can go on. ⚑
-3. Asks on a "nothing blocked" try: write it down, don't do anything.
+3. Asks on a "nothing blocked" try: answer kindly ("It's already on!") and write it down.
 4. Problem behavior: wait for a few seconds of calm before helping, and tell your BCBA. ⚑
 
 ### Rewards
@@ -153,7 +162,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks on their
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - Carnett et al. used speech-generating devices with non-speaking learners aged 5–13; Shillingsburg et al. taught vocal "Move please" / "Excuse me". Both are small single-case studies.
 - Overlap: Asking for help covers the general "Help" request; Asking for missing items uses the same interrupted-routine setup.

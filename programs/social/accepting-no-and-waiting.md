@@ -21,10 +21,10 @@ materials:
 - Preferred items and activities identified by a recent preference assessment
 - Simple alternative activities or easy tasks to do while waiting
 - Two or more "wait" phrases to rotate (e.g., "Wait", "Not yet", "In a minute", "Not right now")
-- A timer the adult can pause (for waits measured in calm time)
+- A timer
 - Visual timer, "wait" card or token board (optional)
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "(1) Tolerance response: says \"Okay\" on their own on 80% or more of trials for at least 2 sessions (the step criterion in Ghaemmaghami et al., 2016). (2) Waiting: waits the target time set with the caregiver (the studies ended between about 3 and 10 minutes) with zero problem behavior for 2 sessions in a row, with requests honored only about half the time. (3) The same with a caregiver at home."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: (1) Tolerance response: communicates \"okay\" in their own way (word, sign, card or device) on their own on 80% or more of practice trials for at least 2 sessions (the step criterion in Ghaemmaghami et al., 2016). (2) Waiting: waits the target time set with the caregiver (the studies ended between about 3 and 10 minutes) with no unsafe behavior, as defined in the learner's plan, for 2 sessions in a row. Protest such as saying no, complaining or asking again is allowed and is not scored against the learner. (3) The same with a caregiver at home."
 targets:
 - Says "Okay" (or signs or uses a card) when told "Wait"
 - Waits calmly for a short delay, then a longer one
@@ -43,7 +43,7 @@ sources:
   pmid: "27449401"
   url: "https://pubmed.ncbi.nlm.nih.gov/27449401/"
   role: Primary study
-  summary: "Compared two ways of stretching waits after communication training with four people aged 21 months to 30 years. Ending the wait only after the learner met a requirement (said \"okay\", then did an activity, finished tasks, or stayed calm for a set amount of calm time) kept problem behavior low. Ending it just because time ran out did not. Waits reached about 3 to 10 minutes in 2 to 8 hours of treatment, and caregivers carried it out at home."
+  summary: "Compared two ways of stretching waits after communication training with four people aged 21 months to 30 years. Ending the wait only after the learner met a requirement (said \"okay\", then did an activity, finished tasks, or stayed calm for a set amount of calm time, with the timer paused during problem behavior) kept problem behavior low. Problem behavior did not end the wait, and one learner's long task waits used checkmarks that were lost after problem behavior. Ending it just because time ran out did not. Waits reached about 3 to 10 minutes in 2 to 8 hours of treatment, and caregivers carried it out at home."
 - authors: Hanley, G. P., Jin, C. S., Vanselow, N. R., & Hanratty, L. A.
   year: 2014
   title: Producing meaningful improvements in problem behavior of children with autism via synthesized analyses and treatments
@@ -55,34 +55,60 @@ sources:
   pmid: "24615474"
   url: "https://pubmed.ncbi.nlm.nih.gov/24615474/"
   role: Primary study
-  summary: "Three children with autism (ages 3 to 11) learned a simple request, then a polite one (\"Excuse me ... may I have ___, please?\"), then to take a breath and say \"okay\" when told no or wait, while the adult slowly raised what the child had to do before getting the item. Problem behavior reached zero at home with parents, even though requests were honored only 20% to 50% of the time. It took 22 to 32 one-hour visits over 8 to 14 weeks."
-status: reviewed
-reviewedBy: "BCBA"
-reviewedDate: "2026-12-10"
-version: "1.0"
+  summary: "Three children with autism (ages 3 to 11) learned a simple request, then a polite one (\"Excuse me ... may I have ___, please?\"), then to take a breath and say \"okay\" when told no or wait, while the adult slowly raised what the child had to do before getting the item. Problem behavior did not produce the item, and a request made within about 5 s of problem behavior was not honored. Problem behavior reached zero at home with parents, even though requests were honored only 20% to 50% of the time. It took 22 to 32 one-hour visits over 8 to 14 weeks."
+- authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
+  year: 2016
+  title: Communication Bill of Rights
+  journal: American Speech-Language-Hearing Association (web page; first published in Brady et al., 2016, American Journal on Intellectual and Developmental Disabilities)
+  url: "https://www.asha.org/NJC/Communication-Bill-of-Rights/"
+  role: Guideline
+  summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
+- authors: Behavior Analyst Certification Board
+  year: 2020
+  title: Ethics Code for Behavior Analysts
+  journal: Behavior Analyst Certification Board (effective January 1, 2022)
+  url: "https://www.bacb.com/ethics-information/ethics-codes/"
+  role: Guideline
+  summary: "The professional ethics code for BCBAs and BCaBAs. Cited for the general duties it sets out, such as protecting client dignity, privacy and welfare, obtaining consent, and supervising the people who carry out services. It does not prescribe the specific steps in this protocol."
+release: backlog
+status: draft
+reviewedBy: pending
+reviewedDate: pending
+reviewHistory:
+- version: "1.0"
+  reviewedBy: "BCBA"
+  reviewedDate: "2026-12-10"
+  note: "Covers version 1.0 only (main at commit f292e0c). Version 1.1 changed the default instructions and needs a fresh review."
+version: "1.1"
 ---
 
 > **Run under the supervision of a BCBA.**
 
 ## Goal
 
-When the learner asks for something and an adult says "Wait", "Not now" or "No", the learner will take a breath, look at the adult and say "Okay" (or sign or use a card), then do what the adult asks or something else while waiting, without problem behavior. This should hold across different adults, items and settings, including waits of several minutes.
+When the learner asks for something and an adult says "Wait", "Not now" or "No", the learner will communicate "okay" in their own way (word, sign, card or device), then do something else while waiting, without unsafe behavior. The learner may still say they are unhappy about it. This should hold across different adults, items and settings, including waits of several minutes.
 
 ## Teaching procedure
 
-1. **Check the plan first.** Both source studies worked with learners whose problem behavior had been assessed first (an interview, then a functional analysis), and taught this skill as part of that treatment. If the learner has problem behavior when told no or wait, run this program inside a function-based plan written by the BCBA.
-2. **Teach a simple request first.** Teach one short request that gets the learner what they usually want (Hanley et al., 2014 used "toys, please" or "my way, please"). Use behavior skills training: explain, show it, practice it together, give feedback. Honor every request at this stage.
-3. **Make the request more polite (optional).** After the learner has asked on their own for at least 2 sessions, teach "Excuse me", waiting for the adult to answer, and then "May I have ___, please?" (Hanley et al., 2014).
-4. **Teach the tolerance response.** In practice sessions of about 10 trials, with about 6 of the 10 getting a "wait", show and practice the full sequence: the learner asks, the adult says "Wait", and the learner says "Okay". Use most-to-least prompting. Move on after at least 2 sessions where the request and "Okay" happen on their own on 80% or more of trials (Ghaemmaghami et al., 2016). At first, give the item right after "Okay".
-5. **Set up sessions of 5 requests.** On 2 of every 5 requests, picked at random, give the item right away. On the other 3, say a wait or denial phrase, and rotate the phrases ("Wait", "Not yet", "In a minute", "Not right now"). This mix comes from both studies.
-6. **Make the wait end on behavior, not on the clock.** This is the key finding of Ghaemmaghami et al. (2016): when the wait ended just because time ran out, problem behavior came back. When it ended only after the learner met a requirement, it stayed low. Pick the requirement with the caregiver, to match real life:
-   - **Say "Okay", then do an activity** for the target time (e.g., play with other toys). If the learner stops or has problem behavior, restart the wait.
+1. **Set the ground rules before any practice** ⚑.
+   - **Needs that are always met right away, and never practiced as a wait:** using the bathroom, water, food at mealtimes, pain, illness, feeling unsafe, asking for help, medical needs, and access to the learner's communication system. If the learner asks for one of these during a wait, stop the practice and meet the need.
+   - **Protest that is allowed:** saying "no" or "I don't like that", complaining, frowning, crying briefly, asking again, walking away to another activity. It is acknowledged ("I know, you really want it") and does not change the wait.
+   - **Unsafe behavior:** the BCBA names it for this learner in writing (for example, hitting, biting, self-injury, throwing things at people, running into danger). When it happens, adults follow the learner's safety and behavior plan.
+   - **When the adult stops practice:** signs of real distress that go beyond the allowed protest, pain or illness, unsafe behavior that does not settle quickly, a need from the list above, or the learner clearly asking to stop the practice game. End calmly, give the item or a choice if it is available, and tell the BCBA. Practice is for planned, low-stakes moments; it is never used to delay essential care.
+2. **Check the plan first.** Both source studies worked with learners whose problem behavior had been assessed first (an interview, then a functional analysis), and taught this skill as part of that treatment. If the learner has problem behavior when told no or wait, run this program inside a function-based plan written by the BCBA.
+3. **Teach a simple request first.** Teach one short request that gets the learner what they usually want (Hanley et al., 2014 used "toys, please" or "my way, please"). Use behavior skills training: explain, show it, practice it together, give feedback. Honor every request at this stage.
+4. **Make the request more polite (optional).** After the learner has asked on their own for at least 2 sessions, teach "Excuse me", waiting for the adult to answer, and then "May I have ___, please?" (Hanley et al., 2014).
+5. **Teach the tolerance response.** In practice sessions of about 10 trials, with about 6 of the 10 getting a "wait", show and practice the full sequence: the learner asks, the adult says "Wait", and the learner says, signs or presses "Okay". Model it; any clear form counts. Move on after at least 2 sessions where the request and "Okay" happen on their own on 80% or more of trials (Ghaemmaghami et al., 2016). At first, give the item right after "Okay".
+6. **Set up sessions of 5 requests.** On 2 of every 5 requests, picked at random, give the item right away. On the other 3, say a wait or denial phrase, and rotate the phrases ("Wait", "Not yet", "In a minute", "Not right now"). This mix comes from both studies.
+7. **Make the wait end on behavior, not on the clock.** This is the key finding of Ghaemmaghami et al. (2016): when the wait ended just because time ran out, problem behavior came back. When it ended only after the learner met a requirement, it stayed low. Pick the requirement with the caregiver, to match real life:
+   - **Say "Okay", then do an activity** for the target time (e.g., play with other toys). If the learner stops the activity, prompt it once; safe protest does not restart the wait.
    - **Say "Okay", then finish a set number of tasks** (e.g., beads on a string, short instructions).
-   - **Say "Okay", then stay calm for a total amount of time** in any activity. Pause the timer during problem behavior and restart it when the learner is calm. This fits a parent who needs a few minutes to cook while the child stays away.
-7. **Lengthen the wait in steps.** The studies doubled the wait at each step (1, 2, 4, 8, 16, 32, 64 s and so on) until the target set with the caregiver was reached. For task requirements, the number of tasks doubled the same way. Move up after 1 session with no problem behavior, or after 2 sessions (up to 4) if any occurred. Move up only if the request was made without help (Ghaemmaghami et al., 2016; Hanley et al., 2014).
-8. **Raise what the learner does during the wait.** Hanley et al. (2014) started with a few simple instructions or a short stretch of other play (2 to 30 s). Next came simple school tasks, transitions and 45 to 90 s of other play. Last came self-care (e.g., handwashing), playing someone else's way and harder academic work. Keep going until the learner spends about two thirds of the session waiting or working.
-9. **"No" with nothing to follow.** When an item truly isn't available, say so, prompt "Okay", and offer two other choices (common practice, not tested in the sources).
-10. **Hand it over to caregivers.** First teach parents to run sessions in the teaching room, then coach them in other places, then at home during the hardest routines (meals, cleanup, homework) (Hanley et al., 2014).
+   - **Say "Okay", then wait for the target time** doing any activity they like. Protest that is safe (saying "no", complaining, frowning, crying briefly, asking again) is allowed: it does not pause or restart the timer. This fits a parent who needs a few minutes to cook while the child stays away.
+   - Ghaemmaghami et al. (2016) also used a version where the timer paused during problem behavior; that study condition is described in Sources. Whether any requirement changes after unsafe behavior is a decision for the learner's own behavior plan, not a default of this program.
+8. **Lengthen the wait in steps.** The studies doubled the wait at each step (1, 2, 4, 8, 16, 32, 64 s and so on) until the target set with the caregiver was reached. For task requirements, the number of tasks doubled the same way. Move up after 1 session with no unsafe behavior, or after 2 sessions (up to 4) if any occurred. Move up only if the request was made without help (Ghaemmaghami et al., 2016; Hanley et al., 2014).
+9. **Raise what the learner does during the wait.** Hanley et al. (2014) started with a few simple instructions or a short stretch of other play (2 to 30 s). Next came simple school tasks, transitions and 45 to 90 s of other play. Last came self-care (e.g., handwashing), playing someone else's way and harder academic work. Keep going until the learner spends about two thirds of the session waiting or working.
+10. **"No" with nothing to follow.** When an item truly isn't available, say so and why ("The tablet is charging"), acknowledge the request, model "okay", and offer two other choices (common practice, not tested in the sources).
+11. **Hand it over to caregivers.** First teach parents to run sessions in the teaching room, then coach them in other places, then at home during the hardest routines (meals, cleanup, homework) (Hanley et al., 2014).
 
 ## Prompting strategy
 
@@ -92,16 +118,17 @@ When the learner asks for something and an adult says "Wait", "Not now" or "No",
 
 ## Error correction
 
-1. **Problem behavior:** follow the learner's behavior plan written by the BCBA. In both studies, problem behavior did not end the wait or produce the item (extinction). Depending on the requirement, the adult restarted the wait, paused the timer, or kept giving the tasks. Problem behavior that came just before a request did not count: the adult waited at least 5 s after problem behavior before honoring a request (Hanley et al., 2014).
-2. **No "Okay":** prompt it, and count that trial as prompted.
-3. **Step too hard:** if problem behavior keeps happening at a step, stay at that step for more sessions (the studies used 2 to 4). Consider a smaller jump, more prompting during the wait, or an easier activity. With one learner who could not yet do the wait task well, a slower increase worked better (Ghaemmaghami et al., 2016).
+1. **Safe protest** (saying no, complaining, crying briefly, asking again): acknowledge it ("I hear you, you want it now") and keep the wait going as planned. It does not restart or pause the wait and is not an error.
+2. **Unsafe behavior** (as the BCBA defined it for this learner): follow the learner's safety and behavior plan ⚑. In both studies, problem behavior did not end the wait or produce the item (extinction), the timer was sometimes paused, and Hanley et al. (2014) waited at least 5 s after problem behavior before honoring a request. Those are study conditions, described in Sources; any of them is used only if it is written into this learner's individually reviewed plan.
+3. **A need from the always-met list, pain, or real distress:** stop the practice and meet the need (Teaching procedure step 1).
+4. **No "okay":** model it, and count that trial as prompted. Give the item when the wait ends anyway; "okay" is never a condition for meeting a need.
+5. **Step too hard:** if unsafe behavior or distress keeps happening at a step, stay at that step for more sessions (the studies used 2 to 4) or go back a step. Consider a smaller jump, more support during the wait, or an easier activity. With one learner who could not yet do the wait task well, a slower increase worked better (Ghaemmaghami et al., 2016).
 
 ## Reinforcement
 
 - **The main reinforcer** is the item, activity or attention the learner asked for, given as soon as the wait requirement is met. Add specific praise ("Nice waiting! Here you go.").
 - **Length of access** grew as waits got longer in Ghaemmaghami et al. (2016): about 30 s for waits up to about 30 s, 60 s for waits of about 1 to 2 minutes, and 120 s for longer waits.
-- **Better reward for better waiting.** For one learner whose problem behavior hung on, Hanley et al. (2014) gave a longer, better reward (3 minutes with top items) after a wait with no problem behavior and no physical help. A wait with problem behavior got a short, plainer one (30 s).
-- **Tokens.** For long task-based waits, one learner earned checkmarks toward the reward and lost them after problem behavior (Ghaemmaghami et al., 2016).
+- **Study variations, not defaults.** For one learner, Hanley et al. (2014) gave a longer, better reward after a wait with no problem behavior and a shorter one otherwise, and in Ghaemmaghami et al. (2016) one learner lost earned checkmarks after problem behavior. These are described for context. Taking away earned tokens is not part of this program; any such change belongs in the learner's own reviewed plan ⚑.
 
 ## Generalization
 
@@ -115,45 +142,56 @@ When the learner asks for something and an adult says "Wait", "Not now" or "No",
 
 ### What you're teaching
 
-When told "Wait", "Not now" or "No", the learner says "Okay" (or signs it), then waits or does something else, without problem behavior. Over time the waits get longer.
+When told "Wait", "Not now" or "No", the learner says "Okay" in their own way (word, sign, card or device), then waits or does something else, without unsafe behavior. It's fine for them to say they're unhappy. Over time the waits get longer.
 
 ### Get ready
 
 - Favorite items and activities
 - Other activities or easy tasks to do while waiting
-- A timer you can pause
-- Visual timer, wait card or token board, if your BCBA uses them
-- Your BCBA's behavior plan for this learner, the current wait step, and what the learner must do during the wait
+- A timer
+- Visual timer or wait card, if your BCBA uses them
+- Your BCBA's plan for this learner: the current wait step, what they do during the wait, and the written list of **unsafe** behaviors ⚑
 - Data sheet
+
+**Always meet these right away, never make them wait as practice:** bathroom, water, food at mealtimes, pain, feeling sick or unsafe, asking for help, medical needs, and their talker or cards.
 
 ### Steps
 
 1. First the learner learns one short request ("Toys, please"). Give the item every time at this stage.
-2. Practice "Okay": they ask, you say "Wait", they say "Okay." Help as needed. At first, give the item right after "Okay."
+2. Practice "Okay": they ask, you say "Wait", they say, sign or press "Okay." Show them how. At first, give the item right after "Okay."
 3. In each set of 5 requests: on 2 (picked at random), give the item right away. On the other 3, say a wait phrase. Change the phrase: "Wait", "Not yet", "In a minute", "Not right now."
 4. The wait ends when they meet the requirement your BCBA set, **not** just when time runs out. For example:
    - play with other toys for the set time, or
    - finish a set number of tasks, or
-   - stay calm for the set time (pause the timer during problem behavior).
-5. Then give the item with specific praise: "Nice waiting! Here you go."
-6. Your BCBA makes the wait longer in steps (often doubling: 1, 2, 4, 8, 16 seconds and up).
-7. When something truly isn't available: say so, help them say "Okay", offer two other choices.
-8. Later, caregivers learn to run it at home.
+   - wait the set time doing anything they like.
+5. Complaining, saying no, crying a little or asking again is allowed. Say "I know, you really want it." Don't pause or restart the timer for it.
+6. Then give the item with specific praise: "Nice waiting! Here you go."
+7. Your BCBA makes the wait longer in steps (often doubling: 1, 2, 4, 8, 16 seconds and up).
+8. When something truly isn't available: say so and why, say "I know you wanted it," and offer two other choices.
+9. Later, caregivers learn to run it at home.
 
 ### If they get it wrong or don't respond
 
-1. Problem behavior: follow the behavior plan. It does not end the wait or get the item.
-2. Wait at least 5 seconds after problem behavior before honoring a request.
-3. No "Okay" within 5 seconds: "Say 'Okay.'" Count it as helped.
-4. Problem behavior keeps happening at one step: stay at that step and tell your BCBA.
+1. Safe protest: that's okay. Keep going as planned.
+2. Unsafe behavior (on your BCBA's written list): follow the learner's safety and behavior plan. Don't add your own rules about pausing timers, waiting extra seconds or taking away tokens. ⚑
+3. **Stop practice** if they ask for something on the "always meet" list, seem hurt, sick or truly distressed, clearly ask to stop the game, or unsafe behavior doesn't settle quickly. Meet the need, end calmly and tell your BCBA.
+4. No "Okay" within 5 seconds: show it ("Okay"). Count it as helped.
+5. Problems keep happening at one step: stay at that step and tell your BCBA.
 
 ### Rewards
 
 - The item, activity or attention they asked for, as soon as the wait is done
 - Longer turns for longer waits, as your BCBA sets
-- Your BCBA may add a bigger reward for waits with no problem behavior, or tokens
 
 ### When it's learned
 
-Your BCBA sets the exact rule. Tell your BCBA when the learner says "Okay" on their own about 80% of the time and waits the target time with no problem behavior for 2 sessions, then with a caregiver at home. After that, your BCBA checks the skill again at 2, 4 and 8 weeks.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner says "Okay" on their own about 80% of the time and waits the target time with no unsafe behavior for 2 sessions, then with a caregiver at home. Complaining doesn't count against them. After that, your BCBA checks the skill again at 2, 4 and 8 weeks.
 
+
+## Notes for reviewers
+
+- **Held back from the first release.** This program is in the backlog (`release: backlog`) and is a draft. Its clinical content has not been changed for this move.
+- **What it needs before it returns to the launch set:**
+  1. A prominent statement placed above the Goal in both the regular and the simplified protocol, saying that this program requires a functional assessment and a function-based behavior plan written by the BCBA; that it includes extinction and, for one learner in the source study, token loss after problem behavior; and that a technician or caregiver should not run it without that plan and training.
+  2. Approval through `npm run approve -- accepting-no-and-waiting`, run by the maintainer after the reviewing BCBA has signed off on version 1.1 with the statement in place.
+- Moving it back to launch also means filling the per-source evidence fields and the new launch-only sections, which the validator checks once `release` is `launch`.

@@ -25,7 +25,7 @@ materials:
 - Photos of familiar people with their belongings ⚑
 - Preferred items or tokens
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: for mine/yours, 100% correct across 3 consecutive 12-trial sessions, mixing listener and speaker trials (Morgenstern et al., 2019); for 's, 90% over 2 sessions or 100% in 1 for each set (Speckman et al., 2012)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: for mine/yours, listener trials and speaker trials are scored and reported separately, each 100% correct across 3 consecutive sessions (Morgenstern et al., 2019, used 100% across 3 consecutive 12-trial sessions with both trial types mixed), with probes that swap who is speaking and which object is used; for 's, 90% over 2 sessions or 100% in 1 for each set (Speckman et al., 2012)."
 targets:
 - mine / yours (Morgenstern et al., 2019)
 - Name + 's for familiar people ("Mom's cup", "Sam's shoe") ⚑
@@ -55,9 +55,10 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/22754106/"
   role: Primary study
   summary: Six preschoolers with and without language delays were taught to name a feature in a picture ("long") and then the "-er" form when shown a contrasting picture ("longer"). Teaching just one example did not lead to new "-er" words. Teaching several sets of examples, including irregular and made-up words, led to correct "-er" words for untaught pictures. Wrong answers got a spoken model to repeat; correct answers earned praise with tokens or snacks.
+release: backlog
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -73,7 +74,9 @@ The learner will say who items belong to, using "mine", "yours" and a name with 
 2. **Set up clear ownership.** Use items that obviously belong to one person (the learner's backpack, the instructor's coat) (Morgenstern et al., 2019).
 3. **Mix listener and speaker trials.** Listener: "Give me Mom's cup." Speaker: hold an item and ask "Whose is this?" for "Mom's" or "Mom's cup" (Morgenstern et al., 2019 mixed both trial types for pronouns) ⚑.
 4. **Start errorless, then add a delay.** Prompt every trial right away for the first sessions, then wait about 3 seconds before prompting (Morgenstern et al., 2019).
-5. **Teach "'s" in several small sets.** Use a few people and items per set, then test untaught names and items before adding another set. Speckman et al. (2012) found several sets were needed before an ending showed up in new words ⚑.
+5. **Report listener and speaker separately, and swap roles in probes** ⚑. Keep two rows on the data sheet: listener ("Give me Mom's cup") and speaker ("Whose is this?"). In probes, swap who asks (the learner asks the adult, the adult asks the learner, a second adult asks) and swap the objects, so the answer depends on who owns what, not on a fixed object or speaker.
+6. **Include genuinely shared items.** Some things belong to everyone (the classroom table, the family's TV, a shared bowl of snacks). Include them, and accept "ours", "everybody's" or "nobody's, it's the class's" as correct, so no one has to falsely claim ownership. Never ask the learner to say an item is "mine" when it is not.
+7. **Teach "'s" in several small sets.** Use a few people and items per set, then test untaught names and items before adding another set. Speckman et al. (2012) found several sets were needed before an ending showed up in new words ⚑.
 
 ## Prompting strategy
 
@@ -116,6 +119,8 @@ The learner says who things belong to: "mine", "yours", and a name with 's ("Mom
 2. First sessions: help right away on every try (say or show the answer).
 3. Then wait about 3 seconds before helping.
 4. Teach a few people and items at a time. Test new names and items before adding more. ⚑
+5. Write listening and talking tries on separate lines. In checks, switch who asks and which item.
+6. Include shared things (the class table, the family TV). "Ours" or "everybody's" is right. Never ask them to call something "mine" if it isn't.
 
 ### If they get it wrong or don't respond
 
@@ -134,7 +139,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner is right on e
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
-- **Verification:** Speckman et al. (2012) checked against PubMed and read in full on PMC (open access) on 2026-12-09. Morgenstern et al. (2019) citation copied from the Pronouns program; its full text was read 2026-12-08 through lalo's BACB journal access.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- **Verification:** Speckman et al. (2012) checked against PubMed and read in full on PMC (open access) on 2026-12-09. Morgenstern et al. (2019) citation copied from the Pronouns program; its full text was read 2026-12-08 through the reviewing BCBA's BACB journal access.
 - **Overlap:** mine/yours is also in the Pronouns program. Consider keeping it there and linking.
 - **Evidence gap:** no behavioral study teaching "'s" was found in PMC searches on 2026-12-09. The "'s" steps borrow methods from a pronoun study (single learner, age 16) and a suffix study ("-er"), and are marked ⚑.

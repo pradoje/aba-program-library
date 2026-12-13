@@ -25,7 +25,7 @@ materials:
 - Later, busier scenes and picture books ⚑
 - Preferred items for reinforcement
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: taught agent + action phrases correct without prompts for 2 consecutive sessions, then at least 80% correct on untaught combinations and on new pictures."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: taught agent + action phrases correct without prompts for 2 consecutive sessions, then at least 80% correct on untaught combinations and on new pictures."
 targets:
 - Who + action ("boy running")
 - Who + action + object ("girl eating apple") ⚑
@@ -56,9 +56,10 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/31976242/"
   role: Replication
   summary: Three young boys with autism learned new play actions with toys they could already name, both to say them ("baby walking" when asked "What is it doing?") and to act them out on request ("Show me baby walking"). A 6 × 6 grid of toys and actions was used, teaching only the diagonal. Prompts were faded from 0 s to 2, 3 and 5 s. All three learned the taught pairs and used some untaught pairs, and later grids needed less teaching.
+release: backlog
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -76,6 +77,7 @@ The learner will describe pictures, scenes and live events with phrases that nam
 4. **Test the untaught cells** without prompts. If they are not yet correct, keep teaching the diagonal or add a second grid; later grids usually need less teaching (Jimenez-Gomez et al., 2019).
 5. **Move to real pictures and books** with one clear action, then to busier scenes where the learner picks something to describe ⚑.
 6. **Lengthen the phrase** (who + action + object) once 2-word descriptions are steady ⚑.
+7. **Score meaning, not the modeled words** ⚑. A description is correct when it names the right who and the right action in any accurate words. For example, a picture of a dog drinking from a bowl can be described as "dog drinking" or "puppy having water"; both are correct even though the model was "dog drinking". Record two things separately for each answer: (a) content, meaning the right who and the right action (and object, when taught), in any words, sign or device message; and (b) form, meaning the word order and grammar the BCBA is targeting. A learner who gets the content right with different words is not marked wrong. Repeating the model is only for answers whose content is wrong or missing.
 
 ## Prompting strategy
 
@@ -85,7 +87,7 @@ The learner will describe pictures, scenes and live events with phrases that nam
 
 ## Error correction
 
-Frampton et al. (2016):
+Use correction only when the content is wrong or missing (see step 7 of the teaching procedure). Frampton et al. (2016):
 - Model the phrase and have the learner repeat it.
 - Ask again without the model (check trial), then later in the session (re-check).
 
@@ -98,7 +100,7 @@ Frampton et al. (2016):
 - Untaught combinations and new grids (both studies)
 - Books, photos of the learner's own day, live play ⚑
 - Telling about the past is covered in Answering & conversation
-- Maintenance probes at [PLACEHOLDER: intervals] ⚑
+- Maintenance probes at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -115,15 +117,16 @@ The learner describes what's happening in pictures and scenes: who is there and 
 ### Steps
 
 1. Show the picture (or act it out with toy figures). Ask "What's happening?"
-2. Wait 2 seconds. If they say it right ("dog sleeping"), praise and reward.
+2. Wait 2 seconds. If they name the right who and the right action in any words ("dog sleeping" or "puppy taking a nap"), praise and reward. Different words from yours are still right.
 3. If not, say the phrase for them to copy.
 4. Teach only the combinations your BCBA marked. Test the others without help.
 5. When the test ones are right, move to real pictures and books with one clear action, then busier scenes. ⚑
 6. When 2-word phrases are steady, add the object ("girl eating apple"). ⚑
+7. On the data sheet, mark two things for each answer: was the meaning right (who and what they are doing), and was the grammar the way your BCBA asked. Score them separately.
 
 ### If they get it wrong or don't respond
 
-1. Say the phrase and have them repeat it.
+1. Only if the meaning is wrong or missing: say the phrase and have them repeat it.
 2. Ask again with no help.
 3. Ask that picture again later in the session.
 
@@ -140,6 +143,6 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the taught phrases are ri
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Frampton 2016 via BACB journal access (Wiley); Jimenez-Gomez 2019 on PMC (open access).
-- **Evidence gap:** no study found that taught full scene description. These sources cover 2-word who + action phrases; steps for longer phrases and busy scenes are proposed practice. Overlaps with Naming Actions; consider merging if lalo prefers.
+- **Evidence gap:** no study found that taught full scene description. These sources cover 2-word who + action phrases; steps for longer phrases and busy scenes are proposed practice. Overlaps with Naming Actions; consider merging if the reviewing BCBA prefers.

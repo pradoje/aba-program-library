@@ -24,7 +24,7 @@ materials:
 - Pictures of the same objects
 - Preferred items for reinforcement
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: each part named correctly without prompts on the first trial of 3 sessions in a row, on at least 2 different examples of the object."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: each part named correctly without prompts on the first trial of 3 sessions in a row, on at least 2 different examples of the object."
 targets:
 - Vehicle parts (wheel, door, window, steering wheel)
 - Animal parts (tail, wings, beak, paws, fur)
@@ -57,9 +57,10 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/26792578/"
   role: Primary study
   summary: "Three children with autism (ages 5 to 7) learned picture names under two prompt types. One was an echoic prompt (the full word, then the first syllable). The other was a three-choice prompt (\"Is it a ___, a ___ or a ___?\"), first with choices the child already knew and then with unknown ones. Both taught every target in about the same time with few errors. Maintenance was slightly higher for the choice prompt."
+release: backlog
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -76,7 +77,9 @@ The learner will name the parts of objects, animals and places when shown or poi
 3. **Teach in short mixed blocks** (about 12 trials), using the general naming steps from Naming Objects and Pictures (LaLonde et al., 2020; Leaf et al., 2016).
 4. **Point clearly** to the part, and use several examples of the same part (different cars' wheels, a toy wheel, a picture) ⚑.
 5. **Mix parts of the same object** (wheel, door, window on one car) so the learner attends to the point, not just the object ⚑.
-6. **Add new sets,** keeping earlier parts in the mix.
+6. **Probe the part on something new** ⚑. Pointing to a car's wheel and getting "wheel" shows naming of that pointed part. Check that it carries over: probe the same part on a different kind of object (a bike wheel, a wheelbarrow wheel, a wheel on a toy train) and from a different viewpoint (the car seen from the front or from above, a photo instead of the toy). Record these probes separately.
+7. **Use an acceptable-word list** ⚑. Before teaching, list every word that correctly names each part for this learner's family and region (tire or tyre and wheel for a car wheel; trunk or boot; faucet or tap). Any word on the list counts as correct when it fits the part pointed to, in speech, sign or device. A word that names a nearby part (saying "tire" for the hubcap) is recorded as not yet.
+8. **Add new sets,** keeping earlier parts in the mix.
 
 ## Prompting strategy
 
@@ -97,7 +100,7 @@ The learner will name the parts of objects, animals and places when shown or poi
 - New examples of each object (real vs. toy vs. picture)
 - Books and outings: "Look, the bird has wings!" ⚑
 - Later: answering "What does a bird have?" without the picture is in "What things do and have" (Answering & conversation)
-- Maintenance probes at [PLACEHOLDER: intervals] ⚑
+- Maintenance probes at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -114,11 +117,12 @@ The learner names parts of things (wheel, tail, handle, roof) when you point to 
 ### Steps
 
 1. Point clearly to the part. Ask "What's this?"
-2. Wait. If they name it, praise and reward.
+2. Wait. If they name it with any word on your BCBA's list (wheel or tire; trunk or boot), praise and reward.
 3. If not, say the name for them to copy, or give a choice: "Is it a wheel, a door or a window?" Over time, wait longer before helping.
 4. Mix parts of the same object (wheel, door, window on one car) so they look at where you point. ⚑
 5. Use several versions of each part (different cars, a toy, a picture). ⚑
 6. Work in short mixed blocks (about 12 tries). Add new sets when one is learned.
+7. Sometimes check the part on a different thing or from a different side (a bike wheel, the car from the front, a photo). Write these down separately.
 
 ### If they get it wrong or don't respond
 
@@ -138,6 +142,6 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when each part is named right 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** LaLonde 2020 on PMC (open access); Leaf 2016 via BACB journal access (Wiley).
 - **Evidence gap:** no study found that taught part and feature names as the main skill. The sources support the general naming procedure only; part-specific steps are proposed practice. Second search on 2026-12-09 (PubMed, PMC, Crossref, ERIC, and the BACB journals via Wiley) still found no study of part names. Closest: Madrid & Torres (1986, JABA) used toys with a part removed ("It doesn't have wheels"); it is cited in Negatives.

@@ -54,8 +54,8 @@ final class SearchTests: XCTestCase {
 
     func testSearchesBundledPrograms() throws {
         let all = try ProgramIndexDecoder.decode(TestData.bundledData()).programs
-        XCTAssertEqual(ids(ProgramSearch.results(in: all, query: "prepositions")), ["prog-prepositions-001"])
-        XCTAssertTrue(ids(ProgramSearch.results(in: all, query: "mand")).contains("pecs-picture-exchange"))
+        XCTAssertEqual(ids(ProgramSearch.results(in: all, query: "requesting favorite")).first, "prog-requesting-favorite-items-001")
+        XCTAssertTrue(ids(ProgramSearch.results(in: all, query: "mand")).contains("prog-requesting-favorite-items-001"))
     }
 }
 

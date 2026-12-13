@@ -10,7 +10,12 @@
 //   3. body has the required sections, in order, and the supervision disclaimer; the optional
 //      "Simplified protocol" (plain-language version for behavior technicians) uses its fixed
 //      "### " parts and has numbered steps
-//   4. a program marked "reviewed" has no [PLACEHOLDER], ⚑ or [REVIEW] markers left
+//   4. a program marked "reviewed" has no [PLACEHOLDER], ⚑ or [REVIEW] markers left, its
+//      reviewedContentHash still matches its content (a substantive revision loses the approval),
+//      its reviewedBy is "Name, Credential" of a reviewer in reviewers.yml, and its reviewedDate
+//      is a real YYYY-MM-DD date. reviewers.yml itself is checked too.
+//   4b. no program (draft or reviewed) has a [PLACEHOLDER] or [REVIEW] marker in anything that is
+//      published (front matter or body, except the unpublished "Notes for reviewers")
 //   5. no PDF files anywhere in the repository
 //   6. every DOI resolves at doi.org
 
@@ -19,19 +24,28 @@ import { join, relative, basename, dirname, extname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { load as yamlLoad } from "js-yaml";
 import Ajv2020 from "ajv/dist/2020.js";
+import { contentHash, publishedBody, PLACEHOLDER_RE } from "./lib/review.js";
+import { loadReviewers, findReviewer, reviewerLabel, isIsoDate, REVIEWERS_FILE } from "./lib/reviewers.js";
+import { loadLibrarySettings } from "./lib/library.js";
+import { loadDefaults, tokensIn, DEFAULTS_FILE } from "./lib/defaults.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const OFFLINE = process.argv.includes("--offline");
 
 const DISCLAIMER = "Run under the supervision of a BCBA.";
+// Every body section, in order. The two safety sections are required for launch programs and
+// optional for backlog programs; when present they must sit in these positions.
 const SECTIONS = [
   "Goal",
+  "When not to use this",
   "Teaching procedure",
   "Prompting strategy",
   "Error correction",
+  "Assent and stopping",
   "Reinforcement",
   "Generalization",
 ];
+const LAUNCH_ONLY_SECTIONS = new Set(["When not to use this", "Assent and stopping"]);
 const OPTIONAL_LAST_SECTION = "Notes for reviewers";
 // Optional plain-language version for behavior technicians. Comes right after Generalization.
 const SIMPLIFIED_SECTION = "Simplified protocol";
@@ -40,9 +54,11 @@ const SIMPLIFIED_PARTS = [
   "Get ready",
   "Steps",
   "If they get it wrong or don't respond",
+  "When to stop and tell your BCBA",
   "Rewards",
   "When it's learned",
 ];
+const LAUNCH_ONLY_PARTS = new Set(["When to stop and tell your BCBA"]);
 const FOLDERS = {
   Language: "language",
   Social: "social",
@@ -84,6 +100,12 @@ const ajv = new Ajv2020({ allErrors: true, strict: false });
 const validateSchema = ajv.compile(schema);
 
 const allFiles = walk(ROOT);
+
+const { reviewers, errors: reviewerErrors } = loadReviewers(ROOT);
+for (const e of reviewerErrors) errors.push(e);
+for (const e of loadLibrarySettings(ROOT).errors) errors.push(e);
+const defaults = loadDefaults(ROOT);
+for (const e of defaults.errors) errors.push(e);
 
 // 5. No PDFs anywhere.
 for (const f of allFiles) {
@@ -148,22 +170,29 @@ for (const file of [...programFiles, templateFile]) {
 
   // 3. Body sections and disclaimer.
   const headings = [...parts.body.matchAll(/^## (.+?)\s*$/gm)].map((m) => m[1]);
+  const isLaunch = data.release === "launch";
+  const expected = SECTIONS.filter((h) => isLaunch || !LAUNCH_ONLY_SECTIONS.has(h) || headings.includes(h));
   const required = headings.filter((h) => h !== OPTIONAL_LAST_SECTION && h !== SIMPLIFIED_SECTION);
-  const missing = SECTIONS.filter((s) => !headings.includes(s));
-  if (missing.length) fail(rel, `missing body section(s): ${missing.join(", ")}`);
-  else if (required.join("|") !== SECTIONS.join("|")) {
-    fail(rel, `body sections must be exactly, in this order: ${SECTIONS.join(", ")} (optionally followed by ${OPTIONAL_LAST_SECTION}). Found: ${headings.join(", ")}`);
+  const missing = expected.filter((s) => !headings.includes(s));
+  if (missing.length) {
+    const launchOnly = missing.filter((h) => LAUNCH_ONLY_SECTIONS.has(h));
+    fail(rel, `missing body section(s): ${missing.join(", ")}${launchOnly.length ? " (required for release: launch)" : ""}`);
+  } else if (required.join("|") !== expected.join("|")) {
+    fail(rel, `body sections must be, in this order: ${SECTIONS.join(", ")} (the safety sections "When not to use this" and "Assent and stopping" are optional only for backlog programs), optionally followed by ${SIMPLIFIED_SECTION} and ${OPTIONAL_LAST_SECTION}. Found: ${headings.join(", ")}`);
   }
   if (headings.includes(OPTIONAL_LAST_SECTION) && headings.at(-1) !== OPTIONAL_LAST_SECTION) {
     fail(rel, `"${OPTIONAL_LAST_SECTION}" must be the last section`);
   }
+  if (isLaunch && !headings.includes(SIMPLIFIED_SECTION)) fail(rel, `launch programs need a "${SIMPLIFIED_SECTION}" section`);
   if (headings.includes(SIMPLIFIED_SECTION)) {
     const after = headings[headings.indexOf(SIMPLIFIED_SECTION) - 1];
     if (after !== SECTIONS.at(-1)) fail(rel, `"${SIMPLIFIED_SECTION}" must come right after ${SECTIONS.at(-1)}`);
     const text = sectionText(parts.body, SIMPLIFIED_SECTION);
     const subs = [...text.matchAll(/^### (.+?)\s*$/gm)].map((m) => m[1]);
-    if (subs.join("|") !== SIMPLIFIED_PARTS.join("|")) {
-      fail(rel, `"${SIMPLIFIED_SECTION}" must have these ### parts, in this order: ${SIMPLIFIED_PARTS.join(", ")}. Found: ${subs.join(", ") || "none"}`);
+    const expectedParts = SIMPLIFIED_PARTS.filter((h) => isLaunch || !LAUNCH_ONLY_PARTS.has(h) || subs.includes(h));
+    if (subs.join("|") !== expectedParts.join("|")) {
+      fail(rel, `"${SIMPLIFIED_SECTION}" must have these ### parts, in this order: ${expectedParts.join(", ")}` +
+        `${isLaunch ? "" : ` ("When to stop and tell your BCBA" is required for launch programs)`}. Found: ${subs.join(", ") || "none"}`);
     }
     const steps = sectionText(text, "Steps", "### ");
     if ((steps.match(/^\d+\. /gm) || []).length < 3) fail(rel, `"${SIMPLIFIED_SECTION}" > Steps needs at least 3 numbered steps`);
@@ -172,11 +201,46 @@ for (const file of [...programFiles, templateFile]) {
     fail(rel, `body must include the disclaimer "${DISCLAIMER}"`);
   }
 
+  // 3b. Clinical default tokens must name a default in clinical-defaults.yml, and a reviewed
+  // program can only use defaults that are approved.
+  {
+    const ids = [...new Set(tokensIn(parts.header + "\n" + parts.body))];
+    const unknown = ids.filter((id) => !defaults.byId.has(id));
+    if (unknown.length) fail(rel, `unknown clinical default token(s): ${unknown.map((id) => `{{default:${id}}}`).join(", ")} (not in ${DEFAULTS_FILE})`);
+    if (ids.length && data.status === "reviewed" && !defaults.approved) {
+      fail(rel, `marked reviewed but uses clinical defaults (${ids.join(", ")}) that are not approved in ${DEFAULTS_FILE}`);
+    }
+  }
+
   // 4. Reviewed programs must be clean.
   if (data.status === "reviewed") {
     const whole = parts.header + "\n" + parts.body;
     for (const [marker, label] of [["[PLACEHOLDER", "[PLACEHOLDER]"], ["⚑", "⚑"], ["[REVIEW", "[REVIEW]"]]) {
       if (whole.includes(marker)) fail(rel, `marked reviewed but still contains ${label}`);
+    }
+  }
+
+  if (!isTemplate && data.status === "reviewed") {
+    if (!findReviewer(reviewers, data.reviewedBy)) {
+      fail(rel, `reviewedBy "${data.reviewedBy}" must match a reviewer in ${REVIEWERS_FILE}, written "Name, Credential" ` +
+        `(${reviewers.map(reviewerLabel).map((l) => `"${l}"`).join(" or ") || "none listed"}). Use npm run approve -- ${data.slug}.`);
+    }
+    if (!isIsoDate(data.reviewedDate)) fail(rel, `reviewedDate "${data.reviewedDate}" must be a real date written YYYY-MM-DD`);
+    const hash = contentHash(data, parts.body);
+    if (data.reviewedContentHash !== hash) {
+      fail(rel, `content changed after its review (reviewedContentHash ${data.reviewedContentHash || "missing"}, content is now ${hash}). ` +
+        `Set status: draft, reviewedBy: pending and reviewedDate: pending, move the old review into reviewHistory, and ask a BCBA to review the new version. ` +
+        `Only the reviewer re-approves it (npm run approve -- ${data.slug}).`);
+    }
+  }
+
+  // 4b. No unresolved placeholders in anything published.
+  if (!isTemplate) {
+    const header = JSON.stringify(data);
+    const body = publishedBody(parts.body);
+    for (const [where, text] of [["front matter", header], ["body", body]]) {
+      const m = text.match(PLACEHOLDER_RE);
+      if (m) fail(rel, `unresolved placeholder in published ${where}: "${m[0]}". Write in plain words what the supervising BCBA must decide instead.`);
     }
   }
 

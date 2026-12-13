@@ -26,7 +26,7 @@ materials:
 - Step stool, seat insert, soap, towel
 - Data sheet (step-by-step task analysis), pen or app
 - Reinforcers identified by a recent preference assessment; tokens if used
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 100% of steps independent on 3 consecutive opportunities (Stokes et al., 2004 used 100% of steps plus a clean check on 3 consecutive sessions), then confirmed in a second bathroom (home, school or community) and with a second adult."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: 100% of steps independent on 3 consecutive opportunities (Stokes et al., 2004 used 100% of steps plus a clean check on 3 consecutive sessions), then confirmed in a second bathroom (home, school or community) and with a second adult."
 targets:
 - Go into the bathroom, turn on the light, close the door
 - Lift the lid (and seat, for standing urination if taught) ⚑
@@ -101,9 +101,24 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/41902733/"
   role: Primary study
   summary: A survey of 74 parents of autistic children about wiping after bowel movements. Parents named strong reactions to the sight, smell or feel of stool, trouble tearing or folding toilet paper and reaching behind, constipation, and refusing to use toilets away from home. Things that helped included wet wipes, simple rules such as a set number of folded sheets, and toilet seat inserts. It describes barriers; it does not test a teaching method.
+- authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
+  year: 2016
+  title: Communication Bill of Rights
+  journal: American Speech-Language-Hearing Association (web page; first published in Brady et al., 2016, American Journal on Intellectual and Developmental Disabilities)
+  url: "https://www.asha.org/NJC/Communication-Bill-of-Rights/"
+  role: Guideline
+  summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
+- authors: Behavior Analyst Certification Board
+  year: 2020
+  title: Ethics Code for Behavior Analysts
+  journal: Behavior Analyst Certification Board (effective January 1, 2022)
+  url: "https://www.bacb.com/ethics-information/ethics-codes/"
+  role: Guideline
+  summary: "The professional ethics code for BCBAs and BCaBAs. Cited for the general duties it sets out, such as protecting client dignity, privacy and welfare, obtaining consent, and supervising the people who carry out services. It does not prescribe the specific steps in this protocol."
+release: backlog
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -116,23 +131,24 @@ The learner will complete the whole bathroom routine on their own, from going in
 ## Teaching procedure
 
 1. **Write a task analysis** of about 10–16 steps for this learner (see Targets), matched to the bathrooms they use and to whether they sit or stand. Son et al. (2026) used 16 steps; Cocchiola et al. (2012) posted 10 picture cues; Stokes et al. (2004) used a 10-step routine for after bowel movements.
-2. **Check for barriers before teaching wiping.** Ask caregivers about strong reactions to the sight, smell or feel of stool, trouble reaching behind, constipation and refusal to use toilets away from home (Stacey et al., 2026) ⚑. Refer medical or sensory concerns to the BCBA and the family's doctor or OT ⚑.
-3. **Baseline.** At natural bathroom times, say "Time to use the bathroom" (or honor the learner's ask) and record each step as independent or not, with no prompts. Stokes et al. (2004) ran about 8 baseline days and timed sessions to the learner's usual bowel movement time, found with a scatter plot ⚑.
-4. **Post the steps.** Put a picture sequence on the bathroom wall (Cocchiola et al., 2012), or play a short clip of each step on a tablet right before the learner does it (Son et al., 2026). Fade these once steps are independent ⚑.
-5. **Teach the whole routine at natural times** (total task chaining): prompt only the steps the learner misses (Stokes et al., 2004). Run it every time the learner uses the bathroom, so all adults must use the same steps and prompts.
-6. **Teach "clean or dirty?" for wiping** ⚑:
+2. **Write an intimate-care plan with the learner and family first** ⚑. Before any teaching, the BCBA records, following the family's wishes and the agency's policy: which adults may help with toileting and wiping (by role, and any preference such as the gender of the helper); whether a second adult must be nearby; how the learner signals "stop" or "I want privacy" (a word, sign, card or device message) and that the adult stops at once when they do; and which kinds of help the learner prefers (a spoken reminder, a picture, a model on the doll, or hand help). Only adults named in the plan help with the steps behind closed clothing; anyone else uses words, pictures and doll models only. Hand help on the learner's body is used only if the plan allows it and the learner agrees at that moment.
+3. **Check for barriers before teaching wiping.** Ask caregivers about strong reactions to the sight, smell or feel of stool, trouble reaching behind, constipation and refusal to use toilets away from home (Stacey et al., 2026) ⚑. Refer medical or sensory concerns to the BCBA and the family's doctor or OT ⚑.
+4. **Baseline.** At natural bathroom times, say "Time to use the bathroom" (or honor the learner's ask) and record each step as independent or not, with no prompts. Stokes et al. (2004) ran about 8 baseline days and timed sessions to the learner's usual bowel movement time, found with a scatter plot ⚑.
+5. **Post the steps.** Put a picture sequence on the bathroom wall (Cocchiola et al., 2012), or play a short clip of each step on a tablet right before the learner does it (Son et al., 2026). Fade these once steps are independent ⚑.
+6. **Teach the whole routine at natural times** (total task chaining): prompt only the steps the learner misses (Stokes et al., 2004). Run it every time the learner uses the bathroom, so all adults must use the same steps and prompts.
+7. **Teach "clean or dirty?" for wiping** ⚑:
    - If needed, first teach the learner to name and point to clean versus dirty toilet paper on practice cards, using the family's own words (Byra et al., 2018).
-   - Then practice the wiping steps on a doll with pretend stool before practicing on the learner's own body (Byra et al., 2018).
+   - Always rehearse the wiping steps on a doll with pretend stool first, until the learner can show them on the doll, before practicing on the learner's own body (Byra et al., 2018).
    - In the real routine, after each wipe the learner looks at the paper, says or signs "clean" or "dirty", wipes again if dirty, and tells the adult when done (Stokes et al., 2004).
-7. **Teach a set amount of paper.** Use a simple rule, such as a set number of squares folded once, to prevent too much or too little paper (Stacey et al., 2026, parent report) ⚑. Flushable wipes are an option if the family prefers them ⚑.
-8. **Practice different bathrooms and dispensers.** Once the routine is learned, give one practice in each kind of setup the learner will meet: paper on top of the tank, a covered double-roll dispenser, a new roll with a glued end, paper that hangs over or under (Stokes et al., 2004); also different flush handles, sinks and dryers.
-9. **Review data every few sessions.** If a step is stuck after [PLACEHOLDER — e.g., 3–5 sessions], change the prompt, teach that step on its own, or add a picture or video for it ⚑.
+8. **Teach a set amount of paper.** Use a simple rule, such as a set number of squares folded once, to prevent too much or too little paper (Stacey et al., 2026, parent report) ⚑. Flushable wipes are an option if the family prefers them ⚑.
+9. **Practice different bathrooms and dispensers.** Once the routine is learned, give one practice in each kind of setup the learner will meet: paper on top of the tank, a covered double-roll dispenser, a new roll with a glued end, paper that hangs over or under (Stokes et al., 2004); also different flush handles, sinks and dryers.
+10. **Review data every few sessions.** If a step is stuck for the number of sessions the BCBA sets (for example, 3–5 sessions), change the prompt, teach that step on its own, or add a picture or video for it ⚑.
 
 ## Prompting strategy
 
-- Use least-to-most prompts on missed steps: wait [PLACEHOLDER — e.g., 3 s], point to the picture, give a short verbal cue, then model, then physical guidance ⚑. Byra et al. (2018) used gesture, then partial physical, then full physical.
+- Use least-to-most prompts on missed steps: wait the time the BCBA sets (for example, 3 s), point to the picture, give a short verbal cue, then model (on the doll for private steps), then physical guidance only where the intimate-care plan allows it and the learner agrees ⚑. Byra et al. (2018) used gesture, then partial physical, then full physical.
 - With a video model, replay the clip for that step (Son et al. used up to 2 replays) before using a more intrusive prompt ⚑.
-- For wiping on the learner's body, use the least physical help needed, protect the learner's privacy and dignity, and follow the family's and agency's rules for bathroom help ⚑.
+- For wiping on the learner's body, use the least physical help needed, protect the learner's privacy and dignity, and follow the intimate-care plan. If the learner signals stop, stop at once, step back and let them finish or ask for the help they want ⚑.
 - Fade the adult out of the bathroom gradually: standing in the doorway, then outside a partly closed door, then nearby, so the learner can finish with no one watching ⚑.
 
 ## Error correction
@@ -142,6 +158,7 @@ The learner will complete the whole bathroom routine on their own, from going in
 3. If they forget to flush (the most common miss in Byra et al., 2018), prompt the flush before they leave the bathroom.
 4. Keep corrections calm and short; do not scold during bathroom routines ⚑.
 5. If the same step is missed often, or the learner shows distress at the sight or smell of stool, tell the BCBA ⚑.
+6. If the learner signals stop, pulls away or asks for privacy, stop helping right away and step out or back as the plan says. Record it; it is not an error.
 
 ## Reinforcement
 
@@ -156,7 +173,7 @@ The learner will complete the whole bathroom routine on their own, from going in
 - Different toilet paper holders, flush handles or sensors, sinks and dryers (Stokes et al., 2004)
 - Different adults, including caregivers who run home probes (Byra et al., 2018)
 - Both voiding and bowel movements, at the times they happen naturally
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months]; Byra et al. checked at 6 months and Stokes et al. at 1 and 9 months ⚑
+- Maintenance probes at intervals the BCBA sets (for example, 1, 3 and 6 months); Byra et al. checked at 6 months and Stokes et al. at 1 and 9 months ⚑
 
 ## Simplified protocol
 
@@ -167,6 +184,7 @@ The learner does the whole bathroom routine on their own: go in, lights, door, c
 ### Get ready
 
 - Your BCBA's written step list for this learner
+- The learner's intimate-care plan: who may help, how they say stop, and what help they like
 - Picture steps on the bathroom wall, or short step videos on a tablet, if used
 - Toilet paper (and flushable wipes if the family uses them), step stool or seat insert if needed
 - For wiping practice, if your BCBA uses it: doll, pretend stool and clean/dirty paper cards ⚑
@@ -177,9 +195,11 @@ The learner does the whole bathroom routine on their own: go in, lights, door, c
 The steps: lights on, close door, lid up, pants and underwear down, sit, pee or poop, wipe, look at the paper, wipe again until clean, paper in the toilet, underwear and pants up, flush, wash and dry hands, lights off, leave.
 
 1. Use the routine every time they go to the bathroom. Say "Time to use the bathroom," or go right away when they ask.
+   Only help with private steps (clothes down, wiping) if the care plan names you as a helper. If it doesn't, help only with words, pictures and the doll.
+   If they say or sign stop, or ask for privacy, stop right away and step back. That is never a mistake.
 2. If used, point to the picture or play the video for each step.
-3. Let them try each step. If they miss one, help a little: wait, point, say a few words, show them, then guide their hands if needed. ⚑
-4. Wiping: after each wipe, they look at the paper and say or show "clean" or "dirty." Dirty means wipe again. Clean means they're done.
+3. Let them try each step. If they miss one, help a little: wait, point, say a few words, show them (on the doll for private steps). Guide their hands only if the care plan allows it and they say yes right then. Use the kind of help they like best. ⚑
+4. Wiping: practice on the doll first until they can show it on the doll. Then, after each wipe, they look at the paper and say or show "clean" or "dirty." Dirty means wipe again. Clean means they're done.
 5. Use the family's rule for how much paper (for example, 4 squares folded once). ⚑
 6. Write down each step: on their own, or what help you gave.
 7. Over time, step back: stand in the doorway, then outside the door, so they finish alone. ⚑
@@ -206,8 +226,8 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every st
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
-- **Verification note:** Authors, titles, volumes, pages and DOIs checked against PubMed on 2026-12-10 (Stokes et al., 2004 is not indexed in PubMed; checked against the publisher PDF). Full text read 2026-12-10: Son et al. (2026), Byra et al. (2018), Cocchiola et al. (2012) and Stacey et al. (2026) on PMC; Stokes et al. (2004) through lalo's BACB/Wiley access.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- **Verification note:** Authors, titles, volumes, pages and DOIs checked against PubMed on 2026-12-10 (Stokes et al., 2004 is not indexed in PubMed; checked against the publisher PDF). Full text read 2026-12-10: Son et al. (2026), Byra et al. (2018), Cocchiola et al. (2012) and Stacey et al. (2026) on PMC; Stokes et al. (2004) through the reviewing BCBA's BACB/Wiley access.
 - **Evidence note:** The whole-routine evidence is small: one pilot app study (4 of 10 completed), one school study where the routine was part of toilet training, and two small wiping studies (2 children without an experimental design; 3 adults). Stacey et al. (2026) is a parent survey, used only for barriers and practical tips; please confirm you want it cited.
 - **Privacy and dignity:** physical prompting for wiping is sensitive. The draft defers to family and agency rules; you may want to add your own policy language ⚑.
 - Not read: van Galen et al. (2026), Research in Developmental Disabilities 175:105330, 10.1016/j.ridd.2026.105330, a video-modeling package that also taught independent toileting steps to 12 children. ScienceDirect showed a CAPTCHA, which I can't complete; worth adding if you can open it.

@@ -29,13 +29,14 @@ final class DecodingTests: XCTestCase {
 
     func testKnownProgramFields() throws {
         let index = try ProgramIndexDecoder.decode(TestData.bundledData())
-        let p = try XCTUnwrap(index.programs.first { $0.id == "prog-prepositions-001" })
+        // A launch program, so it is in the development bundle (backlog programs never are).
+        let p = try XCTUnwrap(index.programs.first { $0.id == "prog-requesting-favorite-items-001" })
         XCTAssertEqual(p.domain, .language)
-        XCTAssertEqual(p.subsection, "Naming things")
-        XCTAssertEqual(p.skillType, ["Listener", "Tact"])
-        XCTAssertEqual(p.assessmentTags.first?.label, "VB-MAPP · Tact · Level 3")
-        XCTAssertTrue(p.targets.contains("next to"))
-        XCTAssertEqual(p.sources.first?.year, "1985")
+        XCTAssertEqual(p.subsection, "Asking for things")
+        XCTAssertEqual(p.skillType, ["Mand"])
+        XCTAssertEqual(p.assessmentTags.first?.label, "VB-MAPP · Mand · Level 1")
+        XCTAssertFalse(p.targets.isEmpty)
+        XCTAssertEqual(p.sources.first?.year, "2004")
     }
 
     func testOptionalFieldsAndOldShapes() throws {
@@ -72,5 +73,55 @@ final class DecodingTests: XCTestCase {
         XCTAssertEqual(p.pdfFileName, "p1-protocol.pdf")
         XCTAssertEqual(AssessmentTag(tool: "Vineland-3", domain: "Communication", subdomain: "Expressive").label,
                        "Vineland-3 · Communication · Expressive")
+    }
+
+    func testReviewerIdentityOldAndNewFiles() throws {
+        // Older files have no "reviewers" list and no per-program "reviewer": both still load.
+        let old = try ProgramIndexDecoder.decode(TestData.indexJSON(programs: TestData.programJSON()))
+        XCTAssertEqual(old.reviewers, [])
+        XCTAssertNil(old.programs.first?.reviewer)
+        XCTAssertEqual(old.programs.first?.reviewStatusLine, "BCBA review pending. Version 0.1.")
+
+        // New file: a synthetic test reviewer, not a real person.
+        let reviewer = #"{"name": "Test Reviewer", "credential": "BCBA", "certifyingBody": "BACB", "certificationNumber": "0-00-00000"}"#
+        let program = TestData.programJSON(extra: #", "reviewer": \#(reviewer)"#)
+            .replacingOccurrences(of: #""status": "draft", "reviewedBy": "[PLACEHOLDER]", "reviewedDate": "[PLACEHOLDER]""#,
+                                  with: #""status": "reviewed", "reviewedBy": "Test Reviewer, BCBA", "reviewedDate": "2000-01-01""#)
+        let data = Data("""
+        {"formatVersion": 1, "contentVersion": "x", "reviewers": [\(reviewer)], "programs": [\(program)]}
+        """.utf8)
+        let index = try ProgramIndexDecoder.decode(data)
+        XCTAssertEqual(index.reviewers.first?.displayName, "Test Reviewer, BCBA (BACB certification 0-00-00000)")
+        let p = try XCTUnwrap(index.programs.first)
+        XCTAssertTrue(p.isReviewed)
+        XCTAssertEqual(p.reviewStatusLine,
+                       "Reviewed by Test Reviewer, BCBA (BACB certification 0-00-00000) on 2000-01-01. Covers version 0.1.")
+        let html = ProtocolDocument.html(for: p, exportDate: Date())
+        XCTAssertTrue(html.contains("Reviewed by Test Reviewer, BCBA (BACB certification 0-00-00000) on 2000-01-01"))
+    }
+
+    func testEvidenceDetailsOldAndNewFiles() throws {
+        // Older file: no evidence fields; the card falls back to "1 study cited".
+        let old = try XCTUnwrap(ProgramIndexDecoder.decode(TestData.indexJSON(programs: TestData.programJSON())).programs.first)
+        XCTAssertNil(old.sources.first?.design)
+        XCTAssertNil(old.sources.first?.evidenceLine)
+        XCTAssertEqual(old.studiesCitedLabel, "1 study cited")
+        XCTAssertEqual(old.studyDesigns, [])
+
+        let json = TestData.programJSON(extra: #", "evidenceSummary": "1 study: 1 single-case, 3 participants""#)
+            .replacingOccurrences(of: #""role": "Primary study","#,
+                                  with: #""role": "Primary study", "design": "single-case experimental design", "participants": 3, "ages": "4–8 years", "population": "autism", "evidenceNote": "Note.","#)
+        let p = try XCTUnwrap(ProgramIndexDecoder.decode(TestData.indexJSON(programs: json)).programs.first)
+        let s = try XCTUnwrap(p.sources.first)
+        XCTAssertEqual(s.participants, "3")
+        XCTAssertEqual(s.evidenceLine, "Single-case experimental design · 3 participants · 4–8 years · autism")
+        XCTAssertEqual(p.studiesCitedLabel, "1 study: 1 single-case, 3 participants")
+        XCTAssertEqual(p.studyDesigns, ["single-case"])
+        XCTAssertEqual(ProgramSearch.results(in: [p, old], query: "", design: "single-case").map(\.id), [p.id])
+        XCTAssertTrue(ProtocolDocument.html(for: p, exportDate: Date()).contains("Evidence: Single-case experimental design · 3 participants"))
+
+        // Round trip keeps participants a number.
+        let encoded = String(decoding: try JSONEncoder().encode(s), as: UTF8.self)
+        XCTAssertTrue(encoded.contains(#""participants":3"#))
     }
 }

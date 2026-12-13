@@ -25,9 +25,11 @@ prerequisites:
 - Repeats a short answer after hearing it
 materials:
 - A list of questions, sorted by pretest into known (always answered correctly) and unknown (never answered correctly)
+- "A few paired examples for each skill (see Teaching procedure step 9): the same topic asked once in a way the learner can't hear or understand, and once as a clear question they don't know the answer to"
+- A card or device page with "I don't know, please tell me", "Can you say that again?" and "What does ___ mean?", for learners who use them
 - Optional preferred items for correct answers (Ingvarsson & Hollobaugh, 2010 added edibles for one learner)
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: says the phrase after at least 80% of unknown questions and correctly answers known questions across 2 consecutive sessions; uses it with untaught unknown questions and with the classroom teacher (Ingvarsson & Hollobaugh, 2010)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review, scored as two separate skills across 2 consecutive sessions: (1) asking for information after at least 80% of unknown questions (Ingvarsson & Hollobaugh, 2010), and (2) asking for a repeat or a rephrase after at least 80% of questions that were not heard or were unclear; known questions still answered correctly; then with untaught questions and the classroom teacher. A trial counts when the learner's request matched what they needed and the partner's reply gave it to them (the information, or the question said again or more simply). Any communication form counts (speech, sign, card or device)."
 targets:
 - '"I don''t know, please tell me" (unknown questions)'
 - '"What?" or "Can you say that again?" (did not hear) ⚑'
@@ -46,9 +48,10 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/20808492/"
   role: Primary study
   summary: Four boys with autism were asked a mix of questions they knew and did not know (personal, general knowledge, school). After unknown questions, the adult prompted "I don't know, please tell me", then gave the answer for the boy to repeat, with praise. The prompt moved from immediate to a 5-s delay after two correct copies in a row. All four learned the phrase; for most it spread to untaught unknown questions and they learned the answers. One boy also needed edible rewards for correct answers, and another needed direct teaching of answers.
+release: backlog
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -67,7 +70,12 @@ When asked a question the learner does not know, or given an instruction they di
 5. **Delay the prompt.** After two correct copies in a row, wait 5 s before prompting. Go back to an immediate prompt if the learner gives neither the phrase nor the answer twice in a row (Ingvarsson & Hollobaugh, 2010).
 6. **Keep known questions in every session** and do not prompt the phrase for them, so the learner keeps answering what they know.
 7. **Watch for answers being learned.** As answers are given, the learner should start answering previously unknown questions correctly. If not, add a stronger reward for correct answers or teach those answers directly (Ingvarsson & Hollobaugh, 2010) ⚑.
-8. **Extend to other clarification requests** ("What?" when they did not hear, "I don't understand" for unclear instructions) using the same prompt and delay steps ⚑ (common practice; not tested in the source).
+8. **Extend to other clarification requests** ("What?" or "Can you say that again?" when they did not hear, "I don't understand" or "What does ___ mean?" for unclear wording) using the same prompt and delay steps ⚑ (common practice; not tested in the source).
+9. **Teach the difference with paired examples** ⚑. Unknown answers and unclear questions need different help:
+   - *Asking for information:* a clear question the learner does not know ("What's the capital of Peru?"). Good request: "I don't know, please tell me." Helpful reply: the answer ("Lima").
+   - *Asking for a repeat:* the same kind of question said too quietly, too fast, or over noise. Good request: "Can you say that again?" Helpful reply: the question said again, clearly.
+   - *Asking for a rephrase:* a question with a word the learner doesn't know ("What's your favorite beverage?"). Good request: "What does 'beverage' mean?" or "I don't understand." Helpful reply: simpler words ("What's your favorite drink?").
+   Score each trial by whether the partner's reply gave the learner what they needed, not by the exact words used.
 
 ## Prompting strategy
 
@@ -78,7 +86,7 @@ When asked a question the learner does not know, or given an instruction they di
 ## Error correction
 
 - **Wrong guess on an unknown question:** say nothing about it, move on (baseline rule), and prompt the phrase on the next teaching trial ⚑.
-- **Says the phrase for a known question:** give the answer anyway but watch for this pattern; if it grows, the BCBA may need to change consequences ⚑ (Ingvarsson & Hollobaugh, 2010 mention this risk).
+- **Says the phrase for a known question:** give the answer anyway (they may be unsure, which is fine) but watch for this pattern; if it grows, the BCBA may need to change consequences ⚑ (Ingvarsson & Hollobaugh, 2010 mention this risk).
 - **Does not repeat the given answer:** prompt "Say '10 cents.'"
 
 ## Reinforcement
@@ -92,7 +100,7 @@ When asked a question the learner does not know, or given an instruction they di
 - Untaught unknown questions
 - Other adults (a second instructor and the classroom teacher asked separate question sets in the study)
 - Real classroom and home moments (unfamiliar words, unclear directions)
-- Maintenance probes at [PLACEHOLDER: intervals] ⚑
+- Maintenance probes at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -115,7 +123,12 @@ When the learner doesn't know an answer, they say "I don't know, please tell me"
 5. After 2 right copies in a row, wait 5 seconds before helping.
 6. If they miss 2 in a row, go back to helping right away.
 7. Over time, they should start answering the unknown questions correctly. Tell your BCBA if they don't. ⚑
-8. Later, your BCBA may add "What?" (didn't hear) and "I don't understand." Teach them the same way. ⚑
+8. Later, your BCBA adds asking for a repeat or a simpler question. These need different help:
+   - Doesn't know the answer → "I don't know, please tell me." You give the answer.
+   - Didn't hear → "Can you say that again?" You say the question again, clearly.
+   - Didn't understand a word → "What does ___ mean?" or "I don't understand." You ask it in simpler words.
+   Practice pairs: ask the same kind of question once quietly or with a hard word, and once clearly. ⚑
+9. Write down whether your reply gave them what they needed (the answer, a repeat, or simpler words). Any way of asking counts: words, sign, card or device.
 
 ### If they get it wrong or don't respond
 
@@ -131,13 +144,13 @@ When the learner doesn't know an answer, they say "I don't know, please tell me"
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner uses the phrase for almost every unknown question, still answers known ones, and does it with new questions and the teacher.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks for the answer after almost every unknown question, asks for a repeat or simpler words when they didn't hear or understand, still answers known ones, and does it with new questions and the teacher. Each kind of asking is scored on its own.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Ingvarsson & Hollobaugh (2010) open access on PMC on 2026-12-09.
 - Ingvarsson et al. (2007, JABA, PMC1986689) is the earlier preschool study with "I don't know" and could be a second source after reading.
 - "What?" and "I don't understand" are listed but not tested in the source; no accessible study was found yet.

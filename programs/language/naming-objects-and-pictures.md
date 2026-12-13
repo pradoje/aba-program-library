@@ -25,7 +25,7 @@ materials:
 - 2–3 different examples of each item (different colors, sizes, brands) for generalization
 - Data sheet (trial-by-trial and probe), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: all trials correct and independent within 3 s in 2 consecutive 9-trial sessions (3 targets × 3 trials), as in Marchese et al. (2012), or 100% on mixed probes with neutral feedback across 3 consecutive days, as in Leaf et al. (2016). Then confirm on first-trial probes with the object alone (no question), with a second instructor and with at least two untaught examples of each item."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: all trials correct and independent within the learner's response window (see step 5) in 2 consecutive 9-trial sessions (3 targets × 3 trials), adapted from Marchese et al. (2012), who used 3 s for spoken answers; or 100% on mixed probes with neutral feedback across 3 consecutive days, as in Leaf et al. (2016). Then confirm on first-trial probes with the object alone (no question), with a second instructor and with at least two untaught examples of each item. Accuracy and response time are recorded and reported separately."
 targets:
 - Familiar foods and drinks (e.g., apple, milk, cookie)
 - Toys (e.g., ball, car, blocks, bubbles)
@@ -46,6 +46,11 @@ sources:
   pmcid: PMC3469293
   url: "https://pubmed.ncbi.nlm.nih.gov/23060667/"
   role: Primary study
+  design: single-case experimental design
+  participants: 4
+  ages: "6–8 years"
+  population: "autism"
+  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
   summary: Four children (6–8 years) learned to name objects with the object alone or the object plus "What is this?". The question sped learning for two children and slowed it for two (one began repeating the question before answering). Naming stayed at end-of-training levels when tested with the object alone and praise only.
 - authors: Leaf, J. B., Townley-Cochran, D., Mitchell, E., Milne, C., Alcalay, A., Leaf, J., Leaf, R., Taubman, M., McEachin, J., & Oppenheim-Leaf, M. L.
   year: 2016
@@ -58,6 +63,10 @@ sources:
   pmid: "26792578"
   url: "https://pubmed.ncbi.nlm.nih.gov/26792578/"
   role: Primary study
+  design: single-case experimental design
+  participants: 3
+  ages: "5–7 years"
+  population: "autism"
   summary: "Three children with autism (ages 5 to 7) learned picture names under two prompt types. One was an echoic prompt (the full word, then the first syllable). The other was a three-choice prompt (\"Is it a ___, a ___ or a ___?\"), first with choices the child already knew and then with unknown ones. Both taught every target in about the same time with few errors. Maintenance was slightly higher for the choice prompt."
 - authors: LaLonde, K. B., Dueñas, A. D., Neil, N., Wawrzonek, A., & Plavnick, J. B.
   year: 2020
@@ -71,10 +80,16 @@ sources:
   pmcid: PMC7736390
   url: "https://pubmed.ncbi.nlm.nih.gov/33381379/"
   role: Replication
+  design: single-case experimental design
+  participants: 3
+  ages: "about 3.5 years"
+  population: "autism"
+  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
   summary: "Three children with autism (about 3.5 years) were taught 24 object names, half with the object alone and half with the object plus \"What is it?\", in 12-trial sessions with a growing echoic prompt delay. Two children learned faster with the question in most comparisons, and all three named more objects with the question at a 4-week check. After each set was learned, short play sessions checked naming without prompts: all three named objects there, though one child did so only from the second set on."
+release: launch
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -84,13 +99,20 @@ version: "0.1"
 
 The learner will say (or sign) the name of common objects, pictures and familiar people when they are shown or come into view, without a model, across different examples, people and settings.
 
+## When not to use this
+
+- The learner cannot yet repeat words or close approximations, and has no other naming form set up (sign or device) ⚑.
+- The learner has hearing or vision difficulties that have not been checked; ask the BCBA to involve the right specialist first ⚑.
+
 ## Teaching procedure
 
 1. **Pick a small target set.** Start with about 3 items the learner sees often and that sound different from each other (e.g., *ball*, *shoe*, *apple*). Marchese et al. (2012) taught sets of 3 and accepted close approximations (e.g., "ook" for *book*) for a child with limited speech ⚑.
-2. **Baseline probe.** Hold up each item and wait 3 s, with no question and no prompts. Praise a correct name; otherwise remove the item and move on. Run 9-trial sessions (each item 3 times, mixed).
+2. **Baseline probe.** Hold up each item and wait for the learner's response window (see step 5), with no question and no prompts. Praise a correct name; otherwise remove the item and move on. Run 9-trial sessions (each item 3 times, mixed).
 3. **Find a reinforcer.** Run a short preference assessment. At the start of each session, let the learner pick one of their top 2–3 items to work for.
 4. **Decide whether to add a question.** Marchese et al. (2012) found that presenting the object alone vs. the object plus "What is this?" worked better for different children. Pick one for each learner and watch for the learner repeating the question ("What is this? Hat"); if that happens, drop or reduce the question ⚑. Test mastery with the object alone so naming does not depend on the question. A replication (LaLonde et al., 2020) found the question helped two of three younger learners and helped all three keep the names a month later. If you have no reason to choose either, starting with the question is reasonable ⚑.
-5. **Present the item.** Hold up the object or picture, wait for attention, and give the learner 3 s to name it.
+5. **Present the item.** Hold up the object or picture, wait for attention, and give the learner their response window to name it.
+   **Set the response window by how the learner communicates** ⚑. The 3 s in Marchese et al. (2012) was for spoken answers. A learner who signs, uses a picture board or navigates a device to find a word, or who needs time to move because of motor differences, needs a longer window, set by the BCBA from how long the learner takes to make a known response in that mode (for example, the time to find a well-known word on their device, plus a margin). Do not count slow access as a naming error.
+   **Record accuracy and response time separately.** Score whether the answer was correct, and, separately, about how long it took. Report both: a learner who is correct but slow is correct, and response speed is a separate goal if the team chooses one.
 6. **Prompt as needed** (see Prompting strategy).
 7. **Reinforce** correct naming right away (see Reinforcement).
 8. **Mix trials.** Rotate targets and intersperse mastered items so the answer is not predictable.
@@ -108,10 +130,15 @@ Two prompt types worked equally well in Leaf et al. (2016). Pick one for each le
 
 ## Error correction
 
-1. After an error or no response within 3 s, model the full name right away ("Say 'bear'").
-2. Wait up to 3 s for the learner to repeat it. If they do, acknowledge it neutrally ("That's right, it's a bear") with no preferred item, as in Marchese et al. (2012). If not, end the trial after that one prompt.
+1. After an error or no response within the response window, model the full name right away ("Say 'bear'", or show the sign or device location).
+2. Wait up to the response window for the learner to repeat it. If they do, acknowledge it neutrally ("That's right, it's a bear") with no preferred item, as in Marchese et al. (2012). If not, end the trial after that one prompt.
 3. Optional ⚑: present a transfer trial (the same item again without a prompt). Marchese et al. (2012) did not use one.
 4. Move on with a mixed trial and return to the missed item later in the session.
+
+## Assent and stopping
+
+{{default:assent-core}}
+- Long runs of naming trials can be tiring. Mix in easy items and short breaks ⚑.
 
 ## Reinforcement
 
@@ -129,7 +156,7 @@ Two prompt types worked equally well in Leaf et al. (2016). Pick one for each le
 - Naming without the question "What is this?" (e.g., commenting during play)
 - Play check after each set is learned (LaLonde et al., 2020) ⚑: play together for a few minutes, copying and describing what the learner does. About once a minute, hold up a target item for 6 s without prompting. If the learner names it, put the item out of sight briefly so naming isn't treated as asking for it. Some learners only name items in play after a few sets, so keep checking.
 - Check mastery with probes at the start of the session, before teaching: mix the targets, give 5 s, and say only a neutral "Thanks" whether the answer is right or wrong (Leaf et al., 2016).
-- Maintenance probes at [PLACEHOLDER: intervals; Leaf et al. (2016) probed 3 days to 1 week after mastery] ⚑
+- Maintenance probes at intervals the BCBA sets (Leaf et al. (2016) probed 3 days to 1 week after mastery) ⚑
 
 ## Simplified protocol
 
@@ -142,13 +169,13 @@ The learner says (or signs) the names of everyday things, pictures and familiar 
 - Real objects and pictures of about 3 items that sound different (ball, shoe, apple)
 - 2–3 different versions of each item (different colors, sizes)
 - Preferred items (learner picks one of their top 2–3 at the start), data sheet
-- Your BCBA tells you whether to ask "What is this?" or just show the item, and which kind of help to use ⚑
+- Your BCBA tells you whether to ask "What is this?" or just show the item, and which kind of help to use
 
 ### Steps
 
 1. Hold up the item. Wait for them to look. Ask the question (if your BCBA said to).
-2. Give 3 seconds to name it.
-3. Right on their own: big praise. Give the preferred item about every 3rd right answer. ⚑
+2. Give them the time your BCBA set for how they communicate (about 3 seconds for talking; longer for signing, pictures or a device). Write down if they were right, and separately, if they were slow.
+3. Right on their own: big praise. Give the preferred item about every 3rd right answer.
 4. If they need help, use the help your BCBA picked:
    - Say the word ("Ball"), then just the first sound ("Ba…"), then no help.
    - Or give 3 choices: "Is it a ball, a cup or a shoe?"
@@ -156,28 +183,34 @@ The learner says (or signs) the names of everyday things, pictures and familiar 
 6. Mix the items and add a few they already know.
 7. Once they name one version, use 2–3 different versions.
 8. Name things in everyday play, meals, walks and books.
-9. If they start repeating your question ("What is this? Hat"), tell your BCBA. ⚑
+9. If they start repeating your question ("What is this? Hat"), tell your BCBA.
 
 ### If they get it wrong or don't respond
 
 1. Say the full name right away: "Say 'bear.'"
-2. Wait up to 3 seconds. If they repeat it, say calmly "That's right, it's a bear." No preferred item.
+2. Wait up to the same time. If they repeat it, say calmly "That's right, it's a bear." No preferred item.
 3. Move on, and ask that item again later in the session.
+
+### When to stop and tell your BCBA
+
+{{default:stop-core-simplified}}
+- Mix in easy ones and take short breaks; lots of naming in a row is tiring.
+- Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards
 
 - Big praise for every right answer on their own
-- More reward for answers on their own than for helped ones ⚑
+- More reward for answers on their own than for helped ones
 - In everyday life, follow up naturally: "Yes, a dog! Let's pet it."
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner names all items right within 3 seconds for 2 sessions, then with the item alone, a new adult and new versions.
+Your BCBA sets the exact rule. Tell your BCBA when the learner names all items right within their response time for 2 sessions, then with the item alone, a new adult and new versions.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
-- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Marchese et al. (2012) full text read 2026-12-08 (open access on PMC, PMC3469293):** set size, 9-trial sessions, 3-s wait, single echoic prompt with neutral acknowledgment, reinforcement schedule and mastery suggestion come from it. **Leaf et al. (2016) full text read 2026-12-08 through lalo's BACB journal access (nothing saved):** the prompt levels, the rules for moving between levels, the probe format and the mastery alternative come from it. **Added for lalo's OK ⚑:** LaLonde et al. (2020, The Analysis of Verbal Behavior, open access on PMC, PMC7736390), read in full 2026-12-08. It supplies the "start with the question" tip and the play check. Correction: the earlier draft said the choices get "closer in sound or meaning". The paper actually moves from known to unknown distractor names.
+- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Marchese et al. (2012) full text read 2026-12-08 (open access on PMC, PMC3469293):** set size, 9-trial sessions, 3-s wait, single echoic prompt with neutral acknowledgment, reinforcement schedule and mastery suggestion come from it. **Leaf et al. (2016) full text read 2026-12-08 through the reviewing BCBA's BACB journal access (nothing saved):** the prompt levels, the rules for moving between levels, the probe format and the mastery alternative come from it. **Added for the reviewing BCBA's OK:** LaLonde et al. (2020, The Analysis of Verbal Behavior, open access on PMC, PMC7736390), read in full 2026-12-08. It supplies the "start with the question" tip and the play check. Correction: the earlier draft said the choices get "closer in sound or meaning". The paper actually moves from known to unknown distractor names.
 - "Familiar people" tacts may need photos of real people in the learner's life; the app should not ship photos of real people.

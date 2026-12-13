@@ -77,4 +77,18 @@ final class LoadingTests: XCTestCase {
         XCTAssertFalse(store.toggle("a"))
         XCTAssertEqual(store.ids, ["b"])
     }
+
+    func testSavedAndReportListsDropHiddenPrograms() throws {
+        let suite = "ProgramKitTests-\(UUID().uuidString)"
+        let defaults = try XCTUnwrap(UserDefaults(suiteName: suite))
+        defer { defaults.removePersistentDomain(forName: suite) }
+        let saved = FavoritesStore(defaults: defaults)
+        saved.toggle("a"); saved.toggle("hidden"); saved.toggle("b")
+        saved.retain(only: ["a", "b", "c"])
+        XCTAssertEqual(saved.ids, ["a", "b"])
+        let report = ReportListStore(defaults: defaults)
+        report.set(["b", "hidden", "a"])
+        report.retain(only: ["a", "b"])
+        XCTAssertEqual(report.ids, ["b", "a"], "keeps the user's order")
+    }
 }

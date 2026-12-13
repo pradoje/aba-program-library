@@ -25,7 +25,7 @@ materials:
 - "For \"who\": 2–3 adults, each wearing a different colored shirt (Lechago et al., 2010)"
 - "For \"why\": simple surprise setups (a chair on the table, the adult wearing a silly hat) (Valentino et al., 2019)"
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: independent questions within 10 s on 5 consecutive chances across 2 days (Lechago et al., 2010), with no questions on trials where the answer is already known (Valentino et al., 2019 required 100% across 2 sessions), then in untaught situations."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: on 5 consecutive chances across 2 days, the learner asks a question within 10 s that gets them the information they need (Lechago et al., 2010), then in untaught situations. Scored by whether the learner ended up with the information they needed. Asking again after the answer was given is not an error when it confirms a change, repairs a misunderstanding or helps the learner remember; it is only noted if the same question repeats many times without a need, and then reviewed by the BCBA."
 targets:
 - '"Where is ___?" (missing item)'
 - '"Who has ___?" (someone has the item)'
@@ -45,6 +45,11 @@ sources:
   pmcid: PMC2938936
   url: "https://pubmed.ncbi.nlm.nih.gov/21358900/"
   role: Primary study
+  design: single-case experimental design
+  participants: 3
+  ages: "unconfirmed"
+  population: "autism"
+  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
   summary: Three children with autism learned favorite routines that needed a spoon (making a volcano, chocolate milk, a doll game). The spoon was hidden, and at that step the adult prompted "Where is spoon?" (or, after "One of your teachers has it", "Who has spoon?") and answered with the location or the person ("Blue has the spoon"). A prompt delay of 2 s was always enough. After learning in one routine, the children asked in the other routines too, but not in a routine that did not need the spoon.
 - authors: Valentino, A. L., Fu, S. B., & Padover, J. L.
   year: 2019
@@ -58,10 +63,16 @@ sources:
   pmcid: PMC6877683
   url: "https://pubmed.ncbi.nlm.nih.gov/31976233/"
   role: Primary study
+  design: single-case experimental design
+  participants: 3
+  ages: "unconfirmed"
+  population: "autism (boys)"
+  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
   summary: Three boys with autism saw something odd (the adult put a chair on the table or wore a silly hat). On half of trials the adult explained right away; on the other half the adult said nothing, and the boy was prompted to ask "Why?" (immediately, then after 3 s). Asking always got an interesting answer and often a fun activity. All three learned to ask "Why?" only when no reason had been given and used it in new situations.
+release: launch
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -69,7 +80,12 @@ version: "0.1"
 
 ## Goal
 
-When the learner wants information they do not have (where something is, who has it, why something happened, what something is), they will ask a matching question, and will not ask when the information has already been given. This happens across people, routines and settings.
+When the learner wants information they do not have (where something is, who has it, why something happened, what something is), they will ask a matching question, and will get the information they need. Asking again is fine when it helps (checking a change, fixing a misunderstanding, or remembering). This happens across people, routines and settings.
+
+## When not to use this
+
+- The learner does not yet ask for items with phrases; teach that first ⚑.
+- Hiding or moving items upsets the learner or leaves them without something they need ⚑.
 
 ## Teaching procedure
 
@@ -82,7 +98,7 @@ When the learner wants information they do not have (where something is, who has
    - Add a control routine that does not need the item. If the learner asks about the spoon there, the question is not yet tied to needing it.
 3. **"Why?" with surprising events.**
    - Create 6 scenarios with an odd event (work materials in a strange place, the adult in a silly hat). Each time, have a different interesting reason ready ("Because I lost my keys and need to find them!") (Valentino et al., 2019).
-   - Run sessions of 12 trials: on 6, give the reason right away (no need to ask); on 6, say nothing (Valentino et al., 2019).
+   - Run sessions of 12 trials: on 6, give the reason right away; on 6, say nothing (Valentino et al., 2019). Record whether the learner got the information they needed on each trial.
    - When the learner asks "Why?", give the reason and, where it fits, a fun activity linked to it.
    - Mix these trials with other learning targets; never run two in a row.
 4. **Teach one scenario or routine at a time.** Move to the next only after the learner asks reliably in the current one.
@@ -97,8 +113,13 @@ When the learner wants information they do not have (where something is, who has
 ## Error correction
 
 - **No question within the delay:** model the question and answer once the learner copies it.
-- **Asks when the information was already given:** end the trial without answering (Valentino et al., 2019) or point back to what was said ⚑.
+- **Asks when the information was already given:** answer again, briefly and kindly. Asking again can be useful: to confirm a change ("Is the spoon still in the drawer?" after someone moved things), to repair a misunderstanding ("The green drawer or the blue one?"), or because the learner forgot. Record it, but do not score it as an error ⚑. Valentino et al. (2019) ended the trial without answering when a learner asked after the reason was given; that study condition is described in Sources and is not used here. If the same question repeats many times with no clear need, tell the BCBA (it may be a way to get attention, or worry), rather than refusing to answer.
 - **Wrong question word** ("Where?" when "Who?" is needed): repeat the prior answer ("One of your teachers has it") and model the correct question.
+
+## Assent and stopping
+
+{{default:assent-core}}
+- Never hide something the learner needs (their communication system, comfort item, food or water) to set up a question ⚑.
 
 ## Reinforcement
 
@@ -110,13 +131,13 @@ When the learner wants information they do not have (where something is, who has
 - Untaught routines and scenarios (both studies tested this)
 - Different adults and settings; in Lechago et al. (2010), questions generalized across different reasons for needing the item
 - Natural opportunities (a closed box, a new person, a lost shoe)
-- Maintenance probes (Valentino et al., 2019 ran them) at [PLACEHOLDER: intervals] ⚑
+- Maintenance probes (Valentino et al., 2019 ran them) at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
 ### What you're teaching
 
-When the learner wants information they don't have, they ask a question ("Where is ___?", "Who has ___?", "Why?"). They don't ask when you already told them.
+When the learner wants information they don't have, they ask a question ("Where is ___?", "Who has ___?", "Why?") and get what they need. Asking again is okay.
 
 ### Get ready
 
@@ -127,21 +148,27 @@ When the learner wants information they don't have, they ask a question ("Where 
 
 ### Steps
 
-1. Teach one question word at a time, in the order your BCBA sets. ⚑
+1. Teach one question word at a time, in the order your BCBA sets.
 2. **"Where?":** hide the item. When they need it, say the question for them to copy: "Where is spoon?" Answer ("It's in the green drawer") and let them get it.
 3. **"Who?":** when they ask "Where?", say "One of your teachers has it." Help them ask "Who has spoon?" Answer ("Blue has the spoon").
 4. Mix in routines where nothing is missing, so the routines stay fun.
 5. **"Why?":** set up a surprise. On half the tries, give the reason right away. On the other half, say nothing and wait.
 6. When they ask "Why?", give the reason and, if it fits, a fun activity that goes with it.
 7. After they copy you a few times, wait 2–3 seconds before helping. "Why?" on its own counts as correct.
-8. Don't praise the question. The answer is the reward. ⚑
+8. Don't praise the question. The answer is the reward.
 9. Teach one situation at a time. Check new situations without help before teaching them.
 
 ### If they get it wrong or don't respond
 
 1. No question: say the question for them to copy. Answer once they copy it.
-2. Asks when you already told them: don't answer, or point back to what you said. ⚑
+2. Asks when you already told them: answer again, short and kind. They may be checking something changed, fixing a mix-up, or just remembering. Write it down. If the same question repeats a lot, tell your BCBA.
 3. Wrong question word: repeat what you last said and help them ask the right question.
+
+### When to stop and tell your BCBA
+
+{{default:stop-core-simplified}}
+- Don't hide their talker, comfort item, food or water to make them ask.
+- Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards
 
@@ -150,12 +177,12 @@ When the learner wants information they don't have, they ask a question ("Where 
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks on their own several times in a row across 2 days, doesn't ask when they already know, and asks in new situations.
+Your BCBA sets the exact rule. Tell your BCBA when the learner asks on their own several times in a row across 2 days, and asks in new situations. What counts is that they got the information they needed.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - "What?" and "Which?" are listed as targets but not directly tested here. Candidates: Shillingsburg et al. (2014, JABA, "who?" and "which?", doi 10.1002/jaba.101); Lechago et al. (2013, JABA, "how?", doi 10.1002/jaba.71); Sundberg et al. (2002, AVB, PMC2755388, scanned PDF).

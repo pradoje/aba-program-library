@@ -98,12 +98,12 @@ final class ProtocolDocumentTests: XCTestCase {
     }
 
     func testDocumentHasRequiredParts() throws {
-        let p = try XCTUnwrap(ProgramIndexDecoder.decode(TestData.bundledData()).programs.first { $0.id == "prog-pronouns-001" })
+        let p = try XCTUnwrap(ProgramIndexDecoder.decode(TestData.bundledData()).programs.first { $0.id == "prog-requesting-favorite-items-001" })
         let date = Date(timeIntervalSince1970: 1_796_688_000) // Dec 8, 2026
         let html = ProtocolDocument.html(for: p, exportDate: date)
-        for needle in ["Pronouns (Personal and Possessive)", "Run under the supervision of a BCBA.", "Teaching procedure",
+        for needle in ["Requesting Favorite Items (Early Mands)", "Run under the supervision of a BCBA.", "Teaching procedure",
                        "Prompting strategy", "Error correction", "Reinforcement", "Mastery criteria", "Generalization",
-                       "Sources", "https://doi.org/10.1002/bin.1685", "Reviewed by", "BCBA review pending", "<ol start=\"1\">"] {
+                       "Sources", "https://doi.org/10.1901/jaba.2004.37-129", "Review status: BCBA review pending", "BCBA review pending", "<ol start=\"1\">"] {
             XCTAssertTrue(html.contains(needle), "missing \(needle)")
         }
         XCTAssertFalse(html.contains("VB-MAPP"), "assessment tags are not exported")

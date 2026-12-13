@@ -27,7 +27,7 @@ materials:
 - "Optional: two linked tablets with matching slide schedules, one per partner (Campbell et al., 2026)"
 - "Optional: video of two adults acting out the theme (MacDonald et al., 2009)"
 - Data sheet (scripted and unscripted statements, role actions)
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: with scripts fully faded, the learner makes [PLACEHOLDER: number] fitting statements and role actions per 5-minute session, including unscripted ones, across 3 sessions, and with at least one untaught theme."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner, with the learner. Draft suggestion pending review: before teaching, the learner and BCBA agree what success looks like for this learner (for example, \"keeps the restaurant game going for 5 minutes as the cook\"), and write a number of contributions per 5-minute session. A contribution is anything meaningful that sustains the chosen role: a spoken line, an AAC (device or picture) turn, a sign, or a role action (serving the food, checking the patient's heartbeat), scripted or improvised. Met with scripts faded across 3 sessions, and with at least one untaught theme. Improvised contributions are recorded on their own line as well."
 targets:
 - Starts the play with a script ("Let's play restaurant!")
 - Takes a role and does its actions (cooks and serves as the chef)
@@ -87,9 +87,10 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/19721729/"
   role: Primary study
   summary: "Two autistic children, each paired with a typically developing peer, watched a video of two adults acting out a 14–17-step play theme (airport, zoo, grill) twice, then played for 4 minutes with no prompts. Both learned their roles and kept them about a month later; back-and-forth play and talk rose, but new unscripted play stayed limited."
+release: backlog
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -106,7 +107,8 @@ The learner will take a role in pretend play with an adult, sibling or peer, doi
 3. **Pre-teach the script tool.** Teach the learner to press the button and repeat the recording, or to say the line on a picture card (Reagon & Higbee, 2009; Campbell et al., 2026).
 4. **Train the play partner.** Parents or siblings learn to play next to the learner, comment on their own play, answer everything the learner says, and avoid questions and directions (Akers et al., 2018; Reagon & Higbee, 2009). Use instructions, modeling, role-play and feedback.
 5. **Play sessions of 3–5 minutes.** Say "Let's play." The partner only responds; scripts are available to the learner. If the learner doesn't use a script for 15 s, guide them to it (Reagon & Higbee, 2009). A sibling can present a script every 15–30 s using a vibrating timer (Akers et al., 2018).
-6. **Fade the scripts** once the learner says all scripts in 2 sessions in a row: remove the last word, then the next, until nothing is left, then remove the button or card (Reagon & Higbee, 2009). Go back one step if the learner stops talking.
+6. **Fade the scripts** once the learner uses all scripts in 2 sessions in a row: remove the last word, then the next, until nothing is left, then remove the button or card (Reagon & Higbee, 2009). Go back one step if the learner stops taking part.
+   **Count every meaningful contribution, not only scripted words** ⚑. Record spoken lines, device or picture turns, signs and role actions that keep the play going, scripted or not. Improvised lines and actions that fit the role are the goal; a learner who plays the role well with actions and few words is succeeding. Agree with the learner which role they want and what a good game looks like to them.
 7. **Linked-schedule option (Campbell et al., 2026) ⚑.** For two children playing together, use two linked tablets (or binders) showing whose turn it is and what to do or say next. Add choice slides where one child's choice changes the partner's next step (mac and cheese or banana). Fade the pictures by making them lighter over time.
 8. **Video option (MacDonald et al., 2009).** Show a video of two people acting out the theme twice before play, with no prompts during play.
 9. **Add a new theme** after scripts are faded for the current one ⚑.
@@ -135,7 +137,7 @@ The learner will take a role in pretend play with an adult, sibling or peer, doi
 - Untaught toy sets and themes (Reagon & Higbee, 2009 saw carry-over to 2 untaught sets)
 - Different partners: parents, siblings, peers (Campbell et al., 2026 found mixed carry-over at home)
 - Unscripted statements: track and praise them
-- Maintenance checks at [PLACEHOLDER: intervals] ⚑ (Akers et al., 2018 checked 4–11 weeks later)
+- Maintenance checks at intervals the BCBA sets ⚑ (Akers et al., 2018 checked 4–11 weeks later)
 
 ## Simplified protocol
 
@@ -153,10 +155,11 @@ The learner plays a role (like the doctor or the shopkeeper) with a partner, say
 ### Steps
 
 1. Set up the play area and say "Let's play doctor."
-2. Show the learner how to use the lines: press the button or read the card, then say the line and do the action.
+2. Show the learner how to use the lines: press the button or read the card, then say the line and do the action. They can use their device or signs instead of saying it.
 3. The partner answers with their own line and keeps the play going.
 4. If the learner says nothing for about 15 seconds, point to the next line.
 5. Fade the lines from the end: cut off the last word, then the last few words, until only a blank card or button is left.
+   Count everything they do to keep the play going: words, device turns, signs and actions (like serving the food), including new ideas that aren't in the script.
 6. Coach the partner to answer and play back, not to give directions.
 7. For two children with linked tablets, each screen shows whose turn it is and what to do. ⚑
 8. Your BCBA will add a new theme once the lines are faded. ⚑
@@ -175,14 +178,14 @@ The learner plays a role (like the doctor or the shopkeeper) with a partner, say
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner, with no lines left, says and does several things that fit the play in a short session, including some new ones.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner, with no lines left, keeps their chosen role going (words, device turns, signs or actions) for the amount you agreed, including some new ideas.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Reagon & Higbee (2009), Akers et al. (2018) and MacDonald et al. (2009) on PMC; Campbell et al. (2026) via Wiley with lalo's BACB access (nothing saved).
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Reagon & Higbee (2009), Akers et al. (2018) and MacDonald et al. (2009) on PMC; Campbell et al. (2026) via Wiley with the reviewing BCBA's BACB access (nothing saved).
 - Reagon & Higbee (2009) and Akers et al. (2018) target play comments rather than playing a named role; using scripts for role lines extends them ⚑.
 - Campbell et al. (2026) took 21–26 sessions with 3 adults; it is resource heavy. It is also cited in "Cooperative play".
 - Role switching is my addition; no study read tested it ⚑.

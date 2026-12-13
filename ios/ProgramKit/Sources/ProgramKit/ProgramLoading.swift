@@ -124,4 +124,12 @@ public final class FavoritesStore {
         defaults.set(current.sorted(), forKey: key)
         return nowSaved
     }
+
+    /// Quietly drops saved ids that are not in `knownIDs` (programs the current content no longer
+    /// shows, such as one moved back to the backlog). Does nothing when every id is known.
+    public func retain(only knownIDs: Set<String>) {
+        let current = ids
+        let kept = current.intersection(knownIDs)
+        if kept.count != current.count { defaults.set(kept.sorted(), forKey: key) }
+    }
 }

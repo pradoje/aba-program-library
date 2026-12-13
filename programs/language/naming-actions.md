@@ -25,7 +25,7 @@ materials:
 - A plan for 6 actions the toys can do (walking, jumping, sleeping, drinking, waving, eating)
 - A 3 × 3 or 6 × 6 grid ("matrix") with names on one side and actions on the other
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 89% independent correct on the taught combinations for 2 consecutive 9-trial sessions (Frampton et al., 2016), then at least 78% correct on untaught combinations in probes."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: at least 8 of 9 independent correct on the taught combinations in each of 2 consecutive 9-trial sessions (8 of 9 is 88.9%, reported as 89% in Frampton et al., 2016). Then, for untaught combinations, a count the BCBA sets out of the untaught cells probed. Rounding flag for review: earlier drafts said \"78%\", which is 7 of 9 and only fits if all 9 cells of a 3 × 3 grid are counted; a 3 × 3 grid has 6 untaught cells, where 5 of 6 is 83% and 4 of 6 is 67%. Write the untaught criterion as \"N of 6\" (or \"N of 30\" for a 6 × 6 grid)."
 targets:
 - Single action words (running, jumping, sleeping, eating, drinking, waving)
 - Who + action ("cat jumping", "baby walking", "car going")
@@ -56,9 +56,10 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/31976242/"
   role: Replication
   summary: Three young boys with autism learned new play actions with toys they could already name, both to say them ("baby walking" when asked "What is it doing?") and to act them out on request ("Show me baby walking"). A 6 × 6 grid of toys and actions was used, teaching only the diagonal. Prompts were faded from 0 s to 2, 3 and 5 s. All three learned the taught pairs and used some untaught pairs, and later grids needed less teaching.
+release: backlog
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -103,7 +104,7 @@ Frampton et al. (2016) sequence:
 - Untaught combinations in the same grid and in a new grid (both studies)
 - Real people and pets, photos, video clips
 - Natural moments ("What's daddy doing?" while he cooks)
-- Maintenance probes at [PLACEHOLDER: intervals] ⚑
+- Maintenance probes at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -142,13 +143,13 @@ The learner says what's happening ("dog running", "baby sleeping") when they see
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when taught pairs are about 89% right on their own for 2 sessions and most untaught pairs are right.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when taught pairs are at least 8 of 9 right on their own for 2 sessions in a row, and when the untaught pairs reach the count your BCBA wrote (for example, a number out of the 6 untaught pairs in a 3 × 3 grid).
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Frampton et al. (2016) via BACB journal access in lalo's browser; Jimenez-Gomez et al. (2019) open access on PMC; both on 2026-12-09.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Frampton et al. (2016) via BACB journal access in the reviewing BCBA's browser; Jimenez-Gomez et al. (2019) open access on PMC; both on 2026-12-09.
 - Both studies used toys acted out by the adult, not pictures. Moving to pictures and video is common practice, flagged ⚑.
 - Overlap: Describing Pictures builds on this program; Prepositions already uses matrix training.

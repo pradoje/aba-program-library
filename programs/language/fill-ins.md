@@ -24,7 +24,7 @@ materials:
 - Pictures of the answers (for prompting)
 - Preferred items or tokens
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 90% or more correct without prompts for 2 sessions in a row (Kodak & Paden, 2015), then correct with a new adult."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: 90% or more correct without prompts for 2 sessions in a row (Kodak & Paden, 2015), then correct with a new adult."
 targets:
 - Familiar routines ("Ready, set...", "1, 2...") ⚑
 - Song lines ("Twinkle, twinkle, little...") ⚑
@@ -58,9 +58,10 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/33269201/"
   role: Primary study
   summary: Three children with autism (4 to 7 years) practiced linked fill-in statements about everyday items, such as "Tell me a kitchen item with a handle" (cup), "A cup has a..." (handle), "A cup is something you..." (drink) and "A cup is a..." (kitchen item). Teaching used a picture and spoken answer at first, then a growing delay before the prompt. All three learned the taught items, and some correct answers appeared for untaught categories (school items, clothes).
+release: backlog
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -78,7 +79,9 @@ The learner will finish familiar phrases, song lines and simple statements out l
 4. **Add a delay.** Wait 1 second longer each session (up to about 6–10 seconds) before prompting, so the learner can answer first. If most errors are wrong answers rather than no answer, do not lengthen the wait yet (Kodak & Paden, 2015).
 5. **Reward unprompted answers more.** Once the learner answers on their own on half the trials, give praise plus a preferred item for unprompted answers and praise only for prompted ones (Kodak & Paden, 2015).
 6. **Check the listener side.** After the learner says the answers, check whether they can also point to the right picture for the same statements; it often comes without extra teaching (Kodak & Paden, 2015).
-7. **Link fill-ins together.** For known items, chain short statements about the same thing ("A cup has a...", "A cup is something you...", "A cup is a...") (Alzrayer, 2020).
+7. **Decide what counts as correct before teaching** ⚑. Many everyday fill-ins have more than one right answer: "You wash with..." can be soap, water, a washcloth or a sponge; "A cow says..." can be moo or a mooing sound. For each statement, list the acceptable answers on the data sheet and count any of them as correct, by speech, sign or device. Use exact-word scoring only for a fixed text, such as the next word of a specific song line ("Twinkle, twinkle, little... star") or a quotation.
+8. **Record the first answer separately.** On each trial, record the learner's first answer (correct, other answer, or none) before any model. A correct repeat after a model is recorded as "prompted", never as a first-answer correct.
+9. **Link fill-ins together.** For known items, chain short statements about the same thing ("A cup has a...", "A cup is something you...", "A cup is a...") (Alzrayer, 2020).
 
 ## Prompting strategy
 
@@ -89,7 +92,7 @@ The learner will finish familiar phrases, song lines and simple statements out l
 
 ## Error correction
 
-- After a wrong answer or no answer, repeat the statement, give the answer right away, do a short easy task (copy an action), then present the statement again (Alzrayer, 2020).
+- Correction is only for an answer that is not on the acceptable list, or no answer. After one of those, repeat the statement, give the answer right away, do a short easy task (copy an action), then present the statement again (Alzrayer, 2020).
 
 ## Reinforcement
 
@@ -110,7 +113,7 @@ The learner finishes familiar phrases when you pause ("Ready, set… go!", "A co
 
 ### Get ready
 
-- Your BCBA's list of 4–6 fill-ins (songs, routines, animal sounds, what things are for)
+- Your BCBA's list of 4–6 fill-ins (songs, routines, animal sounds, what things are for), with all the answers that count for each one
 - Pictures of the answers, for helping
 - Preferred items or tokens, data sheet
 
@@ -122,10 +125,12 @@ The learner finishes familiar phrases when you pause ("Ready, set… go!", "A co
 4. If most mistakes are wrong answers (not silence), don't make the wait longer yet. Tell your BCBA.
 5. Once they answer on their own about half the time: praise + item for answers on their own, praise only for helped answers.
 6. For songs and routines, pause and lean in. Help with just the first sound if needed. ⚑
+7. Any answer on your BCBA's list counts as right (for "You wash with…", soap, water or a washcloth). Only exact song lines need the exact word.
+8. Write down their first answer before you help. If they get it right only after you said it, mark it as helped.
 
 ### If they get it wrong or don't respond
 
-1. Say the start again and give the answer right away.
+1. Only if the answer is not on the list, or no answer: say the start again and give the answer right away.
 2. Have them do a quick easy task (copy an action).
 3. Say the start again and wait.
 
@@ -142,7 +147,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets about 90
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - **Evidence gap:** both studies teach fill-in statements about what things do, who does a job, and item features. No study read teaches songs or routine phrases ("Ready, set..."). Those targets are marked ⚑.
 - Kodak and Paden (2015) is 2 children; Alzrayer (2020) is 3 children, with some but not full carry-over to untaught categories.

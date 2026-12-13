@@ -1,8 +1,12 @@
 #!/usr/bin/env node
 // Builds the public website into dist/site/ from programs/<domain>/*.md.
 //
-//   node scripts/build-site.js                     reviewed programs only (what the live site publishes)
-//   node scripts/build-site.js --include-drafts    also drafts, marked "BCBA review pending" (previews)
+//   node scripts/build-site.js                     launch programs a BCBA has reviewed (the live site)
+//   node scripts/build-site.js --include-drafts    launch programs in any status, drafts marked
+//                                                  "BCBA review pending" (previews)
+//   node scripts/build-site.js --include-backlog   every program, backlog too (local checks only;
+//                                                  never in CI, vercel.json or deploys)
+// Which programs are shown is decided in one place: loadPrograms() in scripts/lib/programs.js.
 //   node scripts/build-site.js --out <dir>        write somewhere else
 //
 // No framework and no new dependencies: plain HTML pages, one stylesheet and one small script
@@ -13,21 +17,33 @@
 // The site also publishes programs.json (same format as the app's bundled copy) so the app
 // can check it for updates later.
 
-import { writeFileSync, mkdirSync, rmSync, cpSync } from "node:fs";
+import { writeFileSync, mkdirSync, rmSync, cpSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { createHash } from "node:crypto";
-import { ROOT, DOMAIN_ORDER, loadPrograms } from "./lib/programs.js";
+import { ROOT, DOMAIN_ORDER, loadPrograms, loadPublicReviewers } from "./lib/programs.js";
+import { reviewerWithCertification } from "./lib/reviewers.js";
+import { sourceEvidenceLine, studyDesigns, DESIGN_SHORT } from "./lib/evidence.js";
+import { PLACEHOLDER_RE } from "./lib/review.js";
+import { PENDING_OPEN, PENDING_CLOSE, stripPending, DEFAULT_TOKEN } from "./lib/defaults.js";
+import { loadLibrarySettings, libraryIndexBlock, licenseText, mailto, CREDIT_TEXT } from "./lib/library.js";
 
 const args = process.argv.slice(2);
 const INCLUDE_DRAFTS = args.includes("--include-drafts");
+const INCLUDE_BACKLOG = args.includes("--include-backlog");
 const outIndex = args.indexOf("--out");
 const OUT = outIndex >= 0 ? resolve(args[outIndex + 1]) : join(ROOT, "dist/site");
 
-const REPO = process.env.GITHUB_REPOSITORY || "pradoje/aba-program-library";
-const REPO_URL = `https://github.com/${REPO}`;
 const SITE_NAME = "ABA Program Library";
-// Email shown on the Request page as an alternative to GitHub. Leave null until lalo picks an address.
-const CONTACT_EMAIL = process.env.SITE_CONTACT_EMAIL || null;
+// library.yml: whether the GitHub repository is public (and its URL), and the contact address.
+// While the repository is private, REPO_URL is null and no page links to GitHub.
+const { settings: LIBRARY, errors: libraryErrors } = loadLibrarySettings(ROOT);
+if (libraryErrors.length) {
+  console.error(libraryErrors.join("\n"));
+  process.exit(1);
+}
+const REPO_URL = LIBRARY.repositoryURL;
+const REPO_NAME = (LIBRARY.repositoryURL || "https://github.com/pradoje/aba-program-library").split("/").pop();
+const CONTACT_EMAIL = LIBRARY.contactEmail;
 
 // Planned subsections per domain, shown as "Coming: …" on Browse.
 // Keep in sync with ios/ProgramKit/Sources/ProgramKit/BrowseGroups.swift (from content-drafts/goal-list.md).
@@ -49,7 +65,7 @@ const esc = (s) =>
 /// Inline Markdown (`code`, [links](https://…), **bold**, *italic*) plus the yellow highlight
 /// on review markers ("[PLACEHOLDER…]", "[REVIEW…]"), like the app's MarkdownText.
 function inline(md) {
-  let s = esc(md);
+  let s = esc(md).split(PENDING_OPEN).join("\u0001").split(PENDING_CLOSE).join("\u0002");
   const codes = [];
   s = s.replace(/`([^`]+)`/g, (_, c) => `\u0000${codes.push(c) - 1}\u0000`);
   s = s.replace(/\[([^\]]+)\]\(((?:https?:\/\/|[\w-]+\.html)[^\s)]*)\)/g, '<a href="$2">$1</a>');
@@ -57,6 +73,8 @@ function inline(md) {
   s = s.replace(/(^|[^*\w])\*(?!\s)(.+?)\*(?!\w)/g, "$1<em>$2</em>");
   s = s.replace(/\u0000(\d+)\u0000/g, (_, i) => `<code>${codes[i]}</code>`);
   s = s.replace(/\[(?:PLACEHOLDER|REVIEW)[^\]]*\]?/g, (m) => `<mark class="placeholder">${m}</mark>`);
+  // Shared clinical defaults that are not approved yet (clinical-defaults.yml), previews only.
+  s = s.replace(/\u0001/g, '<mark class="default-pending" title="Shared clinical default, awaiting BCBA approval">').replace(/\u0002/g, "</mark>");
   return s;
 }
 
@@ -103,7 +121,8 @@ function blocksHTML(markdown) {
 
 const skillsLabel = (p) => p.skillType.join(", ");
 const metaLine = (p) => [p.domain, p.subsection, skillsLabel(p)].filter(Boolean).join(" · ");
-const studiesLabel = (p) => (p.sources.length === 1 ? "1 study cited" : `${p.sources.length} studies cited`);
+// Built in scripts/lib/evidence.js (the app shows the same string from programs.json).
+const studiesLabel = (p) => p.evidenceSummary;
 const isReviewed = (p) => p.status === "reviewed";
 const domainSlug = (d) => d.toLowerCase().replace(/\s+/g, "-");
 const tagLabel = (t) =>
@@ -193,6 +212,23 @@ const reviewBadge = (p) =>
     ? `<span class="badge badge-reviewed">${ICON.seal}BCBA reviewed</span>`
     : `<span class="badge badge-pending">${ICON.clock}BCBA review pending</span>`;
 
+/// "Jane Doe, BCBA (BACB certification 1-00-00000)", from reviewers.yml via loadPrograms.
+const reviewedByText = (p) => (p.reviewer ? reviewerWithCertification(p.reviewer) : p.reviewedBy);
+
+/// Review record shown under the protocol. A pending review never shows "Reviewed by pending";
+/// earlier approvals are listed with the version they covered.
+function reviewRecord(p) {
+  const now = isReviewed(p)
+    ? `Reviewed by ${esc(reviewedByText(p))} on ${esc(p.reviewedDate)}. Covers version ${esc(p.version)}.`
+    : `Version ${esc(p.version)}. BCBA review pending.`;
+  const history = (p.reviewHistory || [])
+    .map((h) => `<li>Version ${esc(h.version)}: reviewed by ${esc(h.reviewedBy)} on ${esc(h.reviewedDate)}.${h.note ? " " + esc(h.note) : ""}</li>`)
+    .join("");
+  return `<div class="reviewed-line"><p><strong>Review status:</strong> ${now}</p>${
+    history ? `<p>Earlier reviews (they do not cover this version):</p><ul class="history">${history}</ul>` : ""
+  }</div>`;
+}
+
 const studies = (p) => `<span class="studies">${ICON.book}${studiesLabel(p)}</span>`;
 
 const bookmarkButton = (p) =>
@@ -201,12 +237,12 @@ const bookmarkButton = (p) =>
 const programHref = (p, base) => `${base}programs/${p.slug}.html`;
 
 function searchText(p) {
-  return [p.title, p.summary, p.domain, p.subsection, ...p.skillType, ...p.targets].join(" \n ");
+  return [p.title, ...(p.formerTitles || []), p.summary, p.domain, p.subsection, ...p.skillType, ...p.targets].join(" \n ");
 }
 
 /// Result card used on Search and Saved (ProgramCard in the app).
 function card(p, base) {
-  return `<article class="card program-card" data-slug="${esc(p.slug)}" data-domain="${esc(p.domain)}" data-title="${esc(p.title)}" data-search="${esc(searchText(p))}">
+  return `<article class="card program-card" data-slug="${esc(p.slug)}" data-domain="${esc(p.domain)}" data-designs="${esc(studyDesigns(p).join("|"))}" data-title="${esc(p.title)}" data-search="${esc(searchText(p))}">
   <a class="card-link" href="${programHref(p, base)}">
     <h3>${esc(p.title)}</h3>
     <p class="meta">${esc(metaLine(p))}</p>
@@ -260,7 +296,7 @@ ${body}
 </main>
 <footer class="site-footer">
   <p class="footer-disclaimer">${ICON.shield}Run under the supervision of a BCBA.</p>
-  <p>Content <a href="${REPO_URL}/blob/main/LICENSE-CONTENT">CC BY 4.0</a> · Code <a href="${REPO_URL}/blob/main/LICENSE">MIT</a> · <a href="${REPO_URL}">Contribute on GitHub</a></p>
+  <p>Content <a href="${base}license-content.html">CC BY 4.0</a> · Code <a href="${base}license-code.html">MIT</a>${REPO_URL ? ` · <a href="${REPO_URL}">Contribute on GitHub</a>` : ""}</p>
 </footer>
 </body>
 </html>
@@ -270,6 +306,15 @@ ${body}
 // ---------- pages ----------
 
 const NONE_YET = "No programs are published yet. Programs appear here after a BCBA reviews them.";
+
+/// Shown on Search and Browse when this build publishes no programs (the live site before the
+/// first review). Same wording as the app's EmptyLibraryView.
+const emptyLibrary = () => `<div class="unavailable empty-library" role="status">
+  ${ICON.seal}
+  <h2>No programs published yet</h2>
+  <p>Every program is reviewed by a BCBA before it appears here. The first programs are in review now.</p>
+  <p class="fine">Run under the supervision of a BCBA.</p>
+</div>`;
 
 function searchPage(programs) {
   const sorted = [...programs].sort((a, b) => a.title.localeCompare(b.title, "en"));
@@ -286,11 +331,18 @@ function searchPage(programs) {
   </label>
 </form>
 <div class="chips" role="group" aria-label="Filter by domain">${chips}</div>
+${programs.length ? `<label class="design-filter"><span>Study design</span>
+  <select id="design" name="design">
+    <option value="">Any design</option>
+    ${Object.values(DESIGN_SHORT).filter((d) => programs.some((p) => studyDesigns(p).includes(d))).map((d) => `<option value="${esc(d)}">${esc(d.charAt(0).toUpperCase() + d.slice(1))}</option>`).join("")}
+  </select>
+</label>` : ""}
 <p class="result-label" id="result-label" aria-live="polite">${programs.length === 1 ? "1 program" : `${programs.length} programs`}</p>
+${programs.length ? "" : emptyLibrary()}
 <div class="card-list" id="results">
 ${sorted.map((p) => card(p, "")).join("\n")}
 </div>
-<p class="empty" id="empty"${programs.length ? " hidden" : ""} data-none="${programs.length ? "" : "1"}">${programs.length ? "" : NONE_YET}</p>
+<p class="empty" id="empty" hidden data-none="${programs.length ? "" : "1"}">${programs.length ? "" : NONE_YET}</p>
 <p class="request-cta">Don't see what you need? <a href="request.html">Request a program ›</a></p>`;
   return page({
     title: `${SITE_NAME} · Programs`,
@@ -340,13 +392,13 @@ ${coming.length ? `<p class="coming">Coming: ${esc(coming.join(", "))}</p>` : ""
     description: "Browse ABA programs by domain and subsection.",
     tab: "browse",
     largeTitle: "Browse",
-    body: `<div class="browse-layout">
+    body: programs.length ? `<div class="browse-layout">
 <nav class="domain-nav" aria-label="Domains">${DOMAIN_ORDER.map(
       (d) => `<a href="#${domainSlug(d)}"><span>${esc(d)}</span><span class="count">${programs.filter((p) => p.domain === d).length}</span></a>`
     ).join("")}</nav>
 <div class="browse-main">${sections}
 <p class="request-cta">Don't see what you need? <a href="request.html">Request a program ›</a></p></div>
-</div>`,
+</div>` : emptyLibrary(),
   });
 }
 
@@ -375,6 +427,9 @@ function aboutPage(programs, contentVersion) {
   const body = `
 <div class="grouped-card accent-row">${ICON.shield}<strong>Run under the supervision of a BCBA.</strong></div>
 
+<h2 class="group-header">Who this library is for</h2>
+<div class="grouped-card"><p>Behavior analysts (BCBAs and BCaBAs), the behavior technicians they supervise, and caregivers working with a BCBA. Each program has a regular protocol for supervisors and a plain-language simplified protocol for technicians. It is not a self-guided treatment plan.</p></div>
+
 <h2 class="group-header">Disclaimer</h2>
 <div class="grouped-card"><p>Protocols summarize published research for trained practitioners. They are a starting point, not a substitute for individualized assessment and clinical judgment.</p></div>
 
@@ -382,9 +437,16 @@ function aboutPage(programs, contentVersion) {
 <div class="grouped-card">${bulletList([
     "Every protocol is an original, plain-language summary. No journal articles or passages are included on this site.",
     "Every source links to its DOI, PubMed or publisher page.",
-    "A BCBA reviews each protocol before it is published; the reviewer and date appear on the protocol.",
-    "Programs marked **BCBA review pending** are drafts. Their wording can still change.",
+    "Each study lists its design, number of participants, their ages and who took part. Most ABA studies are small single-case experiments; the library shows those details rather than giving a strength grade.",
+    "A BCBA review covers one version of a program: its regular protocol, its simplified protocol and its sources. It checks that the steps are safe, match the cited research, and mark the decisions a supervising BCBA must make for each learner. It is not a review of any individual learner's plan.",
+    "If a reviewed program's content changes, its review no longer applies and it is marked **BCBA review pending** again until a BCBA reviews the new version. Earlier reviews stay listed with the version they covered.",
+    "Programs marked **BCBA review pending** are drafts. Their wording can still change. Items marked ⚑ are clinical decisions waiting for BCBA approval.",
+    `Reviewed programs on this site right now: ${programs.filter(isReviewed).length} of ${programs.length}.`,
   ])}</div>
+
+<h2 class="group-header">Reviewers</h2>
+<div class="grouped-card">${REVIEWERS.length ? bulletList(REVIEWERS.map(reviewerWithCertification)) : "<p>No reviewers listed yet.</p>"}
+<p class="fine">Certification can be verified in the BACB certificant registry.</p></div>
 
 <h2 class="group-header">For BCBAs</h2>
 <div class="grouped-card">
@@ -397,14 +459,19 @@ function aboutPage(programs, contentVersion) {
 <p class="group-footer">VB-MAPP and Vineland are trademarks of their respective owners. This site is not affiliated with or endorsed by them.</p>
 
 <h2 class="group-header">Contribute</h2>
+<div class="grouped-card">${bulletList(contributeLines())}</div>
+
+<h2 class="group-header">How to credit this library</h2>
+<div class="grouped-card"><p>${esc(CREDIT_TEXT)}</p></div>
+
+<h2 class="group-header">Licences</h2>
 <div class="grouped-card">${bulletList([
-    `Every program is a Markdown file on GitHub. Use **Suggest an edit** on any program, or read the [contributing guide](${REPO_URL}/blob/main/CONTRIBUTING.md).`,
-    "Need a program that isn't here? [Request a program](request.html).",
-    `Found a mistake? [Report a correction](${REPO_URL}/issues/new?template=correction.md).`,
+    "Program content: [Creative Commons Attribution 4.0 (CC BY 4.0)](license-content.html).",
+    "Website and app code: [MIT License](license-code.html).",
   ])}</div>
 
 <h2 class="group-header">Contact</h2>
-<div class="grouped-card"><p>${inline("[PLACEHOLDER] contact email")}</p></div>
+<div class="grouped-card"><p>${contactLine()}</p></div>
 
 <p class="group-footer center">${programs.length} programs · content ${esc(contentVersion)} · <a href="programs.json">programs.json</a></p>`;
   return page({
@@ -416,12 +483,53 @@ function aboutPage(programs, contentVersion) {
   });
 }
 
+/// The About page's Contribute lines. GitHub links only while the repository is public.
+function contributeLines() {
+  const privacy = "Describe the problem with the protocol only. Never include a client's name, initials, age, location, school, diagnosis details, photos or session notes.";
+  const lines = [];
+  if (REPO_URL) {
+    lines.push(`Every program is a Markdown file on GitHub. Use **Suggest an edit** on any program, or read the [contributing guide](${REPO_URL}/blob/main/CONTRIBUTING.md).`);
+  }
+  lines.push("Need a program that isn't here? [Request a program](request.html).");
+  if (REPO_URL) lines.push(`Found a mistake? [Report a correction](${REPO_URL}/issues/new?template=correction.md). Corrections are public. ${privacy}`);
+  else if (CONTACT_EMAIL) lines.push(`Found a mistake? [Email a correction](${mailto(CONTACT_EMAIL, "Correction")}). ${privacy}`);
+  return lines;
+}
+
+function contactLine() {
+  const email = CONTACT_EMAIL ? `<a href="${esc(mailto(CONTACT_EMAIL, "ABA Program Library"))}">${esc(CONTACT_EMAIL)}</a>` : "";
+  if (REPO_URL && email) return `Write to ${email}, or use <a href="${REPO_URL}/issues">GitHub issues</a> (a GitHub account is needed to post). Please don't send client details.`;
+  if (REPO_URL) return `Questions and corrections go through <a href="${REPO_URL}/issues">GitHub issues</a> (a GitHub account is needed to post). Please don't send client details.`;
+  if (email) return `Questions, corrections and requests: ${email}. Please don't send client details.`;
+  return "A contact address will be listed here soon.";
+}
+
+/// Where "Report a problem" on a program page goes: a GitHub issue while the repository is
+/// public, otherwise an email; null when neither is set up.
+function correctionHref(p) {
+  if (REPO_URL) return `${REPO_URL}/issues/new?template=correction.md&title=${encodeURIComponent(`Correction: ${p.title}`)}`;
+  if (CONTACT_EMAIL) return mailto(CONTACT_EMAIL, `Correction: ${p.title} (version ${p.version})`, "What is wrong, and where in the protocol? Please don't include client details.\n\n");
+  return null;
+}
+
+/// The licence texts, served as pages so the site never has to link to the repository for them.
+function licensePage(file, title, slug) {
+  const text = licenseText(ROOT, file);
+  return page({
+    title: `${SITE_NAME} · ${title}`,
+    description: `${title} for the ABA Program Library.`,
+    largeTitle: title,
+    kind: "license",
+    body: `<div class="card license"><pre class="license-text">${esc(text)}</pre></div>`,
+  });
+}
+
 function requestPage() {
   const domains = DOMAIN_ORDER.map((d) => `<option>${esc(d)}</option>`).join("");
   const body = `
 <p class="lead">Is there a skill you'd like a program for? Tell us what learners need, and a BCBA will consider it for the library.</p>
 
-<form class="grouped-form" id="request-form" data-repo="${esc(REPO_URL)}" novalidate>
+${REPO_URL || CONTACT_EMAIL ? `<form class="grouped-form" id="request-form" ${REPO_URL ? `data-repo="${esc(REPO_URL)}"` : `data-email="${esc(CONTACT_EMAIL)}"`} novalidate>
   <h2 class="group-header">The program</h2>
   <div class="grouped-card fields">
     <label class="field"><span>Skill or goal <em class="req">required</em></span>
@@ -442,20 +550,22 @@ function requestPage() {
       <textarea name="other" rows="3" maxlength="2000"></textarea></label>
   </div>
 
-  <div class="privacy" role="note">${ICON.shield}<p><strong>Requests are public.</strong> They are posted on GitHub where anyone can read them. Don't include names, photos or any details that could identify a learner or family.</p></div>
+  ${REPO_URL
+    ? `<div class="privacy" role="note">${ICON.shield}<p><strong>Requests are public.</strong> They are posted on GitHub where anyone can read them. Don't include names, photos or any details that could identify a learner or family.</p></div>`
+    : `<div class="privacy" role="note">${ICON.shield}<p><strong>Requests go to the library's maintainers by email.</strong> Don't include names, photos or any details that could identify a learner or family.</p></div>`}
 
   <p class="form-error" id="request-error" role="alert" hidden></p>
-  <button type="submit" class="primary-button">Continue on GitHub</button>
-  <p class="center" id="request-fallback" hidden><a id="request-link" href="#" target="_blank" rel="noopener">GitHub didn't open? Open your request ›</a></p>
-  <p class="fine center">Opens a pre-filled request on GitHub. You'll need a free GitHub account to send it.</p>
-</form>
+  <button type="submit" class="primary-button">${REPO_URL ? "Continue on GitHub" : "Continue in your email app"}</button>
+  <p class="center" id="request-fallback" hidden><a id="request-link" href="#" target="_blank" rel="noopener">${REPO_URL ? "GitHub didn't open? Open your request ›" : "Email didn't open? Open your request ›"}</a></p>
+  <p class="fine center">${REPO_URL ? "Opens a pre-filled request on GitHub. You'll need a free GitHub account to send it." : `Opens a pre-filled email to ${esc(CONTACT_EMAIL)}.`}</p>
+</form>` : `<div class="grouped-card"><p>Requests open soon. A contact address will be listed here.</p></div>`}
 
-${CONTACT_EMAIL ? `<h2 class="group-header">Prefer email?</h2><div class="grouped-card"><p>Write to <a href="mailto:${esc(CONTACT_EMAIL)}">${esc(CONTACT_EMAIL)}</a>. Please don't include details that could identify a learner.</p></div>` : ""}
+${REPO_URL && CONTACT_EMAIL ? `<h2 class="group-header">Prefer email?</h2><div class="grouped-card"><p>Write to <a href="${esc(mailto(CONTACT_EMAIL, "Program request"))}">${esc(CONTACT_EMAIL)}</a>. Please don't include details that could identify a learner.</p></div>` : ""}
 
 <h2 class="group-header">Before you ask</h2>
 <div class="grouped-card">${bulletList([
     "Check [Browse](browse.html): planned topics are listed under each domain as \"Coming\".",
-    `See [requests other people have made](${REPO_URL}/issues?q=label%3Anew-program) and add a 👍 to ones you'd use.`,
+    ...(REPO_URL ? [`See [requests other people have made](${REPO_URL}/issues?q=label%3Anew-program) and add a 👍 to ones you'd use.`] : []),
     "Requests are reviewed by a BCBA. Not every request becomes a program.",
   ])}</div>`;
   return page({
@@ -512,22 +622,24 @@ function programParts(p, prefix = "") {
 
   const draftBanner = isReviewed(p)
     ? ""
-    : `<div class="draft-banner" role="note">${ICON.clock}<div><strong>Draft · BCBA review pending</strong><br>This protocol has not been reviewed by a BCBA yet. Highlighted items are still open. Wording may change.</div></div>`;
+    : `<div class="draft-banner" role="note">${ICON.clock}<div><strong>Draft · BCBA review pending</strong><br>This version has not been reviewed by a BCBA yet. Wording may change. Items marked ⚑ are clinical decisions still waiting for BCBA approval.${p.pendingDefaults?.length ? ` <mark class="default-pending">Highlighted text</mark> is shared clinical wording, used by several programs, that is also waiting for BCBA approval.` : ""}</div></div>`;
 
-  const sectionTitles = ["Goal", "Prerequisites", "Materials", "Teaching procedure", "Prompting strategy",
-    "Error correction", "Reinforcement", "Mastery criteria", "Generalization", "Example targets"];
+  const sectionTitles = ["Goal", ...(p.whenNotToUse ? ["When not to use this"] : []), "Prerequisites", "Materials",
+    "Teaching procedure", "Prompting strategy", "Error correction", ...(p.assentAndStopping ? ["Assent and stopping"] : []), "Reinforcement", "Mastery criteria", "Generalization", "Example targets"];
   const protocol = [
     protocolSection("Goal", blocksHTML(p.goal), prefix),
+    p.whenNotToUse ? protocolSection("When not to use this", blocksHTML(p.whenNotToUse), prefix) : "",
     protocolSection("Prerequisites", bulletList(p.prerequisites), prefix),
     protocolSection("Materials", bulletList(p.materials), prefix),
     protocolSection("Teaching procedure", blocksHTML(p.teachingProcedure), prefix),
     protocolSection("Prompting strategy", blocksHTML(p.promptingStrategy), prefix),
     protocolSection("Error correction", blocksHTML(p.errorCorrection), prefix),
+    p.assentAndStopping ? protocolSection("Assent and stopping", blocksHTML(p.assentAndStopping), prefix) : "",
     protocolSection("Reinforcement", blocksHTML(p.reinforcement), prefix),
     protocolSection("Mastery criteria", `<p>${inline(p.masteryCriteria)}</p>`, prefix),
     protocolSection("Generalization", blocksHTML(p.generalization), prefix),
     protocolSection("Example targets", `<div class="chip-flow">${p.targets.map((t) => `<span class="pill">${esc(t)}</span>`).join("")}</div>`, prefix),
-  ].join("\n");
+  ].filter(Boolean).join("\n");
 
   const sources = p.sources
     .map((s) => {
@@ -539,6 +651,8 @@ function programParts(p, prefix = "") {
   <div class="source-top"><span class="badge ${review ? "badge-review-role" : "badge-reviewed"}">${esc(s.role)}</span><span class="year">${inline(s.year)}</span></div>
   <h3>${esc(s.title)}</h3>
   <p class="citation">${c.html}</p>
+  ${s.design ? `<p class="evidence"><strong>Evidence:</strong> ${inline(sourceEvidenceLine(s)).replace(/not confirmed/g, '<mark class="placeholder">not confirmed</mark>')}</p>` : ""}
+  ${s.evidenceNote ? `<p class="evidence-note">${inline(s.evidenceNote)}</p>` : ""}
   <p>${inline(s.summary)}</p>
   <p class="source-actions">
     ${pub ? `<a href="${esc(pub)}" rel="noopener">${ICON.external}View on publisher site</a>` : ""}
@@ -555,7 +669,7 @@ function programParts(p, prefix = "") {
   return { tags, draftBanner, sectionTitles, protocol, simplified, simplifiedTitles, sources };
 }
 
-function reportPage(programs) {
+function reportPage(programs, contentVersion) {
   const sorted = [...programs].sort((a, b) => a.title.localeCompare(b.title, "en"));
   const picker = DOMAIN_ORDER.map((domain) => {
     const inDomain = sorted.filter((p) => p.domain === domain);
@@ -563,7 +677,7 @@ function reportPage(programs) {
     return `<h3 class="group-header">${esc(domain)}</h3><ul class="grouped">${inDomain
       .map(
         (p) => `<li class="pick" data-search="${esc(searchText(p))}"><label class="check-row">
-  <input type="checkbox" value="${esc(p.slug)}" data-title="${esc(p.title)}" data-meta="${esc([p.subsection, skillsLabel(p)].filter(Boolean).join(" · "))}">
+  <input type="checkbox" value="${esc(p.slug)}" data-title="${esc(p.title)}" data-former="${esc((p.formerTitles || []).join("\n"))}" data-status="${isReviewed(p) ? "reviewed" : "pending"}" data-meta="${esc([p.subsection, skillsLabel(p)].filter(Boolean).join(" · "))}">
   <span class="row-text"><span class="row-title">${esc(p.title)}</span><span class="row-sub">${esc(metaLine(p))}</span></span>
 </label></li>`
       )
@@ -582,20 +696,22 @@ function reportPage(programs) {
   <h2>${esc(p.title)}</h2>
   <p class="meta">${esc(metaLine(p))}</p>
   ${tags}
-  <p class="badges">${reviewBadge(p)}<span class="version">v${esc(p.version)}</span>${studies(p)}</p>
+  <p class="badges">${reviewBadge(p)}<span class="version">Version ${esc(p.version)}</span>${studies(p)}</p>
+  <p class="status-text"><strong>Status:</strong> ${isReviewed(p) ? `BCBA reviewed (version ${esc(p.version)}, ${esc(p.reviewedDate)}). Reviewed by ${esc(reviewedByText(p))}.` : `Draft, BCBA review pending (version ${esc(p.version)})`}</p>
   ${draftBanner}
   <p class="summary">${inline(p.summary)}</p>
   <p class="disclaimer">${ICON.shield}<span>${esc(p.disclaimer)}</span></p>
+  <p class="safety-note"><strong>Safety and stopping:</strong> Follow this program's steps for when to stop, when the learner says no or is upset, and when to tell the BCBA. ${p.assentAndStopping ? `They are in "When not to use this" and "Assent and stopping" (regular protocol) and "When to stop and tell your BCBA" (simplified protocol), all included below.` : `They are in Error correction (regular protocol) and "If they get it wrong or don't respond" (simplified protocol), both included below.`}</p>
 </header>
 <div class="panel${p.simplifiedProtocol ? " version-regular" : ""}">
 ${fallback}
 ${protocol}
-<p class="reviewed-line">${inline(`Reviewed by ${p.reviewedBy} · Date ${p.reviewedDate} · Version ${p.version}`)}</p>
+${reviewRecord(p)}
 </div>
 ${p.simplifiedProtocol ? `<div class="panel version-simplified">
 <h3 class="print-only">Simplified protocol</h3>
 ${simplified}
-<p class="reviewed-line">${inline(`Reviewed by ${p.reviewedBy} · Date ${p.reviewedDate} · Version ${p.version}`)}</p>
+${reviewRecord(p)}
 </div>` : ""}
 <details class="report-sources"><summary>Sources · ${esc(studiesLabel(p))}</summary><div class="panel">${sources}</div></details>
 <p class="report-open"><a href="${programHref(p, "")}">Open the program page ›</a></p>
@@ -611,7 +727,7 @@ ${simplified}
   <span class="toolbar-spacer"></span>
   ${shareMenu()}
 </div>
-<p class="fine report-note">Only program names are kept, in this browser. Don't add client names or details.</p>
+<p class="fine report-note" id="share-note">Sharing sends a link with only the program names in this list. Anyone who opens it sees the latest version of each program on this site when they open it, with its version number and review status. Nothing about a client is in the link. Your list is kept only in this browser. Don't add client names or details.</p>
 
 <div class="import-banner" id="report-import" role="alert" hidden>
   <p id="report-import-text"></p>
@@ -626,6 +742,7 @@ ${simplified}
 
 <section id="report-contents" hidden>
   <h2 class="group-header">In this report · <span id="report-count"></span></h2>
+  <p class="fine">Shows the latest content on this site (content ${esc(contentVersion)}). Each program shows the version and review status you are seeing.</p>
   <ol class="grouped report-list" id="report-list"></ol>
   <p class="report-clear"><button type="button" class="link-button danger" id="report-clear">Clear list</button></p>
 </section>
@@ -642,8 +759,8 @@ ${articles}
 </div>
 <div class="sheet" id="paste" role="dialog" aria-modal="true" aria-labelledby="paste-title" hidden>
   <div class="sheet-head"><h2 id="paste-title">Paste a list</h2><button type="button" class="link-button strong" data-close>Done</button></div>
-  <p class="fine">One program per line, for example copied from a progress report. Numbers and bullets are fine.</p>
-  <label class="field"><span class="sr-only">Program names</span><textarea id="paste-text" rows="8" placeholder="Requesting favorite items&#10;Handwashing&#10;Matching"></textarea></label>
+  <p class="fine" id="paste-help">One program per line, for example copied from a progress report. Numbers and bullets are fine. Only lines that match a program are kept, as program names. Everything else you paste is discarded right away: it is not saved, not put in links and not sent anywhere.</p>
+  <label class="field"><span class="sr-only">Program names</span><textarea id="paste-text" aria-describedby="paste-help" autocomplete="off" spellcheck="false" rows="8" placeholder="Requesting favorite items&#10;Handwashing&#10;Matching"></textarea></label>
   <button type="button" class="primary-button" id="paste-add">Add to report</button>
   <p id="paste-result" aria-live="polite"></p>
 </div>`;
@@ -658,13 +775,15 @@ ${articles}
 
 function programPage(p) {
   const base = "../";
-  const editURL = `${REPO_URL}/edit/main/${p.file}`;
-  const fileURL = `${REPO_URL}/blob/main/${p.file}`;
-  const correctionURL = `${REPO_URL}/issues/new?template=correction.md&title=${encodeURIComponent(`Correction: ${p.title}`)}`;
+  // GitHub links only while the repository is public; corrections go by email otherwise.
+  const editLink = REPO_URL ? `<a href="${REPO_URL}/edit/main/${p.file}">${ICON.pencil}Suggest an edit</a>` : "";
+  const fileLink = REPO_URL ? `<a href="${REPO_URL}/blob/main/${p.file}">View source file</a>` : "";
+  const correction = correctionHref(p);
+  const correctionLink = correction ? `<a href="${esc(correction)}">${ICON.flag}Report a problem</a>` : "";
 
   const { tags, draftBanner, sectionTitles, protocol, simplified, simplifiedTitles, sources } = programParts(p);
 
-  const reviewed = `<p class="reviewed-line">${inline(`Reviewed by ${p.reviewedBy} · Date ${p.reviewedDate} · Version ${p.version}`)}</p>`;
+  const reviewed = reviewRecord(p);
 
   const navBar = `<div class="nav-bar">
   <a class="back" href="${base}index.html">${ICON.chevronLeft}<span>Programs</span></a>
@@ -692,8 +811,8 @@ function programPage(p) {
   <div class="card aside-card aside-actions">
     <button type="button" class="link-button" data-print="regular">${ICON.share}<span>Print regular protocol</span></button>
     <button type="button" class="link-button" data-print="simplified">${ICON.list}<span>Print simplified protocol</span></button>
-    <a href="${editURL}">${ICON.pencil}Suggest an edit</a>
-    <a href="${correctionURL}">${ICON.flag}Report a problem</a>
+    ${editLink}
+    ${correctionLink}
   </div>
 </aside>`;
 
@@ -731,12 +850,13 @@ ${p.simplifiedProtocol ? reviewed : ""}
 ${sources}
 <p class="fine pad">Summaries are original. Read the full articles on the publisher's site.</p>
 </div>
+<p class="print-only credit">${esc(SITE_NAME)} · ${esc(p.title)}, version ${esc(p.version)} · ${esc(CREDIT_TEXT)}</p>
 
-<div class="contribute">
-  <a href="${editURL}">${ICON.pencil}Suggest an edit</a>
-  <a href="${correctionURL}">${ICON.flag}Report a problem</a>
-  <a href="${fileURL}">View source file</a>
-</div>
+${editLink || correctionLink || fileLink ? `<div class="contribute">
+  ${editLink}
+  ${correctionLink}
+  ${fileLink}
+</div>` : ""}
 </div>
 ${aside}
 </div>`;
@@ -754,8 +874,11 @@ ${aside}
 
 // ---------- build ----------
 
-const programs = loadPrograms({ includeDrafts: INCLUDE_DRAFTS, withFile: true });
-const indexPrograms = programs.map(({ file, ...p }) => p);
+const REVIEWERS = loadPublicReviewers();
+const programs = loadPrograms({ includeDrafts: INCLUDE_DRAFTS, includeBacklog: INCLUDE_BACKLOG, withFile: true, markPendingDefaults: true });
+// programs.json (read by the app) carries the plain wording, without preview markers.
+const unmark = (v) => (typeof v === "string" ? stripPending(v) : Array.isArray(v) ? v.map(unmark) : v);
+const indexPrograms = programs.map(({ file, ...p }) => Object.fromEntries(Object.entries(p).map(([k, v]) => [k, k === "sources" ? v : unmark(v)])));
 const contentVersion = createHash("sha256").update(JSON.stringify(indexPrograms)).digest("hex").slice(0, 12);
 
 rmSync(OUT, { recursive: true, force: true });
@@ -766,13 +889,15 @@ writeFileSync(join(OUT, ".nojekyll"), "");
 writeFileSync(join(OUT, "index.html"), searchPage(programs));
 writeFileSync(join(OUT, "browse.html"), browsePage(programs));
 writeFileSync(join(OUT, "saved.html"), savedPage(programs));
-writeFileSync(join(OUT, "report.html"), reportPage(programs));
+writeFileSync(join(OUT, "report.html"), reportPage(programs, contentVersion));
 writeFileSync(join(OUT, "about.html"), aboutPage(programs, contentVersion));
 writeFileSync(join(OUT, "request.html"), requestPage());
+writeFileSync(join(OUT, "license-content.html"), licensePage("LICENSE-CONTENT", "Content licence (CC BY 4.0)"));
+writeFileSync(join(OUT, "license-code.html"), licensePage("LICENSE", "Code licence (MIT)"));
 for (const p of programs) writeFileSync(join(OUT, "programs", `${p.slug}.html`), programPage(p));
 writeFileSync(
   join(OUT, "programs.json"),
-  JSON.stringify({ formatVersion: 1, contentVersion, programs: indexPrograms }, null, 2) + "\n"
+  JSON.stringify({ formatVersion: 1, contentVersion, reviewers: REVIEWERS, library: libraryIndexBlock(ROOT, LIBRARY), programs: indexPrograms }, null, 2) + "\n"
 );
 writeFileSync(
   join(OUT, "404.html"),
@@ -780,12 +905,30 @@ writeFileSync(
     title: `${SITE_NAME} · Not found`,
     description: "Page not found.",
     // GitHub Pages serves 404.html at any missing path, so it links from the site root.
-    base: `/${REPO.split("/")[1]}/`,
+    base: `/${REPO_NAME}/`,
     tab: "",
     largeTitle: "Not found",
-    body: `<div class="unavailable">${ICON.search}<h2>This page doesn't exist</h2><p><a href="/${REPO.split("/")[1]}/index.html">Search all programs</a></p></div>`,
+    body: `<div class="unavailable">${ICON.search}<h2>This page doesn't exist</h2><p><a href="/${REPO_NAME}/index.html">Search all programs</a></p></div>`,
   })
 );
+
+// Unresolved template placeholders must never reach a published page (validate.js checks the
+// sources; this checks what was actually written, including text that comes from this script).
+const leaks = [];
+(function scan(dir) {
+  for (const name of readdirSync(dir)) {
+    const f = join(dir, name);
+    if (statSync(f).isDirectory()) scan(f);
+    else if (/\.(html|json)$/.test(name)) {
+      const text = readFileSync(f, "utf8");
+      if (PLACEHOLDER_RE.test(text) || new RegExp(DEFAULT_TOKEN.source).test(text) || text.includes(PENDING_OPEN) || text.includes(PENDING_CLOSE)) leaks.push(f.replace(OUT + "/", ""));
+    }
+  }
+})(OUT);
+if (leaks.length) {
+  console.error(`Unresolved [PLACEHOLDER], [REVIEW], {{default:…}} token or default marker in: ${leaks.join(", ")}`);
+  process.exit(1);
+}
 
 const drafts = programs.filter((p) => !isReviewed(p)).length;
 console.log(

@@ -24,3 +24,5 @@ jobs:
         run: npm run validate
       - name: Check the app's bundled programs.json is up to date
         run: npm run check:index:ios
+      - name: Regression tests (review approval, report status, placeholders, renamed programs)
+        run: npm test

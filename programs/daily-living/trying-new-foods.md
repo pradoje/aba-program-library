@@ -26,7 +26,7 @@ materials:
 - Tokens or a visual "first–then" card, if used
 - Data sheet (highest step reached, bites eaten), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: the learner eats a full small portion of a target food at the table, without problem behavior, on 3 consecutive sessions, then again when offered at a family meal; then the food is moved to the eats-now list and the next food is started (Tanner & Andreone, 2015 moved through foods this way)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: the learner eats a full small portion of a target food at the table, without problem behavior, on 3 consecutive sessions, then again when offered at a family meal; then the food is moved to the eats-now list and the next food is started (Tanner & Andreone, 2015 moved through foods this way)."
 targets:
 - Stay at the table with a new food on the table, then on the plate
 - Touch, pick up and smell a new food
@@ -73,9 +73,17 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/31056202/"
   role: Primary study
   summary: Thirty-eight autistic children aged 3 to 8 with moderate picky eating were randomly assigned to a 10-session parent group (MEAL Plan) or to general autism education. MEAL Plan taught parents to plan nutrition with a dietitian, set regular meal times, keep the child seated, use praise for good mealtime behavior and introduce new foods in small steps, with coached practice meals. About 47% of MEAL Plan children were rated much improved versus 5% in the comparison group, mealtime problems fell and children ate more of previously refused foods at a test meal. A small pilot trial; parents knew which group they were in.
+- authors: American Speech-Language-Hearing Association
+  year: 2026
+  title: Pediatric Feeding and Swallowing (Practice Portal)
+  journal: American Speech-Language-Hearing Association (web page, accessed December 2026)
+  url: "https://www.asha.org/practice-portal/clinical-topics/pediatric-feeding-and-swallowing/"
+  role: Guideline
+  summary: "Professional guidance on feeding and swallowing disorders in children. Lists coughing or choking during or after swallowing, gagging, a wet voice and breathing changes among the possible signs, and describes evaluation by a team usually led by a speech-language pathologist with medical and other professionals. Cited for those signs and for referring symptoms to the feeding team, not as a test of this protocol."
+release: backlog
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -94,11 +102,12 @@ The learner will try and eat new foods chosen with the family, so that their die
 5. **Baseline.** Offer the target food and record the highest step the learner does without problem behavior.
 6. **Run short sessions** ⚑ (a few minutes, a few times a day or at snack). Model the step yourself first, then ask the learner to do it ("Your turn, touch it").
 7. **Use "first–then" with favorite foods** ⚑. Once the learner is at the tasting steps, say "First this bite, then a [favorite]" and give a small bite of the favorite food right after the target bite is swallowed, with the favorite visible but out of reach (Davis et al., 2023). Keep target bites very small at first.
-8. **Move up the ladder** when the learner does a step calmly on [PLACEHOLDER: e.g., 3] trials in a row ⚑. Do not skip steps.
-9. **Go back when it gets hard** ⚑. If the learner refuses, cries or pushes away, go back two steps to one they can do, end the session on a success, and try again later (Tanner & Andreone, 2015). If the learner gags on a food across several sessions, set that food aside and tell the BCBA.
-10. **Add the food to family meals** once the learner eats a small portion: put it on their plate at regular meals with praise for eating it.
-11. **Coach caregivers** with short practice meals and feedback (Sharp et al., 2019; Tanner & Andreone, 2015 trained parents to carry the foods home).
-12. **Review data every few sessions** and adjust bite size, steps, favorite foods or rewards ⚑.
+8. **Move up the ladder** when the learner does a step calmly on the number of trials in a row the BCBA sets (for example, 3) ⚑. Do not skip steps.
+9. **Go back when it gets hard** ⚑. If the learner refuses, cries or pushes away, accept the "no": go back two steps to one they can do, end the session on a success, and try again later (Tanner & Andreone, 2015).
+10. **Treat possible swallowing symptoms as a stop, not a refusal** ⚑. Gagging, coughing or choking during or after a bite, a wet or gurgly voice, trouble breathing, or vomiting can be signs of a feeding or swallowing problem (ASHA lists these among the signs). If any happens: stop the food trial right away, remove the food, make sure the learner is safe and breathing comfortably (follow the setting's emergency plan for choking), and record what happened. Do not go back two steps and continue. No more trials of that food, or of food work at all if the BCBA says so, until the supervising BCBA has reviewed the symptom with the family and, as needed, the learner's doctor or feeding team (usually led by a speech-language pathologist). The prerequisite screen still applies: this program is only for learners whose doctor or feeding team has said new-food work is safe.
+11. **Add the food to family meals** once the learner eats a small portion: put it on their plate at regular meals with praise for eating it.
+12. **Coach caregivers** with short practice meals and feedback (Sharp et al., 2019; Tanner & Andreone, 2015 trained parents to carry the foods home).
+13. **Review data every few sessions** and adjust bite size, steps, favorite foods or rewards ⚑.
 
 ## Prompting strategy
 
@@ -110,9 +119,9 @@ The learner will try and eat new foods chosen with the family, so that their die
 ## Error correction
 
 1. **Does not do the step:** wait a few seconds, model again, and ask once more.
-2. **Still refuses, cries, pushes away or gags:** say calmly "Let's try this one," go back two steps and give praise for doing that step (Tanner & Andreone, 2015). Do not force food, hold food at the mouth or keep the learner at the table until they eat ⚑. This program does not use escape extinction.
+2. **Still refuses, cries or pushes away:** say calmly "Let's try this one," go back two steps and give praise for doing that step (Tanner & Andreone, 2015). Do not force food, hold food at the mouth or keep the learner at the table until they eat ⚑. This program does not use escape extinction.
 3. **Spits out a bite:** stay neutral; offer a smaller bite next time or go back a step.
-4. **Repeated gagging or vomiting:** stop work on that food and tell the BCBA right away ⚑.
+4. **Gags, coughs, chokes, vomits, sounds wet or gurgly, or has trouble breathing (even once):** this is not a refusal. Stop the trial, remove the food, follow the emergency plan if needed, record it, and tell the BCBA the same day. Do not offer that food again until the BCBA has reviewed it with the family and, if needed, the doctor or feeding team (Teaching procedure step 10) ⚑.
 
 ## Reinforcement
 
@@ -127,7 +136,7 @@ The learner will try and eat new foods chosen with the family, so that their die
 - Home, school, relatives' homes and restaurants
 - Different caregivers using the same plan
 - Family meals, not only teaching sessions
-- Check that learned foods are still eaten at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑
+- Check that learned foods are still eaten at intervals the BCBA sets (for example, 1, 3 and 6 months) ⚑
 
 ## Simplified protocol
 
@@ -156,9 +165,9 @@ The learner tries and eats new foods in small steps, from having the food nearby
 ### If they get it wrong or don't respond
 
 1. No response: show the step again and ask once more.
-2. Says no, cries, pushes away or gags: calmly go back two steps to one they can do, and praise that.
+2. Says no, cries or pushes away: that is a "no". Calmly go back two steps to one they can do, and praise that.
 3. Never force food, hold food at their mouth or keep them at the table until they eat. ⚑
-4. Gags or throws up more than once: stop that food and tell your BCBA right away. ⚑
+4. **Gags, coughs, chokes, throws up, sounds gurgly or has trouble breathing, even once:** this is different from saying no. Stop right away and take the food away. Make sure they are breathing comfortably; follow the emergency plan for choking. Do not go back two steps and keep going. Write down what happened and tell your BCBA the same day. Don't offer that food again until your BCBA says so. ⚑
 
 ### Rewards
 
@@ -174,8 +183,8 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner eats a small 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read 2026-12-10 on PMC: Tanner & Andreone (2015), Davis et al. (2023), Sharp et al. (2019, author manuscript).
-- **Scope:** written for mild to moderate picky eating, matching the sources. Severe selectivity and feeding disorders usually need a feeding team and may involve procedures (such as escape extinction) that this program does not use ⚑. Lalo may want a clearer referral rule.
+- **Scope:** written for mild to moderate picky eating, matching the sources. Severe selectivity and feeding disorders usually need a feeding team and may involve procedures (such as escape extinction) that this program does not use ⚑. The reviewing BCBA may want a clearer referral rule.
 - **Evidence:** one case study (Tanner & Andreone), one small alternating-treatments study (Davis et al.) and one small pilot RCT of parent training (Sharp et al.). The meal-structure advice comes from the MEAL Plan description, which is summarized only briefly in the trial report.
-- Not read: Mueller et al. (2004) JABA 37(2):159–170 (PMC1284491) on blending target foods into preferred foods; Piazza et al. (2002) simultaneous versus sequential presentation [PLACEHOLDER: confirm citation]; Sharp, Burrell & Jaquess (2014) Autism 18(6):712–722 (earlier MEAL Plan pilot).
+- Not read: Mueller et al. (2004) JABA 37(2):159–170 (PMC1284491) on blending target foods into preferred foods; Piazza et al. (2002) simultaneous versus sequential presentation (citation not yet verified); Sharp, Burrell & Jaquess (2014) Autism 18(6):712–722 (earlier MEAL Plan pilot).

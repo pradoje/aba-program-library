@@ -104,16 +104,19 @@ public enum ProtocolDocument {
         }
         if !p.isReviewed {
             body += "<p class=\"pending\">BCBA review pending. This protocol is a draft and has not been approved for clinical use.</p>"
+            if let note = p.pendingDefaultsNote { body += "<p class=\"pending\">\(e(note))</p>" }
         }
         body += "<p class=\"disclaimer\">\(e(p.disclaimer))</p>"
 
         body += section("Summary", paragraph(p.summary))
         body += section("Goal", blocks(p.goal))
+        if let text = p.whenNotToUse { body += section("When not to use this", blocks(text)) }
         body += section("Prerequisites", list(p.prerequisites))
         body += section("Materials", list(p.materials))
         body += section("Teaching procedure", blocks(p.teachingProcedure))
         body += section("Prompting strategy", blocks(p.promptingStrategy))
         body += section("Error correction", blocks(p.errorCorrection))
+        if let text = p.assentAndStopping { body += section("Assent and stopping", blocks(text)) }
         body += section("Reinforcement", blocks(p.reinforcement))
         body += section("Mastery criteria", paragraph(p.masteryCriteria))
         body += section("Generalization", blocks(p.generalization))
@@ -133,6 +136,7 @@ public enum ProtocolDocument {
         body += "<p class=\"meta\">\(e(p.metaLine))</p>"
         if !p.isReviewed {
             body += "<p class=\"pending\">BCBA review pending. This protocol is a draft and has not been approved for clinical use.</p>"
+            if let note = p.pendingDefaultsNote { body += "<p class=\"pending\">\(e(note))</p>" }
         }
         body += "<p class=\"disclaimer\">\(e(p.disclaimer)) Ask your BCBA before changing any step.</p>"
         for part in p.simplifiedParts {
@@ -147,15 +151,18 @@ public enum ProtocolDocument {
     private static func references(_ p: Program) -> String {
         p.sources.map { s -> String in
             let a = s.apaParts
-            return "<p class=\"ref\">\(e(a.lead))<em>\(e(a.journal))\(e(a.volume))</em>\(e(a.tail))</p>"
+            var ref = "<p class=\"ref\">\(e(a.lead))<em>\(e(a.journal))\(e(a.volume))</em>\(e(a.tail))</p>"
+            if let evidence = s.evidenceLine { ref += "<p class=\"evidence\">Evidence: \(e(evidence))</p>" }
+            return ref
         }.joined()
     }
 
     private static func footer(_ p: Program, date: String, note: String? = nil) -> String {
         var body = ""
-        body += "<p class=\"footer\">Reviewed by \(InlineMarkdown.html(p.reviewedBy)) · Date \(InlineMarkdown.html(p.reviewedDate)) · Version \(e(p.version)) · Exported \(e(date))<br>"
+        body += "<p class=\"footer\">Review status: \(e(p.reviewStatusLine)) Exported \(e(date)).<br>"
         if let note { body += "\(e(note)) " }
-        body += "Original summary of published research. No article text is reproduced. \(e(Program.supervisionDisclaimer))</p>"
+        body += "Original summary of published research. No article text is reproduced. \(e(Program.supervisionDisclaimer))<br>"
+        body += "How to credit: \(e(LibrarySettings.creditText))</p>"
         return body
     }
 
@@ -206,6 +213,7 @@ public enum ProtocolDocument {
     code { font-family: Menlo, monospace; font-size: 9pt; }
     mark { background: #FFF3B0; }
     .ref { padding-left: 18pt; text-indent: -18pt; }
+    .evidence { padding-left: 18pt; font-size: 9pt; color: #555; }
     .program { page-break-before: always; }
     .contents li { margin-bottom: 4pt; }
     .footer { margin-top: 14pt; padding-top: 6pt; border-top: 1px solid #ccc; font-size: 8.5pt; color: #555; }

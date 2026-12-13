@@ -25,7 +25,7 @@ materials:
 - A table with a cover (cloth or cardboard) for the early teaching steps
 - Preferred items for reinforcement
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: each teaching step, 6 of 6 directions correct with correct repeating for 2 sessions in a row; final skill, at least 80% of new two-step directions done right on the first try (Vosters & Luczynski, 2020)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: the final skill is at least 80% of new two-step directions done right, with each action scored in order, on the first try (Vosters & Luczynski, 2020, reported 85–97%). Repeating the direction aloud is a strategy the learner may use, not a scored requirement; for learners using the rehearsal steps below, each teaching step can move on after 6 of 6 directions done right for 2 sessions in a row."
 targets:
 - Two related steps ("Get your cup and put it in the sink")
 - Two unrelated steps ("Bring me the book; put the spoon in the bag")
@@ -57,9 +57,10 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/25729507/"
   role: Review
   summary: A practice paper that draws on the research to give five recommendations for teaching listener skills. Make sure the learner is attending to the instruction and the materials. Remove accidental cues such as glances, hand position and voice tone. Teach several targets mixed together from the start (not one at a time), use short instructions, rotate positions evenly, and pick wrong choices that differ in the key feature. Choose a prompt that can be faded, and give better rewards for unprompted answers. Finally, check for and fix faulty stimulus control (such as position bias or answering before the instruction ends).
+release: backlog
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -71,9 +72,13 @@ The learner will complete two- and three-step directions in the order given, inc
 
 ## Teaching procedure
 
-Teaching follows four steps from Vosters and Luczynski (2020). Use objects the learner can name and find. Use different objects in teaching than in testing. Sessions have 6 directions.
+**What is scored:** the actions, in order. For each direction record whether the first action was right, whether the second was right, and whether they were in the right order. A learner who does both actions correctly without repeating the direction aloud has met the goal.
 
-1. **Test first.** Give new two-step directions (e.g., "Pick up the crayon; put the grapes in the bag") with objects in another room, and ask the learner to repeat the direction once before going. Record first-try success.
+**Let the learner choose a memory support** ⚑. Offer, and let the learner use, any that helps: saying the direction to themselves (the rehearsal steps below), a picture for each step, a short written checklist, or asking "Say it again?" A request to repeat is always honored and is not an error. Record which support was used.
+
+The rehearsal steps below come from Vosters and Luczynski (2020), for learners who choose or benefit from repeating aloud. Use objects the learner can name and find. Use different objects in teaching than in testing. Sessions have 6 directions.
+
+1. **Test first.** Give new two-step directions (e.g., "Pick up the crayon; put the grapes in the bag") with objects in another room. Record each action and its order on the first try. In the study, the learner was asked to repeat the direction once before going.
 2. **Step 1: one action, three objects.** At a table, cover the objects. Say "Hand me ___, ___ and ___." Point to the learner throughout a 10-s wait to prompt them to keep repeating it out loud. Then uncover the objects.
 3. **Step 2: one action, two objects** ("Put the doll under the bridge"), same 10-s wait while repeating.
 4. **Step 3: two actions,** given together, with a 15-s wait while repeating. Teach the learner to keep repeating after the cover comes off.
@@ -89,8 +94,8 @@ Teaching follows four steps from Vosters and Luczynski (2020). Use objects the l
 
 ## Error correction
 
-- If repeating stops for more than 3 s or the words are wrong, start the trial again with the same direction (up to 8 restarts) (Vosters & Luczynski, 2020).
-- If the repeating is right but the action is wrong, give no reward and go to the next direction.
+- During rehearsal practice only: if repeating stops for more than 3 s or the words are wrong, start the trial again with the same direction (up to 8 restarts) (Vosters & Luczynski, 2020).
+- If an action is wrong or out of order, give no reward and go to the next direction. If the learner asks to hear the direction again, say it again; that is not an error.
 
 ## Reinforcement
 
@@ -118,19 +123,22 @@ The learner follows 2- and 3-step directions in order ("Get your cup and put it 
 
 ### Steps
 
-1. Give the direction. The learner repeats it out loud, and keeps repeating while they wait. Point to them during the wait to remind them to keep repeating.
+What counts is doing the actions in the right order. Repeating out loud is one way to remember; pictures, a short checklist or asking "Say it again?" are fine too. Always say it again when they ask.
+
+1. Give the direction. If your BCBA is using the repeating steps, the learner repeats it out loud and keeps repeating while they wait. Point to them during the wait to remind them.
 2. **Step 1:** at the table, cover 3 objects. Say "Hand me the ___, ___ and ___." Wait 10 seconds while they repeat. Then uncover and they hand them over.
 3. **Step 2:** one action, two objects ("Put the doll under the bridge"). Same 10-second wait while they repeat.
 4. **Step 3:** two actions given together. Wait 15 seconds while they repeat, then they do both.
 5. **Step 4:** two actions done one at a time. They repeat through a 15-second wait, do the first, keep repeating through another 15 seconds, then do the second.
 6. Test new 2-step directions with objects in another room, then at home or school.
-7. Don't show them how to do it. They learn by repeating the direction to themselves. ⚑
+7. Don't show them how to do it. ⚑
+8. For each direction, write down: first action right? second action right? in order? and which help they used (repeating, pictures, checklist, asked to hear it again).
 
 ### If they get it wrong or don't respond
 
-1. Stops repeating for more than 3 seconds, or says it wrong: start the same direction again (up to 8 times).
+1. Repeating practice only: stops repeating for more than 3 seconds, or says it wrong: start the same direction again (up to 8 times).
 2. Can't repeat the whole thing: practice the parts first, then the whole.
-3. Repeats right but does the wrong action: no reward, go to the next direction.
+3. Wrong action or wrong order: no reward, go to the next direction.
 
 ### Rewards
 
@@ -138,12 +146,12 @@ The learner follows 2- and 3-step directions in order ("Get your cup and put it 
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets all 6 right for 2 sessions at a step, and later follows about 80% of new 2-step directions on the first try.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does the actions of about 80% of new 2-step directions in the right order on the first try. Repeating out loud is not required.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Vosters & Luczynski (2020) via BACB journal access (Wiley); Grow & LeBlanc (2013) on PMC (open access).
 - One study, three children; one child needed a separate echoic program before step 3 (60 sessions). Three-step directions were not tested.

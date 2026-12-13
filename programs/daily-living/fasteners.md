@@ -30,7 +30,7 @@ materials:
 - Timer and counter if timed practice is used
 - Data sheet (step-by-step task analysis, or count per minute), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: every step of the fastener independent on 3 consecutive opportunities (Slocum & Tiger, 2011) on the learner's own clothing, and fast enough for daily use, for example a shirt buttoned in about the time a peer takes ⚑ (Vascelli et al., 2020 set aims from peers' speed)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: every step of the fastener independent on 3 consecutive opportunities (Slocum & Tiger, 2011) on the learner's own clothing, and fast enough for daily use, for example a shirt buttoned in about the time a peer takes ⚑ (Vascelli et al., 2020 set aims from peers' speed)."
 targets:
 - Open and close hook-and-loop straps on shoes
 - Open and close snaps
@@ -79,9 +79,10 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/21941385/"
   role: Primary study
   summary: Seven autistic children and teens learned 8-step building chains by forward chaining with most-to-least prompts and a stronger prompt after two errors in a row. After the step being taught, the teacher guided the child through the rest, did the rest while the child watched, or stopped. All worked; guiding through the rest usually needed the fewest trials, stopping took the least total time, and one child learned the later steps just by watching.
+release: backlog
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -98,8 +99,8 @@ The learner will open and close the fasteners on their own clothes and shoes (st
 3. **Baseline.** On the learner's own clothing, say "Button your shirt" (or the fastener) and record which steps they do with no help and, for buttons, how many they finish in a minute (Vascelli et al., 2020).
 4. **Start on a practice board or large version if needed** ⚑, with the fastener in front of the learner at the table, then move to the garment on a lap or table, then to the garment the learner is wearing. Watching their own hands is harder when the fastener is on their own body ⚑.
 5. **Choose a chaining method** ⚑. Forward and backward chaining were about equally fast in Slocum & Tiger (2011). Backward chaining suits buttoning and zipping: you do the early steps, the learner does the last pull and sees the result. Guide the learner through untaught steps so the fastener ends up closed (Bancroft et al., 2011) ⚑.
-6. **Find and practice the hard movement** if the learner knows the steps but is slow or gives up ⚑. Watch which step stalls, name the hand movement behind it (pinching, pushing through, pulling a tab), and practice it on its own as a short timed game a few times a day: Vascelli et al. (2020) had the learner pick up coins from a table edge and push coins into a piggy-bank slot in 15-s bursts, with goals set from how fast peers did them. Then try the fastener again. Check with an occupational therapist where one is involved ⚑.
-7. **Use clothing and setup that help at first** ⚑: bigger buttons, a ring or loop on the zipper pull, two-colored or thicker laces, the garment laid flat on a table.
+6. **Find and practice the hard movement** if the learner knows the steps but is slow or gives up ⚑. Watch which step stalls, name the hand movement behind it (pinching, pushing through, pulling a tab), and practice it on its own as a short timed game a few times a day: Vascelli et al. (2020) had the learner pick up coins from a table edge and push coins into a piggy-bank slot in 15-s bursts, with goals set from how fast peers did them. Then try the fastener again. Faster movement drills do not prove better dressing: after each block of practice games, check transfer on an actual clothing fastener (the learner's own shirt, coat or shoes) and judge progress by that check, not by the game counts. Check with an occupational therapist where one is involved ⚑.
+7. **Use clothing and setup that help** ⚑: bigger buttons, a ring or larger tab on the zipper pull, two-colored or thicker laces, the garment laid flat on a table. Adapted closures (magnetic or hook-and-loop closures, elastic or no-tie laces, pull-on clothing) are a valid long-term choice, not only a step on the way, when they better serve the learner's daily goal. The learner, family and BCBA (with an occupational therapist where involved) decide which fasteners are worth teaching.
 8. **Teach in short daily sessions plus natural times** (getting dressed, putting on a coat for recess, packing a backpack) ⚑.
 9. **Move toward real speed.** Once the steps are independent, check how long a fastener takes in daily life; Vascelli et al. (2020) measured buttons per minute and set goals from peers ⚑.
 10. **Review data every few sessions** and adjust the step size, prompt, practice game or reinforcer for any step that is not improving ⚑.
@@ -134,7 +135,7 @@ On timed practice games, show the movement once and guide it if needed until it 
 - Fastening while wearing the garment, standing and sitting
 - Home, school or clinic, and community (coat at the park, shoes at the gym)
 - Different caregivers using the same steps
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑
+- Maintenance probes at intervals the BCBA sets (for example, 1, 3 and 6 months) ⚑
 
 ## Simplified protocol
 
@@ -146,6 +147,7 @@ The learner opens and closes the fasteners on their own clothes and shoes: strap
 
 - The learner's own clothes or shoes with the fastener you are teaching
 - Practice board or big buttons or zipper, if your BCBA uses one ⚑
+- Bigger zipper tabs or adapted closures (magnetic, hook-and-loop, no-tie laces), if the family and BCBA chose them
 - Coins and a piggy bank or small blocks, and a timer, if there are practice games
 - Your BCBA's written step list
 - Data sheet, praise and a reward
@@ -156,7 +158,7 @@ The learner opens and closes the fasteners on their own clothes and shoes: strap
 2. Say "Button your shirt" (or "Zip your coat"). Your BCBA will tell you which step you are teaching; often it is the last one (like pulling the button through), and you help with the earlier steps.
 3. On the step you are teaching, give the help your BCBA chose: guide their hands at first, then use less touch, then just point or show. Stand or sit beside them, facing the same way, when you show. ⚑
 4. Praise right away when they do the step.
-5. If you have practice games (like picking up coins or pushing coins into a piggy bank), run each one for the time your BCBA says, count only correct ones, then praise and show the right way once. ⚑
+5. If you have practice games (like picking up coins or pushing coins into a piggy bank), run each one for the time your BCBA says, count only correct ones, then praise and show the right way once. Afterward, always try a real fastener on their own clothes and write down how it went; that is the check that counts. ⚑
 6. Give the reward when the fastener is done.
 7. Write down each step (on their own, or what help you gave) and any game counts.
 
@@ -180,8 +182,8 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does the fast
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read 2026-12-10 on PMC: Vascelli et al. (2020), Slocum & Tiger (2011), Bancroft et al. (2011).
 - **Evidence gap:** The only fastener study read is Vascelli et al. (2020), one adolescent with intellectual disability, buttoning only, before-and-after design. No study on zippers, snaps, belts or shoelaces could be read. The chaining studies used movement sequences and building toys. The fastener order, practice boards, larger fasteners and side-by-side modeling are common practice, not from the sources ⚑.
 - **Shoelaces:** consider moving shoe tying to its own program or making it optional; studies suggest it is often hard and slow to teach.
-- Not read (full text not reachable with lalo's access: Taylor & Francis Developmental Neurorehabilitation, or no full text found): Rayner (2011) Dev Neurorehabil 14(6):339–347, 10.3109/17518423.2011.606508 (shoelace knot; video prompting helped some, but backward chaining with a live model worked best); Richard & Noell (2019) Dev Neurorehabil 22(8):509–515, 10.1080/17518423.2018.1518349 (shoe tying with video prompt-models and backward chaining; an open LSU thesis version exists but the host is blocked from this session); a 2016 study on video prompting for shoe tying with students with autism and moderate to severe intellectual disability [PLACEHOLDER: confirm authors and journal]; Norman et al. (2001) zipping with video prompting and time delay [PLACEHOLDER: confirm citation, cited in Wertalik & Kubina 2017].
+- Not read (full text not reachable with the reviewing BCBA's access: Taylor & Francis Developmental Neurorehabilitation, or no full text found): Rayner (2011) Dev Neurorehabil 14(6):339–347, 10.3109/17518423.2011.606508 (shoelace knot; video prompting helped some, but backward chaining with a live model worked best); Richard & Noell (2019) Dev Neurorehabil 22(8):509–515, 10.1080/17518423.2018.1518349 (shoe tying with video prompt-models and backward chaining; an open LSU thesis version exists but the host is blocked from this session); a 2016 study on video prompting for shoe tying with students with autism and moderate to severe intellectual disability (authors and journal not yet verified); Norman et al. (2001) zipping with video prompting and time delay (citation not yet verified, cited in Wertalik & Kubina 2017).

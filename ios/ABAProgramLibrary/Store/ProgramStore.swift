@@ -11,6 +11,10 @@ import ProgramKit
 final class ProgramStore {
     private(set) var programs: [Program] = []
     private(set) var contentVersion = ""
+    /// BCBA reviewers (from reviewers.yml), for the About screen.
+    private(set) var reviewers: [Reviewer] = []
+    /// Public/private repository setting and licence texts, for the About screen.
+    private(set) var library: LibrarySettings = .unknown
     private(set) var origin: ProgramIndexOrigin = .bundled
     private(set) var loadError: String?
     private(set) var savedIDs: Set<String> = []
@@ -51,8 +55,17 @@ final class ProgramStore {
     private func apply(_ index: ProgramIndex, origin: ProgramIndexOrigin) {
         programs = index.programs
         contentVersion = index.contentVersion
+        reviewers = index.reviewers
+        library = index.library
         self.origin = origin
         loadError = nil
+        // Saved and Report lists drop programs this content doesn't show (for example ones moved
+        // back to the backlog), quietly.
+        let known = Set(index.programs.map(\.id))
+        favorites.retain(only: known)
+        report.retain(only: known)
+        savedIDs = favorites.ids
+        reportIDs = report.ids
     }
 
     func checkForUpdates() async {
@@ -123,7 +136,16 @@ extension ProgramStore {
         return store
     }
 
+    /// The first bundled program, or a small stand-in when the bundle has none (a release build
+    /// before any program is reviewed), so previews never crash.
     static var previewProgram: Program {
-        preview.programs.first { $0.id == "prog-prepositions-001" } ?? preview.programs[0]
+        preview.programs.first { $0.id == "prog-requesting-favorite-items-001" } ?? preview.programs.first ?? placeholderProgram
     }
+
+    private static let placeholderProgram = Program(
+        id: "preview", title: "Preview program", slug: "preview", domain: .language, subsection: "Preview",
+        skillType: ["Preview"], summary: "Shown only in Xcode previews.", prerequisites: ["None"], materials: ["None"],
+        masteryCriteria: "Set by the supervising BCBA.", targets: ["Example"], sources: [], status: .draft,
+        reviewedBy: "pending", reviewedDate: "pending", version: "0.1", goal: "Preview.", teachingProcedure: "1. Preview.",
+        promptingStrategy: "Preview.", errorCorrection: "Preview.", reinforcement: "Preview.", generalization: "- Preview.")
 }

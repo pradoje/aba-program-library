@@ -1,21 +1,27 @@
 #!/usr/bin/env node
 // Builds programs.json, the single file the iOS app (and later the website) reads.
 //
-//   node scripts/build-index.js                      reviewed programs only -> dist/programs.json
-//   node scripts/build-index.js --include-drafts     also include status: draft programs
+//   (default output: dist/programs.json)
+//   node scripts/build-index.js                      launch programs a BCBA has reviewed (App Store build)
+//   node scripts/build-index.js --include-drafts     launch programs in any review status (development)
+//   node scripts/build-index.js --include-backlog    every program, backlog too (local checks only;
+//                                                    never used by CI, deploys or the app)
 //   node scripts/build-index.js --out <file>         write somewhere else
 //   node scripts/build-index.js --check              fail if <out> is not up to date (for CI)
 //
+// Which programs are included is decided in one place, loadPrograms() in scripts/lib/programs.js.
 // npm run build:index:ios writes the copy bundled in the app
-// (ios/ABAProgramLibrary/Resources/programs.json). It includes drafts for now,
-// because no program is reviewed yet; the app marks them "BCBA review pending".
-// Before an App Store release, rebuild it without --include-drafts.
+// (ios/ABAProgramLibrary/Resources/programs.json). It includes launch drafts for now, so the
+// development app can show them, marked "BCBA review pending". For an App Store release, build it
+// with npm run build:index:ios:release (launch + reviewed only).
 //
 // Output:
 //   {
 //     "formatVersion": 1,              bump only when the app must change to read the file
 //     "contentVersion": "3f2a9c...",   hash of the programs; changes whenever any content changes
-//     "programs": [ ...front matter fields..., goal, teachingProcedure, promptingStrategy,
+//     "reviewers": [ {name, credential, certifyingBody, certificationNumber} ]   from reviewers.yml
+//     "programs": [ ...front matter fields..., reviewer (reviewed programs only: the
+//                   reviewers.yml entry matching reviewedBy), goal, teachingProcedure, promptingStrategy,
 //                   errorCorrection, reinforcement, generalization,
 //                   simplifiedProtocol (optional: plain-language version, "### " parts) ]
 //   }
@@ -25,19 +31,28 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { join, dirname, relative } from "node:path";
 import { createHash } from "node:crypto";
-import { ROOT, loadPrograms } from "./lib/programs.js";
+import { ROOT, loadPrograms, loadPublicReviewers } from "./lib/programs.js";
+import { loadLibrarySettings, libraryIndexBlock } from "./lib/library.js";
 
 const FORMAT_VERSION = 1;
 
 const args = process.argv.slice(2);
 const INCLUDE_DRAFTS = args.includes("--include-drafts");
+const INCLUDE_BACKLOG = args.includes("--include-backlog");
 const CHECK = args.includes("--check");
 const outIndex = args.indexOf("--out");
 const OUT = outIndex >= 0 ? join(process.cwd(), args[outIndex + 1]) : join(ROOT, "dist/programs.json");
 
-const programs = loadPrograms({ includeDrafts: INCLUDE_DRAFTS });
+const programs = loadPrograms({ includeDrafts: INCLUDE_DRAFTS, includeBacklog: INCLUDE_BACKLOG });
 const contentVersion = createHash("sha256").update(JSON.stringify(programs)).digest("hex").slice(0, 12);
-const json = JSON.stringify({ formatVersion: FORMAT_VERSION, contentVersion, programs }, null, 2) + "\n";
+// SITE_CONTACT_EMAIL is a website setting; the app's address is AppConfig.contactEmail.
+const { settings, errors } = loadLibrarySettings(ROOT, {});
+if (errors.length) {
+  console.error(errors.join("\n"));
+  process.exit(1);
+}
+const library = libraryIndexBlock(ROOT, settings);
+const json = JSON.stringify({ formatVersion: FORMAT_VERSION, contentVersion, reviewers: loadPublicReviewers(), library, programs }, null, 2) + "\n";
 
 if (CHECK) {
   let current = "";

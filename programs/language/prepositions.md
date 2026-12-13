@@ -35,7 +35,7 @@ materials:
 - Data sheet (trial-by-trial and probe), pen or app
 - Reinforcers identified by a recent preference assessment
 - "Optional: photos or picture scenes of each relation for later generalization"
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 89% (8 of 9) independent correct in 2 consecutive 9-trial blocks for each taught combination (Pauwels et al., 2015), then untaught matrix cells probed; a relation counts as generalized when used correctly with a new instructor, a new setting and new item positions (McGee et al., 1985 checked all three in free play)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review, with comprehension (listener: placing the object) and production (tact: saying where it is) scored and reported separately: in a 3 × 3 matrix with 3 taught cells, a 9-trial block presents each taught cell 3 times in mixed order. The criterion is at least 8 of 9 independent correct per block (so at most 1 error in the block, which also means every taught cell is at least 2 of 3), in 2 consecutive blocks, for listener blocks and tact blocks separately (Pauwels et al., 2015, used 8 of 9 in two consecutive blocks). Untaught cells: each probed 2 times in each mode, with the BCBA setting how many of those count as generalized. A relation counts as generalized when used correctly with a new instructor, a new setting and new item positions (McGee et al., 1985, checked all three in free play)."
 targets:
 - in
 - "on"
@@ -85,9 +85,10 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/27150389/"
   role: Primary study
   summary: "Five children with autism (ages 4 to 10) were taught with five ways of handling errors. Only one child (age 4) worked on prepositions in pictures, such as a toy under a table. No feedback alone never led to mastery. Showing the answer without asking for a repeat worked for most children, but not for the prepositions learner, who rarely repeated it. He learned fastest when he had to repeat the model (once, or three times). Children's preferred method was often not the fastest one."
+release: backlog
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -107,10 +108,10 @@ The learner will (a) follow spoken directions that name a spatial relation and (
 6. **Prompt as needed** following the prompting strategy below, fading over sessions.
 7. **Reinforce** correct responses right away, with stronger reinforcement for independent responses than prompted ones ⚑.
 8. **Correct errors** using the error-correction procedure below.
-9. **Mix trials.** Rotate prepositions, objects and listener/tact trials so the same answer never repeats in a predictable pattern; intersperse mastered tasks.
+9. **Mix trials.** Rotate prepositions, objects and listener/tact trials so the same answer never repeats in a predictable pattern; intersperse mastered tasks. Record listener and tact trials on separate rows: understanding (placing the object) and saying where it is are separate skills and are scored separately.
 10. **Probe untaught cells** after the taught set reaches mastery. If untaught combinations are correct, recombinative generalization has occurred. If not, teach additional cells that share objects or prepositions with taught ones (an "overlapping" set) and probe again. Before each probe session, check that every taught combination is still correct and reteach any that slipped. Some learners need many more teaching rounds than others (one learner in Pauwels et al., 2015 needed about 130 sessions).
 11. **Add relations** one at a time (e.g., *next to*, *behind*, *in front of*, *between*) once the first set is mastered.
-12. **Incidental teaching** (McGee et al., 1985). Put preferred toys and snacks in clear containers on low shelves, each placed in a target relation to a box (in, on, under, next to, behind, in front of). When the learner asks for or points to one, ask "Where is the ___?" before giving it. If the learner names the place correctly, give the item right away with specific praise ("Great, you said the car is under the box!"). If not, prompt ("Say, 'The car is under the box'") and give the item when they repeat it. Then put the item back somewhere new. Start with short answers and ask for longer ones as the learner progresses ⚑. McGee et al. (1985) found this taught as fast as desk teaching and carried over better.
+12. **Incidental teaching** (adapted from McGee et al., 1985). Put preferred toys and snacks in clear containers on low shelves, each placed in a target relation to a box (in, on, under, next to, behind, in front of). When the learner asks for or points to one, the request is clear, so it is honored: you may ask once, playfully, "Where is the ___?" and give the item whether or not they answer. If they name the place, add specific praise ("You said the car is under the box!"); if not, say it yourself as you hand it over ("It was under the box!"). Score answers here as production probes. McGee et al. (1985) asked before giving the item and gave it after a correct or prompted answer; that is the study procedure, described in Sources. Then put the item back somewhere new. Start with short answers and ask for longer ones as the learner progresses ⚑. McGee et al. (1985) found this taught as fast as desk teaching and carried over better.
 
 ## Prompting strategy
 
@@ -158,7 +159,7 @@ If errors persist across sessions, the BCBA can compare a few options with this 
 - Include body-relative relations (e.g., "Stand behind the chair")
 - Natural-environment and incidental teaching during play and routines (McGee et al., 1985)
 - Picture scenes and books once 3-D relations are mastered
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 2, 4 and 8 weeks] ⚑
+- Maintenance probes at intervals the BCBA sets (for example, 2, 4 and 8 weeks) ⚑
 
 ## Simplified protocol
 
@@ -185,10 +186,10 @@ The learner follows directions with place words ("Put the ball **on** the box") 
    - Say "Ball…" after 2 seconds.
    - No help.
    Go back a step after 2 mistakes in a row or 3 in a block.
-5. For listening, guide their hand, then show them, then point, then no help. ⚑
-6. Mix place words, objects, and listening and talking tries. Add easy tasks they know.
+5. For listening: point, then show them, then guide their hand only if they are OK with touch, then fade back to no help. ⚑
+6. Mix place words, objects, and listening and talking tries. Add easy tasks they know. Write listening and talking on separate lines.
 7. When the taught pairs are learned, test the untaught ones without help.
-8. Play version: put favorite toys in clear containers in, on, under or next to a box. When they ask for one, ask "Where is the car?" first. Right answer: give it right away. Wrong: "Say 'The car is under the box,'" then give it.
+8. Play version: put favorite toys in clear containers in, on, under or next to a box. When they ask for one, give it. You can ask "Where is the car?" once, but give it either way. If they say it, praise. If not, say "It was under the box!" as you hand it over.
 
 ### If they get it wrong or don't respond
 
@@ -206,13 +207,13 @@ The learner follows directions with place words ("Put the ball **on** the box") 
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when taught pairs are 8 of 9 right on their own for 2 blocks, untaught pairs are right, and it works with a new adult and place.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when taught pairs are at least 8 of 9 right on their own in 2 blocks in a row, counted separately for placing ("Put it under") and for saying ("Where is it?"), untaught pairs are right, and it works with a new adult and place.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
-- **Verification note:** All authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Full text read 2026-12-08 (open access on PMC):** McGee et al. (1985, PMC1307984, scanned PDF) and Pauwels et al. (2015, PMC4883563). The tact prompt steps, block rules, mastery suggestion, matrix sequence and incidental-teaching steps now come from those papers. **Kodak et al. (2016) full text read 2026-12-08 through lalo's BACB journal access (nothing saved):** only 1 of its 5 participants worked on prepositions, so this program uses it for error correction only. Its other details (9-trial sessions, 20-s reinforcer access, mastery at 2 sessions ≥89%, and switching to praise only for prompted answers once unprompted answers reached 40% for 2 sessions) match the Pauwels mastery rule already used here. Listener prompting is still from common practice ⚑.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- **Verification note:** All authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Full text read 2026-12-08 (open access on PMC):** McGee et al. (1985, PMC1307984, scanned PDF) and Pauwels et al. (2015, PMC4883563). The tact prompt steps, block rules, mastery suggestion, matrix sequence and incidental-teaching steps now come from those papers. **Kodak et al. (2016) full text read 2026-12-08 through the reviewing BCBA's BACB journal access (nothing saved):** only 1 of its 5 participants worked on prepositions, so this program uses it for error correction only. Its other details (9-trial sessions, 20-s reinforcer access, mastery at 2 sessions ≥89%, and switching to praise only for prompted answers once unprompted answers reached 40% for 2 sessions) match the Pauwels mastery rule already used here. Listener prompting is still from common practice ⚑.
 - Pauwels et al. worked with teens and young adults; McGee et al. with children 6–11. Neither tested listener (placing) responses.
 - **Additional reading, not cited in the protocol (candidate replication):** Lee, G. T., Sun, Y., Xu, S., & Kang, K. (2025). Using matrix training to promote recombinative generalization by children on the autism spectrum in China. *Journal of Applied Behavior Analysis, 58*(4), 794–804. https://doi.org/10.1002/jaba.70025

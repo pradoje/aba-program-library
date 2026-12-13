@@ -34,7 +34,7 @@ targets:
 - "Answer \"What's your phone number?\" or \"What's your mom's phone number?\""
 - Hand an ID card to a helper when asked "What's your name?" or "Are you lost?" ⚑
 - Answer the questions when asked by an unfamiliar helper (store worker, police officer) ⚑
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: the learner answers each question correctly within 3 seconds with no help on 100% of trials for 3 sessions in a row (Aguirre et al., 2019 used 100% across 3 sessions), with questions in mixed order, and then with at least 2 unfamiliar adults."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: in role-plays with practice (dummy) details, the learner (1) picks an appropriate helper (for example, a store worker at the register or a uniformed officer, not a random shopper), and (2) shares only the details that helper needs, by speaking, showing an ID card or selecting a device message, correctly with no help on 100% of trials for 3 sessions in a row (Aguirre et al., 2019, used 100% across 3 sessions for spoken answers), in mixed order, then with at least 2 unfamiliar adults playing helpers. Time to answer is recorded separately and is not a pass mark; the response window is set by how the learner communicates."
 sources:
 - authors: Aguirre, A. A., LeBlanc, L. A., Reavis, A., Shillingsburg, A. M., Delfs, C. H., Miltenberger, C. A., & Symer, K. B.
   year: 2019
@@ -75,9 +75,10 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/36465597/"
   role: Review
   summary: A review of safety-skills research. Being able to say the right thing does not mean the child will do it in a real situation, so skills should be tested in realistic situations; generalization needs planning (several people and places), and maintenance checks should continue past 3 months.
+release: backlog
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -89,15 +90,17 @@ The learner will tell (or show, on an ID card) their name, a caregiver's name, t
 
 ## Teaching procedure
 
-1. **Confirm the information with the family** ⚑, and decide which phone number to teach. Keep the information private: do not put it in shared notes or data sheets that others can see ⚑.
-2. **Choose spoken answers or an ID card** ⚑. Learners who do not yet answer questions can learn to hand over an ID card or point to an ID bracelet when asked "What's your name?" or "Are you lost?" The family decides what the card shows ⚑.
-3. **Baseline.** Ask each question in mixed order and wait 3 seconds. Answer with a neutral phrase such as "Let's try another" whatever the answer. Mix in easy tasks the learner already knows and reward those (Aguirre et al., 2019).
+1. **Confirm the information with the family** ⚑, and decide which phone number to teach. Keep the information private: do not put it in shared notes or data sheets that others can see ⚑. **Practice with dummy data** first and in any shared material: a practice ID card and device page with made-up details ("Sam Lee, 555-0100"). Use the real details only in private practice with the family.
+2. **Choose spoken answers, an ID card or a device message** ⚑. Learners who do not yet answer questions can learn to hand over an ID card, point to an ID bracelet, or select a device message when asked "What's your name?" or "Are you lost?" The family decides what the card shows ⚑.
+   **When to keep the card private:** the card stays in a pocket or bag and is shown only to a helper when the learner is lost or a trusted adult says to; not to other shoppers, people online, or anyone who asks with no safety reason.
+   **Set the response window by mode.** The 3 seconds below is for spoken answers. Finding a card in a pocket or a message on a device takes longer; the BCBA sets a window from how long the learner takes with a familiar item. Record time separately; a slow but correct answer is correct.
+3. **Baseline.** Ask each question in mixed order and wait for the learner's response window (3 seconds for speech). Answer with a neutral phrase such as "Let's try another" whatever the answer. Mix in easy tasks the learner already knows and reward those (Aguirre et al., 2019).
 4. **Start with questions that don't share words** (Aguirre et al., 2019). "What's your name?" and "Where do you live?" are easy to tell apart; "What's your name?" and "What's your mom's name?" share words and are harder. Teach one or two clearly different questions first, then add the similar ones.
 5. **Teach with an echoic prompt and a prompt delay** (Aguirre et al., 2019). In the first session, ask the question and right away say the answer for the learner to repeat. From then on, wait 3 seconds. A correct answer without help gets praise and a preferred item; after an error or no answer, ask again and say the answer right away; a repeated answer gets praise only.
 6. **Break long answers into parts** ⚑. Teach a street address or phone number in chunks (house number, then street; three digits, then three, then four), then chain the chunks together.
 7. **Watch for mixed-up answers** (Aguirre et al., 2019). If the learner gives the answer to a similar question (says their own name when asked for mom's name), present those two questions more often in the same session, or have the learner repeat the key word ("Mom's name?") before answering ⚑. A picture prompt can help (Aguirre et al., 2019).
 8. **Mix questions and add new askers** ⚑: different family members, then less familiar adults, then a person playing a store worker or police officer.
-9. **Practice in a realistic situation** (Baruni & Miltenberger, 2022). Once answers are solid, run a role-play of being lost: the learner asks for help (see Getting lost), then answers the helper's questions.
+9. **Practice in a realistic situation** (Baruni & Miltenberger, 2022). Once answers are solid, run a planned role-play of being lost: the learner finds an appropriate helper (a worker at the register, someone in a uniform or name badge) and asks for help (see Getting lost), then shares only what that helper needs (their name and a caregiver's number, not their full address unless asked by police or the worker helping them). Use dummy details.
 10. **Keep practicing** (Aguirre et al., 2019 found these answers can fade). Ask a few questions in daily routines and update the answers when the family moves or changes numbers ⚑.
 
 ## Prompting strategy
@@ -109,7 +112,7 @@ The learner will tell (or show, on an ID card) their name, a caregiver's name, t
 
 ## Error correction
 
-1. **Wrong answer or no answer within 3 seconds:** ask the question again and say the answer right away; praise when they repeat it (Aguirre et al., 2019).
+1. **Wrong answer or no answer within the response window:** ask the question again and say the answer right away; praise when they repeat it (Aguirre et al., 2019).
 2. **Gives the answer to a similar question:** present the two questions back to back several times, and consider having the learner repeat the key word first ⚑.
 3. **Leaves out a part (street name, last 4 digits):** go back to teaching that chunk alone, then chain again.
 
@@ -124,7 +127,7 @@ The learner will tell (or show, on an ID card) their name, a caregiver's name, t
 - Different askers, including unfamiliar adults and people in uniform ⚑
 - Different places (home, clinic, store, park)
 - In role-plays of being lost (Baruni & Miltenberger, 2022)
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑
+- Maintenance probes at intervals the BCBA sets (for example, 1, 3 and 6 months) ⚑
 
 ## Simplified protocol
 
@@ -135,7 +138,8 @@ The learner tells a helper their name, their parent's name, their address and a 
 ### Get ready
 
 - The learner's information from the family (keep it private) ⚑
-- ID card, if your BCBA chose one
+- A practice ID card or device page with made-up details, for practice where others can see
+- Their real ID card, if your BCBA chose one. It stays in their pocket or bag, and is shown only to a helper when lost.
 - Rewards
 - Data sheet
 
@@ -143,11 +147,12 @@ The learner tells a helper their name, their parent's name, their address and a 
 
 1. Ask one question, like "What's your name?"
 2. At first, say the answer right away so the learner can repeat it. Praise when they do.
-3. After the first session, wait 3 seconds before helping.
+3. After the first session, wait before helping: about 3 seconds for talking, longer for getting out a card or finding it on a device. Write down if they were right, and separately if they were slow.
 4. If they answer on their own, give big praise and a reward.
 5. If they don't answer or get it wrong, ask again and say the answer right away. Praise when they repeat it.
 6. Teach long answers in pieces, like the house number first, then the street name.
 7. Mix the questions up. Later, have other people ask.
+   Practice the whole thing in role-play: they pick a good helper (a worker at the register, someone in uniform), and tell or show only what that helper needs (name and a phone number).
 8. Write down which questions they answered on their own.
 
 ### If they get it wrong or don't respond
@@ -163,13 +168,13 @@ The learner tells a helper their name, their parent's name, their address and a 
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner answers every question correctly with no help for 3 sessions in a row, in mixed order, and with people they don't know well. Keep practicing a few questions every week so they don't forget.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner picks a good helper and shares the right details (by talking, card or device) with no help for 3 sessions in a row, in mixed order, and with people they don't know well. Keep practicing a few questions every week so they don't forget.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read on PMC on 2026-12-10: Aguirre et al. (2019), Bergstrom et al. (2012), Baruni & Miltenberger (2022).
 - **Evidence gap:** no study was found that teaches children with autism their address or phone number. Aguirre et al. taught general intraverbal questions, not personal information; the procedure is extrapolated ⚑.
 - **Privacy:** the app and data sheets should not store a learner's real address or phone number ⚑.

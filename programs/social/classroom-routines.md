@@ -16,7 +16,7 @@ assessmentTags:
 - tool: Vineland-3
   domain: Daily Living Skills
   subdomain: Community
-summary: Teaches the learner common classroom routines, starting with raising a hand only when they have or know the answer, then lining up and walking with the group.
+summary: "Teaches common classroom routines, starting with raising a hand to answer a group question only when the learner knows the answer (from a published study), then lining up and walking with the group (adaptations, not directly studied). Raising a hand to ask for help is always welcome."
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Takes part in short small-group lessons (see Group participation)
@@ -26,15 +26,16 @@ materials:
 - "Opaque bags with one item each, for \"Who has the...?\" practice (Charania et al., 2010)"
 - "Short words to whisper as a \"secret word\" (Charania et al., 2010)"
 - "Questions from the learner's curriculum that only one child in the group can answer (Charania et al., 2010)"
-- "A written rule card, such as \"If you know it or have it, raise your hand; if not, wait\" (Charania et al., 2010)"
+- "A written rule card, such as \"If you know it or have it, raise your hand; if not, wait\" (Charania et al., 2010), plus a second line, \"Need help? Raise your hand any time\""
 - Floor markers or a picture of the line order for lining up ⚑
 - Data sheet or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 100% correct hand-up and hands-down responses for 3 sessions in a row on each hand-raising task (the criterion in Charania et al., 2010); lines up and walks with the group without prompts on 90% or more of transitions for 3 days in a row."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: 100% correct hand-up and hands-down responses for 3 sessions in a row on each answer-game task (the criterion in Charania et al., 2010); separately, lines up and walks with the group without prompts on 90% or more of transitions for 3 days in a row (a project adaptation with no direct study). Raising a hand to ask for help, to say they feel unwell, or to ask to use the bathroom is never scored as an error."
 targets:
 - "Raises one hand to shoulder height when holding the item asked about, and keeps hands down when not (Charania et al., 2010)"
 - Raises a hand only after hearing the secret word (Charania et al., 2010)
 - Raises a hand only when they know the answer to a question asked to the group (Charania et al., 2010)
 - Waits to be called on before answering ⚑
+- Raises a hand (or uses a help card or device message) to ask for help at any time
 - Lines up when the group is told to line up ⚑
 - Walks with the group in line to another room ⚑
 sources:
@@ -51,9 +52,10 @@ sources:
   url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2938940/"
   role: Primary study
   summary: Three autistic boys (8 to 10 years) preparing for general education almost never raised a hand in group lessons. In a group of three, they were taught to raise one hand only when they had the asked-for item, had heard a whispered secret word, or knew the answer to a question, and to keep hands down otherwise. The group said a rule together before each session; correct responses were praised, and the child who raised a hand showed the item or gave the answer. Errors got the rule, a model and one practice. All three met mastery on all three tasks.
+release: backlog
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -61,7 +63,7 @@ version: "0.1"
 
 ## Goal
 
-The learner will follow common classroom routines: raise a hand only when they can answer, wait to be called on, line up, and walk with the group.
+The learner will follow common classroom routines: in answer games, raise a hand when they can answer and wait to be called on; at any time, raise a hand to ask for help; line up; and walk with the group.
 
 ## Teaching procedure
 
@@ -71,9 +73,9 @@ The learner will follow common classroom routines: raise a hand only when they c
 4. **Task 1, "Who has it?"** Give each child a bag with one item. Have them look inside, then ask "Who has the (item)?" Wait 5 s. Praise both correct hand raises and correct hands down. The child with the item stands and shows it (Charania et al., 2010).
 5. **Task 2, secret word.** Whisper a target word to one child and a greeting to the others, then ask the group to raise a hand if they heard the secret word (Charania et al., 2010).
 6. **Task 3, "Raise your hand if you know."** Ask a curriculum question and have children raise a hand only if they know the answer. The child who raises a hand gives the answer to the group (Charania et al., 2010).
-7. **Teach both hand up and hands down.** Keep about two hands-down chances for every hand-up chance per child. Do not praise hand raising on every question (Charania et al., 2010).
+7. **Teach both hand up and hands down, in answer games only.** The hands-down rule applies to questions asked to the group. Tell the learner directly: "If you need help, feel sick or need the bathroom, raise your hand any time." Respond to those hands right away, even in the middle of a game. Keep about two hands-down chances for every hand-up chance per child. Do not praise hand raising on every question (Charania et al., 2010).
 8. **Add waiting to be called on.** Once hand raising is accurate, call on a child after a short wait, and praise hands that stay up quietly ⚑.
-9. **Teach lining up and walking with the group.** Use the same rule, model and practice approach: say the routine, model it, practice with feedback, and praise children who line up and walk with the group ⚑.
+9. **Teach lining up and walking with the group (adaptation)** ⚑. The source study taught hand raising only; lining up and walking are project adaptations with no direct evidence cited here. Use the same rule, model and practice approach: say the routine, model it, practice with feedback, and praise children who line up and walk with the group. Allow a learner who needs it to walk at the front or back, hold a buddy's hand or carry a movement support.
 
 ## Prompting strategy
 
@@ -97,7 +99,7 @@ The learner will follow common classroom routines: raise a hand only when they c
 - Real classroom lessons with a teacher and more peers ⚑
 - More kinds of questions; one task improved before it was taught, after the earlier tasks (Charania et al., 2010)
 - Routines across the school day (arrival, lunch, recess) ⚑
-- Maintenance probes at [PLACEHOLDER: intervals]
+- Maintenance probes at intervals the BCBA sets
 
 ## Simplified protocol
 
@@ -110,7 +112,7 @@ The learner follows classroom routines: raises a hand only when they can answer,
 - Bags with one item each (for "Who has the…?")
 - Short "secret words" to whisper
 - Questions only one child in the group can answer (your BCBA picks these)
-- Rule card: "If you know it or have it, raise your hand. If not, wait."
+- Rule card: "If you know it or have it, raise your hand. If not, wait." Second line: "Need help? Raise your hand any time."
 - Floor markers or a picture of the line order ⚑
 - Data sheet
 
@@ -121,8 +123,9 @@ The learner follows classroom routines: raises a hand only when they can answer,
 3. **Secret word:** whisper the word to one child and "hi" to the others. "Raise your hand if you heard the secret word."
 4. **"Raise your hand if you know":** ask a question. The child who raises a hand answers for the group.
 5. Praise right hands up **and** right hands down. Give about 2 hands-down chances for every hands-up chance per child.
+   - The hands-down rule is only for answer games. A hand up to ask for help, say they feel sick, or ask for the bathroom is always okay: answer it right away.
 6. Once hand raising is accurate, wait a moment before calling on someone, and praise hands that stay up quietly. ⚑
-7. Lining up: say the routine, show it, practice with feedback, praise children who line up and walk with the group. ⚑
+7. Lining up (not from the study, your BCBA's adaptation): say the routine, show it, practice with feedback, praise children who line up and walk with the group. A learner may walk at the front or back or hold a buddy's hand if they need to. ⚑
 
 ### If they get it wrong or don't respond
 
@@ -138,13 +141,13 @@ The learner follows classroom routines: raises a hand only when they can answer,
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner is right on every hand-up and hand-down try for 3 sessions, and lines up and walks with the group without help on about 90% of transitions.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner is right on every hand-up and hand-down try in answer games for 3 sessions, and lines up and walks with the group without help on about 90% of transitions.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Charania et al. (2010) on PMC.
 - Participants had met most VB-MAPP verbal and social milestones; this program is for advanced learners.
 - No study found taught lining up or walking in line with autistic learners; steps 8 and 9 extrapolate ⚑. Searched JABA, BAP and PubMed for hand raising, lining up and classroom routines on 2026-12-09.

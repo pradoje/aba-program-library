@@ -13,7 +13,7 @@ assessmentTags:
 - tool: Vineland-3
   domain: Communication
   subdomain: Expressive
-summary: Teaches the learner to copy and use the right volume, pitch and speed when they talk, such as a conversational volume or an excited or sad voice.
+summary: "Helps the learner reach a voice goal they care about, such as being heard by a partner across the table or talking quietly in the library, defined in context and measured, while keeping their own natural way of speaking and accent."
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Repeats words and short phrases clearly
@@ -24,12 +24,12 @@ materials:
 - Short scenes for tone practice (a toy given, a toy taken away)
 - Preferred items for reinforcement
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 80% of answers in the target range (or rated as fitting the situation) for 3 sessions in a row, with the meter hidden and with fewer rewards."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner, with the learner. Draft suggestion pending review: at least 80% of answers meet the learner's own defined target in context (for example, at least 8 of 10 answers that the partner at 1 m can hear without asking to repeat, or that read in the agreed range on the meter) for 3 sessions in a row, with the meter hidden and with fewer rewards. The learner's usual intonation, rhythm and accent are never scored."
 targets:
-- Conversational volume (not too quiet, not too loud)
-- Excited voice ("Cool!") and sad or quiet voice ⚑
-- Question rise versus statement ⚑
-- Speaking speed ⚑
+- "A volume goal the learner values, defined in context (for example, heard by a partner across the table; quiet enough for the library)"
+- "Being understood by a new listener at a set distance ⚑"
+- "Optional, only if the learner wants it: a speaking speed that lets a partner follow ⚑"
+- "Optional, only if the learner wants it: showing excitement or a question in their voice ⚑"
 sources:
 - authors: Edgerton, L., & Wine, B.
   year: 2017
@@ -57,9 +57,10 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/35141105/"
   role: Review
   summary: Reviewed 15 behavioral studies that worked on how people with autism speak (volume, tone, intonation, speed, pauses, interrupting), mostly with verbal school-aged children and young adults. Modeling (including video modeling), behavioral skills training and differential reinforcement changed these features, and changes carried over to new people and places. Most studies relied on an observer's opinion of whether the voice sounded right, and few measured it directly. The authors recommend objective measures (such as voice apps), choosing targets with input from the person and speech-language pathologists, and teaching when each tone fits.
+release: backlog
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -67,16 +68,17 @@ version: "0.1"
 
 ## Goal
 
-The learner will copy and use a voice that fits the situation (volume, tone and speed) when talking with others, in practice and in everyday places.
+The learner will meet a voice goal they value (for example, being heard by a partner), defined in context and measured, in practice and in everyday places, while keeping their own natural speaking style and accent.
 
 ## Teaching procedure
 
-1. **Pick one feature to work on** (volume, tone, speed) and define it in a way two people can score the same. Use a measuring tool where you can, because most studies relied only on an observer's opinion (Mann & Karsten, 2021).
+1. **Choose a goal the learner values, and define it in context** ⚑. Ask the learner (and family) what they want: to be heard by friends at lunch, to be understood on the phone, to be quiet in the library. Define it so two people score it the same way without judging taste: for example, "a partner sitting 1 m away hears the answer without asking to repeat it", or "the meter shows the agreed range". Use a measuring tool where you can, because most studies relied only on an observer's opinion of what "fits" (Mann & Karsten, 2021).
+   **Keep the learner's own voice.** Their usual intonation, rhythm, pitch and accent are theirs. Do not score or correct them as "wrong voice". Tone (an excited or sad voice) and speed are worked on only if the learner wants that.
 2. **Check why first.** A very quiet or loud voice may be kept going by how people react (for example, adults stop asking questions). Consider this before treating it as a skill gap (Edgerton & Wine, 2017).
 3. **Set up a voice meter (for volume).** Place the device about 1 foot (30 cm) away and adjust it so ordinary adult talk in a quiet room shows in the middle (green) range (Edgerton & Wine, 2017).
-4. **Model the voices.** Show a quiet, a conversational and a loud voice, then say, "Time to talk in the green" (Edgerton & Wine, 2017). For tone, model the target phrase in the right tone for a short scene (an excited "Cool!" when a toy is given) and have the learner copy it (Mann & Karsten, 2021) ⚑.
+4. **Model the volumes.** Show a quiet, a conversational and a loud voice, then say, "Time to talk in the green" (Edgerton & Wine, 2017). Only if the learner has chosen a tone goal: model the phrase for a short scene (an excited "Cool!" when a toy is given) and invite them to try it their way (Mann & Karsten, 2021) ⚑.
 5. **Practice with questions.** Ask about 30 easy questions or picture names in a session. Most should need one-word answers (Edgerton & Wine, 2017).
-6. **Reinforce the right voice.** After each answer in the target range, give enthusiastic praise, specific feedback ("That's right and you spoke in the green!") and a small reward. After answers outside the range, give feedback only ("That's right, but you didn't speak in the green") (Edgerton & Wine, 2017).
+6. **Reinforce the right voice.** After each answer in the target range, give enthusiastic praise, specific feedback ("That's right and you spoke in the green!") and a small reward. After answers outside the range, give neutral feedback only ("That's right; a little louder so I can hear you next time") (adapted from Edgerton & Wine, 2017).
 7. **Fade supports.** Give rewards less often (for example, 1 for every 4 correct answers) and turn the meter so only the adult can see it (Edgerton & Wine, 2017).
 8. **Move to real places** (classroom, home) and to talk with other people (Edgerton & Wine, 2017; Mann & Karsten, 2021).
 
@@ -106,7 +108,7 @@ The learner will copy and use a voice that fits the situation (volume, tone and 
 
 ### What you're teaching
 
-The learner talks with a voice that fits the situation: not too quiet, not too loud, and later the right tone and speed.
+The learner reaches a voice goal they chose, like being heard by a friend across the table. Their own way of talking and their accent stay the same.
 
 ### Get ready
 
@@ -118,20 +120,20 @@ The learner talks with a voice that fits the situation: not too quiet, not too l
 
 ### Steps
 
-1. Work on one thing at a time (volume, tone or speed), as your BCBA picked.
+1. Work on the learner's own goal, as your BCBA wrote it (for example, "You can hear them from 1 meter away"). Never correct their accent or the way their voice usually sounds.
 2. If using the meter: put it about 1 foot (30 cm) away. Normal adult talk should show green.
 3. Show them a quiet voice, a talking voice and a loud voice. Say "Time to talk in the green."
-4. For tone, act out a short scene and say the phrase the right way ("Cool!" when a toy is given). They copy it. ⚑
+4. Only if tone is one of their goals: act out a short scene and say the phrase ("Cool!" when a toy is given). They try it their way. ⚑
 5. Ask the questions. After each answer in the green: big praise, "That's right and you spoke in the green!", and a small reward.
-6. Answer right but not in the green: "That's right, but you didn't speak in the green." No reward.
+6. Answer right but too quiet or too loud for the goal: "That's right! A little louder so I can hear you." No reward.
 7. Over time, give rewards less often (for example, 1 for every 4) and turn the meter so only you can see it.
 8. Then practice in class, at home and with other people.
 
 ### If they get it wrong or don't respond
 
-1. Wrong voice: tell them specifically, no reward.
+1. Didn't meet the volume goal: say what would help ("A bit louder"), no reward.
 2. Wrong answer: say the right answer.
-3. Wrong tone: say the phrase again the right way. They copy it. ⚑
+3. Tone goal only: say the phrase again and let them try again if they want. ⚑
 
 ### Rewards
 
@@ -140,14 +142,14 @@ The learner talks with a voice that fits the situation: not too quiet, not too l
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when about 80% of answers are in the right range for 3 sessions, with the meter hidden and fewer rewards.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when about 8 of 10 answers meet their goal (for example, you could hear them without asking again) for 3 sessions, with the meter hidden and fewer rewards.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - **Evidence gap:** no study found teaches young learners to *copy* pitch, volume and speed as an echoic skill. Edgerton and Wine (2017) is one 11-year-old, working on volume while answering questions, with several parts combined (meter, wristband, rewards). Mann and Karsten (2021) is a review of mostly verbal, older learners; the "Cool!" tone example comes from a study it describes (Charlop et al., 2010), which was not read.
-- The program title promises copying tone; the procedure leans on using the right volume and tone. lalo may want to rename it or narrow its targets.
+- The program title promises copying tone; the procedure leans on using the right volume and tone. The reviewing BCBA may want to rename it or narrow its targets.
 - Not read, possible additions: Charlop et al. (2010) video modeling of intonation; Daou et al. (2014).

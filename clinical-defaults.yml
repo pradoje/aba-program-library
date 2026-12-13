@@ -1,0 +1,51 @@
+# Library-wide clinical defaults: wording that many launch programs share, approved once.
+#
+# HOW PROGRAMS USE THEM
+#   A program writes a token on its own line (or as a whole list item) where the wording belongs:
+#       {{default:assent-core}}
+#       - {{default:maintenance-probes}}
+#   The build (scripts/lib/programs.js, loadPrograms) replaces each token with the text below, so
+#   the website, programs.json, the app and every PDF show the full wording. A token that is not
+#   listed here fails validation. Previews highlight default text as pending until it is approved.
+#
+# THE FLAG-ONCE RULE
+#   Each clinical decision is flagged with ⚑ in exactly one place:
+#   - wording shared through a default is flagged once, here, by this file being unapproved
+#     (so the default text itself carries no ⚑);
+#   - a program-specific decision is flagged once, in the regular protocol (or the data header);
+#   - the simplified protocol restates the decision in plain words without a second ⚑;
+#   - "Notes for reviewers" carries no ⚑ (it is never published).
+#
+# APPROVAL
+#   status, approvedBy, approvedDate and approvedContentHash are written only by
+#   npm run approve:defaults, after the reviewing BCBA approves every default below. Never edit
+#   them by hand. While status is unapproved, no program that uses a default can be approved.
+#   Changing any text after approval makes validation fail until the defaults are approved again.
+
+status: unapproved
+approvedBy: pending
+approvedDate: pending
+
+defaults:
+  - id: assent-core
+    title: Assent and stopping, shared core
+    usedIn: Assent and stopping, in every launch program
+    text: |
+      - Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness.
+      - When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach.
+      - Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response.
+      - If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened.
+      - Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness.
+
+  - id: stop-core-simplified
+    title: When to stop and tell your BCBA, shared core (simplified protocol)
+    usedIn: Simplified protocol, "When to stop and tell your BCBA", in every launch program
+    text: |
+      - Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
+      - Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
+      - If they don't want to come back after a break, end calmly and write down what happened.
+
+  - id: maintenance-probes
+    title: Maintenance probes
+    usedIn: Generalization, in launch programs whose maintenance line named no study schedule
+    text: "Maintenance probes after mastery, at intervals the BCBA sets for each learner (for example, 2, 4 and 8 weeks; for longer routines, 1, 3 and 6 months)"

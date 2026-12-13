@@ -24,7 +24,7 @@ materials:
 - Objects that differ in color and size (blocks, counting bears, balls)
 - Preferred items or tokens
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 90% or more correct across 5 blocks of 10 trials in a row (Belisle et al., 2023), with correct responding on the untaught test set."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: 90% or more correct across 5 blocks of 10 trials in a row (Belisle et al., 2023), with correct responding on the untaught test set."
 targets:
 - Find the odd one out in a row of identical items (Ming & Stewart, 2017)
 - Find the different picture
@@ -59,9 +59,10 @@ sources:
   url: "https://doi.org/10.1002/jaba.367"
   role: Review
   summary: This review notes that learning "same" does not guarantee learning "different," and that few applied studies teach difference. It suggests a sequence that starts with picking the odd one out (easier with many identical items and one different one, placed close together), then choosing or saying "same" or "different" for pairs, then saying how two things are the same or different by feature, use or group, using many examples and mixing the two cues.
+release: backlog
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -81,6 +82,8 @@ The learner will pick out what is the same and what is different, sort objects b
 6. **Teach sorting by one feature.** Put two example objects apart that differ only in color or only in size, give 4 objects, and say "Sort." The learner groups objects with the matching example (Belisle et al., 2023).
 7. **Say "same" or "different."** Hold up a pair and ask "Same or different?" Teach with many pairs and mix same and different pairs in random order (Ming & Stewart, 2017) ⚑.
 8. **Move to talking about it.** Hold up two items and ask "How are they the same?" and "How are they different?" Model short answers using the features already sorted (color, size), then features like use or group ⚑.
+   **Example with two dimensions:** a big red ball and a small red ball are the same in color and different in size. Correct answers include "Both are red" (same) and "One is big, one is small" (different). Ask about both, and accept any true dimension the learner names.
+9. **Score sorting and explaining separately** ⚑. Keep separate rows for: sorting (did the objects go in the right groups), the same/different judgment, and the explanation. For explanations, record which dimension the learner named (color, size, shape, use, group). A learner may sort correctly before they can explain, and may name a true dimension other than the one you had in mind; that is correct.
 
 ## Prompting strategy
 
@@ -124,6 +127,8 @@ The learner finds what's the same and what's different, sorts things by one feat
 6. Sorting: put two examples apart that differ only in color (or only size). Hand over 4 objects. Say "Sort."
 7. Hold up a pair and ask "Same or different?" Mix pairs randomly. ⚑
 8. Later, ask "How are they the same?" and "How are they different?" Say short answers for them to copy ("Both are red"). ⚑
+   Example: a big red ball and a small red ball. Same: both red. Different: one big, one small. Any true answer counts.
+9. Write sorting, "same or different", and explaining on separate lines. For explaining, write which thing they named (color, size, shape, use).
 
 ### If they get it wrong or don't respond
 
@@ -143,9 +148,9 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets about 90
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on 2026-12-09** (Belisle et al. on PMC; Ming & Stewart through lalo's BACB journal access).
-- **ADDED 2026-12-09 (needs lalo's OK):** Ming & Stewart (2017), a review, supports the odd-one-out start and the "same or different?" step. It found no applied study teaching learners to *say* same or different, so those steps rest on its suggestions and on non-human and lab work.
-- **Evidence gap:** no study read teaches *telling* how two things are alike or different; step 8 and those spoken targets are still marked ⚑. lalo may want to move the first steps to "Matching" or "Sorting" in Academic.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on 2026-12-09** (Belisle et al. on PMC; Ming & Stewart through the reviewing BCBA's BACB journal access).
+- **ADDED 2026-12-09 (needs the reviewing BCBA's OK):** Ming & Stewart (2017), a review, supports the odd-one-out start and the "same or different?" step. It found no applied study teaching learners to *say* same or different, so those steps rest on its suggestions and on non-human and lab work.
+- **Evidence gap:** no study read teaches *telling* how two things are alike or different; step 8 and those spoken targets are still marked ⚑. The reviewing BCBA may want to move the first steps to "Matching" or "Sorting" in Academic.
 - The study's materials come from a commercial curriculum; no curriculum names or item text are reproduced here.
 - Warren needed far more trials (hundreds per phase) than the other two children.

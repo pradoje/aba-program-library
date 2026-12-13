@@ -16,7 +16,7 @@ public struct DomainGroup: Identifiable, Hashable, Sendable {
 }
 
 public enum BrowseGroups {
-    /// Planned subsections per domain, from content-drafts/goal-list.md (lalo's approved goal list).
+    /// Planned subsections per domain, from content-drafts/goal-list.md (The reviewing BCBA's approved goal list).
     public static let plannedSubsections: [Domain: [String]] = [
         .language: ["Asking for things", "Naming things", "Understanding & following directions", "Copying sounds & words",
                     "Answering & conversation", "Grammar & sentences", "Picture & device communication"],

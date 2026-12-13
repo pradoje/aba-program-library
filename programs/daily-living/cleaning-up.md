@@ -27,9 +27,11 @@ materials:
 - 'Optional: a short video of an adult or peer cleaning up the same area, filmed from the learner''s view ⚑'
 - 'Optional: picture schedule or watch with a "clean up" picture after each activity'
 - Timer or clean-up song, if used ⚑
-- Data sheet (items put away, steps done without help, minutes to clean up), pen or app
+- "A written clean-up task for each setting: the agreed items, where each goes, and the final cue"
+- A "save for later" spot (a shelf, tray or labeled bin) for unfinished work
+- Data sheet (agreed items put away independently, steps done without help; time is optional), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: after one instruction or a schedule cue, the learner puts away all materials from an activity into the right places within [PLACEHOLDER: e.g., 2 minutes] with no further help, on 3 consecutive opportunities, in at least two settings."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: for a written clean-up task that names the agreed items, where each one goes (bins and shelves within a few steps of the play area) and the final cue (\"Time to clean up\" or the schedule picture), the learner puts away every agreed item independently after that one cue, with no further help, on 3 consecutive opportunities, in at least two settings. A time limit is optional and only meaningful for the same items and layout. Saving unfinished work in the agreed spot counts as putting it away."
 targets:
 - Put one item in a bin when handed it and told "In"
 - Put all pieces of one toy back in its own container
@@ -38,6 +40,7 @@ targets:
 - Clean up a play area with several toys
 - Wipe a table after art or snack ⚑
 - Help an adult put things away when the adult starts cleaning
+- Puts an unfinished project in the "save for later" spot
 sources:
 - authors: Reeve, S. A., Reeve, K. F., Townsend, D. B., & Poulson, C. L.
   year: 2007
@@ -51,6 +54,10 @@ sources:
   pmcid: PMC1868822
   url: "https://pubmed.ncbi.nlm.nih.gov/17471797/"
   role: Primary study
+  design: single-case experimental design
+  participants: 4
+  ages: "5–6 years"
+  population: "autism"
   summary: Four autistic children aged 5 and 6 learned to offer help ("May I help?") and then copy an adult who was cleaning a surface, putting items on a shelf, carrying things, setting up an activity or finding objects. When a child did not respond within 5 s, they watched a short video of a peer helping, then got a spoken or hands-on prompt if still needed, and tokens or praise for correct helping. All four learned within 6 to 14 sessions, helped with new tasks and in a new room with a new adult, and still helped about 2 months later. Taught in a small room with many short trials.
 - authors: Jimenez-Gomez, C., Haggerty, K., & Topçuoğlu, B.
   year: 2021
@@ -63,6 +70,11 @@ sources:
   pmid: "32767406"
   url: "https://doi.org/10.1002/jaba.756"
   role: Primary study
+  design: single-case experimental design
+  participants: 5
+  ages: "unconfirmed"
+  population: "3 with autism, 2 typically developing"
+  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
   summary: A child's watch showed a picture for each activity at set times and vibrated every minute. Three autistic boys used it to move through three 5-minute play activities and then clean-up, and two typically developing children used it for a morning routine. With the watch, independent engagement was as high as or higher than with adult spoken prompts, and children asked the adult for attention less often. Praise at the end was the only reward.
 - authors: Shipley-Benamou, R., Lutzker, J. R., & Taubman, M.
   year: 2002
@@ -74,10 +86,16 @@ sources:
   doi: 10.1177/10983007020040030501
   url: "https://doi.org/10.1177/10983007020040030501"
   role: Primary study
+  design: single-case experimental design
+  participants: 3
+  ages: "5 years"
+  population: "autism"
+  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
   summary: Three 5-year-olds with autism watched a short video, filmed over an adult's shoulder so that only the hands and materials showed, of a household task such as setting the table, feeding a pet, cleaning a fish bowl or mailing a letter. They watched it once before each try. All three learned their tasks, kept doing them without the video and a month later, and did them at home too. One child needed the screen lowered and a pointing cue to pay attention. The children already imitated, followed short directions and liked videos.
+release: launch
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -87,12 +105,18 @@ version: "0.1"
 
 The learner will put toys and materials back in their places when an activity ends or when asked, without further reminders.
 
+## When not to use this
+
+- Clean-up is used as a punishment or to end problem behavior ⚑.
+- The learner cannot yet follow a simple "Put it in" direction; teach that first ⚑.
+
 ## Teaching procedure
 
 1. **Set up the space** ⚑. Give each toy or material a container and a place, and mark each container and shelf with a picture or photo of what goes there. Keep the number of toys out small at first.
 2. **Pick the first target**: one toy with few pieces, cleaned up into one bin.
-3. **Write a short task analysis**, for example: stop playing, pick up each piece, put pieces in the bin, close the bin, carry the bin to its shelf, put it on the matching picture.
-4. **Baseline.** At the end of play, say once "Time to clean up" (or show the clean-up picture) and record which steps the learner does without help and how long it takes.
+3. **Write the clean-up task for each setting**: which items are included, where each goes (bins close to the play area at first), and the single final cue that starts clean-up. Then write the steps, for example: stop playing, pick up each piece, put pieces in the bin, close the bin, carry the bin to its shelf, put it on the matching picture. A fixed time target (such as 2 minutes) means something different for 5 blocks next to the bin than for 40 pieces across the room, so only compare times for the same items and layout ⚑.
+   **Saving unfinished work:** if the learner is in the middle of something they want to finish (a tower, a drawing), they can put it in the "save for later" spot instead of taking it apart. That counts as cleaned up.
+4. **Baseline.** At the end of play, say once "Time to clean up" (or show the clean-up picture) and record which of the agreed items the learner puts away without help (time is optional).
 5. **Show how first** ⚑. Model cleaning up the same toy yourself, or show a short video of an adult's hands or a peer cleaning up that area, filmed from the learner's view, right before the clean-up (Shipley-Benamou et al., 2002; Reeve et al., 2007 used peer videos).
 6. **Teach during real clean-up times** with least-to-most help on each step (see Prompting strategy). Keep the first tasks short so the learner finishes and earns the reward.
 7. **Add the clean-up step to the learner's schedule** ⚑. Put a "clean up" picture after each play picture on their picture schedule or watch, so the schedule, not an adult's reminder, signals clean-up (Jimenez-Gomez et al., 2021).
@@ -111,9 +135,14 @@ The learner will put toys and materials back in their places when an activity en
 ## Error correction
 
 1. **Item in the wrong bin:** point to the picture on the right bin and let them move it.
-2. **Stops before finishing:** point to what is left ("More toys") or to the schedule picture.
+2. **Stops before finishing:** check whether they want to save it ("Save it for later?"); otherwise point to what is left ("More toys") or to the schedule picture.
 3. **Does not start after the cue:** show the video or model again, then give more help on the first step (Reeve et al., 2007 showed the video again after errors).
 4. **Refuses or has problem behavior at clean-up:** make the task smaller (fewer items), make sure the next activity is something they like, and tell the BCBA ⚑. Do not clean up for the learner as a way to end problem behavior, and do not punish.
+
+## Assent and stopping
+
+{{default:assent-core}}
+- Before clean-up, offer "Save it for later?" when stopping an activity matters to the learner (see Error correction) ⚑.
 
 ## Reinforcement
 
@@ -128,7 +157,7 @@ The learner will put toys and materials back in their places when an activity en
 - Home, classroom, clinic and a friend's house
 - Different adults and peers giving the cue
 - Cleaning up without a cue at the end of activities
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑
+- {{default:maintenance-probes}}
 
 ## Simplified protocol
 
@@ -139,6 +168,8 @@ The learner puts toys and materials back where they go when an activity ends or 
 ### Get ready
 
 - Bins and shelves with a picture of what goes in each one
+- Your BCBA's list of which items to put away, where each goes, and the cue to use
+- A "save for later" spot for unfinished work
 - The toys or materials you are using
 - A short clean-up video or be ready to show how, if your BCBA says so
 - Picture schedule or watch with a "clean up" picture, if used
@@ -146,36 +177,43 @@ The learner puts toys and materials back where they go when an activity ends or 
 
 ### Steps
 
-1. At the end of play, say once "Time to clean up" or point to the clean-up picture on their schedule.
+1. At the end of play, use the one cue your BCBA chose: say "Time to clean up" or point to the clean-up picture on their schedule.
 2. If your BCBA uses a video or a model, show it first.
 3. Wait about 5 seconds for them to start.
 4. If they need help, give a little help first: point to the toy or bin. If that doesn't work, show them. If that doesn't work, gently guide their hands.
 5. Praise as they put things away.
-6. When everything is away, praise and let them go to the next activity.
-7. Write down which steps they did alone and how long it took.
+6. Something unfinished they want to keep? Help them put it in the "save for later" spot. That counts.
+7. When the agreed items are away, praise and let them go to the next activity.
+8. Write down which agreed items they put away on their own.
 
 ### If they get it wrong or don't respond
 
 1. Wrong bin: point to the picture on the right bin and let them move it.
 2. Stops partway: point to what's left and say "More toys."
-3. Refuses or gets upset: make it smaller (fewer toys) and tell your BCBA. ⚑ Don't clean it up for them to stop the behavior.
+3. Refuses or gets upset: make it smaller (fewer toys) and tell your BCBA. Don't clean it up for them to stop the behavior.
+
+### When to stop and tell your BCBA
+
+{{default:stop-core-simplified}}
+- Don't use clean-up as a punishment.
+- Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards
 
 - Praise while they clean and when they finish
 - Going to the next activity, best if it's something they like
-- Tokens, if your BCBA uses them ⚑
+- Tokens, if your BCBA uses them
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner cleans up a whole activity after one reminder or the schedule picture, with no more help, 3 times in a row.
+Your BCBA sets the exact rule. Tell your BCBA when the learner puts away all the agreed items after the one cue, with no more help, 3 times in a row. Saving unfinished work counts.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification note:** Citations checked against PubMed (Reeve et al., Jimenez-Gomez et al.) and Crossref (Shipley-Benamou et al.) on 2026-12-10. Full text read: Reeve et al. (2007) on PMC 2026-12-10; Shipley-Benamou et al. (2002) via BACB ProQuest 2026-12-10; Jimenez-Gomez et al. (2021) via Wiley (BACB access) 2026-12-09 for the Social program Working on their own.
-- **Evidence gap:** no study teaching toy clean-up on its own was found. Reeve et al. taught helping in general (including putting items on a shelf and wiping), and Jimenez-Gomez et al. included clean-up as one schedule step. Picture-labeled bins and starting with one toy are common practice ⚑.
+- **Evidence gap:** no study teaching toy clean-up on its own was found. Reeve et al. taught helping in general (including putting items on a shelf and wiping), and Jimenez-Gomez et al. included clean-up as one schedule step. Picture-labeled bins and starting with one toy are common practice.
 - **Page numbers:** ProQuest lists Shipley-Benamou et al. as starting on p. 165; Crossref lists pp. 166–177. Crossref used.
 - Not read: Fjellstedt & Sulzer-Azaroff (1973) JABA 6(1):125–130 (PMC1310814; tokens shortened delay to putting toys away; scanned PDF, Wiley ePDF access not available in this session); Pierce & Schreibman (1994) JABA 27(3):471–481 (PMC1297828; pictorial self-management of daily living skills; same access problem).

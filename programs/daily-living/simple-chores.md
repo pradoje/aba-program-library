@@ -24,7 +24,7 @@ materials:
 - 'Optional: picture sequence of the steps'
 - Data sheet (percent of steps done correctly without help), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 100% of chore steps done correctly with no help and no video on 3 consecutive opportunities (Schroeder et al., 2023 used 100% across 3 sessions; Shipley-Benamou et al., 2002 used two sessions at 100%), then again at home with the family's own materials."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: 100% of chore steps done correctly with no help from another person on 3 consecutive opportunities (Schroeder et al., 2023, used 100% across 3 sessions; Shipley-Benamou et al., 2002, used two sessions at 100%), then again at home with the family's own materials. If a picture or video clip is an effective everyday support the learner chooses to keep, completion with it counts as independent use of a support and is recorded as such; any need for another person's prompts is reported separately."
 targets:
 - Set a place at the table (mat, plate, cup, fork, spoon, napkin)
 - Feed a pet (scoop food into bowl, fill water)
@@ -71,9 +71,10 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/17471797/"
   role: Primary study
   summary: Four autistic children aged 5 and 6 learned to offer help and then copy an adult doing small jobs such as wiping a table, putting items on a shelf, carrying things or passing out cups and napkins. A short peer video after no response, then a spoken or hands-on prompt, plus tokens or praise, taught all four, and helping spread to new jobs, a new room and a new adult and lasted about 2 months.
+release: backlog
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -95,7 +96,7 @@ The learner will complete short household chores the family chooses, from start 
 5. **Teach the tablet first** if using step-by-step video: practice opening the first clip, watching it and swiping to the next with an unrelated task until the learner does it alone twice (Schroeder et al., 2023).
 6. **Run the chore** with the video, using the real materials in the place the chore is done. Put the screen at the learner's eye level, and point to it if they look away (Shipley-Benamou et al., 2002).
 7. **Correct errors with the video first** (see Error correction).
-8. **Fade the video** once the learner does all steps correctly: run the chore without it and check that the steps hold up (both studies found the skills kept going without the video).
+8. **Try fading the video** once the learner does all steps correctly: run the chore without it and check that the steps hold up (both studies found the skills kept going without the video). If the learner does better with a picture list or a clip they start themselves, that support can stay: record "independent with support (pictures or video)" separately from "independent, no support" and from "needed a person's prompt".
 9. **Move the chore into daily life** at home: the same time each day, the family's own materials, and a place on the learner's schedule (see Following a schedule).
 10. **Review data every few sessions** and adjust the steps, video or materials; simplify materials for a while if one feature is confusing the learner (Schroeder et al., 2023 used same-color shirts for one learner, then went back to mixed colors) ⚑.
 
@@ -124,7 +125,7 @@ The learner will complete short household chores the family chooses, from start 
 - Different versions of the chore (different plates, clothes, vacuum)
 - Different adults asking
 - Doing the chore at its usual time without being asked, using a schedule or a list
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑
+- Maintenance probes at intervals the BCBA sets (for example, 1, 3 and 6 months) ⚑
 
 ## Simplified protocol
 
@@ -162,15 +163,15 @@ The learner does a short household chore from start to finish by themselves, lik
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every step of the chore correctly without help and without the video, 3 times in a row.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every step of the chore correctly with no help from a person, 3 times in a row. Using their own picture list or video counts as doing it on their own with a support; write down which.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed (Schroeder et al., Reeve et al.) and Crossref (Shipley-Benamou et al.) on 2026-12-10. Full text read 2026-12-10: Schroeder et al. (2023) and Reeve et al. (2007) on PMC; Shipley-Benamou et al. (2002) via BACB ProQuest.
 - **Population:** Schroeder et al. taught young adults (18–26) job-related chores; use with children extrapolates ⚑. Shipley-Benamou et al. had three 5-year-olds with good imitation and attention skills; learners without those skills may need more support.
 - **Error correction:** Schroeder et al. had the teacher complete a missed step out of the learner's view and used no physical prompts; the draft keeps that as an option and adds least-to-most prompting ⚑.
 - **Page numbers:** ProQuest lists Shipley-Benamou et al. as starting on p. 165; Crossref lists pp. 166–177. Crossref used.
-- Not read: Pierce & Schreibman (1994) JABA 27(3):471–481 (PMC1297828; picture self-management for chores such as setting the table and making the bed; scanned PDF, Wiley ePDF access not available in this session); Cannella-Malone et al. (2006) video modeling vs video prompting [PLACEHOLDER: confirm citation]; Sigafoos et al. video prompting for dishwashing [PLACEHOLDER: confirm citation].
+- Not read: Pierce & Schreibman (1994) JABA 27(3):471–481 (PMC1297828; picture self-management for chores such as setting the table and making the bed; scanned PDF, Wiley ePDF access not available in this session); Cannella-Malone et al. (2006) video modeling vs video prompting (citation not yet verified); Sigafoos et al. video prompting for dishwashing (citation not yet verified).

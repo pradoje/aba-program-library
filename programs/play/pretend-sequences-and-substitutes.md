@@ -25,7 +25,7 @@ materials:
 - Everyday objects for substitution (bowl, block, stick, cup) and picture cards of look-alike things (Lee et al., 2019a)
 - Token board and preferred items
 - Data sheet (script actions and phrases, new characters used, new ideas, free-play intervals with pretend play)
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestions for review: sequences, 80% of scripted actions and phrases without the video in 2 sessions (Dupere et al., 2013); substitution, 5 or more ideas per object on 3 checks in a row (Lee et al., 2019a); imaginary objects, all parts of the trial correct (action, answer, show-and-tell) across checks (Lee et al., 2019b). Also check for pretend play in free play."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestions pending review, recorded as separate measures: (1) sequences, 80% of scripted actions and phrases without the video in 2 sessions (Dupere et al., 2013), with original actions and improvised sequences that make sense in the play counted and recorded on their own line, not as errors; (2) substitution, 5 or more ideas per object on 3 checks in a row (Lee et al., 2019a); (3) imaginary objects, all parts of the trial correct (action, answer, show-and-tell) across checks (Lee et al., 2019b); and (4) pretend play started in free play, including new ideas not shown in teaching."
 targets:
 - Links 3 or more pretend actions in a sequence (load animals on a boat, sail, unload)
 - Repeats a play sequence with different characters, including untaught ones (Dupere et al., 2013)
@@ -70,9 +70,10 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/31267282/"
   role: Primary study
   summary: "Three autistic boys (3 to 7) who spoke and played with toys as intended were taught to pretend with no object present (drawing, stacking blocks, bowling, blowing bubbles). The adult set up the pretend game with words and miming, asked \"What are you doing?\" and \"Can you tell me and show me how?\", and modeled a different idea each time. All learned 14 activities and kept them 7 weeks later. One boy also pretended with untaught activities; the other two improved but needed teaching. Pretend play in free play appeared or grew for all three, mostly as using one object as another."
+release: backlog
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -90,6 +91,8 @@ The learner will link pretend actions into short play stories, vary them, use on
    - Film it from the player's point of view, showing only hands and toys. Show 3 characters doing the loop; leave 3 more in the set without showing them.
    - Show the video twice, say "It's time to play", and give 3 minutes of play with no prompts or rewards.
    - Count scripted actions and phrases and which characters went through the loop. Prefer scripts that go around in a circle (a boat trip, a train ride) ⚑.
+   - **Also record the learner's own ideas.** On a separate line, write down original actions, substitutions and improvised sequences that make sense in the play (the boat sinks and the animals swim, a new character joins), even when they differ from the video. These are a good sign, not errors.
+   - **The learner decides when the play is finished.** The 3 minutes is the most time offered, not a minimum: if the learner says or shows they are done, end the play and record the time.
 3. **Object substitution (Lee et al., 2019a).** Hold up an object: "What is this? What do you do with it?" Then: "What can you pretend this is? Show me." Wait 3 s. Prompt with a picture card of a look-alike thing, then with a spoken model and action ("You can pretend the bowl is a hat," and put it on). Aim for 5 ideas per object. See "Simple pretend play," step 10, for the full routine.
 4. **Imaginary objects (Lee et al., 2019b).** Use activities the learner can already name.
    - Set up: "Let's play a pretend game. This is a pencil, and this is paper. Here you go!" while miming handing them over. Wait 3 s for the pretend action.
@@ -126,7 +129,7 @@ The learner will link pretend actions into short play stories, vary them, use on
 - Free play with no adult questions (Lee et al., 2019b saw pretend play grow there)
 - Peers and family (see "Role play" and "Cooperative play")
 - Teach more examples if untaught items don't carry over (two of three children in Lee et al., 2019b needed this) ⚑
-- Maintenance checks at [PLACEHOLDER: intervals] ⚑ (Lee et al., 2019b checked at 1, 3 and 7 weeks)
+- Maintenance checks at intervals the BCBA sets ⚑ (Lee et al., 2019b checked at 1, 3 and 7 weeks)
 
 ## Simplified protocol
 
@@ -147,7 +150,8 @@ The learner plays out short pretend stories with toys and uses one object as ano
 
 1. Show the learner the short video twice, right before play.
 2. Give them the same toys and say "Let's play."
-3. Don't help or correct during play. Just watch and note what they say and do.
+3. Don't help or correct during play. Just watch and note what they say and do. Write their own new ideas (not in the video) on a separate line. They are good, not mistakes.
+   When they say or show they are done, the play is done.
 4. Your BCBA will stop the video once the learner does most of the story without it. ⚑
 
 **Using one thing as another**
@@ -176,8 +180,8 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner plays out mos
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Dupere et al. (2013) via Wiley and Lee et al. (2019b, JADD) via ProQuest, both with lalo's BACB access (nothing saved); Lee et al. (2019a, Behavior Modification) read in full 2026-12-08 via Sage.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Dupere et al. (2013) via Wiley and Lee et al. (2019b, JADD) via ProQuest, both with the reviewing BCBA's BACB access (nothing saved); Lee et al. (2019a, Behavior Modification) read in full 2026-12-08 via Sage.
 - In-text "2019a" = Behavior Modification paper, "2019b" = JADD paper. The app shows plain author-year; please confirm this labeling is OK.
 - Lee et al. (2019a) is also cited in "Simple pretend play" for object substitution. Consider keeping the full routine in only one program.
 - All three studies had learners with good speech and imitation. Lee et al. (2019b) was run in China, with tabletop and gym activities.

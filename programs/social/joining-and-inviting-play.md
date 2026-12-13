@@ -15,7 +15,7 @@ assessmentTags:
 - tool: Vineland-3
   domain: Socialization
   subdomain: Play and Leisure
-summary: Teaches the learner to start play with a peer ("Let's play", "Want to ...?", handing a toy) and to say yes to a peer's invitation, using shared-interest activities, written scripts that are faded, and quiet prompts.
+summary: "Teaches the learner to invite a peer to play (\"Let's play\", \"Want to ...?\", handing a toy), to accept or decline a peer's invitation, toward a participation goal the learner helps choose, using shared-interest activities, written scripts that are faded, and quiet prompts."
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Plays with at least a few toys or activities on their own
@@ -27,13 +27,14 @@ materials:
 - "Optional: a written script card with 5–10 invitations and comments, a pencil for check marks"
 - "Optional: a smart watch or vibrating device for quiet prompts (learners who read)"
 - Data sheet or app, timer
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: starts play or other social bids with a peer without adult prompts at a rate within the range of typical classmates in the same activity (Watkins et al., 2019, measured this), and says yes to peer invitations within 5 s on most chances, across 3 sessions and with a new peer."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner, toward a participation goal chosen with the learner and family (for example, \"invite a friend to the Lego table at recess twice a week\"). Draft suggestion pending review: meets their own chosen goal for inviting across 3 sessions and with a new peer, counting every clear invitation whether the peer says yes or no; and answers peer invitations (accepting or politely declining, in any form) within about 5 s on most chances. Comparison with classmates' rates (Watkins et al., 2019, measured this) is optional information, not the target."
 targets:
-- "Accepts an invitation: goes with, takes the toy, or says \"OK\" within 5 s when a peer says \"Let's play\""
-- Hands a peer a toy or leads a peer to the activity
-- "Says \"Let's play (activity)\" or \"Want to play?\""
+- "Answers an invitation within about 5 s: accepts (goes with, takes the toy, says \"OK\") or declines politely (\"No thanks\", \"Maybe later\", a head shake, sign or device message)"
+- "Hands a peer a toy or leads a peer to the activity"
+- "Says \"Let's play (activity)\" or \"Want to play?\" (or signs, points or uses a device)"
 - "Offers a part of the game (\"Do you want the red car?\", \"Your turn\")"
-- Asks to join a game peers are already playing ⚑
+- "Handles a peer's \"no\" (says \"OK\", asks someone else or plays alone) ⚑"
+- "Asks to join a game peers are already playing ⚑"
 sources:
 - authors: Watkins, L., O'Reilly, M., Kuhn, M., & Ledbetter-Cho, K.
   year: 2019
@@ -73,9 +74,10 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/32953392/"
   role: Primary study
   summary: Two 6-year-old boys with autism who could read played pretend with a peer for 15 minutes. They were first taught, in short sessions, to check a smart watch when it buzzed and say the text out loud ("Do you want this?", "I have the apples", "Here you go"). Then, if 30 s passed with no social bid, the adult sent a text that fit the play. Independent initiations went up a lot and came sooner in the session. One boy kept them up a month later with no prompts. Answers to the peer did not change much.
+release: backlog
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -83,18 +85,20 @@ version: "0.1"
 
 ## Goal
 
-The learner will start play with peers (by words, gestures or handing a toy) and accept peers' invitations to play, without adult prompts, with familiar and new peers.
+The learner will invite peers to play (by words, sign, device, gestures or handing a toy) as often as their own chosen goal says, and will answer peers' invitations by accepting or declining, without adult prompts, with familiar and new peers.
 
 ## Teaching procedure
 
-1. **Find shared interests.** Ask caregivers and staff, and watch what the learner plays with most. Pick activities from those that peers will also enjoy, and build a short structured game around each (Watkins et al., 2019).
-2. **Baseline.** Run 10-minute free-play sessions with a peer and the usual toys, with no prompts. Count the learner's bids to the peer (words like "Let's play", handing a toy, leading the peer to an activity) and answers within 5 s to the peer's bids (Watkins et al., 2019).
-3. **Set up the shared-interest game.** Bring the learner and peer to the play area and name the game. The first time, show and explain it for 2 to 3 minutes. Then step back. Only answer questions, clarify a rule or say the next step. Don't prompt or praise social behavior during this step (Watkins et al., 2019).
-4. **Add a written script for readers who still don't start.** Give a card with 5 to 10 invitations and offers that use peers' names and fit the activity ("(Name), do you want a turn?", "(Name), let's build a tower", "(Name), want the blue one?"). Stand behind the learner and guide them to point to a line, look at the peer and say it, then make a check mark. Fade that physical help as fast as possible (Krantz & McClannahan, 1993).
-5. **Fade the script from the end.** Once the learner uses the script on their own, remove words from the end of each line in steps ("(Name), do you want a..." → "(Name), do you..." → "(Name)..." → first letter → quotation marks only) (Krantz & McClannahan, 1993).
-6. **Or use a quiet prompt for readers.** Teach the learner to check a vibrating watch and say the text out loud. During play, if 30 s pass with no bid or answer, send a short invitation or offer that fits the play (Lopez & Wiskow, 2020).
-7. **Teach saying yes.** When a peer invites ("Let's play cars"), the learner goes with them, takes the toy or says "OK" within 5 s. Practise in the shared-interest game, where peers invite more often ⚑.
-8. **Add new peers and games.** Rotate games within the learner's interests, then add activities that aren't built on them. Use a new peer partner in some sessions (Watkins et al., 2019).
+1. **Set the participation goal with the learner.** Ask the learner (and family) how much and when they want to play with peers, and with whom. Some learners want more play partners; others want a few good chances a day and time alone too. Write the goal in their terms. Time alone is a valid choice and is never treated as a failure.
+2. **Find shared interests.** Ask caregivers and staff, and watch what the learner plays with most. Pick activities from those that peers will also enjoy, and build a short structured game around each (Watkins et al., 2019).
+3. **Baseline.** Run 10-minute free-play sessions with a peer and the usual toys, with no prompts. Count the learner's bids to the peer (words like "Let's play", handing a toy, leading the peer to an activity) and answers within 5 s to the peer's bids (Watkins et al., 2019).
+4. **Set up the shared-interest game.** Bring the learner and peer to the play area and name the game. The first time, show and explain it for 2 to 3 minutes. Then step back. Only answer questions, clarify a rule or say the next step. Don't prompt or praise social behavior during this step (Watkins et al., 2019).
+5. **Add a written script for readers who still don't start.** Give a card with 5 to 10 invitations and offers that use peers' names and fit the activity ("(Name), do you want a turn?", "(Name), let's build a tower", "(Name), want the blue one?"). Stand behind the learner and guide them to point to a line, face the peer and say it, then make a check mark. Use a point to the line first; use hand guidance only if the learner accepts it, and fade it as fast as possible (Krantz & McClannahan, 1993).
+6. **Fade the script from the end.** Once the learner uses the script on their own, remove words from the end of each line in steps ("(Name), do you want a..." → "(Name), do you..." → "(Name)..." → first letter → quotation marks only) (Krantz & McClannahan, 1993).
+7. **Or use a quiet prompt for readers.** Teach the learner to check a vibrating watch and say the text out loud. During play, if 30 s pass with no bid or answer, send a short invitation or offer that fits the play (Lopez & Wiskow, 2020).
+8. **Teach answering: accepting and declining.** When a peer invites ("Let's play cars"), the learner answers within about 5 s: yes (goes with them, takes the toy, says "OK") or a polite no ("No thanks", "Maybe later", a head shake, sign or device message). Both are correct answers; record which one. Practise in the shared-interest game, where peers invite more often ⚑.
+9. **Count every invitation, whatever the peer says.** An invitation counts when the learner makes it, even if the peer says no. Teach what to do next: say "OK", ask someone else, or play alone. Coach peers to say no kindly ⚑.
+10. **Add new peers and games.** Rotate games within the learner's interests, then add activities that aren't built on them. Use a new peer partner in some sessions (Watkins et al., 2019).
 
 ## Prompting strategy
 
@@ -113,20 +117,20 @@ The learner will start play with peers (by words, gestures or handing a toy) and
 
 - The main reinforcer is the shared, preferred game and the peer's response. Watkins et al. (2019) gave no extra rewards for social behavior.
 - With scripts, the activity itself (for example offering snacks) gives natural results. Krantz & McClannahan (1993) gave no adult praise for initiations.
-- Coach peers to answer and play along, because bids that get no answer may stop ⚑.
+- Coach peers to answer (yes or a kind no), because bids that get no answer may stop ⚑.
 
 ## Generalization
 
 - New peers, including peers who weren't trained (Watkins et al., 2019)
 - New rooms, adults, times of day and activities (Krantz & McClannahan, 1993)
 - Recess and free play without a set-up game ⚑
-- Maintenance probes at [PLACEHOLDER: intervals] (Watkins et al. checked at 6 weeks; Krantz & McClannahan at 2 months)
+- Maintenance probes at intervals the BCBA sets (Watkins et al. checked at 6 weeks; Krantz & McClannahan at 2 months)
 
 ## Simplified protocol
 
 ### What you're teaching
 
-The learner starts play with peers ("Let's play!", handing a toy) and says yes when a peer invites them, without an adult telling them to.
+The learner invites peers to play ("Let's play!", handing a toy, a sign or device), and answers a peer's invitation with yes or a polite no, without an adult telling them to. How often is their own goal.
 
 ### Get ready
 
@@ -137,14 +141,16 @@ The learner starts play with peers ("Let's play!", handing a toy) and says yes w
 
 ### Steps
 
-1. Bring the learner and peer to the play area and name the game. The first time, show and explain it for 2–3 minutes.
+1. Know the learner's own play goal from your BCBA (for example, invite a friend twice at recess). Playing alone at other times is fine.
+   Bring the learner and peer to the play area and name the game. The first time, show and explain it for 2–3 minutes.
 2. Then step back. Only answer questions or explain a rule. Don't prompt or praise social behavior here.
-3. **Script (readers who don't start):** give a card with lines like "Sam, want a turn?", "Sam, let's build a tower." Stand behind the learner and guide them to point to a line, look at the peer, say it, and make a check mark. Fade your help fast.
+3. **Script (readers who don't start):** give a card with lines like "Sam, want a turn?", "Sam, let's build a tower." Stand behind the learner and point to a line; they face the peer, say it, and make a check mark. Guide their hand only if they are OK with it. Fade your help fast.
 4. Fade the script from the end of each line: "Sam, do you want a…" → "Sam, do you…" → "Sam…" → first letter → nothing.
 5. **Or the watch:** if 30 seconds pass with no bid, send a short invitation as a text. They read it out loud to the peer.
-6. Saying yes: when a peer says "Let's play cars", they go with them, take the toy or say "OK" within 5 seconds. ⚑
+6. Answering: when a peer says "Let's play cars", they answer within about 5 seconds. Yes (go with them, take the toy, "OK") and a polite no ("No thanks", "Maybe later", head shake, sign) are both right. ⚑
+   Every invitation they make counts, even if the peer says no. Help them say "OK" and ask someone else or play alone.
 7. Rotate games, then add games not built on their interests, and new peers.
-8. Coach the peers to answer and play along. ⚑
+8. Coach the peers to answer, and to say no kindly when they want to. ⚑
 
 ### If they get it wrong or don't respond
 
@@ -159,13 +165,13 @@ The learner starts play with peers ("Let's play!", handing a toy) and says yes w
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner starts play without help about as often as classmates do, and says yes to most invitations within 5 seconds, for 3 sessions and with a new peer.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner meets their own invite goal without help (every invitation counts, even if the peer said no), and answers most invitations with yes or a polite no within about 5 seconds, for 3 sessions and with a new peer.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Watkins et al. (2019) and Krantz & McClannahan (1993), both via BACB/Wiley; Lopez & Wiskow (2020) via PMC.
 - None of the three studies taught "Can I play?" to join a game that was already going, or measured accepting invitations on its own (Watkins counted all answers to peers). Target 5 and step 7 are extrapolated (⚑).
 - Krantz & McClannahan participants were 9 to 12 years old and readers; scripts were about art, snacks and outings rather than play invitations.

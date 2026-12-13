@@ -25,7 +25,7 @@ materials:
 - Separate "test" toys the learner has not been taught with
 - Preferred items for after play (from the preference assessment)
 - Timer and data sheet (duration of toy play, steps done without help)
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: in a 5-minute free-play check with no prompts or rewards, the learner plays with toys as designed for at least 50% of the time, with at least 2 different toys, across 3 sessions. Edwards et al. (2018) saw learners move from 0–9% to 52–75% of free play after teaching."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review, measured in a 5-minute free-play check with no prompts or rewards: (1) willing engagement, meaning the learner chooses to approach and stay with toys (any safe play, including sensory play, counts) at or above their starting level; and (2) discovery, meaning the learner uses at least one action on a toy that was not shown in that toy's teaching (for example, rolling the car down a new ramp), across 3 sessions. Time spent playing as designed is recorded as a separate measure, not a pass mark. In Edwards et al. (2018), learners moved from 0–9% to 52–75% of free play with toys as designed after teaching."
 targets:
 - Presses a button, key or lever to make a toy light up or play music
 - Opens or pushes down a pop-up toy
@@ -72,9 +72,10 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/20514199/"
   role: Primary study
   summary: "An 8-year-old girl with autism who spun toys was taught play with child-led modeling, most-to-least prompts and praise. On days when she first had free time to spin objects until she stopped on her own (about 15 minutes), she played more (56% vs 39%) and spun toys and had problem behavior less in the play session that followed. One child, pilot study."
+release: backlog
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -89,11 +90,12 @@ The learner will approach cause-and-effect toys and play with them as designed d
 1. **Pick toys with a clear result.** Choose toys where the right action makes something happen (music, lights, a pop-up, a ball rolling out). A clear result makes play easy to tell apart from mouthing or spinning, and the result itself can become the reward (Edwards et al., 2018). Match toys to the learner's developmental level, and use favorite toy types when the learner has any.
 2. **Check free play first.** In a room with 3 taught and 3 untaught toys, give a 10-s turn with each toy, then say "Play with whatever you want." For 5 minutes, give no prompts and no attention for play. Time how long the learner plays with toys as designed. Give a preferred item afterward no matter what happened (Edwards et al., 2018).
 3. **Write short steps for each toy.** Break each toy into about 3–8 steps that end with the result (for a ball drop: pick up ball, put in top, watch, get ball from bottom).
-4. **Teach the last step first (backward chaining).** Do all the earlier steps yourself, then say "Play with your toys" and let the learner do the final step that makes the toy work. Prompt most-to-least as needed. When the learner does the final step alone on [PLACEHOLDER: 3] checks in a row, add the step before it ⚑.
+4. **Teach the last step first (backward chaining).** Do all the earlier steps yourself, then say "Play with your toys" and let the learner do the final step that makes the toy work. Prompt most-to-least as needed. When the learner does the final step alone on the number of checks in a row the BCBA sets (for example, 3), add the step before it ⚑.
 5. **Keep sessions short.** Each toy takes under 2 minutes, so mix short sessions into the day ⚑.
 6. **Make a less-liked toy exciting (Leaf et al., 2012) ⚑.** With a toy the learner ignores, have an adult the learner likes play with it in fun ways tied to the learner's interests (make the pop-up animal "fly", turn the drum into a "rocket launch") and say how fun it is. Do this a few times while the learner watches, then offer a choice between that toy and a favorite.
 7. **Model during play.** Sit with duplicate toys, follow the learner to the toy they approach, and show the action with excitement (Lang et al., 2009).
 8. **Recheck free play** with no prompts or rewards after each toy is learned, and include untaught toys with similar features (a car ramp after a train track).
+9. **What free play measures** ⚑. Record three things separately: willing engagement (time the learner chooses to be with toys, in any safe way), new actions (any action on a toy that was not taught, such as stacking the ball-drop balls), and time playing as designed. Free play is the learner's time: safe sensory play (spinning a wheel, watching lights, tapping) stays an allowed choice and is never blocked or redirected during free play.
 
 ## Prompting strategy
 
@@ -104,7 +106,7 @@ The learner will approach cause-and-effect toys and play with them as designed d
 ## Error correction
 
 1. If the learner does a step out of order, gently guide them back and prompt the correct step.
-2. If the learner mouths, spins or bangs the toy, block calmly and prompt the next correct step (Edwards et al., 2018) ⚑.
+2. During a teaching turn, if the learner spins, taps or watches the toy instead of doing the step, wait, then offer the next step again; if they keep choosing that, end the turn and let them keep playing their way. Block only what is unsafe (mouthing small or unclean parts, banging hard enough to break the toy or hurt someone), calmly and without a reprimand (Edwards et al., 2018, blocked mouthing and similar behavior during teaching) ⚑.
 3. After two errors on a step, go back one prompt level for that step next time ⚑.
 
 ## Reinforcement
@@ -119,7 +121,7 @@ The learner will approach cause-and-effect toys and play with them as designed d
 - Untaught toys with similar features, available in every free-play check (Edwards et al., 2018)
 - A different room and a different adult
 - Home play while a caregiver is busy (e.g., cooking), which the parents in Edwards et al. (2018) wanted
-- Maintenance checks at [PLACEHOLDER: intervals] ⚑ (not tested in Edwards et al., 2018)
+- Maintenance checks at intervals the BCBA sets ⚑ (not tested in Edwards et al., 2018)
 
 ## Simplified protocol
 
@@ -144,11 +146,12 @@ The learner plays with cause-and-effect toys the way they're meant to be played 
 5. For a toy they ignore: an adult they like plays with it in fun ways tied to their interests (make the pop-up animal "fly") while they watch. Then offer a choice. ⚑
 6. In play, sit with the duplicate toys, follow them to the toy they go to, and show the action with excitement.
 7. After each toy is learned, check free play: no help, no rewards. Include similar untaught toys.
+8. In free play, record three things: how long they choose to play with toys (any safe way counts), any new thing they do with a toy that you didn't teach, and how long they play the way the toy is meant. Spinning wheels, watching lights or tapping are fine in free play. Don't stop them.
 
 ### If they get it wrong or don't respond
 
 1. Step out of order: gently guide them back and help with the right step.
-2. Mouthing, spinning or banging: block calmly and help the next right step. ⚑
+2. Spinning, tapping or watching during a teaching turn: wait, then offer the step again. If they keep playing their own way, end the turn. Only block what is unsafe (mouthing small parts, banging hard), calmly. ⚑
 3. Two mistakes on a step: more help on that step next time. ⚑
 
 ### Rewards
@@ -159,14 +162,14 @@ The learner plays with cause-and-effect toys the way they're meant to be played 
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when, in 5 minutes of free play with no help, the learner plays with toys the right way about half the time, with 2 or more toys, for 3 sessions.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when, in 5 minutes of free play with no help, the learner chooses to play with toys and does at least one new thing with a toy that you didn't teach, for 3 sessions.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Edwards et al. (2018) through Sage with lalo's BACB access (nothing saved); Leaf et al. (2012) and Lang et al. (2009) on PMC.
-- Edwards et al. (2018) used one-step mastery of 3–6 checks at 100%; the [PLACEHOLDER: 3] in step 4 is a draft choice. Learners took 34–94 short sessions per toy, so plan for many sessions.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Edwards et al. (2018) through Sage with the reviewing BCBA's BACB access (nothing saved); Leaf et al. (2012) and Lang et al. (2009) on PMC.
+- Edwards et al. (2018) used one-step mastery of 3–6 checks at 100%; the 3 checks in step 4 is a draft example for the BCBA to set. Learners took 34–94 short sessions per toy, so plan for many sessions.
 - Leaf et al. (2012) used a choose-then-play format with a 10-s toy turn, and its learners were higher functioning; step 6 extends it to free play ⚑.
 - Lang et al. (2009) is a one-child pilot; the free-access option is a team decision, not a default.

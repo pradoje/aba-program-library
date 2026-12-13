@@ -41,7 +41,25 @@ npm run build:index:ios
 
 Run it after any change to a program. CI fails if the bundled copy is out of date.
 
-For now the bundled copy **includes drafts**, because no program is reviewed yet. Drafts show an amber "BCBA review pending" badge in the app and a notice in the exported PDF. Before an App Store release, build the app's copy from reviewed programs only (drop `--include-drafts` from the `build:index:ios` script).
+That development copy holds every **launch** program in any status (`--include-drafts`). Drafts show an amber "BCBA review pending" badge in the app and a notice in the exported PDF. Backlog programs are never bundled.
+
+### App Store release build
+
+Before archiving for the App Store, build the bundled copy from reviewed launch programs only, with exactly this command from the repository root:
+
+```
+npm run build:index:ios:release
+```
+
+It runs `node scripts/build-index.js --out ios/ABAProgramLibrary/Resources/programs.json` (no `--include-drafts`, no `--include-backlog`), so only programs with `release: launch` and `status: reviewed` are included. If none are reviewed yet, the app shows "No programs published yet" on Search and Browse, on iPhone and iPad. Do not commit that file to `main` while CI still checks the development copy (`npm run check:index:ios`); archive from it, then run `npm run build:index:ios` to restore the development copy.
+
+Release checklist:
+
+- The supervision disclaimer is visible on every protocol, in About and on every PDF page.
+- `PrivacyInfo.xcprivacy`: no tracking, no collected data; the only required-reason API is UserDefaults (CA92.1), used for saved programs, the Report list and the assessment-tags switch.
+- `AppConfig.remoteIndexURL` stays `nil`, so the app makes no network requests.
+- Check Dynamic Type at the largest accessibility size and VoiceOver on Search, a program, Sources, About (including the licence pages) and the PDF sheet.
+- `library.yml` (`repository.public`) controls whether About shows GitHub links; while it is `false`, About shows the contact address and both licence texts instead.
 
 ### Updates without an App Store release (later)
 
@@ -59,7 +77,7 @@ The loader is ready for the published copy described in the open-source plan (Ph
 - **Search:** search field (title, summary, domain, subsection, skill type, targets), domain chips, result cards with studies cited and review status, bookmark.
 - **Browse:** grouped by domain, then subsection; planned subsections listed as "Coming: ...".
 - **Saved:** bookmarked programs, kept on the device.
-- **About:** supervision disclaimer, disclaimer text, how content is written, "Show assessment tags" switch for BCBAs, VB-MAPP/Vineland non-affiliation line, contact.
+- **About:** supervision disclaimer, disclaimer text, how content is written, reviewers, "Show assessment tags" switch for BCBAs, VB-MAPP/Vineland non-affiliation line, how to credit the library, both licence texts, contact (`AppConfig.contactEmail`; GitHub issues only while the repository is public).
 - **Program detail:** Protocol and Sources tabs (no data sheet), `[PLACEHOLDER]`/`[REVIEW]` highlighted, reviewed-by line.
 - **Sources:** APA citation, "View on publisher site" (DOI), "Also on PubMed", "Copy citation".
 - **Export PDF:** US Letter PDF with the protocol, APA sources, the supervision disclaimer on every page and the reviewed-by line; preview, then share, save to Files, AirDrop, email or print. Assessment tags are left out.

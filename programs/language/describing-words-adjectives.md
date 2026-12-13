@@ -21,14 +21,14 @@ prerequisites:
 - Copies 2–3 word phrases
 materials:
 - Pairs of objects that differ in one feature (big and little ball, wet and dry sock, full and empty cup)
-- Objects with different textures and temperatures (soft brush, cold pack, warm cloth)
+- Objects with different textures and comfortable temperatures (soft brush, a cool (not icy) cloth, a slightly warm (not hot) cloth); pictures for hot and cold
 - Preferred items for reinforcement
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 80% unprompted correct across 2 consecutive sessions on taught describing word + object pairs, then correct answers on untaught pairs."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: at least 80% unprompted correct across 2 consecutive sessions on taught describing word + object pairs, then correct answers on untaught pairs."
 targets:
 - Size (big, little, long, short)
 - Touch (soft, hard, rough, smooth, prickly, wet, dry)
-- Temperature (hot, cold)
+- Temperature (warm/cool by touch; hot/cold from pictures or by talking about things like soup or ice, never by touching anything hot or icy)
 - State (full, empty, broken, clean, dirty, open, closed) ⚑
 - Describing word + object ("soft blanket", "broken car")
 sources:
@@ -68,9 +68,10 @@ sources:
   url: "https://onlinelibrary.wiley.com/doi/10.1002/bin.70023"
   role: Primary study
   summary: Three children with autism (3 to 4 years) learned 11 touch words (rough, smooth, bumpy, squishy, sticky, soft, warm, cold, pokey, grainy, hairy), two words per set with three objects each. They felt each object while seeing it, then heard "How does it feel?" with an immediate spoken model, later a 5-s wait. Correct answers earned praise and a preferred item. Regular checks with the object hidden in a box (felt but not seen) showed all three children named the feel without seeing it, without extra teaching, and kept the words for up to 4 weeks.
+release: backlog
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -84,10 +85,13 @@ The learner will describe objects with describing words, alone and combined with
 
 1. **Teach in pairs of opposites** (big/little, wet/dry) using two objects that differ only in that feature, so the learner must attend to the feature ⚑.
 2. **Ask a feature question** ("What size?" "How does it feel?") or present the object and wait.
-3. **Touch words: let the learner feel it.** Rajagopal et al. (2021) taught words such as soft and prickly from touch alone, with the object out of view, so the answer depended on the feel rather than the look.
-4. **Touch words while seeing the object also work.** Ruffo and Carroll (2025) taught two touch words at a time (for example squishy and bumpy, three objects each): the learner felt the object for about 3 s while seeing it, then heard "How does it feel?". Check every few sessions with the object hidden in a box the learner reaches into; in that study the children named the feel without seeing it, with no extra teaching. Keep warm and cold objects in separate hot/cold bags.
-5. **Combine with object names using a grid.** Set up a small grid (describing words × objects) and teach only some cells, then test the rest. Teaching single words and combinations in the same session produced the most untaught combinations for two of three learners in Bergmann et al. (2022), who used color words with objects ⚑.
-6. **Probe untaught combinations** without prompts before adding new words.
+3. **Touch is always the learner's choice.** Offer the object; the learner may touch it, look at it, or decline. If they decline, teach that word with pictures or by watching the adult touch it, and record "declined touch" (not an error). Use only comfortable items: nothing hot, icy, sharp, slimy or wet unless the learner chooses it, and never guide the hand onto an item. Teach hot and cold with pictures and talk, not contact.
+4. **Touch words: let the learner feel it, if they choose.** Rajagopal et al. (2021) taught words such as soft and prickly from touch alone, with the object out of view, so the answer depended on the feel rather than the look.
+5. **Touch words while seeing the object also work.** Ruffo and Carroll (2025) taught two touch words at a time (for example squishy and bumpy, three objects each): the learner felt the object for about 3 s while seeing it, then heard "How does it feel?". Check every few sessions with the object hidden in a box the learner reaches into; in that study the children named the feel without seeing it, with no extra teaching. Keep warm and cold objects in separate hot/cold bags.
+6. **Relative words need a comparison.** Big, little, long, short, full and empty only make sense next to something else. Always show the comparison object (or a clear reference, such as "bigger than your hand") and ask about one of the two ("Which is big?" or "What size is this one, next to that one?"). The same object can be big in one pair and little in another; include such pairs so the answer depends on the comparison, not the object.
+7. **Combine with object names using a grid.** Set up a small grid (describing words × objects) and teach only some cells, then test the rest. Teaching single words and combinations in the same session produced the most untaught combinations for two of three learners in Bergmann et al. (2022), who used color words with objects ⚑.
+8. **Probe untaught combinations** without prompts before adding new words.
+9. **Score the describing word separately from the object name** ⚑. For "big ball", record whether the describing word was right and, separately, whether the object was named right. A learner who says "big circle" for a big ball got the describing word right. Accept spoken words, sign or a device message.
 
 ## Prompting strategy
 
@@ -108,7 +112,7 @@ The learner will describe objects with describing words, alone and combined with
 - New objects with the same feature (touch words generalized to new objects in Rajagopal et al., 2021)
 - New describing words generally need direct teaching (new sensations did not generalize in that study)
 - Everyday use: "The soup is hot", "My shirt is wet" ⚑
-- Maintenance probes at [PLACEHOLDER: intervals] ⚑
+- Maintenance probes at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -119,7 +123,7 @@ The learner describes things with describing words (big, soft, wet, cold, broken
 ### Get ready
 
 - Pairs of objects that differ in one way (big and little ball, wet and dry sock, full and empty cup)
-- Objects to touch (soft brush, cold pack, warm cloth). Keep warm and cold ones in separate bags.
+- Objects to touch that are comfortable (soft brush, a cool cloth, a slightly warm cloth). Nothing hot, icy or sharp. Use pictures for hot and cold.
 - A box the learner can reach into without seeing
 - Preferred items, data sheet
 
@@ -127,16 +131,18 @@ The learner describes things with describing words (big, soft, wet, cold, broken
 
 1. Teach opposites together (big/little, wet/dry) with two objects that differ only in that way. ⚑
 2. Ask a question about it: "What size?" or "How does it feel?" Wait.
-3. For touch words, let them feel the object for about 3 seconds, then ask "How does it feel?"
+3. For touch words, offer the object. They can touch it or say no. If they touch it, let them feel it for about 3 seconds, then ask "How does it feel?" If they say no, show a picture or touch it yourself and say the word. Saying no is fine and is not a mistake. Never move their hand onto it.
+   For size words, always show the two things side by side and ask about one of them. The same ball can be big next to a marble and little next to a beach ball.
 4. Every few sessions, check touch words with the object hidden in the box.
 5. Then combine describing words with object names ("big ball"). Teach only the pairs your BCBA picked and test the rest.
 6. Check untaught pairs without help before adding new words.
+7. Score the describing word and the object name separately ("big circle" for a big ball: the describing word is right).
 
 ### If they get it wrong or don't respond
 
 1. Say the right word or phrase.
 2. Have them repeat it. ⚑
-3. For touch words, pause, let them feel it again, then say the word.
+3. For touch words, pause, offer it again if they want, then say the word.
 
 ### Rewards
 
@@ -152,7 +158,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when taught pairs are about 80
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Rajagopal 2021 via BACB journal access (Wiley); Bergmann 2022 on PMC (open access).
-- ADDED 2026-12-09 (needs lalo's OK): Ruffo & Carroll (2025, Behav Interv, read in full via BACB/Wiley) for step 4: 11 touch words, rough, smooth, bumpy, squishy, sticky, soft, warm, cold, pokey, grainy, hairy. Not in PubMed; DOI checked on Crossref.
+- ADDED 2026-12-09 (needs the reviewing BCBA's OK): Ruffo & Carroll (2025, Behav Interv, read in full via BACB/Wiley) for step 4: 11 touch words, rough, smooth, bumpy, squishy, sticky, soft, warm, cold, pokey, grainy, hairy. Not in PubMed; DOI checked on Crossref.
 - **Evidence gap:** size and state words (big, broken, full) were not studied in the sources read. Rajagopal covers touch words; Bergmann covers color + object combinations. Opposite-pair teaching is proposed practice. Comparisons (bigger, biggest) are in the Grammar subsection.

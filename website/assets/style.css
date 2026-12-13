@@ -441,7 +441,8 @@ h2.group-header { margin-top: 24px; }
 .section p + p, .section p + ul, .section ul + p, .section ol + p, .section p + ol { margin-top: 10px; }
 .bullets { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
 .bullets li { display: flex; gap: 8px; }
-.bullets li::before { content: "•"; color: var(--secondary); }
+/* Decorative bullet: the "/ ''" alt text keeps it out of the accessibility tree. */
+.bullets li::before { content: "•"; content: "•" / ""; color: var(--secondary); }
 .steps { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
 .steps li { display: flex; gap: 10px; align-items: baseline; }
 .step-num {
@@ -462,6 +463,13 @@ h2.group-header { margin-top: 24px; }
 .tags-card .chip-flow { gap: 6px; }
 .pill { font-size: 15px; padding: 5px 10px; border-radius: 999px; background: var(--fill); }
 .reviewed-line { font-size: 13px; color: var(--secondary); padding: 0 4px; }
+.reviewed-line p { margin: 4px 0; }
+.reviewed-line .history { margin: 4px 0 0; padding-left: 18px; }
+.status-text, .safety-note { font-size: 14px; margin: 6px 0; }
+.safety-note { border-left: 3px solid currentColor; padding-left: 8px; }
+@media print {
+  .status-text, .safety-note, .reviewed-line { color: #000; }
+}
 
 .source { display: flex; flex-direction: column; gap: 8px; }
 .source-top { display: flex; justify-content: space-between; align-items: center; }
@@ -758,3 +766,17 @@ body.sheet-open { overflow: hidden; }
   #simplified.no-simplified h2.print-only { display: none; }
 }
 @media (min-width: 1000px) { .brand { font-size: 23px; } .logo-mark { width: 36px; height: 36px; } }
+
+/* Study-design filter (Search) and evidence details (Sources) */
+.design-filter { display: flex; align-items: center; gap: 8px; margin: 4px 0 8px; font-size: 15px; color: var(--secondary); }
+.design-filter select { font: inherit; color: var(--label); background: var(--card); border: 1px solid var(--separator, #c6c6c8); border-radius: 8px; padding: 6px 10px; min-height: 36px; }
+.source .evidence { font-size: 15px; }
+.source .evidence-note { font-size: 14px; color: var(--secondary); }
+
+/* Licence pages (served by the site so it never links to a private repository) */
+.license-text { white-space: pre-wrap; font: inherit; font-size: 0.9rem; line-height: 1.5; margin: 0; overflow-wrap: anywhere; }
+@media print { p.print-only.credit { font-size: 9pt; margin-top: 18pt; color: #555; } }
+
+/* Shared clinical default awaiting BCBA approval (clinical-defaults.yml); previews only */
+mark.default-pending { background: #e8f0ff; color: inherit; border-bottom: 1px dashed #5b7fd6; padding: 0 1px; }
+@media (prefers-color-scheme: dark) { mark.default-pending { background: #1f2d4d; border-bottom-color: #8fa9e8; } }

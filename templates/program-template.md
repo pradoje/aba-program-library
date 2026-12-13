@@ -41,9 +41,10 @@ sources:                           # at least one; each needs a DOI or a link
     role: Primary study            # Primary study | Replication | Review
     summary: "[PLACEHOLDER] What the study found, in your own words."
 contributors: []                   # optional: names to credit
+release: backlog                   # new programs start in the backlog; only a maintainer changes this to launch
 status: draft                      # a BCBA reviewer changes this to "reviewed"
-reviewedBy: "[PLACEHOLDER]"        # filled in by the reviewer, e.g. "Jane Doe, BCBA"
-reviewedDate: "[PLACEHOLDER]"      # filled in by the reviewer, YYYY-MM-DD
+reviewedBy: pending                 # stays "pending" until a BCBA reviewer approves this content
+reviewedDate: pending               # the reviewer sets YYYY-MM-DD
 version: "0.1"
 ---
 
@@ -52,6 +53,12 @@ version: "0.1"
 ## Goal
 
 [PLACEHOLDER] What the learner will do, under what conditions, across which people, materials and settings.
+
+## When not to use this
+
+_Required for launch programs. Who this program is not for, and when to pause it and ask the BCBA first. Mark clinical wording that is not from a cited source with ⚑._
+
+- [PLACEHOLDER] A learner or situation this program does not fit.
 
 ## Teaching procedure
 
@@ -65,6 +72,12 @@ version: "0.1"
 ## Error correction
 
 [PLACEHOLDER] What the instructor does after an incorrect response or no response.
+
+## Assent and stopping
+
+_Required for launch programs. How the learner shows they don't want to continue, what the instructor does then, and when to stop and tell the BCBA. The shared core comes from clinical-defaults.yml; add the lines specific to this skill._
+
+- [PLACEHOLDER] Skill-specific signs and what to do.
 
 ## Reinforcement
 
@@ -97,6 +110,12 @@ _Optional. A plain-language version of the protocol above for behavior technicia
 ### If they get it wrong or don't respond
 
 1. [PLACEHOLDER] What you do right away.
+
+### When to stop and tell your BCBA
+
+_Required for launch programs._
+
+- [PLACEHOLDER] When to stop, in plain words.
 
 ### Rewards
 

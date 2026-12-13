@@ -25,7 +25,7 @@ materials:
 - Tokens or preferred items
 - Optional sound-matching app or recorded sounds (for step 8)
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: each target word repeated clearly on at least 8 of 10 trials (Aravamudhan & Awasthi, 2020), and untrained words from the same set repeated clearly in probes."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner, with a speech-language pathologist where intelligibility is the goal. Draft suggestion pending review: each target word repeated at the learner's defined target form (the achievable approximation written for that word, for example \"tah\" for \"stop\" at first, then \"top\", then \"stop\") on at least 8 of 10 trials (Aravamudhan & Awasthi, 2020, used 8 of 10 for clear repeats), and untrained words from the same set repeated at their target form in probes."
 targets:
 - One-syllable words
 - Two-syllable words
@@ -45,6 +45,10 @@ sources:
   pmcid: PMC7070137
   url: "https://pubmed.ncbi.nlm.nih.gov/32231978/"
   role: Primary study
+  design: single-case experimental design
+  participants: 2
+  ages: "11 and 15 years"
+  population: "autism with speech sound disorder"
   summary: Two children with autism (11 and 15 years old) were taught to say words starting with sound blends (such as st, sp, sm) clearly by repeating the teacher's model. One word was trained at a time, mixed with words they already said well. Prompts included stretching the hard sound and then fading it, showing lip, tongue and teeth position, and saying the word in parts with a shrinking pause. After a few words were trained, clear speech spread to untrained words with the same blend.
 - authors: Sun, Y., Sun, T., Farrell, C., & Nuzzolo, R.
   year: 2024
@@ -58,10 +62,26 @@ sources:
   pmcid: PMC11219616
   url: "https://pubmed.ncbi.nlm.nih.gov/38966269/"
   role: Primary study
+  design: single-case experimental design
+  participants: 5
+  ages: "27–36 months"
+  population: "toddlers in early intervention for developmental delays"
   summary: Five toddlers (27 to 36 months) whose repeated words were unclear practiced matching sounds on a tablet app, choosing which of two buttons made the same sound, word or phrase as a sample. Steps moved from very different sounds to words that differ only slightly. Each step was mastered after 3 correct in a row. Four of the five toddlers then repeated more of 20 two-syllable words clearly; one toddler who had only just started talking did not improve.
+- authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
+  year: 2016
+  title: Communication Bill of Rights
+  journal: American Speech-Language-Hearing Association (web page; first published in Brady et al., 2016, American Journal on Intellectual and Developmental Disabilities)
+  url: "https://www.asha.org/NJC/Communication-Bill-of-Rights/"
+  role: Guideline
+  design: other
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "not applicable (guidance page, not a study)"
+  summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
+release: launch
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -71,17 +91,24 @@ version: "0.1"
 
 The learner will repeat words, and then short phrases, clearly and right after an adult says them, including words that were never directly taught.
 
+## When not to use this
+
+- The learner has a speech-sound or motor-speech difficulty that has not been assessed; involve a speech-language pathologist first ⚑.
+- The learner communicates well with sign, pictures or a device and repeating words is not part of their plan ⚑.
+
 ## Teaching procedure
 
 1. **Probe first.** Say each word on the probe list once and wait 5 seconds. Give no feedback. Score each answer as full (every syllable matches), partial (some syllables match) or incorrect (Sun et al., 2024). Mix in easy tasks and praise for sitting and listening.
-2. **Pick targets.** Choose a small set of words the learner says partly or unclearly. Group words that share the same hard sound, so you can test whether clear speech spreads to untrained words (Aravamudhan & Awasthi, 2020).
-3. **Teach one word at a time,** mixed in with words the learner already says clearly (Aravamudhan & Awasthi, 2020).
-4. **Model and wait.** Say "Say ___" and the word, then wait a few seconds for the learner to repeat it ⚑.
-5. **Reinforce clear repeats** right away with praise and a token or preferred item.
-6. **Prompt hard parts** (see Prompting strategy) and fade the prompt as soon as possible.
-7. **Probe untrained words** from the same set after each word is mastered. In Aravamudhan and Awasthi (2020), clear speech spread to untrained words after one or more words were trained.
-8. **If repeats stay unclear even though the learner can make the sounds,** add sound-matching practice: the learner hears a sample and picks which of two buttons makes the same sound. Move from very different sounds to words that differ only slightly (rhymes, then phrases that differ by one word). Move on after 3 correct in a row (Sun et al., 2024).
-9. **Build to phrases.** When single words are clear, model two-word and then three-word phrases ("big ball," "I want juice") ⚑.
+2. **Define the target form with a speech-language pathologist** ⚑. "Clear" means different things to different raters. Where intelligibility is the goal, ask the learner's SLP (or a consulting SLP) to write, for each target word, an achievable approximation that counts as correct now (for example, "top" for "stop" while the /s/ cluster is still developing), and to note any sounds that are not yet expected at the learner's age or that need speech therapy rather than repetition practice. Score against that written form, not against an adult's idea of perfect speech.
+   **Keep other ways to communicate open.** Speech practice never blocks other communication. The learner's signs, gestures, pictures and speech device stay within reach, and a request made any way during practice is answered right away.
+3. **Pick targets.** Choose a small set of words the learner says partly or unclearly. Group words that share the same hard sound, so you can test whether clear speech spreads to untrained words (Aravamudhan & Awasthi, 2020).
+4. **Teach one word at a time,** mixed in with words the learner already says clearly (Aravamudhan & Awasthi, 2020).
+5. **Model and wait.** Say "Say ___" and the word, then wait a few seconds for the learner to repeat it ⚑.
+6. **Reinforce repeats that meet the target form** right away with praise and a token or preferred item.
+7. **Prompt hard parts** (see Prompting strategy) and fade the prompt as soon as possible.
+8. **Probe untrained words** from the same set after each word is mastered. In Aravamudhan and Awasthi (2020), clear speech spread to untrained words after one or more words were trained.
+9. **If repeats stay unclear even though the learner can make the sounds,** add sound-matching practice: the learner hears a sample and picks which of two buttons makes the same sound. Move from very different sounds to words that differ only slightly (rhymes, then phrases that differ by one word). Move on after 3 correct in a row (Sun et al., 2024).
+10. **Build to phrases.** When single words are clear, model two-word and then three-word phrases ("big ball," "I want juice") ⚑.
 
 ## Prompting strategy
 
@@ -94,6 +121,11 @@ Aravamudhan and Awasthi (2020) used:
 
 - After an unclear repeat, give the model again (with a prompt if needed) and a second chance (Aravamudhan & Awasthi, 2020).
 - In sound-matching practice, show the correct choice, replay the sound, say "This is the match," and give another chance. After 2 errors in a row, go back to prompted trials (Sun et al., 2024).
+
+## Assent and stopping
+
+{{default:assent-core}}
+- Accept the learner's best attempt as the plan allows; repeated corrections of the same word can be discouraging ⚑.
 
 ## Reinforcement
 
@@ -115,7 +147,8 @@ The learner repeats words, then short phrases, clearly and right after you say t
 
 ### Get ready
 
-- Your BCBA's list of target words, plus words the learner already says clearly
+- Your BCBA's list of target words, with the "counts as right" version of each one (written with the speech therapist), plus words the learner already says clearly
+- Their signs, pictures or speech device, within reach the whole time
 - Tokens or preferred items (learner picks what they're working for)
 - Sound-matching app, if your BCBA adds it
 - Data sheet
@@ -123,35 +156,42 @@ The learner repeats words, then short phrases, clearly and right after you say t
 ### Steps
 
 1. Teach one target word at a time. Mix it in with words they already say clearly.
-2. Say "Say ___" and the word. Wait a few seconds. ⚑
-3. Clear repeat: praise and a token or item right away.
+2. Say "Say ___" and the word. Wait a few seconds.
+3. Repeat that matches the "counts as right" version on your list: praise and a token or item right away. Don't hold out for perfect.
+   If they ask for something another way (sign, picture, device) during practice, answer it right away.
 4. Unclear on a hard sound? Help, then fade the help as soon as you can:
    - Stretch the hard sound ("ssss-top"), then stretch it less.
    - Show where the lips, tongue and teeth go.
    - Say it in parts ("stu… ck"), then shrink the pause.
 5. After each word is learned, check other words from the same set without teaching.
 6. If repeats stay unclear even though they can make the sounds, your BCBA may add sound-matching practice: they hear a sound and pick the button that matches.
-7. When single words are clear, move to 2-word, then 3-word phrases ("big ball", "I want juice"). ⚑
+7. When single words are clear, move to 2-word, then 3-word phrases ("big ball", "I want juice").
 
 ### If they get it wrong or don't respond
 
 1. Unclear repeat: say it again (with help if needed) and give a second chance.
 2. Sound matching: show the right choice, replay the sound, say "This is the match," and try again. After 2 mistakes in a row, go back to helped tries.
 
+### When to stop and tell your BCBA
+
+{{default:stop-core-simplified}}
+- Don't keep correcting the same word over and over; it's discouraging.
+- Tell your BCBA the same day if they often say no to this program or get upset.
+
 ### Rewards
 
 - Praise and tokens for clear repeats
-- The bigger reward for clear repeats with no help ⚑
+- The bigger reward for clear repeats with no help
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when each word is clear on about 8 of 10 tries and untaught words from the same set are clear too.
+Your BCBA sets the exact rule. Tell your BCBA when each word matches its "counts as right" version on about 8 of 10 tries, and untaught words from the same set do too.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - Aravamudhan and Awasthi (2020) worked with 2 older children (11 and 15) on blends at the start of words. Sun et al. (2024) worked with 5 toddlers; one did not improve, and the authors suggest that learners who just started talking may also need work on making the sounds. Neither study teaches phrases; step 9 is not from these sources.
-- Speech sound work overlaps with speech-language pathology; coordinate with the learner's SLP ⚑.
+- Speech sound work overlaps with speech-language pathology; coordinate with the learner's SLP.

@@ -18,8 +18,13 @@ struct BrowseScreen: View {
     var body: some View {
         ScrollView {
             LazyVStack(alignment: .leading, spacing: 24) {
-                ForEach(BrowseGroups.groups(for: store.programs)) { group in
-                    DomainSection(group: group)
+                if store.programs.isEmpty && store.loadError == nil {
+                    EmptyLibraryView().padding(.top, 32)
+                }
+                if !store.programs.isEmpty {
+                    ForEach(BrowseGroups.groups(for: store.programs)) { group in
+                        DomainSection(group: group)
+                    }
                 }
             }
             .padding(16)

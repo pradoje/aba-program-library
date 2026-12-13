@@ -24,7 +24,7 @@ materials:
 - A list of regular plurals (-s, -es) and a short list of irregular plurals
 - Preferred items or tokens
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review, from Guess et al. (1968): for each word, 3 singles in a row, then 3 plurals in a row, then 3 singles and 3 plurals mixed with no errors; the skill is in place when new words come out right in both forms the first time they are shown."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: in mixed probes (singles, pairs and larger groups in random order, with varied objects), new words come out right in both forms the first time they are shown, for regular plurals; irregular plurals (mice, feet, children) are scored and mastered separately. Teaching steps adapted from Guess et al. (1968): for each word, 3 singles in a row, then 3 plurals in a row, then 3 singles and 3 plurals mixed with no errors. The blocked steps are teaching only; mastery is judged on mixed probes."
 targets:
 - Regular plurals with -s and -z sounds (cups, hats, keys, balloons) (Guess et al., 1968)
 - Words ending in a vowel (shoes, trees) (Guess et al., 1968)
@@ -57,9 +57,10 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/16795188/"
   role: Primary study
   summary: A 10-year-old girl with a severe intellectual disability, who named single objects but never used plurals, was taught one new object per session. First she named the single object, then a pair ("cups"), then singles and pairs in random order. Correct answers earned a bite of food. Errors got a "No" and the right word to repeat. After only three objects, she said singular and plural forms correctly for new objects without teaching, and later for groups of three. Irregular plurals were not learned this way ("mans", "childs"), and words ending in a vowel were harder.
+release: backlog
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -76,11 +77,12 @@ The learner will name single items and groups of items with the correct singular
    - Show one object and ask "What do you see?" until the learner says the singular ("cup") 3 times in a row.
    - Show two of the object until the learner says the plural ("cups") 3 times in a row.
    - Mix singles and pairs in random order until the learner gets 3 singles and 3 plurals with no errors.
-3. **Use a new object each session.** After a few objects the learner may say the plural the first time a pair of a new object is shown. Track this "first try" plural as the sign the ending has generalized (Guess et al., 1968).
-4. **Check groups bigger than two.** Mix in groups of three once pairs are steady; in Guess et al. (1968) plurals carried over to trios with no extra teaching.
-5. **Watch words that end in a vowel.** These were harder (shoe, tree, straw). Add more of them if errors appear (Guess et al., 1968).
-6. **If new words still do not carry over, teach more sets.** Teach several small sets and test untaught pictures between them, and add a few made-up words to check the ending is being used (Speckman et al., 2012 used this approach for "-er") ⚑.
-7. **Teach irregular plurals as separate words.** Regular-plural teaching led to "mans", "childs" and "leafs" for irregular words, so teach mice, feet and children as their own targets once the regular ending is solid (Guess et al., 1968) ⚑.
+3. **Keep the blocked runs short and always end with mixed trials** ⚑. Saying "cups, cups, cups" in a block can be right just by repeating the last answer. Count only the mixed trials and probes as evidence; vary the objects (different cups, real objects and pictures) and the amounts (two, three, a handful) so the learner has to look at how many there are.
+4. **Use a new object each session.** After a few objects the learner may say the plural the first time a pair of a new object is shown. Track this "first try" plural as the sign the ending has generalized (Guess et al., 1968).
+5. **Check groups bigger than two.** Mix in groups of three once pairs are steady; in Guess et al. (1968) plurals carried over to trios with no extra teaching.
+6. **Watch words that end in a vowel.** These were harder (shoe, tree, straw). Add more of them if errors appear (Guess et al., 1968).
+7. **If new words still do not carry over, teach more sets.** Teach several small sets and test untaught pictures between them, and add a few made-up words to check the ending is being used (Speckman et al., 2012 used this approach for "-er") ⚑.
+8. **Teach irregular plurals as separate words, and score them separately.** Regular-plural teaching led to "mans", "childs" and "leafs" for irregular words, so teach mice, feet and children as their own targets once the regular ending is solid (Guess et al., 1968) ⚑. Keep a separate row on the data sheet for irregular words: "mouses" shows the learner has the regular ending, and is recorded as "regular ending on an irregular word", not as a failure of the regular-plural goal.
 
 ## Prompting strategy
 
@@ -121,11 +123,11 @@ The learner says the right word for one thing and more than one ("cup" / "cups")
    - Show one. Ask "What do you see?" until they say "cup" 3 times in a row.
    - Show two. Ask until they say "cups" 3 times in a row.
    - Mix one and two randomly until they get 3 and 3 with no mistakes.
-2. Use a new object every session.
+2. Use a new object every session. In the mixed part, use different versions of the object and different amounts (2, 3, a handful). Only the mixed tries and checks count as the real score.
 3. Watch for the first time they say the plural for a new object without help. Write it down. That's the sign it's working.
 4. Mix in groups of three once pairs are steady.
 5. Words ending in a vowel sound (shoe, tree) are harder. Add more of them if needed.
-6. Teach irregular words (mice, feet, children) as their own words, after the regular ending is solid. ⚑
+6. Teach irregular words (mice, feet, children) as their own words, after the regular ending is solid. Write them on their own line. "Mouses" means they know the regular ending; mark it on the irregular line, not as a regular-plural mistake. ⚑
 
 ### If they get it wrong or don't respond
 
@@ -146,7 +148,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when new words come out right 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on 2026-12-09:** Speckman et al. (2012) on PMC; Guess et al. (1968) through lalo's BACB journal access (Wiley).
-- **ADDED 2026-12-09 (needs lalo's OK):** Guess et al. (1968) now supports the core teaching steps. It is one learner, from 1968 (the paper uses dated wording for disability, not repeated here), with a long history of imitation and naming training before the study.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on 2026-12-09:** Speckman et al. (2012) on PMC; Guess et al. (1968) through the reviewing BCBA's BACB journal access (Wiley).
+- **ADDED 2026-12-09 (needs the reviewing BCBA's OK):** Guess et al. (1968) now supports the core teaching steps. It is one learner, from 1968 (the paper uses dated wording for disability, not repeated here), with a long history of imitation and naming training before the study.
 - **Evidence gap:** the "-es" ending and irregular plurals were not taught in either study; those targets are marked ⚑. Related older JABA studies not read: Sailor (1971, plural /s/ vs /z/ sounds) and Guess (1969, receptive vs spoken plurals).

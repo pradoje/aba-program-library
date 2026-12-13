@@ -1,0 +1,22 @@
+# BCBA reviewers who can approve programs for publication.
+#
+# This is the only place a reviewer's name and certification number are stored. Programs record
+# only `reviewedBy: "Name, Credential"`; the website and the app's programs.json look up the
+# certification number here. A reviewed program whose reviewedBy does not match an entry below
+# fails validation.
+#
+# To add a reviewer, open a pull request that adds an entry (see CONTRIBUTING.md, "For reviewers").
+# A maintainer checks the certification in the certifying body's public registry before merging.
+#
+#   id                   lowercase-with-hyphens; used with npm run approve -- <slug> --reviewer <id>
+#   name                 as it should appear publicly
+#   credential           e.g. BCBA or BCBA-D
+#   certifyingBody       e.g. BACB
+#   certificationNumber  as shown in the certifying body's registry (quoted)
+
+reviewers:
+  - id: juan-prado
+    name: Juan Prado
+    credential: BCBA
+    certifyingBody: BACB
+    certificationNumber: "1-20-42600"

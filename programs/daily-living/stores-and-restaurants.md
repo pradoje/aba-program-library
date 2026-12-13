@@ -26,12 +26,12 @@ materials:
 - Money or payment method (see Money and time), and a data sheet, pen or app
 targets:
 - Walks into the store, gets a cart or basket and stays with the adult
-- "Finds [PLACEHOLDER: number] items from a picture shopping list and puts them in the cart"
+- "Finds the items from a picture shopping list and puts them in the cart"
 - Waits in the checkout line, puts items on the counter and hands over payment
 - Orders food at a counter (by speech, picture or device) and answers the cashier's questions ("for here or to go?")
 - Carries the tray or waits at the table, eats the meal seated and uses the napkin
 - Leaves the store or restaurant when told it is time to go
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: the learner completes at least [PLACEHOLDER: e.g., 85%] of the task-analysis steps without help in 3 outings in a row (Gil et al., 2019 used 85% of steps and 5 of 6 list items across 3–5 sessions), and then in a second store or restaurant."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: every critical step marked on the task analysis (see step 2) is done correctly on 3 outings in a row, and a share of the remaining steps that the BCBA sets (for example, 85%) is done without help (Gil et al., 2019, used 85% of steps and 5 of 6 list items across 3–5 sessions), then in a second store or restaurant. A missed critical step is reported on its own and is never averaged away. Steps marked as the adult's responsibility are not scored for the learner. Using a picture list, menu card or AAC device counts as independent use of an available support and is recorded as such."
 sources:
 - authors: Gil, V., Bennett, K. D., & Barbetta, P. M.
   year: 2019
@@ -81,9 +81,10 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/22477706/"
   role: Primary study
   summary: Staff were doing simple community tasks for adults with severe autism, such as putting groceries in the cart and pushing it. After about 10–15 minutes of training, staff used a quick on-the-spot routine instead (say the instruction, wait and watch, show with a gesture, then guide by touch) with praise. The adults soon did the tasks themselves, some without being asked, and kept doing them for up to 33 weeks.
+release: backlog
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -97,6 +98,8 @@ The learner will take part as independently as possible in shopping and eating o
 
 1. **Pick the places with the family** ⚑. Choose the store and restaurant the family really uses. Teaching in the real place works best for community skills (Gil et al., 2019).
 2. **Write a task analysis for each place** ⚑. Example for a store (based on Gil et al., 2019): enter → get cart → look at the first item on the list → walk to the aisle → find the item → put it in the cart → check it off → next item → go to checkout → put items on the counter → pay → take the bag → leave. Example for a fast-food restaurant (based on Mechling & Cronin, 2006; Vaughn et al., 2002): wait in line → order → answer "for here or to go?" → pay → wait for the tray → carry it to the table → eat seated → clean up → leave.
+   **Mark the critical steps and the adult's steps** ⚑. On each task analysis, mark (a) critical steps that must be right every time, such as staying with the adult in the parking lot and at the doors, not leaving the store with unpaid items, handing over payment and taking the change and card back, and telling the cashier about a food allergy; and (b) steps that remain the adult's responsibility for this learner, such as crossing the parking lot, handling the card PIN, checking allergens, or carrying hot food. Score critical steps individually on every outing; do not average them into a percentage. Adult steps are done by the adult and not scored.
+   **Supports are allowed.** A picture shopping list, a pre-marked menu and an AAC device stay available as supports. Record "independent with list/AAC" separately from "independent, no support" and from "needed a prompt".
 3. **Baseline.** On an outing, give the starting instruction ("Find the items on the list" or "It's your turn to order") and record which steps the learner does alone, without help (Gil et al., 2019; Mechling & Cronin, 2006).
 4. **Stop doing simple steps for the learner** (Parsons et al., 2009). Adults often push the cart, order or carry the tray for the learner. Give the learner the chance and teach on the spot.
 5. **Teach with least-to-most prompts in the real place** (Gil et al., 2019; Parsons et al., 2009). Give the instruction, wait about 3–5 seconds, then use a gesture and short description, then partial physical help, then full help only as needed. Praise each step done alone.
@@ -135,7 +138,7 @@ The learner will take part as independently as possible in shopping and eating o
 - Different lists and menus (new order, new items) (Gil et al., 2019)
 - Different cashiers and questions, including unexpected ones ("Would you like a larger size?") (Mechling & Cronin, 2006)
 - Different adults (parents, siblings, staff), and caregivers coached to run the outing (Vaughn et al., 2002)
-- Maintenance probes at [PLACEHOLDER: intervals, e.g., 1, 3 and 6 months] ⚑
+- Maintenance probes at intervals the BCBA sets (for example, 1, 3 and 6 months) ⚑
 
 ## Simplified protocol
 
@@ -155,13 +158,13 @@ The learner learns the steps of going to a store or restaurant: using a shopping
 
 1. Before you go, look at photos or a short video of the place and practice what to say.
 2. At the place, give the first instruction, for example "Find the items on the list" or "It's your turn to order."
-3. Let them do each step. Don't do it for them.
+3. Let them do each step. Don't do it for them, except the steps your BCBA marked as yours (like crossing the parking lot, the card PIN, checking for allergies, carrying hot food).
 4. If they don't start a step, wait a few seconds, then help a little: point and tell them. Help more only if needed.
 5. Praise every step they do on their own.
 6. Give them something to do or a drink while they wait in line.
 7. At the restaurant, sit away from distractions and play or talk with them during the meal.
 8. Warn them before it's time to leave, and make leaving fun.
-9. Write down which steps they did on their own.
+9. Write down which steps they did on their own. Mark each critical step (staying with you near cars and doors, paying, getting the change and card back, telling about allergies) on its own line: done or missed. Using their picture list or device counts as doing it on their own with a support; write which.
 
 ### If they get it wrong or don't respond
 
@@ -178,13 +181,13 @@ The learner learns the steps of going to a store or restaurant: using a shopping
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does most of the steps alone (your BCBA will set the percentage) in 3 outings in a row, and then in a new store or restaurant.
+Your BCBA sets the exact rule. ⚑ Every critical step must be right; a missed one is reported even if the other steps went well. Tell your BCBA when the learner does most of the steps alone (your BCBA will set the percentage) in 3 outings in a row, and then in a new store or restaurant.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Items marked `[PLACEHOLDER]` are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Gil et al. (2019) and Parsons et al. (2009) checked against PubMed and read in full on PMC on 2026-12-10. Mechling & Cronin (2006) and Vaughn et al. (2002) are not indexed in PubMed; checked against Crossref and read in full through BACB ProQuest on 2026-12-10.
 - **Participants:** three of the four studies were with teens or adults with intellectual disability (Gil et al., 2019; Mechling & Cronin, 2006; Parsons et al., 2009). Vaughn et al. (2002) was a single 7-year-old with autism. Results for young children are extrapolated ⚑.
 - **Sit-down restaurants:** no study on sit-down restaurant skills (waiting to be seated, ordering from a server, waiting for food) was found; those steps are extrapolated from the fast-food studies.

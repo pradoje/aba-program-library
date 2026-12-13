@@ -17,7 +17,7 @@ assessmentTags:
 summary: Teaches the learner to choose to play near a peer or sibling with similar toys, and to stay and play there, by pairing the peer's play area with better or longer access to favorite toys and having the partner comment on their own play.
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
-- Plays on their own with at least a few toys (see "Using toys the right way") ⚑
+- Plays on their own with at least a few toys (see "Exploring new ways to play") ⚑
 - Can move to a play area when told "Go play" ⚑
 - A current preference assessment for toys
 materials:
@@ -25,7 +25,7 @@ materials:
 - Duplicate sets of favorite toys (one per area) and some less-liked toys
 - A peer or sibling who plays well and can be coached
 - Timer and data sheet (area chosen, time near the peer)
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: chooses the area with the peer on 80% of chances across 3 sessions when both areas have equally good toys, then stays and plays near the peer for [PLACEHOLDER: minutes] during free play."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: in equal-access probes only (same toy and same play time in both areas), chooses the area with the peer on at least 80% of chances (for example, at least 4 of 5) across 3 sessions, then stays and plays near the peer for a time the BCBA sets during free play. Choices made while the peer's area offers a longer turn or a better toy are not used to judge preference. Choosing solo play is never scored as an error."
 targets:
 - Goes to the play area where a peer or sibling is playing
 - Plays with similar toys next to a peer for a set time
@@ -59,9 +59,10 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/30538914/"
   role: Primary study
   summary: "Older siblings were trained in about 30 minutes to play next to their autistic brother or sister with matching toys, comment on their own play, answer everything the child said, and avoid questions and directions, while fading play scripts. The autistic children's play comments rose and lasted weeks later."
+release: backlog
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -82,7 +83,9 @@ The learner will choose to play near peers or siblings with similar toys and sta
    - **Better toy:** the favorite toy is always in the peer's area; a less-liked toy is in the other.
    After each turn, bring the learner back to the middle, wait 15 s, and say "Go play" again.
 6. **Even things out.** Once the learner chooses the peer's area almost every time, make both areas equal again and check if the choice holds. If it doesn't, go back to step 5 and try the other option (for one boy only the better-toy option worked).
-7. **Coach the partner** to play next to the learner with matching toys, comment on their own play ("My tower is tall!") and answer anything the learner says, without questions or directions (Akers et al., 2018).
+   **Read preference only from the equal-access probe** ⚑. During step 5, choosing the peer's area mostly shows that the learner wants the longer turn or the better toy; it does not show a preference for being near the peer. Only choices made when both areas offer the same toy and the same time (baseline and this step) say anything about social preference, and only those are used to judge progress.
+   **Solo play stays a real choice for both children.** Either child may choose to play alone, in the other area or elsewhere, at any time. Do not block, redirect or prompt a child back to the shared area, and never use the peer's area to withhold a favorite toy outside these short, planned sessions. If, in equal-access probes, a learner keeps choosing solo play, tell the BCBA and respect it; the team reviews the goal with the learner and family.
+7. **Coach the partner**, who also agrees to take part and may stop or move away whenever they want, to play next to the learner with matching toys, comment on their own play ("My tower is tall!") and answer anything the learner says, without questions or directions (Akers et al., 2018).
 8. **Lengthen time together** and move to everyday play areas with more children ⚑.
 
 ## Prompting strategy
@@ -109,7 +112,7 @@ The learner will choose to play near peers or siblings with similar toys and sta
 - The classroom and home (Hoch et al., 2002 checked both)
 - More than one child in the play area ⚑
 - Free play without the two-area setup ⚑
-- Maintenance checks at [PLACEHOLDER: intervals] ⚑
+- Maintenance checks at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -133,7 +136,8 @@ The learner chooses to play near a peer or sibling with similar toys and stays t
    - **Longer play:** peer's area = long turn (about 90 seconds), other area = short turn (10 seconds).
    - **Better toy:** the favorite toy is always in the peer's area.
 5. After each turn, bring them back to the middle, wait 15 seconds, and say "Go play" again.
-6. Once they pick the peer's area almost every time, your BCBA will even out the areas to see if it holds.
+6. Once they pick the peer's area almost every time, your BCBA will even out the areas to see if it holds. Only those "even" checks show whether they like playing near the peer; the longer-turn or better-toy picks don't.
+   Either child can choose to play alone at any time. Don't stop them or bring them back. Tell your BCBA if the learner keeps choosing to play alone in the even checks.
 7. Coach the peer to play next to them with matching toys and talk about their own play ("My tower is tall!"), without questions or directions.
 8. Later, longer time together and real play areas with more children. ⚑
 
@@ -141,7 +145,7 @@ The learner chooses to play near a peer or sibling with similar toys and stays t
 
 1. Choosing the other area isn't a mistake. It just gets the smaller reward.
 2. Doesn't move: say "Go play" again, then gesture to both areas.
-3. Wanders off: bring them back to the middle and say "Go play." ⚑
+3. Wanders off during a session: you can invite once ("Go play"). If they want to play somewhere else or alone, let them. ⚑
 4. Aggression near the peer: stop and follow the behavior plan. ⚑
 
 ### Rewards
@@ -157,7 +161,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner picks the pee
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Hoch et al. (2002) via Wiley ePDF with lalo's BACB access (nothing saved); Akers et al. (2018) on PMC.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Hoch et al. (2002) via Wiley ePDF with the reviewing BCBA's BACB access (nothing saved); Akers et al. (2018) on PMC.
 - **Evidence gap:** searched PubMed and PMC (JABA, BAP, Behav Interv, Behav Modif, JADD, early-childhood special education journals) for "parallel play" and play near peers; Hoch et al. (2002) was the only direct study found. It measured choosing an area, not playing side by side or for how long. Akers et al. (2018) supports the partner's behavior, not the learner's choice.
 - Hoch et al. (2002) learners were 9–11; using this with preschoolers is an extension ⚑.

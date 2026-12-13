@@ -25,7 +25,7 @@ materials:
 - Picture or body-chart support for learners who use pictures ⚑
 - Preferred items for reinforcement
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 80% unprompted correct for 2 consecutive days on the taught sensation and body-part set (Rajagopal et al., 2021), then correct answers with new objects."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: at least 80% unprompted correct for 2 consecutive days on the taught sensation and body-part set (Rajagopal et al., 2021), then correct answers with new objects."
 targets:
 - Sensation words (soft, prickly, cold, tickly, rough, wet)
 - Sensation + body part ("That feels cold on my hand")
@@ -57,9 +57,17 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/38149220/"
   role: Review
   summary: A review of 10 studies on how autistic children show pain. Children used both words and nonverbal signs (behavior changes, sounds, facial expression), and these often differed from other children's. The authors recommend combining the child's own report with reports from parents and caregivers, and using picture supports.
+- authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
+  year: 2016
+  title: Communication Bill of Rights
+  journal: American Speech-Language-Hearing Association (web page; first published in Brady et al., 2016, American Journal on Intellectual and Developmental Disabilities)
+  url: "https://www.asha.org/NJC/Communication-Bill-of-Rights/"
+  role: Guideline
+  summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
+release: backlog
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -72,12 +80,13 @@ The learner will tell others what they feel in their body and where (texture, te
 ## Teaching procedure
 
 1. **Choose 3 sensations × 3 body parts** (for example soft, prickly, cold on arm, hand, tummy) as the teaching set; keep other body parts, objects and sensations for later tests (Rajagopal et al., 2021).
-2. **Hide the object.** Touch the body part with the object out of the learner's view, so the answer depends on what they feel rather than what they see.
+2. **Ask permission, then hide the object** ⚑. Touch demonstrations are optional. Before each session, show the objects and ask the learner (and confirm with caregivers) whether they are OK with being touched by them, and on which body parts; they may choose the learner's own hand placing the object, or decline. Stop at once at any "no", pulling away or sign of discomfort, and do not ask again that session. Use only comfortable items (nothing icy, sharp or scratchy enough to hurt). Then touch the agreed body part with the object out of the learner's view, so the answer depends on what they feel rather than what they see. A learner who declines can practice with pictures, a doll and describing what they see the adult feel.
 3. **Do not ask a question.** In the study the touch itself was the cue; the learner was taught to comment ("That feels prickly on my tummy").
 4. **Model immediately at first.** For the first 2 sessions, give the full phrase right as the touch starts; then wait 5 s before the model (Rajagopal et al., 2021).
 5. **Add sensations, body parts and objects** once the first set is mastered.
 6. **If the learner mixes up sensations,** two adjustments helped in the study: a short spoken rule before the session, or a brief practice telling the sensations apart before teaching.
-7. **Bridge to pain and discomfort** ⚑. Teach "hurts" and where, using safe practice (pretend bumps, a doll), and ask caregivers to prompt the phrase during real minor bumps. Support with a body chart or pictures if the learner uses them (Johnson et al., 2023).
+7. **Bridge to pain and discomfort** ⚑. Teach "hurts" and where, using safe practice (pretend bumps, a doll), and keep a body chart or pictures available if the learner uses them (Johnson et al., 2023).
+8. **Act on every real report of pain, right away** ⚑. When the learner says, signs, points, shows on a chart or device, or otherwise signals that something hurts or feels wrong, stop teaching and respond: comfort, look, and get help (the caregiver, the nurse or doctor, the safety plan). The right word, the exact place, or a visible injury are never needed before help is given; a report that is vague or in the "wrong" word still gets a response. Do not turn a real report into a teaching trial or ask the learner to say it "properly" first. Record what happened and tell the caregiver and BCBA.
 
 ## Prompting strategy
 
@@ -111,7 +120,7 @@ The learner tells you what they feel and where ("That feels cold on my hand", "M
 
 ### Get ready
 
-- Safe objects with different feels (feather, soft brush, pinecone, cold pack, rough sponge)
+- Safe, comfortable objects with different feels (feather, soft brush, a cool (not icy) cloth, a smooth stone)
 - A small screen or cloth so they can't see the object
 - Body chart or pictures, if the learner uses them ⚑
 - Your BCBA's set: 3 feelings × 3 body parts
@@ -119,13 +128,14 @@ The learner tells you what they feel and where ("That feels cold on my hand", "M
 
 ### Steps
 
-1. Touch the body part with the object, out of their view.
+1. First show them the objects and ask if it's OK to touch them with each one, and where. If they say no or pull away, stop. They can practice with pictures and a doll instead. Then touch the agreed body part with the object, out of their view.
 2. Don't ask a question. The touch is the signal.
 3. First 2 sessions: say the full phrase as the touch starts ("That feels prickly on my tummy"). They copy it.
 4. After that, wait 5 seconds before saying it.
 5. Add new feelings, body parts and objects when the first set is learned.
 6. If they mix up feelings, your BCBA may add a short rule or practice before the session.
-7. Pain: practice "hurts" and where with pretend bumps or a doll. Ask caregivers to help them say it during real small bumps. ⚑
+7. Pain: practice "hurts" and where with pretend bumps or a doll. ⚑
+8. If they ever tell or show you something really hurts (any word, sign, point, chart or device), stop and help right away: comfort, check, and get the family or nurse. Never wait for the right word, the exact spot, or a mark you can see.
 
 ### If they get it wrong or don't respond
 
@@ -145,7 +155,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner is about 80% 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of Rajagopal et al. (2021) read via BACB journal access (Wiley); Johnson et al. (2023) read in full on PMC (open access), both on 2026-12-09.**
 - No behavior-analytic study taught pain reporting directly. Steps on "hurts" and pain scales are proposed practice. Emotions ("happy", "sad") are left to a social/emotion program.
 - Safety: avoid any procedure that causes real pain. Medical concerns go to the learner's doctor.

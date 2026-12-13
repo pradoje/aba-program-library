@@ -13,7 +13,7 @@ assessmentTags:
 - tool: Vineland-3
   domain: Communication
   subdomain: Expressive
-summary: Teaches the learner to ask with full phrases ("I want the cars, please", "Can I have...") and to vary how they ask, then to add describing words ("the big red car") when more than one choice is available.
+summary: "Builds on requests the learner already makes. Every understandable request is honored; adults model full phrases and different polite ways to ask, and teach describing words (\"the big car\") where they make a real difference, such as choosing between two sizes."
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Asks for many items with single words (see Requesting Favorite Items)
@@ -24,7 +24,7 @@ materials:
 - "For describing words: two or more versions of the same item that differ by one feature (big/small car, red/blue cup)"
 - Optional voice-recorder button or written card for scripts (Betz et al., 2011)
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: framed requests on at least 80% of requests across 3 consecutive sessions, with framed requests also appearing for items never taught (Hernandez et al., 2007); for variety, at least 3 different frames used in a session without prompts (Betz et al., 2011)."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: in probes with no models, the learner uses a framed request on at least 80% of requests across 3 consecutive sessions, including items never taught (Hernandez et al., 2007); at least 3 different frames used in a session without prompts (Betz et al., 2011); and when two versions of an item are offered, names the distinguishing feature on at least 8 of 10 trials. Recorded separately: every understandable request was honored."
 targets:
 - '"I want ___, please"'
 - '"Can I have ___?" / "May I have ___?"'
@@ -57,9 +57,17 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/21709793/"
   role: Primary study
   summary: Three preschoolers with autism (3–4 years) who always asked for snacks the same way ("I want ___") were taught new frames ("Can I please have ___?", "I would like ___") with a recorded script on a button that was faded word by word. When each frame was rewarded only the first time it was used in a session, the children began using more different ways of asking.
+- authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
+  year: 2016
+  title: Communication Bill of Rights
+  journal: American Speech-Language-Hearing Association (web page; first published in Brady et al., 2016, American Journal on Intellectual and Developmental Disabilities)
+  url: "https://www.asha.org/NJC/Communication-Bill-of-Rights/"
+  role: Guideline
+  summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
+release: backlog
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -67,18 +75,18 @@ version: "0.1"
 
 ## Goal
 
-The learner will ask for wanted items and activities with full phrases (subject + verb + item, e.g., "I want the puzzle, please"), will use several different polite forms rather than one fixed phrase, and will add a describing word when it is needed to say which one they want, across people and settings.
+The learner's understandable requests (a word, sign, picture, device message or gesture) will always be honored. Building on that, the learner will learn to ask with full phrases (subject + verb + item, e.g., "I want the puzzle, please"), will use several different polite forms rather than one fixed phrase, and will add a describing word when there is a real choice to make (two sizes, two colors), across people and settings.
 
 ## Teaching procedure
 
 1. **Find out how the learner asks now.** Set out preferred items and record every way the learner asks for 3-minute periods: grabbing or whining, single words, or phrases (Hernandez et al., 2007).
 2. **Set up the opportunity.** Place a set of preferred items on the table, in view but out of reach. Hernandez et al. (2007) gave 30 s of access after each accepted request; Betz et al. (2011) used 5-minute snack sessions with 3 snacks chosen from a quick preference check.
-3. **Require a phrase.** Give access only after a framed request, starting with the single frame the learner is closest to (e.g., "I want ___, please"). Grabbing, whining or single words do not get the item (Hernandez et al., 2007) ⚑.
-4. **Model and fade.** If the learner does not use the frame within 5 s, model it ("I want the cars, please"). Fade the model with a delay that grows 1 s after each correct request and shrinks 1 s after an incorrect one; stop modeling after 3 sessions with no models needed (Hernandez et al., 2007).
+3. **Honor the request, then model the phrase** ⚑. If the learner asks with one word, a sign, a picture, a device message or a point and you know what they want, give it. As you hand it over, model the frame the learner is closest to ("I want the cars, please"). Phrase-only access (Hernandez et al., 2007, where single words did not get the item) is a study condition, described in Sources, and is not the default here (NJC Communication Bill of Rights). Grabbing an item from someone else is redirected to asking, and then the request is honored.
+4. **Practice the frame in short teaching sets, without holding back what was understood.** In planned practice, pause for up to 5 s before modeling so the learner has a chance to use the frame on their own; model it if they don't. The delay can grow 1 s after each framed request and shrink 1 s after a shorter one (Hernandez et al., 2007). Record whether the frame was unprompted, separately from whether the request was honored.
 5. **Check for spread.** After one or two frames are taught, check whether the learner uses framed requests for other items without teaching. All three children in Hernandez et al. (2007) did.
 6. **Build variety.** If the learner only ever uses one frame, teach new frames with a script (a recorded button or written card that says "Can I please have"). Guide the learner to use the script if they ask in another way twice in a row. Fade the script one word at a time from the end ("I would like" → "I would" → "I" → button only → colored sticker only), moving on after 90% correct in a session (Betz et al., 2011).
-7. **Reward new frames** ⚑. In Betz et al. (2011) each frame earned the snack only the first time it was used in a session, which increased the number of different frames. Use this only with learners who already have several frames, and keep sessions short.
-8. **Add describing words.** Offer two or more versions of an item that differ in one way (big/small, red/blue). Give the one the learner names; if they say only "car", ask "Which one?" or model "the big car" ⚑ (common practice; not tested in these sources).
+7. **Notice new frames** ⚑. In Betz et al. (2011) each frame earned the snack only the first time it was used in a session, which increased the number of different frames. Here, every request is honored; new frames get extra praise or a bigger choice instead.
+8. **Add describing words only where they matter.** Offer two versions of an item that differ in one way the learner cares about (a big and a small cookie, the red and the blue car). If the learner says only "car" and it is unclear which one, ask "Which one?" and accept a word, point or device message; model "the big car" as you give it ⚑. When only one item is there, one word already identifies it: honor it right away (common practice; not tested in these sources).
 
 ## Prompting strategy
 
@@ -88,15 +96,16 @@ The learner will ask for wanted items and activities with full phrases (subject 
 
 ## Error correction
 
-- **Short or unclear request:** wait, then model the full frame; give the item after the learner copies it.
-- **Same frame repeated** (variety phase only): give a gentle cue ("Ask a different way") or prompt the next script ⚑.
-- Ignore incomplete frames and problem behavior; prompt again after a pause (Betz et al., 2011).
+- **Short request that you understand:** give the item and model the full frame once. Do not hold the item until the learner repeats it.
+- **Unclear request:** ask a choice question ("The big one or the small one?") and accept any clear answer.
+- **Same frame repeated** (variety phase only): model a different frame next time; the request is still honored ⚑.
+- Problem behavior: follow the learner's behavior plan; once calm, model the request.
 
 ## Reinforcement
 
-- The requested item, given right away after an accepted request.
-- Praise is optional; the item is the main reinforcer.
-- Keep extinction of old forms (grabbing, single words) brief and paired with quick prompts so the learner does not get frustrated ⚑.
+- The requested item, given right away after any understandable request.
+- Extra enthusiasm, or a bigger choice, for new frames and describing words, if the learner likes it ⚑.
+- Betz et al. (2011) gave the snack only the first time each frame was used in a session; that study condition is not used here because it withholds understood requests.
 
 ## Generalization
 
@@ -109,7 +118,7 @@ The learner will ask for wanted items and activities with full phrases (subject 
 
 ### What you're teaching
 
-The learner asks with full phrases ("I want the puzzle, please", "Can I have juice?"), uses different polite ways to ask, and adds a describing word when needed ("the big car").
+The learner already asks in some way. Always give what they ask for when you understand it. Then show them full phrases ("I want the puzzle, please"), different polite ways to ask, and describing words when there's a real choice ("the big car").
 
 ### Get ready
 
@@ -121,33 +130,34 @@ The learner asks with full phrases ("I want the puzzle, please", "Can I have jui
 ### Steps
 
 1. Set out the items. Wait for them to ask.
-2. Give the item only after a full phrase (start with the one they're closest to, like "I want ___, please"). Grabbing, whining or one word doesn't get the item. ⚑
-3. No phrase within 5 seconds: say it for them to copy ("I want the cars, please"). Give the item when they copy it.
-4. After each right request, wait 1 second longer before helping. After a mistake, wait 1 second less.
-5. If they only ever use one phrase, teach new ones with the script button or card ("Can I please have"). Fade it one word at a time from the end.
-6. Your BCBA may reward only new phrases in a session. Use this only if they say so. ⚑
-7. Describing words: offer two versions. If they say only "car", ask "Which one?" or say "the big car" for them to copy. ⚑
+2. If you understand what they want (a word, sign, picture, device or point), **give it**. As you hand it over, say the full phrase once ("I want the cars, please"). They don't have to copy it.
+3. In short practice sets, wait up to 5 seconds before saying the phrase, so they have a chance to say it themselves.
+4. Write down two things: the request was honored, and whether they used the phrase on their own.
+5. If they only ever use one phrase, show new ones with the script button or card ("Can I please have").
+6. Describing words: offer two versions that really differ (big cookie, small cookie). If you can't tell which they want, ask "Which one?" and accept a word, point or button. Say "the big cookie" as you give it. ⚑
+7. If there's only one, one word is enough: give it right away.
 
 ### If they get it wrong or don't respond
 
-1. Short or unclear request: wait, then say the full phrase. Give the item after they copy it.
-2. Same phrase every time (variety phase only): "Ask a different way," or help with the next script. ⚑
-3. Problem behavior or half phrases: pause, then help again.
+1. Short request you understand: give the item and say the full phrase once.
+2. Unclear request: ask "This one or that one?" and accept any clear answer.
+3. Same phrase every time (variety phase only): show a different phrase next time. Still give the item. ⚑
+4. Problem behavior: follow the behavior plan. When calm, show the request.
 
 ### Rewards
 
-- The item they asked for, right away
-- Keep the "no item for grabbing" part short, with quick help, so they don't get frustrated ⚑
+- The item they asked for, right away, for any request you understand
+- Extra praise for new phrases and describing words
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when about 80% of requests are full phrases for 3 sessions, also for new items, and they use several different phrases.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when about 80% of requests are full phrases on their own (before you say anything) for 3 sessions, also for new items, they use several different phrases, and they name the difference when there are two versions.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - Describing words in requests (adjectives) are not directly tested in these sources. Owen et al. (2024, JABA, doi 10.1002/jaba.1026, qualifying autoclitics) and Sellers et al. (2016, AVB, PMC4883552) are candidates to add after reading.
 - Hernandez et al.'s participants were preschoolers at risk for language delay (not all autistic).

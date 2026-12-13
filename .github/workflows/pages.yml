@@ -2,7 +2,7 @@ name: Website
 
 # Builds the public website from programs/ and deploys it to GitHub Pages.
 # Pull requests only build it (so a broken page is caught before merge); pushes to main also deploy.
-# The live site shows reviewed programs only (lalo's decision, 2026-12-08). Drafts are built
+# The live site shows reviewed programs only (The reviewing BCBA's decision, 2026-12-08). Drafts are built
 # into a separate preview artifact on every run so they can be checked before review.
 #
 # GitHub Pages on the free plan needs a PUBLIC repository. While this repo is private the

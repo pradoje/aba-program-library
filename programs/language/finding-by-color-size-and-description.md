@@ -23,7 +23,7 @@ materials:
 - Pre-planned arrays that rotate the target's position
 - Preferred items for reinforcement
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: at least 13 of 15 unprompted correct for 3 blocks in a row on a 3-item set (Bao et al., 2017), then correct with new items that have the same feature."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: at least 13 of 15 unprompted correct for 3 blocks in a row on a 3-item set (Bao et al., 2017), then correct with new items that have the same feature."
 targets:
 - Colors and shapes
 - Size (big, little, long, short)
@@ -55,9 +55,10 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/28833111/"
   role: Primary study
   summary: Three children with autism learned features ("Point to the one that has wings"), functions ("Point to the one that you read") or groups ("Point to the one that is transportation") of pictures they could already name, in 15-trial blocks with 3 pictures. Teaching the child to say the answer first, and then checking whether they could point to it, was fastest for all three. Pointing usually came without extra teaching (11 of 12 sets). Teaching pointing first rarely produced saying it without extra teaching.
+release: backlog
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -76,10 +77,11 @@ The learner will pick the item that matches a spoken color, shape, size or descr
 5. **Use 15-trial blocks** (each target 5 times) for feature targets (Bao et al., 2017).
 6. **Change the items often** so the learner responds to the feature, not a particular object ⚑.
 7. **For size words, teach with pairs or groups where size is the only difference,** then vary the items so "big" means bigger than the others, not one fixed size ⚑.
+8. **Check that the spoken cue controls the choice** ⚑. Keep the same items on the table and change only the instruction across trials. For example, with a small red ball, a big blue ball and a small yellow car: the red ball is correct for "Red" and a distractor for "Blue" or "Find big". Once a feature is mixed with another (color and size), include trials where one item is correct for one instruction and wrong for the next. Rotate positions independently of the instruction, so neither a position nor a favorite item predicts the answer. If the learner picks the same item or the same spot whatever you say, the cue is not yet in control: tell the BCBA.
 
 ## Prompting strategy
 
-- Point to the correct item right after the instruction; if needed, guide the learner's hand (Bao et al., 2017).
+- Point to the correct item right after the instruction; if needed and the learner accepts touch, guide the learner's hand (Bao et al., 2017). If the learner pulls away, use pointing or a matching item instead.
 - A matching prompt (holding up an identical item) is a good option for learners who match well (Grow & LeBlanc, 2013).
 - Fade with a growing delay; avoid placing the right item closer to the learner (Grow & LeBlanc, 2013).
 
@@ -96,7 +98,7 @@ The learner will pick the item that matches a spoken color, shape, size or descr
 
 - New items with the same feature, real objects and pictures
 - Everyday use: "Get the blue cup", "Bring me the wet towel" ⚑
-- Maintenance probes at [PLACEHOLDER: intervals] ⚑
+- Maintenance probes at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -116,10 +118,11 @@ The learner picks the item you describe by color, shape, size or a describing wo
 2. Lay out the items. Move the right one to a different spot each time.
 3. Keep the instruction short: "Red" or "Find big."
 4. Wait. If they pick right, praise big and give a preferred item.
-5. If they need help, point to the right one, or hold up a matching item. Guide their hand only if needed.
+5. If they need help, point to the right one, or hold up a matching item. Guide their hand only if needed and they are OK with touch.
 6. Over time, wait longer before helping.
 7. Run blocks of 15 tries (each target 5 times).
 8. Change the items often so they learn the color or size, not one object. For size, make sure "big" means bigger than the others. ⚑
+9. Sometimes keep the same items and change only what you say. The red ball is right for "Red" and wrong for "Find big" if it is the small one. Move items to new spots in a mixed order. If they pick the same item or spot no matter what you say, tell your BCBA.
 
 ### If they get it wrong or don't respond
 
@@ -141,6 +144,6 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets about 13
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Grow & LeBlanc (2013) on PMC (open access); Bao et al. (2017) via BACB journal access (Wiley).
 - **Evidence gap:** Bao et al. (2017) taught features such as "has wings", not color, size or describing words. No study read taught finding by size or describing words directly. Candidate not read: Lee et al. (2025, JABA 10.1002/jaba.70025), matrix training with listener tests.

@@ -13,24 +13,25 @@ assessmentTags:
 - tool: Vineland-3
   domain: Communication
   subdomain: Expressive
-summary: Teaches the learner to compare things out loud ("bigger", "longer", "biggest", "more", "less") by teaching the "-er" ending across many sets of examples.
+summary: "Teaches the learner to compare two things out loud with the \"-er\" ending (\"bigger\", \"longer\", \"better\"), as tested in the source study. Superlatives (\"biggest\") and quantity words (\"more\", \"less\") are project extensions, taught and probed separately."
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Names features such as big, small, long, short, tall (tact)
 - Repeats short phrases when asked (echoic)
 materials:
 - Picture pairs that differ on one feature (a long snake and a longer snake), grouped into sets
-- Picture trios for "-est" ⚑
-- Groups of items for more/less ⚑
+- Picture trios for "-est" (extension) ⚑
+- Groups of items for more/less (extension) ⚑
+- Separate probe sheets for comparatives, superlatives and quantity words
 - Preferred items or tokens
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review, from Speckman et al. (2012): 90% correct over 2 sessions or 100% in 1 session for each taught set, then correct '-er' words on untaught pictures."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review, probed separately for each kind of word: (1) Comparatives (\"bigger\", from Speckman et al., 2012): at least 9 of 10 correct over 2 sessions, or 10 of 10 in 1 session, for each taught set, then correct \"-er\" words on untaught pictures. (2) Superlatives (\"biggest\", extension): at least 9 of 10 correct on picture trios, including untaught trios. (3) Quantity (\"more\" / \"less\", extension): at least 9 of 10 correct with groups of items, including untaught groups. Success on one kind is not counted toward another."
 targets:
 - Regular "-er" comparatives (bigger, longer, taller) (Speckman et al., 2012)
 - Irregular comparatives (better, worse) (Speckman et al., 2012)
 - Made-up "-er" words, as a check (Speckman et al., 2012)
-- Superlatives with "-est" (biggest, tallest) ⚑
-- More / less ⚑
+- Superlatives with "-est" (biggest, tallest), a project extension ⚑
+- More / less, a project extension ⚑
 sources:
 - authors: Speckman, J., Greer, R. D., & Rivera-Valdes, C.
   year: 2012
@@ -45,9 +46,10 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/22754106/"
   role: Primary study
   summary: Six preschoolers with and without language delays were taught to name a feature in a picture ("long") and then the "-er" form when shown a contrasting picture ("longer"). Teaching just one example did not lead to new "-er" words. Teaching several sets of examples, including irregular and made-up words, led to correct "-er" words for untaught pictures. Wrong answers got a spoken model to repeat; correct answers earned praise with tokens or snacks.
+release: backlog
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -64,7 +66,10 @@ The learner will compare two or more things out loud with the correct word ("big
 3. **Teach one set to mastery, then test.** After each set, check untaught pictures without help (Speckman et al., 2012).
 4. **Teach several sets.** One example (such as "bigger") was not enough; teaching several sets, including irregular and made-up words, led to correct "-er" words for untaught pictures (Speckman et al., 2012).
 5. **Mix in other questions.** Add trials that need a different answer (for example, whether two things are the same or different) so the learner listens to the question and does not say "-er" every time (Speckman et al., 2012, Experiment 2) ⚑.
-6. **Extend to "-est" and more/less.** Use three pictures for "-est" and groups of items for more/less, taught in the same way ⚑.
+6. **Extensions, taught and probed separately** ⚑. These are not tested in Speckman et al. (2012), which taught comparatives only; they are project extensions built the same way.
+   - **Superlatives:** three pictures in a row (a big, a bigger and the biggest ball). Ask "Which is the biggest?" and "Tell me about this one." Example answers: "biggest", "smallest", "tallest". Probe with untaught trios.
+   - **Quantity:** two groups (3 blocks and 7 blocks). Ask "Who has more?" and "Which has less?" Example answers: "more", "less", "fewer" (accept either less or fewer for countable items). Probe with untaught groups.
+   Record bigger, biggest and more on separate lines; learning one does not show the others.
 
 ## Prompting strategy
 
@@ -103,7 +108,7 @@ The learner compares things with the right word: bigger, longer, better, biggest
 3. Teach one set until it's learned, then check pictures they haven't been taught, with no help.
 4. Teach several sets, including tricky words like "better" and "worse."
 5. Mix in other questions (for example, "same or different?") so they listen and don't just say "-er" every time. ⚑
-6. Later, teach "-est" with three pictures and more/less with groups of items. ⚑
+6. Later, as separate extras: "-est" with three pictures (big, bigger, biggest), and more/less with two groups of items (3 blocks and 7 blocks). Check each on its own sheet. ⚑
 
 ### If they get it wrong or don't respond
 
@@ -118,13 +123,13 @@ The learner compares things with the right word: bigger, longer, better, biggest
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when a set is about 90% right over 2 sessions and the learner uses the right word for new pictures.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when a set is about 90% right over 2 sessions and the learner uses the right word for new pictures. Bigger, biggest and more/less are each checked on their own.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of the source read on PMC (open access) on 2026-12-09.**
 - Results were weaker in Experiment 2 of Speckman et al. (2012), where other kinds of questions were mixed in. The study had 6 preschoolers, some without language delays.
 - **Evidence gap:** "-est" and more/less were not taught in the study and are marked ⚑.

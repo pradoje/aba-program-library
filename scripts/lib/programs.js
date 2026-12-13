@@ -5,6 +5,9 @@ import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join, dirname, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 import { load as yamlLoad } from "js-yaml";
+import { loadReviewers, findReviewer } from "./reviewers.js";
+import { evidenceSummary } from "./evidence.js";
+import { loadDefaults, substitute, tokensIn } from "./defaults.js";
 
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), "../..");
 
@@ -16,6 +19,12 @@ export const SECTIONS = {
   "Error correction": "errorCorrection",
   Reinforcement: "reinforcement",
   Generalization: "generalization",
+};
+// Safety sections: required for launch programs (validate.js), optional for backlog programs,
+// so their keys are left out of programs.json when a program has none.
+export const SAFETY_SECTIONS = {
+  "When not to use this": "whenNotToUse",
+  "Assent and stopping": "assentAndStopping",
 };
 // Optional plain-language version for behavior technicians ("## Simplified protocol", with fixed
 // "### " parts). Kept as one Markdown string under `simplifiedProtocol`; left out when a program has none.
@@ -42,7 +51,7 @@ export function parseProgram(file) {
   const sections = {};
   const parts = body.split(/^## (.+?)\s*$/m);
   for (let i = 1; i < parts.length; i += 2) {
-    const key = SECTIONS[parts[i]];
+    const key = SECTIONS[parts[i]] ?? SAFETY_SECTIONS[parts[i]];
     if (key) sections[key] = parts[i + 1].trim();
     if (parts[i] === SIMPLIFIED_HEADING) sections.simplifiedProtocol = parts[i + 1].trim();
   }
@@ -73,23 +82,107 @@ export function parseProgram(file) {
     targets: data.targets.map(String),
     sources,
     contributors: data.contributors || [],
+    release: data.release,
     status: data.status,
     reviewedBy: String(data.reviewedBy),
     reviewedDate: String(data.reviewedDate),
     version: String(data.version),
+    // Earlier titles (so old links, saved lists and pasted names still find a renamed program)
+    // and earlier approvals, each tied to the version it covered. Left out when empty.
+    ...(data.formerTitles?.length ? { formerTitles: data.formerTitles.map(String) } : {}),
+    ...(data.reviewHistory?.length
+      ? { reviewHistory: data.reviewHistory.map((h) => ({ ...h, version: String(h.version), reviewedDate: String(h.reviewedDate) })) }
+      : {}),
     ...sections,
   };
 }
 
-/// Every program, sorted by domain then title. `file` (path from the repo root) is kept
+/// Adds the build-time card line ("3 studies: 2 single-case, 1 randomized trial, 44 participants").
+const withEvidence = (p) => ({ ...p, evidenceSummary: evidenceSummary(p) });
+
+/// Which programs a build publishes. This is the only place that decides it, so the website,
+/// programs.json and the app's bundled copy always agree.
+///
+///   default            release: launch AND status: reviewed   (live site, App Store programs.json)
+///   includeDrafts      release: launch, any status             (previews, development app bundle)
+///   includeBacklog     every program                           (local checks only; never in CI or deploys)
+///
+/// Backlog programs are still validated by validate.js; they just never get a page, card,
+/// search result, programs.json entry or count.
+export function isPublished(p, { includeDrafts = false, includeBacklog = false } = {}) {
+  if (includeBacklog) return true;
+  return p.release === "launch" && (includeDrafts || p.status === "reviewed");
+}
+
+const BODY_KEYS = [...Object.values(SECTIONS), ...Object.values(SAFETY_SECTIONS), "simplifiedProtocol"];
+// A Markdown link to another program's page: [text](slug.html), (programs/slug.html) or (../programs/slug.html).
+const PROGRAM_LINK = /\[([^\]]+)\]\((?:\.\.\/)?(?:programs\/)?([a-z0-9]+(?:-[a-z0-9]+)*)\.html\)/g;
+
+/// Turns links to programs that this build does not publish into plain text, so no page or app
+/// screen points at a program that isn't there.
+export function unlinkUnpublished(p, publishedSlugs, allSlugs) {
+  const fix = (text) =>
+    typeof text === "string"
+      ? text.replace(PROGRAM_LINK, (m, label, slug) => (allSlugs.has(slug) && !publishedSlugs.has(slug) ? label : m))
+      : text;
+  const out = { ...p, summary: fix(p.summary) };
+  for (const k of BODY_KEYS) if (out[k] != null) out[k] = fix(out[k]);
+  return out;
+}
+
+/// A reviewed program gets its reviewer's public details from reviewers.yml (the only place the
+/// certification number is stored), as `reviewer`. Drafts get none.
+function withReviewer(p, reviewers) {
+  if (p.status !== "reviewed") return p;
+  const r = findReviewer(reviewers, p.reviewedBy);
+  return r ? { ...p, reviewer: publicReviewer(r) } : p;
+}
+
+export const publicReviewer = (r) => ({
+  name: r.name, credential: r.credential, certifyingBody: r.certifyingBody, certificationNumber: r.certificationNumber,
+});
+
+/// Every reviewer, for the About page and the app's About screen (programs.json "reviewers").
+export const loadPublicReviewers = () => loadReviewers(ROOT).reviewers.map(publicReviewer);
+
+/// Published programs, sorted by domain then title. `file` (path from the repo root) is kept
 /// separately so programs.json stays unchanged; the website uses it for "Suggest an edit".
-export function loadPrograms({ includeDrafts = false, withFile = false } = {}) {
-  return walk(join(ROOT, "programs"))
-    .map((file) => {
-      const p = parseProgram(file);
-      return withFile ? { ...p, file: relative(ROOT, file).split("\\").join("/") } : p;
-    })
-    .filter((p) => includeDrafts || p.status === "reviewed")
+/// Replaces {{default:<id>}} tokens (clinical-defaults.yml) in every text field of a program.
+/// With markPending, unapproved default text is wrapped in PENDING_OPEN/PENDING_CLOSE so a
+/// preview can highlight it; the website strips the markers before writing programs.json.
+/// Adds `pendingDefaults` (ids) when the program uses defaults that are not approved yet.
+export function withDefaults(p, defaults, { markPending = false } = {}) {
+  const used = new Set();
+  const sub = (v) => {
+    if (typeof v === "string") {
+      for (const id of tokensIn(v)) used.add(id);
+      return substitute(v, defaults, { markPending });
+    }
+    if (Array.isArray(v)) return v.map(sub);
+    return v;
+  };
+  const out = { ...p };
+  for (const k of [...BODY_KEYS, "masteryCriteria", "summary"]) if (out[k] != null) out[k] = sub(out[k]);
+  for (const k of ["prerequisites", "materials", "targets"]) if (out[k]) out[k] = sub(out[k]);
+  if (used.size && !defaults.approved) out.pendingDefaults = [...used].sort();
+  return out;
+}
+
+export function loadPrograms({ includeDrafts = false, includeBacklog = false, withFile = false, markPendingDefaults = false } = {}) {
+  const all = walk(join(ROOT, "programs")).map((file) => {
+    const p = parseProgram(file);
+    return withFile ? { ...p, file: relative(ROOT, file).split("\\").join("/") } : p;
+  });
+  const { reviewers } = loadReviewers(ROOT);
+  const defaults = loadDefaults(ROOT);
+  const shown = all
+    .filter((p) => isPublished(p, { includeDrafts, includeBacklog }))
+    .map((p) => withDefaults(p, defaults, { markPending: markPendingDefaults }))
+    .map((p) => withEvidence(withReviewer(p, reviewers)));
+  const allSlugs = new Set(all.map((p) => p.slug));
+  const publishedSlugs = new Set(shown.map((p) => p.slug));
+  return shown
+    .map((p) => unlinkUnpublished(p, publishedSlugs, allSlugs))
     .sort(
       (a, b) =>
         DOMAIN_ORDER.indexOf(a.domain) - DOMAIN_ORDER.indexOf(b.domain) ||

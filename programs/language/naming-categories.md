@@ -25,7 +25,7 @@ materials:
 - More pictures from the same categories for tests
 - Preferred items and play activities for reinforcement
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ [PLACEHOLDER — BCBA to set]. Draft suggestion for review: 2 consecutive 9-trial blocks at 89% or higher unprompted (Miguel & Kobari-Wright, 2013), then correct answers with untaught pictures from the same categories."
+masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: at least 8 of 9 unprompted correct in each of 2 consecutive 9-trial blocks (8 of 9 is 88.9%; Miguel & Kobari-Wright, 2013, reported this as 89% or higher), then correct answers with untaught pictures from the same categories. Any valid group counts as correct (see step 7)."
 targets:
 - Animals, food, vehicles
 - Clothes, toys, furniture
@@ -44,9 +44,10 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/24114230/"
   role: Primary study
   summary: Two young boys with autism were taught to say the category name ("animal", "food", "vehicle") for 9 pictures from 3 categories, using a prompt delay that grew from 0 to 4 s. After training, both could pick pictures by category name and sort pictures into categories without being taught; one boy sorted correctly only after being asked to name the pictures first.
+release: backlog
 status: draft
-reviewedBy: "[PLACEHOLDER]"
-reviewedDate: "[PLACEHOLDER]"
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -64,6 +65,7 @@ The learner will say the category name for pictures and objects ("It's an animal
 4. **Re-test finding and sorting** without teaching them. In Miguel and Kobari-Wright (2013), both children could then find and sort by category.
 5. **If sorting does not appear,** ask the learner to say the picture's category name before sorting. This helped one child in the study.
 6. **Add categories and new examples**; test with untaught pictures to check that the learner names the group, not just the trained cards.
+7. **Score overlapping groups fairly** ⚑. Many things belong to more than one group: an apple is a fruit and a food; a dog is an animal and a pet. Before teaching, list on the data sheet every group name that is correct for each picture, mark the one being taught, and count any listed group as correct ("Food" for an apple scores correct). If the learner gives a correct group that is not the taught one, record which word they used. To teach a particular level (fruit rather than food), ask a more specific question ("What kind of food is it?") instead of marking the broader answer wrong.
 
 ## Prompting strategy
 
@@ -87,7 +89,7 @@ Progressive prompt delay (Miguel & Kobari-Wright, 2013):
 - Finding and sorting tasks (check, do not need to teach if they emerge)
 - Everyday use: cleaning up by group, shopping lists ⚑
 - Naming members of a category without pictures is covered in "Categories without pictures" (Answering & conversation)
-- Maintenance probes at [PLACEHOLDER: intervals] ⚑
+- Maintenance probes at intervals the BCBA sets ⚑
 
 ## Simplified protocol
 
@@ -105,15 +107,16 @@ The learner says what group a thing belongs to ("It's an animal") and can find a
 1. Show one picture. Ask "What kind of thing is it?"
 2. At first, say the answer right away for them to copy ("Animal").
 3. Teach in blocks of 9 tries (each picture once, mixed).
-4. After 2 blocks with about 89% right, wait a little longer before helping, up to about 4 seconds, then stop helping.
+4. After 2 blocks with at least 8 of 9 right, wait a little longer before helping, up to about 4 seconds, then stop helping.
 5. After 3 mistakes in a row, go back to helping a little sooner.
 6. Check finding ("Show me an animal") and sorting without teaching them. They often come on their own.
 7. If sorting doesn't come, have them say the group name before they sort.
 8. Add new groups and test with pictures they haven't seen.
+9. Some things fit more than one group (an apple is a fruit and a food). Any group on your BCBA's list counts as right. Write down the word they used.
 
 ### If they get it wrong or don't respond
 
-1. Show the same picture again and say the answer right away.
+1. Only if their answer isn't on the list: show the same picture again and say the answer right away.
 2. They repeat it.
 
 ### Rewards
@@ -123,12 +126,12 @@ The learner says what group a thing belongs to ("It's an animal") and can find a
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets about 89% right on their own for 2 blocks in a row, and also with new pictures.
+Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets at least 8 of 9 right on their own in 2 blocks in a row, and also with new pictures.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. `[PLACEHOLDER]` items are not confirmed.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of Miguel & Kobari-Wright (2013) read via BACB journal access (Wiley) on 2026-12-09.**
 - Single brief report (2 children). The exact question wording used in the study is not reproduced; "What kind of thing is it?" is a suggested wording ⚑.
