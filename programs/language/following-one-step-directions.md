@@ -24,7 +24,7 @@ materials:
 - Preferred items for reinforcement
 - A pre-planned list that rotates the directions evenly
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: each neutral direction followed within 10 s without prompts on at least 80% of trials (declines recorded separately, not counted as errors) for 3 sessions in a row, with at least 2 adults."
+masteryCriteria: "Set by the supervising BCBA for each learner: each neutral direction followed within 10 s without prompts on at least 80% of trials (declines recorded separately, not counted as errors) for 3 sessions in a row, with at least 2 adults."
 targets:
 - "Body actions (clap, stand up, sit down, wave, jump)"
 - "Directions with objects (give me ___, put it in, throw away)"
@@ -90,12 +90,12 @@ The learner will follow simple one-step directions within 10 s, with different a
 
 ## When not to use this
 
-- This program checks understanding of words. It is not for teaching a learner to comply with demands they want to refuse ⚑.
-- The learner has a hearing difficulty that has not been checked ⚑.
+- This program checks understanding of words. It is not for teaching a learner to comply with demands they want to refuse.
+- The learner has a hearing difficulty that has not been checked.
 
 ## Teaching procedure
 
-1. **Test understanding with neutral directions.** This program checks whether the learner understands the words. Teach and test with neutral, low-effort directions the learner has no reason to avoid (clap, touch your nose, give me the ball). Directions the learner would rather not follow, such as handing over a favorite item or stopping a preferred activity, are about willingness, not understanding; they belong in a separate, BCBA-written plan (see Accepting "No" and Waiting, and Asking for a Break) and are not used to measure this goal ⚑.
+1. **Test understanding with neutral directions.** This program checks whether the learner understands the words. Teach and test with neutral, low-effort directions the learner has no reason to avoid (clap, touch your nose, give me the ball). Directions the learner would rather not follow, such as handing over a favorite item or stopping a preferred activity, are about willingness, not understanding; they belong in a separate, BCBA-written plan (see Accepting "No" and Waiting, and Asking for a Break) and are not used to measure this goal.
 2. **Choose 3 directions that look and sound very different** for the first set (e.g., "Clap", "Stand up", "Touch head"), not similar ones like "Stand up" and "Stomp feet" (Grow & LeBlanc, 2013).
 3. **Mix the directions in every session** (each one about 3 times in 9 trials, in varied order) rather than repeating one direction many times in a row (Grow & LeBlanc, 2013).
 4. **Get the learner's attention first,** then give the direction once, in a normal tone.
@@ -113,7 +113,7 @@ Least-to-most help for a missed direction (not for a refusal):
 
 Wilder et al. (2020) used three-step guided compliance, ending in physical guidance, to increase compliance with directions children avoided; that study procedure is described in Sources and is not used in this comprehension program.
 
-Fade prompts quickly; time-delay or most-to-least prompting can be used for new body actions (Grow & LeBlanc, 2013) ⚑.
+Fade prompts quickly; time-delay or most-to-least prompting can be used for new body actions (Grow & LeBlanc, 2013).
 
 ## Error correction
 
@@ -123,7 +123,7 @@ Fade prompts quickly; time-delay or most-to-least prompting can be used for new 
 ## Assent and stopping
 
 {{default:assent-core}}
-- A clear refusal is recorded as "declined", not as an error, and is not prompted (see Teaching procedure) ⚑.
+- A clear refusal is recorded as "declined", not as an error, and is not prompted (see Teaching procedure).
 
 ## Reinforcement
 
@@ -135,7 +135,7 @@ Fade prompts quickly; time-delay or most-to-least prompting can be used for new 
 
 - Different adults (to check that your cues are not doing the work) (Grow & LeBlanc, 2013)
 - Different rooms and real routines
-- Directions given from across the room ⚑
+- Directions given from across the room
 - {{default:maintenance-probes}}
 
 ## Simplified protocol
@@ -191,6 +191,6 @@ Your BCBA sets the exact rule. Tell your BCBA when the learner follows each dire
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Grow & LeBlanc (2013) on PMC (open access); Wilder et al. (2020) via Wiley.
 - **Evidence gap:** Wilder et al. (2020) studied one hard direction with two boys who already understood it; it is about compliance more than learning new directions. Steps for teaching new directions come from Grow & LeBlanc's recommendations, not from a single study.

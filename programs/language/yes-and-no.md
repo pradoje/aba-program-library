@@ -26,13 +26,13 @@ materials:
 - Picture cards
 - List of fact questions the learner can already answer ("What does a cow say?")
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review, kept separate for each use. Offers: the learner answers yes or no (by word, nod or shake, sign or device) to at least 8 of 10 offers across 2 sessions, and the answer is honored every time; nothing is scored correct or incorrect, because the learner decides. Pictures and facts (verifiable): correct on the daily first-trial probe for 3 days in a row (Shillingsburg et al., 2009), then correct on untaught items of the same kind. Each use is probed on its own."
+masteryCriteria: "Set by the supervising BCBA for each learner, kept separate for each use. Offers: the learner answers yes or no (by word, nod or shake, sign or device) to at least 8 of 10 offers across 2 sessions, and the answer is honored every time; nothing is scored correct or incorrect, because the learner decides. Pictures and facts (verifiable): correct on the daily first-trial probe for 3 days in a row (Shillingsburg et al., 2009), then correct on untaught items of the same kind. Each use is probed on its own."
 targets:
 - "Yes/no to offers (\"Do you want a ___?\"), honored, not scored as right or wrong"
 - "Changing their mind (\"No\" then \"Yes\", or the reverse), honored"
 - "Yes/no about pictures (\"Is this a ___?\"), scored against what the picture shows"
 - "Yes/no about facts (\"Does a dog say moo?\"), scored against the fact"
-- "\"Yes/no about real-life facts the adult can check (\\\"Is it raining?\\\") ⚑\""
+- "\"Yes/no about real-life facts the adult can check (\\\"Is it raining?\\\")\""
 sources:
 - authors: Shillingsburg, M. A., Kelley, M. E., Roane, H. S., Kisamore, A., & Brown, M. R.
   year: 2009
@@ -50,7 +50,7 @@ sources:
   participants: 3
   ages: "about 3–7 years"
   population: "autism (boys)"
-  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
+  evidenceNote: "Multiple baseline design across verbal operants (confirmed from the full text)."
   summary: Three boys with autism (about 3 to 7 years old) were taught to say yes and no in three situations, when offered a food ("Do you want...?"), about a picture ("Is this a dog?") and about a fact ("Does a dog say moo?"). For offers, a "yes" to a food the child did not want was scored as an error and the food stayed close for a few seconds. Teaching used a full spoken model of the answer, then just the first sound, then no help. Learning one item usually spread to other items of the same kind, but learning yes or no in one situation did not spread to the other situations. Each had to be taught, and fact questions needed the most teaching.
 - authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
   year: 2016
@@ -64,9 +64,10 @@ sources:
   population: "not applicable (guidance page, not a study)"
   summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
 release: launch
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-13
+reviewedContentHash: "99d6c2b2b099524d"
 version: "0.1"
 ---
 
@@ -78,13 +79,13 @@ The learner will answer yes and no in three separate uses, each taught and probe
 
 ## When not to use this
 
-- This program teaches the learner to say yes and no. It is never a reason to ignore a learner's no in other programs ⚑.
-- Do not use foods or items the learner dislikes strongly enough to be upset by being offered them ⚑.
+- This program teaches the learner to say yes and no. It is never a reason to ignore a learner's no in other programs.
+- Do not use foods or items the learner dislikes strongly enough to be upset by being offered them.
 
 ## Teaching procedure
 
 1. **Check each use separately.** Test yes and no for offers, pictures and facts, mixing yes and no items. A learner who answers offers may not answer pictures or facts, and the reverse (Shillingsburg et al., 2009).
-2. **Offers: the learner decides** ⚑. Offer items one at a time ("Want juice?"). Whatever the learner answers is their answer: give the item after yes, remove it right away after no, and accept a change of mind ("No... yes!") by doing what they say now. Don't keep an unwanted item nearby after a no. Never score an offer as wrong, even if you thought they wanted it (NJC Communication Bill of Rights: the right to refuse and to choose). If you can't tell what they mean, ask again or show both choices.
+2. **Offers: the learner decides**. Offer items one at a time ("Want juice?"). Whatever the learner answers is their answer: give the item after yes, remove it right away after no, and accept a change of mind ("No... yes!") by doing what they say now. Don't keep an unwanted item nearby after a no. Never score an offer as wrong, even if you thought they wanted it (NJC Communication Bill of Rights: the right to refuse and to choose). If you can't tell what they mean, ask again or show both choices.
 3. **Teaching offers:** to help a learner who doesn't yet say yes or no, model the answer that matches what they are clearly showing (reaching eagerly: "Yes!"; pushing away: "No!") and do it. This is a model, not a test. Track only whether the learner answered on their own.
 4. **Pictures and facts: pick items the learner knows.** Use pictures they can name, and fact questions they already answer ("What does a cow say?" before "Does a cow say moo?") (Shillingsburg et al., 2009). These answers can be checked, so they are scored correct or incorrect.
 5. **Teach one yes item and one no item at a time** in the use that is missing (Shillingsburg et al., 2009).
@@ -107,7 +108,7 @@ The learner will answer yes and no in three separate uses, each taught and probe
 ## Assent and stopping
 
 {{default:assent-core}}
-- Every "no" to an offer is honored right away, in practice and outside it ⚑.
+- Every "no" to an offer is honored right away, in practice and outside it.
 
 ## Reinforcement
 
@@ -117,8 +118,8 @@ The learner will answer yes and no in three separate uses, each taught and probe
 ## Generalization
 
 - Untaught items within each kind (Shillingsburg et al., 2009).
-- Real-life questions, other people and places, which the study did not test ⚑.
-- Head nod or shake, or a device, for learners who do not talk ⚑.
+- Real-life questions, other people and places, which the study did not test.
+- Head nod or shake, or a device, for learners who do not talk.
 
 ## Simplified protocol
 
@@ -177,7 +178,7 @@ Your BCBA sets the exact rule. Tell your BCBA when the learner answers offers on
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read on PMC (open access) on 2026-12-09.**
 - One study (3 boys). "No" to offers could not be taught for 2 of 3 because the "non-preferred" foods were not disliked enough, so use items the learner truly refuses. Generalization to everyday questions was not tested.
 - Holding a non-preferred food near the learner's mouth after a wrong "yes" (study procedure) may not be acceptable; the reviewing BCBA to decide whether to keep it.

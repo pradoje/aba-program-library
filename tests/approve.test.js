@@ -43,6 +43,8 @@ test("validator: reviewedDate must be a real ISO date", () => {
 
 test("approve refuses while any ⚑ is left, and changes nothing", () => {
   const root = makeFixture(["greetings"]);
+  const g = programPath(root, "greetings");
+  writeFileSync(g, readFileSync(g, "utf8").replace("## Goal\n\n", "## Goal\n\n⚑ A flagged line. "));
   const before = readFileSync(programPath(root, "greetings"), "utf8");
   const r = run(root, "approve.js", ["greetings"]);
   assert.notEqual(r.code, 0);

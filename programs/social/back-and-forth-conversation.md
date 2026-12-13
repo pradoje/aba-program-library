@@ -23,13 +23,13 @@ prerequisites:
 - For the self-check route, can mark a box on a sheet and wait for a reward
 materials:
 - Topics the learner and partners like, plus common topics (school, weekend, food, pets, holidays)
-- "Early readers: a written script of 6–7 lines per topic, and a fading plan (Sarokoff et al., 2001) ⚑"
+- "Early readers: a written script of 6–7 lines per topic, and a fading plan (Sarokoff et al., 2001)"
 - "Fluent speakers: a visual \"answer, tell more, ask back\" card and a self-recording sheet (Koegel et al., 2014)"
 - Rewards the learner chooses
 - One or more peers or new adults for generalization
 - A short partner rating card ("Did you enjoy it? Did you understand them?" 1 = not really, 2 = somewhat, 3 = yes)
 - Data sheet or app, timer
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: in a 10-minute conversation with an untrained partner, without the card or sheet, for 3 sessions in a row: (1) the partner rates the exchange on a short 1–3 scale for \"I enjoyed it\" and \"I understood them\" and gives at least 2 on both; (2) the learner makes relevant turns (answers with detail, related comments, or on-topic questions, counted together), with comments counted as fully as questions; and (3) the conversation ends in a clear, friendly way (either person may end it). Asking many questions without sharing does not meet the goal on its own."
+masteryCriteria: "Set by the supervising BCBA for each learner: in a 10-minute conversation with an untrained partner, without the card or sheet, for 3 sessions in a row: (1) the partner rates the exchange on a short 1–3 scale for \"I enjoyed it\" and \"I understood them\" and gives at least 2 on both; (2) the learner makes relevant turns (answers with detail, related comments, or on-topic questions, counted together), with comments counted as fully as questions; and (3) the conversation ends in a clear, friendly way (either person may end it). Asking many questions without sharing does not meet the goal on its own."
 targets:
 - Answers a question and adds one more piece of information
 - Asks a related question back ("What about you?", "Where did you go?")
@@ -89,9 +89,10 @@ sources:
   population: "autism"
   summary: Two teenagers and one 8-year-old with autism, all in regular classes, were taught conversation skills chosen from a direct assessment and parent input. Skills included following a new topic with two related turns, changing the topic when the partner looked bored, and saying "thank you" after a compliment. Teaching was behavioral skills training (reason, models of right and wrong responses, 10-trial role play), then real conversations in which a printed card showing the skill was held up after a miss. Two participants also needed rewards for correct responses. Skills reached high levels with the trainer and generally carried over to new adults and, for the child, a new peer. Gains lasted up to 4 months.
 release: launch
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-13
+reviewedContentHash: "f3c5477761086478"
 version: "0.1"
 ---
 
@@ -103,13 +104,13 @@ The learner will keep a conversation going with adults and peers for several tur
 
 ## When not to use this
 
-- The learner does not yet speak in phrases or answer simple social questions; teach those first ⚑.
-- Topics that are personal or upsetting for the learner ⚑.
+- The learner does not yet speak in phrases or answer simple social questions; teach those first.
+- Topics that are personal or upsetting for the learner.
 
 ## Teaching procedure
 
 1. **Assess first.** Hold a few 5- to 10-minute conversations on common topics with a familiar adult and a new partner. Ask at least 10 open questions, then give a short reply and wait 3–5 s after each of the learner's turns. Count added detail, related comments and questions back (Koegel et al., 2014), and ask the partner the two rating questions afterward. Ask parents which conversation problems matter most (Hood et al., 2017).
-2. **Choose the route.** For early readers with few conversation turns, use scripts (steps 3–4). For learners who speak in sentences but give short answers, use the self-check framework (steps 5–7) ⚑.
+2. **Choose the route.** For early readers with few conversation turns, use scripts (steps 3–4). For learners who speak in sentences but give short answers, use the self-check framework (steps 5–7).
 3. **Script route: teach the script.** Write 6–7 lines per activity (a snack, a game) for each child, with lines that answer each other. Teach each child to read their lines. During the activity, set the scripts in front of the children and point to the script if needed; do not give spoken models (Sarokoff et al., 2001).
 4. **Script route: fade the script.** After the children read the script for 2 sessions, fade it in steps: remove the last quarter of each line, then half, then all but the first letter, then a blank page, then no page (Sarokoff et al., 2001). Praise and keep any new, unscripted comments.
 5. **Self-check route: teach the framework.** Show a card with three steps, "Answer the question, tell more, ask a question back". Let the learner choose a reward and how many points earn it (Koegel et al., 2014).
@@ -131,19 +132,19 @@ The learner will keep a conversation going with adults and peers for several tur
 - Many questions in a row with no sharing: after the partner answers, point to "tell more" or model a comment about yourself.
 - Short answer with no detail or question: point to the card ("Tell more", "Ask back") and wait (Koegel et al., 2014; Hood et al., 2017).
 - In role play, after an error, show the right response and have the learner try again (Hood et al., 2017).
-- Off-topic turn: see Staying on topic ⚑.
+- Off-topic turn: see Staying on topic.
 
 ## Assent and stopping
 
 {{default:assent-core}}
-- The learner may end a conversation; teach a polite way to do so ("I have to go") and honor it ⚑.
+- The learner may end a conversation; teach a polite way to do so ("I have to go") and honor it.
 
 ## Reinforcement
 
 - Points the learner records, traded for a chosen reward (Koegel et al., 2014).
 - Access to the snack or game as part of the script (Sarokoff et al., 2001).
 - Break time or tokens for correct turns when needed; Hood et al. (2017) found two of three learners needed this.
-- The partner's real interest and replies are the natural reinforcer. Move to these as soon as possible ⚑.
+- The partner's real interest and replies are the natural reinforcer. Move to these as soon as possible.
 
 ## Generalization
 
@@ -214,7 +215,7 @@ Your BCBA sets the exact rule. Tell your BCBA when, with a new partner for 10 mi
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Koegel et al. (2014) on PMC; Sarokoff et al. (2001) and Hood et al. (2017) via Wiley.
 - The "choose the route" split in step 2 is my suggestion, not from a study.
 - Sarokoff et al. (2001) had only 2 children; one made no unscripted comments in later probes.

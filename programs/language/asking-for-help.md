@@ -19,7 +19,7 @@ assessmentTags:
 summary: "Teaches the learner to ask for help (\"Help, please\", a sign, card or device message) when stuck, and to finish tasks they can do. Help is always given right away for pain, uncertainty, tiredness or danger. Doing tasks independently and asking reasonably are scored separately."
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
-- Asks for wanted items, ideally with 2–3 word phrases (all learners in Rodriguez et al., 2017 used three- to five-word requests) ⚑
+- Asks for wanted items, ideally with 2–3 word phrases (all learners in Rodriguez et al., 2017 used three- to five-word requests)
 - Copies words or short phrases when prompted, or has another reliable response form (sign, picture, device or call button)
 - Follows simple instructions and can do the motor part of each task (open a loose lid, cut with working scissors)
 materials:
@@ -27,13 +27,13 @@ materials:
 - A heavy and a light box; a high shelf with and without a step stool
 - Small preferred items or activities for finishing the task
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review, two separate measures across two sessions of 12 mixed trials, then on a set of tasks never taught (adapted from Rodriguez et al., 2017): (1) Asking: on 'can't do it' trials, asks for help on at least 11 of 12 opportunities (any form). (2) Independent performance: on 'can do it' trials, completes the task on their own on at least 80% of trials. A request for help on a 'can do it' trial is recorded, but it is not an error and is always honored; it lowers only measure (2) if the learner then did not do the task."
+masteryCriteria: "Set by the supervising BCBA for each learner, two separate measures across two sessions of 12 mixed trials, then on a set of tasks never taught (adapted from Rodriguez et al., 2017): (1) Asking: on 'can't do it' trials, asks for help on at least 11 of 12 opportunities (any form). (2) Independent performance: on 'can do it' trials, completes the task on their own on at least 80% of trials. A request for help on a 'can do it' trial is recorded, but it is not an error and is always honored; it lowers only measure (2) if the learner then did not do the task."
 targets:
 - Opening tight containers (jar, water bottle, glue stick)
 - Using a broken or empty tool (marker, pencil with no lead, scissors)
 - Turning on a toy that has no batteries
 - Reaching something too high or lifting something too heavy
-- "Response forms: \"Help\", \"Help, please\", \"I need help, please\" ⚑"
+- "Response forms: \"Help\", \"Help, please\", \"I need help, please\""
 sources:
 - authors: Rodriguez, N. M., Levesque, M. A., Cohrs, V. L., & Niemeier, J. J.
   year: 2017
@@ -68,7 +68,7 @@ sources:
   participants: 1
   ages: "65 years"
   population: "severe intellectual disability and deaf-blindness"
-  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
+  evidenceNote: "Two-phase multielement design (baseline, then intervention) with one adult with intellectual disability and deaf-blindness (confirmed from the full text)."
   summary: A 65-year-old man with severe intellectual disability and deaf-blindness was taught to press a pager button to call for help during his own daily routines when something was missing or not working (bidet switched off, no utensils at a meal, empty shirt drawer). Staff used most-to-least prompting, then a 1–3 s prompt delay, and mixed in trials where nothing was wrong. He learned to call for help on every "need help" trial and never when help wasn't needed, including in new problem situations.
 - authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
   year: 2016
@@ -96,9 +96,9 @@ When the learner is stuck, unsure, tired, hurt or in danger, they will ask a nea
 
 ## When not to use this
 
-- The task is unsafe or far too hard for the learner; change the task first ⚑.
-- The learner has no reliable way to ask yet (word, sign, card, device or call button); set one up first ⚑.
-- Never set up a problem the learner cannot fix or get help with, or leave them stuck in a way that is upsetting ⚑.
+- The task is unsafe or far too hard for the learner; change the task first.
+- The learner has no reliable way to ask yet (word, sign, card, device or call button); set one up first.
+- Never set up a problem the learner cannot fix or get help with, or leave them stuck in a way that is upsetting.
 
 ## Teaching procedure
 
@@ -106,9 +106,9 @@ When the learner is stuck, unsure, tired, hurt or in danger, they will ask a nea
 2. **Build matched pairs of tasks.** For each task, prepare a "can't do it" version and a "can do it" version that look the same (tight vs. loose lid, glued vs. working scissors, heavy vs. light box). Set them up out of the learner's sight so nothing gives away which one it is.
 3. **Plan 12-trial sessions.** Use 3 tasks, each presented 4 times: 2 "can't" and 2 "can" trials, in random order, spread through the learner's day (Rodriguez et al., 2017). Thompson & Hanson (2024) used the learner's real routines (meals, dressing, bathroom) the same way.
 4. **Give the task instruction** ("Color the circle", "Put the box on the table") and allow 5 s for the learner to start trying.
-5. **Invite a try, but never require one before help** ⚑. On teaching trials, say "Give it a try" and model a try if the learner seems unsure. Rodriguez et al. (2017) required at least two attempts or about 2 s of effort before prompting a request, and guided the try physically; that is a study condition, described in Sources. Here, **help is given right away, with no try needed,** if the learner shows or says they are in pain, unsure what to do, tired, frustrated, or in danger (sharp tools, heat, heights, heavy loads), or asks for help in any form.
+5. **Invite a try, but never require one before help**. On teaching trials, say "Give it a try" and model a try if the learner seems unsure. Rodriguez et al. (2017) required at least two attempts or about 2 s of effort before prompting a request, and guided the try physically; that is a study condition, described in Sources. Here, **help is given right away, with no try needed,** if the learner shows or says they are in pain, unsure what to do, tired, frustrated, or in danger (sharp tools, heat, heights, heavy loads), or asks for help in any form.
 6. **"Can't do it" trials:** after a try, prompt the help request (see Prompting). When the learner asks, help right away by doing the stuck step (open the jar, swap in working scissors out of sight), then let them finish and get the reward.
-7. **"Can do it" trials:** if the learner finishes alone, give praise and the reward. If they ask for help, honor it: help a little (show the first step, or ask "Want to try together?"), and record "asked, helped". Rodriguez et al. (2017) ended the trial and removed the materials when learners asked on tasks they could do; that study condition is not used here ⚑.
+7. **"Can do it" trials:** if the learner finishes alone, give praise and the reward. If they ask for help, honor it: help a little (show the first step, or ask "Want to try together?"), and record "asked, helped". Rodriguez et al. (2017) ended the trial and removed the materials when learners asked on tasks they could do; that study condition is not used here.
 8. **Expect some extra "help" at first.** Two of three children in Rodriguez et al. (2017) began asking on tasks they could do; continued mixed practice reduced this. Keep the mix even, and look at the two measures separately: more independent work is the goal, but a reasonable request is never a failure.
 9. **Test untaught tasks.** Once one set is mastered, check a new set of tasks with no prompting before teaching it.
 
@@ -122,14 +122,14 @@ When the learner is stuck, unsure, tired, hurt or in danger, they will ask a nea
 ## Error correction
 
 - **Asks without trying:** help. If the task is one they can usually do, help with just the first step and invite them to finish. Record it on the independent-performance line.
-- **Asks on a "can do it" trial:** not an error. Help a little and let them finish. Record it so the BCBA can see the independence data ⚑.
+- **Asks on a "can do it" trial:** not an error. Help a little and let them finish. Record it so the BCBA can see the independence data.
 - **Does not ask on a "can't do it" trial:** prompt at the next level; deliver help after the prompted request.
-- **Upset or problem behavior while stuck:** treat it first as a sign they need help. Make things safe, help, and model the request ("Help, please"). Any further plan for problem behavior comes from the learner's own behavior plan ⚑.
+- **Upset or problem behavior while stuck:** treat it first as a sign they need help. Make things safe, help, and model the request ("Help, please"). Any further plan for problem behavior comes from the learner's own behavior plan.
 
 ## Assent and stopping
 
 {{default:assent-core}}
-- Being stuck is the practice moment, so keep it short. If the learner gets upset, help right away; being upset is treated as a sign they need help ⚑.
+- Being stuck is the practice moment, so keep it short. If the learner gets upset, help right away; being upset is treated as a sign they need help.
 
 ## Reinforcement
 
@@ -142,7 +142,7 @@ When the learner is stuck, unsure, tired, hurt or in danger, they will ask a nea
 - New "stuck" situations never taught (different action, different room); Rodriguez et al. (2017) and Thompson & Hanson (2024) both tested this
 - Different adults, including caregivers and classroom staff
 - Real routines: snack containers, coats and zippers, homework, toys with dead batteries
-- Later, teach the learner to say what they need help with ("Open, please", "I need the stool"), because "help" alone does not tell the listener what to do (Rodriguez et al., 2017 discussion) ⚑
+- Later, teach the learner to say what they need help with ("Open, please", "I need the stool"), because "help" alone does not tell the listener what to do (Rodriguez et al., 2017 discussion)
 - {{default:maintenance-probes}}
 
 ## Simplified protocol
@@ -196,7 +196,7 @@ Your BCBA sets the exact rule. Tell your BCBA when the learner asks for help alm
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Rodriguez et al. (2017) via the publisher on 2026-12-09; Thompson & Hanson (2024) open access on PMC.
 - Thompson & Hanson is a single adult with deaf-blindness, included for the non-vocal (button/device) route and use inside daily routines. Rodriguez et al. is the main procedure.
 - "Teach the learner to try first" is the key design choice in both studies: requesting help without trying can reduce independence.

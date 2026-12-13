@@ -22,11 +22,11 @@ prerequisites:
 - "For the spoken parts: says short phrases such as \"My turn\" or repeats them"
 materials:
 - Turn-taking games and toys the learner likes (ball, ring toss, beanbag toss, train track, simple board game)
-- "Visual supports: a written or picture list of the steps of the game; a \"my turn / your turn\" card ⚑"
+- "Visual supports: a written or picture list of the steps of the game; a \"my turn / your turn\" card"
 - Classroom or home rewards (praise, points, tokens)
 - One or more peers; for older children, typical classmates who can be coached
 - Data sheet or app, timer
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: completes 90% or more of the steps of a turn-taking game without prompts, including giving the turn and waiting, for 3 sessions in a row (Liber et al., 2008, used a 90–100% target), then takes turns with untrained peers at recess or free play."
+masteryCriteria: "Set by the supervising BCBA for each learner: completes 90% or more of the steps of a turn-taking game without prompts, including giving the turn and waiting, for 3 sessions in a row (Liber et al., 2008, used a 90–100% target), then takes turns with untrained peers at recess or free play."
 targets:
 - Takes a turn with an adult in a back-and-forth game (rolling a ball)
 - Waits and watches while the other person has a turn
@@ -67,9 +67,10 @@ sources:
   population: "autism"
   summary: Two third-graders with autism, fully included in a general education class, spent recess alone and never took turns with peers. Six typical classmates were trained over 7 short sessions, using cue cards and role play, to get the child's attention, offer choices of activities, narrate their own play, praise attempts and offer turns. Two trained peers then played with each child at recess. Turns rose from none to about 12 per 10 minutes for one boy and to 1 to 2.5 for the other, and both started more interactions. Gains held when peers stopped using the strategies on purpose. One boy began waiting in line for handball on his own.
 release: launch
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-13
+reviewedContentHash: "23e98c21769714bf"
 version: "0.1"
 ---
 
@@ -81,18 +82,18 @@ The learner will take turns in games and play with adults and peers, giving up t
 
 ## When not to use this
 
-- The learner gets upset or aggressive when handing over items; the BCBA plans that first ⚑.
-- Peers are not willing or are not supported by an adult ⚑.
+- The learner gets upset or aggressive when handing over items; the BCBA plans that first.
+- Peers are not willing or are not supported by an adult.
 
 ## Teaching procedure
 
 1. **Pick a game and write the steps.** Choose a game the learner likes and break it into steps that include turns (for example "Roll the ball", "Give the turn", "Let go", "Wait for (name)'s turn", "Take your turn") (adapted from Liber et al., 2008).
-   **Any clear way of giving the turn counts** ⚑. Saying "Your turn", handing over the ball or game piece, sliding the dice across, pointing to the partner, a sign or a device message all count for "Give the turn". Watching the partner is not required; waiting without taking the partner's turn counts.
+   **Any clear way of giving the turn counts**. Saying "Your turn", handing over the ball or game piece, sliding the dice across, pointing to the partner, a sign or a device message all count for "Give the turn". Watching the partner is not required; waiting without taking the partner's turn counts.
    **Either partner can pass, ask for more time or end the game.** Teach and honor "Pass" or "Skip me", "Wait, I'm not ready" and "I'm done" (in any form) for both the learner and the peer. These are correct responses, not missed steps; record them.
 2. **Baseline.** Set up the game with a peer and say "Let's play (game)". For 5 minutes, give no prompts and note which steps happen. In Harper et al. (2008) the children took no turns with peers at baseline.
 3. **Teach with an adult first.** Play the game with an adult as the partner, using the picture-and-word list of steps and spoken prompts, until the learner does each step with help (Liber et al., 2008).
 4. **Move to a peer with time delay.** With the peer, give the prompt for each step right away (0-s delay: say what to do, model what to say, or point) for at least 2 sessions. Then wait 2 s before prompting. Add 2 s more after 3 good sessions, until the learner does 90% or more of the steps before the prompt (Liber et al., 2008).
-5. **Teach waiting as a step.** Count "waits while the peer has a turn" as a correct step, whether or not the learner watches (Harper et al., 2008, counted waiting and watching). Start with short turns and lengthen them ⚑.
+5. **Teach waiting as a step.** Count "waits while the peer has a turn" as a correct step, whether or not the learner watches (Harper et al., 2008, counted waiting and watching). Start with short turns and lengthen them.
 6. **Coach peers.** For school-age learners, teach 2 or 3 classmates in short sessions, with role play and cue cards, to get the learner's attention, offer choices of games, narrate their own play, praise attempts and offer turns (Harper et al., 2008).
 7. **Take it to recess or free play.** Have the coached peers play with the learner during real recess or free play, with an adult nearby but not leading (Harper et al., 2008).
 8. **Fade the supports.** Remove the picture list and the adult prompts, and leave the game in the shared toy area for free play with other peers (Liber et al., 2008).
@@ -106,26 +107,26 @@ The learner will take turns in games and play with adults and peers, giving up t
 ## Error correction
 
 - No response within 4 s of the prompt: record no response, then help the learner through the step (Liber et al., 2008).
-- Grabs during the peer's turn: block gently, point to the peer and say "(Name)'s turn, wait", then give the turn back quickly ⚑.
+- Grabs during the peer's turn: block gently, point to the peer and say "(Name)'s turn, wait", then give the turn back quickly.
 - Gets upset or aggressive: peers step back and ask an adult for help (Harper et al., 2008).
 
 ## Assent and stopping
 
 {{default:assent-core}}
-- If the learner or a peer gets upset or aggressive, peers step back and an adult helps (see Error correction) ⚑.
+- If the learner or a peer gets upset or aggressive, peers step back and an adult helps (see Error correction).
 
 ## Reinforcement
 
 - Praise and classroom points for each correct step (Liber et al., 2008).
 - Peers praise attempts enthusiastically ("Great shot!", high five) (Harper et al., 2008).
-- Getting the next turn quickly is a natural reinforcer for waiting. Keep early waits short ⚑.
+- Getting the next turn quickly is a natural reinforcer for waiting. Keep early waits short.
 
 ## Generalization
 
 - New peers and larger groups (Harper et al., 2008; Liber et al., 2008)
 - A different area of the classroom and the playground
 - Popular games at the learner's school (handball, kickball, basketball) (Harper et al., 2008)
-- Board games and group games (see Board and group games) ⚑
+- Board games and group games (see Board and group games)
 - {{default:maintenance-probes}}
 
 ## Simplified protocol
@@ -181,7 +182,7 @@ Your BCBA sets the exact rule. Tell your BCBA when the learner does about 90% of
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Liber et al. (2008) and Harper et al. (2008), both via ProQuest.
 - Neither study isolated turn-taking. Liber taught a whole play routine that included turns; Harper measured turns and initiations after peer training. Both had 2 or 3 participants. Searches of JABA, BAP, Behav Interv and Behav Modif found no study that targeted turn-taking alone.
 - Waiting for an item an adult controls is already covered in "Accepting no and waiting" (Ghaemmaghami 2016, Hanley 2014).

@@ -18,20 +18,20 @@ disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Shows clear preferences for some items, snacks or activities
 - Tolerates an adult holding or controlling access to a preferred item for a few seconds
-- "For vocal mands: some echoic or vocal imitation (whole or partial words) ⚑"
-- "For sign or picture mands: no vocal prerequisite; chosen response form set by the BCBA ⚑"
+- "For vocal mands: some echoic or vocal imitation (whole or partial words)"
+- "For sign or picture mands: no vocal prerequisite; chosen response form set by the BCBA"
 materials:
 - 5–10 highly preferred items, snacks or activities from a recent preference assessment
 - Clear containers or a high shelf so items are visible but out of reach
 - Picture cards or a sign reference, if a non-vocal response form is used
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: independent (unprompted) requests on 18 of 20 consecutive opportunities, before the model at the longest delay (the criterion in Charlop et al., 1985), then at least 70% in a new setting with a new adult and with untaught items, before adding new targets."
+masteryCriteria: "Set by the supervising BCBA for each learner: independent (unprompted) requests on 18 of 20 consecutive opportunities, before the model at the longest delay (the criterion in Charlop et al., 1985), then at least 70% in a new setting with a new adult and with untaught items, before adding new targets."
 targets:
 - Favorite snack (e.g., cracker, juice)
 - Favorite toy (e.g., ball, bubbles, car)
 - Favorite activity (e.g., swing, tickles, song)
 - Screen or device time, if used as a reinforcer
-- "Generalized words: more, again ⚑"
+- "Generalized words: more, again"
 sources:
 - authors: Bourret, J., Vollmer, T. R., & Rapp, J. T.
   year: 2004
@@ -91,29 +91,29 @@ version: "0.1"
 
 ## Goal
 
-The learner will ask for wanted items and activities (by word, sign or picture, as chosen by the BCBA) when the item is present and wanted, without an adult first asking "What do you want?" or modeling the word, across different adults, settings and items. ⚑ Response form (vocal, sign, picture or device) set by the supervising BCBA for each learner.
+The learner will ask for wanted items and activities (by word, sign or picture, as chosen by the BCBA) when the item is present and wanted, without an adult first asking "What do you want?" or modeling the word, across different adults, settings and items. Response form (vocal, sign, picture or device) set by the supervising BCBA for each learner.
 
 ## When not to use this
 
-- The learner has no item or activity they clearly want right now; run a preference assessment first ⚑.
-- The learner has serious problem behavior when an adult holds an item; the BCBA writes a function-based plan before practice starts ⚑.
-- The item is a basic need (food at mealtimes, water, the bathroom, comfort); those are never held back for practice ⚑.
+- The learner has no item or activity they clearly want right now; run a preference assessment first.
+- The learner has serious problem behavior when an adult holds an item; the BCBA writes a function-based plan before practice starts.
+- The item is a basic need (food at mealtimes, water, the bathroom, comfort); those are never held back for practice.
 
 ## Teaching procedure
 
 1. **Find what the learner wants right now.** Run a quick preference check before each session and let the learner sample items. Teaching only works when the learner is motivated for the item.
 2. **Baseline and quick assessment** (Bourret et al., 2004). Run a few 1-minute trials with a wanted item in view but out of reach. If the learner asks with the target word at any point, give the item for the rest of the minute. If not, give prompts at set times: at 10 s, a general prompt ("If you want this, ask me for it"); at 20 s, a full model ("If you want this, say 'chip'"); at 30 s, a first-sound model ("say 'ch'"). Record which prompt, if any, gets a full or partial word.
-3. **Pick the response form, target word and approach from the pattern** (Bourret et al., 2004) ⚑:
+3. **Pick the response form, target word and approach from the pattern** (Bourret et al., 2004):
    - Asks without prompts once asking has paid off → keep the prompt-and-reinforce routine (most learners).
    - Says only part of the word, even after a full model → **shaping**: reinforce a first sound, then gradually require closer versions ("t" → "tu" → "tune" → "tunes").
    - Says the full word, but only after a prompt → **prompt fading**: drop the model and give only the general prompt, then let the learner ask before it.
    Choose a short word, approximation, sign or picture the learner can produce.
 4. **Set up the opportunity.** When the learner is near and interested, show or hold the item in sight but out of reach. The learner does not need to be sitting still, quiet or looking at you.
-   **Every clear request counts, whenever it happens** ⚑. A clear word, sign, point, reach toward the item with a look or sound, picture or device message is a request, including when the learner is upset. Honor it (give the item if available, or say when it can happen and offer a choice), and record it with its form and the prompt level. Prompt level is recorded on its own; eye contact is never part of the score. Do not ask "What do you want?" as part of the routine, so the request stays under the control of wanting the item ⚑.
+   **Every clear request counts, whenever it happens**. A clear word, sign, point, reach toward the item with a look or sound, picture or device message is a request, including when the learner is upset. Honor it (give the item if available, or say when it can happen and offer a choice), and record it with its form and the prompt level. Prompt level is recorded on its own; eye contact is never part of the score. Do not ask "What do you want?" as part of the routine, so the request stays under the control of wanting the item.
 5. **Prompt as needed** (see Prompting strategy), starting with an immediate model.
 6. **Deliver the item right away** after the request (a small piece or brief access), then take it back gently to create the next opportunity. Charlop et al. (1985) ran about 15 trials in a 30-minute session, alternating two items.
 7. **Run many short opportunities** through play, snacks and routines rather than long blocks at a table.
-8. **Shape the response.** Over time, require a clearer word or full sign before delivering the item ⚑.
+8. **Shape the response.** Over time, require a clearer word or full sign before delivering the item.
 9. **Add new targets** once current ones are independent, and rotate items so requests stay tied to what the learner wants at that moment.
 
 ## Prompting strategy
@@ -126,21 +126,20 @@ Note the prompt level on every opportunity.
 
 ## Error correction
 
-Two options, flagged for your choice ⚑:
-- **Model and deliver** (default): keep the item in view, give an immediate model of the correct request, and deliver the item when the learner copies it (possibly a smaller amount than for independent requests). On the next opportunity, use a slightly shorter delay before the model.
-If the learner shows problem behavior while waiting, shorten the wait and consult the BCBA about a function-based plan ⚑. Charlop et al. (1985) instead said "No," put the item away and started the next trial after no response; that is the study procedure, described in Sources, not an option here because it withholds an item the learner clearly wants.
+**If the learner does not ask before the model:** keep the item in view, give an immediate model of the correct request, and deliver the item when the learner copies it (possibly a smaller amount than for independent requests). On the next opportunity, use a slightly shorter delay before the model.
+If the learner shows problem behavior while waiting, shorten the wait and consult the BCBA about a function-based plan. Charlop et al. (1985) instead said "No," put the item away and started the next trial after no response; that is the study procedure, described in Sources, not an option here because it withholds an item the learner clearly wants.
 
 ## Assent and stopping
 
 {{default:assent-core}}
-- Holding an item out of reach is only for a few seconds. If the learner becomes upset while waiting, give the item and tell the BCBA ⚑.
+- Holding an item out of reach is only for a few seconds. If the learner becomes upset while waiting, give the item and tell the BCBA.
 
 ## Reinforcement
 
-- The reinforcer is the item or activity requested. Deliver it within about 1–2 s ⚑, along with brief praise.
-- Differential reinforcement: give more of the item or longer access for independent requests than for prompted ones ⚑.
+- The reinforcer is the item or activity requested. Deliver it within about 1–2 s, along with brief praise.
+- Differential reinforcement: give more of the item or longer access for independent requests than for prompted ones.
 - Keep amounts small so motivation stays high across many opportunities.
-- Every correct request is reinforced while the skill is new; do not thin this schedule early ⚑.
+- Every correct request is reinforced while the skill is new; do not thin this schedule early.
 
 ## Generalization
 
@@ -206,6 +205,6 @@ Your BCBA sets the exact rule. Tell your BCBA when the learner asks on their own
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Full text of both sources read 2026-12-08 (open access on PMC: Charlop et al. 1985, PMC1308002, scanned PDF; Bourret et al. 2004, PMC1284489).** The delay steps, criterion, trial-ending error rule, 1-minute assessment and the three matched approaches now come from those papers. Both used food, drinks and leisure items with older children and teens.
 - Overlap: PECS covers picture-based requesting in depth. Later programs in this subsection (asking for actions, help, missing items) build on this one.
