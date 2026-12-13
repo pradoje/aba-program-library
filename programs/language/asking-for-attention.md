@@ -207,8 +207,8 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets your att
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Taylor & Hoch (2008) open access on PMC on 2026-12-09.
-- ADDED 2026-12-09 (needs lalo's OK): Craft et al. (1998, read in full via BACB/Wiley) for steps 10–11; Plavnick & Ferreri (2011, read on PMC) for step 9. Craft's learners were 10–11-year-olds with developmental disabilities, not autism specifically.
+- ADDED 2026-12-09 (needs the reviewing BCBA's OK): Craft et al. (1998, read in full via BACB/Wiley) for steps 10–11; Plavnick & Ferreri (2011, read on PMC) for step 9. Craft's learners were 10–11-year-olds with developmental disabilities, not autism specifically.
 - Evidence gap: no study found that teaches "Watch me," name-calling or shoulder taps as attention requests (step 8 stays ⚑).
 - Overlap: Showing and sharing interest (Social) covers joint attention more broadly; consider whether this program should focus on attention requests only.

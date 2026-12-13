@@ -180,8 +180,8 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner plays out mos
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Dupere et al. (2013) via Wiley and Lee et al. (2019b, JADD) via ProQuest, both with lalo's BACB access (nothing saved); Lee et al. (2019a, Behavior Modification) read in full 2026-12-08 via Sage.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Dupere et al. (2013) via Wiley and Lee et al. (2019b, JADD) via ProQuest, both with the reviewing BCBA's BACB access (nothing saved); Lee et al. (2019a, Behavior Modification) read in full 2026-12-08 via Sage.
 - In-text "2019a" = Behavior Modification paper, "2019b" = JADD paper. The app shows plain author-year; please confirm this labeling is OK.
 - Lee et al. (2019a) is also cited in "Simple pretend play" for object substitution. Consider keeping the full routine in only one program.
 - All three studies had learners with good speech and imitation. Lee et al. (2019b) was run in China, with tabletop and gym activities.

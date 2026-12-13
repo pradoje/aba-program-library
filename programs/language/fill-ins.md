@@ -147,7 +147,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets about 90
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - **Evidence gap:** both studies teach fill-in statements about what things do, who does a job, and item features. No study read teaches songs or routine phrases ("Ready, set..."). Those targets are marked ⚑.
 - Kodak and Paden (2015) is 2 children; Alzrayer (2020) is 3 children, with some but not full carry-over to untaught categories.

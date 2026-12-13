@@ -201,7 +201,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner takes part sa
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read 2026-12-10: Sharp et al. (2019) on PMC (author manuscript); Burrell et al. (2023) via BACB ProQuest; Peterson et al. (2015) via Wiley (BACB access).
 - **Evidence gap:** no single-case study that teaches sitting through meals was found or could be read. The sources show that staying seated is a common problem and improves with a parent package that structures meals, but they do not describe step-by-step procedures. The timer, starting below baseline, gradual increases and the "all done" request are common practice (shaping, DRA, FCT), not from the sources ⚑.
 - **Function matters:** leaving the table to escape non-preferred foods versus to get attention or toys calls for different plans ⚑. Consider linking to Trying new foods and to the learner's behavior plan.

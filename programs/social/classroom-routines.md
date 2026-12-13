@@ -147,7 +147,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner is right on e
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Charania et al. (2010) on PMC.
 - Participants had met most VB-MAPP verbal and social milestones; this program is for advanced learners.
 - No study found taught lining up or walking in line with autistic learners; steps 8 and 9 extrapolate ⚑. Searched JABA, BAP and PubMed for hand raising, lining up and classroom routines on 2026-12-09.

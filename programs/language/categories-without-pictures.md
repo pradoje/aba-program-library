@@ -145,7 +145,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when almost all answers are ri
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - Wiskow et al. (2018) is two case studies with 6-year-olds who spoke in full sentences; results were not replicated within the study. Alzrayer (2020) found partial carry-over to untaught categories.
 - Overlaps with "Naming categories" (pictures present); this program is the no-picture version.

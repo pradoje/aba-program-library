@@ -226,8 +226,8 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every st
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification note:** Authors, titles, volumes, pages and DOIs checked against PubMed on 2026-12-10 (Stokes et al., 2004 is not indexed in PubMed; checked against the publisher PDF). Full text read 2026-12-10: Son et al. (2026), Byra et al. (2018), Cocchiola et al. (2012) and Stacey et al. (2026) on PMC; Stokes et al. (2004) through lalo's BACB/Wiley access.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- **Verification note:** Authors, titles, volumes, pages and DOIs checked against PubMed on 2026-12-10 (Stokes et al., 2004 is not indexed in PubMed; checked against the publisher PDF). Full text read 2026-12-10: Son et al. (2026), Byra et al. (2018), Cocchiola et al. (2012) and Stacey et al. (2026) on PMC; Stokes et al. (2004) through the reviewing BCBA's BACB/Wiley access.
 - **Evidence note:** The whole-routine evidence is small: one pilot app study (4 of 10 completed), one school study where the routine was part of toilet training, and two small wiping studies (2 children without an experimental design; 3 adults). Stacey et al. (2026) is a parent survey, used only for barriers and practical tips; please confirm you want it cited.
 - **Privacy and dignity:** physical prompting for wiping is sensitive. The draft defers to family and agency rules; you may want to add your own policy language ⚑.
 - Not read: van Galen et al. (2026), Research in Developmental Disabilities 175:105330, 10.1016/j.ridd.2026.105330, a video-modeling package that also taught independent toileting steps to 12 children. ScienceDirect showed a CAPTCHA, which I can't complete; worth adding if you can open it.

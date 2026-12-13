@@ -170,7 +170,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the pair plays together a
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Betz et al. (2008) and MacDonald et al. (2009) on PMC; Campbell et al. (2026) via Wiley with lalo's BACB access (nothing saved).
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Betz et al. (2008) and MacDonald et al. (2009) on PMC; Campbell et al. (2026) via Wiley with the reviewing BCBA's BACB access (nothing saved).
 - Game examples are described generically on purpose (no brand names). Betz et al. (2008) used commercial two-player games.
 - Campbell et al. (2026) and MacDonald et al. (2009) are also cited in "Role play"; Betz et al. (2008) in "Board and group games" and "Choosing activities".

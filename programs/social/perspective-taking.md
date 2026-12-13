@@ -162,7 +162,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when both answers are right on
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** St. Clair et al. (2023) and Persicke et al. (2023), both on PMC.
 - Both studies come from one research group and had 3 participants each. Persicke et al. (2023) used stories only; real-life use needed extra teaching.
 - Candidates not read: LeBlanc et al. (2003, JABA, 10.1901/jaba.2003.36-253, video modeling of perspective-taking tasks; the Wiley page was blocked by a security check this session); Welsh et al. (2019, JABA, 10.1002/jaba.523, seeing leads to knowing in the natural environment); Dhadwal et al. (2021, BAP, PMC8149531, false-belief tasks); Najdowski et al. (2018, JABA, 10.1002/jaba.494, responding to others' preferences in play); Peters & Thompson (2018, BAP, PMC6269388, review of how perspective-taking training affects social skills).

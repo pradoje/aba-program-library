@@ -137,7 +137,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks on their
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Albert et al. (2012) open access on PMC on 2026-12-09.
 - Albert et al. replicated Hall & Sundberg (1987, The Analysis of Verbal Behavior, doi 10.1007/BF03392819), the original interrupted-chain study. That paper is on PMC only as a scanned PDF and was not read for this draft; consider adding it after a read.
 - Albert et al. did not give a numeric mastery criterion for mand training; the criterion above is a placeholder.

@@ -169,7 +169,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every st
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed (Schroeder et al., Reeve et al.) and Crossref (Shipley-Benamou et al.) on 2026-12-10. Full text read 2026-12-10: Schroeder et al. (2023) and Reeve et al. (2007) on PMC; Shipley-Benamou et al. (2002) via BACB ProQuest.
 - **Population:** Schroeder et al. taught young adults (18–26) job-related chores; use with children extrapolates ⚑. Shipley-Benamou et al. had three 5-year-olds with good imitation and attention skills; learners without those skills may need more support.
 - **Error correction:** Schroeder et al. had the teacher complete a missed step out of the learner's view and used no physical prompts; the draft keeps that as an option and adds least-to-most prompting ⚑.

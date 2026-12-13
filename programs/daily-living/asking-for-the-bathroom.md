@@ -179,8 +179,8 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks on their
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification note:** Authors, titles, volumes, pages and DOIs checked against PubMed on 2026-12-10. Full text read 2026-12-10: Cagliani et al. (2021, PMC), Cocchiola et al. (2012, PMC) and Perez et al. (2021, Wiley through lalo's BACB access).
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- **Verification note:** Authors, titles, volumes, pages and DOIs checked against PubMed on 2026-12-10. Full text read 2026-12-10: Cagliani et al. (2021, PMC), Cocchiola et al. (2012, PMC) and Perez et al. (2021, Wiley through the reviewing BCBA's BACB access).
 - **Evidence note:** No study found that teaches asking for the bathroom as a stand-alone skill. Both studies that report asks did so inside toilet-training packages, and self-initiation was modest (Perez et al., 2021: big gains for only 3 of 10 children; Cagliani et al., 2021: one child's asking did not last).
 - **Tension to decide:** Cagliani et al. prompted an ask before every scheduled trip; Perez et al. warn this may tie asking to the schedule. The draft keeps scheduled prompts but fades them quickly. Please confirm.
 - Read but not cited: Son et al. (2026, JMIR Pediatrics and Parenting, 10.2196/92147) include "ask for the bathroom" as step 1 of a video-modeled routine; it is cited in Full bathroom routine instead.

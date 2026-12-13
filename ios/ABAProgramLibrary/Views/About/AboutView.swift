@@ -1,4 +1,5 @@
 import SwiftUI
+import ProgramKit
 
 struct AboutView: View {
     var body: some View {
@@ -20,7 +21,7 @@ struct AboutScreen: View {
             }
 
             Section("Disclaimer") {
-                // Wording awaiting lalo's approval (flagged in the mockup).
+                // Wording awaiting the reviewing BCBA's approval (flagged in the mockup).
                 Text("Protocols summarize published research for trained practitioners. They are a starting point, not a substitute for individualized assessment and clinical judgment.")
             }
 
@@ -60,8 +61,41 @@ struct AboutScreen: View {
                 Text("VB-MAPP and Vineland are trademarks of their respective owners. This app is not affiliated with or endorsed by them.")
             }
 
-            Section("Contact") {
-                Text("Questions and corrections go through GitHub issues for now. Corrections are public: describe the protocol problem only and never include client details.")
+            Section("How to credit this library") {
+                Text(store.library.credit ?? LibrarySettings.creditText)
+                    .textSelection(.enabled)
+            }
+
+            Section("Licences") {
+                if store.library.licenses.isEmpty {
+                    Text("Program content: Creative Commons Attribution 4.0 (CC BY 4.0). App code: MIT License.")
+                } else {
+                    ForEach(store.library.licenses) { license in
+                        NavigationLink(license.title) { LicenseView(license: license) }
+                    }
+                }
+            }
+
+            Section {
+                if let email = AppConfig.contactEmail, let url = URL(string: "mailto:\(email)?subject=ABA%20Program%20Library") {
+                    Link(destination: url) {
+                        Label(email, systemImage: "envelope")
+                    }
+                    .accessibilityHint("Opens your email app")
+                }
+                // GitHub only while the repository is public (library.yml).
+                if let issues = store.library.issuesURL {
+                    Link(destination: issues) {
+                        Label("GitHub issues", systemImage: "arrow.up.right.square")
+                    }
+                }
+                if AppConfig.contactEmail == nil && store.library.issuesURL == nil {
+                    Text("A contact address will be listed here soon.")
+                }
+            } header: {
+                Text("Contact")
+            } footer: {
+                Text("For questions, corrections and program requests. Describe the protocol problem only and never include client details.")
             }
 
             Section {

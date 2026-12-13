@@ -150,7 +150,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks for the 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Ingvarsson & Hollobaugh (2010) open access on PMC on 2026-12-09.
 - Ingvarsson et al. (2007, JABA, PMC1986689) is the earlier preschool study with "I don't know" and could be a second source after reading.
 - "What?" and "I don't understand" are listed but not tested in the source; no accessible study was found yet.

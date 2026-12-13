@@ -176,7 +176,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when at least 9 of 10 changes 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed and PMC on 2026-12-09. **Full text read:** Waters et al. (2009) and Kim et al. (2026), both on PMC.
 - This program uses extinction (problem behavior no longer ends the transition). Waters et al. (2009) found it was needed for both children. It should only be used inside a BCBA-approved behavior plan ⚑.
 - Kim et al. (2026) found the overall effect was not statistically significant and studies varied a lot; the review did not rate study quality.

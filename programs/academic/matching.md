@@ -193,7 +193,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets about 9 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Full text of both sources read 2026-12-08** (open access on PMC: Slocum et al. 2012, PMC3469304; Kelly et al. 1998, PMC1284114, scanned PDF). Session size, 5-s wait, blocked-trial method, number of choices and layout advice now come from those papers.
 - Both studies are still small (1 child each). Slocum et al. mention a published recommendation to use more than two choices and errorless methods; consider adding a review on matching-to-sample with autism if you know a good open one.
 - The instruction "Match" vs. no instruction: both studies used an instruction or a fixed routine. Flagged for your choice.

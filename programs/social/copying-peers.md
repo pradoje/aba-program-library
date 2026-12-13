@@ -158,7 +158,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner copies on the
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Sweeney et al. (2023; online 2018) and Francis et al. (2020), both via BACB ProQuest.
 - Participants were preschoolers with a range of disabilities, not only autism. None of the peer imitation studies in BACB journals (JABA, BAP, Behav Interv, Behav Modif) taught copying peers directly. The closest are observational-learning studies, which are used in "Learning by watching".
 - Candidates not read: Carr & Darcy (1990, JADD, doi 10.1007/BF02206856), peers modeled Follow-the-Leader actions; Barton & Ledford (2018), reinforcement and peer imitation in small-group play; Garfinkle & Schwartz (2002, TECSE), Follow-the-Leader with least-to-most prompts.

@@ -210,8 +210,8 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every st
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification note:** Citations checked against PubMed on 2026-12-10 (Wertalik & Kubina, 2017 is not in PubMed; checked against the publisher record in ProQuest). Full text read 2026-12-10: Roberts et al. (1995) and Horner & Keilitz (1975) through lalo's BACB/Wiley access; Wertalik & Kubina (2017) through lalo's BACB ProQuest access.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- **Verification note:** Citations checked against PubMed on 2026-12-10 (Wertalik & Kubina, 2017 is not in PubMed; checked against the publisher record in ProQuest). Full text read 2026-12-10: Roberts et al. (1995) and Horner & Keilitz (1975) through the reviewing BCBA's BACB/Wiley access; Wertalik & Kubina (2017) through the reviewing BCBA's BACB ProQuest access.
 - **Evidence gap:** I found no study that teaches bathing or showering step by step to autistic children that I could read. Roberts et al. (1995) is about reducing escape behavior during bathing, Horner & Keilitz (1975) is cited only for its self-care teaching method, and the 2017 review found no bathing studies. Please consider whether this program should be marked as "extrapolated" in the app ⚑.
-- Not read: Kang & Chang (2019), Developmental Neurorehabilitation 22(5):329–337, 10.1080/17518423.2018.1501778, PMID 30060690, a game-based shower training study with six autistic children. Neither Taylor & Francis nor ProQuest gave full text through lalo's access.
+- Not read: Kang & Chang (2019), Developmental Neurorehabilitation 22(5):329–337, 10.1080/17518423.2018.1501778, PMID 30060690, a game-based shower training study with six autistic children. Neither Taylor & Francis nor ProQuest gave full text through the reviewing BCBA's access.
 - Privacy, dignity and supervision rules for bathing differ by family and agency; the draft defers to them ⚑.

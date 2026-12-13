@@ -212,6 +212,6 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks on their
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Full text of both sources read 2026-12-08 (open access on PMC: Charlop et al. 1985, PMC1308002, scanned PDF; Bourret et al. 2004, PMC1284489).** The delay steps, criterion, trial-ending error rule, 1-minute assessment and the three matched approaches now come from those papers. Both used food, drinks and leisure items with older children and teens.
 - Overlap: PECS covers picture-based requesting in depth. Later programs in this subsection (asking for actions, help, missing items) build on this one.

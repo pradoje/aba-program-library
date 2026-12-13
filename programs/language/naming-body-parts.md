@@ -163,6 +163,6 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when each part is named right 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read for all three sources:** LaLonde 2020 on PMC (open access); Leaf 2016 and Rajagopal 2021 via BACB journal access (Wiley).
 - **Evidence gap:** no study found that taught body-part names as the main skill. Leaf 2016 and LaLonde 2020 support the general naming procedure; Rajagopal 2021 used body parts inside sensation phrases. Body-part-specific steps are proposed practice.

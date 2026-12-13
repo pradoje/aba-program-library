@@ -152,7 +152,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner's requests ar
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - Shillingsburg et al. (2020) found that longer requests did not reliably bring more variety in sentence frames; the authors suggest a lag schedule for variety. They also recommend probe data rather than trial-by-trial data for this skill.
 - **Evidence gap:** neither study targets the little words "but" or "because". Those are left out of targets until a source is found.

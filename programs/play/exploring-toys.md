@@ -168,8 +168,8 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when, in 5 minutes of free pla
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Edwards et al. (2018) through Sage with lalo's BACB access (nothing saved); Leaf et al. (2012) and Lang et al. (2009) on PMC.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Edwards et al. (2018) through Sage with the reviewing BCBA's BACB access (nothing saved); Leaf et al. (2012) and Lang et al. (2009) on PMC.
 - Edwards et al. (2018) used one-step mastery of 3–6 checks at 100%; the 3 checks in step 4 is a draft example for the BCBA to set. Learners took 34–94 short sessions per toy, so plan for many sessions.
 - Leaf et al. (2012) used a choose-then-play format with a 10-s toy turn, and its learners were higher functioning; step 6 extends it to free play ⚑.
 - Lang et al. (2009) is a one-child pilot; the free-access option is a team decision, not a default.

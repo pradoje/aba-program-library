@@ -155,7 +155,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner is about 80% 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Belisle et al. (2020) and Schmick et al. (2018), both on PMC.
 - Both studies used PEAK curriculum programs (Belisle: PEAK-DT 14R; Schmick: PEAK-T 11H). The protocol describes the procedures without needing PEAK.
 - Neither study taught naming feelings from facial photos or naming one's own feelings; steps 4 and 8 extrapolate ⚑.

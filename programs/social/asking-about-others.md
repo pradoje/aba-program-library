@@ -159,7 +159,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner replies with 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Doggett et al. (2013) and Koegel et al. (2014), both on PMC.
 - Project notes called the first source "Koegel 2013"; PubMed lists the first author as Doggett, R. A.
 - Both studies were small (2 and 3 participants) and from one research group.

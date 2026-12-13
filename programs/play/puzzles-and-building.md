@@ -159,7 +159,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner builds the wh
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Libby et al. (2008) on PMC; Edwards et al. (2018) through Sage with lalo's BACB access (nothing saved).
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Libby et al. (2008) on PMC; Edwards et al. (2018) through Sage with the reviewing BCBA's BACB access (nothing saved).
 - Libby et al. (2008) studied older boys (9–15) in a residential school; Edwards et al. (2018) studied younger children (4–7). Neither tested jigsaw puzzles or block copying beyond these toys; those targets extend the findings ⚑.
 - No study read compared forward and backward chaining for play; step 4 leaves the choice to the BCBA.

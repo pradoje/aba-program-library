@@ -154,7 +154,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when taught cards are 8 of 9 r
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - Neither study taught first colors from scratch; both started with known colors/shapes. Teaching a first color list uses the general naming procedure in Naming Objects and Pictures.
 - Osos et al. (2024, AVB, PMC11926282, telehealth color-shape matrix) not read; mentioned only as a candidate.

@@ -143,6 +143,6 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the taught phrases are ri
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Frampton 2016 via BACB journal access (Wiley); Jimenez-Gomez 2019 on PMC (open access).
-- **Evidence gap:** no study found that taught full scene description. These sources cover 2-word who + action phrases; steps for longer phrases and busy scenes are proposed practice. Overlaps with Naming Actions; consider merging if lalo prefers.
+- **Evidence gap:** no study found that taught full scene description. These sources cover 2-word who + action phrases; steps for longer phrases and busy scenes are proposed practice. Overlaps with Naming Actions; consider merging if the reviewing BCBA prefers.

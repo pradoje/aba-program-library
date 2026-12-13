@@ -157,7 +157,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks the peer
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Paden et al. (2012) and Doherty et al. (2018), both via PMC.
 - Both studies used picture exchange. No peer-reviewed study of spoken requests to peers was found in JABA, BAP, AVB, Behav Interv or Behav Modif, so step 7 and the vocal target are extrapolated (⚑). Kodak et al. (2012, AVB) also taught peer requests with picture cards and is already cited in the PECS program.
 - In Doherty et al. (2018), Study 1 (askers) had no experimental control; Study 2 (listeners) did.

@@ -171,8 +171,8 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner blows into a 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification note:** Gajić et al. (2021) read in full 2026-12-10 from the journal's open-access PDF; it is not in PubMed. Wertalik & Kubina (2017) read in full through lalo's BACB ProQuest access.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- **Verification note:** Gajić et al. (2021) read in full 2026-12-10 from the journal's open-access PDF; it is not in PubMed. Wertalik & Kubina (2017) read in full through the reviewing BCBA's BACB ProQuest access.
 - **Source quality:** Gajić et al. (2021) is the only nose-blowing study I found. It is a small case study in a general humanities and social sciences journal, without an experimental design or reliability data. Please decide whether to keep it as the main source ⚑.
 - **Evidence gap:** I found no study that teaches covering coughs and sneezes or getting a tissue to autistic learners (searched PubMed and ProQuest, 2026-12-10). Part B follows general teaching methods only; the elbow-cover habit follows public-health advice, not research with this group ⚑.
 - Not read: Probst & Walker (2017), Journal of Visual Impairment & Blindness 111(6):511–525, which used the system of least prompts for hygiene skills with a high school student with autism and visual impairment (cited by Gajić et al.).

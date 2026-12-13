@@ -202,7 +202,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks for help
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Rodriguez et al. (2017) via BACB journal access in lalo's browser on 2026-12-09; Thompson & Hanson (2024) open access on PMC.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Rodriguez et al. (2017) via BACB journal access in the reviewing BCBA's browser on 2026-12-09; Thompson & Hanson (2024) open access on PMC.
 - Thompson & Hanson is a single adult with deaf-blindness, included for the non-vocal (button/device) route and use inside daily routines. Rodriguez et al. is the main procedure.
 - "Teach the learner to try first" is the key design choice in both studies: requesting help without trying can reduce independence.

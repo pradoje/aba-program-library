@@ -169,7 +169,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does their ch
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed and PMC on 2026-12-09. **Full text read:** Jiang et al. (2025) and Wilson et al. (2015), both on PMC.
 - Evidence is thin: two studies with 2 and 1 participants. Wilson et al. (2015) is a case study without fidelity checks, and the learner took medication during the study. Jiang et al. (2025) also used physiological measures (EMG, pulse) that most programs will not have.
 - The body-focus routine in Wilson et al. (2015) was adapted from a mindfulness procedure by Singh et al. (2003).

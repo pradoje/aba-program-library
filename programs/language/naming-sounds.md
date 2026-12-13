@@ -132,6 +132,6 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner names every s
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of Hanney et al. (2019) read via BACB journal access (Wiley) on 2026-12-09.**
 - Evidence is thin: one brief report with two children. The fade from object-in-view to sound alone is not from the study; it is proposed practice.

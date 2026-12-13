@@ -187,7 +187,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does about 90
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Liber et al. (2008) and Harper et al. (2008), both via BACB ProQuest.
 - Neither study isolated turn-taking. Liber taught a whole play routine that included turns; Harper measured turns and initiations after peer training. Both had 2 or 3 participants. Searches of JABA, BAP, Behav Interv and Behav Modif found no study that targeted turn-taking alone.
 - Waiting for an item an adult controls is already covered in "Accepting no and waiting" (Ghaemmaghami 2016, Hanley 2014).

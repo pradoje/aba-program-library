@@ -24,6 +24,7 @@ import { ROOT, DOMAIN_ORDER, loadPrograms, loadPublicReviewers } from "./lib/pro
 import { reviewerWithCertification } from "./lib/reviewers.js";
 import { sourceEvidenceLine, studyDesigns, DESIGN_SHORT } from "./lib/evidence.js";
 import { PLACEHOLDER_RE } from "./lib/review.js";
+import { loadLibrarySettings, libraryIndexBlock, licenseText, mailto, CREDIT_TEXT } from "./lib/library.js";
 
 const args = process.argv.slice(2);
 const INCLUDE_DRAFTS = args.includes("--include-drafts");
@@ -31,11 +32,17 @@ const INCLUDE_BACKLOG = args.includes("--include-backlog");
 const outIndex = args.indexOf("--out");
 const OUT = outIndex >= 0 ? resolve(args[outIndex + 1]) : join(ROOT, "dist/site");
 
-const REPO = process.env.GITHUB_REPOSITORY || "pradoje/aba-program-library";
-const REPO_URL = `https://github.com/${REPO}`;
 const SITE_NAME = "ABA Program Library";
-// Email shown on the Request page as an alternative to GitHub. Leave null until lalo picks an address.
-const CONTACT_EMAIL = process.env.SITE_CONTACT_EMAIL || null;
+// library.yml: whether the GitHub repository is public (and its URL), and the contact address.
+// While the repository is private, REPO_URL is null and no page links to GitHub.
+const { settings: LIBRARY, errors: libraryErrors } = loadLibrarySettings(ROOT);
+if (libraryErrors.length) {
+  console.error(libraryErrors.join("\n"));
+  process.exit(1);
+}
+const REPO_URL = LIBRARY.repositoryURL;
+const REPO_NAME = (LIBRARY.repositoryURL || "https://github.com/pradoje/aba-program-library").split("/").pop();
+const CONTACT_EMAIL = LIBRARY.contactEmail;
 
 // Planned subsections per domain, shown as "Coming: …" on Browse.
 // Keep in sync with ios/ProgramKit/Sources/ProgramKit/BrowseGroups.swift (from content-drafts/goal-list.md).
@@ -202,7 +209,7 @@ const reviewBadge = (p) =>
     ? `<span class="badge badge-reviewed">${ICON.seal}BCBA reviewed</span>`
     : `<span class="badge badge-pending">${ICON.clock}BCBA review pending</span>`;
 
-/// "Juan Prado, BCBA (BACB certification 1-20-42600)", from reviewers.yml via loadPrograms.
+/// "Jane Doe, BCBA (BACB certification 1-00-00000)", from reviewers.yml via loadPrograms.
 const reviewedByText = (p) => (p.reviewer ? reviewerWithCertification(p.reviewer) : p.reviewedBy);
 
 /// Review record shown under the protocol. A pending review never shows "Reviewed by pending";
@@ -286,7 +293,7 @@ ${body}
 </main>
 <footer class="site-footer">
   <p class="footer-disclaimer">${ICON.shield}Run under the supervision of a BCBA.</p>
-  <p>Content <a href="${REPO_URL}/blob/main/LICENSE-CONTENT">CC BY 4.0</a> · Code <a href="${REPO_URL}/blob/main/LICENSE">MIT</a> · <a href="${REPO_URL}">Contribute on GitHub</a></p>
+  <p>Content <a href="${base}license-content.html">CC BY 4.0</a> · Code <a href="${base}license-code.html">MIT</a>${REPO_URL ? ` · <a href="${REPO_URL}">Contribute on GitHub</a>` : ""}</p>
 </footer>
 </body>
 </html>
@@ -449,14 +456,19 @@ function aboutPage(programs, contentVersion) {
 <p class="group-footer">VB-MAPP and Vineland are trademarks of their respective owners. This site is not affiliated with or endorsed by them.</p>
 
 <h2 class="group-header">Contribute</h2>
+<div class="grouped-card">${bulletList(contributeLines())}</div>
+
+<h2 class="group-header">How to credit this library</h2>
+<div class="grouped-card"><p>${esc(CREDIT_TEXT)}</p></div>
+
+<h2 class="group-header">Licences</h2>
 <div class="grouped-card">${bulletList([
-    `Every program is a Markdown file on GitHub. Use **Suggest an edit** on any program, or read the [contributing guide](${REPO_URL}/blob/main/CONTRIBUTING.md).`,
-    "Need a program that isn't here? [Request a program](request.html).",
-    `Found a mistake? [Report a correction](${REPO_URL}/issues/new?template=correction.md). Corrections are public. Describe the problem with the protocol only. Never include a client's name, initials, age, location, school, diagnosis details, photos or session notes.`,
+    "Program content: [Creative Commons Attribution 4.0 (CC BY 4.0)](license-content.html).",
+    "Website and app code: [MIT License](license-code.html).",
   ])}</div>
 
 <h2 class="group-header">Contact</h2>
-<div class="grouped-card"><p>Questions and corrections go through <a href="${REPO_URL}/issues">GitHub issues</a> for now (a GitHub account is needed to post). Please don't send client details.</p></div>
+<div class="grouped-card"><p>${contactLine()}</p></div>
 
 <p class="group-footer center">${programs.length} programs · content ${esc(contentVersion)} · <a href="programs.json">programs.json</a></p>`;
   return page({
@@ -468,12 +480,53 @@ function aboutPage(programs, contentVersion) {
   });
 }
 
+/// The About page's Contribute lines. GitHub links only while the repository is public.
+function contributeLines() {
+  const privacy = "Describe the problem with the protocol only. Never include a client's name, initials, age, location, school, diagnosis details, photos or session notes.";
+  const lines = [];
+  if (REPO_URL) {
+    lines.push(`Every program is a Markdown file on GitHub. Use **Suggest an edit** on any program, or read the [contributing guide](${REPO_URL}/blob/main/CONTRIBUTING.md).`);
+  }
+  lines.push("Need a program that isn't here? [Request a program](request.html).");
+  if (REPO_URL) lines.push(`Found a mistake? [Report a correction](${REPO_URL}/issues/new?template=correction.md). Corrections are public. ${privacy}`);
+  else if (CONTACT_EMAIL) lines.push(`Found a mistake? [Email a correction](${mailto(CONTACT_EMAIL, "Correction")}). ${privacy}`);
+  return lines;
+}
+
+function contactLine() {
+  const email = CONTACT_EMAIL ? `<a href="${esc(mailto(CONTACT_EMAIL, "ABA Program Library"))}">${esc(CONTACT_EMAIL)}</a>` : "";
+  if (REPO_URL && email) return `Write to ${email}, or use <a href="${REPO_URL}/issues">GitHub issues</a> (a GitHub account is needed to post). Please don't send client details.`;
+  if (REPO_URL) return `Questions and corrections go through <a href="${REPO_URL}/issues">GitHub issues</a> (a GitHub account is needed to post). Please don't send client details.`;
+  if (email) return `Questions, corrections and requests: ${email}. Please don't send client details.`;
+  return "A contact address will be listed here soon.";
+}
+
+/// Where "Report a problem" on a program page goes: a GitHub issue while the repository is
+/// public, otherwise an email; null when neither is set up.
+function correctionHref(p) {
+  if (REPO_URL) return `${REPO_URL}/issues/new?template=correction.md&title=${encodeURIComponent(`Correction: ${p.title}`)}`;
+  if (CONTACT_EMAIL) return mailto(CONTACT_EMAIL, `Correction: ${p.title} (version ${p.version})`, "What is wrong, and where in the protocol? Please don't include client details.\n\n");
+  return null;
+}
+
+/// The licence texts, served as pages so the site never has to link to the repository for them.
+function licensePage(file, title, slug) {
+  const text = licenseText(ROOT, file);
+  return page({
+    title: `${SITE_NAME} · ${title}`,
+    description: `${title} for the ABA Program Library.`,
+    largeTitle: title,
+    kind: "license",
+    body: `<div class="card license"><pre class="license-text">${esc(text)}</pre></div>`,
+  });
+}
+
 function requestPage() {
   const domains = DOMAIN_ORDER.map((d) => `<option>${esc(d)}</option>`).join("");
   const body = `
 <p class="lead">Is there a skill you'd like a program for? Tell us what learners need, and a BCBA will consider it for the library.</p>
 
-<form class="grouped-form" id="request-form" data-repo="${esc(REPO_URL)}" novalidate>
+${REPO_URL || CONTACT_EMAIL ? `<form class="grouped-form" id="request-form" ${REPO_URL ? `data-repo="${esc(REPO_URL)}"` : `data-email="${esc(CONTACT_EMAIL)}"`} novalidate>
   <h2 class="group-header">The program</h2>
   <div class="grouped-card fields">
     <label class="field"><span>Skill or goal <em class="req">required</em></span>
@@ -494,20 +547,22 @@ function requestPage() {
       <textarea name="other" rows="3" maxlength="2000"></textarea></label>
   </div>
 
-  <div class="privacy" role="note">${ICON.shield}<p><strong>Requests are public.</strong> They are posted on GitHub where anyone can read them. Don't include names, photos or any details that could identify a learner or family.</p></div>
+  ${REPO_URL
+    ? `<div class="privacy" role="note">${ICON.shield}<p><strong>Requests are public.</strong> They are posted on GitHub where anyone can read them. Don't include names, photos or any details that could identify a learner or family.</p></div>`
+    : `<div class="privacy" role="note">${ICON.shield}<p><strong>Requests go to the library's maintainers by email.</strong> Don't include names, photos or any details that could identify a learner or family.</p></div>`}
 
   <p class="form-error" id="request-error" role="alert" hidden></p>
-  <button type="submit" class="primary-button">Continue on GitHub</button>
-  <p class="center" id="request-fallback" hidden><a id="request-link" href="#" target="_blank" rel="noopener">GitHub didn't open? Open your request ›</a></p>
-  <p class="fine center">Opens a pre-filled request on GitHub. You'll need a free GitHub account to send it.</p>
-</form>
+  <button type="submit" class="primary-button">${REPO_URL ? "Continue on GitHub" : "Continue in your email app"}</button>
+  <p class="center" id="request-fallback" hidden><a id="request-link" href="#" target="_blank" rel="noopener">${REPO_URL ? "GitHub didn't open? Open your request ›" : "Email didn't open? Open your request ›"}</a></p>
+  <p class="fine center">${REPO_URL ? "Opens a pre-filled request on GitHub. You'll need a free GitHub account to send it." : `Opens a pre-filled email to ${esc(CONTACT_EMAIL)}.`}</p>
+</form>` : `<div class="grouped-card"><p>Requests open soon. A contact address will be listed here.</p></div>`}
 
-${CONTACT_EMAIL ? `<h2 class="group-header">Prefer email?</h2><div class="grouped-card"><p>Write to <a href="mailto:${esc(CONTACT_EMAIL)}">${esc(CONTACT_EMAIL)}</a>. Please don't include details that could identify a learner.</p></div>` : ""}
+${REPO_URL && CONTACT_EMAIL ? `<h2 class="group-header">Prefer email?</h2><div class="grouped-card"><p>Write to <a href="${esc(mailto(CONTACT_EMAIL, "Program request"))}">${esc(CONTACT_EMAIL)}</a>. Please don't include details that could identify a learner.</p></div>` : ""}
 
 <h2 class="group-header">Before you ask</h2>
 <div class="grouped-card">${bulletList([
     "Check [Browse](browse.html): planned topics are listed under each domain as \"Coming\".",
-    `See [requests other people have made](${REPO_URL}/issues?q=label%3Anew-program) and add a 👍 to ones you'd use.`,
+    ...(REPO_URL ? [`See [requests other people have made](${REPO_URL}/issues?q=label%3Anew-program) and add a 👍 to ones you'd use.`] : []),
     "Requests are reviewed by a BCBA. Not every request becomes a program.",
   ])}</div>`;
   return page({
@@ -717,9 +772,11 @@ ${articles}
 
 function programPage(p) {
   const base = "../";
-  const editURL = `${REPO_URL}/edit/main/${p.file}`;
-  const fileURL = `${REPO_URL}/blob/main/${p.file}`;
-  const correctionURL = `${REPO_URL}/issues/new?template=correction.md&title=${encodeURIComponent(`Correction: ${p.title}`)}`;
+  // GitHub links only while the repository is public; corrections go by email otherwise.
+  const editLink = REPO_URL ? `<a href="${REPO_URL}/edit/main/${p.file}">${ICON.pencil}Suggest an edit</a>` : "";
+  const fileLink = REPO_URL ? `<a href="${REPO_URL}/blob/main/${p.file}">View source file</a>` : "";
+  const correction = correctionHref(p);
+  const correctionLink = correction ? `<a href="${esc(correction)}">${ICON.flag}Report a problem</a>` : "";
 
   const { tags, draftBanner, sectionTitles, protocol, simplified, simplifiedTitles, sources } = programParts(p);
 
@@ -751,8 +808,8 @@ function programPage(p) {
   <div class="card aside-card aside-actions">
     <button type="button" class="link-button" data-print="regular">${ICON.share}<span>Print regular protocol</span></button>
     <button type="button" class="link-button" data-print="simplified">${ICON.list}<span>Print simplified protocol</span></button>
-    <a href="${editURL}">${ICON.pencil}Suggest an edit</a>
-    <a href="${correctionURL}">${ICON.flag}Report a problem</a>
+    ${editLink}
+    ${correctionLink}
   </div>
 </aside>`;
 
@@ -790,12 +847,13 @@ ${p.simplifiedProtocol ? reviewed : ""}
 ${sources}
 <p class="fine pad">Summaries are original. Read the full articles on the publisher's site.</p>
 </div>
+<p class="print-only credit">${esc(SITE_NAME)} · ${esc(p.title)}, version ${esc(p.version)} · ${esc(CREDIT_TEXT)}</p>
 
-<div class="contribute">
-  <a href="${editURL}">${ICON.pencil}Suggest an edit</a>
-  <a href="${correctionURL}">${ICON.flag}Report a problem</a>
-  <a href="${fileURL}">View source file</a>
-</div>
+${editLink || correctionLink || fileLink ? `<div class="contribute">
+  ${editLink}
+  ${correctionLink}
+  ${fileLink}
+</div>` : ""}
 </div>
 ${aside}
 </div>`;
@@ -829,10 +887,12 @@ writeFileSync(join(OUT, "saved.html"), savedPage(programs));
 writeFileSync(join(OUT, "report.html"), reportPage(programs, contentVersion));
 writeFileSync(join(OUT, "about.html"), aboutPage(programs, contentVersion));
 writeFileSync(join(OUT, "request.html"), requestPage());
+writeFileSync(join(OUT, "license-content.html"), licensePage("LICENSE-CONTENT", "Content licence (CC BY 4.0)"));
+writeFileSync(join(OUT, "license-code.html"), licensePage("LICENSE", "Code licence (MIT)"));
 for (const p of programs) writeFileSync(join(OUT, "programs", `${p.slug}.html`), programPage(p));
 writeFileSync(
   join(OUT, "programs.json"),
-  JSON.stringify({ formatVersion: 1, contentVersion, reviewers: REVIEWERS, programs: indexPrograms }, null, 2) + "\n"
+  JSON.stringify({ formatVersion: 1, contentVersion, reviewers: REVIEWERS, library: libraryIndexBlock(ROOT, LIBRARY), programs: indexPrograms }, null, 2) + "\n"
 );
 writeFileSync(
   join(OUT, "404.html"),
@@ -840,10 +900,10 @@ writeFileSync(
     title: `${SITE_NAME} · Not found`,
     description: "Page not found.",
     // GitHub Pages serves 404.html at any missing path, so it links from the site root.
-    base: `/${REPO.split("/")[1]}/`,
+    base: `/${REPO_NAME}/`,
     tab: "",
     largeTitle: "Not found",
-    body: `<div class="unavailable">${ICON.search}<h2>This page doesn't exist</h2><p><a href="/${REPO.split("/")[1]}/index.html">Search all programs</a></p></div>`,
+    body: `<div class="unavailable">${ICON.search}<h2>This page doesn't exist</h2><p><a href="/${REPO_NAME}/index.html">Search all programs</a></p></div>`,
   })
 );
 

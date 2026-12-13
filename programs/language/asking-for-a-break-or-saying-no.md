@@ -191,7 +191,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks for brea
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Gerow et al. (2020) open access on PMC on 2026-12-09. Hanley et al. (2014) was read in full for the Accepting "No" and Waiting program (2026-12-08); its summary here is reused from that program.
 - This is functional communication training (FCT), which is a treatment for problem behavior. It should only be run under a BCBA's behavior plan, and extinction steps need a safety review.
 - The "No thanks" / "Stop" variation has no direct source here; a study of teaching rejecting (e.g., Sigafoos et al., 2004 tutorial; Choi et al., 2010) was not accessible. ⚑ Consider whether to keep "saying no" in this program or move it to its own.

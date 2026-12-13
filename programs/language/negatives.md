@@ -178,8 +178,8 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when a set is about 90% right 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
-- ADDED 2026-12-09 (needs lalo's OK): Ming & Stewart (2017, JABA review, read in full via lalo's BACB access) for the listening-first "not" step.
-- ADDED 2026-12-09 (needs lalo's OK): Madrid & Torres (1986, JABA, read in full via BACB/Wiley) for step 6. Participants were typically developing bilingual 4-year-olds, not autistic learners.
+- ADDED 2026-12-09 (needs the reviewing BCBA's OK): Ming & Stewart (2017, JABA review, read in full via the reviewing BCBA's BACB access) for the listening-first "not" step.
+- ADDED 2026-12-09 (needs the reviewing BCBA's OK): Madrid & Torres (1986, JABA, read in full via BACB/Wiley) for step 6. Participants were typically developing bilingual 4-year-olds, not autistic learners.
 - **Evidence gap:** no behavioral study teaching "not", "don't" or "isn't" was found in PMC searches on 2026-12-09. Shillingsburg et al. (2009) supports "no" only; later steps apply the multiple-exemplar method of Speckman et al. (2012) and are marked ⚑.

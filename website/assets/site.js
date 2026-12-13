@@ -271,7 +271,7 @@
     });
   }
 
-  // ---------- Request a program: open a pre-filled GitHub issue ----------
+  // ---------- Request a program: open a pre-filled GitHub issue or email ----------
   function setupRequest() {
     var form = document.getElementById("request-form");
     if (!form) return;
@@ -298,13 +298,19 @@
         "**Anything else**", f.other.value.trim() || none, "",
         "_Sent from the website's Request a program page._",
       ].join("\n");
-      var url = form.dataset.repo + "/issues/new?labels=new-program" +
-        "&title=" + encodeURIComponent("New program: " + name) +
-        "&body=" + encodeURIComponent(body);
+      // A GitHub issue while the repository is public; otherwise an email to the maintainers.
+      var url = form.dataset.repo
+        ? form.dataset.repo + "/issues/new?labels=new-program" +
+          "&title=" + encodeURIComponent("New program: " + name) +
+          "&body=" + encodeURIComponent(body)
+        : "mailto:" + form.dataset.email +
+          "?subject=" + encodeURIComponent("New program: " + name) +
+          "&body=" + encodeURIComponent(body.replace(/\*\*/g, "").replace(/_/g, ""));
       var link = document.getElementById("request-link");
       link.href = url;
       document.getElementById("request-fallback").hidden = false;
-      try { window.open(url, "_blank", "noopener"); } catch (err) {}
+      if (form.dataset.repo) { try { window.open(url, "_blank", "noopener"); } catch (err) {} }
+      else window.location.href = url;
     });
   }
 

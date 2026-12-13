@@ -8,10 +8,10 @@ import { load as yamlLoad } from "js-yaml";
 export const REVIEWERS_FILE = "reviewers.yml";
 const ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 
-/// "Juan Prado, BCBA": the exact text a program's reviewedBy must contain.
+/// "Jane Doe, BCBA": the exact text a program's reviewedBy must contain.
 export const reviewerLabel = (r) => `${r.name}, ${r.credential}`;
 
-/// "Juan Prado, BCBA (BACB certification 1-20-42600)"
+/// "Jane Doe, BCBA (BACB certification 1-00-00000)"
 export const reviewerWithCertification = (r) =>
   `${reviewerLabel(r)} (${r.certifyingBody || "BACB"} certification ${r.certificationNumber})`;
 

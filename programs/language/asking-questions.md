@@ -189,6 +189,6 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks on their
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - "What?" and "Which?" are listed as targets but not directly tested here. Candidates: Shillingsburg et al. (2014, JABA, "who?" and "which?", doi 10.1002/jaba.101); Lechago et al. (2013, JABA, "how?", doi 10.1002/jaba.71); Sundberg et al. (2002, AVB, PMC2755388, scanned PDF).

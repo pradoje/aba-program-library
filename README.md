@@ -4,7 +4,7 @@ A free, open library of ABA skill-acquisition programs. Each program is a plain-
 
 > **Every program here must be run under the supervision of a BCBA.** These protocols are general teaching guides, not individualized treatment plans or clinical advice.
 
-**Status:** early setup. The programs in this repo are **drafts awaiting BCBA review** (`status: draft`). Nothing is marked reviewed yet.
+**Status:** preparing the first release. Twenty programs are marked `release: launch`; the rest are `release: backlog` and are never published. Every program is still a **draft awaiting BCBA review** (`status: draft`), so the live website and the App Store build show no programs yet.
 
 ## How it works
 
@@ -15,10 +15,10 @@ Contributor --pull request--> GitHub repo --auto-check--> BCBA review --merge-->
 ```
 
 1. Every program is one Markdown file in `programs/<domain>/`, with a YAML data header at the top.
-2. Anyone can suggest a new program or a correction by opening an issue or a pull request.
+2. Anyone can suggest a new program or a correction (by email while the repository is private, see Contact below).
 3. Automatic checks confirm the file follows [`schema/program.schema.json`](schema/program.schema.json) and that every DOI resolves.
-4. A BCBA reviewer checks clinical accuracy and that each summary matches its source, then approves.
-5. On merge, the reviewer's name and date are recorded, and the website and the app's `programs.json` rebuild.
+4. A BCBA reviewer listed in [`reviewers.yml`](reviewers.yml) checks clinical accuracy and that each summary matches its source.
+5. The maintainer records the approval with `npm run approve -- <slug>`, which writes the reviewer, the date and a content hash. A program is published only when it is `release: launch` **and** `status: reviewed`.
 
 ## Repository layout
 
@@ -31,10 +31,15 @@ programs/
   academic/
 schema/
   program.schema.json     rules every program's data header must follow
+reviewers.yml             BCBA reviewers who can approve programs (name, credential, BACB number)
+clinical-defaults.yml     shared clinical wording used by many programs, approved once
+library.yml               public/private repository setting and the website's contact address
 templates/
   program-template.md     blank program to copy
 scripts/
   validate.js             automatic checks (run with: npm run validate)
+  approve.js              records a BCBA approval (npm run approve -- <slug>)
+  review-status.js        launch programs' status and open ⚑/[PLACEHOLDER] counts (npm run review:status)
   build-index.js          builds programs.json for the app (npm run build:index)
   build-site.js           builds the website into dist/site (npm run build:site)
 ios/                      SwiftUI iPhone app (see ios/README.md)
@@ -45,7 +50,7 @@ website/                  website styles and script (see website/README.md)
 
 Each file has two parts:
 
-- **Data header (YAML front matter):** `id`, `title`, `slug`, `domain`, `subsection`, `skillType` (always a list), optional `assessmentTags`, `summary`, `disclaimer`, `prerequisites`, `materials`, `masteryCriteria`, `targets`, `sources`, `status`, `reviewedBy`, `reviewedDate`, `version`.
+- **Data header (YAML front matter):** `id`, `title`, `slug`, `domain`, `subsection`, `skillType` (always a list), optional `assessmentTags`, `summary`, `disclaimer`, `prerequisites`, `materials`, `masteryCriteria`, `targets`, `sources` (each with its design, participants, ages and population), `release` (`launch` or `backlog`), `status`, `reviewedBy`, `reviewedDate`, `reviewedContentHash` (reviewed programs), `version`.
 - **Body (Markdown):** these sections, in this order: Goal, When not to use this, Teaching procedure, Prompting strategy, Error correction, Assent and stopping, Reinforcement, Generalization (the two safety sections are required for launch programs), then a Simplified protocol. An optional "Notes for reviewers" section at the end is never published.
 
 Start from [`templates/program-template.md`](templates/program-template.md).
@@ -55,7 +60,7 @@ Start from [`templates/program-template.md`](templates/program-template.md).
 - **Own words only.** Summarize procedures in plain language. Never copy passages from an article, a manual or an assessment.
 - **No article PDFs.** Add citations, DOIs and links only. Open-access articles are linked, not copied.
 - **Real citations.** Every source needs a DOI or a PubMed/publisher link that resolves. If a detail isn't confirmed, write `[PLACEHOLDER]`; never invent one.
-- **BCBA review before publishing.** Only programs with `status: reviewed`, a named BCBA reviewer and a review date are published to the website and the app.
+- **BCBA review before publishing.** Only launch programs with `status: reviewed`, a reviewer from `reviewers.yml` and a review date are published to the website and the app. Approvals are recorded with `npm run approve`, never by editing those fields by hand.
 - **Assessment tags are names only.** Optional VB-MAPP and Vineland-3 tags store public area and subdomain names only, never milestone, task or item text. Levels are approximate.
 
 ## Contributing
@@ -63,6 +68,18 @@ Start from [`templates/program-template.md`](templates/program-template.md).
 See [CONTRIBUTING.md](CONTRIBUTING.md) for how to suggest, write and submit a program, and what BCBA reviewers check. All participants are expected to follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 By contributing program content, you agree it is licensed under CC BY 4.0.
+
+## How to credit this library
+
+When you share or adapt a program, credit it like this:
+
+> Adapted from the ABA Program Library, licensed under CC BY 4.0. Name the program and its version, say what you changed, and keep the line "Run under the supervision of a BCBA."
+
+The same text is on the website's About page, the app's About screen and every exported PDF.
+
+## Contact
+
+Questions, corrections and program requests: abaprogramlibrary@gmail.com. Please never include details that could identify a learner or family. The website's address is set in [`library.yml`](library.yml) (or `SITE_CONTACT_EMAIL` in Vercel); the app's is `contactEmail` in `ios/ABAProgramLibrary/App/AppConfig.swift`.
 
 ## Licences
 

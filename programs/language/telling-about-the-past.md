@@ -153,7 +153,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner is about 75% 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - Gonzalez and Slocum (2022) is 2 children with limited experimental control. They did not prompt the learner to name the item during play, which might help ⚑. Conine et al. (2023) is with school-aged readers; see "Understanding a story" for the full retelling procedure.
 - Not read, possible additions: Shillingsburg et al. (2017) probe fading; "The effects of teaching a problem-solving strategy on recalling past events" (AVB 2022, PMC9747991).

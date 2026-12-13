@@ -13,6 +13,8 @@ final class ProgramStore {
     private(set) var contentVersion = ""
     /// BCBA reviewers (from reviewers.yml), for the About screen.
     private(set) var reviewers: [Reviewer] = []
+    /// Public/private repository setting and licence texts, for the About screen.
+    private(set) var library: LibrarySettings = .unknown
     private(set) var origin: ProgramIndexOrigin = .bundled
     private(set) var loadError: String?
     private(set) var savedIDs: Set<String> = []
@@ -54,6 +56,7 @@ final class ProgramStore {
         programs = index.programs
         contentVersion = index.contentVersion
         reviewers = index.reviewers
+        library = index.library
         self.origin = origin
         loadError = nil
         // Saved and Report lists drop programs this content doesn't show (for example ones moved

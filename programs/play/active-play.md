@@ -182,8 +182,8 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does several 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Akers et al. (2016) and Goldman & DeLeon (2022) via Wiley with lalo's BACB access (nothing saved); Lambert et al. (2016) on PMC.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Akers et al. (2016) and Goldman & DeLeon (2022) via Wiley with the reviewing BCBA's BACB access (nothing saved); Lambert et al. (2016) on PMC.
 - Akers et al. (2016) learners already followed schedules in class, but that skill didn't carry over to the playground without teaching.
 - Goldman & DeLeon (2022) did not measure heart rate or activity level, and gains without tokens did not last.
 - Lambert et al. (2016) is one teenager; useful for sports, not for early playground skills.

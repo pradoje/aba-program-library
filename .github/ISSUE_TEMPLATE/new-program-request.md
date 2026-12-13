@@ -5,6 +5,8 @@ title: "New program: "
 labels: new-program
 ---
 
+<!-- Requests are public. Don't include names, photos or any details that could identify a learner or family. -->
+
 **Program name**
 <!-- e.g. "Answering yes/no questions" -->
 

@@ -187,7 +187,7 @@ Your BCBA sets the exact rule. ⚑ Every critical step must be right; a missed o
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Gil et al. (2019) and Parsons et al. (2009) checked against PubMed and read in full on PMC on 2026-12-10. Mechling & Cronin (2006) and Vaughn et al. (2002) are not indexed in PubMed; checked against Crossref and read in full through BACB ProQuest on 2026-12-10.
 - **Participants:** three of the four studies were with teens or adults with intellectual disability (Gil et al., 2019; Mechling & Cronin, 2006; Parsons et al., 2009). Vaughn et al. (2002) was a single 7-year-old with autism. Results for young children are extrapolated ⚑.
 - **Sit-down restaurants:** no study on sit-down restaurant skills (waiting to be seated, ordering from a server, waiting for food) was found; those steps are extrapolated from the fast-food studies.

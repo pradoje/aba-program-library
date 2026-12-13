@@ -200,7 +200,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner greets withou
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Stokes et al. (1974) via BACB/Wiley (PDF viewer); Hood et al. (2017) via BACB/Wiley.
 - Stokes et al. (1974) uses dated language in its title; participants were institutionalized children with intellectual disability, not autism specifically. Hood et al. (2017) participants were verbal and mostly teenagers.
 - Hood et al. also taught conversation skills; those are used in the Conversation programs.

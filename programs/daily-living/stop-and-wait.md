@@ -187,7 +187,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner stops within 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read on PMC on 2026-12-10: Phillips et al. (2018), Stevenson et al. (2016), Fischetti et al. (2012).
 - **Evidence gap:** no study was found that directly teaches children to stop on a spoken "Stop!" while moving. The procedure here extrapolates from elopement treatment (FCT plus delay fading; Stevenson et al., 2016; Phillips et al., 2018) and instruction-following research (Fischetti et al., 2012) ⚑. Running off that already happens is problem behavior and needs a function-based plan from the BCBA, not just this program ⚑.
 - **Extinction:** Phillips et al. (2018) block running off so it no longer gets the child the item or attention. That is extinction of elopement (not escape extinction), but it should be a BCBA decision ⚑. Fischetti et al. found two-step guided compliance raised problem behavior for two of three children.

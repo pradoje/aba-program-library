@@ -175,7 +175,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner stays close f
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read on PMC on 2026-12-10: Stevenson et al. (2016), Phillips et al. (2018), Call et al. (2011).
 - **Evidence gap:** no study was found that teaches walking alongside an adult or keeping a hand on a cart as a skill. Both sources treat running off (elopement) as problem behavior with function-based treatment. This program applies those methods to building the skill of staying close ⚑. Elopement that already happens needs a BCBA's assessment and behavior plan.
 - **Extinction of elopement:** steps 1–2 of Error correction mean that running off no longer gets the item or chasing. That is extinction of elopement, not escape extinction, but it should be a BCBA decision ⚑. Stevenson et al. did not run an alone condition for safety reasons; any functional analysis of running off needs a safety plan ⚑.

@@ -149,7 +149,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when taught pairs are at least
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Frampton et al. (2016) via BACB journal access in lalo's browser; Jimenez-Gomez et al. (2019) open access on PMC; both on 2026-12-09.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Frampton et al. (2016) via BACB journal access in the reviewing BCBA's browser; Jimenez-Gomez et al. (2019) open access on PMC; both on 2026-12-09.
 - Both studies used toys acted out by the adult, not pictures. Moving to pictures and video is common practice, flagged ⚑.
 - Overlap: Describing Pictures builds on this program; Prepositions already uses matrix training.

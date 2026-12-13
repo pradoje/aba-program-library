@@ -187,7 +187,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does all the 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read on PMC: Gunby et al. (2010) and Ledbetter-Cho et al. (2016) on 2026-12-09; Levesque-Wolfe et al. (2021) on 2026-12-10. Baruni & Miltenberger (2022) review also read (in situ assessment as the only valid test; move to in situ training after failed BST).
 - **Population:** participants had strong language (short sentences, multi-step instructions). Use with learners who have fewer words needs an adapted response (for example, moving to the trusted adult and handing a card) ⚑.
 - **Overgeneralization risk:** Levesque-Wolfe et al. found all three children ran from familiar adults after stranger-only training, and Ledbetter-Cho et al. (2021, not read) reported overgeneralization to police. Teach both sides of the discrimination ⚑.

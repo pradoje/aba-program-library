@@ -772,3 +772,7 @@ body.sheet-open { overflow: hidden; }
 .design-filter select { font: inherit; color: var(--label); background: var(--card); border: 1px solid var(--separator, #c6c6c8); border-radius: 8px; padding: 6px 10px; min-height: 36px; }
 .source .evidence { font-size: 15px; }
 .source .evidence-note { font-size: 14px; color: var(--secondary); }
+
+/* Licence pages (served by the site so it never links to a private repository) */
+.license-text { white-space: pre-wrap; font: inherit; font-size: 0.9rem; line-height: 1.5; margin: 0; overflow-wrap: anywhere; }
+@media print { p.print-only.credit { font-size: 9pt; margin-top: 18pt; color: #555; } }

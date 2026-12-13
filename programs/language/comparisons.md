@@ -129,7 +129,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when a set is about 90% right 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of the source read on PMC (open access) on 2026-12-09.**
 - Results were weaker in Experiment 2 of Speckman et al. (2012), where other kinds of questions were mixed in. The study had 6 preschoolers, some without language delays.
 - **Evidence gap:** "-est" and more/less were not taught in the study and are marked ⚑.

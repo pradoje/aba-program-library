@@ -185,7 +185,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner points, names
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed. Bak et al. (2021) read in full on PMC on 2026-12-10. Kodak & Paden (2015), Marchese et al. (2012) and Grow & LeBlanc (2013) were read in full for the Language programs and are reused here.
 - **Evidence gap:** no behavior-analytic study was found that taught community helpers or community places specifically (searched PubMed and BACB ProQuest on 2026-12-10). The procedure applies general tact, listener and intraverbal teaching evidence to these targets. Kodak & Paden (2015) included job fill-ins ("The person who builds houses is a…").
 - Step 10 links helper names to safety; knowing the word "police officer" does not mean a learner will go to one when lost. See Getting lost and Strangers ⚑.

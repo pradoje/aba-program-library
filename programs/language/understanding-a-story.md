@@ -167,6 +167,6 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner answers at le
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - Both studies are with school-aged children who could already talk in sentences; Conine et al. (2023) participants could also read. Henry et al. (2023) is a small group study with no control group. Steps for younger or minimally verbal learners are not from these sources.

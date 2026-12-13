@@ -148,8 +148,8 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when about 8 of 10 answers mee
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - **Evidence gap:** no study found teaches young learners to *copy* pitch, volume and speed as an echoic skill. Edgerton and Wine (2017) is one 11-year-old, working on volume while answering questions, with several parts combined (meter, wristband, rewards). Mann and Karsten (2021) is a review of mostly verbal, older learners; the "Cool!" tone example comes from a study it describes (Charlop et al., 2010), which was not read.
-- The program title promises copying tone; the procedure leans on using the right volume and tone. lalo may want to rename it or narrow its targets.
+- The program title promises copying tone; the procedure leans on using the right volume and tone. The reviewing BCBA may want to rename it or narrow its targets.
 - Not read, possible additions: Charlop et al. (2010) video modeling of intonation; Daou et al. (2014).

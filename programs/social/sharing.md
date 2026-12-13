@@ -194,7 +194,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner offers shared
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Marzullo-Kerth et al. (2011) and Barton & Ascione (1979), both on PMC.
 - Barton & Ascione (1979) studied typical preschoolers, not autistic children. It is included for the spoken-versus-physical sharing finding and for teaching others to accept.
 - In Marzullo-Kerth et al. (2011), sharing was taught with adults; peer sharing was only probed. The 89% mastery figure comes from that study.

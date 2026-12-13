@@ -157,7 +157,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when about 80% of requests are
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - Describing words in requests (adjectives) are not directly tested in these sources. Owen et al. (2024, JABA, doi 10.1002/jaba.1026, qualifying autoclitics) and Sellers et al. (2016, AVB, PMC4883552) are candidates to add after reading.
 - Hernandez et al.'s participants were preschoolers at risk for language delay (not all autistic).

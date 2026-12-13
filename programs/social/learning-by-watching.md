@@ -169,7 +169,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when, 10 minutes later, the le
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Taylor et al. (2012) on PMC; DeQuinzio & Taylor (2015) and Leaf et al. (2017) on Wiley (BACB access).
 - Taylor et al. (2012) is described by its authors as preliminary. DeQuinzio & Taylor (2015) used an adult model so right and wrong answers could be controlled.
 - Candidates not read in full: MacDonald & Ahearn (2015, JABA, 10.1002/jaba.257, teaching observational learning); Blowers, Luczynski & McKeown (2021, JABA, 10.1002/jaba.844, differential observing responses); DeQuinzio et al. (2018, JABA, known and unknown stimuli).

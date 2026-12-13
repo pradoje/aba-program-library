@@ -162,7 +162,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks on their
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - Carnett et al. used speech-generating devices with non-speaking learners aged 5–13; Shillingsburg et al. taught vocal "Move please" / "Excuse me". Both are small single-case studies.
 - Overlap: Asking for help covers the general "Help" request; Asking for missing items uses the same interrupted-routine setup.

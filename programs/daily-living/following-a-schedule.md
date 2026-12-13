@@ -231,7 +231,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner follows the w
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed (MacDuff et al., Jimenez-Gomez et al.) and Crossref (Shipley-Benamou et al.) on 2026-12-10. Full text read: MacDuff et al. (1993) on PMC 2026-12-08 (for Playing independently with activity schedules); Jimenez-Gomez et al. (2021) via Wiley (BACB access) 2026-12-09 (for Working on their own); Shipley-Benamou et al. (2002) via BACB ProQuest 2026-12-10.
 - **Overlap:** this program uses the same method as Play › Playing independently with activity schedules, applied to daily routines and chores. Consider cross-linking the two ⚑.
 - **Population:** MacDuff et al. worked with boys aged 9–14 in a group home with leisure and homework activities, not self-care routines. Jimenez-Gomez et al. tested the morning routine only with typically developing children. Use for self-care routines with autistic learners extrapolates ⚑.

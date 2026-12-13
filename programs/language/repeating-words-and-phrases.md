@@ -197,7 +197,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when each word matches its "co
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - Aravamudhan and Awasthi (2020) worked with 2 older children (11 and 15) on blends at the start of words. Sun et al. (2024) worked with 5 toddlers; one did not improve, and the authors suggest that learners who just started talking may also need work on making the sounds. Neither study teaches phrases; step 9 is not from these sources.
 - Speech sound work overlaps with speech-language pathology; coordinate with the learner's SLP ⚑.

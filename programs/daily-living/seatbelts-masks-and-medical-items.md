@@ -183,7 +183,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner wears the ite
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read on PMC on 2026-12-10: Sivaraman et al. (2021), Richling et al. (2011), DeLeon et al. (2008). Also read: Halbur, Kodak, McKee, Carroll, Preas, Reidy & Cordeiro (2021) JABA 54(2):600–617 (PMC8250735; mask and face-shield tolerance in 12 children).
 - **Escape extinction:** this program avoids it, following the project rule. Halbur et al. (2021) included escape extinction (guiding hands down and putting the mask back on) for all but one child; DeLeon et al. (2008) used brief 5-second blocking and response cost for some participants. Those components are left out here; the BCBA can decide whether anything more is needed when the steps above are not enough ⚑.
 - **Seatbelts and car seats:** no behavior-analytic study was found on keeping children with autism buckled. The car-seat steps are extrapolated from the device and mask studies. Unbuckling while the car is moving is an immediate danger; families may need a car-seat technician's advice on special-needs restraints while teaching happens ⚑.

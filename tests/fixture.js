@@ -29,7 +29,7 @@ export function makeFixture(slugs, { release = "launch" } = {}) {
   cpSync(join(REPO, "package.json"), join(root, "package.json"));
   // Synthetic reviewer: fixtures never carry a real person's name or certification.
   writeFileSync(join(root, "reviewers.yml"), TEST_REVIEWERS);
-  for (const f of ["clinical-defaults.yml"]) {
+  for (const f of ["clinical-defaults.yml", "library.yml", "LICENSE", "LICENSE-CONTENT"]) {
     try { cpSync(join(REPO, f), join(root, f)); } catch {}
   }
   symlinkSync(join(REPO, "node_modules"), join(root, "node_modules"), "dir");

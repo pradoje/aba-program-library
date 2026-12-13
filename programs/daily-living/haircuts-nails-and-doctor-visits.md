@@ -181,8 +181,8 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets through 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read 2026-12-10 through lalo's BACB/Wiley access: Buckley et al. (2020), Dowdy et al. (2018), Riviere et al. (2011).
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read 2026-12-10 through the reviewing BCBA's BACB/Wiley access: Buckley et al. (2020), Dowdy et al. (2018), Riviere et al. (2011).
 - **No escape extinction:** All three studies avoided holding learners still; the draft follows them. If you want an escape-extinction option for some learners, it should be a BCBA-only decision with safety rules ⚑.
 - **Medical procedures:** Shots, blood draws and dental cleanings are left out of the targets because they need medical staff; consider whether to add them ⚑.
 - Not read (candidates): Harman, Harman & McKie (2026), Behavior Analysis in Practice 19(4):1819–1834, 10.1007/s40617-026-01226-5, mock physical exam (PMC embargo until 2027; Springer paywall); Shabani & Fisher (2006), JABA 39(4):449–452, 10.1901/jaba.2006.30-05, needle tolerance (Wiley page showed only the abstract); Schumacher & Rapp (2011) haircut tolerance; Bishop et al. (2013) toothbrushing tolerance; Cuvo et al. (2010) and Cavalari et al. (2013) on medical exams.

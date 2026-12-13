@@ -143,7 +143,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets at least
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - Small studies (2 and 3 children). Alzrayer (2020) did not collect maintenance data.
 - Shares sources with "Fill-ins"; the fill-in format is the main teaching format here.

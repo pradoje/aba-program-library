@@ -168,7 +168,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner makes a choic
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Ulke-Kurkcuoglu & Kircaali-Iftar (2010) and Betz et al. (2008) on PMC; Goldman & DeLeon (2022) via Wiley with lalo's BACB access (nothing saved).
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Ulke-Kurkcuoglu & Kircaali-Iftar (2010) and Betz et al. (2008) on PMC; Goldman & DeLeon (2022) via Wiley with the reviewing BCBA's BACB access (nothing saved).
 - Evidence gap: none of these studies teaches choosing itself from scratch. Ulke-Kurkcuoglu & Kircaali-Iftar (2010) children already chose independently, and the study was in one-to-one table work, not free play.
-- **Unread candidates (not cited):** Shan et al. (2024, Autism, 10.1177/13623613241245596), a visual support package for leisure and choice-making in autistic people with higher support needs (no access through BACB on Sage); Watanabe & Sturmey (2003, JADD, 10.1023/a:1025835729718), choice within activity schedules for autistic adults. Both could strengthen this program if lalo can get full text.
+- **Unread candidates (not cited):** Shan et al. (2024, Autism, 10.1177/13623613241245596), a visual support package for leisure and choice-making in autistic people with higher support needs (no access through BACB on Sage); Watanabe & Sturmey (2003, JADD, 10.1023/a:1025835729718), choice within activity schedules for autistic adults. Both could strengthen this program if the reviewing BCBA can get full text.

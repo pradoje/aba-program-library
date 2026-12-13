@@ -149,7 +149,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner ends lost gam
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** Leaf et al. (2012) checked on PMC. Glugatch et al. (2021) read in full via ProQuest (BACB access); the journal is not indexed in PubMed, so no PMID. **Full text read:** both.
 - Leaf et al. (2012) used probes for sportsmanship without multiple examples; the exact skill steps were available only from the authors, so the steps in this draft are an example ⚑.
 - Glugatch et al. (2021): only 3 of 28 studies targeted losing graciously, and most studies were rated weak.

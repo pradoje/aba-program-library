@@ -174,7 +174,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner picks a good 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read on PMC on 2026-12-10: Aguirre et al. (2019), Bergstrom et al. (2012), Baruni & Miltenberger (2022).
 - **Evidence gap:** no study was found that teaches children with autism their address or phone number. Aguirre et al. taught general intraverbal questions, not personal information; the procedure is extrapolated ⚑.
 - **Privacy:** the app and data sheets should not store a learner's real address or phone number ⚑.

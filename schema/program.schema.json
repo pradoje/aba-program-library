@@ -137,7 +137,7 @@
       ]
     },
     "reviewedBy": {
-      "description": "\"pending\" until a BCBA reviewer approves the current content; then \"Name, Credential\" exactly as listed in reviewers.yml (for example \"Juan Prado, BCBA\"). Set only by npm run approve. The website and app add the certification number from reviewers.yml.",
+      "description": "\"pending\" until a BCBA reviewer approves the current content; then \"Name, Credential\" exactly as listed in reviewers.yml (for example \"Jane Doe, BCBA\"). Set only by npm run approve. The website and app add the certification number from reviewers.yml.",
       "type": "string",
       "minLength": 3
     },

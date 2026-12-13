@@ -32,6 +32,7 @@ import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { join, dirname, relative } from "node:path";
 import { createHash } from "node:crypto";
 import { ROOT, loadPrograms, loadPublicReviewers } from "./lib/programs.js";
+import { loadLibrarySettings, libraryIndexBlock } from "./lib/library.js";
 
 const FORMAT_VERSION = 1;
 
@@ -44,7 +45,14 @@ const OUT = outIndex >= 0 ? join(process.cwd(), args[outIndex + 1]) : join(ROOT,
 
 const programs = loadPrograms({ includeDrafts: INCLUDE_DRAFTS, includeBacklog: INCLUDE_BACKLOG });
 const contentVersion = createHash("sha256").update(JSON.stringify(programs)).digest("hex").slice(0, 12);
-const json = JSON.stringify({ formatVersion: FORMAT_VERSION, contentVersion, reviewers: loadPublicReviewers(), programs }, null, 2) + "\n";
+// SITE_CONTACT_EMAIL is a website setting; the app's address is AppConfig.contactEmail.
+const { settings, errors } = loadLibrarySettings(ROOT, {});
+if (errors.length) {
+  console.error(errors.join("\n"));
+  process.exit(1);
+}
+const library = libraryIndexBlock(ROOT, settings);
+const json = JSON.stringify({ formatVersion: FORMAT_VERSION, contentVersion, reviewers: loadPublicReviewers(), library, programs }, null, 2) + "\n";
 
 if (CHECK) {
   let current = "";

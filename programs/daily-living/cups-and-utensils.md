@@ -186,7 +186,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner uses the spoo
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read 2026-12-10: O'Brien et al. (1972) via Wiley ePDF, Peterson et al. (2015) via Wiley (BACB access), Slocum & Tiger (2011) on PMC.
 - **Interruption procedure:** O'Brien et al. (1972) kept spoon use going by stopping the hand and wiping it whenever the child reached for food with her hand. The draft only uses a gentle redirect and leaves any blocking plan to the BCBA ⚑.
 - **Population:** Peterson et al. (2015) worked with children with feeding disorders who had earlier treatment that included escape extinction. Peterson, Volkert & Milnes (2017) Behav Anal Pract 10(2):167–171 (PMC5459763) taught cup drinking with practice using an empty cup, also with a feeding-disorder population and nonremoval; read but not cited because it relies on escape extinction.

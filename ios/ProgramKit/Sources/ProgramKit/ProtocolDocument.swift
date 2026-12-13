@@ -159,7 +159,8 @@ public enum ProtocolDocument {
         var body = ""
         body += "<p class=\"footer\">Review status: \(e(p.reviewStatusLine)) Exported \(e(date)).<br>"
         if let note { body += "\(e(note)) " }
-        body += "Original summary of published research. No article text is reproduced. \(e(Program.supervisionDisclaimer))</p>"
+        body += "Original summary of published research. No article text is reproduced. \(e(Program.supervisionDisclaimer))<br>"
+        body += "How to credit: \(e(LibrarySettings.creditText))</p>"
         return body
     }
 

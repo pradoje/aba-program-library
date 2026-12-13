@@ -161,7 +161,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when -ing answers are right on
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of all three sources read on PMC (open access) on 2026-12-09.**
-- **ADDED 2026-12-09 (needs lalo's OK):** Greer & Yuan (2008), 7 children aged 4 to 7, now supports the past-tense steps (3–6).
+- **ADDED 2026-12-09 (needs the reviewing BCBA's OK):** Greer & Yuan (2008), 7 children aged 4 to 7, now supports the past-tense steps (3–6).
 - **Evidence gap:** irregular past and future tense were not taught in any source read; those steps are marked ⚑. Greer & Yuan used pictures only, not the learner's own past actions. Speckman et al. (2012) is kept as a second multiple-exemplar source.

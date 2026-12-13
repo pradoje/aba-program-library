@@ -162,7 +162,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner copies about 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - Neimy et al. (2020) is a small study (3 infants, 7–11 months, at risk of autism) run by mothers. Use with older learners is not tested there.
 - Oliveira et al. (2025) found an overall effect for stimulus-stimulus pairing but with wide differences between children; some children did not improve. Pairing rate in the reviewed studies varied (about 1–6 pairings a minute). Exact numbers above are not prescribed by the review ⚑.

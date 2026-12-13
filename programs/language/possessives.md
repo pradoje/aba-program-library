@@ -139,7 +139,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner is right on e
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification:** Speckman et al. (2012) checked against PubMed and read in full on PMC (open access) on 2026-12-09. Morgenstern et al. (2019) citation copied from the Pronouns program; its full text was read 2026-12-08 through lalo's BACB journal access.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- **Verification:** Speckman et al. (2012) checked against PubMed and read in full on PMC (open access) on 2026-12-09. Morgenstern et al. (2019) citation copied from the Pronouns program; its full text was read 2026-12-08 through the reviewing BCBA's BACB journal access.
 - **Overlap:** mine/yours is also in the Pronouns program. Consider keeping it there and linking.
 - **Evidence gap:** no behavioral study teaching "'s" was found in PMC searches on 2026-12-09. The "'s" steps borrow methods from a pronoun study (single learner, age 16) and a suffix study ("-er"), and are marked ⚑.

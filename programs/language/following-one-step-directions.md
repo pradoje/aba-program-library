@@ -197,6 +197,6 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner follows each 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Grow & LeBlanc (2013) on PMC (open access); Wilder et al. (2020) via BACB journal access (Wiley).
 - **Evidence gap:** Wilder et al. (2020) studied one hard direction with two boys who already understood it; it is about compliance more than learning new directions. Steps for teaching new directions come from Grow & LeBlanc's recommendations, not from a single study.

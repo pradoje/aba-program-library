@@ -26,6 +26,7 @@ import { load as yamlLoad } from "js-yaml";
 import Ajv2020 from "ajv/dist/2020.js";
 import { contentHash, publishedBody, PLACEHOLDER_RE } from "./lib/review.js";
 import { loadReviewers, findReviewer, reviewerLabel, isIsoDate, REVIEWERS_FILE } from "./lib/reviewers.js";
+import { loadLibrarySettings } from "./lib/library.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const OFFLINE = process.argv.includes("--offline");
@@ -101,6 +102,7 @@ const allFiles = walk(ROOT);
 
 const { reviewers, errors: reviewerErrors } = loadReviewers(ROOT);
 for (const e of reviewerErrors) errors.push(e);
+for (const e of loadLibrarySettings(ROOT).errors) errors.push(e);
 
 // 5. No PDFs anywhere.
 for (const f of allFiles) {

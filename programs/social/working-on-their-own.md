@@ -170,7 +170,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner is on task fo
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** El-Boghdedy et al. (2023) on PMC and Jimenez-Gomez et al. (2021) on Wiley (BACB access).
 - El-Boghdedy et al. (2023) was published online in 2022; volume 16 is 2023.
 - El-Boghdedy et al. (2023) worked with teens on job tasks; use with younger children extrapolates ⚑. Jimenez-Gomez et al. (2021) used a commercial watch; a picture schedule should work the same way but was not compared ⚑.

@@ -171,7 +171,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner meets their o
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Watkins et al. (2019) and Krantz & McClannahan (1993), both via BACB/Wiley; Lopez & Wiskow (2020) via PMC.
 - None of the three studies taught "Can I play?" to join a game that was already going, or measured accepting invitations on its own (Watkins counted all answers to peers). Target 5 and step 7 are extrapolated (⚑).
 - Krantz & McClannahan participants were 9 to 12 years old and readers; scripts were about art, snacks and outings rather than play invitations.

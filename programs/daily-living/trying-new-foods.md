@@ -183,8 +183,8 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner eats a small 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read 2026-12-10 on PMC: Tanner & Andreone (2015), Davis et al. (2023), Sharp et al. (2019, author manuscript).
-- **Scope:** written for mild to moderate picky eating, matching the sources. Severe selectivity and feeding disorders usually need a feeding team and may involve procedures (such as escape extinction) that this program does not use ⚑. Lalo may want a clearer referral rule.
+- **Scope:** written for mild to moderate picky eating, matching the sources. Severe selectivity and feeding disorders usually need a feeding team and may involve procedures (such as escape extinction) that this program does not use ⚑. The reviewing BCBA may want a clearer referral rule.
 - **Evidence:** one case study (Tanner & Andreone), one small alternating-treatments study (Davis et al.) and one small pilot RCT of parent training (Sharp et al.). The meal-structure advice comes from the MEAL Plan description, which is summarized only briefly in the trial report.
 - Not read: Mueller et al. (2004) JABA 37(2):159–170 (PMC1284491) on blending target foods into preferred foods; Piazza et al. (2002) simultaneous versus sequential presentation (citation not yet verified); Sharp, Burrell & Jaquess (2014) Autism 18(6):712–722 (earlier MEAL Plan pilot).

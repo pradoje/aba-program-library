@@ -148,7 +148,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when new words come out right 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on 2026-12-09:** Speckman et al. (2012) on PMC; Guess et al. (1968) through lalo's BACB journal access (Wiley).
-- **ADDED 2026-12-09 (needs lalo's OK):** Guess et al. (1968) now supports the core teaching steps. It is one learner, from 1968 (the paper uses dated wording for disability, not repeated here), with a long history of imitation and naming training before the study.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on 2026-12-09:** Speckman et al. (2012) on PMC; Guess et al. (1968) through the reviewing BCBA's BACB journal access (Wiley).
+- **ADDED 2026-12-09 (needs the reviewing BCBA's OK):** Guess et al. (1968) now supports the core teaching steps. It is one learner, from 1968 (the paper uses dated wording for disability, not repeated here), with a long history of imitation and naming training before the study.
 - **Evidence gap:** the "-es" ending and irregular plurals were not taught in either study; those targets are marked ⚑. Related older JABA studies not read: Sailor (1971, plural /s/ vs /z/ sounds) and Guess (1969, receptive vs spoken plurals).

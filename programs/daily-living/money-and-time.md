@@ -184,7 +184,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets almost a
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Keintz et al. (2011) checked against PubMed and read in full on PMC on 2026-12-10. Hsu et al. (2016) and Mechling & Cronin (2006) are not indexed in PubMed; checked against Crossref and read in full through BACB ProQuest on 2026-12-10.
 - **Evidence gaps:** no time-telling or calendar study with children with autism was readable; steps 8–10 apply the same matching and naming procedures used for coins and are extrapolated ⚑. Hsu et al. (2016) worked with teenagers with intellectual disability in Taiwan (one-more-than as "pay one more bill"); results for young children with autism are extrapolated.
 - **Scope:** this program combines several skills from the goal list (paying, telling time, calendar). The BCBA may want to split it into separate programs later.

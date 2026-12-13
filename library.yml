@@ -1,0 +1,14 @@
+# Library-wide settings, read by the website build (scripts/build-site.js) and written into
+# programs.json for the app (scripts/build-index.js), so both always agree.
+
+repository:
+  url: https://github.com/pradoje/aba-program-library
+  # false while the GitHub repository is private: the website and the app then show no GitHub
+  # links at all, serve both licence texts themselves, and take corrections and requests by email.
+  # Set to true on the day the repository is made public.
+  public: false
+
+# Address the website shows for corrections and program requests. The SITE_CONTACT_EMAIL
+# environment variable (for example in Vercel) overrides it. Leave it empty to show no address.
+# The app's address is set separately in ios/ABAProgramLibrary/App/AppConfig.swift (contactEmail).
+contactEmail: abaprogramlibrary@gmail.com

@@ -6,9 +6,10 @@ Thank you for helping. This library only works if every program is accurate, wri
 
 ## Ways to contribute
 
-- **Suggest a program:** open a [New program request](../../issues/new?template=new-program-request.md) issue. You don't need to write the program yourself.
-- **Report a mistake:** open a [Correction](../../issues/new?template=correction.md) issue: a wrong citation, a broken link, an unclear step or a clinical concern.
+- **Suggest a program** or **report a mistake** (a wrong citation, a broken link, an unclear step or a clinical concern): while the repository is private, email abaprogramlibrary@gmail.com or use the Request page on the website. Once it is public, open a *New program request* or *Correction* issue on GitHub.
 - **Write or edit a program:** open a pull request (steps below).
+
+Never include anything that could identify a learner or family: no names, initials, ages, locations, schools, diagnosis details, photos or session notes.
 
 You don't need to be a BCBA to contribute. Every program is reviewed by a BCBA before it is published.
 
@@ -26,9 +27,9 @@ You don't need to be a BCBA to contribute. Every program is reviewed by a BCBA b
 1. Copy [`templates/program-template.md`](templates/program-template.md) to `programs/<folder>/<slug>.md`.
    - Folders: `language`, `social`, `daily-living`, `play`, `academic`.
    - `slug` must match the file name, and `domain` must match the folder.
-2. Fill in the data header at the top. Keep `status: draft`, and leave `reviewedBy` and `reviewedDate` as `[PLACEHOLDER]`. The reviewer fills those in.
+2. Fill in the data header at the top. Keep `release: backlog` and `status: draft`, and leave `reviewedBy` and `reviewedDate` as `pending`. Only a maintainer moves a program to `release: launch`, and only the approve command (below) records a review.
 3. Write the body sections in this order: **Goal, When not to use this, Teaching procedure, Prompting strategy, Error correction, Assent and stopping, Reinforcement, Generalization.** The two safety sections (When not to use this, Assent and stopping) are required for launch programs and optional for backlog programs. Put open questions in an optional **Notes for reviewers** section at the end; it is never published. After Generalization add a **Simplified protocol**: the same protocol in plain language for behavior technicians, with the `###` parts shown in the template (What you're teaching, Get ready, Steps, If they get it wrong or don't respond, When to stop and tell your BCBA, Rewards, When it's learned). Launch programs must have it, including the "When to stop and tell your BCBA" part. The app and website show it in a Simplified tab and can export it as a PDF.
-4. For each source, write a one- or two-sentence summary of what the study found, in your own words, and set its `role`: Primary study, Replication or Review.
+4. For each source, write a one- or two-sentence summary of what the study found, in your own words, and set its `role`: Primary study, Replication, Review or Guideline. Also give its `design` (single-case, randomized trial, group comparison, case study, review, other), `participants` (a number, `"not applicable"` or `"unconfirmed"`), `ages` and `population`. These are required for launch programs. If the paper doesn't confirm a detail, write `"unconfirmed"`; never guess.
 
 ### Check your file before you open a pull request (optional)
 
@@ -55,12 +56,32 @@ The same checks run automatically on every pull request, so you can skip this st
 A BCBA reviewer checks that:
 
 - the procedure is clinically accurate and safe, and fits the skill;
-- each source summary matches the cited paper, and each citation is correct;
+- each source summary and its evidence details match the cited paper, and each citation is correct;
 - the text is original, not copied;
 - ⚑ items are either supported by a source or acceptable as written;
+- the safety sections ("When not to use this", "Assent and stopping", "When to stop and tell your BCBA") fit the skill;
 - the supervision disclaimer is present.
 
-The reviewer may ask for changes. When they approve, they set `status: reviewed`, add their name with credential (for example, `Jane Doe, BCBA`) and the review date, and resolve or remove every `[PLACEHOLDER]`, ⚑ and `[REVIEW]` marker. The automatic check won't accept a reviewed program that still has any of them. After merge, the program appears on the website and in the app.
+The reviewer may ask for changes. A program is published only when it is `release: launch` and `status: reviewed`.
+
+## For reviewers
+
+Reviewers are listed in [`reviewers.yml`](reviewers.yml) with their name, credential and BACB certification number. That file is the only place a reviewer's name or number is written; program files and reviewer notes say "the reviewing BCBA".
+
+**How an approval is recorded.** Reviewers never edit `status`, `reviewedBy`, `reviewedDate` or `reviewedContentHash` by hand. When a reviewer approves a program, the maintainer runs:
+
+```sh
+npm run approve -- <slug>                       # one reviewer listed
+npm run approve -- <slug> --reviewer <id>       # several reviewers listed
+```
+
+It refuses while the file still has a ⚑, `[PLACEHOLDER]` or `[REVIEW]` marker, a source with `"unconfirmed"` evidence, a clinical default (`{{default:…}}`) that hasn't been approved yet, or any other validation error. When it succeeds it writes `status: reviewed`, `reviewedBy: "Name, Credential"`, today's date and the content hash, and changes nothing else. Committing is a separate step.
+
+**Shared clinical defaults.** Wording used by many programs (mastery, maintenance probes, assent core and so on) lives once in [`clinical-defaults.yml`](clinical-defaults.yml), and programs include it with a token such as `{{default:assent-core}}`. The reviewer approves those defaults once; the maintainer records it with `npm run approve:defaults`. Until then, previews highlight default text as pending, and no program that uses a default can be approved. See the notes at the top of that file for the tokens and the flag-once rule.
+
+**After approval.** Any later change to a reviewed program's content makes validation fail until it is reviewed again. Set it back to `status: draft`, bump `version`, and add an entry to `reviewHistory` noting what the earlier approval covered.
+
+**Where things stand.** `npm run review:status` lists every launch program with its status and the number of open ⚑ and `[PLACEHOLDER]` markers.
 
 ## Code of conduct
 

@@ -184,7 +184,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does all the 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read: Morosohk & Miltenberger (2022) via BACB ProQuest on 2026-12-10; Mortaş Kum & Bilmez (2025) and Baruni & Miltenberger (2022) on PMC on 2026-12-10.
 - **Evidence limits:** Morosohk & Miltenberger worked with 3 vocal children; Mortaş Kum & Bilmez had no experimental control of the father training and ran sessions in a clinic room. Video modeling alone failed for poison safety in King & Miltenberger (2017, not read) while it worked in Mortaş Kum & Bilmez; the BCBA should decide which to start with ⚑.
 - **Firearms, fire, knives and other dangers** were not covered by studies read for this program; the same response is extrapolated ⚑. Firearm safety needs disabled replicas and special care (Baruni & Miltenberger, 2022).

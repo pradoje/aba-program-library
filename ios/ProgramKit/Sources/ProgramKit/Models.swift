@@ -10,23 +10,28 @@ public struct ProgramIndex: Codable, Equatable, Sendable {
     public var contentVersion: String
     /// BCBA reviewers who can approve programs (reviewers.yml). Empty in files written before it existed.
     public var reviewers: [Reviewer]
+    /// Public/private repository setting, credit line and licence texts (library.yml).
+    /// `.unknown` (private, nothing bundled) in files written before it existed.
+    public var library: LibrarySettings
     public var programs: [Program]
 
     public init(formatVersion: Int = ProgramIndex.supportedFormatVersion, contentVersion: String,
-                reviewers: [Reviewer] = [], programs: [Program]) {
+                reviewers: [Reviewer] = [], library: LibrarySettings = .unknown, programs: [Program]) {
         self.formatVersion = formatVersion
         self.contentVersion = contentVersion
         self.reviewers = reviewers
+        self.library = library
         self.programs = programs
     }
 
-    private enum CodingKeys: String, CodingKey { case formatVersion, contentVersion, reviewers, programs }
+    private enum CodingKeys: String, CodingKey { case formatVersion, contentVersion, reviewers, library, programs }
 
     public init(from decoder: Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
         formatVersion = try c.decode(Int.self, forKey: .formatVersion)
         contentVersion = try c.decode(String.self, forKey: .contentVersion)
         reviewers = (try? c.decodeIfPresent([Lossy<Reviewer>].self, forKey: .reviewers))?.compactMap(\.value) ?? []
+        library = (try? c.decodeIfPresent(LibrarySettings.self, forKey: .library)) ?? .unknown
         // One program the app can't read (for example a new domain added after this release)
         // is skipped instead of failing the whole file.
         programs = try c.decode([Lossy<Program>].self, forKey: .programs).compactMap(\.value)
@@ -64,7 +69,7 @@ public struct Reviewer: Codable, Hashable, Sendable {
         self.certificationNumber = certificationNumber
     }
 
-    /// "Juan Prado, BCBA (BACB certification 1-20-42600)"
+    /// "Jane Doe, BCBA (BACB certification 1-00-00000)"
     public var displayName: String {
         let base = "\(name), \(credential)"
         guard let number = certificationNumber, !number.isEmpty else { return base }
@@ -363,7 +368,7 @@ public extension Program {
 
     var isReviewed: Bool { status == .reviewed }
 
-    /// "Juan Prado, BCBA (BACB certification 1-20-42600)", or reviewedBy when the file has no reviewer details.
+    /// "Jane Doe, BCBA (BACB certification 1-00-00000)", or reviewedBy when the file has no reviewer details.
     var reviewedByDisplay: String { reviewer?.displayName ?? reviewedBy }
 
     /// The review line under every protocol and in PDFs. A pending review never shows "Reviewed by pending".

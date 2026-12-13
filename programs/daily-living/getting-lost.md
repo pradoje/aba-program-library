@@ -192,7 +192,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does all the 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read on PMC on 2026-12-10: Bergstrom et al. (2012), Baruni & Miltenberger (2022).
 - **Population:** Bergstrom et al. had 3 boys aged 10–11 with good spoken language and rule-following; maintenance was not measured long-term. Use with younger or nonspeaking learners extrapolates ⚑.
 - **Option for nonspeaking learners** (card or device) is not from a study read for this program ⚑.

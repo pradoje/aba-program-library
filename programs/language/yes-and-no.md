@@ -183,7 +183,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner answers offer
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read on PMC (open access) on 2026-12-09.**
 - One study (3 boys). "No" to offers could not be taught for 2 of 3 because the "non-preferred" foods were not disliked enough, so use items the learner truly refuses ⚑. Generalization to everyday questions was not tested.
-- Holding a non-preferred food near the learner's mouth after a wrong "yes" (study procedure) may not be acceptable; lalo to decide whether to keep it ⚑.
+- Holding a non-preferred food near the learner's mouth after a wrong "yes" (study procedure) may not be acceptable; the reviewing BCBA to decide whether to keep it ⚑.

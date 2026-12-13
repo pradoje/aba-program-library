@@ -158,7 +158,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when taught pairs are about 80
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Rajagopal 2021 via BACB journal access (Wiley); Bergmann 2022 on PMC (open access).
-- ADDED 2026-12-09 (needs lalo's OK): Ruffo & Carroll (2025, Behav Interv, read in full via BACB/Wiley) for step 4: 11 touch words, rough, smooth, bumpy, squishy, sticky, soft, warm, cold, pokey, grainy, hairy. Not in PubMed; DOI checked on Crossref.
+- ADDED 2026-12-09 (needs the reviewing BCBA's OK): Ruffo & Carroll (2025, Behav Interv, read in full via BACB/Wiley) for step 4: 11 touch words, rough, smooth, bumpy, squishy, sticky, soft, warm, cold, pokey, grainy, hairy. Not in PubMed; DOI checked on Crossref.
 - **Evidence gap:** size and state words (big, broken, full) were not studied in the sources read. Rajagopal covers touch words; Bergmann covers color + object combinations. Opposite-pair teaching is proposed practice. Comparisons (bigger, biggest) are in the Grammar subsection.

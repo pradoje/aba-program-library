@@ -179,7 +179,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner answers about
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of all three sources read on PMC (open access) on 2026-12-09.**
 - **Evidence gap:** none of the sources teaches personal information directly. They teach answering general questions with the same methods. The targets list and step 1 are not from these sources. Candidate found on 2026-12-09, NOT read: Akmanoglu, Kurt & Kapan (2015), Educational Sciences: Theory & Practice, doi 10.12738/estp.2015.3.2654, ERIC EJ1067416, comparing simultaneous prompting and constant time delay for answering personal-information questions with autistic children. The ERIC PDF is scanned images with no text, so it could not be read in full.
 - Safety-critical answers (address, phone number) belong in the Daily Living "Personal safety information" program; the targets here overlap ⚑.

@@ -155,7 +155,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner is about 80% 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of Rajagopal et al. (2021) read via BACB journal access (Wiley); Johnson et al. (2023) read in full on PMC (open access), both on 2026-12-09.**
 - No behavior-analytic study taught pain reporting directly. Steps on "hurts" and pain scales are proposed practice. Emotions ("happy", "sad") are left to a social/emotion program.
 - Safety: avoid any procedure that causes real pain. Medical concerns go to the learner's doctor.

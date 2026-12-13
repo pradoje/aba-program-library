@@ -211,8 +211,8 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does several 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Pane et al. (2022) via Wiley with lalo's BACB access (nothing saved); Grow et al. (2017) and Lang et al. (2009) on PMC.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Pane et al. (2022) via Wiley with the reviewing BCBA's BACB access (nothing saved); Grow et al. (2017) and Lang et al. (2009) on PMC.
 - Pane et al. (2022) taught pretend-self actions (e.g., banana to ear as a phone). Using its modeling rules for basic toy actions is an extension ⚑.
 - In Pane et al. (2022), 3 of 4 children's play talk lagged behind play actions.
 - Grow et al. (2017) and Lang et al. (2009) each studied one child.

@@ -191,9 +191,9 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner sends message
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of all four sources read on 2026-12-09** (three on PMC; Marya et al., 2021 through lalo's BACB journal access). Carnett et al. (2017) is also cited in the Requesting actions program.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of all four sources read on 2026-12-09** (three on PMC; Marya et al., 2021 through the reviewing BCBA's BACB journal access). Carnett et al. (2017) is also cited in the Requesting actions program.
 - Lorah et al. (2026) tested a research prototype that builds photo scenes with AI; the program describes only the teaching steps, which work with any photo-scene app. Each child learned only one or two requests, and one child's results were unclear.
-- **ADDED 2026-12-09 (needs lalo's OK):** Marya et al. (2021) now supports the naming step.
+- **ADDED 2026-12-09 (needs the reviewing BCBA's OK):** Marya et al. (2021) now supports the naming step.
 - **Evidence gap:** Tincani et al. (2020) found that only 14 of 56 device studies taught anything besides requests. No commenting study was read; that target is marked ⚑.
 - Device and app choice is usually a team decision with a speech-language pathologist ⚑.

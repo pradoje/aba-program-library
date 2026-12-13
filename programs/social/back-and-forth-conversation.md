@@ -220,7 +220,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when, with a new partner for 1
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need lalo's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Koegel et al. (2014) on PMC; Sarokoff et al. (2001) and Hood et al. (2017) via BACB/Wiley.
 - The "choose the route" split in step 2 is my suggestion, not from a study ⚑.
 - Sarokoff et al. (2001) had only 2 children; one made no unscripted comments in later probes.
