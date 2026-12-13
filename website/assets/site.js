@@ -64,7 +64,8 @@
       var n = scored.length;
       label.textContent = (n === 1 ? "1 program" : n + " programs") + (domain ? " in " + domain : "");
       var q = input.value.trim();
-      empty.hidden = n > 0;
+      // A build with no programs shows its own empty-library card instead.
+      empty.hidden = n > 0 || !!empty.dataset.none;
       empty.textContent = empty.dataset.none
         ? "No programs are published yet. Programs appear here after a BCBA reviews them."
         : q
@@ -91,6 +92,15 @@
 
   // ---------- Bookmarks and Saved ----------
   function setupBookmarks() {
+    // Drop saved programs this site no longer shows (for example ones moved back to the backlog),
+    // quietly. Only pages that list every published program (Search, Saved) know the full set.
+    var all = document.querySelector("#results, [data-saved-list]");
+    if (all) {
+      var known = {};
+      all.querySelectorAll(".program-card").forEach(function (c) { known[c.dataset.slug] = true; });
+      var kept = saved().filter(function (slug) { return known[slug]; });
+      if (kept.length !== saved().length) store.set("aba.saved", JSON.stringify(kept));
+    }
     function paint() {
       var s = saved();
       document.querySelectorAll("[data-bookmark]").forEach(function (b) {
@@ -314,6 +324,8 @@
     };
     var list = read();
     var save = function () { store.set(KEY, JSON.stringify(list)); };
+    // Programs this site no longer shows drop out of the stored list quietly.
+    try { if ((JSON.parse(store.get(KEY, "[]")) || []).length !== list.length) save(); } catch (e) { save(); }
 
     var listEl = document.getElementById("report-list");
     var linkFor = function (slugs) {

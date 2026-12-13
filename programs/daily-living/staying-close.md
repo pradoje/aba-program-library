@@ -73,6 +73,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/22219538/"
   role: Primary study
   summary: A 5-year-old boy with autism, who once ran into a lake, ran off to get to a favorite item and attention. Giving him the item for every 30 seconds he stayed put reduced running off only when adults also blocked his attempts so that running off never got him the item. When running off still paid off sometimes (half the time), it stayed high. The interval was then stretched to 2 minutes. Single-child study in a clinic.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

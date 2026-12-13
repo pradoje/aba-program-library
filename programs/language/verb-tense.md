@@ -71,6 +71,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/22477407/"
   role: Primary study
   summary: Seven children aged 4 to 7 with language delays, developmental delays or autism were shown the same action picture with a daytime background ("Today she jumps") or a night background ("She jumped last night"). Teaching present and past tense in separate blocks did not lead to past tense on new verbs. Mixing present and past trials in the same session, across one or two sets of five verbs, did, and children then added "-ed" to untaught verbs, including irregular ones ("drinked"). Mastery was 90% over two 20-trial sessions; errors got the correct answer to repeat.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

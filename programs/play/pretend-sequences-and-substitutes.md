@@ -70,6 +70,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/31267282/"
   role: Primary study
   summary: "Three autistic boys (3 to 7) who spoke and played with toys as intended were taught to pretend with no object present (drawing, stacking blocks, bowling, blowing bubbles). The adult set up the pretend game with words and miming, asked \"What are you doing?\" and \"Can you tell me and show me how?\", and modeled a different idea each time. All learned 14 activities and kept them 7 weeks later. One boy also pretended with untaught activities; the other two improved but needed teaching. Pretend play in free play appeared or grew for all three, mostly as using one object as another."
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

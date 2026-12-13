@@ -7,7 +7,9 @@
 
 import { createHash } from "node:crypto";
 
-const REVIEW_FIELDS = new Set(["status", "reviewedBy", "reviewedDate", "reviewedContentHash", "reviewHistory", "version"]);
+// "release" is a publishing decision, not content: moving a program between launch and backlog
+// does not change what a reviewer approved.
+const REVIEW_FIELDS = new Set(["release", "status", "reviewedBy", "reviewedDate", "reviewedContentHash", "reviewHistory", "version"]);
 
 const stable = (v) =>
   Array.isArray(v)

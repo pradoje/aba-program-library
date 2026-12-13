@@ -59,6 +59,7 @@ sources:
   url: "https://doi.org/10.1002/jaba.367"
   role: Review
   summary: This review notes that learning "same" does not guarantee learning "different," and that few applied studies teach difference. It suggests a sequence that starts with picking the odd one out (easier with many identical items and one different one, placed close together), then choosing or saying "same" or "different" for pairs, then saying how two things are the same or different by feature, use or group, using many examples and mixing the two cues.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

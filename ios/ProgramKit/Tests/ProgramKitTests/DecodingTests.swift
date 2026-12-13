@@ -29,13 +29,14 @@ final class DecodingTests: XCTestCase {
 
     func testKnownProgramFields() throws {
         let index = try ProgramIndexDecoder.decode(TestData.bundledData())
-        let p = try XCTUnwrap(index.programs.first { $0.id == "prog-prepositions-001" })
+        // A launch program, so it is in the development bundle (backlog programs never are).
+        let p = try XCTUnwrap(index.programs.first { $0.id == "prog-requesting-favorite-items-001" })
         XCTAssertEqual(p.domain, .language)
-        XCTAssertEqual(p.subsection, "Naming things")
-        XCTAssertEqual(p.skillType, ["Listener", "Tact"])
-        XCTAssertEqual(p.assessmentTags.first?.label, "VB-MAPP · Tact · Level 3")
-        XCTAssertTrue(p.targets.contains("next to"))
-        XCTAssertEqual(p.sources.first?.year, "1985")
+        XCTAssertEqual(p.subsection, "Asking for things")
+        XCTAssertEqual(p.skillType, ["Mand"])
+        XCTAssertEqual(p.assessmentTags.first?.label, "VB-MAPP · Mand · Level 1")
+        XCTAssertFalse(p.targets.isEmpty)
+        XCTAssertEqual(p.sources.first?.year, "2004")
     }
 
     func testOptionalFieldsAndOldShapes() throws {

@@ -81,6 +81,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/22477706/"
   role: Primary study
   summary: Staff were doing simple community tasks for adults with severe autism, such as putting groceries in the cart and pushing it. After about 10–15 minutes of training, staff used a quick on-the-spot routine instead (say the instruction, wait and watch, show with a gesture, then guide by touch) with praise. The adults soon did the tasks themselves, some without being asked, and kept doing them for up to 33 weeks.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

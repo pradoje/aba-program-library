@@ -71,6 +71,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/18595287/"
   role: Primary study
   summary: "Three pairs of autistic preschoolers followed a shared photo schedule of games. Some pages were choice pages where a child picked a game from a choice board before starting. Engagement with each other rose from low to over 80% and mostly held when the order changed or new games were added."
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

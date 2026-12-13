@@ -57,6 +57,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/26792578/"
   role: Primary study
   summary: "Three children with autism (ages 5 to 7) learned picture names under two prompt types. One was an echoic prompt (the full word, then the first syllable). The other was a three-choice prompt (\"Is it a ___, a ___ or a ___?\"), first with choices the child already knew and then with unknown ones. Both taught every target in about the same time with few errors. Maintenance was slightly higher for the choice prompt."
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

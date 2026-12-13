@@ -58,6 +58,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/37397137/"
   role: Primary study
   summary: Three school-aged boys with autism heard short 8-page picture stories read aloud, took a 1-min break, retold the story and then answered 8 simple who/what/where questions. For one boy, repeated reading with a reward for retelling was enough. The other two also needed a bigger reward for retelling the targeted pages, plus correction using the book's pages. For one boy, asking each question right after its page was read helped. Better retelling went along with more correct answers to the questions.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

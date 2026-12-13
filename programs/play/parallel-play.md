@@ -59,6 +59,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/30538914/"
   role: Primary study
   summary: "Older siblings were trained in about 30 minutes to play next to their autistic brother or sister with matching toys, comment on their own play, answer everything the child said, and avoid questions and directions, while fading play scripts. The autistic children's play comments rose and lasted weeks later."
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

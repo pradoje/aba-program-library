@@ -87,6 +87,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/19721729/"
   role: Primary study
   summary: "Two autistic children, each paired with a typically developing peer, watched a video of two adults acting out a 14–17-step play theme (airport, zoo, grill) twice, then played for 4 minutes with no prompts. Both learned their roles and kept them about a month later; back-and-forth play and talk rose, but new unscripted play stayed limited."
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

@@ -57,6 +57,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/30614245/"
   role: Primary study
   summary: Four children with autism (4 to 6 years) who spoke in short sentences learned to share interest in eye-catching toys, oddly placed objects, big posters and sounds. When a child walked past an item without a bid, an assistant guided them from behind to point, turn to the adult and look back while a short recorded comment played; the child then walked away and came back to try again. Comments came from what typically developing children said about the same items. The adult smiled, commented and looked at the item; two children also got a small snack, later faded. Scripts were faded from the last word back. All four learned, most used new words of their own, and three shared interest in a whole new kind of item. Gains lasted 6 months.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

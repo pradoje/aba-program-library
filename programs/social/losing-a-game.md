@@ -55,6 +55,7 @@ sources:
   url: "https://doi.org/10.1007/s40489-021-00240-3"
   role: Review
   summary: Reviewed 28 studies on sportsmanship for autistic people aged 3 to 24, including turn taking, following game rules, complimenting others and losing graciously (losing was a target in only 3 studies). One-to-one teaching such as the teaching interaction procedure, building in the learner's interests, and token or self-management systems had medium to large effects in the better-designed studies; social stories alone had weak effects. Most studies were rated weak in design. Skills often held over time but showed up less with new games and new adults, so the authors advise teaching across many games, places and peers.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

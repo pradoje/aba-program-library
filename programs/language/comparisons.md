@@ -46,6 +46,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/22754106/"
   role: Primary study
   summary: Six preschoolers with and without language delays were taught to name a feature in a picture ("long") and then the "-er" form when shown a contrasting picture ("longer"). Teaching just one example did not lead to new "-er" words. Teaching several sets of examples, including irregular and made-up words, led to correct "-er" words for untaught pictures. Wrong answers got a spoken model to repeat; correct answers earned praise with tokens or snacks.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

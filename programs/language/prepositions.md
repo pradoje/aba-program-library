@@ -85,6 +85,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/27150389/"
   role: Primary study
   summary: "Five children with autism (ages 4 to 10) were taught with five ways of handling errors. Only one child (age 4) worked on prepositions in pictures, such as a toy under a table. No feedback alone never led to mastery. Showing the answer without asking for a repeat worked for most children, but not for the prepositions learner, who rarely repeated it. He learned fastest when he had to repeat the model (once, or three times). Children's preferred method was often not the fastest one."
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

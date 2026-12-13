@@ -68,6 +68,7 @@ sources:
   url: "https://onlinelibrary.wiley.com/doi/10.1002/bin.70023"
   role: Primary study
   summary: Three children with autism (3 to 4 years) learned 11 touch words (rough, smooth, bumpy, squishy, sticky, soft, warm, cold, pokey, grainy, hairy), two words per set with three objects each. They felt each object while seeing it, then heard "How does it feel?" with an immediate spoken model, later a 5-s wait. Correct answers earned praise and a preferred item. Regular checks with the object hidden in a box (felt but not seen) showed all three children named the feel without seeing it, without extra teaching, and kept the words for up to 4 weeks.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

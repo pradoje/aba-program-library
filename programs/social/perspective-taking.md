@@ -62,6 +62,7 @@ sources:
   url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10480360/"
   role: Primary study
   summary: Three autistic children (6 to 8 years) who spoke in full sentences and already named emotions heard short stories in which someone got, or did not get, something they wanted or did not want. They were asked how the person would feel and why. Teaching used a stated rule, a model in the first session, checks that the child had followed the story, least-to-most prompts (rule reminder, leading question, partial and full model), many story examples and rewards. All three learned to predict the feeling and give the reason, including for new stories. Using this in real play needed extra teaching during play.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

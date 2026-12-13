@@ -44,6 +44,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/31294844/"
   role: Primary study
   summary: Two young children with autism learned to name sounds ("What sound do you hear?"). Sounds played from a laptop with nothing to look at (isolated) were compared with sounds coming from a toy they could see (compound). The compound arrangement taught faster, but it disrupted names the children already knew for those objects. Mixing object-name trials in with the sound trials fixed that problem.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

@@ -41,6 +41,7 @@ sources:                           # at least one; each needs a DOI or a link
     role: Primary study            # Primary study | Replication | Review
     summary: "[PLACEHOLDER] What the study found, in your own words."
 contributors: []                   # optional: names to credit
+release: backlog                   # new programs start in the backlog; only a maintainer changes this to launch
 status: draft                      # a BCBA reviewer changes this to "reviewed"
 reviewedBy: pending                 # stays "pending" until a BCBA reviewer approves this content
 reviewedDate: pending               # the reviewer sets YYYY-MM-DD

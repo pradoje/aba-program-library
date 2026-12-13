@@ -61,6 +61,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/30538902/"
   role: Replication
   summary: Three preschoolers with autism who used picture cards learned to hand their cards to a peer, and three peers with autism learned to take a card and give the right item out of three. Help for the asker started with least-to-most prompts. Two children needed more support, including most-to-least help, a 5-second wait, and an extra treat for asking the peer on their own, which was then thinned out. Listeners were taught with full help that was faded. Most children kept the skill with new peers and at 1 month. One asker kept going to adults in the classroom when adults were there to honor requests.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

@@ -18,7 +18,7 @@ if (!slugs.length) {
   console.error("Usage: npm run review:hash -- <slug> [<slug> …]");
   process.exit(1);
 }
-const files = new Map(loadPrograms({ includeDrafts: true, withFile: true }).map((p) => [p.slug, p.file]));
+const files = new Map(loadPrograms({ includeBacklog: true, withFile: true }).map((p) => [p.slug, p.file]));
 for (const slug of slugs) {
   const file = files.get(slug);
   if (!file) { console.error(`No program with slug "${slug}".`); process.exitCode = 1; continue; }

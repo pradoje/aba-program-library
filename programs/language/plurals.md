@@ -57,6 +57,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/16795188/"
   role: Primary study
   summary: A 10-year-old girl with a severe intellectual disability, who named single objects but never used plurals, was taught one new object per session. First she named the single object, then a pair ("cups"), then singles and pairs in random order. Correct answers earned a bite of food. Errors got a "No" and the right word to repeat. After only three objects, she said singular and plural forms correctly for new objects without teaching, and later for groups of three. Irregular plurals were not learned this way ("mans", "childs"), and words ending in a vowel were harder.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

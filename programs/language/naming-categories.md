@@ -44,6 +44,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/24114230/"
   role: Primary study
   summary: Two young boys with autism were taught to say the category name ("animal", "food", "vehicle") for 9 pictures from 3 categories, using a prompt delay that grew from 0 to 4 s. After training, both could pick pictures by category name and sort pictures into categories without being taught; one boy sorted correctly only after being asked to name the pictures first.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

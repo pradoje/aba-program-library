@@ -76,6 +76,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/18595287/"
   role: Primary study
   summary: "Three pairs of autistic preschoolers were first taught six two-player board-style games alone (turns, rules, setup, cleanup), then played them together from a shared photo schedule. Engagement rose to over 80% and mostly held with new orders and games."
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

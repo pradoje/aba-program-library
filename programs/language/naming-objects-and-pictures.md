@@ -72,6 +72,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/33381379/"
   role: Replication
   summary: "Three children with autism (about 3.5 years) were taught 24 object names, half with the object alone and half with the object plus \"What is it?\", in 12-trial sessions with a growing echoic prompt delay. Two children learned faster with the question in most comparisons, and all three named more objects with the question at a 4-week check. After each set was learned, short play sessions checked naming without prompts: all three named objects there, though one child did so only from the second set on."
+release: launch
 status: draft
 reviewedBy: pending
 reviewedDate: pending

@@ -73,6 +73,7 @@ export function parseProgram(file) {
     targets: data.targets.map(String),
     sources,
     contributors: data.contributors || [],
+    release: data.release,
     status: data.status,
     reviewedBy: String(data.reviewedBy),
     reviewedDate: String(data.reviewedDate),
@@ -87,15 +88,48 @@ export function parseProgram(file) {
   };
 }
 
-/// Every program, sorted by domain then title. `file` (path from the repo root) is kept
+/// Which programs a build publishes. This is the only place that decides it, so the website,
+/// programs.json and the app's bundled copy always agree.
+///
+///   default            release: launch AND status: reviewed   (live site, App Store programs.json)
+///   includeDrafts      release: launch, any status             (previews, development app bundle)
+///   includeBacklog     every program                           (local checks only; never in CI or deploys)
+///
+/// Backlog programs are still validated by validate.js; they just never get a page, card,
+/// search result, programs.json entry or count.
+export function isPublished(p, { includeDrafts = false, includeBacklog = false } = {}) {
+  if (includeBacklog) return true;
+  return p.release === "launch" && (includeDrafts || p.status === "reviewed");
+}
+
+const BODY_KEYS = [...Object.values(SECTIONS), "simplifiedProtocol"];
+// A Markdown link to another program's page: [text](slug.html), (programs/slug.html) or (../programs/slug.html).
+const PROGRAM_LINK = /\[([^\]]+)\]\((?:\.\.\/)?(?:programs\/)?([a-z0-9]+(?:-[a-z0-9]+)*)\.html\)/g;
+
+/// Turns links to programs that this build does not publish into plain text, so no page or app
+/// screen points at a program that isn't there.
+export function unlinkUnpublished(p, publishedSlugs, allSlugs) {
+  const fix = (text) =>
+    typeof text === "string"
+      ? text.replace(PROGRAM_LINK, (m, label, slug) => (allSlugs.has(slug) && !publishedSlugs.has(slug) ? label : m))
+      : text;
+  const out = { ...p, summary: fix(p.summary) };
+  for (const k of BODY_KEYS) if (out[k] != null) out[k] = fix(out[k]);
+  return out;
+}
+
+/// Published programs, sorted by domain then title. `file` (path from the repo root) is kept
 /// separately so programs.json stays unchanged; the website uses it for "Suggest an edit".
-export function loadPrograms({ includeDrafts = false, withFile = false } = {}) {
-  return walk(join(ROOT, "programs"))
-    .map((file) => {
-      const p = parseProgram(file);
-      return withFile ? { ...p, file: relative(ROOT, file).split("\\").join("/") } : p;
-    })
-    .filter((p) => includeDrafts || p.status === "reviewed")
+export function loadPrograms({ includeDrafts = false, includeBacklog = false, withFile = false } = {}) {
+  const all = walk(join(ROOT, "programs")).map((file) => {
+    const p = parseProgram(file);
+    return withFile ? { ...p, file: relative(ROOT, file).split("\\").join("/") } : p;
+  });
+  const shown = all.filter((p) => isPublished(p, { includeDrafts, includeBacklog }));
+  const allSlugs = new Set(all.map((p) => p.slug));
+  const publishedSlugs = new Set(shown.map((p) => p.slug));
+  return shown
+    .map((p) => unlinkUnpublished(p, publishedSlugs, allSlugs))
     .sort(
       (a, b) =>
         DOMAIN_ORDER.indexOf(a.domain) - DOMAIN_ORDER.indexOf(b.domain) ||

@@ -58,6 +58,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/35719426/"
   role: Primary study
   summary: Three boys with autism learned color + object names (uncommon colors such as olive or moss) or animal + action names. Teaching the single words and the combinations together in the same session led to the most untaught combinations for two of three boys; teaching single words first needed more rounds. Teaching used an immediate model, then a 5-s wait, with richer rewards for unprompted answers once the learner was 40% correct.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

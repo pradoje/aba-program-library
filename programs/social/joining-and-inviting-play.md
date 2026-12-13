@@ -74,6 +74,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/32953392/"
   role: Primary study
   summary: Two 6-year-old boys with autism who could read played pretend with a peer for 15 minutes. They were first taught, in short sessions, to check a smart watch when it buzzed and say the text out loud ("Do you want this?", "I have the apples", "Here you go"). Then, if 30 s passed with no social bid, the adult sent a text that fit the play. Independent initiations went up a lot and came sooner in the session. One boy kept them up a month later with no prompts. Answers to the peer did not change much.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

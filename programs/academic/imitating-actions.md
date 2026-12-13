@@ -69,6 +69,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/25684255/"
   role: Primary study
   summary: "A 2-year-old with autism who had not learned motor imitation was taught body movements he could not see himself do, such as touching his ear. He sat facing a mirror, with the adult behind him modeling and a second adult giving physical prompts. Prompts were faded from full guidance to a 2-s delay. Movements taught with the mirror reached mastery in about half the sessions of those taught face to face, and stayed accurate when the mirror was removed."
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

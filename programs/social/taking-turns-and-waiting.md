@@ -58,6 +58,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/17874290/"
   role: Primary study
   summary: Two third-graders with autism, fully included in a general education class, spent recess alone and never took turns with peers. Six typical classmates were trained over 7 short sessions, using cue cards and role play, to get the child's attention, offer choices of activities, narrate their own play, praise attempts and offer turns. Two trained peers then played with each child at recess. Turns rose from none to about 12 per 10 minutes for one boy and to 1 to 2.5 for the other, and both started more interactions. Gains held when peers stopped using the strategies on purpose. One boy began waiting in line for handball on his own.
+release: launch
 status: draft
 reviewedBy: pending
 reviewedDate: pending

@@ -82,6 +82,7 @@ sources:
   url: "https://www.nhs.uk/live-well/healthy-teeth-and-gums/taking-care-of-childrens-teeth/"
   role: Guideline
   summary: "Public-health advice: brush twice a day for about 2 minutes with fluoride toothpaste (a smear under 3, a pea-sized amount from 3 to 6), and from age 3 spit out after brushing without rinsing so the fluoride keeps working. Cited for those points; a learner's dentist may advise differently."
+release: launch
 status: draft
 reviewedBy: pending
 reviewedDate: pending

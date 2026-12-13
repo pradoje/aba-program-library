@@ -75,6 +75,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/36465597/"
   role: Review
   summary: A review of safety-skills research. Being able to say the right thing does not mean the child will do it in a real situation, so skills should be tested in realistic situations; generalization needs planning (several people and places), and maintenance checks should continue past 3 months.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

@@ -59,6 +59,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/31976233/"
   role: Primary study
   summary: Three boys with autism saw something odd (the adult put a chair on the table or wore a silly hat). On half of trials the adult explained right away; on the other half the adult said nothing, and the boy was prompted to ask "Why?" (immediately, then after 3 s). Asking always got an interesting answer and often a fun activity. All three learned to ask "Why?" only when no reason had been given and used it in new situations.
+release: launch
 status: draft
 reviewedBy: pending
 reviewedDate: pending

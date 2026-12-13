@@ -12,7 +12,9 @@ import { contentHash } from "../scripts/lib/review.js";
 
 export const REPO = join(dirname(fileURLToPath(import.meta.url)), "..");
 
-export function makeFixture(slugs) {
+/// `release` sets every kept program's release (default "launch", so a test sees them in drafts
+/// builds); pass null to keep each program's own value.
+export function makeFixture(slugs, { release = "launch" } = {}) {
   const root = mkdtempSync(join(tmpdir(), "aba-fixture-"));
   for (const d of ["scripts", "schema", "templates", "website", "programs"]) cpSync(join(REPO, d), join(root, d), { recursive: true });
   cpSync(join(REPO, "package.json"), join(root, "package.json"));
@@ -22,6 +24,7 @@ export function makeFixture(slugs) {
     if (!statSync(dir).isDirectory()) continue;
     for (const f of readdirSync(dir)) if (!slugs.includes(f.replace(/\.md$/, ""))) rmSync(join(dir, f));
   }
+  if (release) for (const slug of slugs) setRelease(root, slug, release);
   return root;
 }
 
@@ -31,6 +34,12 @@ export function programPath(root, slug) {
     try { statSync(f); return f; } catch {}
   }
   throw new Error(`no program ${slug}`);
+}
+
+/// Changes only the release line, leaving the rest of the file as it is.
+export function setRelease(root, slug, release) {
+  const f = programPath(root, slug);
+  writeFileSync(f, readFileSync(f, "utf8").replace(/^release: .*$/m, `release: ${release}`));
 }
 
 export function readProgram(root, slug) {

@@ -57,6 +57,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/35141105/"
   role: Review
   summary: Reviewed 15 behavioral studies that worked on how people with autism speak (volume, tone, intonation, speed, pauses, interrupting), mostly with verbal school-aged children and young adults. Modeling (including video modeling), behavioral skills training and differential reinforcement changed these features, and changes carried over to new people and places. Most studies relied on an observer's opinion of whether the voice sounded right, and few measured it directly. The authors recommend objective measures (such as voice apps), choosing targets with input from the person and speech-language pathologists, and teaching when each tone fits.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

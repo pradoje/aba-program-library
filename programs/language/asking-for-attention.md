@@ -75,6 +75,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/22219527/"
   role: Primary study
   summary: Four children with autism (4.5 to 6.5 years) who did not yet talk first had a test of what their gestures were for; for one child the gestures got adult attention. Each child then watched short phone videos of a peer asking an adult for something and getting it, right before the same situation was set up (for attention, the adult sat about a meter away doing paperwork while the child had low-interest toys). Children learned the requests whose videos matched what their gestures were for, and used them in class with new materials, but mostly did not learn the unmatched requests. The child whose gestures were for attention learned picture-exchange requests rather than spoken ones.
+release: launch
 status: draft
 reviewedBy: pending
 reviewedDate: pending

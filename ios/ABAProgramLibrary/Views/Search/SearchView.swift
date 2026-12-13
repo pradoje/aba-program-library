@@ -23,10 +23,13 @@ struct SearchScreen: View {
     var body: some View {
         ScrollView {
             LazyVStack(alignment: .leading, spacing: 12) {
-                DomainChips(selection: $domain)
                 if let error = store.loadError {
                     Text(error).foregroundStyle(.red)
+                } else if store.programs.isEmpty {
+                    EmptyLibraryView().padding(.top, 32)
                 }
+                if !store.programs.isEmpty {
+                DomainChips(selection: $domain)
                 Text(resultLabel)
                     .font(.footnote)
                     .foregroundStyle(.secondary)
@@ -39,6 +42,7 @@ struct SearchScreen: View {
                         .foregroundStyle(.secondary)
                         .frame(maxWidth: .infinity)
                         .padding(.vertical, 32)
+                }
                 }
             }
             .padding(.horizontal, 16)

@@ -56,6 +56,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/31976242/"
   role: Replication
   summary: Three young boys with autism learned new play actions with toys they could already name, both to say them ("baby walking" when asked "What is it doing?") and to act them out on request ("Show me baby walking"). A 6 × 6 grid of toys and actions was used, teaching only the diagonal. Prompts were faded from 0 s to 2, 3 and 5 s. All three learned the taught pairs and used some untaught pairs, and later grids needed less teaching.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

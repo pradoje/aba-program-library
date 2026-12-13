@@ -85,6 +85,7 @@ sources:
   pmid: "23008455"
   role: Guideline
   summary: "American Academy of Pediatrics policy statement. Most trampoline injuries happen with several people on the mat, serious neck injuries come from falls and flips, safety measures have not clearly lowered the risk, and home trampoline use is strongly discouraged. Cited for replacing the trampoline example."
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

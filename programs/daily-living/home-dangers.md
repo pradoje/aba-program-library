@@ -83,6 +83,7 @@ sources:
   url: "https://www.poison.org/articles/container-transfers"
   role: Guideline
   summary: "Explains that cleaners and chemicals moved into food or drink containers are mistaken for drinks, and advises keeping products in their original labeled containers, away from food and medicine, in cabinets with child-resistant latches. Cited for keeping real products locked away and using props instead."
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

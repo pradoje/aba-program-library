@@ -59,6 +59,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/24114231/"
   role: Primary study
   summary: "Three learners with autism (ages 3, 13 and 14) learned to follow an adult's point and look: shift gaze from their own activity, look at the adult, then look back at the item. Teaching happened during each learner's strongest interest (books, cars, trains). The prompt was the learner's name or \"look\", faded from the full word to its first sound, then given after a 4-s wait. All three met mastery in 19 to 29 ten-minute sessions, and the skill carried over to other preferred activities."
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

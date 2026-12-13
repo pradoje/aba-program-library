@@ -72,6 +72,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/22403459/"
   role: Primary study
   summary: Two young boys with autism who often repeated parts of questions instead of answering them were taught to answer simple questions (such as "What says moo?"). Saying the answer for the child to repeat, with a prompt delay that grew over sessions and repeated practice after each miss, worked best and also reduced repeating the question. Showing a picture of the answer worked for one boy. A procedure that asked the child to stay quiet and then point to a picture did not help.
+release: launch
 status: draft
 reviewedBy: pending
 reviewedDate: pending

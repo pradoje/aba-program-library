@@ -59,6 +59,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/32357101/"
   role: Replication
   summary: Four toddlers and preschoolers (28 to 44 months) with developmental delays copied adults but not peers. They were taught to copy a peer during table play with matching toys using the same approach, with the delay before help growing from 0 to 3 to 6 seconds. Copying rose for all four and stayed up once help was faded while rewards continued. It took more sessions than in older children. Two children needed more reward for unprompted copies plus a token board, and one needed a change of reward. Copying in other classroom activities, with different peers, toys and adults and no rewards, stayed low, so carryover needs to be planned.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

@@ -72,6 +72,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/20514199/"
   role: Primary study
   summary: "An 8-year-old girl with autism who spun toys was taught play with child-led modeling, most-to-least prompts and praise. On days when she first had free time to spin objects until she stopped on her own (about 15 minutes), she played more (56% vs 39%) and spun toys and had problem behavior less in the play session that followed. One child, pilot study."
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

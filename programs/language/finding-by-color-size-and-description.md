@@ -55,6 +55,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/28833111/"
   role: Primary study
   summary: Three children with autism learned features ("Point to the one that has wings"), functions ("Point to the one that you read") or groups ("Point to the one that is transportation") of pictures they could already name, in 15-trial blocks with 3 pictures. Teaching the child to say the answer first, and then checking whether they could point to it, was fastest for all three. Pointing usually came without extra teaching (11 of 12 sets). Teaching pointing first rarely produced saying it without extra teaching.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

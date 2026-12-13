@@ -62,6 +62,7 @@ sources:
   url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2938940/"
   role: Primary study
   summary: Three autistic boys (8 to 10 years) preparing for general education almost never raised a hand in group lessons. In a group of three, they were taught to raise one hand only when they had the asked-for item, had heard a whispered secret word, or knew the answer to a question, and to keep hands down otherwise. The group said a rule together before each session; correct responses were praised, and the child who raised a hand showed the item or gave the answer. Errors got the rule, a model and one practice. All three met mastery on all three tasks.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

@@ -43,6 +43,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/23730468/"
   role: Primary study
   summary: Three children with autism (5–8 years) who asked for things in view but not for things out of sight first learned three favorite routines (e.g., making a sandwich). Then one needed item was left out. When the child reached that step, the adult waited 10 s, then said the item's name for the child to copy, and handed it over. All three began asking for missing items on their own, did so with new adults, rooms and materials, and could also name the items afterward without being taught.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

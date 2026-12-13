@@ -86,6 +86,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/25729507/"
   role: Review
   summary: A practice paper with recommendations for teaching listener skills such as pointing to named pictures. Make sure the learner attends, remove accidental cues, teach several targets mixed together from the start, rotate picture positions, pick wrong choices that differ in the key feature, use a prompt that can be faded, give better rewards for unprompted answers, and check for problems such as always picking one position.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

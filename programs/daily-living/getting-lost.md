@@ -59,6 +59,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/36465597/"
   role: Review
   summary: A review of safety-skills research. Skills should be tested in realistic situations where the child does not know it is a test; generalization needs planning (fading the trainer, many places and people); maintenance checks should continue past 3 months; parents can deliver training; and learners with developmental disabilities may need extra prompting, tangible rewards or video models.
+release: launch
 status: draft
 reviewedBy: pending
 reviewedDate: pending

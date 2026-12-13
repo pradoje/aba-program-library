@@ -71,6 +71,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/21541109/"
   role: Primary study
   summary: Two boys with autism, aged 6 and 8, refused medical and dental checks. Before each exam request (open mouth, look in ears, cut toenails), their mothers gave three quick requests the boys almost always followed, such as "clap your hands", with praise for each. Following the exam requests rose from about 15–27% to about 90%, also when a medical professional ran the warm-up, and stayed high with less frequent rewards. The boys no longer needed sedation for exams.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

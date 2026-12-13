@@ -1,8 +1,12 @@
 #!/usr/bin/env node
 // Builds the public website into dist/site/ from programs/<domain>/*.md.
 //
-//   node scripts/build-site.js                     reviewed programs only (what the live site publishes)
-//   node scripts/build-site.js --include-drafts    also drafts, marked "BCBA review pending" (previews)
+//   node scripts/build-site.js                     launch programs a BCBA has reviewed (the live site)
+//   node scripts/build-site.js --include-drafts    launch programs in any status, drafts marked
+//                                                  "BCBA review pending" (previews)
+//   node scripts/build-site.js --include-backlog   every program, backlog too (local checks only;
+//                                                  never in CI, vercel.json or deploys)
+// Which programs are shown is decided in one place: loadPrograms() in scripts/lib/programs.js.
 //   node scripts/build-site.js --out <dir>        write somewhere else
 //
 // No framework and no new dependencies: plain HTML pages, one stylesheet and one small script
@@ -21,6 +25,7 @@ import { PLACEHOLDER_RE } from "./lib/review.js";
 
 const args = process.argv.slice(2);
 const INCLUDE_DRAFTS = args.includes("--include-drafts");
+const INCLUDE_BACKLOG = args.includes("--include-backlog");
 const outIndex = args.indexOf("--out");
 const OUT = outIndex >= 0 ? resolve(args[outIndex + 1]) : join(ROOT, "dist/site");
 
@@ -286,6 +291,15 @@ ${body}
 
 const NONE_YET = "No programs are published yet. Programs appear here after a BCBA reviews them.";
 
+/// Shown on Search and Browse when this build publishes no programs (the live site before the
+/// first review). Same wording as the app's EmptyLibraryView.
+const emptyLibrary = () => `<div class="unavailable empty-library" role="status">
+  ${ICON.seal}
+  <h2>No programs published yet</h2>
+  <p>Every program is reviewed by a BCBA before it appears here. The first programs are in review now.</p>
+  <p class="fine">Run under the supervision of a BCBA.</p>
+</div>`;
+
 function searchPage(programs) {
   const sorted = [...programs].sort((a, b) => a.title.localeCompare(b.title, "en"));
   const chips = ["All", ...DOMAIN_ORDER]
@@ -302,10 +316,11 @@ function searchPage(programs) {
 </form>
 <div class="chips" role="group" aria-label="Filter by domain">${chips}</div>
 <p class="result-label" id="result-label" aria-live="polite">${programs.length === 1 ? "1 program" : `${programs.length} programs`}</p>
+${programs.length ? "" : emptyLibrary()}
 <div class="card-list" id="results">
 ${sorted.map((p) => card(p, "")).join("\n")}
 </div>
-<p class="empty" id="empty"${programs.length ? " hidden" : ""} data-none="${programs.length ? "" : "1"}">${programs.length ? "" : NONE_YET}</p>
+<p class="empty" id="empty" hidden data-none="${programs.length ? "" : "1"}">${programs.length ? "" : NONE_YET}</p>
 <p class="request-cta">Don't see what you need? <a href="request.html">Request a program ›</a></p>`;
   return page({
     title: `${SITE_NAME} · Programs`,
@@ -355,13 +370,13 @@ ${coming.length ? `<p class="coming">Coming: ${esc(coming.join(", "))}</p>` : ""
     description: "Browse ABA programs by domain and subsection.",
     tab: "browse",
     largeTitle: "Browse",
-    body: `<div class="browse-layout">
+    body: programs.length ? `<div class="browse-layout">
 <nav class="domain-nav" aria-label="Domains">${DOMAIN_ORDER.map(
       (d) => `<a href="#${domainSlug(d)}"><span>${esc(d)}</span><span class="count">${programs.filter((p) => p.domain === d).length}</span></a>`
     ).join("")}</nav>
 <div class="browse-main">${sections}
 <p class="request-cta">Don't see what you need? <a href="request.html">Request a program ›</a></p></div>
-</div>`,
+</div>` : emptyLibrary(),
   });
 }
 
@@ -777,7 +792,7 @@ ${aside}
 
 // ---------- build ----------
 
-const programs = loadPrograms({ includeDrafts: INCLUDE_DRAFTS, withFile: true });
+const programs = loadPrograms({ includeDrafts: INCLUDE_DRAFTS, includeBacklog: INCLUDE_BACKLOG, withFile: true });
 const indexPrograms = programs.map(({ file, ...p }) => p);
 const contentVersion = createHash("sha256").update(JSON.stringify(indexPrograms)).digest("hex").slice(0, 12);
 

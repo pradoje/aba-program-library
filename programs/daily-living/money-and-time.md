@@ -72,6 +72,7 @@ sources:
   url: "https://doi.org/10.1177/00224669060390040401"
   role: Primary study
   summary: Three students with intellectual disability practiced ordering and paying with computer videos of real fast-food restaurants before going. To keep paying simple, each paid with one bill large enough for the meal, kept in a zip wallet, and put the change back in the wallet. Cited here for the single-large-bill strategy for learners who are not yet counting money.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

@@ -71,6 +71,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/17471797/"
   role: Primary study
   summary: Four autistic children aged 5 and 6 learned to offer help and then copy an adult doing small jobs such as wiping a table, putting items on a shelf, carrying things or passing out cups and napkins. A short peer video after no response, then a spoken or hands-on prompt, plus tokens or praise, taught all four, and helping spread to new jobs, a new room and a new adult and lasted about 2 months.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

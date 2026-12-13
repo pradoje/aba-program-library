@@ -80,6 +80,7 @@ sources:
   url: "https://www.nhtsa.gov/road-safety/pedestrian-safety"
   role: Guideline
   summary: "U.S. public-safety guidance for pedestrians. Advises crossing at crosswalks or intersections, waiting for the walk signal before crossing, and not letting children under 10 cross the street alone, and describes crashes where a turning vehicle moves into a pedestrian's path without yielding. Cited for those points, not as a test of this protocol."
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

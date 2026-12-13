@@ -63,6 +63,7 @@ sources:
   url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC1311427/"
   role: Primary study
   summary: Thirty-two typical preschoolers were taught spoken sharing (asking a peer to share or offering to share), physical sharing (handing over or using items together), both, or nothing. Teaching used a reason for sharing, instructions, a child model and rehearsal, then prompts and praise during free play. Teaching spoken sharing raised physical sharing too, and these gains lasted and carried over to art time. Teaching physical sharing alone did not last. Refusals did not rise. The authors note that offers work best when other children are also taught to accept them.
+release: launch
 status: draft
 reviewedBy: pending
 reviewedDate: pending

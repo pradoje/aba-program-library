@@ -65,6 +65,7 @@ sources:
   url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5048239/"
   role: Primary study
   summary: A case study with one autistic adult whose aggression was linked to escape. He ranked 12 upsetting situations from most to least challenging, which were grouped as low, medium and high. He was taught a six-step routine (stand or sit with feet flat, breathe naturally, think of what upset you, shift attention to the soles of the feet, notice the feet, keep breathing until calm) with modeling and feedback, then practiced it while staff set up low, then medium, then high situations. Accuracy was good for low and medium events, lower for high and surprise events, and staff-reported aggression went down over 5 months.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

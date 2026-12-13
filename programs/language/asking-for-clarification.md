@@ -48,6 +48,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/20808492/"
   role: Primary study
   summary: Four boys with autism were asked a mix of questions they knew and did not know (personal, general knowledge, school). After unknown questions, the adult prompted "I don't know, please tell me", then gave the answer for the boy to repeat, with praise. The prompt moved from immediate to a 5-s delay after two correct copies in a row. All four learned the phrase; for most it spread to untaught unknown questions and they learned the answers. One boy also needed edible rewards for correct answers, and another needed direct teaching of answers.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

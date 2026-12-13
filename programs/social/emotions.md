@@ -61,6 +61,7 @@ sources:
   url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6269396/"
   role: Primary study
   summary: Three autistic teenagers (13 to 17 years) watched short video clips where the same action means different feelings in different places, such as crying at a wedding (happy) versus crying at a game (angry). They were taught to describe what was happening and how someone in that situation might feel, with praise for correct answers and a model to repeat after errors. Untaught questions, such as naming the feeling straight from the clip or saying where someone was from a feeling and action, then also improved. One teen needed teaching with extra clips. Gains mostly held at a 2-week check.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

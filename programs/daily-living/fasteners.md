@@ -79,6 +79,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/21941385/"
   role: Primary study
   summary: Seven autistic children and teens learned 8-step building chains by forward chaining with most-to-least prompts and a stronger prompt after two errors in a row. After the step being taught, the teacher guided the child through the rest, did the rest while the child watched, or stopped. All worked; guiding through the rest usually needed the fewest trials, stopping took the least total time, and one child learned the later steps just by watching.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

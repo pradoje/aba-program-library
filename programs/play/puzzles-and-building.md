@@ -63,6 +63,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/28466648/"
   role: Primary study
   summary: "Three minimally verbal autistic boys (4 to 7) were taught 8-step play with an inset puzzle, a train track and a light-up piano using backward chaining, fading prompts and a preferred item after the last step. In free play afterward, with no help or rewards, play rose from 0–9% of the time to 52–75%, and all three boys played with untaught toys too."
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

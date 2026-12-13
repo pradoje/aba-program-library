@@ -97,6 +97,7 @@ sources:
   url: "https://doi.org/10.1108/TLDR-12-2023-0033"
   role: Primary study
   summary: A 14-year-old with Dravet syndrome, autistic traits and motor difficulties could not put on a zip jacket hanging on a hook. The jacket was laid on a table instead, giving a 7-step routine he could start, and the step he could not do (reaching back for the second sleeve) was practiced on its own as a timed game of reaching behind his shoulder for a toy block. Correct steps per minute rose sharply and held up at home, though less a month later. Single case, no experimental control.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

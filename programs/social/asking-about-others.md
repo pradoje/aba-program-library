@@ -63,6 +63,7 @@ sources:
   url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3981935/"
   role: Primary study
   summary: Three autistic children (about 5, 9 and 15 years) who spoke in full sentences but gave short answers were taught a three-part conversation framework, answer the question, add more, then ask a question back, with a visual guide and a self-recording sheet. Children marked their own points and traded them for a chosen reward. Adult prompts were needed only in the first one or two sessions, and the sheet was then faded out. Added detail in answers and questions back to the partner rose for all three. Gains carried over, at lower levels, to new partners and lasted at a one-year check for two children. Naive raters judged the children more interested and more natural after teaching.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

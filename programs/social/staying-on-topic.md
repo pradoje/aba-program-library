@@ -60,6 +60,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/28500642/"
   role: Primary study
   summary: Two teenagers and one 8-year-old with autism, all in regular classes, were taught conversation skills chosen from a direct assessment and parent input. Skills included following a new topic with two related turns, changing the topic when the partner looked bored, and saying "thank you" after a compliment. Teaching was behavioral skills training (reason, models of right and wrong responses, 10-trial role play), then real conversations in which a printed card showing the skill was held up after a miss. Two participants also needed rewards for correct responses. Skills reached high levels with the trainer and generally carried over to new adults and, for the child, a new peer. Gains lasted up to 4 months.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

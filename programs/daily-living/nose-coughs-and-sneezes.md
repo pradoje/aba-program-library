@@ -54,6 +54,7 @@ sources:
   url: "https://doi.org/10.1007/s40489-016-0097-6"
   role: Review
   summary: A review of 13 single-case studies that taught personal care skills to people with autism. Most used video modeling or video prompting, alone or with prompting and reinforcement, and all reported gains. Cited here for general teaching methods; none of the reviewed studies taught nose blowing or covering coughs and sneezes.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

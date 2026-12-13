@@ -78,6 +78,7 @@ sources:
   url: "https://doi.org/10.1177/10983007020040030501"
   role: Primary study
   summary: Three 5-year-olds with autism watched a short video, filmed over an adult's shoulder so that only the hands and materials showed, of a household task such as setting the table, feeding a pet, cleaning a fish bowl or mailing a letter. They watched it once before each try. All three learned their tasks, kept doing them without the video and a month later, and did them at home too. One child needed the screen lowered and a pointing cue to pay attention. The children already imitated, followed short directions and liked videos.
+release: launch
 status: draft
 reviewedBy: pending
 reviewedDate: pending

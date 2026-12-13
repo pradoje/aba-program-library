@@ -75,6 +75,7 @@ sources:
   url: "https://www.bacb.com/ethics-information/ethics-codes/"
   role: Guideline
   summary: "The professional ethics code for BCBAs and BCaBAs. Cited for the general duties it sets out, such as protecting client dignity, privacy and welfare, obtaining consent, and supervising the people who carry out services. It does not prescribe the specific steps in this protocol."
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

@@ -19,6 +19,7 @@
     "masteryCriteria",
     "targets",
     "sources",
+    "release",
     "status",
     "reviewedBy",
     "reviewedDate",
@@ -120,6 +121,13 @@
       "items": {
         "type": "string"
       }
+    },
+    "release": {
+      "description": "Which release the program belongs to. launch = part of the published library (shown on the website and in the app once a BCBA has reviewed it); backlog = kept and validated, but never published. New contributions use backlog. Only a maintainer moves a program to launch.",
+      "enum": [
+        "launch",
+        "backlog"
+      ]
     },
     "status": {
       "description": "draft = not yet reviewed, or substantively revised since its last review (reviewedBy and reviewedDate are \"pending\"); reviewed = a BCBA reviewer approved the current content. Only reviewed programs are published to the public website and the app.",

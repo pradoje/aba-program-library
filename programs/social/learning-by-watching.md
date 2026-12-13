@@ -71,6 +71,7 @@ sources:
   url: "https://doi.org/10.1002/jaba.375"
   role: Primary study
   summary: Nine autistic children with conversational language were taught in groups of three, each with their own picture targets and an added fact after each answer. All nine also learned the other children's targets and facts just by being in the group, without being taught them directly.
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

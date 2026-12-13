@@ -80,6 +80,7 @@ sources:
   url: "https://www.asha.org/practice-portal/clinical-topics/pediatric-feeding-and-swallowing/"
   role: Guideline
   summary: "Professional guidance on feeding and swallowing disorders in children. Lists coughing or choking during or after swallowing, gagging, a wet voice and breathing changes among the possible signs, and describes evaluation by a team usually led by a speech-language pathologist with medical and other professionals. Cited for those signs and for referring symptoms to the feeding team, not as a test of this protocol."
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

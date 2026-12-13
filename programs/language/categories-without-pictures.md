@@ -57,6 +57,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/33269201/"
   role: Primary study
   summary: Three children with autism (4 to 7 years) practiced linked fill-in statements about everyday items, such as "Tell me a kitchen item with a handle" (cup), "A cup has a..." (handle), "A cup is something you..." (drink) and "A cup is a..." (kitchen item). Teaching used a picture and spoken answer at first, then a growing delay before the prompt. All three learned the taught items, and some correct answers appeared for untaught categories (school items, clothes).
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

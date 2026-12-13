@@ -53,6 +53,14 @@ public final class ReportListStore {
 
     public func clear() { defaults.removeObject(forKey: key) }
 
+    /// Quietly drops ids that are not in `knownIDs` (programs the current content no longer shows),
+    /// keeping the order of the rest.
+    public func retain(only knownIDs: Set<String>) {
+        let current = ids
+        let kept = current.filter { knownIDs.contains($0) }
+        if kept.count != current.count { set(kept) }
+    }
+
     /// The programs for `ids`, in list order. Ids no longer in the content are skipped.
     public static func programs(for ids: [String], in programs: [Program]) -> [Program] {
         let byID = Dictionary(programs.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })

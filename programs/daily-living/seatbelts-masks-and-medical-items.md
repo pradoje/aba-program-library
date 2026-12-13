@@ -80,6 +80,7 @@ sources:
   url: "https://www.nhtsa.gov/vehicle-safety/car-seats-and-booster-seats"
   role: Guideline
   summary: "U.S. guidance on choosing a car seat or booster by the child's age and size and using it every time, and on correct seat-belt fit (lap belt across the upper thighs, shoulder belt across the shoulder and chest). Cited for keeping restraints correctly used, not as a test of this protocol."
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending

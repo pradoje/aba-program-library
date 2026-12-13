@@ -74,6 +74,7 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/19721729/"
   role: Primary study
   summary: "Two autistic children, each paired with a typically developing peer, watched a video of two adults acting out a play theme twice, then played for 4 minutes with no prompts. Both learned their part of three themes, kept them about a month later, and played and talked back and forth more with the peer."
+release: backlog
 status: draft
 reviewedBy: pending
 reviewedDate: pending
