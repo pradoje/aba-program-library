@@ -33,6 +33,18 @@ struct AboutScreen: View {
             }
 
             Section {
+                if store.reviewers.isEmpty {
+                    Text("No reviewers listed yet.")
+                } else {
+                    ForEach(store.reviewers, id: \.self) { Text($0.displayName) }
+                }
+            } header: {
+                Text("Reviewers")
+            } footer: {
+                Text("Certification can be verified in the BACB certificant registry.")
+            }
+
+            Section {
                 Toggle(isOn: $showTags) {
                     VStack(alignment: .leading, spacing: 2) {
                         Text("Show assessment tags")

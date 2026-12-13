@@ -14,10 +14,24 @@ export const REPO = join(dirname(fileURLToPath(import.meta.url)), "..");
 
 /// `release` sets every kept program's release (default "launch", so a test sees them in drafts
 /// builds); pass null to keep each program's own value.
+export const TEST_REVIEWER = "Test Reviewer, BCBA";
+export const TEST_REVIEWERS = `reviewers:
+  - id: test-reviewer
+    name: Test Reviewer
+    credential: BCBA
+    certifyingBody: BACB
+    certificationNumber: "0-00-00000"
+`;
+
 export function makeFixture(slugs, { release = "launch" } = {}) {
   const root = mkdtempSync(join(tmpdir(), "aba-fixture-"));
   for (const d of ["scripts", "schema", "templates", "website", "programs"]) cpSync(join(REPO, d), join(root, d), { recursive: true });
   cpSync(join(REPO, "package.json"), join(root, "package.json"));
+  // Synthetic reviewer: fixtures never carry a real person's name or certification.
+  writeFileSync(join(root, "reviewers.yml"), TEST_REVIEWERS);
+  for (const f of ["clinical-defaults.yml"]) {
+    try { cpSync(join(REPO, f), join(root, f)); } catch {}
+  }
   symlinkSync(join(REPO, "node_modules"), join(root, "node_modules"), "dir");
   for (const domain of readdirSync(join(root, "programs"))) {
     const dir = join(root, "programs", domain);
@@ -61,7 +75,7 @@ export function markSyntheticReviewed(root, slug) {
   body = body.replace(/ ?⚑/g, "");
   data.title = `Test fixture ${data.title}`;
   data.status = "reviewed";
-  data.reviewedBy = "BCBA";
+  data.reviewedBy = TEST_REVIEWER;
   data.reviewedDate = "2000-01-01";
   data.reviewedContentHash = contentHash(data, body);
   writeProgram(root, slug, data, body);

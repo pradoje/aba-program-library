@@ -19,7 +19,9 @@
 //   {
 //     "formatVersion": 1,              bump only when the app must change to read the file
 //     "contentVersion": "3f2a9c...",   hash of the programs; changes whenever any content changes
-//     "programs": [ ...front matter fields..., goal, teachingProcedure, promptingStrategy,
+//     "reviewers": [ {name, credential, certifyingBody, certificationNumber} ]   from reviewers.yml
+//     "programs": [ ...front matter fields..., reviewer (reviewed programs only: the
+//                   reviewers.yml entry matching reviewedBy), goal, teachingProcedure, promptingStrategy,
 //                   errorCorrection, reinforcement, generalization,
 //                   simplifiedProtocol (optional: plain-language version, "### " parts) ]
 //   }
@@ -29,7 +31,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { join, dirname, relative } from "node:path";
 import { createHash } from "node:crypto";
-import { ROOT, loadPrograms } from "./lib/programs.js";
+import { ROOT, loadPrograms, loadPublicReviewers } from "./lib/programs.js";
 
 const FORMAT_VERSION = 1;
 
@@ -42,7 +44,7 @@ const OUT = outIndex >= 0 ? join(process.cwd(), args[outIndex + 1]) : join(ROOT,
 
 const programs = loadPrograms({ includeDrafts: INCLUDE_DRAFTS, includeBacklog: INCLUDE_BACKLOG });
 const contentVersion = createHash("sha256").update(JSON.stringify(programs)).digest("hex").slice(0, 12);
-const json = JSON.stringify({ formatVersion: FORMAT_VERSION, contentVersion, programs }, null, 2) + "\n";
+const json = JSON.stringify({ formatVersion: FORMAT_VERSION, contentVersion, reviewers: loadPublicReviewers(), programs }, null, 2) + "\n";
 
 if (CHECK) {
   let current = "";

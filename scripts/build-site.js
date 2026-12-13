@@ -20,7 +20,8 @@
 import { writeFileSync, mkdirSync, rmSync, cpSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { createHash } from "node:crypto";
-import { ROOT, DOMAIN_ORDER, loadPrograms } from "./lib/programs.js";
+import { ROOT, DOMAIN_ORDER, loadPrograms, loadPublicReviewers } from "./lib/programs.js";
+import { reviewerWithCertification } from "./lib/reviewers.js";
 import { PLACEHOLDER_RE } from "./lib/review.js";
 
 const args = process.argv.slice(2);
@@ -199,11 +200,14 @@ const reviewBadge = (p) =>
     ? `<span class="badge badge-reviewed">${ICON.seal}BCBA reviewed</span>`
     : `<span class="badge badge-pending">${ICON.clock}BCBA review pending</span>`;
 
+/// "Juan Prado, BCBA (BACB certification 1-20-42600)", from reviewers.yml via loadPrograms.
+const reviewedByText = (p) => (p.reviewer ? reviewerWithCertification(p.reviewer) : p.reviewedBy);
+
 /// Review record shown under the protocol. A pending review never shows "Reviewed by pending";
 /// earlier approvals are listed with the version they covered.
 function reviewRecord(p) {
   const now = isReviewed(p)
-    ? `Reviewed by ${esc(p.reviewedBy)} on ${esc(p.reviewedDate)}. Covers version ${esc(p.version)}.`
+    ? `Reviewed by ${esc(reviewedByText(p))} on ${esc(p.reviewedDate)}. Covers version ${esc(p.version)}.`
     : `Version ${esc(p.version)}. BCBA review pending.`;
   const history = (p.reviewHistory || [])
     .map((h) => `<li>Version ${esc(h.version)}: reviewed by ${esc(h.reviewedBy)} on ${esc(h.reviewedDate)}.${h.note ? " " + esc(h.note) : ""}</li>`)
@@ -421,6 +425,10 @@ function aboutPage(programs, contentVersion) {
     `Reviewed programs on this site right now: ${programs.filter(isReviewed).length} of ${programs.length}.`,
   ])}</div>
 
+<h2 class="group-header">Reviewers</h2>
+<div class="grouped-card">${REVIEWERS.length ? bulletList(REVIEWERS.map(reviewerWithCertification)) : "<p>No reviewers listed yet.</p>"}
+<p class="fine">Certification can be verified in the BACB certificant registry.</p></div>
+
 <h2 class="group-header">For BCBAs</h2>
 <div class="grouped-card">
   <label class="toggle-row">
@@ -618,7 +626,7 @@ function reportPage(programs, contentVersion) {
   <p class="meta">${esc(metaLine(p))}</p>
   ${tags}
   <p class="badges">${reviewBadge(p)}<span class="version">Version ${esc(p.version)}</span>${studies(p)}</p>
-  <p class="status-text"><strong>Status:</strong> ${isReviewed(p) ? `BCBA reviewed (version ${esc(p.version)}, ${esc(p.reviewedDate)})` : `Draft, BCBA review pending (version ${esc(p.version)})`}</p>
+  <p class="status-text"><strong>Status:</strong> ${isReviewed(p) ? `BCBA reviewed (version ${esc(p.version)}, ${esc(p.reviewedDate)}). Reviewed by ${esc(reviewedByText(p))}.` : `Draft, BCBA review pending (version ${esc(p.version)})`}</p>
   ${draftBanner}
   <p class="summary">${inline(p.summary)}</p>
   <p class="disclaimer">${ICON.shield}<span>${esc(p.disclaimer)}</span></p>
@@ -792,6 +800,7 @@ ${aside}
 
 // ---------- build ----------
 
+const REVIEWERS = loadPublicReviewers();
 const programs = loadPrograms({ includeDrafts: INCLUDE_DRAFTS, includeBacklog: INCLUDE_BACKLOG, withFile: true });
 const indexPrograms = programs.map(({ file, ...p }) => p);
 const contentVersion = createHash("sha256").update(JSON.stringify(indexPrograms)).digest("hex").slice(0, 12);
@@ -810,7 +819,7 @@ writeFileSync(join(OUT, "request.html"), requestPage());
 for (const p of programs) writeFileSync(join(OUT, "programs", `${p.slug}.html`), programPage(p));
 writeFileSync(
   join(OUT, "programs.json"),
-  JSON.stringify({ formatVersion: 1, contentVersion, programs: indexPrograms }, null, 2) + "\n"
+  JSON.stringify({ formatVersion: 1, contentVersion, reviewers: REVIEWERS, programs: indexPrograms }, null, 2) + "\n"
 );
 writeFileSync(
   join(OUT, "404.html"),

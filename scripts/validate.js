@@ -10,8 +10,10 @@
 //   3. body has the required sections, in order, and the supervision disclaimer; the optional
 //      "Simplified protocol" (plain-language version for behavior technicians) uses its fixed
 //      "### " parts and has numbered steps
-//   4. a program marked "reviewed" has no [PLACEHOLDER], ⚑ or [REVIEW] markers left, and its
-//      reviewedContentHash still matches its content (a substantive revision loses the approval)
+//   4. a program marked "reviewed" has no [PLACEHOLDER], ⚑ or [REVIEW] markers left, its
+//      reviewedContentHash still matches its content (a substantive revision loses the approval),
+//      its reviewedBy is "Name, Credential" of a reviewer in reviewers.yml, and its reviewedDate
+//      is a real YYYY-MM-DD date. reviewers.yml itself is checked too.
 //   4b. no program (draft or reviewed) has a [PLACEHOLDER] or [REVIEW] marker in anything that is
 //      published (front matter or body, except the unpublished "Notes for reviewers")
 //   5. no PDF files anywhere in the repository
@@ -23,6 +25,7 @@ import { fileURLToPath } from "node:url";
 import { load as yamlLoad } from "js-yaml";
 import Ajv2020 from "ajv/dist/2020.js";
 import { contentHash, publishedBody, PLACEHOLDER_RE } from "./lib/review.js";
+import { loadReviewers, findReviewer, reviewerLabel, isIsoDate, REVIEWERS_FILE } from "./lib/reviewers.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const OFFLINE = process.argv.includes("--offline");
@@ -88,6 +91,9 @@ const ajv = new Ajv2020({ allErrors: true, strict: false });
 const validateSchema = ajv.compile(schema);
 
 const allFiles = walk(ROOT);
+
+const { reviewers, errors: reviewerErrors } = loadReviewers(ROOT);
+for (const e of reviewerErrors) errors.push(e);
 
 // 5. No PDFs anywhere.
 for (const f of allFiles) {
@@ -185,11 +191,16 @@ for (const file of [...programFiles, templateFile]) {
   }
 
   if (!isTemplate && data.status === "reviewed") {
+    if (!findReviewer(reviewers, data.reviewedBy)) {
+      fail(rel, `reviewedBy "${data.reviewedBy}" must match a reviewer in ${REVIEWERS_FILE}, written "Name, Credential" ` +
+        `(${reviewers.map(reviewerLabel).map((l) => `"${l}"`).join(" or ") || "none listed"}). Use npm run approve -- ${data.slug}.`);
+    }
+    if (!isIsoDate(data.reviewedDate)) fail(rel, `reviewedDate "${data.reviewedDate}" must be a real date written YYYY-MM-DD`);
     const hash = contentHash(data, parts.body);
     if (data.reviewedContentHash !== hash) {
       fail(rel, `content changed after its review (reviewedContentHash ${data.reviewedContentHash || "missing"}, content is now ${hash}). ` +
         `Set status: draft, reviewedBy: pending and reviewedDate: pending, move the old review into reviewHistory, and ask a BCBA to review the new version. ` +
-        `Only the reviewer records a new hash (npm run review:hash -- ${data.slug}).`);
+        `Only the reviewer re-approves it (npm run approve -- ${data.slug}).`);
     }
   }
 

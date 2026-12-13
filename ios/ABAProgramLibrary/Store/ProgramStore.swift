@@ -11,6 +11,8 @@ import ProgramKit
 final class ProgramStore {
     private(set) var programs: [Program] = []
     private(set) var contentVersion = ""
+    /// BCBA reviewers (from reviewers.yml), for the About screen.
+    private(set) var reviewers: [Reviewer] = []
     private(set) var origin: ProgramIndexOrigin = .bundled
     private(set) var loadError: String?
     private(set) var savedIDs: Set<String> = []
@@ -51,6 +53,7 @@ final class ProgramStore {
     private func apply(_ index: ProgramIndex, origin: ProgramIndexOrigin) {
         programs = index.programs
         contentVersion = index.contentVersion
+        reviewers = index.reviewers
         self.origin = origin
         loadError = nil
         // Saved and Report lists drop programs this content doesn't show (for example ones moved

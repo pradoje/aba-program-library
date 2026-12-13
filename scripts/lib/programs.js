@@ -5,6 +5,7 @@ import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join, dirname, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 import { load as yamlLoad } from "js-yaml";
+import { loadReviewers, findReviewer } from "./reviewers.js";
 
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), "../..");
 
@@ -118,6 +119,21 @@ export function unlinkUnpublished(p, publishedSlugs, allSlugs) {
   return out;
 }
 
+/// A reviewed program gets its reviewer's public details from reviewers.yml (the only place the
+/// certification number is stored), as `reviewer`. Drafts get none.
+function withReviewer(p, reviewers) {
+  if (p.status !== "reviewed") return p;
+  const r = findReviewer(reviewers, p.reviewedBy);
+  return r ? { ...p, reviewer: publicReviewer(r) } : p;
+}
+
+export const publicReviewer = (r) => ({
+  name: r.name, credential: r.credential, certifyingBody: r.certifyingBody, certificationNumber: r.certificationNumber,
+});
+
+/// Every reviewer, for the About page and the app's About screen (programs.json "reviewers").
+export const loadPublicReviewers = () => loadReviewers(ROOT).reviewers.map(publicReviewer);
+
 /// Published programs, sorted by domain then title. `file` (path from the repo root) is kept
 /// separately so programs.json stays unchanged; the website uses it for "Suggest an edit".
 export function loadPrograms({ includeDrafts = false, includeBacklog = false, withFile = false } = {}) {
@@ -125,7 +141,10 @@ export function loadPrograms({ includeDrafts = false, includeBacklog = false, wi
     const p = parseProgram(file);
     return withFile ? { ...p, file: relative(ROOT, file).split("\\").join("/") } : p;
   });
-  const shown = all.filter((p) => isPublished(p, { includeDrafts, includeBacklog }));
+  const { reviewers } = loadReviewers(ROOT);
+  const shown = all
+    .filter((p) => isPublished(p, { includeDrafts, includeBacklog }))
+    .map((p) => withReviewer(p, reviewers));
   const allSlugs = new Set(all.map((p) => p.slug));
   const publishedSlugs = new Set(shown.map((p) => p.slug));
   return shown

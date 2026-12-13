@@ -74,4 +74,29 @@ final class DecodingTests: XCTestCase {
         XCTAssertEqual(AssessmentTag(tool: "Vineland-3", domain: "Communication", subdomain: "Expressive").label,
                        "Vineland-3 · Communication · Expressive")
     }
+
+    func testReviewerIdentityOldAndNewFiles() throws {
+        // Older files have no "reviewers" list and no per-program "reviewer": both still load.
+        let old = try ProgramIndexDecoder.decode(TestData.indexJSON(programs: TestData.programJSON()))
+        XCTAssertEqual(old.reviewers, [])
+        XCTAssertNil(old.programs.first?.reviewer)
+        XCTAssertEqual(old.programs.first?.reviewStatusLine, "BCBA review pending. Version 0.1.")
+
+        // New file: a synthetic test reviewer, not a real person.
+        let reviewer = #"{"name": "Test Reviewer", "credential": "BCBA", "certifyingBody": "BACB", "certificationNumber": "0-00-00000"}"#
+        let program = TestData.programJSON(extra: #", "reviewer": \#(reviewer)"#)
+            .replacingOccurrences(of: #""status": "draft", "reviewedBy": "[PLACEHOLDER]", "reviewedDate": "[PLACEHOLDER]""#,
+                                  with: #""status": "reviewed", "reviewedBy": "Test Reviewer, BCBA", "reviewedDate": "2000-01-01""#)
+        let data = Data("""
+        {"formatVersion": 1, "contentVersion": "x", "reviewers": [\(reviewer)], "programs": [\(program)]}
+        """.utf8)
+        let index = try ProgramIndexDecoder.decode(data)
+        XCTAssertEqual(index.reviewers.first?.displayName, "Test Reviewer, BCBA (BACB certification 0-00-00000)")
+        let p = try XCTUnwrap(index.programs.first)
+        XCTAssertTrue(p.isReviewed)
+        XCTAssertEqual(p.reviewStatusLine,
+                       "Reviewed by Test Reviewer, BCBA (BACB certification 0-00-00000) on 2000-01-01. Covers version 0.1.")
+        let html = ProtocolDocument.html(for: p, exportDate: Date())
+        XCTAssertTrue(html.contains("Reviewed by Test Reviewer, BCBA (BACB certification 0-00-00000) on 2000-01-01"))
+    }
 }

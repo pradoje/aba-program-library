@@ -8,20 +8,25 @@ public struct ProgramIndex: Codable, Equatable, Sendable {
     public var formatVersion: Int
     /// Hash of the programs. Changes whenever any program changes.
     public var contentVersion: String
+    /// BCBA reviewers who can approve programs (reviewers.yml). Empty in files written before it existed.
+    public var reviewers: [Reviewer]
     public var programs: [Program]
 
-    public init(formatVersion: Int = ProgramIndex.supportedFormatVersion, contentVersion: String, programs: [Program]) {
+    public init(formatVersion: Int = ProgramIndex.supportedFormatVersion, contentVersion: String,
+                reviewers: [Reviewer] = [], programs: [Program]) {
         self.formatVersion = formatVersion
         self.contentVersion = contentVersion
+        self.reviewers = reviewers
         self.programs = programs
     }
 
-    private enum CodingKeys: String, CodingKey { case formatVersion, contentVersion, programs }
+    private enum CodingKeys: String, CodingKey { case formatVersion, contentVersion, reviewers, programs }
 
     public init(from decoder: Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
         formatVersion = try c.decode(Int.self, forKey: .formatVersion)
         contentVersion = try c.decode(String.self, forKey: .contentVersion)
+        reviewers = (try? c.decodeIfPresent([Lossy<Reviewer>].self, forKey: .reviewers))?.compactMap(\.value) ?? []
         // One program the app can't read (for example a new domain added after this release)
         // is skipped instead of failing the whole file.
         programs = try c.decode([Lossy<Program>].self, forKey: .programs).compactMap(\.value)
@@ -42,6 +47,29 @@ public enum Domain: String, Codable, CaseIterable, Identifiable, Sendable {
 public enum ReviewStatus: String, Codable, Sendable {
     case draft
     case reviewed
+}
+
+/// A BCBA reviewer, from reviewers.yml. The certification number is stored only there; the build
+/// copies it into programs.json for reviewed programs and the About screen.
+public struct Reviewer: Codable, Hashable, Sendable {
+    public var name: String
+    public var credential: String
+    public var certifyingBody: String?
+    public var certificationNumber: String?
+
+    public init(name: String, credential: String, certifyingBody: String? = "BACB", certificationNumber: String? = nil) {
+        self.name = name
+        self.credential = credential
+        self.certifyingBody = certifyingBody
+        self.certificationNumber = certificationNumber
+    }
+
+    /// "Juan Prado, BCBA (BACB certification 1-20-42600)"
+    public var displayName: String {
+        let base = "\(name), \(credential)"
+        guard let number = certificationNumber, !number.isEmpty else { return base }
+        return "\(base) (\(certifyingBody ?? "BACB") certification \(number))"
+    }
 }
 
 public struct AssessmentTag: Codable, Hashable, Sendable {
@@ -153,6 +181,8 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
     public var reviewedBy: String
     public var reviewedDate: String
     public var version: String
+    /// The reviewer's public details, for reviewed programs (nil for drafts and older files).
+    public var reviewer: Reviewer?
 
     // Body sections, as Markdown. See MarkdownBlocks for how they are split up.
     public var goal: String
@@ -171,7 +201,8 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
                 masteryCriteria: String, targets: [String], sources: [Source], contributors: [String] = [],
                 status: ReviewStatus, reviewedBy: String, reviewedDate: String, version: String, goal: String,
                 teachingProcedure: String, promptingStrategy: String, errorCorrection: String,
-                reinforcement: String, generalization: String, simplifiedProtocol: String? = nil) {
+                reinforcement: String, generalization: String, simplifiedProtocol: String? = nil,
+                reviewer: Reviewer? = nil) {
         self.id = id
         self.title = title
         self.slug = slug
@@ -198,13 +229,14 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
         self.reinforcement = reinforcement
         self.generalization = generalization
         self.simplifiedProtocol = simplifiedProtocol
+        self.reviewer = reviewer
     }
 
     private enum CodingKeys: String, CodingKey {
         case id, title, slug, domain, subsection, skillType, assessmentTags, summary, disclaimer, prerequisites,
              materials, masteryCriteria, targets, sources, contributors, status, reviewedBy, reviewedDate, version,
              goal, teachingProcedure, promptingStrategy, errorCorrection, reinforcement, generalization,
-             simplifiedProtocol
+             simplifiedProtocol, reviewer
     }
 
     public init(from decoder: Decoder) throws {
@@ -238,6 +270,7 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
         let simplified = try c.decodeIfPresent(String.self, forKey: .simplifiedProtocol)?
             .trimmingCharacters(in: .whitespacesAndNewlines)
         simplifiedProtocol = simplified?.isEmpty == false ? simplified : nil
+        reviewer = try? c.decodeIfPresent(Reviewer.self, forKey: .reviewer)
     }
 }
 
@@ -245,6 +278,16 @@ public extension Program {
     static let supervisionDisclaimer = "Run under the supervision of a BCBA."
 
     var isReviewed: Bool { status == .reviewed }
+
+    /// "Juan Prado, BCBA (BACB certification 1-20-42600)", or reviewedBy when the file has no reviewer details.
+    var reviewedByDisplay: String { reviewer?.displayName ?? reviewedBy }
+
+    /// The review line under every protocol and in PDFs. A pending review never shows "Reviewed by pending".
+    var reviewStatusLine: String {
+        isReviewed
+            ? "Reviewed by \(reviewedByDisplay) on \(reviewedDate). Covers version \(version)."
+            : "BCBA review pending. Version \(version)."
+    }
 
     /// "Listener, Tact"
     var skillsLabel: String { skillType.joined(separator: ", ") }

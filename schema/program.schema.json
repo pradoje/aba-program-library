@@ -137,7 +137,7 @@
       ]
     },
     "reviewedBy": {
-      "description": "\"pending\" until a BCBA reviewer approves the current content. Shown publicly as just \"BCBA\" (no names).",
+      "description": "\"pending\" until a BCBA reviewer approves the current content; then \"Name, Credential\" exactly as listed in reviewers.yml (for example \"Juan Prado, BCBA\"). Set only by npm run approve. The website and app add the certification number from reviewers.yml.",
       "type": "string",
       "minLength": 3
     },
@@ -151,7 +151,7 @@
       "pattern": "^[0-9]+\\.[0-9]+$"
     },
     "reviewedContentHash": {
-      "description": "Required when status is reviewed. Fingerprint of the content the reviewer approved (npm run review:hash -- <slug>). validate fails if the content changes afterwards, so a substantive revision cannot keep an old approval.",
+      "description": "Required when status is reviewed. Fingerprint of the content the reviewer approved, written by npm run approve. validate fails if the content changes afterwards, so a substantive revision cannot keep an old approval.",
       "type": "string",
       "pattern": "^[0-9a-f]{16}$"
     },

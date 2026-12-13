@@ -50,9 +50,7 @@ struct ReviewedLine: View {
 
     var body: some View {
         // A pending review shows its status, never "Reviewed by pending".
-        Text(program.status == .reviewed
-             ? "Review status: reviewed by \(program.reviewedBy) on \(program.reviewedDate). Covers version \(program.version)."
-             : "Review status: BCBA review pending. Version \(program.version).")
+        Text("Review status: " + program.reviewStatusLine)
             .font(.footnote)
             .foregroundStyle(.secondary)
             .padding(.horizontal, 4)
