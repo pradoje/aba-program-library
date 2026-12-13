@@ -133,5 +133,5 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets at least
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of Miguel & Kobari-Wright (2013) read via BACB journal access (Wiley) on 2026-12-09.**
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of Miguel & Kobari-Wright (2013) read via Wiley on 2026-12-09.**
 - Single brief report (2 children). The exact question wording used in the study is not reproduced; "What kind of thing is it?" is a suggested wording ⚑.

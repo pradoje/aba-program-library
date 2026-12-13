@@ -162,6 +162,6 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner picks the pee
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Hoch et al. (2002) via Wiley ePDF with the reviewing BCBA's BACB access (nothing saved); Akers et al. (2018) on PMC.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Hoch et al. (2002) via Wiley ePDF; Akers et al. (2018) on PMC.
 - **Evidence gap:** searched PubMed and PMC (JABA, BAP, Behav Interv, Behav Modif, JADD, early-childhood special education journals) for "parallel play" and play near peers; Hoch et al. (2002) was the only direct study found. It measured choosing an area, not playing side by side or for how long. Akers et al. (2018) supports the partner's behavior, not the learner's choice.
 - Hoch et al. (2002) learners were 9–11; using this with preschoolers is an extension ⚑.

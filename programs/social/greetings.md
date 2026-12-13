@@ -195,7 +195,7 @@ Your BCBA sets the exact rule. Tell your BCBA when the learner greets without he
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Stokes et al. (1974) via BACB/Wiley (PDF viewer); Hood et al. (2017) via BACB/Wiley.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Stokes et al. (1974) via Wiley; Hood et al. (2017) via Wiley.
 - Stokes et al. (1974) uses dated language in its title; participants were institutionalized children with intellectual disability, not autism specifically. Hood et al. (2017) participants were verbal and mostly teenagers.
 - Hood et al. also taught conversation skills; those are used in the Conversation programs.
 - Candidate not read: Reichow & Sabornie (2009, JADD, doi 10.1007/s10803-009-0814-4), Social Story for spoken greetings with an 11-year-old.

@@ -149,7 +149,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets about 90
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on 2026-12-09** (Belisle et al. on PMC; Ming & Stewart through the reviewing BCBA's BACB journal access).
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on 2026-12-09** (Belisle et al. on PMC; Ming & Stewart via the publisher).
 - **ADDED 2026-12-09 (needs the reviewing BCBA's OK):** Ming & Stewart (2017), a review, supports the odd-one-out start and the "same or different?" step. It found no applied study teaching learners to *say* same or different, so those steps rest on its suggestions and on non-human and lab work.
 - **Evidence gap:** no study read teaches *telling* how two things are alike or different; step 8 and those spoken targets are still marked ⚑. The reviewing BCBA may want to move the first steps to "Matching" or "Sorting" in Academic.
 - The study's materials come from a commercial curriculum; no curriculum names or item text are reproduced here.

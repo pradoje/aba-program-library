@@ -170,7 +170,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner uses their ch
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Fonger & Malott (2019) on PMC (open access); Jeffries et al. (2016) and Hood et al. (2017) via BACB/Wiley.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Fonger & Malott (2019) on PMC (open access); Jeffries et al. (2016) and Hood et al. (2017) via Wiley.
 - Ethics note: eye contact goals are debated in the autistic community. The goal list says "as fits the family's culture"; please confirm the wording in Goal and step 1.
 - Not used: Foxx (1977, JABA) and Hall et al. (2009, JABA) include overcorrection (aversive) procedures. Cook et al. (2017) and Rapp et al. (2019), Behav Modif, describe a larger practitioner model (praise → edibles → stimulus prompts → video) and are candidates to add if the reviewing BCBA wants more options; not yet read.
 - Fonger and Malott (2019) is slow (over 60 sessions); consider it only when looking is very rare.

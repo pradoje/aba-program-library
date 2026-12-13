@@ -187,7 +187,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every st
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read: Harriage et al. (2016) via BACB ProQuest on 2026-12-10; Baruni & Miltenberger (2022) and Dixon et al. (2020) on PMC on 2026-12-10.
+- **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read: Harriage et al. (2016) via ProQuest on 2026-12-10; Baruni & Miltenberger (2022) and Dixon et al. (2020) on PMC on 2026-12-10.
 - **Population and age:** Harriage et al. worked with two teens and one young adult who could follow directions and did not dart. Use with young children is extrapolation; for most young children the realistic goal is the routine with an adult, not crossing alone ⚑.
 - **Evidence gap:** parking-lot safety had no study found; step 10 is clinical judgment ⚑.
 - **Virtual reality:** Dixon et al. needed a headset desensitization step and excluded one child who would not wear it. A headset is not required for this program; plain videos of local streets are a lower-tech option that was not tested ⚑.

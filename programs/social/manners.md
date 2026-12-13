@@ -177,7 +177,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner says the phra
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Matson et al. (1990), Yamamoto & Isawa (2020) and Hood et al. (2017), all via BACB/Wiley.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Matson et al. (1990), Yamamoto & Isawa (2020) and Hood et al. (2017), all via Wiley.
 - No study found that taught "sorry" (apologizing). Searches of PubMed (JABA, BAP, Behav Interv, Behav Modif, AVB, plus general autism terms) found none. The "sorry" target is extrapolated from the same methods ⚑.
 - Matson et al. (1990) is older and used food rewards; children were 9 and 11 with limited speech. Yamamoto and Isawa (2020) was in Japanese, in a simulated workplace.
 - Matson et al. (1990) is listed as PMC1286229 on PubMed; the PMC copy is a scanned PDF.

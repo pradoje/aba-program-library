@@ -179,7 +179,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does about 80
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Leaf et al. (2016) and Betz et al. (2008) on PMC; Brodhead et al. (2014) via Wiley with the reviewing BCBA's BACB access (nothing saved).
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Leaf et al. (2016) and Betz et al. (2008) on PMC; Brodhead et al. (2014) via Wiley.
 - Leaf et al. (2016): the authors work at an organization that sells training products (disclosed in the paper). One child with more inattention mastered only one game. No checks in other settings or with other peers.
 - Brodhead et al. (2014) did not fade the schedules.
 - Game names are kept generic (no commercial names). Simon Says and tag from the goal list were not directly studied; flagged as an evidence gap.

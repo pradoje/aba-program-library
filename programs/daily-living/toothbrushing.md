@@ -230,7 +230,7 @@ Your BCBA sets the exact rule. Tell your BCBA when the learner does every step a
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
-- **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read 2026-12-10: Horner & Keilitz (1975) through the reviewing BCBA's BACB/Wiley access (scanned PDF), Esposito et al. (2024) and Popple et al. (2016) on PMC.
+- **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read 2026-12-10: Horner & Keilitz (1975) via Wiley (scanned PDF), Esposito et al. (2024) and Popple et al. (2016) on PMC.
 - **Evidence note:** The single-case JABA study is old (1975) and with adolescents with intellectual disability, not autism. Esposito et al. (2024) is with autistic children but is a pre-post study without reliability data. Popple et al. (2016) measured plaque, not independent steps, and lost most families.
 - **Dental guidance:** brushing time per area, toothpaste amount and electric vs manual brush are dental questions. The draft uses the study values; please confirm or point to the family's dentist.
 - Not read (dental RCTs that measured plaque, not skills; could be added): Piraneh et al. (2023) JADD 10.1007/s10803-022-05679-9 (PMC9308951); Gharavi et al. (2024) Spec Care Dentist 10.1111/scd.13052; Gandhi et al. (2024) Spec Care Dentist 10.1111/scd.12916.

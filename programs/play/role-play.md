@@ -185,7 +185,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner, with no line
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Reagon & Higbee (2009), Akers et al. (2018) and MacDonald et al. (2009) on PMC; Campbell et al. (2026) via Wiley with the reviewing BCBA's BACB access (nothing saved).
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Reagon & Higbee (2009), Akers et al. (2018) and MacDonald et al. (2009) on PMC; Campbell et al. (2026) via Wiley.
 - Reagon & Higbee (2009) and Akers et al. (2018) target play comments rather than playing a named role; using scripts for role lines extends them ⚑.
 - Campbell et al. (2026) took 21–26 sessions with 3 adults; it is resource heavy. It is also cited in "Cooperative play".
 - Role switching is my addition; no study read tested it ⚑.

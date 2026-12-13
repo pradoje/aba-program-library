@@ -204,6 +204,6 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Taylor & Hoch (2008) open access on PMC on 2026-12-09.
-- ADDED 2026-12-09 (needs the reviewing BCBA's OK): Craft et al. (1998, read in full via BACB/Wiley) for steps 10–11; Plavnick & Ferreri (2011, read on PMC) for step 9. Craft's learners were 10–11-year-olds with developmental disabilities, not autism specifically.
+- ADDED 2026-12-09 (needs the reviewing BCBA's OK): Craft et al. (1998, read in full via Wiley) for steps 10–11; Plavnick & Ferreri (2011, read on PMC) for step 9. Craft's learners were 10–11-year-olds with developmental disabilities, not autism specifically.
 - Evidence gap: no study found that teaches "Watch me," name-calling or shoulder taps as attention requests (step 8 stays).
 - Overlap: Showing and sharing interest (Social) covers joint attention more broadly; consider whether this program should focus on attention requests only.

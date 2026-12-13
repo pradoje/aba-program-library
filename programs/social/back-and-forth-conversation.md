@@ -215,7 +215,7 @@ Your BCBA sets the exact rule. Tell your BCBA when, with a new partner for 10 mi
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Koegel et al. (2014) on PMC; Sarokoff et al. (2001) and Hood et al. (2017) via BACB/Wiley.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Koegel et al. (2014) on PMC; Sarokoff et al. (2001) and Hood et al. (2017) via Wiley.
 - The "choose the route" split in step 2 is my suggestion, not from a study.
 - Sarokoff et al. (2001) had only 2 children; one made no unscripted comments in later probes.
 - Candidates not read: Charlop & Milstein (1989, JABA, 10.1901/jaba.1989.22-275, video modeling of conversation); Grosberg & Charlop (2017, JABA, 10.1002/jaba.403, text-message prompts); Custer et al. (2021, JABA, 10.1002/jaba.752, adults); Garcia-Albea et al. (2014, JABA, 10.1002/jaba.125, audio scripts).

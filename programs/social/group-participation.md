@@ -157,7 +157,7 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner answers all t
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Leaf et al. (2017) on Wiley (BACB access) and Charania et al. (2010) on PMC.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Leaf et al. (2017) on Wiley and Charania et al. (2010) on PMC.
 - Leaf et al. (2017) participants had strong language and a history of observational-learning teaching; results may differ for learners with fewer skills.
 - No study found taught following directions given to the whole group or staying seated as the main target; steps 6 and 8 extrapolate ⚑.
 - Candidates not read in full: Ledford, Gast, Luscre & Ayres (2008, JADD, instructive feedback in dyads).

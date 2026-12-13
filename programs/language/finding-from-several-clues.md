@@ -159,5 +159,5 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when taught combinations are a
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Jimenez-Gomez et al. (2019) and Grow & LeBlanc (2013) on PMC (open access); Bao et al. (2017) via BACB journal access (Wiley).
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Jimenez-Gomez et al. (2019) and Grow & LeBlanc (2013) on PMC (open access); Bao et al. (2017) via Wiley.
 - **Evidence gap:** no study read taught finding from several clues directly. Jimenez-Gomez et al. (2019) tested two-part listener directions (toy + action) in a grid; Bao et al. (2017) covers single clues. The steps here, including "what doesn't belong", are proposed practice.
