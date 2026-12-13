@@ -187,3 +187,11 @@ When told "Wait", "Not now" or "No", the learner says "Okay" in their own way (w
 
 Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner says "Okay" on their own about 80% of the time and waits the target time with no unsafe behavior for 2 sessions, then with a caregiver at home. Complaining doesn't count against them. After that, your BCBA checks the skill again at 2, 4 and 8 weeks.
 
+
+## Notes for reviewers
+
+- **Held back from the first release.** This program is in the backlog (`release: backlog`) and is a draft. Its clinical content has not been changed for this move.
+- **What it needs before it returns to the launch set:**
+  1. A prominent statement placed above the Goal in both the regular and the simplified protocol, saying that this program requires a functional assessment and a function-based behavior plan written by the BCBA; that it includes extinction and, for one learner in the source study, token loss after problem behavior; and that a technician or caregiver should not run it without that plan and training.
+  2. Approval through `npm run approve -- accepting-no-and-waiting`, run by the maintainer after the reviewing BCBA has signed off on version 1.1 with the statement in place.
+- Moving it back to launch also means filling the per-source evidence fields and the new launch-only sections, which the validator checks once `release` is `launch`.
