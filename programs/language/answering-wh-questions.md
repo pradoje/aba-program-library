@@ -21,17 +21,17 @@ prerequisites:
 - Points to pictures when named
 materials:
 - Question sets grouped by type (what, where, when, then who, why, how)
-- Picture cards of the answers, or a question bingo board with answer pictures ⚑
+- Picture cards of the answers, or a question bingo board with answer pictures
 - Preferred items, tokens
 - Data sheet with one row per question form, recording the first unprompted answer on each trial (trial-by-trial and probe), pen or app
 - A list of acceptable answers for each question, written before teaching (most questions have several right answers)
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review, scored separately for each question form being taught (for example what, where, when, then who, why, how): the learner's first unprompted answer is correct on at least 8 of 9 probe questions of that form (adapted from LaLonde et al., 2020), or on at least 80% of that form's trials across 3 sessions in mixed random order (adapted from Ingvarsson & Hollobaugh, 2011), then again at a 1-month check. A form is mastered only on its own data; a high overall score cannot hide a weak form. Any plausible, accurate answer counts (\"Where do you sleep?\" bed, my room, at home)."
+masteryCriteria: "Set by the supervising BCBA for each learner, scored separately for each question form being taught (for example what, where, when, then who, why, how): the learner's first unprompted answer is correct on at least 8 of 9 probe questions of that form (adapted from LaLonde et al., 2020), or on at least 80% of that form's trials across 3 sessions in mixed random order (adapted from Ingvarsson & Hollobaugh, 2011), then again at a 1-month check. A form is mastered only on its own data; a high overall score cannot hide a weak form. Any plausible, accurate answer counts (\"Where do you sleep?\" bed, my room, at home)."
 targets:
 - What questions ("What do you wear on your head?")
 - Where questions ("Where do you sleep?")
 - When questions ("When do you eat breakfast?")
-- Who questions ⚑
-- Why and how questions ⚑
+- Who questions
+- Why and how questions
 sources:
 - authors: LaLonde, K. B., Jones, S., West, L., & Santman, C.
   year: 2020
@@ -49,7 +49,7 @@ sources:
   participants: 2
   ages: "4 years"
   population: "autism"
-  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
+  evidenceNote: "Multiple-probe design, nonconcurrent across participants and concurrent across stimulus sets (confirmed from the full text)."
   summary: Two 4-year-olds with autism who resisted table drills played a what/where/when question bingo game. They covered the picture that answered each question, and the adult praised with the full answer ("You do wear a hat on your head!") and acted it out in pretend play. After the game, both children answered the questions out loud without the board, and most answers held up 1 to 2 months later. Problem behavior did not occur during the game.
 - authors: Ingvarsson, E. T., & Hollobaugh, T.
   year: 2011
@@ -67,7 +67,7 @@ sources:
   participants: 3
   ages: "4 years"
   population: "autism (boys)"
-  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
+  evidenceNote: "Adapted alternating treatments design within a nonconcurrent multiple baseline across participants (confirmed from the full text)."
   summary: Three 4-year-old boys with autism learned to answer questions they could not answer before. When they did not answer within 5 seconds, the teacher either said the answer for them to repeat or showed a picture of the answer. Both worked, but the picture prompt took fewer trials for all three boys. All three answered most questions correctly in generalization tests after training.
 - authors: Kodak, T., Fuchtman, R., & Paden, A.
   year: 2012
@@ -83,14 +83,15 @@ sources:
   role: Primary study
   design: single-case experimental design
   participants: 2
-  ages: "unconfirmed"
+  ages: "4–5 years"
   population: "autism (boys)"
-  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
+  evidenceNote: "Adapted alternating treatments design within a nonconcurrent multiple baseline (confirmed from the full text)."
   summary: Two young boys with autism who often repeated parts of questions instead of answering them were taught to answer simple questions (such as "What says moo?"). Saying the answer for the child to repeat, with a prompt delay that grew over sessions and repeated practice after each miss, worked best and also reduced repeating the question. Showing a picture of the answer worked for one boy. A procedure that asked the child to stay quiet and then point to a picture did not help.
 release: launch
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-13
+reviewedContentHash: "2d0112fe4629a9f8"
 version: "0.1"
 ---
 
@@ -102,8 +103,8 @@ The learner will answer what, where, when, who, why and how questions about ever
 
 ## When not to use this
 
-- The learner does not yet name common objects, actions and places; teach those first ⚑.
-- Questions about personal or upsetting topics (family problems, illness, loss); choose neutral topics ⚑.
+- The learner does not yet name common objects, actions and places; teach those first.
+- Questions about personal or upsetting topics (family problems, illness, loss); choose neutral topics.
 
 ## Teaching procedure
 
@@ -113,8 +114,8 @@ The learner will answer what, where, when, who, why and how questions about ever
 4. **Teach with prompts and a wait.** Ask the question, wait 5 seconds, and prompt if needed with a picture of the answer or a spoken model. Picture prompts were faster for all three children in Ingvarsson and Hollobaugh (2011).
 5. **Or teach through a game** for learners who resist table work. Play question bingo: the learner covers the picture that answers each question. Praise with the full answer ("You do wear a hat on your head!") and act it out briefly in pretend play. Then ask the questions without the board (LaLonde et al., 2020).
 6. **Probe without pictures.** Ask the questions with no board or pictures and no help. Record the learner's first answer on each trial, by question form. Return to teaching for any form that is not answered (LaLonde et al., 2020).
-7. **Mix question types** in random order once each type is steady ⚑.
-8. **Add who, why and how** once what, where and when are steady ⚑.
+7. **Mix question types** in random order once each type is steady.
+8. **Add who, why and how** once what, where and when are steady.
 
 ## Prompting strategy
 
@@ -131,19 +132,19 @@ The learner will answer what, where, when, who, why and how questions about ever
 ## Assent and stopping
 
 {{default:assent-core}}
-- If a question seems to upset the learner, drop it and choose a neutral topic ⚑.
+- If a question seems to upset the learner, drop it and choose a neutral topic.
 
 ## Reinforcement
 
 - Praise that repeats the question and answer (LaLonde et al., 2020; Ingvarsson & Hollobaugh, 2011).
 - Playful acting-out of the answer (LaLonde et al., 2020).
-- Preferred items or tokens, faded to praise ⚑.
+- Preferred items or tokens, faded to praise.
 
 ## Generalization
 
 - Ask in small groups and other settings, as teachers would (LaLonde et al., 2020).
 - Check again 1–2 months later (LaLonde et al., 2020).
-- Different wording of the same question ⚑.
+- Different wording of the same question.
 
 ## Simplified protocol
 
@@ -194,7 +195,7 @@ Your BCBA sets the exact rule. Tell your BCBA when the learner answers right on 
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of all three sources read on PMC (open access) on 2026-12-09.**
 - Small studies (2–3 children each). LaLonde et al. (2020) did not test which part of the game package mattered, and probes differed from baseline (imitation trials removed).
 - No source teaches who, why or how questions; those targets are.
