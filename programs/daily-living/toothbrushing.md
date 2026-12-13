@@ -14,25 +14,25 @@ assessmentTags:
 summary: Teaches the learner to brush their teeth on their own, from getting the toothbrush ready to spitting out the extra toothpaste, rinsing the brush and putting things away, using a task analysis, prompts that fade step by step, picture or video models and praise or tokens.
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
-- Accepts a toothbrush and toothpaste in the mouth for a few seconds ⚑ (if not, start with Haircuts, nails and doctor visits style tolerance steps or pairing first)
+- Accepts a toothbrush and toothpaste in the mouth for a few seconds (if not, start with Haircuts, nails and doctor visits style tolerance steps or pairing first)
 - Stands at a sink (step stool if needed) for a couple of minutes
-- Basic hand use (grasp, twist a cap, squeeze); imitates simple actions or matches an action to a picture ⚑
+- Basic hand use (grasp, twist a cap, squeeze); imitates simple actions or matches an action to a picture
 materials:
-- "Toothbrush (manual or electric) and fluoride toothpaste in the amount the family's dentist advises (NHS advice, a smear under age 3, a pea-sized amount from 3 to 6); towel or tissue; a cup only if the learner's dentist advises a mouth rinse ⚑"
+- "Toothbrush (manual or electric) and fluoride toothpaste in the amount the family's dentist advises (NHS advice, a smear under age 3, a pea-sized amount from 3 to 6); towel or tissue; a cup only if the learner's dentist advises a mouth rinse"
 - Written task analysis for this learner
 - "Optional: picture sequence by the sink, or a short point-of-view video model on a phone or tablet"
 - "Optional: timer or a song for brushing time; a toy or model of teeth for practice"
 - Data sheet (step-by-step task analysis), pen or app
 - Reinforcers identified by a recent preference assessment; tokens if used
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: all steps independent in 2 of 3 consecutive sessions (Horner & Keilitz, 1975) or 100% for 3 consecutive sessions, then confirmed at home with a caregiver. Spitting out extra paste is scored only for learners who are able to spit."
+masteryCriteria: "Set by the supervising BCBA for each learner: all steps independent in 2 of 3 consecutive sessions (Horner & Keilitz, 1975) or 100% for 3 consecutive sessions, then confirmed at home with a caregiver. Spitting out extra paste is scored only for learners who are able to spit."
 targets:
 - Turn on water, pick up and wet the toothbrush
 - Take the cap off, put toothpaste on the brush, put the cap back on
-- Brush the outside surfaces (top and bottom, both sides and front) ⚑
-- Brush the biting surfaces ⚑
-- Brush the inside surfaces ⚑
+- Brush the outside surfaces (top and bottom, both sides and front)
+- Brush the biting surfaces
+- Brush the inside surfaces
 - Spit out the extra toothpaste, when able
-- No mouth rinse after routine fluoride brushing, unless the learner's dentist advises one ⚑
+- No mouth rinse after routine fluoride brushing, unless the learner's dentist advises one
 - Wipe mouth
 - Rinse the toothbrush and the sink, turn off the water
 - Put things away and throw away disposables
@@ -86,7 +86,7 @@ sources:
   role: Primary study
   design: randomized controlled trial
   participants: 18
-  ages: "unconfirmed"
+  ages: "5–14 years"
   population: "autism"
   evidenceNote: "Pilot randomized trial; outcome was plaque, not brushing skill (from the abstract)."
   summary: Families of 18 children with autism received a one-minute video twice a day for 3 weeks, either a child modeling brushing each part of the mouth for 30 s or a control video. Plaque fell in both groups, more in the modeling group, but the difference was not significant and many families dropped out. The authors suggest the daily reminders themselves may have helped make brushing part of the routine.
@@ -116,52 +116,52 @@ The learner will brush their teeth on their own, including getting ready, brushi
 
 ## When not to use this
 
-- The learner does not yet accept a toothbrush or toothpaste in the mouth; start with tolerance work planned by the BCBA ⚑.
-- The learner has mouth pain, bleeding gums or a dental problem; ask the family to see a dentist first ⚑.
-- Swallowing or gagging difficulties; ask the BCBA and the family's health professional about a safe paste and amount first ⚑.
+- The learner does not yet accept a toothbrush or toothpaste in the mouth; start with tolerance work planned by the BCBA.
+- The learner has mouth pain, bleeding gums or a dental problem; ask the family to see a dentist first.
+- Swallowing or gagging difficulties; ask the BCBA and the family's health professional about a safe paste and amount first.
 
 ## Teaching procedure
 
-1. **Write a task analysis** of about 12–15 steps (see Targets). Horner & Keilitz (1975) used 15 steps; Esposito et al. (2024) used 12. Adjust it for the learner's toothbrush (manual or electric), sink and family routine ⚑.
-2. **Check readiness.** If the learner refuses the brush or paste in the mouth, first pair the materials with preferred items and build tolerance in small steps before teaching the routine (Esposito et al., 2024 used short pairing sessions) ⚑. Ask the family about the learner's dental advice and follow it, such as toothpaste amount, brushing time and whether to rinse ⚑. For routine brushing with fluoride toothpaste, public-health advice (NHS) is about 2 minutes, then spit out the extra paste and don't rinse the mouth, because rinsing washes the fluoride away. Older protocols, including the source studies, had a mouth-rinse step; it is left out here unless a dentist advises it. A learner who cannot spit yet is not marked wrong: wipe away extra paste and tell the BCBA.
-3. **Baseline.** Put the materials out and say "Brush your teeth by yourself." Record which steps the learner does with no help. Note the order they use; Horner & Keilitz (1975) found that forcing a new order undid steps learners already did, so keep the learner's own order where the task allows ⚑.
+1. **Write a task analysis** of about 12–15 steps (see Targets). Horner & Keilitz (1975) used 15 steps; Esposito et al. (2024) used 12. Adjust it for the learner's toothbrush (manual or electric), sink and family routine.
+2. **Check readiness.** If the learner refuses the brush or paste in the mouth, first pair the materials with preferred items and build tolerance in small steps before teaching the routine (Esposito et al., 2024 used short pairing sessions). Ask the family about the learner's dental advice and follow it, such as toothpaste amount, brushing time and whether to rinse. For routine brushing with fluoride toothpaste, public-health advice (NHS) is about 2 minutes, then spit out the extra paste and don't rinse the mouth, because rinsing washes the fluoride away. Older protocols, including the source studies, had a mouth-rinse step; it is left out here unless a dentist advises it. A learner who cannot spit yet is not marked wrong: wipe away extra paste and tell the BCBA.
+3. **Baseline.** Put the materials out and say "Brush your teeth by yourself." Record which steps the learner does with no help. Note the order they use; Horner & Keilitz (1975) found that forcing a new order undid steps learners already did, so keep the learner's own order where the task allows.
 4. **Find preferred items** with a short preference assessment, and decide on praise only, or praise plus tokens (both worked in Horner & Keilitz, 1975).
 5. **Teach the whole routine** (total task chaining) once or twice a day at natural brushing times. Start each step with no help, then prompt only as needed (see Prompting strategy).
-6. **Add a model if useful.** Post a picture sequence by the sink, or show a short point-of-view video (hands doing each step) that the learner can pause and rewatch (Esposito et al., 2024). A daily video of someone brushing each part of the mouth for 30 s also helped in Popple et al. (2016) ⚑.
-7. **Time the brushing.** Aim for about 2 minutes of brushing in total (NHS advice), split across the mouth areas, unless the learner's dentist advises otherwise. Use a timer, song or counting that the learner finds comfortable. (Horner & Keilitz, 1975 set at least 30 s each for outside, biting and inside surfaces, about 90 s in all; that was the study's rule, not current dental advice.) ⚑
-8. **Teach hard steps on their own if needed.** Esposito et al. (2024) found brushing left and right sides and spitting the hardest. Practice spitting into a cup or bowl at the table, or brushing a toy's or model's teeth, then put the step back into the routine ⚑.
-9. **Train caregivers** to run the same steps and prompts at home (Esposito et al. ran weekly parent training) ⚑.
-10. **Review data every few sessions** and change the prompt, reinforcer or step size for any step that is not improving ⚑.
+6. **Add a model if useful.** Post a picture sequence by the sink, or show a short point-of-view video (hands doing each step) that the learner can pause and rewatch (Esposito et al., 2024). A daily video of someone brushing each part of the mouth for 30 s was tried in Popple et al. (2016); hygiene improved slightly in both the video group and the control group, so treat video as optional.
+7. **Time the brushing.** Aim for about 2 minutes of brushing in total (NHS advice), split across the mouth areas, unless the learner's dentist advises otherwise. Use a timer, song or counting that the learner finds comfortable. (Horner & Keilitz, 1975 set at least 30 s each for outside, biting and inside surfaces, about 90 s in all; that was the study's rule, not current dental advice.)
+8. **Teach hard steps on their own if needed.** Esposito et al. (2024) found brushing left and right sides and spitting the hardest. Practice spitting into a cup or bowl at the table, or brushing a toy's or model's teeth, then put the step back into the routine.
+9. **Train caregivers** to run the same steps and prompts at home (Esposito et al. ran weekly parent training).
+10. **Review data every few sessions** and change the prompt, reinforcer or step size for any step that is not improving.
 
 ## Prompting strategy
 
-Use a least-to-most order on each step, adapted from Horner & Keilitz (1975) ⚑:
+Use a least-to-most order on each step, adapted from Horner & Keilitz (1975):
 1. **No help** for about 5 s.
 2. **General cue** ("What's next?") or point to the next picture.
 3. **Short instruction** for the step ("Put the cap on").
 4. **Show and tell**: point or model the action while saying it.
 5. **Physical help** to start the step, then let the learner finish it on their own.
 
-Start each new step at "no help". As the learner learns, fewer prompt levels are needed. Fade pictures or video once steps are independent ⚑.
+Start each new step at "no help". As the learner learns, fewer prompt levels are needed. Fade pictures or video once steps are independent.
 
 ## Error correction
 
 1. If the learner starts the wrong step, does something off-task, or does not start within about 5 s, move to the next prompt level for that step right away.
-2. If physical help is needed twice and the step still is not done, finish it with them and move on (Horner & Keilitz, 1975 ended training on that step for the session) ⚑.
+2. If physical help is needed twice and the step still is not done, finish it with them and move on (Horner & Keilitz, 1975 ended training on that step for the session).
 3. If they brush too briefly or miss an area, point to the missed area and prompt more brushing there.
-4. If they gag, cry or push the brush away, stop that step, give a short break, and tell the BCBA; the learner may need tolerance work first ⚑.
+4. If they gag, cry or push the brush away, stop that step, give a short break, and tell the BCBA; the learner may need tolerance work first.
 
 ## Assent and stopping
 
 {{default:assent-core}}
-- Stop any step that causes gagging, crying or pushing the brush away, give a short break, and tell the BCBA (see Error correction) ⚑.
+- Stop any step that causes gagging, crying or pushing the brush away, give a short break, and tell the BCBA (see Error correction).
 
 ## Reinforcement
 
 - Short, specific praise after each step done correctly ("Nice brushing the top!")
-- Optional tokens after each correct step, traded for a preferred item at the end (Horner & Keilitz, 1975 traded 5 tokens for sugarless gum) ⚑. Avoid sugary food rewards around brushing ⚑.
-- Esposito et al. (2024) varied reinforcers and moved to a token system and a thinner schedule once steps were independent ⚑.
-- Over time, a clean mouth and moving on to the next activity take over ⚑
+- Optional tokens after each correct step, traded for a preferred item at the end (Horner & Keilitz, 1975 traded 5 tokens for sugarless gum). Avoid sugary food rewards around brushing.
+- Esposito et al. (2024) varied reinforcers and moved to a token system and a thinner schedule once steps were independent.
+- Over time, a clean mouth and moving on to the next activity take over
 
 ## Generalization
 
@@ -170,7 +170,7 @@ Start each new step at "no help". As the learner learns, fewer prompt levels are
 - Different toothbrushes (manual, electric), toothpastes, cups and sinks
 - Travel or overnight settings
 - {{default:maintenance-probes}}
-- Share progress with the learner's dentist if the family wishes ⚑
+- Share progress with the learner's dentist if the family wishes
 
 ## Simplified protocol
 
@@ -229,7 +229,7 @@ Your BCBA sets the exact rule. Tell your BCBA when the learner does every step a
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read 2026-12-10: Horner & Keilitz (1975) via Wiley (scanned PDF), Esposito et al. (2024) and Popple et al. (2016) on PMC.
 - **Evidence note:** The single-case JABA study is old (1975) and with adolescents with intellectual disability, not autism. Esposito et al. (2024) is with autistic children but is a pre-post study without reliability data. Popple et al. (2016) measured plaque, not independent steps, and lost most families.
 - **Dental guidance:** brushing time per area, toothpaste amount and electric vs manual brush are dental questions. The draft uses the study values; please confirm or point to the family's dentist.

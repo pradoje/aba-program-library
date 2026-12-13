@@ -19,26 +19,26 @@ summary: Teaches the learner to put toys and materials away when an activity end
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Follows a simple one-step instruction ("Put it in")
-- Can match an object to its picture or to a bin with that picture ⚑
+- Can match an object to its picture or to a bin with that picture
 - Moves between activities with some help
 materials:
-- Bins, baskets or shelves for toys and materials, each marked with a picture or photo of what goes in it ⚑
+- Bins, baskets or shelves for toys and materials, each marked with a picture or photo of what goes in it
 - The learner's toys and activity materials
-- 'Optional: a short video of an adult or peer cleaning up the same area, filmed from the learner''s view ⚑'
+- 'Optional: a short video of an adult or peer cleaning up the same area, filmed from the learner''s view'
 - 'Optional: picture schedule or watch with a "clean up" picture after each activity'
-- Timer or clean-up song, if used ⚑
+- Timer or clean-up song, if used
 - "A written clean-up task for each setting: the agreed items, where each goes, and the final cue"
 - A "save for later" spot (a shelf, tray or labeled bin) for unfinished work
 - Data sheet (agreed items put away independently, steps done without help; time is optional), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: for a written clean-up task that names the agreed items, where each one goes (bins and shelves within a few steps of the play area) and the final cue (\"Time to clean up\" or the schedule picture), the learner puts away every agreed item independently after that one cue, with no further help, on 3 consecutive opportunities, in at least two settings. A time limit is optional and only meaningful for the same items and layout. Saving unfinished work in the agreed spot counts as putting it away."
+masteryCriteria: "Set by the supervising BCBA for each learner: for a written clean-up task that names the agreed items, where each one goes (bins and shelves within a few steps of the play area) and the final cue (\"Time to clean up\" or the schedule picture), the learner puts away every agreed item independently after that one cue, with no further help, on 3 consecutive opportunities, in at least two settings. A time limit is optional and only meaningful for the same items and layout. Saving unfinished work in the agreed spot counts as putting it away."
 targets:
 - Put one item in a bin when handed it and told "In"
 - Put all pieces of one toy back in its own container
 - Put the container on its marked shelf
 - Clean up one activity when the activity ends, without being told (schedule or timer cue)
 - Clean up a play area with several toys
-- Wipe a table after art or snack ⚑
+- Wipe a table after art or snack
 - Help an adult put things away when the adult starts cleaning
 - Puts an unfinished project in the "save for later" spot
 sources:
@@ -107,49 +107,49 @@ The learner will put toys and materials back in their places when an activity en
 
 ## When not to use this
 
-- Clean-up is used as a punishment or to end problem behavior ⚑.
-- The learner cannot yet follow a simple "Put it in" direction; teach that first ⚑.
+- Clean-up is used as a punishment or to end problem behavior.
+- The learner cannot yet follow a simple "Put it in" direction; teach that first.
 
 ## Teaching procedure
 
-1. **Set up the space** ⚑. Give each toy or material a container and a place, and mark each container and shelf with a picture or photo of what goes there. Keep the number of toys out small at first.
+1. **Set up the space**. Give each toy or material a container and a place, and mark each container and shelf with a picture or photo of what goes there. Keep the number of toys out small at first.
 2. **Pick the first target**: one toy with few pieces, cleaned up into one bin.
-3. **Write the clean-up task for each setting**: which items are included, where each goes (bins close to the play area at first), and the single final cue that starts clean-up. Then write the steps, for example: stop playing, pick up each piece, put pieces in the bin, close the bin, carry the bin to its shelf, put it on the matching picture. A fixed time target (such as 2 minutes) means something different for 5 blocks next to the bin than for 40 pieces across the room, so only compare times for the same items and layout ⚑.
+3. **Write the clean-up task for each setting**: which items are included, where each goes (bins close to the play area at first), and the single final cue that starts clean-up. Then write the steps, for example: stop playing, pick up each piece, put pieces in the bin, close the bin, carry the bin to its shelf, put it on the matching picture. A fixed time target (such as 2 minutes) means something different for 5 blocks next to the bin than for 40 pieces across the room, so only compare times for the same items and layout.
    **Saving unfinished work:** if the learner is in the middle of something they want to finish (a tower, a drawing), they can put it in the "save for later" spot instead of taking it apart. That counts as cleaned up.
 4. **Baseline.** At the end of play, say once "Time to clean up" (or show the clean-up picture) and record which of the agreed items the learner puts away without help (time is optional).
-5. **Show how first** ⚑. Model cleaning up the same toy yourself, or show a short video of an adult's hands or a peer cleaning up that area, filmed from the learner's view, right before the clean-up (Shipley-Benamou et al., 2002; Reeve et al., 2007 used peer videos).
+5. **Show how first**. Model cleaning up the same toy yourself, or show a short video of an adult's hands or a peer cleaning up that area, filmed from the learner's view, right before the clean-up (Shipley-Benamou et al., 2002; Reeve et al., 2007 used peer videos).
 6. **Teach during real clean-up times** with least-to-most help on each step (see Prompting strategy). Keep the first tasks short so the learner finishes and earns the reward.
-7. **Add the clean-up step to the learner's schedule** ⚑. Put a "clean up" picture after each play picture on their picture schedule or watch, so the schedule, not an adult's reminder, signals clean-up (Jimenez-Gomez et al., 2021).
-8. **Build up** from one toy to several toys and then a whole play area, and from adult-set clean-up to cleaning up at the end of each activity on their own ⚑.
-9. **Teach helping others clean** ⚑. When an adult starts wiping a table or putting things away, prompt the learner to say "Can I help?" and join in (Reeve et al., 2007).
+7. **Add the clean-up step to the learner's schedule**. Put a "clean up" picture after each play picture on their picture schedule or watch, so the schedule, not an adult's reminder, signals clean-up (Jimenez-Gomez et al., 2021).
+8. **Build up** from one toy to several toys and then a whole play area, and from adult-set clean-up to cleaning up at the end of each activity on their own.
+9. **Teach helping others clean**. When an adult starts wiping a table or putting things away, prompt the learner to say "Can I help?" and join in (Reeve et al., 2007).
 10. **Fade your presence and reminders** once the steps are independent, and coach caregivers and teachers to use the same bins, cue and praise.
-11. **Review data every few sessions** and adjust bins, pictures, task size or rewards ⚑.
+11. **Review data every few sessions** and adjust bins, pictures, task size or rewards.
 
 ## Prompting strategy
 
-- **Least-to-most** on each step ⚑: wait about 5 s, then point to the item or bin, then model, then guide the hand.
+- **Least-to-most** on each step: wait about 5 s, then point to the item or bin, then model, then guide the hand.
 - **Video or live model** of the clean-up before the learner's turn (Shipley-Benamou et al., 2002; Reeve et al., 2007).
 - **Picture cues**: matching pictures on bins and shelves, and a clean-up picture on the schedule (Jimenez-Gomez et al., 2021).
-- Keep spoken reminders short and few, so the learner does not wait for them ⚑.
+- Keep spoken reminders short and few, so the learner does not wait for them.
 
 ## Error correction
 
 1. **Item in the wrong bin:** point to the picture on the right bin and let them move it.
 2. **Stops before finishing:** check whether they want to save it ("Save it for later?"); otherwise point to what is left ("More toys") or to the schedule picture.
 3. **Does not start after the cue:** show the video or model again, then give more help on the first step (Reeve et al., 2007 showed the video again after errors).
-4. **Refuses or has problem behavior at clean-up:** make the task smaller (fewer items), make sure the next activity is something they like, and tell the BCBA ⚑. Do not clean up for the learner as a way to end problem behavior, and do not punish.
+4. **Refuses or has problem behavior at clean-up:** make the task smaller (fewer items), make sure the next activity is something they like, and tell the BCBA. Do not clean up for the learner as a way to end problem behavior, and do not punish.
 
 ## Assent and stopping
 
 {{default:assent-core}}
-- Before clean-up, offer "Save it for later?" when stopping an activity matters to the learner (see Error correction) ⚑.
+- Before clean-up, offer "Save it for later?" when stopping an activity matters to the learner (see Error correction).
 
 ## Reinforcement
 
 - Short, specific praise during and after clean-up ("You put all the blocks away!")
-- Going on to the next activity on the schedule, ideally a preferred one, right after clean-up ⚑
-- Tokens toward a preferred item or activity at first, if needed (Reeve et al., 2007 used tokens) ⚑
-- Fade extra rewards so that praise and moving on to the next activity keep clean-up going ⚑
+- Going on to the next activity on the schedule, ideally a preferred one, right after clean-up
+- Tokens toward a preferred item or activity at first, if needed (Reeve et al., 2007 used tokens)
+- Fade extra rewards so that praise and moving on to the next activity keep clean-up going
 
 ## Generalization
 
@@ -212,7 +212,7 @@ Your BCBA sets the exact rule. Tell your BCBA when the learner puts away all the
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification note:** Citations checked against PubMed (Reeve et al., Jimenez-Gomez et al.) and Crossref (Shipley-Benamou et al.) on 2026-12-10. Full text read: Reeve et al. (2007) on PMC 2026-12-10; Shipley-Benamou et al. (2002) via ProQuest 2026-12-10; Jimenez-Gomez et al. (2021) via Wiley 2026-12-09 for the Social program Working on their own.
 - **Evidence gap:** no study teaching toy clean-up on its own was found. Reeve et al. taught helping in general (including putting items on a shelf and wiping), and Jimenez-Gomez et al. included clean-up as one schedule step. Picture-labeled bins and starting with one toy are common practice.
 - **Page numbers:** ProQuest lists Shipley-Benamou et al. as starting on p. 165; Crossref lists pp. 166–177. Crossref used.

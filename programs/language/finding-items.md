@@ -17,20 +17,20 @@ summary: Teaches the learner to touch or hand over the item or picture an adult 
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Matches identical pictures (see Matching)
-- Copies some single words, or approximations ⚑
+- "Helpful, not required: copies some single words, or approximations"
 - Sits and looks at a small group of pictures
 materials:
 - Pictures or objects (at least 3 per teaching set), with copies to use as matching prompts
 - Pre-planned arrays so the correct item rotates evenly through left, middle and right
 - Preferred items for reinforcement
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: at least 8 of 9 (89%) unprompted correct for 2 sessions in a row on a 3-item set (Fisher et al., 2019)."
+masteryCriteria: "Set by the supervising BCBA for each learner: at least 8 of 9 (89%) unprompted correct for 2 sessions in a row on a 3-item set (Fisher et al., 2019)."
 targets:
 - Common objects and foods
 - Familiar people (photos)
 - Body parts (see also Naming Body Parts)
 - Animals, toys, clothing
-- Items in books and in the room ⚑
+- Items in books and in the room
 sources:
 - authors: Fisher, W. W., Retzlaff, B. J., Akers, J. S., DeSouza, A. A., Kaminski, A. J., & Machado, M. A.
   year: 2019
@@ -46,9 +46,9 @@ sources:
   role: Primary study
   design: single-case experimental design
   participants: 4
-  ages: "unconfirmed"
+  ages: "3–5 years"
   population: "autism"
-  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
+  evidenceNote: "Concurrent multiple baseline design across target sets (confirmed from the full text)."
   summary: Four young children with autism who could not yet pick pictures by name learned to do so with a package. Three pictures were shown and their positions rotated, and the child repeated the spoken word before choosing. A matching picture was held up as the prompt, with a delay that grew from 0 to 20 s. After an error, the trial was repeated until the child answered without help. All children learned every target, though three needed small changes (requiring a scan of the pictures, fixing a middle-position bias, or saying two similar words more distinctly). Two children also began naming most of the pictures without being taught.
 - authors: Grow, L., & LeBlanc, L.
   year: 2013
@@ -68,9 +68,10 @@ sources:
   population: "practice recommendations for teaching listener skills"
   summary: A practice paper that draws on the research to give five recommendations for teaching listener skills. Make sure the learner is attending to the instruction and the materials. Remove accidental cues such as glances, hand position and voice tone. Teach several targets mixed together from the start (not one at a time), use short instructions, rotate positions evenly, and pick wrong choices that differ in the key feature. Choose a prompt that can be faded, and give better rewards for unprompted answers. Finally, check for and fix faulty stimulus control (such as position bias or answering before the instruction ends).
 release: launch
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-13
+reviewedContentHash: "0e4cb04ffb6e029b"
 version: "0.1"
 ---
 
@@ -82,8 +83,8 @@ The learner will touch, point to or give the item or picture an adult names, fro
 
 ## When not to use this
 
-- The learner cannot yet match identical pictures; teach Matching first ⚑.
-- The learner has vision difficulties that have not been checked ⚑.
+- The learner cannot yet match identical pictures; teach Matching first.
+- The learner has vision difficulties that have not been checked.
 
 ## Teaching procedure
 
@@ -113,7 +114,7 @@ Matching-picture prompt with a growing delay (Fisher et al., 2019):
 ## Assent and stopping
 
 {{default:assent-core}}
-- Keep the picture group small at first so the task does not become frustrating ⚑.
+- Keep the picture group small at first so the task does not become frustrating.
 
 ## Reinforcement
 
@@ -122,9 +123,9 @@ Matching-picture prompt with a growing delay (Fisher et al., 2019):
 
 ## Generalization
 
-- Different pictures and real objects for the same word ⚑
+- Different pictures and real objects for the same word
 - Different adults; test with someone new to rule out accidental cues (Grow & LeBlanc, 2013)
-- Larger groups and items around the room ("Get your shoes") ⚑
+- Larger groups and items around the room ("Get your shoes")
 - Maintenance probes about once a week (Fisher et al., 2019)
 
 ## Simplified protocol
@@ -177,6 +178,6 @@ Your BCBA sets the exact rule. Tell your BCBA when the learner gets 8 of 9 right
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - Fisher et al. (2019) studied learners who had not yet learned any items by name but could copy words and match pictures; they recommend teaching those two skills first.

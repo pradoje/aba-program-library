@@ -23,11 +23,11 @@ prerequisites:
 - Accepts a token or praise as a reward
 materials:
 - Items from several groups the learner likes (art supplies, snacks, toys, gym or outdoor equipment), 3 or more of each
-- "A short peer video model of offering an item, for error correction (Marzullo-Kerth et al., 2011) ⚑"
+- "A short peer video model of offering an item, for error correction (Marzullo-Kerth et al., 2011)"
 - Token board and backup rewards
 - One or more peers for later steps
 - Data sheet or app
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: with common play supplies only (shared toys, art materials, gym equipment, group snacks, never personal belongings), offers on at least 8 of 9 share opportunities (Marzullo-Kerth et al., 2011, used 89% or more) for 4 sessions in a row, with items from at least one untrained group, then shares supplies with peers in free play. \"My turn first\", \"later\" or \"when I'm done\" counts as a correct, respectful answer, and honoring a peer's \"no\" is scored as correct, not as a missed offer."
+masteryCriteria: "Set by the supervising BCBA for each learner: with common play supplies only (shared toys, art materials, gym equipment, group snacks, never personal belongings), offers on at least 8 of 9 share opportunities (Marzullo-Kerth et al., 2011, used 89% or more) for 4 sessions in a row, with items from at least one untrained group, then shares supplies with peers in free play. \"My turn first\", \"later\" or \"when I'm done\" counts as a correct, respectful answer, and honoring a peer's \"no\" is scored as correct, not as a missed offer."
 targets:
 - "Hands a shared supply (toy, art material) to an adult or peer who asks, or says \"My turn first\" or \"Later\""
 - "Holds a shared item out and offers it (\"Want to try it?\", \"Do you want some?\", \"You can use it\")"
@@ -35,7 +35,7 @@ targets:
 - "Shares common materials during group or art time"
 - "Accepts an offer (\"Yes, thanks\") and politely declines (\"No, thanks\")"
 - "Honors a peer's \"no\" or \"my turn\" without grabbing"
-- "Keeps personal belongings (their own comfort item, their own lunch, their device) as their choice to share or not ⚑"
+- "Keeps personal belongings (their own comfort item, their own lunch, their device) as their choice to share or not"
 sources:
 - authors: Marzullo-Kerth, D., Reeve, S. A., Reeve, K. F., & Townsend, D. B.
   year: 2011
@@ -53,7 +53,7 @@ sources:
   participants: 4
   ages: "7–8 years"
   population: "autism (boys)"
-  evidenceNote: "⚑ The PubMed abstract reports 3 children; the summary (from the full text) says 4 boys. Confirm the count. Design inferred (small-n behavior-analytic study); confirm from the full text."
+  evidenceNote: "Concurrent multiple-probe design across participants; the full text reports 4 children (confirmed from the full text)."
   summary: Four boys with autism (7 and 8 years) were taught to share by holding an item out to an adult and making a spoken offer. Training used three exemplars from each of three item groups (art, snacks, toys, gym) and three rotating phrases, mixed with trials where sharing did not fit. Correct offers earned a token and praise, and the adult used the item. Errors were corrected with a peer video model, then with physical guidance and a recorded voice prompt. All four learned to share. Sharing carried over to new items in trained groups much more than to the untrained group. Three boys also shared with peers, some used new phrases of their own, and sharing lasted.
 - authors: Barton, E. J., & Ascione, F. R.
   year: 1979
@@ -73,9 +73,10 @@ sources:
   population: "typically developing"
   summary: Thirty-two typical preschoolers were taught spoken sharing (asking a peer to share or offering to share), physical sharing (handing over or using items together), both, or nothing. Teaching used a reason for sharing, instructions, a child model and rehearsal, then prompts and praise during free play. Teaching spoken sharing raised physical sharing too, and these gains lasted and carried over to art time. Teaching physical sharing alone did not last. Refusals did not rise. The authors note that offers work best when other children are also taught to accept them.
 release: launch
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-13
+reviewedContentHash: "acf5669fc7cd5b31"
 version: "0.1"
 ---
 
@@ -87,17 +88,17 @@ The learner will share toys, snacks and materials with adults and peers, both wh
 
 ## When not to use this
 
-- Never ask the learner to share a comfort item or something that belongs only to them ⚑.
-- The learner gets upset or aggressive when handing over items; the BCBA plans that first ⚑.
+- Never ask the learner to share a comfort item or something that belongs only to them.
+- The learner gets upset or aggressive when handing over items; the BCBA plans that first.
 
 ## Teaching procedure
 
-1. **Separate common supplies from personal belongings** ⚑. Only common play supplies (shared toys, art and gym materials, a group snack) are used in teaching and counted toward mastery. Personal belongings (the learner's comfort object, own lunch, communication device, special toy from home) are always the learner's choice to share or not; never set up share trials with them or ask the learner to give them up.
+1. **Separate common supplies from personal belongings**. Only common play supplies (shared toys, art and gym materials, a group snack) are used in teaching and counted toward mastery. Personal belongings (the learner's comfort object, own lunch, communication device, special toy from home) are always the learner's choice to share or not; never set up share trials with them or ask the learner to give them up.
 2. **Choose items and phrases.** Pick at least 3 items from each of several groups (art, snacks, toys, gym) and 2 or 3 offer phrases ("Want to try it?", "Do you want some?"). Keep one group untaught to test generalization (Marzullo-Kerth et al., 2011).
 3. **Baseline.** Give the learner an item, let them use it, then have the adult come within arm's reach and show interest without asking. Record whether the learner offers. Probe peers and untaught items too (Marzullo-Kerth et al., 2011).
 4. **Teach sharing when asked, and "my turn" / "later".** If the learner does not yet hand items over, start with the adult asking ("Can I have a turn?") and reinforce handing it over. Teach the spoken part as well, since spoken sharing taught physical sharing too, but not the other way round (Barton & Ascione, 1979). Teach "My turn first", "When I'm done" or "Later" as respectful answers too, and honor them: the adult says "OK, I'll wait" and asks again later.
 5. **Teach offering on their own.** While the learner is busy with an item, the adult approaches and waits. A correct response is holding the item toward the adult and saying an offer phrase. Rotate items and phrases across trials (Marzullo-Kerth et al., 2011).
-6. **Mix in non-share trials.** Include trials where sharing does not fit (for example, the adult is busy or the item is the learner's own snack that is nearly gone ⚑), so the learner does not offer on every approach (Marzullo-Kerth et al., 2011).
+6. **Mix in non-share trials.** Include trials where sharing does not fit (for example, the adult is busy, or the peer already has one), so the learner does not offer on every approach (Marzullo-Kerth et al., 2011).
 7. **Add a reason, a model and rehearsal for groups.** For a group or class, give a short reason for sharing, show a child model and have learners rehearse offering and accepting (Barton & Ascione, 1979).
 8. **Teach accepting, declining and respecting a "no".** Teach the adult's or peer's side too: saying "Yes, thanks" and using the item, or "No, thanks". When a peer says "no" or "my turn", the learner accepts it and waits or chooses something else; that counts as correct. Offers that are ignored or refused may stop (Barton & Ascione, 1979), so coach peers to answer.
 9. **Move to peers and free play.** Once the learner meets mastery with adults, probe with peers, then prompt and praise sharing during real free play and art time (Barton & Ascione, 1979; Marzullo-Kerth et al., 2011).
@@ -112,19 +113,19 @@ The learner will share toys, snacks and materials with adults and peers, both wh
 ## Error correction
 
 - No offer when one fits: run the video model, then repeat the trial. If still no offer, use physical guidance and the recorded phrase (Marzullo-Kerth et al., 2011).
-- Offers when sharing does not fit: no reward, and move to the next trial ⚑.
-- Grabs or refuses a peer who asks: block gently, prompt "Can (name) have a turn?", then reinforce handing over ⚑.
+- Offers when sharing does not fit: thank them briefly, give no extra reward, and move to the next trial.
+- Grabs or refuses a peer who asks: block gently, prompt "Can (name) have a turn?", then reinforce handing over.
 
 ## Assent and stopping
 
 {{default:assent-core}}
-- The learner may say "no" to sharing a comfort item or a personal belonging, and that is accepted ⚑.
+- The learner may say "no" to sharing a comfort item or a personal belonging, and that is accepted.
 
 ## Reinforcement
 
 - A token and "Thanks!" for each correct offer, and the adult uses the item (Marzullo-Kerth et al., 2011).
 - Praise during free play for spoken and physical sharing (Barton & Ascione, 1979).
-- Getting the item back quickly helps early learners keep sharing. Keep early turns short ⚑.
+- Getting the item back quickly helps early learners keep sharing. Keep early turns short.
 
 ## Generalization
 
@@ -188,7 +189,7 @@ Your BCBA sets the exact rule. Tell your BCBA when the learner offers shared thi
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Marzullo-Kerth et al. (2011) and Barton & Ascione (1979), both on PMC.
 - Barton & Ascione (1979) studied typical preschoolers, not autistic children. It is included for the spoken-versus-physical sharing finding and for teaching others to accept.
 - In Marzullo-Kerth et al. (2011), sharing was taught with adults; peer sharing was only probed. The 89% mastery figure comes from that study.

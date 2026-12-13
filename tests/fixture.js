@@ -42,6 +42,8 @@ export function makeFixture(slugs, { release = "launch" } = {}) {
     for (const f of readdirSync(dir)) if (!slugs.includes(f.replace(/\.md$/, ""))) rmSync(join(dir, f));
   }
   if (release) for (const slug of slugs) setRelease(root, slug, release);
+  // Fixtures start every program as a draft, whatever its real review state.
+  for (const slug of slugs) resetToDraft(root, slug);
   return root;
 }
 
@@ -82,6 +84,17 @@ export function approveDefaultsSynthetic(root) {
     .replace(/^approvedBy: .*$/m, `approvedBy: "${TEST_REVIEWER}"`)
     .replace(/^approvedDate: .*$/m, "approvedDate: 2000-01-01");
   text = text.replace(/^approvedContentHash: .*\n/m, "").replace(/^(approvedDate: .*)$/m, `$1\napprovedContentHash: "${defaultsContentHash(data)}"`);
+  writeFileSync(f, text);
+}
+
+/// Resets a fixture program to an unreviewed draft. Never touches the real file.
+export function resetToDraft(root, slug) {
+  const f = programPath(root, slug);
+  const text = readFileSync(f, "utf8")
+    .replace(/^status: reviewed$/m, "status: draft")
+    .replace(/^reviewedBy: .*$/m, "reviewedBy: pending")
+    .replace(/^reviewedDate: .*$/m, "reviewedDate: pending")
+    .replace(/^reviewedContentHash: .*\n/m, "");
   writeFileSync(f, text);
 }
 

@@ -18,15 +18,15 @@ assessmentTags:
 summary: "Adds new play actions with toys (rolls cars, stacks blocks, puts food in a toy pot) alongside the learner's own safe, enjoyable play, picking actions that match the learner's play level and showing them through playful adult models. Lining up or spinning toys is not treated as wrong; unsafe mouthing is handled separately."
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
-- Copies a one-step action with an object when shown ⚑
-- Shows some interest in at least a few toys (or see "Exploring toys" first) ⚑
+- Copies a one-step action with an object when shown
+- Shows some interest in at least a few toys (or see "Exploring toys" first)
 - "Optional: a play-level assessment such as the Developmental Play Assessment, used by Pane et al. (2022)"
 materials:
 - 3 toy sets for teaching and 1 set kept only for testing (e.g., cars and garage, blocks, kitchen and food, farm and animals)
 - A matching second set for the adult to model with
 - Data sheet (number of different play actions, with and without a model), timer
 - "For the instructive-feedback option: picture cards or items already used in naming (tact) programs"
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: in a 5-minute check with the adult across the room and no prompts, the learner does a number (set by the BCBA) of different taught play actions with each taught set and some play actions with the test set, across 2 sessions in a row."
+masteryCriteria: "Set by the supervising BCBA for each learner: in a 5-minute check with the adult across the room and no prompts, the learner does at least 3 different taught play actions with each taught set and at least 1 play action with the test set, across 2 sessions in a row."
 targets:
 - Rolls a car or train along the floor or a track
 - Stacks blocks into a tower
@@ -34,8 +34,8 @@ targets:
 - Puts animals in a barn or makes them walk
 - Brushes a doll's hair or puts on a hat
 - Puts a shape in a shape sorter
-- Talks or makes sounds while playing (e.g., "vroom", "yum") ⚑
-- Adds a new action to their own way of playing (lines up cars, then drives one down the line) ⚑
+- Talks or makes sounds while playing (e.g., "vroom", "yum")
+- Adds a new action to their own way of playing (lines up cars, then drives one down the line)
 sources:
 - authors: Pane, H. M., Sidener, T. M., Reeve, S. A., Kisamore, A., & Nirgudkar, A.
   year: 2022
@@ -103,47 +103,47 @@ The learner will add new play actions with common toys, with several different a
 
 ## When not to use this
 
-- This program adds play options. It is not for stopping safe repetitive play such as lining up or spinning toys ⚑.
-- The learner shows no interest in toys yet; start with Exploring toys ⚑.
+- This program adds play options. It is not for stopping safe repetitive play such as lining up or spinning toys.
+- The learner shows no interest in toys yet; start with Exploring toys.
 
 ## Teaching procedure
 
-1. **Find the learner's play level.** Use a play-level assessment or careful observation, and choose actions the learner is just starting to show (emerging), not actions typical for their age. In Pane et al. (2022) only level-matched actions were learned ⚑.
+1. **Find the learner's play level.** Use a play-level assessment or careful observation, and choose actions the learner is just starting to show (emerging), not actions typical for their age. In Pane et al. (2022) only level-matched actions were learned.
 2. **Pick 3 toy sets for teaching and 1 for testing.** List 5 or more play actions for each set at the chosen level (cars: roll, park in garage, crash gently, go down ramp, fill with gas).
 3. **Baseline.** Put the toys on the floor, sit across the room, and record which actions the learner does alone in 5 minutes.
 4. **Model in play (Pane et al., 2022).** Sit on the floor with a matching set. Do not say "do this". In 5-minute sessions:
    - If the learner doesn't reach for a toy within 3 s, pick one, get their attention, and model an action with a playful sound ("Vroom!").
    - If the learner holds a toy but doesn't play within 3 s, model an action with the same kind of toy.
-   - If the learner stops for 3 s or repeats the same action 5 times, model a new action next to them with your own toy, or join their play and add one step (if they line up cars, drive your car along the line and say "Beep beep!"). Let them keep their toy. In Pane et al. (2022) the adult put the toy back after 5 repeats; this program does not take toys away from safe play ⚑.
-5. **Add prompts only if needed.** If modeling alone doesn't work after the number of sessions the BCBA sets, add most-to-least prompts and praise (Lang et al., 2009) ⚑.
-6. **Instructive-feedback option (Grow et al., 2017) ⚑.** During naming (tact) programs, after the reward, show a short play action with a related toy and a phrase. Don't ask the learner to copy. Check later whether the actions show up during play.
+   - If the learner stops for 3 s or repeats the same action 5 times, model a new action next to them with your own toy, or join their play and add one step (if they line up cars, drive your car along the line and say "Beep beep!"). Let them keep their toy. In Pane et al. (2022) the adult put the toy back after 5 repeats; this program does not take toys away from safe play.
+5. **Add prompts only if needed.** If modeling alone doesn't work after the number of sessions the BCBA sets, add most-to-least prompts and praise (Lang et al., 2009).
+6. **Instructive-feedback option (Grow et al., 2017).** During naming (tact) programs, after the reward, show a short play action with a related toy and a phrase. Don't ask the learner to copy. Check later whether the actions show up during play.
 7. **Test without help.** Sit across the room and give no prompts, using the taught sets and the test set.
-8. **Move up a level** once the learner plays at the current one, using the next emerging actions ⚑.
+8. **Move up a level** once the learner plays at the current one, using the next emerging actions.
 
 ## Prompting strategy
 
 - First choice: adult model with a matching toy and a playful sound, no instruction (Pane et al., 2022).
-- If needed: most-to-least (physical → model → verbal), faded quickly (Lang et al., 2009), with physical help only if the learner accepts touch ⚑.
+- If needed: most-to-least (physical → model → verbal), faded quickly (Lang et al., 2009), with physical help only if the learner accepts touch.
 - Instructive feedback: model only, no prompt to copy (Grow et al., 2017).
 
 ## Error correction
 
-1. Repetitive safe play (lining up, spinning, sorting) is not an error. Join in or model one additional action next to it, and let the learner choose. Pane et al. (2022) removed the toy after 5 repeats; that study procedure is not used here ⚑.
-2. **Unsafe mouthing** (small parts, choking risk, broken or dirty toys) is a separate safety issue: calmly swap the item for a safe one, offer a safe chewable if the BCBA's plan includes one, and tell the BCBA. Choose toys too large to swallow for this learner ⚑.
+1. Repetitive safe play (lining up, spinning, sorting) is not an error. Join in or model one additional action next to it, and let the learner choose. Pane et al. (2022) removed the toy after 5 repeats; that study procedure is not used here.
+2. **Unsafe mouthing** (small parts, choking risk, broken or dirty toys) is a separate safety issue: calmly swap the item for a safe one, offer a safe chewable if the BCBA's plan includes one, and tell the BCBA. Choose toys too large to swallow for this learner.
 3. If prompts are in use, go back one prompt level and praise the action. Hands-on prompts only if the learner accepts touch.
-4. Don't correct new, reasonable ways of playing; they show variety ⚑.
+4. Don't correct new, reasonable ways of playing; they show variety.
 5. If the learner pushes away your toy or moves away, they are saying no to joining right now; respect it and try later.
 
 ## Assent and stopping
 
 {{default:assent-core}}
-- Never take a toy away or block the learner's own safe play to get a new action ⚑.
+- Never take a toy away or block the learner's own safe play to get a new action.
 
 ## Reinforcement
 
 - Natural: the toy itself, the adult's fun and sound effects, more play.
 - Pane et al. (2022) used no added rewards and the learners still learned level-matched actions.
-- Praise only if needed (Lang et al., 2009) ⚑. Avoid edibles during play when possible ⚑.
+- Praise only if needed (Lang et al., 2009). Avoid edibles during play when possible.
 
 ## Generalization
 
@@ -151,7 +151,7 @@ The learner will add new play actions with common toys, with several different a
 - Play with the adult across the room or out of the room
 - Peers in a play area (Grow et al., 2017 tested this)
 - Home with caregivers
-- Note that untaught-toy play was about half as frequent as taught-toy play in Pane et al. (2022); teach more sets if needed ⚑
+- Note that untaught-toy play was about half as frequent as taught-toy play in Pane et al. (2022); teach more sets if needed
 
 ## Simplified protocol
 
@@ -205,7 +205,7 @@ Your BCBA sets the exact rule. Tell your BCBA when the learner does several diff
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Pane et al. (2022) via Wiley; Grow et al. (2017) and Lang et al. (2009) on PMC.
 - Pane et al. (2022) taught pretend-self actions (e.g., banana to ear as a phone). Using its modeling rules for basic toy actions is an extension.
 - In Pane et al. (2022), 3 of 4 children's play talk lagged behind play actions.

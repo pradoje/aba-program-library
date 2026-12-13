@@ -17,24 +17,24 @@ assessmentTags:
 summary: Teaches the learner to use a picture, photo or device schedule to move through a daily routine (such as getting ready in the morning or after-school chores and play) on their own, using graduated guidance from behind with no spoken prompts, then fading the adult away.
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
-- Matches a photo or picture to the real object or place ⚑
-- Can do each activity on the schedule alone, or is learning it in another program (for example, Toothbrushing, Getting dressed, Simple chores) ⚑
+- Matches a photo or picture to the real object or place
+- Can do each activity on the schedule alone, or is learning it in another program (for example, Toothbrushing, Getting dressed, Simple chores)
 - Turns pages or taps a screen
 materials:
-- 'Schedule: a binder with one photo or picture per page, a strip on the wall, a tablet app or a watch that shows a picture for each activity ⚑'
+- 'Schedule: a binder with one photo or picture per page, a strip on the wall, a tablet app or a watch that shows a picture for each activity'
 - Materials for each activity, kept where the learner can find them
-- 'Optional: a picture of a preferred activity or reward at the end of the schedule ⚑'
+- 'Optional: a picture of a preferred activity or reward at the end of the schedule'
 - Timer, if activities have a set length
 - Data sheet (on-schedule and on-task, steps done without help), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: the learner moves through the whole schedule with no prompts, on task and on schedule for at least 80% of the time, for 5 consecutive sessions (MacDuff et al., 1993 used 80% across 5 sessions), and keeps doing so when the order is changed or a new picture is added."
+masteryCriteria: "Set by the supervising BCBA for each learner: the learner moves through the whole schedule with no prompts, on task and on schedule for at least 80% of the time, for 5 consecutive sessions (MacDuff et al., 1993 used 80% across 5 sessions), and keeps doing so when the order is changed or a new picture is added."
 targets:
 - Follow a 2–3 picture schedule for a short routine with an adult nearby
-- Follow a morning routine schedule (toilet, wash, dress, breakfast, brush teeth, backpack) ⚑
+- Follow a morning routine schedule (toilet, wash, dress, breakfast, brush teeth, backpack)
 - Follow an after-school schedule that mixes chores, homework and play
 - Keep following the schedule when the order changes or a new picture is added
-- Follow the schedule with no adult in the room ⚑
-- Check a schedule on a watch or phone instead of a binder ⚑
+- Follow the schedule with no adult in the room
+- Check a schedule on a watch or phone instead of a binder
 sources:
 - authors: MacDuff, G. S., Krantz, P. J., & McClannahan, L. E.
   year: 1993
@@ -123,48 +123,48 @@ The learner will use a picture or device schedule to complete a daily routine of
 
 ## When not to use this
 
-- The learner cannot yet do the activities on the schedule, and is not learning them elsewhere ⚑.
-- The schedule is used to push through activities the learner is upset by; ask the BCBA to change the activity first ⚑.
+- The learner cannot yet do the activities on the schedule, and is not learning them elsewhere.
+- The schedule is used to push through activities the learner is upset by; ask the BCBA to change the activity first.
 
 ## Teaching procedure
 
-1. **Choose the routine with the family** ⚑, such as getting ready in the morning or after-school time. Make sure the learner can already do each activity, or teach it first in its own program.
-2. **Make the schedule** ⚑. One photo or picture per page (binder) or per slot (strip, tablet or watch), in the order of the routine. Start with 2–3 activities and add more over time. A preferred activity can be the last picture ⚑.
+1. **Choose the routine with the family**, such as getting ready in the morning or after-school time. Make sure the learner can already do each activity, or teach it first in its own program.
+2. **Make the schedule**. One photo or picture per page (binder) or per slot (strip, tablet or watch), in the order of the routine. Start with 2–3 activities and add more over time. A preferred activity can be the last picture.
 3. **Baseline.** Give one instruction ("Check your schedule" or "Time for your morning routine") and record, without prompting, whether the learner opens the schedule, looks at the picture, gets the materials, does the activity, puts it away and goes to the next picture.
 4. **Start with orientation and an agreed cue.** Before teaching, sit or stand where the learner can see you and the schedule. Show the schedule, go through the pictures together, and say what each one means. Agree on the cue that starts the routine ("Check your schedule", a tap on the book, or a timer) and on how the learner can ask for help or a break (a word, sign, help card or device message). Honor those requests whenever they are made.
-5. **Teach with the least help that works, starting with modeling or pointing** ⚑. After the cue, wait; if the learner does not start, point to the picture, then model the step on your own (open the schedule, point to the picture, get the materials). Use hand guidance only if the learner accepts it and less help has not worked, and stop at once if they pull away. Keep spoken prompts few, so the schedule, not your words, becomes the cue. MacDuff et al. (1993) instead used silent graduated guidance from behind the learner from the start; that is the study procedure, described in Sources, not the default here.
-6. **Fade your help** (adapted from MacDuff et al., 1993): from modeling or pointing (or, where used, hand guidance) to a light gesture, then standing close, then farther away, then out of the room ⚑. Move to the next level once the learner stays on schedule at the current one.
+5. **Teach with the least help that works, starting with modeling or pointing**. After the cue, wait; if the learner does not start, point to the picture, then model the step on your own (open the schedule, point to the picture, get the materials). Use hand guidance only if the learner accepts it and less help has not worked, and stop at once if they pull away. Keep spoken prompts few, so the schedule, not your words, becomes the cue. MacDuff et al. (1993) instead used silent graduated guidance from behind the learner from the start; that is the study procedure, described in Sources, not the default here.
+6. **Fade your help** (adapted from MacDuff et al., 1993): from modeling or pointing (or, where used, hand guidance) to a light gesture, then standing close, then farther away, then out of the room. Move to the next level once the learner stays on schedule at the current one.
 7. **Record which steps the schedule alone supports.** For each step (open schedule, look at picture, get materials, do activity, put away, go to next), record whether the learner did it with the schedule only, or which help they needed. This shows which steps the pictures carry and which still depend on an adult.
-8. **Keep spoken reminders to one** ⚑. If the learner wanders off or stops, restate the first instruction once ("Check your schedule") or guide silently back to the schedule (Jimenez-Gomez et al., 2021).
+8. **Keep spoken reminders to one**. If the learner wanders off or stops, restate the first instruction once ("Check your schedule") or guide silently back to the schedule (Jimenez-Gomez et al., 2021).
 9. **Test flexibility.** Once the learner follows the schedule alone, change the order of the pictures and swap in new activities; if they follow the new order, the pictures are guiding them (MacDuff et al., 1993).
-10. **Move to a more portable or typical format when ready** ⚑: a smaller book, a phone or tablet app, or a watch that shows the next activity and vibrates (Jimenez-Gomez et al., 2021).
+10. **Move to a more portable or typical format when ready**: a smaller book, a phone or tablet app, or a watch that shows the next activity and vibrates (Jimenez-Gomez et al., 2021).
 11. **Use the schedule every day** in the real routine and coach caregivers to use the same steps.
-12. **Review data weekly** and add activities, change the format or fade the adult further ⚑.
+12. **Review data weekly** and add activities, change the format or fade the adult further.
 
 ## Prompting strategy
 
 - **Least help first:** pointing to the picture or modeling the step, then (only if accepted and needed) light hand guidance, faded to standing close and then distance. MacDuff et al. (1993) used silent guidance from behind, faded to shadowing and then distance.
 - **Visual prompts from the schedule itself**, not adult reminders; repeated spoken reminders may become the learner's cue to move and add chances for adult attention (Jimenez-Gomez et al., 2021).
-- If a single activity is not yet learned, teach it separately, for example with a short video (Shipley-Benamou et al., 2002) ⚑.
+- If a single activity is not yet learned, teach it separately, for example with a short video (Shipley-Benamou et al., 2002).
 
 ## Error correction
 
 1. **Skips a picture or goes out of order:** point to the schedule and the missed picture.
 2. **Stops or wanders off:** restate the opening instruction once, or point back to the schedule (Jimenez-Gomez et al., 2021). If the learner asks for help or a break, give it; that is not an error.
-3. **Can't do an activity:** take that activity off the schedule for now and teach it in its own program ⚑.
-4. **Problem behavior at a certain activity:** tell the BCBA; consider moving a preferred activity right after it ⚑.
+3. **Can't do an activity:** take that activity off the schedule for now and teach it in its own program.
+4. **Problem behavior at a certain activity:** tell the BCBA; consider moving a preferred activity right after it.
 
 ## Assent and stopping
 
 {{default:assent-core}}
-- Asking for help or a break is always allowed and is not an error (see Error correction) ⚑.
+- Asking for help or a break is always allowed and is not an error (see Error correction).
 
 ## Reinforcement
 
 - Praise at the end of the schedule ("You did your whole morning routine!") (Jimenez-Gomez et al., 2021 used praise at the end only)
-- A preferred activity as the last picture on the schedule ⚑
-- Tokens or praise during the routine at first, faded as the learner gets independent ⚑
-- Avoid praising during guidance so that the schedule, not your attention, guides the learner ⚑
+- A preferred activity as the last picture on the schedule
+- Tokens or praise during the routine at first, faded as the learner gets independent
+- Avoid praising during guidance so that the schedule, not your attention, guides the learner
 
 ## Generalization
 
@@ -172,7 +172,7 @@ The learner will use a picture or device schedule to complete a daily routine of
 - Different routines (morning, after school, bedtime, weekend chores)
 - Home, school and clinic
 - Different schedule formats (binder, strip, tablet, watch)
-- No adult in the room ⚑
+- No adult in the room
 - {{default:maintenance-probes}}
 
 ## Simplified protocol
@@ -215,7 +215,7 @@ The learner uses a picture schedule (or a tablet or watch) to do a routine, like
 
 - Praise when the whole schedule is done
 - The favorite activity at the end of the schedule
-- Keep praise for the end; let the pictures do the work ⚑
+- Keep praise for the end; let the pictures do the work
 
 ### When it's learned
 
@@ -225,7 +225,7 @@ Your BCBA sets the exact rule. Tell your BCBA when the learner follows the whole
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification note:** Citations checked against PubMed (MacDuff et al., Jimenez-Gomez et al.) and Crossref (Shipley-Benamou et al.) on 2026-12-10. Full text read: MacDuff et al. (1993) on PMC 2026-12-08 (for Playing independently with activity schedules); Jimenez-Gomez et al. (2021) via Wiley 2026-12-09 (for Working on their own); Shipley-Benamou et al. (2002) via ProQuest 2026-12-10.
 - **Overlap:** this program uses the same method as Play › Playing independently with activity schedules, applied to daily routines and chores. Consider cross-linking the two.
 - **Population:** MacDuff et al. worked with boys aged 9–14 in a group home with leisure and homework activities, not self-care routines. Jimenez-Gomez et al. tested the morning routine only with typically developing children. Use for self-care routines with autistic learners extrapolates.

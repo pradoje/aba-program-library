@@ -18,20 +18,20 @@ disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Copies some sounds and syllables (see "Early sounds and babbling")
 - Attends to an adult's voice for a few seconds
-- Copies simple actions ⚑
+- Copies simple actions
 materials:
 - A probe list of common words (for example 20 two-syllable words)
 - Lists of target words and words the learner already says clearly
 - Tokens or preferred items
 - Optional sound-matching app or recorded sounds (for step 8)
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner, with a speech-language pathologist where intelligibility is the goal. Draft suggestion pending review: each target word repeated at the learner's defined target form (the achievable approximation written for that word, for example \"tah\" for \"stop\" at first, then \"top\", then \"stop\") on at least 8 of 10 trials (Aravamudhan & Awasthi, 2020, used 8 of 10 for clear repeats), and untrained words from the same set repeated at their target form in probes."
+masteryCriteria: "Set by the supervising BCBA for each learner, with a speech-language pathologist where intelligibility is the goal: each target word repeated at the learner's defined target form (the achievable approximation written for that word, for example \"tah\" for \"stop\" at first, then \"top\", then \"stop\") on at least 8 of 10 trials (Aravamudhan & Awasthi, 2020, used 8 of 10 for clear repeats), and untrained words from the same set repeated at their target form in probes."
 targets:
 - One-syllable words
 - Two-syllable words
 - Words with hard sounds or blends (st, sp, sm)
-- Two-word phrases ⚑
-- Three-word phrases ⚑
+- Two-word phrases
+- Three-word phrases
 sources:
 - authors: Aravamudhan, S., & Awasthi, S.
   year: 2020
@@ -79,9 +79,10 @@ sources:
   population: "not applicable (guidance page, not a study)"
   summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
 release: launch
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-13
+reviewedContentHash: "cbe5fabbb124bd4a"
 version: "0.1"
 ---
 
@@ -93,22 +94,22 @@ The learner will repeat words, and then short phrases, clearly and right after a
 
 ## When not to use this
 
-- The learner has a speech-sound or motor-speech difficulty that has not been assessed; involve a speech-language pathologist first ⚑.
-- The learner communicates well with sign, pictures or a device and repeating words is not part of their plan ⚑.
+- The learner has a speech-sound or motor-speech difficulty that has not been assessed; involve a speech-language pathologist first.
+- The learner communicates well with sign, pictures or a device and repeating words is not part of their plan.
 
 ## Teaching procedure
 
 1. **Probe first.** Say each word on the probe list once and wait 5 seconds. Give no feedback. Score each answer as full (every syllable matches), partial (some syllables match) or incorrect (Sun et al., 2024). Mix in easy tasks and praise for sitting and listening.
-2. **Define the target form with a speech-language pathologist** ⚑. "Clear" means different things to different raters. Where intelligibility is the goal, ask the learner's SLP (or a consulting SLP) to write, for each target word, an achievable approximation that counts as correct now (for example, "top" for "stop" while the /s/ cluster is still developing), and to note any sounds that are not yet expected at the learner's age or that need speech therapy rather than repetition practice. Score against that written form, not against an adult's idea of perfect speech.
+2. **Define the target form with a speech-language pathologist**. "Clear" means different things to different raters. Where intelligibility is the goal, ask the learner's SLP (or a consulting SLP) to write, for each target word, an achievable approximation that counts as correct now (for example, "top" for "stop" while the /s/ cluster is still developing), and to note any sounds that are not yet expected at the learner's age or that need speech therapy rather than repetition practice. Score against that written form, not against an adult's idea of perfect speech.
    **Keep other ways to communicate open.** Speech practice never blocks other communication. The learner's signs, gestures, pictures and speech device stay within reach, and a request made any way during practice is answered right away.
 3. **Pick targets.** Choose a small set of words the learner says partly or unclearly. Group words that share the same hard sound, so you can test whether clear speech spreads to untrained words (Aravamudhan & Awasthi, 2020).
 4. **Teach one word at a time,** mixed in with words the learner already says clearly (Aravamudhan & Awasthi, 2020).
-5. **Model and wait.** Say "Say ___" and the word, then wait a few seconds for the learner to repeat it ⚑.
+5. **Model and wait.** Say "Say ___" and the word, then wait a few seconds for the learner to repeat it.
 6. **Reinforce repeats that meet the target form** right away with praise and a token or preferred item.
 7. **Prompt hard parts** (see Prompting strategy) and fade the prompt as soon as possible.
 8. **Probe untrained words** from the same set after each word is mastered. In Aravamudhan and Awasthi (2020), clear speech spread to untrained words after one or more words were trained.
 9. **If repeats stay unclear even though the learner can make the sounds,** add sound-matching practice: the learner hears a sample and picks which of two buttons makes the same sound. Move from very different sounds to words that differ only slightly (rhymes, then phrases that differ by one word). Move on after 3 correct in a row (Sun et al., 2024).
-10. **Build to phrases.** When single words are clear, model two-word and then three-word phrases ("big ball," "I want juice") ⚑.
+10. **Build to phrases.** When single words are clear, model two-word and then three-word phrases ("big ball," "I want juice").
 
 ## Prompting strategy
 
@@ -125,19 +126,19 @@ Aravamudhan and Awasthi (2020) used:
 ## Assent and stopping
 
 {{default:assent-core}}
-- Accept the learner's best attempt as the plan allows; repeated corrections of the same word can be discouraging ⚑.
+- Accept the learner's best attempt as the plan allows; repeated corrections of the same word can be discouraging.
 
 ## Reinforcement
 
 - Praise and tokens for clear repeats (Aravamudhan & Awasthi, 2020).
 - Let the learner choose what they are working for before starting (Sun et al., 2024).
-- Give the bigger reward for clear, unprompted repeats ⚑.
+- Give the bigger reward for clear, unprompted repeats.
 
 ## Generalization
 
 - Probe untrained words with the same sounds (Aravamudhan & Awasthi, 2020).
 - Check that clear words stay clear when the learner asks for things, names things and answers questions (Aravamudhan & Awasthi, 2020).
-- Different adults and settings; follow-up probes weeks later ⚑.
+- Different adults and settings; follow-up probes weeks later.
 
 ## Simplified protocol
 
@@ -191,7 +192,7 @@ Your BCBA sets the exact rule. Tell your BCBA when each word matches its "counts
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - Aravamudhan and Awasthi (2020) worked with 2 older children (11 and 15) on blends at the start of words. Sun et al. (2024) worked with 5 toddlers; one did not improve, and the authors suggest that learners who just started talking may also need work on making the sounds. Neither study teaches phrases; step 9 is not from these sources.
 - Speech sound work overlaps with speech-language pathology; coordinate with the learner's SLP.
