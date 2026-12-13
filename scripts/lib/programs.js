@@ -6,6 +6,7 @@ import { join, dirname, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 import { load as yamlLoad } from "js-yaml";
 import { loadReviewers, findReviewer } from "./reviewers.js";
+import { evidenceSummary } from "./evidence.js";
 
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), "../..");
 
@@ -89,6 +90,9 @@ export function parseProgram(file) {
   };
 }
 
+/// Adds the build-time card line ("3 studies: 2 single-case, 1 randomized trial, 44 participants").
+const withEvidence = (p) => ({ ...p, evidenceSummary: evidenceSummary(p) });
+
 /// Which programs a build publishes. This is the only place that decides it, so the website,
 /// programs.json and the app's bundled copy always agree.
 ///
@@ -144,7 +148,7 @@ export function loadPrograms({ includeDrafts = false, includeBacklog = false, wi
   const { reviewers } = loadReviewers(ROOT);
   const shown = all
     .filter((p) => isPublished(p, { includeDrafts, includeBacklog }))
-    .map((p) => withReviewer(p, reviewers));
+    .map((p) => withEvidence(withReviewer(p, reviewers)));
   const allSlugs = new Set(all.map((p) => p.slug));
   const publishedSlugs = new Set(shown.map((p) => p.slug));
   return shown

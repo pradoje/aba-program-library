@@ -48,6 +48,10 @@ sources:
   pmcid: PMC2521872
   url: "https://pubmed.ncbi.nlm.nih.gov/18816976/"
   role: Primary study
+  design: single-case experimental design
+  participants: 3
+  ages: "unconfirmed"
+  population: "autism"
   summary: Three children with autism were placed near surprising things in a room (a doll hanging from the ceiling, a scary mask) and taught to point, say a comment such as "Look!" or "Wow!", and look back at the adult. Training used most-to-least physical and gesture prompts plus a spoken model, with the wait before the prompt growing by 2 s from 5 s (to no more than 13 s). The adult answered every bid with an excited comment and play. All three children began making these bids on their own.
 - authors: Craft, M. A., Alber, S. R., & Heward, W. L.
   year: 1998
@@ -61,6 +65,10 @@ sources:
   pmcid: PMC1284130
   url: "https://pubmed.ncbi.nlm.nih.gov/9757582/"
   role: Primary study
+  design: single-case experimental design
+  participants: 4
+  ages: "fourth grade"
+  population: "developmental disabilities"
   summary: Four fourth graders with developmental disabilities had two 20-minute lessons on when, how and how often to get the class teacher's attention during seat work. They were taught to go up when the work was about half done and when it was finished, to wait until the teacher was free and noticed them, and then to say something about their work ("How am I doing?", "Look, I'm all finished!"), two or three times a period. Lessons used modeling, think-aloud, role play (including the teacher ignoring them or saying "wait") and praise, with a reminder and three check boxes on the worksheet each morning and a small prize at the end of the day, later given only some of the time. All four asked for attention more often, got more praise and finished more work.
 - authors: Plavnick, J. B., & Ferreri, S. J.
   year: 2011
@@ -74,6 +82,10 @@ sources:
   pmcid: PMC3251279
   url: "https://pubmed.ncbi.nlm.nih.gov/22219527/"
   role: Primary study
+  design: single-case experimental design
+  participants: 4
+  ages: "4.5–6.5 years"
+  population: "autism"
   summary: Four children with autism (4.5 to 6.5 years) who did not yet talk first had a test of what their gestures were for; for one child the gestures got adult attention. Each child then watched short phone videos of a peer asking an adult for something and getting it, right before the same situation was set up (for attention, the adult sat about a meter away doing paperwork while the child had low-interest toys). Children learned the requests whose videos matched what their gestures were for, and used them in class with new materials, but mostly did not learn the unmatched requests. The child whose gestures were for attention learned picture-exchange requests rather than spoken ones.
 release: launch
 status: draft

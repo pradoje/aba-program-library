@@ -42,6 +42,10 @@ sources:
   pmcid: PMC3680153
   url: "https://pubmed.ncbi.nlm.nih.gov/25729507/"
   role: Review
+  design: narrative review
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "practice recommendations for teaching listener skills"
   summary: A practice paper that draws on the research to give five recommendations for teaching listener skills. Make sure the learner is attending to the instruction and the materials. Remove accidental cues such as glances, hand position and voice tone. Teach several targets mixed together from the start (not one at a time), use short instructions, rotate positions evenly, and pick wrong choices that differ in the key feature. Choose a prompt that can be faded, and give better rewards for unprompted answers. Finally, check for and fix faulty stimulus control (such as position bias or answering before the instruction ends).
 - authors: Wilder, D. A., Ertel, H., & Thomas, R.
   year: 2020
@@ -54,6 +58,11 @@ sources:
   pmid: "32383774"
   url: "https://pubmed.ncbi.nlm.nih.gov/32383774/"
   role: Primary study
+  design: single-case experimental design
+  participants: 2
+  ages: "5 years"
+  population: "autism (boys)"
+  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
   summary: Two 5-year-old boys with autism did not follow a hard direction ("Give me the iPad"). Neither three-step guided compliance (say it, then say and show it, then say it and guide) nor a snack for following the direction worked alone. Combined, giving a snack only when the boy followed the first spoken direction, they worked for both boys. The snack was then thinned to about every third time with no loss of compliance.
 - authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
   year: 2016
@@ -61,6 +70,10 @@ sources:
   journal: American Speech-Language-Hearing Association (web page; first published in Brady et al., 2016, American Journal on Intellectual and Developmental Disabilities)
   url: "https://www.asha.org/NJC/Communication-Bill-of-Rights/"
   role: Guideline
+  design: other
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "not applicable (guidance page, not a study)"
   summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
 release: launch
 status: draft

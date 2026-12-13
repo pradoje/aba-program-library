@@ -46,6 +46,11 @@ sources:
   pmcid: PMC2695327
   url: "https://pubmed.ncbi.nlm.nih.gov/19949510/"
   role: Primary study
+  design: single-case experimental design
+  participants: 3
+  ages: "about 3–7 years"
+  population: "autism (boys)"
+  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
   summary: Three boys with autism (about 3 to 7 years old) were taught to say yes and no in three situations, when offered a food ("Do you want...?"), about a picture ("Is this a dog?") and about a fact ("Does a dog say moo?"). For offers, a "yes" to a food the child did not want was scored as an error and the food stayed close for a few seconds. Teaching used a full spoken model of the answer, then just the first sound, then no help. Learning one item usually spread to other items of the same kind, but learning yes or no in one situation did not spread to the other situations. Each had to be taught, and fact questions needed the most teaching.
 - authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
   year: 2016
@@ -53,6 +58,10 @@ sources:
   journal: American Speech-Language-Hearing Association (web page; first published in Brady et al., 2016, American Journal on Intellectual and Developmental Disabilities)
   url: "https://www.asha.org/NJC/Communication-Bill-of-Rights/"
   role: Guideline
+  design: other
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "not applicable (guidance page, not a study)"
   summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
 release: launch
 status: draft

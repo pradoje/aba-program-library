@@ -45,6 +45,10 @@ sources:
   pmcid: PMC7070137
   url: "https://pubmed.ncbi.nlm.nih.gov/32231978/"
   role: Primary study
+  design: single-case experimental design
+  participants: 2
+  ages: "11 and 15 years"
+  population: "autism with speech sound disorder"
   summary: Two children with autism (11 and 15 years old) were taught to say words starting with sound blends (such as st, sp, sm) clearly by repeating the teacher's model. One word was trained at a time, mixed with words they already said well. Prompts included stretching the hard sound and then fading it, showing lip, tongue and teeth position, and saying the word in parts with a shrinking pause. After a few words were trained, clear speech spread to untrained words with the same blend.
 - authors: Sun, Y., Sun, T., Farrell, C., & Nuzzolo, R.
   year: 2024
@@ -58,6 +62,10 @@ sources:
   pmcid: PMC11219616
   url: "https://pubmed.ncbi.nlm.nih.gov/38966269/"
   role: Primary study
+  design: single-case experimental design
+  participants: 5
+  ages: "27–36 months"
+  population: "toddlers in early intervention for developmental delays"
   summary: Five toddlers (27 to 36 months) whose repeated words were unclear practiced matching sounds on a tablet app, choosing which of two buttons made the same sound, word or phrase as a sample. Steps moved from very different sounds to words that differ only slightly. Each step was mastered after 3 correct in a row. Four of the five toddlers then repeated more of 20 two-syllable words clearly; one toddler who had only just started talking did not improve.
 - authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
   year: 2016
@@ -65,6 +73,10 @@ sources:
   journal: American Speech-Language-Hearing Association (web page; first published in Brady et al., 2016, American Journal on Intellectual and Developmental Disabilities)
   url: "https://www.asha.org/NJC/Communication-Bill-of-Rights/"
   role: Guideline
+  design: other
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "not applicable (guidance page, not a study)"
   summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
 release: launch
 status: draft

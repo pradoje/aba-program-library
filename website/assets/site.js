@@ -34,16 +34,20 @@
     var label = document.getElementById("result-label");
     var empty = document.getElementById("empty");
     var domain = "";
+    var designSelect = document.getElementById("design");
 
     var params = new URLSearchParams(location.search);
     if (params.get("q")) input.value = params.get("q");
     if (params.get("domain")) domain = params.get("domain");
+    if (params.get("design") && designSelect) designSelect.value = params.get("design");
 
     function update() {
       var words = normalize(input.value).split(/\s+/).filter(Boolean);
       var scored = [];
       cards.forEach(function (card) {
-        var okDomain = !domain || card.dataset.domain === domain;
+        var design = designSelect ? designSelect.value : "";
+        var okDomain = (!domain || card.dataset.domain === domain) &&
+          (!design || (card.dataset.designs || "").split("|").indexOf(design) >= 0);
         var hay = normalize(card.dataset.search);
         var ok = okDomain && words.every(function (w) { return hay.indexOf(w) >= 0; });
         card.hidden = !ok;
@@ -62,7 +66,8 @@
       scored.forEach(function (pair) { list.appendChild(pair[0]); });
 
       var n = scored.length;
-      label.textContent = (n === 1 ? "1 program" : n + " programs") + (domain ? " in " + domain : "");
+      var dz = designSelect && designSelect.value ? " with a " + designSelect.value + " study" : "";
+      label.textContent = (n === 1 ? "1 program" : n + " programs") + (domain ? " in " + domain : "") + dz;
       var q = input.value.trim();
       // A build with no programs shows its own empty-library card instead.
       empty.hidden = n > 0 || !!empty.dataset.none;
@@ -80,10 +85,12 @@
       var url = new URL(location.href);
       if (q) url.searchParams.set("q", q); else url.searchParams.delete("q");
       if (domain) url.searchParams.set("domain", domain); else url.searchParams.delete("domain");
+      if (designSelect && designSelect.value) url.searchParams.set("design", designSelect.value); else url.searchParams.delete("design");
       history.replaceState(null, "", url);
     }
 
     input.addEventListener("input", update);
+    if (designSelect) designSelect.addEventListener("change", update);
     chips.forEach(function (c) {
       c.addEventListener("click", function () { domain = c.dataset.domain; update(); });
     });

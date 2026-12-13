@@ -4,8 +4,13 @@ public enum ProgramSearch {
     /// Programs matching `query` (every word must appear somewhere in the title, summary,
     /// domain, subsection, skill types or targets) and, if given, `domain`.
     /// Title matches come first; ties are sorted by title.
-    public static func results(in programs: [Program], query: String, domain: Domain? = nil) -> [Program] {
-        let inDomain = programs.filter { domain == nil || $0.domain == domain }
+    /// `design` is a short study-design label ("single-case", "randomized trial", …; see
+    /// `StudyDesign`): only programs with at least one study of that design are kept.
+    public static func results(in programs: [Program], query: String, domain: Domain? = nil,
+                               design: String? = nil) -> [Program] {
+        let inDomain = programs.filter {
+            (domain == nil || $0.domain == domain) && (design == nil || $0.studyDesigns.contains(design!))
+        }
         let words = normalize(query).split(whereSeparator: \.isWhitespace).map(String.init)
         guard !words.isEmpty else { return inDomain.sorted(by: byTitle) }
 

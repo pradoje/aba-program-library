@@ -39,6 +39,9 @@ for (const [marker, label] of [["⚑", "⚑"], ["[PLACEHOLDER", "[PLACEHOLDER]"]
   const n = original.split(marker).length - 1;
   if (n) problems.push(`${n} ${label} marker(s) left`);
 }
+const unconfirmed = (data0) => (data0.sources || []).filter((s) => ["participants", "ages", "population", "design"].some((k) => s[k] === "unconfirmed")).length;
+const n0 = unconfirmed(yamlLoad(m[1]));
+if (n0) problems.push(`${n0} source(s) with evidence details still "unconfirmed"`);
 if (usesDefaults(original)) {
   const d = defaultsStatus(ROOT);
   if (!d.approved) problems.push(`it uses library-wide clinical defaults, and ${d.file} is not approved yet (run npm run approve:defaults first)`);

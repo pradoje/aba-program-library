@@ -45,6 +45,10 @@ sources:
   pmid: "17546488"
   url: "https://pubmed.ncbi.nlm.nih.gov/17546488/"
   role: Primary study
+  design: single-case experimental design
+  participants: 3
+  ages: "6–9 years"
+  population: "autism (boys)"
   summary: Three boys with autism (6 to 9 years) chose a play set (a zoo or a circus train) and were taught a 10- or 11-step play routine with a classmate. Steps included asking the peer to play, asking for pieces, sharing and saying "Your turn" while letting go of the train. Each step was first taught with an adult, using a picture-and-word list of the steps. With the peer, the adult gave the prompt right away, then waited 2 s longer after every few good sessions. Praise and classroom points followed each step. Two boys completed 90 to 100% of the steps on their own and used them in free play with other peers. The third, often absent, reached 40 to 70%.
 - authors: Harper, C. B., Symon, J. B. G., & Frea, W. D.
   year: 2008
@@ -57,6 +61,10 @@ sources:
   pmid: "17874290"
   url: "https://pubmed.ncbi.nlm.nih.gov/17874290/"
   role: Primary study
+  design: single-case experimental design
+  participants: 2
+  ages: "third grade"
+  population: "autism"
   summary: Two third-graders with autism, fully included in a general education class, spent recess alone and never took turns with peers. Six typical classmates were trained over 7 short sessions, using cue cards and role play, to get the child's attention, offer choices of activities, narrate their own play, praise attempts and offer turns. Two trained peers then played with each child at recess. Turns rose from none to about 12 per 10 minutes for one boy and to 1 to 2.5 for the other, and both started more interactions. Gains held when peers stopped using the strategies on purpose. One boy began waiting in line for handball on his own.
 release: launch
 status: draft

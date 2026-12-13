@@ -54,6 +54,10 @@ sources:
   pmcid: PMC1868822
   url: "https://pubmed.ncbi.nlm.nih.gov/17471797/"
   role: Primary study
+  design: single-case experimental design
+  participants: 4
+  ages: "5–6 years"
+  population: "autism"
   summary: Four autistic children aged 5 and 6 learned to offer help ("May I help?") and then copy an adult who was cleaning a surface, putting items on a shelf, carrying things, setting up an activity or finding objects. When a child did not respond within 5 s, they watched a short video of a peer helping, then got a spoken or hands-on prompt if still needed, and tokens or praise for correct helping. All four learned within 6 to 14 sessions, helped with new tasks and in a new room with a new adult, and still helped about 2 months later. Taught in a small room with many short trials.
 - authors: Jimenez-Gomez, C., Haggerty, K., & Topçuoğlu, B.
   year: 2021
@@ -66,6 +70,11 @@ sources:
   pmid: "32767406"
   url: "https://doi.org/10.1002/jaba.756"
   role: Primary study
+  design: single-case experimental design
+  participants: 5
+  ages: "unconfirmed"
+  population: "3 with autism, 2 typically developing"
+  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
   summary: A child's watch showed a picture for each activity at set times and vibrated every minute. Three autistic boys used it to move through three 5-minute play activities and then clean-up, and two typically developing children used it for a morning routine. With the watch, independent engagement was as high as or higher than with adult spoken prompts, and children asked the adult for attention less often. Praise at the end was the only reward.
 - authors: Shipley-Benamou, R., Lutzker, J. R., & Taubman, M.
   year: 2002
@@ -77,6 +86,11 @@ sources:
   doi: 10.1177/10983007020040030501
   url: "https://doi.org/10.1177/10983007020040030501"
   role: Primary study
+  design: single-case experimental design
+  participants: 3
+  ages: "5 years"
+  population: "autism"
+  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
   summary: Three 5-year-olds with autism watched a short video, filmed over an adult's shoulder so that only the hands and materials showed, of a household task such as setting the table, feeding a pet, cleaning a fish bowl or mailing a letter. They watched it once before each try. All three learned their tasks, kept doing them without the video and a month later, and did them at home too. One child needed the screen lowered and a pointing cue to pay attention. The children already imitated, followed short directions and liked videos.
 release: launch
 status: draft

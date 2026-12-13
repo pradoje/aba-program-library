@@ -147,7 +147,9 @@ public enum ProtocolDocument {
     private static func references(_ p: Program) -> String {
         p.sources.map { s -> String in
             let a = s.apaParts
-            return "<p class=\"ref\">\(e(a.lead))<em>\(e(a.journal))\(e(a.volume))</em>\(e(a.tail))</p>"
+            var ref = "<p class=\"ref\">\(e(a.lead))<em>\(e(a.journal))\(e(a.volume))</em>\(e(a.tail))</p>"
+            if let evidence = s.evidenceLine { ref += "<p class=\"evidence\">Evidence: \(e(evidence))</p>" }
+            return ref
         }.joined()
     }
 
@@ -206,6 +208,7 @@ public enum ProtocolDocument {
     code { font-family: Menlo, monospace; font-size: 9pt; }
     mark { background: #FFF3B0; }
     .ref { padding-left: 18pt; text-indent: -18pt; }
+    .evidence { padding-left: 18pt; font-size: 9pt; color: #555; }
     .program { page-break-before: always; }
     .contents li { margin-bottom: 4pt; }
     .footer { margin-top: 14pt; padding-top: 6pt; border-top: 1px solid #ccc; font-size: 8.5pt; color: #555; }

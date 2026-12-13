@@ -45,6 +45,11 @@ sources:
   pmcid: PMC3469304
   url: "https://pubmed.ncbi.nlm.nih.gov/23060677/"
   role: Primary study
+  design: single-case experimental design
+  participants: 1
+  ages: "2 years"
+  population: "autism"
+  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
   summary: A 2-year-old with autism failed to learn three two-choice identity matches (colors, shapes, X/O) when samples were mixed, often always picking the same card. Sessions that used one sample for all 10 trials, switching samples between sessions, fixed this; when mixed trials returned, accuracy held without gradually fading block size. He did not yet match new items on the first try.
 - authors: Kelly, S., Green, G., & Sidman, M.
   year: 1998
@@ -58,6 +63,11 @@ sources:
   pmcid: PMC1284114
   url: "https://pubmed.ncbi.nlm.nih.gov/9652102/"
   role: Primary study
+  design: case study without experimental control
+  participants: 1
+  ages: "5 years"
+  population: "autism"
+  evidenceNote: "⚑ Design inferred: a one-child procedural note; confirm from the full text."
   summary: A 5-year-old with autism matched spoken names to pictures well but failed picture-to-picture matching with four choices after training with two. Training with three choices, then four, fixed this and carried over to numbers, letters and new pictures. At the table he matched poorly until the cards were laid out like the computer screen, showing that small setup changes can break matching.
 release: launch
 status: draft

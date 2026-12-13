@@ -48,6 +48,10 @@ sources:
   pmcid: PMC1297722
   url: "https://pubmed.ncbi.nlm.nih.gov/8473261/"
   role: Primary study
+  design: single-case experimental design
+  participants: 4
+  ages: "9–14 years"
+  population: "autism (boys)"
   summary: Four boys with autism (9–14 years) in a group home learned to follow a six-photo binder of leisure and homework activities during an hour of free time. Staff gave no spoken prompts; they guided from behind, then faded to following nearby and finally left. All four stayed on task and on schedule over 90% of the time, and kept doing so with photos reordered and new activities swapped in.
 - authors: Jimenez-Gomez, C., Haggerty, K., & Topçuoğlu, B.
   year: 2021
@@ -60,6 +64,11 @@ sources:
   pmid: "32767406"
   url: "https://doi.org/10.1002/jaba.756"
   role: Primary study
+  design: single-case experimental design
+  participants: 5
+  ages: "unconfirmed"
+  population: "3 with autism, 2 typically developing"
+  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
   summary: A child's watch showed a picture for each activity at set times and vibrated every minute. Two typically developing children used it to complete a morning routine on their own, and three autistic boys used it to move through three 5-minute play activities and clean-up. With the watch, independent engagement was as high as or higher than with adult spoken prompts, and the children asked the adult for attention less often. Praise at the end was the only reward.
 - authors: Shipley-Benamou, R., Lutzker, J. R., & Taubman, M.
   year: 2002
@@ -71,6 +80,11 @@ sources:
   doi: 10.1177/10983007020040030501
   url: "https://doi.org/10.1177/10983007020040030501"
   role: Primary study
+  design: single-case experimental design
+  participants: 3
+  ages: "5 years"
+  population: "autism"
+  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
   summary: Three 5-year-olds with autism learned household tasks such as setting the table and feeding a pet from a short over-the-shoulder video watched before each try, and kept doing them without the video. Cited here as one way to teach a single activity before it goes on the schedule.
 - authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
   year: 2016
@@ -78,6 +92,10 @@ sources:
   journal: American Speech-Language-Hearing Association (web page; first published in Brady et al., 2016, American Journal on Intellectual and Developmental Disabilities)
   url: "https://www.asha.org/NJC/Communication-Bill-of-Rights/"
   role: Guideline
+  design: other
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "not applicable (guidance page, not a study)"
   summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
 - authors: Behavior Analyst Certification Board
   year: 2020
@@ -85,6 +103,10 @@ sources:
   journal: Behavior Analyst Certification Board (effective January 1, 2022)
   url: "https://www.bacb.com/ethics-information/ethics-codes/"
   role: Guideline
+  design: other
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "not applicable (guidance page, not a study)"
   summary: "The professional ethics code for BCBAs and BCaBAs. Cited for the general duties it sets out, such as protecting client dignity, privacy and welfare, obtaining consent, and supervising the people who carry out services. It does not prescribe the specific steps in this protocol."
 release: launch
 status: draft

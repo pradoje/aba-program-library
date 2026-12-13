@@ -41,6 +41,15 @@ struct SourceCard: View {
                 .foregroundStyle(.secondary)
                 .textSelection(.enabled)
 
+            if let evidence = source.evidenceLine {
+                (Text("Evidence: ").bold() + Text(evidence))
+                    .font(.subheadline)
+                    .accessibilityElement(children: .combine)
+            }
+            if let note = source.evidenceNote {
+                MarkdownText(note).font(.footnote).foregroundStyle(.secondary)
+            }
+
             MarkdownText(source.summary).font(.subheadline)
 
             ViewThatFits(in: .horizontal) {

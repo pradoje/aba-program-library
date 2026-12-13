@@ -28,6 +28,7 @@ struct AboutScreen: View {
                 BulletList(items: [
                     "Every protocol is an original, plain-language summary. No journal articles or passages are included in the app.",
                     "Every source links to its DOI, PubMed or publisher page.",
+                    "Each study lists its design, number of participants, their ages and who took part. Most ABA studies are small single-case experiments; the library shows those details rather than giving a strength grade.",
                     "A BCBA reviews each protocol before it is published; the reviewer and date appear on the protocol.",
                 ])
             }

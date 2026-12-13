@@ -47,6 +47,10 @@ sources:
   pmcid: PMC1311674
   url: "https://pubmed.ncbi.nlm.nih.gov/4443327/"
   role: Primary study
+  design: single-case experimental design
+  participants: 4
+  ages: "10–13 years"
+  population: "severe intellectual disability"
   summary: Four children (10 to 13 years) with severe intellectual disability who did not greet were taught to wave when an adult came within about 1 m. Training started with many prompted waves in a small room (holding up a snack, moving the child's arm), then moved to the hallway, playroom and yard with prompts faded over a few days. Each wave earned a snack, a smile and "Hello (name)". With one trainer, waving mostly did not spread to the other 20-plus staff; once a second trainer also taught and kept it going, three children waved to almost all staff for months. Two children began saying "hello" too, and one had to learn not to wave at the wrong times.
 - authors: Hood, S. A., Luczynski, K. C., & Mitteer, D. R.
   year: 2017
@@ -59,6 +63,10 @@ sources:
   pmid: "28500642"
   url: "https://pubmed.ncbi.nlm.nih.gov/28500642/"
   role: Primary study
+  design: single-case experimental design
+  participants: 3
+  ages: "8 years and two teenagers"
+  population: "autism"
   summary: Two teenagers and one 8-year-old with autism who spoke in sentences were assessed in a planned greeting and conversation, then taught the missing skills. For greetings, a new adult walked in during a conversation and waited about 20 s for the learner to greet first. Skills included standing and shaking hands, saying hello, smiling, giving a fact about themselves and asking a question. Teaching used behavioral skills training (explain why, watch an adult model right and wrong examples, role-play), then a printed cue card held up after a mistake in real greetings. Skills carried over to new adults and lasted 1 to 4 months.
 - authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
   year: 2016
@@ -66,6 +74,10 @@ sources:
   journal: American Speech-Language-Hearing Association (web page; first published in Brady et al., 2016, American Journal on Intellectual and Developmental Disabilities)
   url: "https://www.asha.org/NJC/Communication-Bill-of-Rights/"
   role: Guideline
+  design: other
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "not applicable (guidance page, not a study)"
   summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
 release: launch
 status: draft

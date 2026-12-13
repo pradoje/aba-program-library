@@ -48,6 +48,11 @@ sources:
   pmid: "1184494"
   url: "https://pubmed.ncbi.nlm.nih.gov/1184494/"
   role: Primary study
+  design: single-case experimental design
+  participants: 8
+  ages: "9–17 years"
+  population: "intellectual disability"
+  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
   summary: Eight 9–17-year-olds with intellectual disability were taught a 15-step brushing routine once a day by new, briefly trained staff. On each step the trainer waited about 5 s, then gave a general cue, then a short instruction, then a demonstration, then physical help to start the step. Six of eight met the goal (all steps correct in 2 of 3 sessions) within 18–30 sessions, whether they earned tokens plus praise or praise alone. Making learners follow one fixed order at first undid some steps they already did in their own order.
 - authors: Esposito, M., Piersanti, C., Fadda, R., Boitani, M., Mazza, M., & Marrocco, G.
   year: 2024
@@ -61,6 +66,11 @@ sources:
   pmcid: PMC11763761
   url: "https://pubmed.ncbi.nlm.nih.gov/39857839/"
   role: Primary study
+  design: other
+  participants: 8
+  ages: "5–10 years"
+  population: "autism"
+  evidenceNote: "Pre-post design with no control group (from the abstract)."
   summary: Eight 5–10-year-olds with autism had eight brushing sessions at an ABA summer program, taught as a whole 12-step routine with picture sequences or point-of-view phone videos, prompts that faded, differential reinforcement and weekly parent training. Independent steps rose from about a third to over three quarters, and four children reached 100%. Brushing left and right sides and spitting were hardest; children with more sensory sensitivity or lower cognitive scores gained less. There was no reliability check and no control condition.
 - authors: Popple, B., Wall, C., Flink, L., Powell, K., Discepolo, K., Keck, D., Mademtzi, M., Volkmar, F., & Shic, F.
   year: 2016
@@ -74,6 +84,11 @@ sources:
   pmcid: PMC4939106
   url: "https://pubmed.ncbi.nlm.nih.gov/27106570/"
   role: Primary study
+  design: randomized controlled trial
+  participants: 18
+  ages: "unconfirmed"
+  population: "autism"
+  evidenceNote: "Pilot randomized trial; outcome was plaque, not brushing skill (from the abstract)."
   summary: Families of 18 children with autism received a one-minute video twice a day for 3 weeks, either a child modeling brushing each part of the mouth for 30 s or a control video. Plaque fell in both groups, more in the modeling group, but the difference was not significant and many families dropped out. The authors suggest the daily reminders themselves may have helped make brushing part of the routine.
 - authors: National Health Service (England)
   year: 2026
@@ -81,6 +96,10 @@ sources:
   journal: NHS website (web page, accessed December 2026)
   url: "https://www.nhs.uk/live-well/healthy-teeth-and-gums/taking-care-of-childrens-teeth/"
   role: Guideline
+  design: other
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "not applicable (guidance page, not a study)"
   summary: "Public-health advice: brush twice a day for about 2 minutes with fluoride toothpaste (a smear under 3, a pea-sized amount from 3 to 6), and from age 3 spit out after brushing without rinsing so the fluoride keeps working. Cited for those points; a learner's dentist may advise differently."
 release: launch
 status: draft

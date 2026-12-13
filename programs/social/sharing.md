@@ -49,6 +49,11 @@ sources:
   pmcid: PMC3120064
   url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3120064/"
   role: Primary study
+  design: single-case experimental design
+  participants: 4
+  ages: "7–8 years"
+  population: "autism (boys)"
+  evidenceNote: "⚑ The PubMed abstract reports 3 children; the summary (from the full text) says 4 boys. Confirm the count. Design inferred (small-n behavior-analytic study); confirm from the full text."
   summary: Four boys with autism (7 and 8 years) were taught to share by holding an item out to an adult and making a spoken offer. Training used three exemplars from each of three item groups (art, snacks, toys, gym) and three rotating phrases, mixed with trials where sharing did not fit. Correct offers earned a token and praise, and the adult used the item. Errors were corrected with a peer video model, then with physical guidance and a recorded voice prompt. All four learned to share. Sharing carried over to new items in trained groups much more than to the untrained group. Three boys also shared with peers, some used new phrases of their own, and sharing lasted.
 - authors: Barton, E. J., & Ascione, F. R.
   year: 1979
@@ -62,6 +67,10 @@ sources:
   pmcid: PMC1311427
   url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC1311427/"
   role: Primary study
+  design: group comparison
+  participants: 32
+  ages: "preschool"
+  population: "typically developing"
   summary: Thirty-two typical preschoolers were taught spoken sharing (asking a peer to share or offering to share), physical sharing (handing over or using items together), both, or nothing. Teaching used a reason for sharing, instructions, a child model and rehearsal, then prompts and praise during free play. Teaching spoken sharing raised physical sharing too, and these gains lasted and carried over to art time. Teaching physical sharing alone did not last. Refusals did not rise. The authors note that offers work best when other children are also taught to accept them.
 release: launch
 status: draft

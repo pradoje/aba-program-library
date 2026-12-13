@@ -22,6 +22,7 @@ import { join, resolve } from "node:path";
 import { createHash } from "node:crypto";
 import { ROOT, DOMAIN_ORDER, loadPrograms, loadPublicReviewers } from "./lib/programs.js";
 import { reviewerWithCertification } from "./lib/reviewers.js";
+import { sourceEvidenceLine, studyDesigns, DESIGN_SHORT } from "./lib/evidence.js";
 import { PLACEHOLDER_RE } from "./lib/review.js";
 
 const args = process.argv.slice(2);
@@ -110,7 +111,8 @@ function blocksHTML(markdown) {
 
 const skillsLabel = (p) => p.skillType.join(", ");
 const metaLine = (p) => [p.domain, p.subsection, skillsLabel(p)].filter(Boolean).join(" · ");
-const studiesLabel = (p) => (p.sources.length === 1 ? "1 study cited" : `${p.sources.length} studies cited`);
+// Built in scripts/lib/evidence.js (the app shows the same string from programs.json).
+const studiesLabel = (p) => p.evidenceSummary;
 const isReviewed = (p) => p.status === "reviewed";
 const domainSlug = (d) => d.toLowerCase().replace(/\s+/g, "-");
 const tagLabel = (t) =>
@@ -230,7 +232,7 @@ function searchText(p) {
 
 /// Result card used on Search and Saved (ProgramCard in the app).
 function card(p, base) {
-  return `<article class="card program-card" data-slug="${esc(p.slug)}" data-domain="${esc(p.domain)}" data-title="${esc(p.title)}" data-search="${esc(searchText(p))}">
+  return `<article class="card program-card" data-slug="${esc(p.slug)}" data-domain="${esc(p.domain)}" data-designs="${esc(studyDesigns(p).join("|"))}" data-title="${esc(p.title)}" data-search="${esc(searchText(p))}">
   <a class="card-link" href="${programHref(p, base)}">
     <h3>${esc(p.title)}</h3>
     <p class="meta">${esc(metaLine(p))}</p>
@@ -319,6 +321,12 @@ function searchPage(programs) {
   </label>
 </form>
 <div class="chips" role="group" aria-label="Filter by domain">${chips}</div>
+${programs.length ? `<label class="design-filter"><span>Study design</span>
+  <select id="design" name="design">
+    <option value="">Any design</option>
+    ${Object.values(DESIGN_SHORT).filter((d) => programs.some((p) => studyDesigns(p).includes(d))).map((d) => `<option value="${esc(d)}">${esc(d.charAt(0).toUpperCase() + d.slice(1))}</option>`).join("")}
+  </select>
+</label>` : ""}
 <p class="result-label" id="result-label" aria-live="polite">${programs.length === 1 ? "1 program" : `${programs.length} programs`}</p>
 ${programs.length ? "" : emptyLibrary()}
 <div class="card-list" id="results">
@@ -419,6 +427,7 @@ function aboutPage(programs, contentVersion) {
 <div class="grouped-card">${bulletList([
     "Every protocol is an original, plain-language summary. No journal articles or passages are included on this site.",
     "Every source links to its DOI, PubMed or publisher page.",
+    "Each study lists its design, number of participants, their ages and who took part. Most ABA studies are small single-case experiments; the library shows those details rather than giving a strength grade.",
     "A BCBA review covers one version of a program: its regular protocol, its simplified protocol and its sources. It checks that the steps are safe, match the cited research, and mark the decisions a supervising BCBA must make for each learner. It is not a review of any individual learner's plan.",
     "If a reviewed program's content changes, its review no longer applies and it is marked **BCBA review pending** again until a BCBA reviews the new version. Earlier reviews stay listed with the version they covered.",
     "Programs marked **BCBA review pending** are drafts. Their wording can still change. Items marked ⚑ are clinical decisions waiting for BCBA approval.",
@@ -582,6 +591,8 @@ function programParts(p, prefix = "") {
   <div class="source-top"><span class="badge ${review ? "badge-review-role" : "badge-reviewed"}">${esc(s.role)}</span><span class="year">${inline(s.year)}</span></div>
   <h3>${esc(s.title)}</h3>
   <p class="citation">${c.html}</p>
+  ${s.design ? `<p class="evidence"><strong>Evidence:</strong> ${inline(sourceEvidenceLine(s)).replace(/not confirmed/g, '<mark class="placeholder">not confirmed</mark>')}</p>` : ""}
+  ${s.evidenceNote ? `<p class="evidence-note">${inline(s.evidenceNote)}</p>` : ""}
   <p>${inline(s.summary)}</p>
   <p class="source-actions">
     ${pub ? `<a href="${esc(pub)}" rel="noopener">${ICON.external}View on publisher site</a>` : ""}

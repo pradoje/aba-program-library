@@ -238,6 +238,32 @@
           }
         }
       }
+    },
+    {
+      "if": {
+        "properties": {
+          "release": {
+            "const": "launch"
+          }
+        },
+        "required": [
+          "release"
+        ]
+      },
+      "then": {
+        "properties": {
+          "sources": {
+            "items": {
+              "required": [
+                "design",
+                "participants",
+                "ages",
+                "population"
+              ]
+            }
+          }
+        }
+      }
     }
   ],
   "$defs": {
@@ -384,6 +410,48 @@
           "description": "What the study found, in your own words. Never copy the abstract.",
           "type": "string",
           "minLength": 20
+        },
+        "design": {
+          "description": "Study design, from the fixed list. Required for launch programs. Guidance pages use \"other\".",
+          "enum": [
+            "randomized controlled trial",
+            "group comparison",
+            "single-case experimental design",
+            "case study without experimental control",
+            "systematic review or meta-analysis",
+            "narrative review",
+            "other"
+          ]
+        },
+        "participants": {
+          "description": "Number of participants. \"not applicable\" for reviews and guidance pages; \"unconfirmed\" until checked (a program cannot be approved while any value is unconfirmed).",
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "enum": [
+                "not applicable",
+                "unconfirmed"
+              ]
+            }
+          ]
+        },
+        "ages": {
+          "description": "Participants' ages as reported, e.g. \"4–8 years\". \"unconfirmed\" until checked.",
+          "type": "string",
+          "minLength": 1
+        },
+        "population": {
+          "description": "Who took part, e.g. \"autism\", \"intellectual disability\", \"typically developing\". \"unconfirmed\" until checked.",
+          "type": "string",
+          "minLength": 1
+        },
+        "evidenceNote": {
+          "description": "Optional note on the evidence details, e.g. a design that was inferred (mark it with ⚑ for the reviewer) or a limit worth stating.",
+          "type": "string",
+          "minLength": 3
         }
       }
     }

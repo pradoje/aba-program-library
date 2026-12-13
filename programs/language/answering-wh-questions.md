@@ -45,6 +45,11 @@ sources:
   pmcid: PMC7070125
   url: "https://pubmed.ncbi.nlm.nih.gov/32231975/"
   role: Primary study
+  design: single-case experimental design
+  participants: 2
+  ages: "4 years"
+  population: "autism"
+  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
   summary: Two 4-year-olds with autism who resisted table drills played a what/where/when question bingo game. They covered the picture that answered each question, and the adult praised with the full answer ("You do wear a hat on your head!") and acted it out in pretend play. After the game, both children answered the questions out loud without the board, and most answers held up 1 to 2 months later. Problem behavior did not occur during the game.
 - authors: Ingvarsson, E. T., & Hollobaugh, T.
   year: 2011
@@ -58,6 +63,11 @@ sources:
   pmcid: PMC3177351
   url: "https://pubmed.ncbi.nlm.nih.gov/21941400/"
   role: Primary study
+  design: single-case experimental design
+  participants: 3
+  ages: "4 years"
+  population: "autism (boys)"
+  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
   summary: Three 4-year-old boys with autism learned to answer questions they could not answer before. When they did not answer within 5 seconds, the teacher either said the answer for them to repeat or showed a picture of the answer. Both worked, but the picture prompt took fewer trials for all three boys. All three answered most questions correctly in generalization tests after training.
 - authors: Kodak, T., Fuchtman, R., & Paden, A.
   year: 2012
@@ -71,6 +81,11 @@ sources:
   pmcid: PMC3297336
   url: "https://pubmed.ncbi.nlm.nih.gov/22403459/"
   role: Primary study
+  design: single-case experimental design
+  participants: 2
+  ages: "unconfirmed"
+  population: "autism (boys)"
+  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
   summary: Two young boys with autism who often repeated parts of questions instead of answering them were taught to answer simple questions (such as "What says moo?"). Saying the answer for the child to repeat, with a prompt delay that grew over sessions and repeated practice after each miss, worked best and also reduced repeating the question. Showing a picture of the answer worked for one boy. A procedure that asked the child to stay quiet and then point to a picture did not help.
 release: launch
 status: draft

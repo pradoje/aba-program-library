@@ -15,33 +15,33 @@ test("content hash ignores review fields and reviewer notes, but not content", (
 });
 
 test("a reviewed program passes validation, then loses approval after a substantive edit", () => {
-  const root = makeFixture(["handwashing"]);
-  markSyntheticReviewed(root, "handwashing");
+  const root = makeFixture(["toothbrushing"]);
+  markSyntheticReviewed(root, "toothbrushing");
   let r = run(root, "validate.js", ["--offline"]);
   assert.equal(r.code, 0, r.out);
 
-  const { data, body } = readProgram(root, "handwashing");
-  writeProgram(root, "handwashing", data, body.replace("## Goal\n\n", "## Goal\n\nChanged after review. "));
+  const { data, body } = readProgram(root, "toothbrushing");
+  writeProgram(root, "toothbrushing", data, body.replace("## Goal\n\n", "## Goal\n\nChanged after review. "));
   r = run(root, "validate.js", ["--offline"]);
   assert.notEqual(r.code, 0, "edited content must not stay reviewed");
   assert.match(r.out, /content changed after its review/);
 });
 
 test("an unresolved placeholder in published text fails validation, even in a draft", () => {
-  const root = makeFixture(["handwashing"]);
-  const { data, body } = readProgram(root, "handwashing");
+  const root = makeFixture(["toothbrushing"]);
+  const { data, body } = readProgram(root, "toothbrushing");
   data.masteryCriteria = "[PLACEHOLDER] mastery";
-  writeProgram(root, "handwashing", data, body);
+  writeProgram(root, "toothbrushing", data, body);
   const r = run(root, "validate.js", ["--offline"]);
   assert.notEqual(r.code, 0);
   assert.match(r.out, /PLACEHOLDER/);
 });
 
 test("a placeholder in the unpublished reviewer notes is allowed", () => {
-  const root = makeFixture(["handwashing"]);
-  const { data, body } = readProgram(root, "handwashing");
+  const root = makeFixture(["toothbrushing"]);
+  const { data, body } = readProgram(root, "toothbrushing");
   const withNotes = /## Notes for reviewers/.test(body) ? body.replace("## Notes for reviewers\n", "## Notes for reviewers\n\n- [PLACEHOLDER] check this\n") : body + "\n## Notes for reviewers\n\n- [PLACEHOLDER] check this\n";
-  writeProgram(root, "handwashing", data, withNotes);
+  writeProgram(root, "toothbrushing", data, withNotes);
   const r = run(root, "validate.js", ["--offline"]);
   assert.equal(r.code, 0, r.out);
 });

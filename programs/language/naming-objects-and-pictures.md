@@ -46,6 +46,11 @@ sources:
   pmcid: PMC3469293
   url: "https://pubmed.ncbi.nlm.nih.gov/23060667/"
   role: Primary study
+  design: single-case experimental design
+  participants: 4
+  ages: "6–8 years"
+  population: "autism"
+  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
   summary: Four children (6–8 years) learned to name objects with the object alone or the object plus "What is this?". The question sped learning for two children and slowed it for two (one began repeating the question before answering). Naming stayed at end-of-training levels when tested with the object alone and praise only.
 - authors: Leaf, J. B., Townley-Cochran, D., Mitchell, E., Milne, C., Alcalay, A., Leaf, J., Leaf, R., Taubman, M., McEachin, J., & Oppenheim-Leaf, M. L.
   year: 2016
@@ -58,6 +63,10 @@ sources:
   pmid: "26792578"
   url: "https://pubmed.ncbi.nlm.nih.gov/26792578/"
   role: Primary study
+  design: single-case experimental design
+  participants: 3
+  ages: "5–7 years"
+  population: "autism"
   summary: "Three children with autism (ages 5 to 7) learned picture names under two prompt types. One was an echoic prompt (the full word, then the first syllable). The other was a three-choice prompt (\"Is it a ___, a ___ or a ___?\"), first with choices the child already knew and then with unknown ones. Both taught every target in about the same time with few errors. Maintenance was slightly higher for the choice prompt."
 - authors: LaLonde, K. B., Dueñas, A. D., Neil, N., Wawrzonek, A., & Plavnick, J. B.
   year: 2020
@@ -71,6 +80,11 @@ sources:
   pmcid: PMC7736390
   url: "https://pubmed.ncbi.nlm.nih.gov/33381379/"
   role: Replication
+  design: single-case experimental design
+  participants: 3
+  ages: "about 3.5 years"
+  population: "autism"
+  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
   summary: "Three children with autism (about 3.5 years) were taught 24 object names, half with the object alone and half with the object plus \"What is it?\", in 12-trial sessions with a growing echoic prompt delay. Two children learned faster with the question in most comparisons, and all three named more objects with the question at a 4-week check. After each set was learned, short play sessions checked naming without prompts: all three named objects there, though one child did so only from the second set on."
 release: launch
 status: draft

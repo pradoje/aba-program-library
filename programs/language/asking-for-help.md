@@ -46,6 +46,11 @@ sources:
   pmid: "28952144"
   url: "https://pubmed.ncbi.nlm.nih.gov/28952144/"
   role: Primary study
+  design: single-case experimental design
+  participants: 3
+  ages: "4–8 years"
+  population: "autism"
+  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
   summary: Three children with autism (4–8 years) were given short tasks (e.g., color a shape) where one step was either impossible (a jar lid screwed on tight) or possible (lid loose), mixed at random. They were prompted to try first and then say "Help, please" only on impossible trials, with help, praise and a small reward. At first two children began asking on possible tasks too, but with continued mixed practice all three asked only when they truly could not do it, and this carried over to a set of tasks never taught.
 - authors: Thompson, H. E., & Hanson, R. J.
   year: 2024
@@ -59,6 +64,11 @@ sources:
   pmcid: PMC11217214
   url: "https://pubmed.ncbi.nlm.nih.gov/38962522/"
   role: Primary study
+  design: single-case experimental design
+  participants: 1
+  ages: "65 years"
+  population: "severe intellectual disability and deaf-blindness"
+  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
   summary: A 65-year-old man with severe intellectual disability and deaf-blindness was taught to press a pager button to call for help during his own daily routines when something was missing or not working (bidet switched off, no utensils at a meal, empty shirt drawer). Staff used most-to-least prompting, then a 1–3 s prompt delay, and mixed in trials where nothing was wrong. He learned to call for help on every "need help" trial and never when help wasn't needed, including in new problem situations.
 - authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
   year: 2016
@@ -66,6 +76,10 @@ sources:
   journal: American Speech-Language-Hearing Association (web page; first published in Brady et al., 2016, American Journal on Intellectual and Developmental Disabilities)
   url: "https://www.asha.org/NJC/Communication-Bill-of-Rights/"
   role: Guideline
+  design: other
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "not applicable (guidance page, not a study)"
   summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
 release: launch
 status: draft

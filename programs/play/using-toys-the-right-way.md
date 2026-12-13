@@ -48,6 +48,11 @@ sources:
   pmid: "34806181"
   url: "https://pubmed.ncbi.nlm.nih.gov/34806181/"
   role: Primary study
+  design: single-case experimental design
+  participants: 4
+  ages: "4–7 years"
+  population: "autism"
+  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
   summary: "Four autistic children (4 to 7) were tested with a play-level assessment. Adults then modeled play actions with a matching toy set, with no instructions to copy and no added rewards. Actions at the child's emerging play level were learned in 5 to 7 sessions and carried over to an untaught toy set, though less often. Actions matched to the child's age (a doll acting on its own) were not learned by anyone."
 - authors: Grow, L. L., Kodak, T., & Clements, A.
   year: 2017
@@ -61,6 +66,10 @@ sources:
   pmcid: PMC5621996
   url: "https://pubmed.ncbi.nlm.nih.gov/29021945/"
   role: Primary study
+  design: single-case experimental design
+  participants: 1
+  ages: "7 years"
+  population: "autism"
   summary: "A 7-year-old autistic girl was taught to name pictures. After each reward, the teacher also showed a short play action with a related toy and said a phrase (put the pizza on a tray, into the oven, \"I am hungry\"). The child did not touch the toys and nothing was asked of her. Nine play actions showed up later at the table and in a play area with peers; actions never shown did not. One child."
 - authors: Lang, R., O'Reilly, M., Sigafoos, J., Lancioni, G. E., Machalicek, W., Rispoli, M., & White, P.
   year: 2009
@@ -74,6 +83,10 @@ sources:
   pmcid: PMC2791687
   url: "https://pubmed.ncbi.nlm.nih.gov/20514199/"
   role: Primary study
+  design: single-case experimental design
+  participants: 1
+  ages: "8 years"
+  population: "autism"
   summary: "An 8-year-old girl with autism who spun toys was taught play with child-led modeling, most-to-least prompts and praise. On days when she first had free time to spin objects until she stopped on her own, she played more and spun toys less in the following session. One child, pilot study."
 release: launch
 status: draft

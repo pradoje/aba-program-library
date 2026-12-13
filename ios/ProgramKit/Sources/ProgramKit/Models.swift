@@ -111,13 +111,21 @@ public struct Source: Codable, Hashable, Sendable {
     public var pmid: String?
     public var pmcid: String?
     public var url: String?
-    /// "Primary study", "Replication" or "Review".
+    /// "Primary study", "Replication", "Review" or "Guideline".
     public var role: String
     public var summary: String
+    /// Evidence details (all optional, so older files still load). `design` is one of
+    /// `StudyDesign.all`; `participants` is a number, or text such as "not applicable".
+    public var design: String?
+    public var participants: String?
+    public var ages: String?
+    public var population: String?
+    public var evidenceNote: String?
 
     public init(authors: String, year: String, title: String, journal: String, volume: String? = nil,
                 issue: String? = nil, pages: String? = nil, doi: String? = nil, pmid: String? = nil,
-                pmcid: String? = nil, url: String? = nil, role: String, summary: String) {
+                pmcid: String? = nil, url: String? = nil, role: String, summary: String, design: String? = nil,
+                participants: String? = nil, ages: String? = nil, population: String? = nil, evidenceNote: String? = nil) {
         self.authors = authors
         self.year = year
         self.title = title
@@ -131,10 +139,16 @@ public struct Source: Codable, Hashable, Sendable {
         self.url = url
         self.role = role
         self.summary = summary
+        self.design = design
+        self.participants = participants
+        self.ages = ages
+        self.population = population
+        self.evidenceNote = evidenceNote
     }
 
     private enum CodingKeys: String, CodingKey {
-        case authors, year, title, journal, volume, issue, pages, doi, pmid, pmcid, url, role, summary
+        case authors, year, title, journal, volume, issue, pages, doi, pmid, pmcid, url, role, summary,
+             design, participants, ages, population, evidenceNote
     }
 
     public init(from decoder: Decoder) throws {
@@ -153,7 +167,55 @@ public struct Source: Codable, Hashable, Sendable {
         url = try c.decodeIfPresent(String.self, forKey: .url)
         role = try c.decode(String.self, forKey: .role)
         summary = try c.decode(String.self, forKey: .summary)
+        design = try? c.decodeIfPresent(String.self, forKey: .design)
+        // A number in programs.json, or text such as "not applicable".
+        if let n = try? c.decodeIfPresent(Int.self, forKey: .participants) { participants = String(n) }
+        else { participants = try? c.decodeIfPresent(String.self, forKey: .participants) }
+        ages = try? c.decodeIfPresent(String.self, forKey: .ages)
+        population = try? c.decodeIfPresent(String.self, forKey: .population)
+        evidenceNote = try? c.decodeIfPresent(String.self, forKey: .evidenceNote)
     }
+
+    /// Custom encoding keeps `participants` a number when it is one, as in programs.json.
+    public func encode(to encoder: Encoder) throws {
+        var c = encoder.container(keyedBy: CodingKeys.self)
+        try c.encode(authors, forKey: .authors)
+        try c.encode(year, forKey: .year)
+        try c.encode(title, forKey: .title)
+        try c.encode(journal, forKey: .journal)
+        try c.encodeIfPresent(volume, forKey: .volume)
+        try c.encodeIfPresent(issue, forKey: .issue)
+        try c.encodeIfPresent(pages, forKey: .pages)
+        try c.encodeIfPresent(doi, forKey: .doi)
+        try c.encodeIfPresent(pmid, forKey: .pmid)
+        try c.encodeIfPresent(pmcid, forKey: .pmcid)
+        try c.encodeIfPresent(url, forKey: .url)
+        try c.encode(role, forKey: .role)
+        try c.encode(summary, forKey: .summary)
+        try c.encodeIfPresent(design, forKey: .design)
+        if let participants, let n = Int(participants) { try c.encode(n, forKey: .participants) }
+        else { try c.encodeIfPresent(participants, forKey: .participants) }
+        try c.encodeIfPresent(ages, forKey: .ages)
+        try c.encodeIfPresent(population, forKey: .population)
+        try c.encodeIfPresent(evidenceNote, forKey: .evidenceNote)
+    }
+
+    /// "Single-case experimental design · 3 participants · 6–18 years · autism", as on the website.
+    public var evidenceLine: String? {
+        guard let design, !design.isEmpty else { return nil }
+        let show: (String) -> String = { $0 == "unconfirmed" ? "not confirmed" : $0 }
+        var parts = [design.prefix(1).uppercased() + design.dropFirst()]
+        if let participants {
+            if let n = Int(participants) { parts.append(n == 1 ? "1 participant" : "\(n) participants") }
+            else if participants != "not applicable" { parts.append("participants \(show(participants))") }
+        }
+        if let ages, ages != "not applicable" { parts.append(ages == "unconfirmed" ? "ages not confirmed" : ages) }
+        if let population, !population.hasPrefix("not applicable") { parts.append(show(population)) }
+        return parts.joined(separator: " · ")
+    }
+
+    /// True for guidance pages (not studies).
+    public var isGuideline: Bool { role == "Guideline" }
 
     /// True when `doi` is a real DOI rather than a placeholder.
     public var hasDOI: Bool { doi?.hasPrefix("10.") == true }
@@ -183,6 +245,9 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
     public var version: String
     /// The reviewer's public details, for reviewed programs (nil for drafts and older files).
     public var reviewer: Reviewer?
+    /// Card line built by the website build, e.g. "3 studies: 2 single-case, 1 randomized trial,
+    /// 44 participants". Nil in older files.
+    public var evidenceSummary: String?
 
     // Body sections, as Markdown. See MarkdownBlocks for how they are split up.
     public var goal: String
@@ -202,7 +267,7 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
                 status: ReviewStatus, reviewedBy: String, reviewedDate: String, version: String, goal: String,
                 teachingProcedure: String, promptingStrategy: String, errorCorrection: String,
                 reinforcement: String, generalization: String, simplifiedProtocol: String? = nil,
-                reviewer: Reviewer? = nil) {
+                reviewer: Reviewer? = nil, evidenceSummary: String? = nil) {
         self.id = id
         self.title = title
         self.slug = slug
@@ -230,13 +295,14 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
         self.generalization = generalization
         self.simplifiedProtocol = simplifiedProtocol
         self.reviewer = reviewer
+        self.evidenceSummary = evidenceSummary
     }
 
     private enum CodingKeys: String, CodingKey {
         case id, title, slug, domain, subsection, skillType, assessmentTags, summary, disclaimer, prerequisites,
              materials, masteryCriteria, targets, sources, contributors, status, reviewedBy, reviewedDate, version,
              goal, teachingProcedure, promptingStrategy, errorCorrection, reinforcement, generalization,
-             simplifiedProtocol, reviewer
+             simplifiedProtocol, reviewer, evidenceSummary
     }
 
     public init(from decoder: Decoder) throws {
@@ -271,6 +337,7 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
             .trimmingCharacters(in: .whitespacesAndNewlines)
         simplifiedProtocol = simplified?.isEmpty == false ? simplified : nil
         reviewer = try? c.decodeIfPresent(Reviewer.self, forKey: .reviewer)
+        evidenceSummary = try? c.decodeIfPresent(String.self, forKey: .evidenceSummary)
     }
 }
 
@@ -295,8 +362,21 @@ public extension Program {
     /// "Language · Naming things · Listener, Tact"
     var metaLine: String { [domain.name, subsection, skillsLabel].filter { !$0.isEmpty }.joined(separator: " · ") }
 
-    /// "3 studies cited"
-    var studiesCitedLabel: String { sources.count == 1 ? "1 study cited" : "\(sources.count) studies cited" }
+    /// The card line: "3 studies: 2 single-case, 1 randomized trial, 44 participants" from
+    /// programs.json, or "3 studies cited" for older files.
+    var studiesCitedLabel: String {
+        if let evidenceSummary, !evidenceSummary.isEmpty { return evidenceSummary }
+        return sources.count == 1 ? "1 study cited" : "\(sources.count) studies cited"
+    }
+
+    /// Short design labels of this program's studies (guidance pages excluded), for the design filter.
+    var studyDesigns: [String] {
+        var seen: [String] = []
+        for s in sources where !s.isGuideline {
+            if let d = s.design.flatMap(StudyDesign.short), !seen.contains(d) { seen.append(d) }
+        }
+        return seen
+    }
 
     /// The name used for the exported file.
     var pdfFileName: String { "\(slug)-protocol.pdf" }
@@ -311,6 +391,22 @@ public extension Program {
     func pdfFileName(_ version: ProtocolVersion) -> String {
         version == .simplified ? "\(slug)-simplified-protocol.pdf" : pdfFileName
     }
+}
+
+/// The fixed list of study designs (schema/program.schema.json) and their short labels, as in
+/// scripts/lib/evidence.js. There is no grade or score: these describe what was studied.
+public enum StudyDesign {
+    public static let all: [(design: String, short: String)] = [
+        ("randomized controlled trial", "randomized trial"),
+        ("group comparison", "group comparison"),
+        ("single-case experimental design", "single-case"),
+        ("case study without experimental control", "case study"),
+        ("systematic review or meta-analysis", "systematic review"),
+        ("narrative review", "narrative review"),
+        ("other", "other"),
+    ]
+
+    public static func short(_ design: String) -> String? { all.first { $0.design == design }?.short }
 }
 
 /// Decodes a value, or nil if it fails, so one bad element doesn't fail an array.

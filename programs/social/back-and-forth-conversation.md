@@ -50,6 +50,10 @@ sources:
   pmcid: PMC3981935
   url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3981935/"
   role: Primary study
+  design: single-case experimental design
+  participants: 3
+  ages: "about 5, 9 and 15 years"
+  population: "autism"
   summary: Three autistic children (about 5, 9 and 15 years) who spoke in full sentences but gave short answers were taught a three-part conversation framework, answer the question, add more, then ask a question back, with a visual guide and a self-recording sheet. Children marked their own points and traded them for a chosen reward. Adult prompts were needed only in the first one or two sessions, and the sheet was then faded out. Added detail in answers and questions back to the partner rose for all three. Gains carried over, at lower levels, to new partners and lasted at a one-year check for two children. Naive raters judged the children more interested and more natural after teaching.
 - authors: Sarokoff, R. A., Taylor, B. A., & Poulson, C. L.
   year: 2001
@@ -63,6 +67,10 @@ sources:
   pmcid: PMC1284302
   url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC1284302/"
   role: Primary study
+  design: single-case experimental design
+  participants: 2
+  ages: "8–9 years"
+  population: "autism (boys)"
   summary: Two boys with autism (8 and 9 years) who could read sight words sat across from each other with snacks or video games whose packages had printed names. Each had a written script of 6 or 7 lines about the item, starting with the word on the package. After reading the scripts, the words were faded in five steps from the end of each line until only the package was left. Both boys said all scripted lines and one also made many new, unscripted comments. Scripted talk carried over to new snacks and a new peer and continued with no adult in the room.
 - authors: Hood, S. A., Luczynski, K. C., & Mitteer, D. R.
   year: 2017
@@ -75,6 +83,10 @@ sources:
   pmid: "28500642"
   url: "https://pubmed.ncbi.nlm.nih.gov/28500642/"
   role: Primary study
+  design: single-case experimental design
+  participants: 3
+  ages: "8 years and two teenagers"
+  population: "autism"
   summary: Two teenagers and one 8-year-old with autism, all in regular classes, were taught conversation skills chosen from a direct assessment and parent input. Skills included following a new topic with two related turns, changing the topic when the partner looked bored, and saying "thank you" after a compliment. Teaching was behavioral skills training (reason, models of right and wrong responses, 10-trial role play), then real conversations in which a printed card showing the skill was held up after a miss. Two participants also needed rewards for correct responses. Skills reached high levels with the trainer and generally carried over to new adults and, for the child, a new peer. Gains lasted up to 4 months.
 release: launch
 status: draft

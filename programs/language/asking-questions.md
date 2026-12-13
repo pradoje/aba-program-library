@@ -45,6 +45,11 @@ sources:
   pmcid: PMC2938936
   url: "https://pubmed.ncbi.nlm.nih.gov/21358900/"
   role: Primary study
+  design: single-case experimental design
+  participants: 3
+  ages: "unconfirmed"
+  population: "autism"
+  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
   summary: Three children with autism learned favorite routines that needed a spoon (making a volcano, chocolate milk, a doll game). The spoon was hidden, and at that step the adult prompted "Where is spoon?" (or, after "One of your teachers has it", "Who has spoon?") and answered with the location or the person ("Blue has the spoon"). A prompt delay of 2 s was always enough. After learning in one routine, the children asked in the other routines too, but not in a routine that did not need the spoon.
 - authors: Valentino, A. L., Fu, S. B., & Padover, J. L.
   year: 2019
@@ -58,6 +63,11 @@ sources:
   pmcid: PMC6877683
   url: "https://pubmed.ncbi.nlm.nih.gov/31976233/"
   role: Primary study
+  design: single-case experimental design
+  participants: 3
+  ages: "unconfirmed"
+  population: "autism (boys)"
+  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
   summary: Three boys with autism saw something odd (the adult put a chair on the table or wore a silly hat). On half of trials the adult explained right away; on the other half the adult said nothing, and the boy was prompted to ask "Why?" (immediately, then after 3 s). Asking always got an interesting answer and often a fun activity. All three learned to ask "Why?" only when no reason had been given and used it in new situations.
 release: launch
 status: draft

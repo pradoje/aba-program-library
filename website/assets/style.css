@@ -766,3 +766,9 @@ body.sheet-open { overflow: hidden; }
   #simplified.no-simplified h2.print-only { display: none; }
 }
 @media (min-width: 1000px) { .brand { font-size: 23px; } .logo-mark { width: 36px; height: 36px; } }
+
+/* Study-design filter (Search) and evidence details (Sources) */
+.design-filter { display: flex; align-items: center; gap: 8px; margin: 4px 0 8px; font-size: 15px; color: var(--secondary); }
+.design-filter select { font: inherit; color: var(--label); background: var(--card); border: 1px solid var(--separator, #c6c6c8); border-radius: 8px; padding: 6px 10px; min-height: 36px; }
+.source .evidence { font-size: 15px; }
+.source .evidence-note { font-size: 14px; color: var(--secondary); }

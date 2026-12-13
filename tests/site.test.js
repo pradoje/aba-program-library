@@ -12,13 +12,13 @@ function build(root, drafts = true) {
 }
 
 test("report and program pages keep each program's own review status", () => {
-  const root = makeFixture(["handwashing", "using-toys-the-right-way"]);
-  markSyntheticReviewed(root, "handwashing");
+  const root = makeFixture(["toothbrushing", "using-toys-the-right-way"]);
+  markSyntheticReviewed(root, "toothbrushing");
   const b = build(root);
   assert.equal(b.code, 0, b.out);
   const report = b.read("report.html");
   const art = (slug) => report.slice(report.indexOf(`id="r-${slug}"`), report.indexOf("</article>", report.indexOf(`id="r-${slug}"`)));
-  const reviewed = art("handwashing");
+  const reviewed = art("toothbrushing");
   const pending = art("using-toys-the-right-way");
   assert.match(reviewed, /Status:<\/strong> BCBA reviewed \(version [^,]+, 2000-01-01\)/);
   assert.doesNotMatch(reviewed, /review pending/);
@@ -33,15 +33,15 @@ test("report and program pages keep each program's own review status", () => {
   const page = b.read("programs/using-toys-the-right-way.html");
   assert.match(page, /BCBA review pending/);
   assert.doesNotMatch(page, /Reviewed by pending|Date pending/);
-  assert.doesNotMatch(b.read("programs/handwashing.html"), /review pending/);
+  assert.doesNotMatch(b.read("programs/toothbrushing.html"), /review pending/);
 });
 
 test("the public build lists only reviewed programs", () => {
-  const root = makeFixture(["handwashing", "using-toys-the-right-way"]);
-  markSyntheticReviewed(root, "handwashing");
+  const root = makeFixture(["toothbrushing", "using-toys-the-right-way"]);
+  markSyntheticReviewed(root, "toothbrushing");
   const b = build(root, false);
   assert.equal(b.code, 0, b.out);
-  assert.ok(existsSync(join(root, "out/programs/handwashing.html")));
+  assert.ok(existsSync(join(root, "out/programs/toothbrushing.html")));
   assert.ok(!existsSync(join(root, "out/programs/using-toys-the-right-way.html")));
 });
 
@@ -56,9 +56,9 @@ test("earlier approvals are shown with the version they covered, never as curren
 });
 
 test("the build refuses to publish an unresolved placeholder", () => {
-  const root = makeFixture(["handwashing"]);
-  const { data, body } = readProgram(root, "handwashing");
-  writeProgram(root, "handwashing", data, body.replace("## Goal\n\n", "## Goal\n\n[PLACEHOLDER] "));
+  const root = makeFixture(["toothbrushing"]);
+  const { data, body } = readProgram(root, "toothbrushing");
+  writeProgram(root, "toothbrushing", data, body.replace("## Goal\n\n", "## Goal\n\n[PLACEHOLDER] "));
   const b = build(root);
   assert.notEqual(b.code, 0);
   assert.match(b.out, /PLACEHOLDER/);
@@ -80,7 +80,7 @@ test("a renamed program keeps its id and link, and its old title still finds it"
 });
 
 test("the Report page tells users what is shared and what pasted text is kept", () => {
-  const root = makeFixture(["handwashing"]);
+  const root = makeFixture(["toothbrushing"]);
   const report = build(root).read("report.html");
   assert.match(report, /Sharing sends a link with only the program names/);
   assert.match(report, /Everything else you paste is discarded right away/);

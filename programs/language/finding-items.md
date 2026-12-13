@@ -44,6 +44,11 @@ sources:
   pmcid: PMC6852289
   url: "https://pubmed.ncbi.nlm.nih.gov/31168841/"
   role: Primary study
+  design: single-case experimental design
+  participants: 4
+  ages: "unconfirmed"
+  population: "autism"
+  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
   summary: Four young children with autism who could not yet pick pictures by name learned to do so with a package. Three pictures were shown and their positions rotated, and the child repeated the spoken word before choosing. A matching picture was held up as the prompt, with a delay that grew from 0 to 20 s. After an error, the trial was repeated until the child answered without help. All children learned every target, though three needed small changes (requiring a scan of the pictures, fixing a middle-position bias, or saying two similar words more distinctly). Two children also began naming most of the pictures without being taught.
 - authors: Grow, L., & LeBlanc, L.
   year: 2013
@@ -57,6 +62,10 @@ sources:
   pmcid: PMC3680153
   url: "https://pubmed.ncbi.nlm.nih.gov/25729507/"
   role: Review
+  design: narrative review
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "practice recommendations for teaching listener skills"
   summary: A practice paper that draws on the research to give five recommendations for teaching listener skills. Make sure the learner is attending to the instruction and the materials. Remove accidental cues such as glances, hand position and voice tone. Teach several targets mixed together from the start (not one at a time), use short instructions, rotate positions evenly, and pick wrong choices that differ in the key feature. Choose a prompt that can be faded, and give better rewards for unprompted answers. Finally, check for and fix faulty stimulus control (such as position bias or answering before the instruction ends).
 release: launch
 status: draft

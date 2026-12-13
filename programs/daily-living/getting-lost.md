@@ -45,6 +45,11 @@ sources:
   pmcid: PMC3297342
   url: "https://pubmed.ncbi.nlm.nih.gov/22403465/"
   role: Primary study
+  design: single-case experimental design
+  participants: 3
+  ages: "10–11 years"
+  population: "autism (boys)"
+  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
   summary: Three boys with autism (10–11 years) were taught in real stores what to do when separated from a parent. Before each trial the therapist reviewed three rules (call out for Mom or Dad; if that doesn't work, find a worker; tell the worker you are lost). The parent quietly walked away, the therapist started a role-play ("Oh no! Where's Mom? What should you do?"), and prompted with questions and then directions if needed, praising after the child told a worker. The last training trial was done without the therapist. All three then did the full response in untrained stores, with hidden helpers watching for safety.
 - authors: Baruni, R. R., & Miltenberger, R. G.
   year: 2022
@@ -58,6 +63,10 @@ sources:
   pmcid: PMC9582057
   url: "https://pubmed.ncbi.nlm.nih.gov/36465597/"
   role: Review
+  design: narrative review
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "safety-skills research with children"
   summary: A review of safety-skills research. Skills should be tested in realistic situations where the child does not know it is a test; generalization needs planning (fading the trainer, many places and people); maintenance checks should continue past 3 months; parents can deliver training; and learners with developmental disabilities may need extra prompting, tangible rewards or video models.
 release: launch
 status: draft

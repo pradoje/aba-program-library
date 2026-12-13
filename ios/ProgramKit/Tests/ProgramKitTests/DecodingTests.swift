@@ -99,4 +99,29 @@ final class DecodingTests: XCTestCase {
         let html = ProtocolDocument.html(for: p, exportDate: Date())
         XCTAssertTrue(html.contains("Reviewed by Test Reviewer, BCBA (BACB certification 0-00-00000) on 2000-01-01"))
     }
+
+    func testEvidenceDetailsOldAndNewFiles() throws {
+        // Older file: no evidence fields; the card falls back to "1 study cited".
+        let old = try XCTUnwrap(ProgramIndexDecoder.decode(TestData.indexJSON(programs: TestData.programJSON())).programs.first)
+        XCTAssertNil(old.sources.first?.design)
+        XCTAssertNil(old.sources.first?.evidenceLine)
+        XCTAssertEqual(old.studiesCitedLabel, "1 study cited")
+        XCTAssertEqual(old.studyDesigns, [])
+
+        let json = TestData.programJSON(extra: #", "evidenceSummary": "1 study: 1 single-case, 3 participants""#)
+            .replacingOccurrences(of: #""role": "Primary study","#,
+                                  with: #""role": "Primary study", "design": "single-case experimental design", "participants": 3, "ages": "4–8 years", "population": "autism", "evidenceNote": "Note.","#)
+        let p = try XCTUnwrap(ProgramIndexDecoder.decode(TestData.indexJSON(programs: json)).programs.first)
+        let s = try XCTUnwrap(p.sources.first)
+        XCTAssertEqual(s.participants, "3")
+        XCTAssertEqual(s.evidenceLine, "Single-case experimental design · 3 participants · 4–8 years · autism")
+        XCTAssertEqual(p.studiesCitedLabel, "1 study: 1 single-case, 3 participants")
+        XCTAssertEqual(p.studyDesigns, ["single-case"])
+        XCTAssertEqual(ProgramSearch.results(in: [p, old], query: "", design: "single-case").map(\.id), [p.id])
+        XCTAssertTrue(ProtocolDocument.html(for: p, exportDate: Date()).contains("Evidence: Single-case experimental design · 3 participants"))
+
+        // Round trip keeps participants a number.
+        let encoded = String(decoding: try JSONEncoder().encode(s), as: UTF8.self)
+        XCTAssertTrue(encoded.contains(#""participants":3"#))
+    }
 }
