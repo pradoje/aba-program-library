@@ -167,7 +167,7 @@ When the learner wants information they don't have, they ask a question ("Where 
 ### When to stop and tell your BCBA
 
 {{default:stop-core-simplified}}
-- Don't hide their talker, comfort item, food or water to make them ask.
+- Don't hide their AAC, comfort item, food or water to make them ask.
 - Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards

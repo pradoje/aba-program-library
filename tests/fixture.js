@@ -33,6 +33,8 @@ export function makeFixture(slugs, { release = "launch" } = {}) {
   for (const f of ["clinical-defaults.yml", "library.yml", "LICENSE", "LICENSE-CONTENT"]) {
     try { cpSync(join(REPO, f), join(root, f)); } catch {}
   }
+  // Fixtures start with unapproved defaults, whatever state the real file is in.
+  unapproveDefaultsSynthetic(root);
   symlinkSync(join(REPO, "node_modules"), join(root, "node_modules"), "dir");
   for (const domain of readdirSync(join(root, "programs"))) {
     const dir = join(root, "programs", domain);
@@ -80,6 +82,18 @@ export function approveDefaultsSynthetic(root) {
     .replace(/^approvedBy: .*$/m, `approvedBy: "${TEST_REVIEWER}"`)
     .replace(/^approvedDate: .*$/m, "approvedDate: 2000-01-01");
   text = text.replace(/^approvedContentHash: .*\n/m, "").replace(/^(approvedDate: .*)$/m, `$1\napprovedContentHash: "${defaultsContentHash(data)}"`);
+  writeFileSync(f, text);
+}
+
+/// Resets the fixture's copy of clinical-defaults.yml to unapproved. Never touches the real file.
+export function unapproveDefaultsSynthetic(root) {
+  const f = join(root, "clinical-defaults.yml");
+  if (!existsSync(f)) return;
+  const text = readFileSync(f, "utf8")
+    .replace(/^status: .*$/m, "status: unapproved")
+    .replace(/^approvedBy: .*$/m, "approvedBy: pending")
+    .replace(/^approvedDate: .*$/m, "approvedDate: pending")
+    .replace(/^approvedContentHash: .*\n/m, "");
   writeFileSync(f, text);
 }
 
