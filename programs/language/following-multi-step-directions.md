@@ -153,5 +153,5 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does the acti
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Vosters & Luczynski (2020) via BACB journal access (Wiley); Grow & LeBlanc (2013) on PMC (open access).
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Vosters & Luczynski (2020) via Wiley; Grow & LeBlanc (2013) on PMC (open access).
 - One study, three children; one child needed a separate echoic program before step 3 (60 sessions). Three-step directions were not tested.

@@ -160,6 +160,6 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner responds to t
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Conine et al. (2020) via BACB journal access (Wiley); Grow & LeBlanc (2013) on PMC (open access).
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Conine et al. (2020) via Wiley; Grow & LeBlanc (2013) on PMC (open access).
 - The study defined a correct response as looking at the adult's eye area for any length of time, and did not require direct or held eye contact. The draft follows that ⚑.
 - Candidate not read: Conine et al. (2025, JABA 10.1002/jaba.2931), on screening and caregiver training for response to name.

@@ -152,6 +152,6 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner shows you som
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Taylor & Hoch (2008) on PMC (open access); Gomes et al. (2020) via BACB/Sage.
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Taylor & Hoch (2008) on PMC (open access); Gomes et al. (2020) via Sage.
 - Overlap: the Language program "Asking for Attention" also uses Taylor & Hoch (2008) for "Look!" bids. Consider whether that program should focus on attention requests only.
 - The learner with the lowest language score in Gomes et al. did not generalize to an untaught kind of item.

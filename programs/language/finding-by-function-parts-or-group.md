@@ -140,6 +140,6 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner picks the rig
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Bao et al. (2017) via BACB journal access (Wiley); Grow & LeBlanc (2013) on PMC (open access).
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Bao et al. (2017) via Wiley; Grow & LeBlanc (2013) on PMC (open access).
 - Bao et al. (2017) taught one clue type per child (feature, function or class); three children total. Some of their feature targets were advanced (e.g., "calcium"); pick everyday targets ⚑.
 - "Saying first" worked best in this study, but other studies have mixed results; the authors note some learners may do better another way.

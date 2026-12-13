@@ -145,5 +145,5 @@ Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets about 13
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Grow & LeBlanc (2013) on PMC (open access); Bao et al. (2017) via BACB journal access (Wiley).
+- **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Grow & LeBlanc (2013) on PMC (open access); Bao et al. (2017) via Wiley.
 - **Evidence gap:** Bao et al. (2017) taught features such as "has wings", not color, size or describing words. No study read taught finding by size or describing words directly. Candidate not read: Lee et al. (2025, JABA 10.1002/jaba.70025), matrix training with listener tests.
