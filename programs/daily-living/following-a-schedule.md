@@ -68,7 +68,7 @@ sources:
   participants: 5
   ages: "unconfirmed"
   population: "3 with autism, 2 typically developing"
-  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
+  evidenceNote: "Single-case design; the specific design was not confirmed from the full text."
   summary: A child's watch showed a picture for each activity at set times and vibrated every minute. Two typically developing children used it to complete a morning routine on their own, and three autistic boys used it to move through three 5-minute play activities and clean-up. With the watch, independent engagement was as high as or higher than with adult spoken prompts, and the children asked the adult for attention less often. Praise at the end was the only reward.
 - authors: Shipley-Benamou, R., Lutzker, J. R., & Taubman, M.
   year: 2002
@@ -84,7 +84,7 @@ sources:
   participants: 3
   ages: "5 years"
   population: "autism"
-  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
+  evidenceNote: "Single-case design; the specific design was not confirmed from the full text."
   summary: Three 5-year-olds with autism learned household tasks such as setting the table and feeding a pet from a short over-the-shoulder video watched before each try, and kept doing them without the video. Cited here as one way to teach a single activity before it goes on the schedule.
 - authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
   year: 2016

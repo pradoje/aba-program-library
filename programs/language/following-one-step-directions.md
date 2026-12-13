@@ -62,7 +62,7 @@ sources:
   participants: 2
   ages: "5 years"
   population: "autism (boys)"
-  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
+  evidenceNote: "Single-case design; the specific design was not confirmed from the full text."
   summary: Two 5-year-old boys with autism did not follow a hard direction ("Give me the iPad"). Neither three-step guided compliance (say it, then say and show it, then say it and guide) nor a snack for following the direction worked alone. Combined, giving a snack only when the boy followed the first spoken direction, they worked for both boys. The snack was then thinned to about every third time with no loss of compliance.
 - authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
   year: 2016
@@ -76,9 +76,10 @@ sources:
   population: "not applicable (guidance page, not a study)"
   summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
 release: launch
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-13
+reviewedContentHash: "73431e982c3e44ba"
 version: "0.1"
 ---
 

@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": "4b6670cda1c0",
+  "contentVersion": "77cefe9aee3f",
   "reviewers": [
     {
       "name": "Juan Prado",
@@ -348,7 +348,7 @@
           "participants": 3,
           "ages": "4–8 years",
           "population": "autism",
-          "evidenceNote": "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text.",
+          "evidenceNote": "Single-case design; the specific design was not confirmed from the full text.",
           "summary": "Three children with autism (4–8 years) were given short tasks (e.g., color a shape) where one step was either impossible (a jar lid screwed on tight) or possible (lid loose), mixed at random. They were prompted to try first and then say \"Help, please\" only on impossible trials, with help, praise and a small reward. At first two children began asking on possible tasks too, but with continued mixed practice all three asked only when they truly could not do it, and this carried over to a set of tasks never taught."
         },
         {
@@ -387,9 +387,9 @@
       ],
       "contributors": [],
       "release": "launch",
-      "status": "draft",
-      "reviewedBy": "pending",
-      "reviewedDate": "pending",
+      "status": "reviewed",
+      "reviewedBy": "Juan Prado, BCBA",
+      "reviewedDate": "2026-12-13",
       "version": "0.1",
       "goal": "When the learner is stuck, unsure, tired, hurt or in danger, they will ask a nearby adult for help (vocally, or with a sign, picture, device or call button chosen by the BCBA). As a separate goal, the learner will do more of the tasks they can do on their own. A request for help is always a reasonable message and is never punished. This holds across different tasks, adults and settings, including tasks never taught.",
       "whenNotToUse": "- The task is unsafe or far too hard for the learner; change the task first.\n- The learner has no reliable way to ask yet (word, sign, card, device or call button); set one up first.\n- Never set up a problem the learner cannot fix or get help with, or leave them stuck in a way that is upsetting.",
@@ -400,6 +400,12 @@
       "reinforcement": "- The main reinforcer is the help itself, followed by finishing the task.\n- During teaching, also give descriptive praise for asking (\"Good job asking for help!\") and a small preferred item for finishing the task, on both trial types (Rodriguez et al., 2017).\n- After mastery, fade to help alone for requests and plain praise for finishing; Rodriguez et al. (2017) found correct use held up under these everyday conditions.",
       "generalization": "- New \"stuck\" situations never taught (different action, different room); Rodriguez et al. (2017) and Thompson & Hanson (2024) both tested this\n- Different adults, including caregivers and classroom staff\n- Real routines: snack containers, coats and zippers, homework, toys with dead batteries\n- Later, teach the learner to say what they need help with (\"Open, please\", \"I need the stool\"), because \"help\" alone does not tell the listener what to do (Rodriguez et al., 2017 discussion)\n- Maintenance probes after mastery, at intervals the BCBA sets for each learner (for example, 2, 4 and 8 weeks; for longer routines, 1, 3 and 6 months)",
       "simplifiedProtocol": "### What you're teaching\n\nThe learner asks for help when they're stuck. Separately, they do more of the tasks they can do on their own. Asking for help is never wrong.\n\n### Get ready\n\n- Pairs of items that look the same: one that works and one that doesn't (tight vs. loose jar lid, glued vs. working scissors, toy with and without batteries)\n- Set them up out of the learner's sight\n- Small rewards for finishing, and the data sheet\n- Your BCBA's plan: 3 tasks, 12 mixed tries per session (half \"can't do it\", half \"can do it\")\n\n### Steps\n\n1. Give the instruction (\"Color the circle\"). Give 5 seconds to start.\n2. Say \"Give it a try.\" **Help right away, no try needed,** if they seem hurt, unsure, tired, frustrated or in danger (sharp, hot, high, heavy), or if they ask.\n3. **\"Can't do it\" task:** after they try, help them ask: \"Say 'help, please'\" (or guide them to their device).\n4. When they ask, help right away by doing only the stuck part. Then let them finish and give the reward.\n5. **\"Can do it\" task:** if they finish on their own, praise and reward. If they ask for help, help a little (show the first step) and let them finish.\n6. Once they ask with your help, wait about 2 seconds before helping them ask.\n7. Write down two things on separate lines: did they ask when stuck, and did they do the \"can do\" tasks on their own.\n8. Some learners ask on easy tasks at first. That's okay. Keep mixing tasks evenly.\n\n### If they get it wrong or don't respond\n\n1. Asks without trying: help. On a task they usually do, help with the first step and let them finish.\n2. Asks on a \"can do it\" task: not a mistake. Help a little, let them finish, write it down.\n3. Doesn't ask on a \"can't do it\" task: help them ask, then help with the task.\n4. Upset while stuck: help first and make things safe. Then show \"Help, please.\" Follow the behavior plan for anything more.\n\n### When to stop and tell your BCBA\n\n- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.\n- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their AAC to get them to answer.\n- If they don't want to come back after a break, end calmly and write down what happened.\n- If they get upset while stuck, help them right away.\n- Tell your BCBA the same day if they often say no to this program or get upset.\n\n### Rewards\n\n- The help itself, then finishing the task\n- Praise for asking (\"Good job asking for help!\") and a small item for finishing\n- Later, fade to just the help and plain praise\n\n### When it's learned\n\nYour BCBA sets the exact rule. Tell your BCBA when the learner asks for help almost every time they're stuck, and does most \"can do\" tasks on their own, for two sessions, then on new tasks. The two are scored separately.",
+      "reviewer": {
+        "name": "Juan Prado",
+        "credential": "BCBA",
+        "certifyingBody": "BACB",
+        "certificationNumber": "1-20-42600"
+      },
       "evidenceSummary": "2 studies: 2 single-case, 4 participants"
     },
     {
@@ -692,7 +698,7 @@
           "participants": 2,
           "ages": "5 years",
           "population": "autism (boys)",
-          "evidenceNote": "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text.",
+          "evidenceNote": "Single-case design; the specific design was not confirmed from the full text.",
           "summary": "Two 5-year-old boys with autism did not follow a hard direction (\"Give me the iPad\"). Neither three-step guided compliance (say it, then say and show it, then say it and guide) nor a snack for following the direction worked alone. Combined, giving a snack only when the boy followed the first spoken direction, they worked for both boys. The snack was then thinned to about every third time with no loss of compliance."
         },
         {
@@ -711,9 +717,9 @@
       ],
       "contributors": [],
       "release": "launch",
-      "status": "draft",
-      "reviewedBy": "pending",
-      "reviewedDate": "pending",
+      "status": "reviewed",
+      "reviewedBy": "Juan Prado, BCBA",
+      "reviewedDate": "2026-12-13",
       "version": "0.1",
       "goal": "The learner will follow simple one-step directions within 10 s, with different adults and in different places.",
       "whenNotToUse": "- This program checks understanding of words. It is not for teaching a learner to comply with demands they want to refuse.\n- The learner has a hearing difficulty that has not been checked.",
@@ -724,6 +730,12 @@
       "reinforcement": "- Praise for every direction followed.\n- If praise is not enough, give a preferred snack or item when the learner follows the first spoken direction, thinned over time to about every 2nd, then every 3rd time (adapted from Wilder et al., 2020, where reinforcement plus guided compliance worked when neither worked alone).\n- Reward unprompted responses more than prompted ones (Grow & LeBlanc, 2013).",
       "generalization": "- Different adults (to check that your cues are not doing the work) (Grow & LeBlanc, 2013)\n- Different rooms and real routines\n- Directions given from across the room\n- Maintenance probes after mastery, at intervals the BCBA sets for each learner (for example, 2, 4 and 8 weeks; for longer routines, 1, 3 and 6 months)",
       "simplifiedProtocol": "### What you're teaching\n\nThe learner understands and follows simple one-step directions (\"Clap\", \"Get your shoes\") within 10 seconds, with different adults and places.\n\n### Get ready\n\n- Objects for the directions (ball, cup, shoes)\n- Your BCBA's list of directions, rotated evenly\n- Preferred items, data sheet\n\n### Steps\n\n1. Start with 3 easy, neutral directions that look and sound very different (\"Clap\", \"Stand up\", \"Touch head\"). Not things they would rather not do, like giving up a favorite toy.\n2. Mix them every session (about 3 times each in 9 tries).\n3. Get their attention. Say the direction once, in a normal voice.\n4. Don't look at the target, move your hands, or start the action while you talk.\n5. Practice from different positions (sitting, standing).\n6. If they don't respond (and are not saying no), use 3-step help:\n   - Say it. Wait 10 seconds.\n   - Say it again and show them. Wait 10 seconds.\n   - Say it again and show them once more. Guide lightly only if your BCBA says so and they are OK with touch.\n7. If they clearly say no (words, head shake, sign, device, pushing it away): say \"OK\", write \"declined\" (not wrong), and go on. Don't make them do it. Tell your BCBA if it happens a lot.\n8. Add new directions when a set is learned.\n\n### If they get it wrong or don't respond\n\n1. No response after 10 seconds: go to the next help step.\n2. A clear \"no\" is not a mistake. Write \"declined\" and move on.\n3. Starts before you finish talking, or does several actions: the directions may be too alike. Tell your BCBA.\n\n### When to stop and tell your BCBA\n\n- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.\n- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their AAC to get them to answer.\n- If they don't want to come back after a break, end calmly and write down what happened.\n- A clear no is not a mistake. Say \"OK\", write \"declined\" and move on.\n- Tell your BCBA the same day if they often say no to this program or get upset.\n\n### Rewards\n\n- Praise for every direction followed\n- If praise isn't enough, a favorite snack or item only when they follow the first time you say it\n- Over time, give the item every 2nd, then every 3rd time\n- Reward following on their own more than following with help\n\n### When it's learned\n\nYour BCBA sets the exact rule. Tell your BCBA when the learner follows each direction within 10 seconds without help on about 80% of tries (not counting declines), 3 sessions in a row, with 2 adults.",
+      "reviewer": {
+        "name": "Juan Prado",
+        "credential": "BCBA",
+        "certifyingBody": "BACB",
+        "certificationNumber": "1-20-42600"
+      },
       "evidenceSummary": "2 studies: 1 narrative review, 1 single-case, 2 participants"
     },
     {
@@ -1033,7 +1045,7 @@
           "participants": 3,
           "ages": "6–18 years",
           "population": "developmental disabilities",
-          "evidenceNote": "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text.",
+          "evidenceNote": "Single-case design; the specific design was not confirmed from the full text.",
           "summary": "Three learners (6–18 years) went through 1-minute trials with a preferred item in view and three timed prompts (a general \"If you want this, ask me for it,\" then a full-word model, then a first-sound model). The pattern showed what was missing for each. One began asking once asking paid off, one only copied the first sound and needed shaping, and one said the word only after a prompt and needed prompt fading. Each matched approach produced the target requests."
         },
         {
@@ -1053,7 +1065,7 @@
           "participants": 7,
           "ages": "about 6–12 years",
           "population": "autism (boys)",
-          "evidenceNote": "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text.",
+          "evidenceNote": "Single-case design; the specific design was not confirmed from the full text.",
           "summary": "Seven boys with autism (about 6–12 years) were shown a favorite snack or drink and immediately heard \"I want (item)\". After 3 correct copies, the adult waited 2 s longer before modeling, up to 10 s. All seven learned to ask on their own (18 of 20 trials) and used the request with a new room, a new person and untaught items."
         },
         {
@@ -1072,9 +1084,9 @@
       ],
       "contributors": [],
       "release": "launch",
-      "status": "draft",
-      "reviewedBy": "pending",
-      "reviewedDate": "pending",
+      "status": "reviewed",
+      "reviewedBy": "Juan Prado, BCBA",
+      "reviewedDate": "2026-12-13",
       "version": "0.1",
       "goal": "The learner will ask for wanted items and activities (by word, sign or picture, as chosen by the BCBA) when the item is present and wanted, without an adult first asking \"What do you want?\" or modeling the word, across different adults, settings and items. Response form (vocal, sign, picture or device) set by the supervising BCBA for each learner.",
       "whenNotToUse": "- The learner has no item or activity they clearly want right now; run a preference assessment first.\n- The learner has serious problem behavior when an adult holds an item; the BCBA writes a function-based plan before practice starts.\n- The item is a basic need (food at mealtimes, water, the bathroom, comfort); those are never held back for practice.",
@@ -1085,6 +1097,12 @@
       "reinforcement": "- The reinforcer is the item or activity requested. Deliver it within about 1–2 s, along with brief praise.\n- Differential reinforcement: give more of the item or longer access for independent requests than for prompted ones.\n- Keep amounts small so motivation stays high across many opportunities.\n- Every correct request is reinforced while the skill is new; do not thin this schedule early.",
       "generalization": "- Different adults (caregivers, siblings, other staff) holding the items\n- Different settings (kitchen, playground, car)\n- Untaught examples of the same item (different brands, colors, sizes)\n- Requests across a room or after getting an adult's attention\n- Check that the request is tied to the item, not to the adult's questions: Charlop et al. (1985) asked unrelated questions (e.g., \"What do you want?\" and an off-topic phrase) and made sure the learner did not answer with a request\n- Maintenance probes after mastery, at intervals the BCBA sets for each learner (for example, 2, 4 and 8 weeks; for longer routines, 1, 3 and 6 months)",
       "simplifiedProtocol": "### What you're teaching\n\nThe learner asks for things they want (by word, sign or picture, as your BCBA chose) without you asking \"What do you want?\" first.\n\n### Get ready\n\n- 5–10 favorite items, snacks or activities\n- Clear containers or a high shelf (items in view but out of reach)\n- Picture cards or sign guide, if used\n- Your BCBA's target word for each item and how to help\n- Data sheet\n\n### Steps\n\n1. Do a quick check of what they want right now. Let them sample items.\n2. When they are near and interested, hold the item in view but out of reach. They don't have to be still or look at you.\n   Any clear word, sign, point, picture or device message is a request, even if they are upset. Give it (or say when they can have it). Write down how they asked and how much help you gave.\n3. Don't ask \"What do you want?\"\n4. At first, say the word right away (\"Cookie\"). When they copy it, give the item.\n5. After 3 right in a row, wait 2 seconds before saying the word.\n6. Each time they get 3 in a row, wait 2 seconds longer, up to 10 seconds.\n7. If they ask before you say it, give the item right away. That's the goal.\n8. Give a small piece or short turn. When the turn is over, the next chance starts.\n9. Practice lots of short chances in play, snacks and routines, not just at the table.\n10. For signs: guide their hands fully, then partly, then just show them.\n11. Over time, your BCBA may ask you to model a clearer word or sign after you give the item. Never hold the item back for a \"better\" request once they have clearly asked.\n\n### If they get it wrong or don't respond\n\n1. Keep the item in view, say the word right away, and give the item (maybe a smaller amount) when they copy it, or when they ask any clear way. Next time, wait a little less before helping.\n2. Never say \"No\" and put it away when they want it.\n3. Upset or problem behavior while waiting: shorten the wait, and tell your BCBA.\n\n### When to stop and tell your BCBA\n\n- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.\n- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their AAC to get them to answer.\n- If they don't want to come back after a break, end calmly and write down what happened.\n- If they get upset while you hold the item, give it to them and tell your BCBA.\n- Tell your BCBA the same day if they often say no to this program or get upset.\n\n### Rewards\n\n- The item they asked for, within 1–2 seconds, with quick praise\n- More or longer for asking on their own than for helped asks\n- Reward every right request while the skill is new\n\n### When it's learned\n\nYour BCBA sets the exact rule. Tell your BCBA when the learner asks on their own about 18 of 20 times, then in a new place, with a new adult and new items.",
+      "reviewer": {
+        "name": "Juan Prado",
+        "credential": "BCBA",
+        "certifyingBody": "BACB",
+        "certificationNumber": "1-20-42600"
+      },
       "evidenceSummary": "2 studies: 2 single-case, 10 participants"
     },
     {
@@ -1742,7 +1760,7 @@
           "participants": 5,
           "ages": "unconfirmed",
           "population": "3 with autism, 2 typically developing",
-          "evidenceNote": "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text.",
+          "evidenceNote": "Single-case design; the specific design was not confirmed from the full text.",
           "summary": "A child's watch showed a picture for each activity at set times and vibrated every minute. Three autistic boys used it to move through three 5-minute play activities and then clean-up, and two typically developing children used it for a morning routine. With the watch, independent engagement was as high as or higher than with adult spoken prompts, and children asked the adult for attention less often. Praise at the end was the only reward."
         },
         {
@@ -1760,7 +1778,7 @@
           "participants": 3,
           "ages": "5 years",
           "population": "autism",
-          "evidenceNote": "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text.",
+          "evidenceNote": "Single-case design; the specific design was not confirmed from the full text.",
           "summary": "Three 5-year-olds with autism watched a short video, filmed over an adult's shoulder so that only the hands and materials showed, of a household task such as setting the table, feeding a pet, cleaning a fish bowl or mailing a letter. They watched it once before each try. All three learned their tasks, kept doing them without the video and a month later, and did them at home too. One child needed the screen lowered and a pointing cue to pay attention. The children already imitated, followed short directions and liked videos."
         }
       ],
@@ -1863,7 +1881,7 @@
           "participants": 5,
           "ages": "unconfirmed",
           "population": "3 with autism, 2 typically developing",
-          "evidenceNote": "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text.",
+          "evidenceNote": "Single-case design; the specific design was not confirmed from the full text.",
           "summary": "A child's watch showed a picture for each activity at set times and vibrated every minute. Two typically developing children used it to complete a morning routine on their own, and three autistic boys used it to move through three 5-minute play activities and clean-up. With the watch, independent engagement was as high as or higher than with adult spoken prompts, and the children asked the adult for attention less often. Praise at the end was the only reward."
         },
         {
@@ -1881,7 +1899,7 @@
           "participants": 3,
           "ages": "5 years",
           "population": "autism",
-          "evidenceNote": "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text.",
+          "evidenceNote": "Single-case design; the specific design was not confirmed from the full text.",
           "summary": "Three 5-year-olds with autism learned household tasks such as setting the table and feeding a pet from a short over-the-shoulder video watched before each try, and kept doing them without the video. Cited here as one way to teach a single activity before it goes on the schedule."
         },
         {
@@ -2095,7 +2113,7 @@
           "participants": 8,
           "ages": "9–17 years",
           "population": "intellectual disability",
-          "evidenceNote": "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text.",
+          "evidenceNote": "Single-case design; the specific design was not confirmed from the full text.",
           "summary": "Eight 9–17-year-olds with intellectual disability were taught a 15-step brushing routine once a day by new, briefly trained staff. On each step the trainer waited about 5 s, then gave a general cue, then a short instruction, then a demonstration, then physical help to start the step. Six of eight met the goal (all steps correct in 2 of 3 sessions) within 18–30 sessions, whether they earned tokens plus praise or praise alone. Making learners follow one fixed order at first undid some steps they already did in their own order."
         },
         {
@@ -2154,9 +2172,9 @@
       ],
       "contributors": [],
       "release": "launch",
-      "status": "draft",
-      "reviewedBy": "pending",
-      "reviewedDate": "pending",
+      "status": "reviewed",
+      "reviewedBy": "Juan Prado, BCBA",
+      "reviewedDate": "2026-12-13",
       "version": "0.1",
       "goal": "The learner will brush their teeth on their own, including getting ready, brushing every part of the mouth for about 2 minutes, spitting out the extra toothpaste when able, and cleaning up, at natural times (morning and bedtime) at home and other places.",
       "whenNotToUse": "- The learner does not yet accept a toothbrush or toothpaste in the mouth; start with tolerance work planned by the BCBA.\n- The learner has mouth pain, bleeding gums or a dental problem; ask the family to see a dentist first.\n- Swallowing or gagging difficulties; ask the BCBA and the family's health professional about a safe paste and amount first.",
@@ -2167,6 +2185,12 @@
       "reinforcement": "- Short, specific praise after each step done correctly (\"Nice brushing the top!\")\n- Optional tokens after each correct step, traded for a preferred item at the end (Horner & Keilitz, 1975 traded 5 tokens for sugarless gum). Avoid sugary food rewards around brushing.\n- Esposito et al. (2024) varied reinforcers and moved to a token system and a thinner schedule once steps were independent.\n- Over time, a clean mouth and moving on to the next activity take over",
       "generalization": "- Home (morning and bedtime) as well as school or clinic\n- Different caregivers using the same steps and prompts\n- Different toothbrushes (manual, electric), toothpastes, cups and sinks\n- Travel or overnight settings\n- Maintenance probes after mastery, at intervals the BCBA sets for each learner (for example, 2, 4 and 8 weeks; for longer routines, 1, 3 and 6 months)\n- Share progress with the learner's dentist if the family wishes",
       "simplifiedProtocol": "### What you're teaching\n\nThe learner brushes their teeth on their own: gets the brush ready, brushes every part of the mouth, spits, rinses and cleans up.\n\n### Get ready\n\n- Toothbrush, toothpaste, cup, towel or tissue (step stool if needed)\n- Your BCBA's written step list for this learner\n- Picture steps by the sink, or a short video, if used\n- A timer or song for brushing time\n- Data sheet (one line per step), praise, tokens or a reward (not sugary food)\n\n### Steps\n\nThe steps: water on, wet brush, cap off, toothpaste on, cap on, brush outsides, brush tops (biting parts), brush insides, spit out the extra toothpaste (if they can), wipe mouth, rinse the brush and the sink, water off, put things away. **No mouth rinse** (no sip-and-swish) after brushing with fluoride toothpaste, unless your BCBA says the learner's dentist wants one.\n\n1. At brushing time, say \"Brush your teeth.\"\n2. For each step, wait about 5 seconds. If they don't start, give the next bit of help:\n   - Say \"What's next?\" or point to the picture.\n   - Tell them the step (\"Put the cap on\").\n   - Show them while you say it.\n   - Guide their hands to start, then let them finish.\n3. Use the timer or song so they brush for about 2 minutes in all, covering every part of the mouth. Follow the learner's own dental advice if it is different.\n4. If they already do some steps in their own order, and it works, let them.\n5. Write down each step: on their own, or what help you gave.\n6. If a step is stuck (often spitting or brushing the sides), your BCBA may have you practice it on its own.\n\n### If they get it wrong or don't respond\n\n1. Wrong step, playing, or no start: give the next level of help right away.\n2. Missed part of the mouth: point to it and help them brush there.\n3. Still not done after guiding twice: finish it with them and move on.\n4. Gagging, crying or pushing the brush away: stop that step, give a short break, tell your BCBA.\n\n### When to stop and tell your BCBA\n\n- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.\n- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their AAC to get them to answer.\n- If they don't want to come back after a break, end calmly and write down what happened.\n- If they gag, cry or push the brush away, stop that step and give a short break.\n- Tell your BCBA the same day if they often say no to this program or get upset.\n\n### Rewards\n\n- Short praise after each step (\"Nice brushing the top!\")\n- Tokens for steps, traded for something they like at the end, if used\n- No sugary treats as rewards\n- Over time, a clean mouth and the next fun thing are the reward\n\n### When it's learned\n\nYour BCBA sets the exact rule. Tell your BCBA when the learner does every step alone in 2 of 3 sessions in a row, then at home with a caregiver.",
+      "reviewer": {
+        "name": "Juan Prado",
+        "credential": "BCBA",
+        "certifyingBody": "BACB",
+        "certificationNumber": "1-20-42600"
+      },
       "evidenceSummary": "3 studies: 1 other, 1 randomized trial, 1 single-case, 34 participants"
     },
     {
@@ -2231,7 +2255,7 @@
           "participants": 4,
           "ages": "4–7 years",
           "population": "autism",
-          "evidenceNote": "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text.",
+          "evidenceNote": "Single-case design; the specific design was not confirmed from the full text.",
           "summary": "Four autistic children (4 to 7) were tested with a play-level assessment. Adults then modeled play actions with a matching toy set, with no instructions to copy and no added rewards. Actions at the child's emerging play level were learned in 5 to 7 sessions and carried over to an untaught toy set, though less often. Actions matched to the child's age (a doll acting on its own) were not learned by anyone."
         },
         {
@@ -2275,9 +2299,9 @@
       ],
       "contributors": [],
       "release": "launch",
-      "status": "draft",
-      "reviewedBy": "pending",
-      "reviewedDate": "pending",
+      "status": "reviewed",
+      "reviewedBy": "Juan Prado, BCBA",
+      "reviewedDate": "2026-12-13",
       "version": "0.1",
       "formerTitles": [
         "Using Toys the Right Way"
@@ -2291,6 +2315,12 @@
       "reinforcement": "- Natural: the toy itself, the adult's fun and sound effects, more play.\n- Pane et al. (2022) used no added rewards and the learners still learned level-matched actions.\n- Praise only if needed (Lang et al., 2009). Avoid edibles during play when possible.",
       "generalization": "- An untaught toy set in every test (Pane et al., 2022), and new toys of the same kind\n- Play with the adult across the room or out of the room\n- Peers in a play area (Grow et al., 2017 tested this)\n- Home with caregivers\n- Note that untaught-toy play was about half as frequent as taught-toy play in Pane et al. (2022); teach more sets if needed",
       "simplifiedProtocol": "### What you're teaching\n\nThe learner adds new ways to play with toys, like rolling a car or stacking blocks, alongside the safe play they already enjoy. Lining up or spinning toys is fine; you're adding options, not stopping their play.\n\n### Get ready\n\n- Toys at the learner's play level (your BCBA picks the actions to teach)\n- A matching toy for you\n- Untaught toys for check sessions\n- Toys too big to swallow for this learner\n\n### Steps\n\n1. Play near the learner with your own toy.\n2. Show one play action and say a short word (\"Vroom!\"). Don't tell them to copy.\n3. Wait about 3 seconds to see if they do it with their toy.\n4. Keep playing and showing actions. Follow their lead and interest.\n5. If they line up, spin or sort toys, let them keep going. Join in and add one new action next to them (drive your car down their line: \"Beep beep!\"). Don't take their toy.\n6. Add hands-on help only if your BCBA says so and the learner accepts touch. Fade it quickly.\n7. Your BCBA may also add short play models after naming practice.\n8. Your BCBA will move up a level once they play at this one.\n\n### If they get it wrong or don't respond\n\n1. Show the action again with your toy.\n2. Don't correct new, reasonable ways of playing. That's good variety.\n3. Mouthing a toy with small parts or that isn't safe: calmly swap it for a safe one and tell your BCBA. This is a safety issue, not a play mistake.\n4. They push your toy away or move away: they're saying no for now. Respect it and try later.\n5. Tell your BCBA if they never try the new actions.\n\n### When to stop and tell your BCBA\n\n- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.\n- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their AAC to get them to answer.\n- If they don't want to come back after a break, end calmly and write down what happened.\n- Never take away a toy or stop their own safe play to make them try something new.\n- Tell your BCBA the same day if they often say no to this program or get upset.\n\n### Rewards\n\n- The fun of the toy and playing with you\n- Praise only if needed\n- Try not to use food during play\n\n### When it's learned\n\nYour BCBA sets the exact rule. Tell your BCBA when the learner does several different taught play actions with no help while you stay across the room, including with untaught toys. Their own safe play still counts as play.",
+      "reviewer": {
+        "name": "Juan Prado",
+        "credential": "BCBA",
+        "certifyingBody": "BACB",
+        "certificationNumber": "1-20-42600"
+      },
       "evidenceSummary": "3 studies: 3 single-case, 6 participants"
     },
     {
@@ -2370,15 +2400,15 @@
           "participants": 1,
           "ages": "5 years",
           "population": "autism",
-          "evidenceNote": "⚑ Design inferred: a one-child procedural note; confirm from the full text.",
+          "evidenceNote": "Single-case design; the specific design was not confirmed from the full text.",
           "summary": "A 5-year-old with autism matched spoken names to pictures well but failed picture-to-picture matching with four choices after training with two. Training with three choices, then four, fixed this and carried over to numbers, letters and new pictures. At the table he matched poorly until the cards were laid out like the computer screen, showing that small setup changes can break matching."
         }
       ],
       "contributors": [],
       "release": "launch",
-      "status": "draft",
-      "reviewedBy": "pending",
-      "reviewedDate": "pending",
+      "status": "reviewed",
+      "reviewedBy": "Juan Prado, BCBA",
+      "reviewedDate": "2026-12-13",
       "version": "0.1",
       "formerTitles": [
         "Matching (Identical Objects and Pictures)"
@@ -2392,6 +2422,12 @@
       "reinforcement": "- Praise plus a small preferred item right after correct matches; use a paired-item preference assessment to choose items (Slocum et al., 2012).\n- Richer reinforcement for independent than for prompted matches.\n- Start every correct match reinforced; thin toward intermittent as accuracy improves.",
       "generalization": "- New items and pictures not used in teaching, presented on the first try\n- Probe with a new item among the choices now and then, to check the learner is matching to the sample and not just avoiding one item (suggested by Slocum et al., 2012)\n- Different instructors and settings (table, floor, other rooms)\n- Different formats (tablet and tabletop) and array layouts and sizes\n- Functional matching (socks, shoes, putting dishes away, matching items to a picture list)\n- Maintenance probes after mastery, at intervals the BCBA sets for each learner (for example, 2, 4 and 8 weeks; for longer routines, 1, 3 and 6 months)",
       "simplifiedProtocol": "### What you're teaching\n\nThe learner matches an object or picture to the same one from a group of choices (\"Match\"), and later matches things that are similar.\n\n### Get ready\n\n- Pairs of the same objects (two cups, two blocks) and the same picture cards\n- A mat or tray for the choices\n- Preferred items, data sheet\n\n### Steps\n\n1. Put out at least 3 choices, spaced apart. Change their spots every time.\n2. Hold up the sample where they can see it. Say \"Match.\" Wait 5 seconds.\n3. Right match: praise plus a small preferred item.\n4. Start with very different items (a cup and a block).\n5. Run about 10 tries per session. Don't show the same sample more than 3 times in a row.\n6. If they keep picking the same item or spot, tell your BCBA. They may switch to using the same sample for a whole session, then go back to mixing.\n7. Make it harder step by step: more choices, items that look more alike, objects to pictures.\n   Matching items that are similar but not the same (two different spoons) is a separate goal. Your BCBA gives you a new data sheet for it. Don't count same-item matches on that sheet.\n8. When moving between table, floor and tablet, change only one thing at a time.\n9. Check new items often.\n\n### If they get it wrong or don't respond\n\n1. Wrong match or no match in 5 seconds: guide them to the right one. No reward.\n2. Do the same try again with no help.\n3. Move on, and come back to that sample later.\n4. Don't go back to only 2 choices.\n\n### When to stop and tell your BCBA\n\n- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.\n- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their AAC to get them to answer.\n- If they don't want to come back after a break, end calmly and write down what happened.\n- Only guide their hand if they are OK with it and not pulling away.\n- Tell your BCBA the same day if they often say no to this program or get upset.\n\n### Rewards\n\n- Praise plus a small preferred item for right matches\n- More for matching on their own than with help\n\n### When it's learned\n\nYour BCBA sets the exact rule. Tell your BCBA when the learner gets about 9 of 10 right on their own with 3 or more choices for 2–3 sessions with 2 adults, and matches new items on the first try. Same-item matching and similar-item matching are checked separately.",
+      "reviewer": {
+        "name": "Juan Prado",
+        "credential": "BCBA",
+        "certifyingBody": "BACB",
+        "certificationNumber": "1-20-42600"
+      },
       "evidenceSummary": "2 studies: 1 case study, 1 single-case, 2 participants"
     }
   ]
