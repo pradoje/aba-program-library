@@ -67,13 +67,13 @@ sources:
   participants: 1
   ages: "5 years"
   population: "autism"
-  evidenceNote: "Single-case design; the specific design was not confirmed from the full text."
+  evidenceNote: "A one-child case report; the procedure details were not confirmed from the full text."
   summary: A 5-year-old with autism matched spoken names to pictures well but failed picture-to-picture matching with four choices after training with two. Training with three choices, then four, fixed this and carried over to numbers, letters and new pictures. At the table he matched poorly until the cards were laid out like the computer screen, showing that small setup changes can break matching.
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
 reviewedDate: 2026-12-13
-reviewedContentHash: "9d0d533b52753495"
+reviewedContentHash: "d198f67b434d2af7"
 version: "0.1"
 ---
 
