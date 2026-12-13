@@ -9,15 +9,14 @@ import { loadDefaults, substitute, PENDING_OPEN } from "../scripts/lib/defaults.
 
 const defaults = loadDefaults(REPO);
 
-test("the real defaults file is valid, unapproved, and carries no ⚑ in its text", () => {
+test("the real defaults file is valid and carries no ⚑ in its text", () => {
   assert.deepEqual(defaults.errors, []);
-  assert.equal(defaults.approved, false);
-  assert.match(readFileSync(join(REPO, "clinical-defaults.yml"), "utf8"), /^approvedBy: pending$/m);
   for (const d of defaults.byId.values()) assert.doesNotMatch(d.text, /⚑|\[PLACEHOLDER|\{\{default:/, d.id);
 });
 
 test("substitute keeps list markers outside the pending highlight", () => {
-  const out = substitute("{{default:assent-core}}\n- Skill line.", defaults, { markPending: true });
+  const pending = { ...defaults, approved: false };
+  const out = substitute("{{default:assent-core}}\n- Skill line.", pending, { markPending: true });
   const lines = out.split("\n");
   assert.ok(lines.every((l) => l.startsWith("- ")), "still a Markdown list");
   assert.ok(lines[0].startsWith(`- ${PENDING_OPEN}`));

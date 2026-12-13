@@ -22,9 +22,10 @@
 #   them by hand. While status is unapproved, no program that uses a default can be approved.
 #   Changing any text after approval makes validation fail until the defaults are approved again.
 
-status: unapproved
-approvedBy: pending
-approvedDate: pending
+status: approved
+approvedBy: "Juan Prado, BCBA"
+approvedDate: 2026-12-13
+approvedContentHash: "6f8e231755673ac5"
 
 defaults:
   - id: assent-core
@@ -42,7 +43,7 @@ defaults:
     usedIn: Simplified protocol, "When to stop and tell your BCBA", in every launch program
     text: |
       - Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
-      - Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
+      - Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their AAC to get them to answer.
       - If they don't want to come back after a break, end calmly and write down what happened.
 
   - id: maintenance-probes
