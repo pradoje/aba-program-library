@@ -52,7 +52,7 @@ sources:
   participants: 4
   ages: "4–7 years"
   population: "autism"
-  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
+  evidenceNote: "Single-case design; the specific design was not confirmed from the full text."
   summary: "Four autistic children (4 to 7) were tested with a play-level assessment. Adults then modeled play actions with a matching toy set, with no instructions to copy and no added rewards. Actions at the child's emerging play level were learned in 5 to 7 sessions and carried over to an untaught toy set, though less often. Actions matched to the child's age (a doll acting on its own) were not learned by anyone."
 - authors: Grow, L. L., Kodak, T., & Clements, A.
   year: 2017
@@ -89,9 +89,10 @@ sources:
   population: "autism"
   summary: "An 8-year-old girl with autism who spun toys was taught play with child-led modeling, most-to-least prompts and praise. On days when she first had free time to spin objects until she stopped on her own, she played more and spun toys less in the following session. One child, pilot study."
 release: launch
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-13
+reviewedContentHash: "71e74be23f34c19a"
 version: "0.1"
 ---
 

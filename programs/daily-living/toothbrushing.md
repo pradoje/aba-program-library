@@ -52,7 +52,7 @@ sources:
   participants: 8
   ages: "9–17 years"
   population: "intellectual disability"
-  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
+  evidenceNote: "Single-case design; the specific design was not confirmed from the full text."
   summary: Eight 9–17-year-olds with intellectual disability were taught a 15-step brushing routine once a day by new, briefly trained staff. On each step the trainer waited about 5 s, then gave a general cue, then a short instruction, then a demonstration, then physical help to start the step. Six of eight met the goal (all steps correct in 2 of 3 sessions) within 18–30 sessions, whether they earned tokens plus praise or praise alone. Making learners follow one fixed order at first undid some steps they already did in their own order.
 - authors: Esposito, M., Piersanti, C., Fadda, R., Boitani, M., Mazza, M., & Marrocco, G.
   year: 2024
@@ -102,9 +102,10 @@ sources:
   population: "not applicable (guidance page, not a study)"
   summary: "Public-health advice: brush twice a day for about 2 minutes with fluoride toothpaste (a smear under 3, a pea-sized amount from 3 to 6), and from age 3 spit out after brushing without rinsing so the fluoride keeps working. Cited for those points; a learner's dentist may advise differently."
 release: launch
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-13
+reviewedContentHash: "44eefde7098ae8cc"
 version: "0.1"
 ---
 

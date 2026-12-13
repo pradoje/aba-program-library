@@ -49,7 +49,7 @@ sources:
   participants: 3
   ages: "6–18 years"
   population: "developmental disabilities"
-  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
+  evidenceNote: "Single-case design; the specific design was not confirmed from the full text."
   summary: Three learners (6–18 years) went through 1-minute trials with a preferred item in view and three timed prompts (a general "If you want this, ask me for it," then a full-word model, then a first-sound model). The pattern showed what was missing for each. One began asking once asking paid off, one only copied the first sound and needed shaping, and one said the word only after a prompt and needed prompt fading. Each matched approach produced the target requests.
 - authors: Charlop, M. H., Schreibman, L., & Thibodeau, M. G.
   year: 1985
@@ -67,7 +67,7 @@ sources:
   participants: 7
   ages: "about 6–12 years"
   population: "autism (boys)"
-  evidenceNote: "⚑ Design inferred (small-n behavior-analytic study); the paper's abstract does not name the design. Confirm from the full text."
+  evidenceNote: "Single-case design; the specific design was not confirmed from the full text."
   summary: Seven boys with autism (about 6–12 years) were shown a favorite snack or drink and immediately heard "I want (item)". After 3 correct copies, the adult waited 2 s longer before modeling, up to 10 s. All seven learned to ask on their own (18 of 20 trials) and used the request with a new room, a new person and untaught items.
 - authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
   year: 2016
@@ -81,9 +81,10 @@ sources:
   population: "not applicable (guidance page, not a study)"
   summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
 release: launch
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-13
+reviewedContentHash: "2f9d7a17a675280b"
 version: "0.1"
 ---
 
