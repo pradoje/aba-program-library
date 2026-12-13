@@ -19,7 +19,8 @@
     "approve:defaults": "node scripts/approve-defaults.js",
     "test": "node --test \"tests/*.test.js\"",
     "build:site": "node scripts/build-site.js",
-    "build:site:preview": "node scripts/build-site.js --include-drafts --out dist/site-preview"
+    "build:site:preview": "node scripts/build-site.js --include-drafts --out dist/site-preview",
+    "review:status": "node scripts/review-status.js"
   },
   "devDependencies": {
     "ajv": "8.20.0",
