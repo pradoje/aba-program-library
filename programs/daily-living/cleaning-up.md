@@ -141,11 +141,7 @@ The learner will put toys and materials back in their places when an activity en
 
 ## Assent and stopping
 
-- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
-- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
-- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
-- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
-- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+{{default:assent-core}}
 - Before clean-up, offer "Save it for later?" when stopping an activity matters to the learner (see Error correction) ⚑.
 
 ## Reinforcement
@@ -161,7 +157,7 @@ The learner will put toys and materials back in their places when an activity en
 - Home, classroom, clinic and a friend's house
 - Different adults and peers giving the cue
 - Cleaning up without a cue at the end of activities
-- Maintenance probes at intervals the BCBA sets (for example, 1, 3 and 6 months) ⚑
+- {{default:maintenance-probes}}
 
 ## Simplified protocol
 
@@ -194,32 +190,30 @@ The learner puts toys and materials back where they go when an activity ends or 
 
 1. Wrong bin: point to the picture on the right bin and let them move it.
 2. Stops partway: point to what's left and say "More toys."
-3. Refuses or gets upset: make it smaller (fewer toys) and tell your BCBA. ⚑ Don't clean it up for them to stop the behavior.
+3. Refuses or gets upset: make it smaller (fewer toys) and tell your BCBA. Don't clean it up for them to stop the behavior.
 
 ### When to stop and tell your BCBA
 
-- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
-- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
-- If they don't want to come back after a break, end calmly and write down what happened.
-- Don't use clean-up as a punishment. ⚑
-- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
+{{default:stop-core-simplified}}
+- Don't use clean-up as a punishment.
+- Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards
 
 - Praise while they clean and when they finish
 - Going to the next activity, best if it's something they like
-- Tokens, if your BCBA uses them ⚑
+- Tokens, if your BCBA uses them
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner puts away all the agreed items after the one cue, with no more help, 3 times in a row. Saving unfinished work counts.
+Your BCBA sets the exact rule. Tell your BCBA when the learner puts away all the agreed items after the one cue, with no more help, 3 times in a row. Saving unfinished work counts.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification note:** Citations checked against PubMed (Reeve et al., Jimenez-Gomez et al.) and Crossref (Shipley-Benamou et al.) on 2026-12-10. Full text read: Reeve et al. (2007) on PMC 2026-12-10; Shipley-Benamou et al. (2002) via BACB ProQuest 2026-12-10; Jimenez-Gomez et al. (2021) via Wiley (BACB access) 2026-12-09 for the Social program Working on their own.
-- **Evidence gap:** no study teaching toy clean-up on its own was found. Reeve et al. taught helping in general (including putting items on a shelf and wiping), and Jimenez-Gomez et al. included clean-up as one schedule step. Picture-labeled bins and starting with one toy are common practice ⚑.
+- **Evidence gap:** no study teaching toy clean-up on its own was found. Reeve et al. taught helping in general (including putting items on a shelf and wiping), and Jimenez-Gomez et al. included clean-up as one schedule step. Picture-labeled bins and starting with one toy are common practice.
 - **Page numbers:** ProQuest lists Shipley-Benamou et al. as starting on p. 165; Crossref lists pp. 166–177. Crossref used.
 - Not read: Fjellstedt & Sulzer-Azaroff (1973) JABA 6(1):125–130 (PMC1310814; tokens shortened delay to putting toys away; scanned PDF, Wiley ePDF access not available in this session); Pierce & Schreibman (1994) JABA 27(3):471–481 (PMC1297828; pictorial self-management of daily living skills; same access problem).

@@ -118,11 +118,7 @@ In Slocum et al. (2012) the only prompt was physical guidance after an error or 
 
 ## Assent and stopping
 
-- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
-- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
-- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
-- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
-- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+{{default:assent-core}}
 - Physical guidance to the correct match is used only if the learner accepts touch and is not pulling away ⚑.
 
 ## Reinforcement
@@ -138,7 +134,7 @@ In Slocum et al. (2012) the only prompt was physical guidance after an error or 
 - Different instructors and settings (table, floor, other rooms)
 - Different formats (tablet and tabletop) and array layouts and sizes
 - Functional matching (socks, shoes, putting dishes away, matching items to a picture list)
-- Maintenance probes at intervals the BCBA sets (for example, 2, 4 and 8 weeks) ⚑
+- {{default:maintenance-probes}}
 
 ## Simplified protocol
 
@@ -155,45 +151,43 @@ The learner matches an object or picture to the same one from a group of choices
 ### Steps
 
 1. Put out at least 3 choices, spaced apart. Change their spots every time.
-2. Hold up the sample where they can see it. Say "Match." Wait 5 seconds. ⚑
+2. Hold up the sample where they can see it. Say "Match." Wait 5 seconds.
 3. Right match: praise plus a small preferred item.
-4. Start with very different items (a cup and a block). ⚑
+4. Start with very different items (a cup and a block).
 5. Run about 10 tries per session. Don't show the same sample more than 3 times in a row.
 6. If they keep picking the same item or spot, tell your BCBA. They may switch to using the same sample for a whole session, then go back to mixing.
-7. Make it harder step by step: more choices, items that look more alike, objects to pictures. ⚑
+7. Make it harder step by step: more choices, items that look more alike, objects to pictures.
    Matching items that are similar but not the same (two different spoons) is a separate goal. Your BCBA gives you a new data sheet for it. Don't count same-item matches on that sheet.
-8. When moving between table, floor and tablet, change only one thing at a time. ⚑
+8. When moving between table, floor and tablet, change only one thing at a time.
 9. Check new items often.
 
 ### If they get it wrong or don't respond
 
 1. Wrong match or no match in 5 seconds: guide them to the right one. No reward.
-2. Do the same try again with no help. ⚑
+2. Do the same try again with no help.
 3. Move on, and come back to that sample later.
-4. Don't go back to only 2 choices. ⚑
+4. Don't go back to only 2 choices.
 
 ### When to stop and tell your BCBA
 
-- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
-- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
-- If they don't want to come back after a break, end calmly and write down what happened.
-- Only guide their hand if they are OK with it and not pulling away. ⚑
-- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
+{{default:stop-core-simplified}}
+- Only guide their hand if they are OK with it and not pulling away.
+- Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards
 
 - Praise plus a small preferred item for right matches
-- More for matching on their own than with help ⚑
+- More for matching on their own than with help
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets about 9 of 10 right on their own with 3 or more choices for 2–3 sessions with 2 adults, and matches new items on the first try. Same-item matching and similar-item matching are checked separately.
+Your BCBA sets the exact rule. Tell your BCBA when the learner gets about 9 of 10 right on their own with 3 or more choices for 2–3 sessions with 2 adults, and matches new items on the first try. Same-item matching and similar-item matching are checked separately.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Full text of both sources read 2026-12-08** (open access on PMC: Slocum et al. 2012, PMC3469304; Kelly et al. 1998, PMC1284114, scanned PDF). Session size, 5-s wait, blocked-trial method, number of choices and layout advice now come from those papers.
 - Both studies are still small (1 child each). Slocum et al. mention a published recommendation to use more than two choices and errorless methods; consider adding a review on matching-to-sample with autism if you know a good open one.
 - The instruction "Match" vs. no instruction: both studies used an instruction or a fixed routine. Flagged for your choice.

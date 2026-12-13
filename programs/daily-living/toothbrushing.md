@@ -153,11 +153,7 @@ Start each new step at "no help". As the learner learns, fewer prompt levels are
 
 ## Assent and stopping
 
-- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
-- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
-- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
-- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
-- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+{{default:assent-core}}
 - Stop any step that causes gagging, crying or pushing the brush away, give a short break, and tell the BCBA (see Error correction) ⚑.
 
 ## Reinforcement
@@ -173,7 +169,7 @@ Start each new step at "no help". As the learner learns, fewer prompt levels are
 - Different caregivers using the same steps and prompts
 - Different toothbrushes (manual, electric), toothpastes, cups and sinks
 - Travel or overnight settings
-- Maintenance probes at intervals the BCBA sets (for example, 1, 3 and 6 months) ⚑
+- {{default:maintenance-probes}}
 - Share progress with the learner's dentist if the family wishes ⚑
 
 ## Simplified protocol
@@ -188,7 +184,7 @@ The learner brushes their teeth on their own: gets the brush ready, brushes ever
 - Your BCBA's written step list for this learner
 - Picture steps by the sink, or a short video, if used
 - A timer or song for brushing time
-- Data sheet (one line per step), praise, tokens or a reward (not sugary food) ⚑
+- Data sheet (one line per step), praise, tokens or a reward (not sugary food)
 
 ### Steps
 
@@ -200,43 +196,41 @@ The steps: water on, wet brush, cap off, toothpaste on, cap on, brush outsides, 
    - Tell them the step ("Put the cap on").
    - Show them while you say it.
    - Guide their hands to start, then let them finish.
-3. Use the timer or song so they brush for about 2 minutes in all, covering every part of the mouth. Follow the learner's own dental advice if it is different. ⚑
-4. If they already do some steps in their own order, and it works, let them. ⚑
+3. Use the timer or song so they brush for about 2 minutes in all, covering every part of the mouth. Follow the learner's own dental advice if it is different.
+4. If they already do some steps in their own order, and it works, let them.
 5. Write down each step: on their own, or what help you gave.
-6. If a step is stuck (often spitting or brushing the sides), your BCBA may have you practice it on its own. ⚑
+6. If a step is stuck (often spitting or brushing the sides), your BCBA may have you practice it on its own.
 
 ### If they get it wrong or don't respond
 
 1. Wrong step, playing, or no start: give the next level of help right away.
 2. Missed part of the mouth: point to it and help them brush there.
 3. Still not done after guiding twice: finish it with them and move on.
-4. Gagging, crying or pushing the brush away: stop that step, give a short break, tell your BCBA. ⚑
+4. Gagging, crying or pushing the brush away: stop that step, give a short break, tell your BCBA.
 
 ### When to stop and tell your BCBA
 
-- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
-- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
-- If they don't want to come back after a break, end calmly and write down what happened.
-- If they gag, cry or push the brush away, stop that step and give a short break. ⚑
-- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
+{{default:stop-core-simplified}}
+- If they gag, cry or push the brush away, stop that step and give a short break.
+- Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards
 
 - Short praise after each step ("Nice brushing the top!")
-- Tokens for steps, traded for something they like at the end, if used ⚑
-- No sugary treats as rewards ⚑
-- Over time, a clean mouth and the next fun thing are the reward ⚑
+- Tokens for steps, traded for something they like at the end, if used
+- No sugary treats as rewards
+- Over time, a clean mouth and the next fun thing are the reward
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every step alone in 2 of 3 sessions in a row, then at home with a caregiver.
+Your BCBA sets the exact rule. Tell your BCBA when the learner does every step alone in 2 of 3 sessions in a row, then at home with a caregiver.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read 2026-12-10: Horner & Keilitz (1975) through the reviewing BCBA's BACB/Wiley access (scanned PDF), Esposito et al. (2024) and Popple et al. (2016) on PMC.
 - **Evidence note:** The single-case JABA study is old (1975) and with adolescents with intellectual disability, not autism. Esposito et al. (2024) is with autistic children but is a pre-post study without reliability data. Popple et al. (2016) measured plaque, not independent steps, and lost most families.
-- **Dental guidance:** brushing time per area, toothpaste amount and electric vs manual brush are dental questions. The draft uses the study values; please confirm or point to the family's dentist ⚑.
+- **Dental guidance:** brushing time per area, toothpaste amount and electric vs manual brush are dental questions. The draft uses the study values; please confirm or point to the family's dentist.
 - Not read (dental RCTs that measured plaque, not skills; could be added): Piraneh et al. (2023) JADD 10.1007/s10803-022-05679-9 (PMC9308951); Gharavi et al. (2024) Spec Care Dentist 10.1111/scd.13052; Gandhi et al. (2024) Spec Care Dentist 10.1111/scd.12916.

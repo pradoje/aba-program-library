@@ -156,11 +156,7 @@ The learner will use a picture or device schedule to complete a daily routine of
 
 ## Assent and stopping
 
-- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
-- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
-- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
-- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
-- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+{{default:assent-core}}
 - Asking for help or a break is always allowed and is not an error (see Error correction) ⚑.
 
 ## Reinforcement
@@ -177,7 +173,7 @@ The learner will use a picture or device schedule to complete a daily routine of
 - Home, school and clinic
 - Different schedule formats (binder, strip, tablet, watch)
 - No adult in the room ⚑
-- Maintenance probes at intervals the BCBA sets (for example, 1, 3 and 6 months) ⚑
+- {{default:maintenance-probes}}
 
 ## Simplified protocol
 
@@ -196,9 +192,9 @@ The learner uses a picture schedule (or a tablet or watch) to do a routine, like
 
 1. Before you start, sit where they can see you and the schedule. Go through the pictures together and say what each one means. Remind them how to ask for help or a break (word, sign, card or device).
 2. Give the cue your BCBA chose: "Check your schedule."
-3. Wait. If they don't start, point to the picture. Still not: show them the step yourself (open the book, point, get the materials). Use your hands on theirs only if your BCBA says so and they are OK with it. Stop if they pull away. Keep talking to a minimum. ⚑
+3. Wait. If they don't start, point to the picture. Still not: show them the step yourself (open the book, point, get the materials). Use your hands on theirs only if your BCBA says so and they are OK with it. Stop if they pull away. Keep talking to a minimum.
 4. When the activity is done, point them to put things away and go back to the schedule for the next picture.
-5. Use less help as your BCBA says: pointing, then standing close, then farther away. ⚑
+5. Use less help as your BCBA says: pointing, then standing close, then farther away.
 6. At the end, praise them for finishing the whole schedule.
 7. For each step, write down whether the schedule alone was enough or what help you gave.
 8. If they ask for help or a break, give it. That is not a mistake.
@@ -207,32 +203,30 @@ The learner uses a picture schedule (or a tablet or watch) to do a routine, like
 
 1. Skips a picture: point to the right picture.
 2. Stops or walks away: say "Check your schedule" once, or point to the schedule.
-3. Can't do one of the activities, or gets upset at one: tell your BCBA. ⚑
+3. Can't do one of the activities, or gets upset at one: tell your BCBA.
 
 ### When to stop and tell your BCBA
 
-- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
-- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
-- If they don't want to come back after a break, end calmly and write down what happened.
-- Asking for help or a break is always OK. ⚑
-- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
+{{default:stop-core-simplified}}
+- Asking for help or a break is always OK.
+- Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards
 
 - Praise when the whole schedule is done
-- The favorite activity at the end of the schedule ⚑
+- The favorite activity at the end of the schedule
 - Keep praise for the end; let the pictures do the work ⚑
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner follows the whole schedule without any help for 5 sessions in a row, and still does it when the pictures are in a new order.
+Your BCBA sets the exact rule. Tell your BCBA when the learner follows the whole schedule without any help for 5 sessions in a row, and still does it when the pictures are in a new order.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification note:** Citations checked against PubMed (MacDuff et al., Jimenez-Gomez et al.) and Crossref (Shipley-Benamou et al.) on 2026-12-10. Full text read: MacDuff et al. (1993) on PMC 2026-12-08 (for Playing independently with activity schedules); Jimenez-Gomez et al. (2021) via Wiley (BACB access) 2026-12-09 (for Working on their own); Shipley-Benamou et al. (2002) via BACB ProQuest 2026-12-10.
-- **Overlap:** this program uses the same method as Play › Playing independently with activity schedules, applied to daily routines and chores. Consider cross-linking the two ⚑.
-- **Population:** MacDuff et al. worked with boys aged 9–14 in a group home with leisure and homework activities, not self-care routines. Jimenez-Gomez et al. tested the morning routine only with typically developing children. Use for self-care routines with autistic learners extrapolates ⚑.
+- **Overlap:** this program uses the same method as Play › Playing independently with activity schedules, applied to daily routines and chores. Consider cross-linking the two.
+- **Population:** MacDuff et al. worked with boys aged 9–14 in a group home with leisure and homework activities, not self-care routines. Jimenez-Gomez et al. tested the morning routine only with typically developing children. Use for self-care routines with autistic learners extrapolates.
 - Not read: Pierce & Schreibman (1994) JABA 27(3):471–481 (PMC1297828; children with autism used picture books to do daily living tasks such as setting the table and making the bed with no adult present; scanned PDF, and Wiley ePDF access was not available in this session). It is the most direct study for this program and should be read before review.

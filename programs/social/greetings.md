@@ -123,11 +123,7 @@ The learner will answer and start greetings and goodbyes with familiar and new p
 
 ## Assent and stopping
 
-- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
-- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
-- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
-- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
-- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+{{default:assent-core}}
 - A turn away, "no", "not now" or moving off is a decline. Accept it and do not prompt (see Teaching procedure) ⚑.
 
 ## Reinforcement
@@ -142,7 +138,7 @@ The learner will answer and start greetings and goodbyes with familiar and new p
 - New adults and peers, in a new room (Hood et al., 2017)
 - Different times of day and places (hallway, playroom, outdoors, shops)
 - Goodbyes at the end of visits and sessions ⚑
-- Maintenance probes at intervals the BCBA sets ⚑
+- {{default:maintenance-probes}}
 
 ## Simplified protocol
 
@@ -155,7 +151,7 @@ The learner says hi and bye (wave, word, or a fuller greeting for older learners
 - Preferred items (small snacks, tokens, break time) if needed
 - Cue cards ("Say hi", "Shake hands", "Ask a question") for learners who read
 - Several adults and, later, peers
-- Your BCBA picks the form: wave, "Hi" + name, or the full greeting ⚑
+- Your BCBA picks the form: wave, "Hi" + name, or the full greeting
 - Data sheet
 
 ### Steps
@@ -166,25 +162,23 @@ A wave, nod, word, sign or device message all count. A handshake is never requir
    If they turn away, say "no" or "not now", or move off, that is a no. Say "OK, see you later" and leave it. Write "declined" (not wrong). Don't repeat the greeting or ask for a handshake. Teach other adults and kids to do the same.
 2. **Wave (first lessons):** do many quick tries in a quiet room. Help right away: hold up the reward, or wave yourself so they can copy. Then reward.
 3. Move to real places quickly (hallways, playrooms, outside), about 20 greetings a day. Help less over a few days.
-4. **Spoken greeting:** say "Hi, ___" for them to copy, then just the first sound. ⚑
+4. **Spoken greeting:** say "Hi, ___" for them to copy, then just the first sound.
 5. **Older learners:** explain when and why we greet. Show right and wrong greetings and ask which was right. Role-play about 10 greetings with feedback.
 6. Then have adults they don't know well walk in during an activity. If they miss a part, hold up that card ("Shake hands") until they do it.
-7. Have at least two adults teach from the start. ⚑
+7. Have at least two adults teach from the start.
 8. If they greet at the wrong times (during care routines, over and over with the same person), teach when greetings fit.
 
 ### If they get it wrong or don't respond
 
-1. They noticed you and didn't say no, but no greeting within 10 seconds: give the next level of help and reward the helped greeting. ⚑
+1. They noticed you and didn't say no, but no greeting within 10 seconds: give the next level of help and reward the helped greeting.
 2. Missed part (older learners): hold up that card until they do it.
 3. Waves get sloppy: do a little extra practice.
 
 ### When to stop and tell your BCBA
 
-- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
-- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
-- If they don't want to come back after a break, end calmly and write down what happened.
-- Never ask for a hug, handshake or eye contact. ⚑
-- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
+{{default:stop-core-simplified}}
+- Never ask for a hug, handshake or eye contact.
+- Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards
 
@@ -194,13 +188,13 @@ A wave, nod, word, sign or device message all count. A handshake is never requir
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner greets without help (any way: wave, nod, word, sign or device) on about 85% of the times they noticed someone and didn't say no, for 2 days, then with 2 new adults in 2 places.
+Your BCBA sets the exact rule. Tell your BCBA when the learner greets without help (any way: wave, nod, word, sign or device) on about 85% of the times they noticed someone and didn't say no, for 2 days, then with 2 new adults in 2 places.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Stokes et al. (1974) via BACB/Wiley (PDF viewer); Hood et al. (2017) via BACB/Wiley.
 - Stokes et al. (1974) uses dated language in its title; participants were institutionalized children with intellectual disability, not autism specifically. Hood et al. (2017) participants were verbal and mostly teenagers.
 - Hood et al. also taught conversation skills; those are used in the Conversation programs.

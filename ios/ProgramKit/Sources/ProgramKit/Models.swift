@@ -253,6 +253,9 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
     /// Card line built by the website build, e.g. "3 studies: 2 single-case, 1 randomized trial,
     /// 44 participants". Nil in older files.
     public var evidenceSummary: String?
+    /// Ids of shared clinical defaults (clinical-defaults.yml) this program uses that are not
+    /// approved yet. Empty once approved and in older files.
+    public var pendingDefaults: [String]
 
     // Body sections, as Markdown. See MarkdownBlocks for how they are split up.
     public var goal: String
@@ -279,7 +282,7 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
                 teachingProcedure: String, promptingStrategy: String, errorCorrection: String,
                 reinforcement: String, generalization: String, simplifiedProtocol: String? = nil,
                 reviewer: Reviewer? = nil, evidenceSummary: String? = nil,
-                whenNotToUse: String? = nil, assentAndStopping: String? = nil) {
+                whenNotToUse: String? = nil, assentAndStopping: String? = nil, pendingDefaults: [String] = []) {
         self.id = id
         self.title = title
         self.slug = slug
@@ -304,6 +307,7 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
         self.promptingStrategy = promptingStrategy
         self.errorCorrection = errorCorrection
         self.whenNotToUse = whenNotToUse
+        self.pendingDefaults = pendingDefaults
         self.assentAndStopping = assentAndStopping
         self.reinforcement = reinforcement
         self.generalization = generalization
@@ -316,7 +320,7 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
         case id, title, slug, domain, subsection, skillType, assessmentTags, summary, disclaimer, prerequisites,
              materials, masteryCriteria, targets, sources, contributors, status, reviewedBy, reviewedDate, version,
              goal, teachingProcedure, promptingStrategy, errorCorrection, reinforcement, generalization,
-             simplifiedProtocol, reviewer, evidenceSummary, whenNotToUse, assentAndStopping
+             simplifiedProtocol, reviewer, evidenceSummary, whenNotToUse, assentAndStopping, pendingDefaults
     }
 
     public init(from decoder: Decoder) throws {
@@ -347,6 +351,7 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
         errorCorrection = try c.decode(String.self, forKey: .errorCorrection)
         whenNotToUse = Self.optionalText(c, .whenNotToUse)
         assentAndStopping = Self.optionalText(c, .assentAndStopping)
+        pendingDefaults = (try? c.decodeIfPresent([String].self, forKey: .pendingDefaults)) ?? []
         reinforcement = try c.decode(String.self, forKey: .reinforcement)
         generalization = try c.decode(String.self, forKey: .generalization)
         let simplified = try c.decodeIfPresent(String.self, forKey: .simplifiedProtocol)?
@@ -365,6 +370,11 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
 
 public extension Program {
     static let supervisionDisclaimer = "Run under the supervision of a BCBA."
+
+    /// Shown with drafts that use shared clinical wording not yet approved; nil otherwise.
+    var pendingDefaultsNote: String? {
+        pendingDefaults.isEmpty ? nil : "Some wording here (for example the shared assent and stopping steps) is used by several programs and is also waiting for BCBA approval."
+    }
 
     var isReviewed: Bool { status == .reviewed }
 

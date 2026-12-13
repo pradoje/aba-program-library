@@ -128,11 +128,7 @@ When the learner is stuck, unsure, tired, hurt or in danger, they will ask a nea
 
 ## Assent and stopping
 
-- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
-- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
-- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
-- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
-- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+{{default:assent-core}}
 - Being stuck is the practice moment, so keep it short. If the learner gets upset, help right away; being upset is treated as a sign they need help ⚑.
 
 ## Reinforcement
@@ -147,7 +143,7 @@ When the learner is stuck, unsure, tired, hurt or in danger, they will ask a nea
 - Different adults, including caregivers and classroom staff
 - Real routines: snack containers, coats and zippers, homework, toys with dead batteries
 - Later, teach the learner to say what they need help with ("Open, please", "I need the stool"), because "help" alone does not tell the listener what to do (Rodriguez et al., 2017 discussion) ⚑
-- Maintenance probes at intervals the BCBA sets (for example, 2, 4 and 8 weeks) ⚑
+- {{default:maintenance-probes}}
 
 ## Simplified protocol
 
@@ -176,17 +172,15 @@ The learner asks for help when they're stuck. Separately, they do more of the ta
 ### If they get it wrong or don't respond
 
 1. Asks without trying: help. On a task they usually do, help with the first step and let them finish.
-2. Asks on a "can do it" task: not a mistake. Help a little, let them finish, write it down. ⚑
+2. Asks on a "can do it" task: not a mistake. Help a little, let them finish, write it down.
 3. Doesn't ask on a "can't do it" task: help them ask, then help with the task.
-4. Upset while stuck: help first and make things safe. Then show "Help, please." Follow the behavior plan for anything more. ⚑
+4. Upset while stuck: help first and make things safe. Then show "Help, please." Follow the behavior plan for anything more.
 
 ### When to stop and tell your BCBA
 
-- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
-- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
-- If they don't want to come back after a break, end calmly and write down what happened.
-- If they get upset while stuck, help them right away. ⚑
-- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
+{{default:stop-core-simplified}}
+- If they get upset while stuck, help them right away.
+- Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards
 
@@ -196,13 +190,13 @@ The learner asks for help when they're stuck. Separately, they do more of the ta
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks for help almost every time they're stuck, and does most "can do" tasks on their own, for two sessions, then on new tasks. The two are scored separately.
+Your BCBA sets the exact rule. Tell your BCBA when the learner asks for help almost every time they're stuck, and does most "can do" tasks on their own, for two sessions, then on new tasks. The two are scored separately.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Rodriguez et al. (2017) via BACB journal access in the reviewing BCBA's browser on 2026-12-09; Thompson & Hanson (2024) open access on PMC.
 - Thompson & Hanson is a single adult with deaf-blindness, included for the non-vocal (button/device) route and use inside daily routines. Rodriguez et al. is the main procedure.
 - "Teach the learner to try first" is the key design choice in both studies: requesting help without trying can reduce independence.

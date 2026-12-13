@@ -4,12 +4,13 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { makeFixture, markSyntheticReviewed, readProgram, writeProgram, programPath, run, TEST_REVIEWERS } from "./fixture.js";
+import { makeFixture, markSyntheticReviewed, approveDefaultsSynthetic, readProgram, writeProgram, programPath, run, TEST_REVIEWERS } from "./fixture.js";
 import { today } from "../scripts/lib/approval.js";
 
 /// A fixture program with every ⚑ removed, still a draft, so approve can run on it.
-function cleanDraft(slug = "greetings") {
+function cleanDraft(slug = "greetings", { defaultsApproved = true } = {}) {
   const root = makeFixture([slug]);
+  if (defaultsApproved) approveDefaultsSynthetic(root);
   const f = programPath(root, slug);
   writeFileSync(f, readFileSync(f, "utf8").replace(/ ?⚑/g, ""));
   return { root, f };
@@ -87,16 +88,9 @@ test("approve needs --reviewer when reviewers.yml lists more than one", () => {
 });
 
 test("approve refuses a program that uses unapproved clinical defaults", () => {
-  const { root, f } = cleanDraft();
-  writeFileSync(join(root, "clinical-defaults.yml"), `status: unapproved
-approvedBy: pending
-approvedDate: pending
-defaults:
-  - id: maintenance-probes
-    title: Maintenance probes
-    text: Check the skill again after a few weeks.
-`);
-  writeFileSync(f, readFileSync(f, "utf8").replace("## Generalization\n\n", "## Generalization\n\n- {{default:maintenance-probes}}\n"));
+  // The fixture's copy of the real clinical-defaults.yml, still unapproved; greetings uses it.
+  const { root } = cleanDraft("greetings", { defaultsApproved: false });
+  assert.match(readFileSync(join(root, "clinical-defaults.yml"), "utf8"), /^status: unapproved$/m);
   const r = run(root, "approve.js", ["greetings"]);
   assert.notEqual(r.code, 0);
   assert.match(r.out, /clinical defaults/);

@@ -27,6 +27,7 @@ import Ajv2020 from "ajv/dist/2020.js";
 import { contentHash, publishedBody, PLACEHOLDER_RE } from "./lib/review.js";
 import { loadReviewers, findReviewer, reviewerLabel, isIsoDate, REVIEWERS_FILE } from "./lib/reviewers.js";
 import { loadLibrarySettings } from "./lib/library.js";
+import { loadDefaults, tokensIn, DEFAULTS_FILE } from "./lib/defaults.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const OFFLINE = process.argv.includes("--offline");
@@ -103,6 +104,8 @@ const allFiles = walk(ROOT);
 const { reviewers, errors: reviewerErrors } = loadReviewers(ROOT);
 for (const e of reviewerErrors) errors.push(e);
 for (const e of loadLibrarySettings(ROOT).errors) errors.push(e);
+const defaults = loadDefaults(ROOT);
+for (const e of defaults.errors) errors.push(e);
 
 // 5. No PDFs anywhere.
 for (const f of allFiles) {
@@ -196,6 +199,17 @@ for (const file of [...programFiles, templateFile]) {
   }
   if (!parts.body.includes(DISCLAIMER)) {
     fail(rel, `body must include the disclaimer "${DISCLAIMER}"`);
+  }
+
+  // 3b. Clinical default tokens must name a default in clinical-defaults.yml, and a reviewed
+  // program can only use defaults that are approved.
+  {
+    const ids = [...new Set(tokensIn(parts.header + "\n" + parts.body))];
+    const unknown = ids.filter((id) => !defaults.byId.has(id));
+    if (unknown.length) fail(rel, `unknown clinical default token(s): ${unknown.map((id) => `{{default:${id}}}`).join(", ")} (not in ${DEFAULTS_FILE})`);
+    if (ids.length && data.status === "reviewed" && !defaults.approved) {
+      fail(rel, `marked reviewed but uses clinical defaults (${ids.join(", ")}) that are not approved in ${DEFAULTS_FILE}`);
+    }
   }
 
   // 4. Reviewed programs must be clean.

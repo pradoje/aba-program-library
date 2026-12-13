@@ -24,6 +24,7 @@ import { ROOT, DOMAIN_ORDER, loadPrograms, loadPublicReviewers } from "./lib/pro
 import { reviewerWithCertification } from "./lib/reviewers.js";
 import { sourceEvidenceLine, studyDesigns, DESIGN_SHORT } from "./lib/evidence.js";
 import { PLACEHOLDER_RE } from "./lib/review.js";
+import { PENDING_OPEN, PENDING_CLOSE, stripPending, DEFAULT_TOKEN } from "./lib/defaults.js";
 import { loadLibrarySettings, libraryIndexBlock, licenseText, mailto, CREDIT_TEXT } from "./lib/library.js";
 
 const args = process.argv.slice(2);
@@ -64,7 +65,7 @@ const esc = (s) =>
 /// Inline Markdown (`code`, [links](https://…), **bold**, *italic*) plus the yellow highlight
 /// on review markers ("[PLACEHOLDER…]", "[REVIEW…]"), like the app's MarkdownText.
 function inline(md) {
-  let s = esc(md);
+  let s = esc(md).split(PENDING_OPEN).join("\u0001").split(PENDING_CLOSE).join("\u0002");
   const codes = [];
   s = s.replace(/`([^`]+)`/g, (_, c) => `\u0000${codes.push(c) - 1}\u0000`);
   s = s.replace(/\[([^\]]+)\]\(((?:https?:\/\/|[\w-]+\.html)[^\s)]*)\)/g, '<a href="$2">$1</a>');
@@ -72,6 +73,8 @@ function inline(md) {
   s = s.replace(/(^|[^*\w])\*(?!\s)(.+?)\*(?!\w)/g, "$1<em>$2</em>");
   s = s.replace(/\u0000(\d+)\u0000/g, (_, i) => `<code>${codes[i]}</code>`);
   s = s.replace(/\[(?:PLACEHOLDER|REVIEW)[^\]]*\]?/g, (m) => `<mark class="placeholder">${m}</mark>`);
+  // Shared clinical defaults that are not approved yet (clinical-defaults.yml), previews only.
+  s = s.replace(/\u0001/g, '<mark class="default-pending" title="Shared clinical default, awaiting BCBA approval">').replace(/\u0002/g, "</mark>");
   return s;
 }
 
@@ -619,7 +622,7 @@ function programParts(p, prefix = "") {
 
   const draftBanner = isReviewed(p)
     ? ""
-    : `<div class="draft-banner" role="note">${ICON.clock}<div><strong>Draft · BCBA review pending</strong><br>This version has not been reviewed by a BCBA yet. Wording may change. Items marked ⚑ are clinical decisions still waiting for BCBA approval.</div></div>`;
+    : `<div class="draft-banner" role="note">${ICON.clock}<div><strong>Draft · BCBA review pending</strong><br>This version has not been reviewed by a BCBA yet. Wording may change. Items marked ⚑ are clinical decisions still waiting for BCBA approval.${p.pendingDefaults?.length ? ` <mark class="default-pending">Highlighted text</mark> is shared clinical wording, used by several programs, that is also waiting for BCBA approval.` : ""}</div></div>`;
 
   const sectionTitles = ["Goal", ...(p.whenNotToUse ? ["When not to use this"] : []), "Prerequisites", "Materials",
     "Teaching procedure", "Prompting strategy", "Error correction", ...(p.assentAndStopping ? ["Assent and stopping"] : []), "Reinforcement", "Mastery criteria", "Generalization", "Example targets"];
@@ -872,8 +875,10 @@ ${aside}
 // ---------- build ----------
 
 const REVIEWERS = loadPublicReviewers();
-const programs = loadPrograms({ includeDrafts: INCLUDE_DRAFTS, includeBacklog: INCLUDE_BACKLOG, withFile: true });
-const indexPrograms = programs.map(({ file, ...p }) => p);
+const programs = loadPrograms({ includeDrafts: INCLUDE_DRAFTS, includeBacklog: INCLUDE_BACKLOG, withFile: true, markPendingDefaults: true });
+// programs.json (read by the app) carries the plain wording, without preview markers.
+const unmark = (v) => (typeof v === "string" ? stripPending(v) : Array.isArray(v) ? v.map(unmark) : v);
+const indexPrograms = programs.map(({ file, ...p }) => Object.fromEntries(Object.entries(p).map(([k, v]) => [k, k === "sources" ? v : unmark(v)])));
 const contentVersion = createHash("sha256").update(JSON.stringify(indexPrograms)).digest("hex").slice(0, 12);
 
 rmSync(OUT, { recursive: true, force: true });
@@ -914,11 +919,14 @@ const leaks = [];
   for (const name of readdirSync(dir)) {
     const f = join(dir, name);
     if (statSync(f).isDirectory()) scan(f);
-    else if (/\.(html|json)$/.test(name) && PLACEHOLDER_RE.test(readFileSync(f, "utf8"))) leaks.push(f.replace(OUT + "/", ""));
+    else if (/\.(html|json)$/.test(name)) {
+      const text = readFileSync(f, "utf8");
+      if (PLACEHOLDER_RE.test(text) || new RegExp(DEFAULT_TOKEN.source).test(text) || text.includes(PENDING_OPEN) || text.includes(PENDING_CLOSE)) leaks.push(f.replace(OUT + "/", ""));
+    }
   }
 })(OUT);
 if (leaks.length) {
-  console.error(`Unresolved [PLACEHOLDER] or [REVIEW] marker in: ${leaks.join(", ")}`);
+  console.error(`Unresolved [PLACEHOLDER], [REVIEW], {{default:…}} token or default marker in: ${leaks.join(", ")}`);
   process.exit(1);
 }
 

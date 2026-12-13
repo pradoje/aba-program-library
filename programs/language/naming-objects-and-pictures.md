@@ -137,11 +137,7 @@ Two prompt types worked equally well in Leaf et al. (2016). Pick one for each le
 
 ## Assent and stopping
 
-- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
-- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
-- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
-- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
-- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+{{default:assent-core}}
 - Long runs of naming trials can be tiring. Mix in easy items and short breaks ⚑.
 
 ## Reinforcement
@@ -173,13 +169,13 @@ The learner says (or signs) the names of everyday things, pictures and familiar 
 - Real objects and pictures of about 3 items that sound different (ball, shoe, apple)
 - 2–3 different versions of each item (different colors, sizes)
 - Preferred items (learner picks one of their top 2–3 at the start), data sheet
-- Your BCBA tells you whether to ask "What is this?" or just show the item, and which kind of help to use ⚑
+- Your BCBA tells you whether to ask "What is this?" or just show the item, and which kind of help to use
 
 ### Steps
 
 1. Hold up the item. Wait for them to look. Ask the question (if your BCBA said to).
 2. Give them the time your BCBA set for how they communicate (about 3 seconds for talking; longer for signing, pictures or a device). Write down if they were right, and separately, if they were slow.
-3. Right on their own: big praise. Give the preferred item about every 3rd right answer. ⚑
+3. Right on their own: big praise. Give the preferred item about every 3rd right answer.
 4. If they need help, use the help your BCBA picked:
    - Say the word ("Ball"), then just the first sound ("Ba…"), then no help.
    - Or give 3 choices: "Is it a ball, a cup or a shoe?"
@@ -187,7 +183,7 @@ The learner says (or signs) the names of everyday things, pictures and familiar 
 6. Mix the items and add a few they already know.
 7. Once they name one version, use 2–3 different versions.
 8. Name things in everyday play, meals, walks and books.
-9. If they start repeating your question ("What is this? Hat"), tell your BCBA. ⚑
+9. If they start repeating your question ("What is this? Hat"), tell your BCBA.
 
 ### If they get it wrong or don't respond
 
@@ -197,26 +193,24 @@ The learner says (or signs) the names of everyday things, pictures and familiar 
 
 ### When to stop and tell your BCBA
 
-- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
-- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
-- If they don't want to come back after a break, end calmly and write down what happened.
-- Mix in easy ones and take short breaks; lots of naming in a row is tiring. ⚑
-- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
+{{default:stop-core-simplified}}
+- Mix in easy ones and take short breaks; lots of naming in a row is tiring.
+- Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards
 
 - Big praise for every right answer on their own
-- More reward for answers on their own than for helped ones ⚑
+- More reward for answers on their own than for helped ones
 - In everyday life, follow up naturally: "Yes, a dog! Let's pet it."
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner names all items right within their response time for 2 sessions, then with the item alone, a new adult and new versions.
+Your BCBA sets the exact rule. Tell your BCBA when the learner names all items right within their response time for 2 sessions, then with the item alone, a new adult and new versions.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Marchese et al. (2012) full text read 2026-12-08 (open access on PMC, PMC3469293):** set size, 9-trial sessions, 3-s wait, single echoic prompt with neutral acknowledgment, reinforcement schedule and mastery suggestion come from it. **Leaf et al. (2016) full text read 2026-12-08 through the reviewing BCBA's BACB journal access (nothing saved):** the prompt levels, the rules for moving between levels, the probe format and the mastery alternative come from it. **Added for the reviewing BCBA's OK ⚑:** LaLonde et al. (2020, The Analysis of Verbal Behavior, open access on PMC, PMC7736390), read in full 2026-12-08. It supplies the "start with the question" tip and the play check. Correction: the earlier draft said the choices get "closer in sound or meaning". The paper actually moves from known to unknown distractor names.
+- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Marchese et al. (2012) full text read 2026-12-08 (open access on PMC, PMC3469293):** set size, 9-trial sessions, 3-s wait, single echoic prompt with neutral acknowledgment, reinforcement schedule and mastery suggestion come from it. **Leaf et al. (2016) full text read 2026-12-08 through the reviewing BCBA's BACB journal access (nothing saved):** the prompt levels, the rules for moving between levels, the probe format and the mastery alternative come from it. **Added for the reviewing BCBA's OK:** LaLonde et al. (2020, The Analysis of Verbal Behavior, open access on PMC, PMC7736390), read in full 2026-12-08. It supplies the "start with the question" tip and the play check. Correction: the earlier draft said the choices get "closer in sound or meaning". The paper actually moves from known to unknown distractor names.
 - "Familiar people" tacts may need photos of real people in the learner's life; the app should not ship photos of real people.

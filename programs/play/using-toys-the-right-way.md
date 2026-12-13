@@ -136,11 +136,7 @@ The learner will add new play actions with common toys, with several different a
 
 ## Assent and stopping
 
-- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
-- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
-- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
-- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
-- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+{{default:assent-core}}
 - Never take a toy away or block the learner's own safe play to get a new action ⚑.
 
 ## Reinforcement
@@ -177,42 +173,40 @@ The learner adds new ways to play with toys, like rolling a car or stacking bloc
 3. Wait about 3 seconds to see if they do it with their toy.
 4. Keep playing and showing actions. Follow their lead and interest.
 5. If they line up, spin or sort toys, let them keep going. Join in and add one new action next to them (drive your car down their line: "Beep beep!"). Don't take their toy.
-6. Add hands-on help only if your BCBA says so and the learner accepts touch. Fade it quickly. ⚑
-7. Your BCBA may also add short play models after naming practice. ⚑
-8. Your BCBA will move up a level once they play at this one. ⚑
+6. Add hands-on help only if your BCBA says so and the learner accepts touch. Fade it quickly.
+7. Your BCBA may also add short play models after naming practice.
+8. Your BCBA will move up a level once they play at this one.
 
 ### If they get it wrong or don't respond
 
 1. Show the action again with your toy.
-2. Don't correct new, reasonable ways of playing. That's good variety. ⚑
-3. Mouthing a toy with small parts or that isn't safe: calmly swap it for a safe one and tell your BCBA. This is a safety issue, not a play mistake. ⚑
+2. Don't correct new, reasonable ways of playing. That's good variety.
+3. Mouthing a toy with small parts or that isn't safe: calmly swap it for a safe one and tell your BCBA. This is a safety issue, not a play mistake.
 4. They push your toy away or move away: they're saying no for now. Respect it and try later.
 5. Tell your BCBA if they never try the new actions.
 
 ### When to stop and tell your BCBA
 
-- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
-- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
-- If they don't want to come back after a break, end calmly and write down what happened.
-- Never take away a toy or stop their own safe play to make them try something new. ⚑
-- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
+{{default:stop-core-simplified}}
+- Never take away a toy or stop their own safe play to make them try something new.
+- Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards
 
 - The fun of the toy and playing with you
-- Praise only if needed ⚑
-- Try not to use food during play ⚑
+- Praise only if needed
+- Try not to use food during play
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does several different taught play actions with no help while you stay across the room, including with untaught toys. Their own safe play still counts as play.
+Your BCBA sets the exact rule. Tell your BCBA when the learner does several different taught play actions with no help while you stay across the room, including with untaught toys. Their own safe play still counts as play.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Pane et al. (2022) via Wiley with the reviewing BCBA's BACB access (nothing saved); Grow et al. (2017) and Lang et al. (2009) on PMC.
-- Pane et al. (2022) taught pretend-self actions (e.g., banana to ear as a phone). Using its modeling rules for basic toy actions is an extension ⚑.
+- Pane et al. (2022) taught pretend-self actions (e.g., banana to ear as a phone). Using its modeling rules for basic toy actions is an extension.
 - In Pane et al. (2022), 3 of 4 children's play talk lagged behind play actions.
 - Grow et al. (2017) and Lang et al. (2009) each studied one child.

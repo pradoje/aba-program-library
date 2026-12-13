@@ -118,11 +118,7 @@ If the learner gets separated from their caregiver in a store or other public pl
 
 ## Assent and stopping
 
-- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
-- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
-- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
-- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
-- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+{{default:assent-core}}
 - If the learner seems upset at any point, the caregiver comes back right away and practice ends for the day (see Error correction) ⚑.
 
 ## Reinforcement
@@ -148,7 +144,7 @@ If the learner can't find their parent in a store, they call out "Mom!" or "Dad!
 ### Get ready
 
 - A store the family uses
-- A named adult who keeps the learner in sight and close enough to reach them the whole time ⚑
+- A named adult who keeps the learner in sight and close enough to reach them the whole time
 - Their way to ask for help: the "I'm lost" card, their device, or a card or wristband with the number the family fills in
 - Data sheet
 
@@ -168,16 +164,14 @@ If the learner can't find their parent in a store, they call out "Mom!" or "Dad!
 1. Doesn't do anything: use the next hint ("What do you do first?").
 2. Goes toward the exit or to a shopper: stop them safely and go over the rules again.
 3. Gets distracted by toys or games: practice in a different part of the store.
-4. Seems upset: the parent comes back right away and practice stops. Tell your BCBA. ⚑
+4. Seems upset: the parent comes back right away and practice stops. Tell your BCBA.
 5. Never run a surprise "lost" test unless your BCBA gives you the family's written plan for it.
 
 ### When to stop and tell your BCBA
 
-- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
-- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
-- If they don't want to come back after a break, end calmly and write down what happened.
-- If they seem upset or head for an exit or the parking lot, the parent comes back right away and practice stops. ⚑
-- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
+{{default:stop-core-simplified}}
+- If they seem upset or head for an exit or the parking lot, the parent comes back right away and practice stops.
+- Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards
 
@@ -186,15 +180,15 @@ If the learner can't find their parent in a store, they call out "Mom!" or "Dad!
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does all the steps with no help, without you nearby, in stores where you never practiced.
+Your BCBA sets the exact rule. Tell your BCBA when the learner does all the steps with no help, without you nearby, in stores where you never practiced.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read on PMC on 2026-12-10: Bergstrom et al. (2012), Baruni & Miltenberger (2022).
-- **Population:** Bergstrom et al. had 3 boys aged 10–11 with good spoken language and rule-following; maintenance was not measured long-term. Use with younger or nonspeaking learners extrapolates ⚑.
-- **Option for nonspeaking learners** (card or device) is not from a study read for this program ⚑.
+- **Population:** Bergstrom et al. had 3 boys aged 10–11 with good spoken language and rule-following; maintenance was not measured long-term. Use with younger or nonspeaking learners extrapolates.
+- **Option for nonspeaking learners** (card or device) is not from a study read for this program.
 - Not read: Taylor, Hughes & Richard (2004) JABA 37(1):79–82 (PMC1284480; teens with autism responded to a vibrating pager by handing a help card to an adult; scanned PDF); a 2018 JABA study on teaching help-seeking when lost to individuals with ASD (PMID 29521417; Wiley access unavailable in this session). Both should be read before review.
-- The Bergstrom et al. score of 3 counted finding a worker and saying "I'm lost" even without first calling out ⚑.
+- The Bergstrom et al. score of 3 counted finding a worker and saying "I'm lost" even without first calling out.

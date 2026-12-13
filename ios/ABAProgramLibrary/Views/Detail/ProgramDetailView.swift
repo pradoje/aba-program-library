@@ -87,6 +87,12 @@ struct ProgramHeader: View {
                 .padding(12)
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .background(Theme.reviewedBackground, in: RoundedRectangle(cornerRadius: 10, style: .continuous))
+
+            if let note = program.pendingDefaultsNote {
+                Label(note, systemImage: "clock")
+                    .font(.footnote)
+                    .foregroundStyle(.secondary)
+            }
         }
     }
 }

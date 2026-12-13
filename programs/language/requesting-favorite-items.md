@@ -132,11 +132,7 @@ If the learner shows problem behavior while waiting, shorten the wait and consul
 
 ## Assent and stopping
 
-- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
-- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
-- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
-- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
-- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+{{default:assent-core}}
 - Holding an item out of reach is only for a few seconds. If the learner becomes upset while waiting, give the item and tell the BCBA ⚑.
 
 ## Reinforcement
@@ -153,7 +149,7 @@ If the learner shows problem behavior while waiting, shorten the wait and consul
 - Untaught examples of the same item (different brands, colors, sizes)
 - Requests across a room or after getting an adult's attention
 - Check that the request is tied to the item, not to the adult's questions: Charlop et al. (1985) asked unrelated questions (e.g., "What do you want?" and an off-topic phrase) and made sure the learner did not answer with a request
-- Maintenance probes at intervals the BCBA sets (for example, 2, 4 and 8 weeks) ⚑
+- {{default:maintenance-probes}}
 
 ## Simplified protocol
 
@@ -166,7 +162,7 @@ The learner asks for things they want (by word, sign or picture, as your BCBA ch
 - 5–10 favorite items, snacks or activities
 - Clear containers or a high shelf (items in view but out of reach)
 - Picture cards or sign guide, if used
-- Your BCBA's target word for each item and how to help ⚑
+- Your BCBA's target word for each item and how to help
 - Data sheet
 
 ### Steps
@@ -174,7 +170,7 @@ The learner asks for things they want (by word, sign or picture, as your BCBA ch
 1. Do a quick check of what they want right now. Let them sample items.
 2. When they are near and interested, hold the item in view but out of reach. They don't have to be still or look at you.
    Any clear word, sign, point, picture or device message is a request, even if they are upset. Give it (or say when they can have it). Write down how they asked and how much help you gave.
-3. Don't ask "What do you want?" ⚑
+3. Don't ask "What do you want?"
 4. At first, say the word right away ("Cookie"). When they copy it, give the item.
 5. After 3 right in a row, wait 2 seconds before saying the word.
 6. Each time they get 3 in a row, wait 2 seconds longer, up to 10 seconds.
@@ -182,36 +178,34 @@ The learner asks for things they want (by word, sign or picture, as your BCBA ch
 8. Give a small piece or short turn. When the turn is over, the next chance starts.
 9. Practice lots of short chances in play, snacks and routines, not just at the table.
 10. For signs: guide their hands fully, then partly, then just show them.
-11. Over time, your BCBA may ask you to model a clearer word or sign after you give the item. Never hold the item back for a "better" request once they have clearly asked. ⚑
+11. Over time, your BCBA may ask you to model a clearer word or sign after you give the item. Never hold the item back for a "better" request once they have clearly asked.
 
 ### If they get it wrong or don't respond
 
-1. Keep the item in view, say the word right away, and give the item (maybe a smaller amount) when they copy it, or when they ask any clear way. Next time, wait a little less before helping. ⚑
+1. Keep the item in view, say the word right away, and give the item (maybe a smaller amount) when they copy it, or when they ask any clear way. Next time, wait a little less before helping.
 2. Never say "No" and put it away when they want it.
-3. Upset or problem behavior while waiting: shorten the wait, and tell your BCBA. ⚑
+3. Upset or problem behavior while waiting: shorten the wait, and tell your BCBA.
 
 ### When to stop and tell your BCBA
 
-- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
-- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
-- If they don't want to come back after a break, end calmly and write down what happened.
-- If they get upset while you hold the item, give it to them and tell your BCBA. ⚑
-- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
+{{default:stop-core-simplified}}
+- If they get upset while you hold the item, give it to them and tell your BCBA.
+- Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards
 
-- The item they asked for, within 1–2 seconds, with quick praise ⚑
-- More or longer for asking on their own than for helped asks ⚑
-- Reward every right request while the skill is new ⚑
+- The item they asked for, within 1–2 seconds, with quick praise
+- More or longer for asking on their own than for helped asks
+- Reward every right request while the skill is new
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks on their own about 18 of 20 times, then in a new place, with a new adult and new items.
+Your BCBA sets the exact rule. Tell your BCBA when the learner asks on their own about 18 of 20 times, then in a new place, with a new adult and new items.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Full text of both sources read 2026-12-08 (open access on PMC: Charlop et al. 1985, PMC1308002, scanned PDF; Bourret et al. 2004, PMC1284489).** The delay steps, criterion, trial-ending error rule, 1-minute assessment and the three matched approaches now come from those papers. Both used food, drinks and leisure items with older children and teens.
 - Overlap: PECS covers picture-based requesting in depth. Later programs in this subsection (asking for actions, help, missing items) build on this one.

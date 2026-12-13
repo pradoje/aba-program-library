@@ -124,11 +124,7 @@ Aravamudhan and Awasthi (2020) used:
 
 ## Assent and stopping
 
-- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
-- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
-- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
-- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
-- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+{{default:assent-core}}
 - Accept the learner's best attempt as the plan allows; repeated corrections of the same word can be discouraging ⚑.
 
 ## Reinforcement
@@ -160,7 +156,7 @@ The learner repeats words, then short phrases, clearly and right after you say t
 ### Steps
 
 1. Teach one target word at a time. Mix it in with words they already say clearly.
-2. Say "Say ___" and the word. Wait a few seconds. ⚑
+2. Say "Say ___" and the word. Wait a few seconds.
 3. Repeat that matches the "counts as right" version on your list: praise and a token or item right away. Don't hold out for perfect.
    If they ask for something another way (sign, picture, device) during practice, answer it right away.
 4. Unclear on a hard sound? Help, then fade the help as soon as you can:
@@ -169,7 +165,7 @@ The learner repeats words, then short phrases, clearly and right after you say t
    - Say it in parts ("stu… ck"), then shrink the pause.
 5. After each word is learned, check other words from the same set without teaching.
 6. If repeats stay unclear even though they can make the sounds, your BCBA may add sound-matching practice: they hear a sound and pick the button that matches.
-7. When single words are clear, move to 2-word, then 3-word phrases ("big ball", "I want juice"). ⚑
+7. When single words are clear, move to 2-word, then 3-word phrases ("big ball", "I want juice").
 
 ### If they get it wrong or don't respond
 
@@ -178,26 +174,24 @@ The learner repeats words, then short phrases, clearly and right after you say t
 
 ### When to stop and tell your BCBA
 
-- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
-- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
-- If they don't want to come back after a break, end calmly and write down what happened.
-- Don't keep correcting the same word over and over; it's discouraging. ⚑
-- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
+{{default:stop-core-simplified}}
+- Don't keep correcting the same word over and over; it's discouraging.
+- Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards
 
 - Praise and tokens for clear repeats
-- The bigger reward for clear repeats with no help ⚑
+- The bigger reward for clear repeats with no help
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when each word matches its "counts as right" version on about 8 of 10 tries, and untaught words from the same set do too.
+Your BCBA sets the exact rule. Tell your BCBA when each word matches its "counts as right" version on about 8 of 10 tries, and untaught words from the same set do too.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - Aravamudhan and Awasthi (2020) worked with 2 older children (11 and 15) on blends at the start of words. Sun et al. (2024) worked with 5 toddlers; one did not improve, and the authors suggest that learners who just started talking may also need work on making the sounds. Neither study teaches phrases; step 9 is not from these sources.
-- Speech sound work overlaps with speech-language pathology; coordinate with the learner's SLP ⚑.
+- Speech sound work overlaps with speech-language pathology; coordinate with the learner's SLP.

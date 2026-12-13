@@ -130,11 +130,7 @@ The learner will answer what, where, when, who, why and how questions about ever
 
 ## Assent and stopping
 
-- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
-- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
-- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
-- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
-- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+{{default:assent-core}}
 - If a question seems to upset the learner, drop it and choose a neutral topic ⚑.
 
 ## Reinforcement
@@ -169,7 +165,7 @@ The learner answers what, where, when, who, why and how questions out loud, with
 4. If they don't answer, show the picture of the answer or say the answer for them to copy.
 5. For learners who don't like table work, play question bingo: they cover the picture that answers your question.
 6. Check without pictures: ask the questions with no board and no help. Write down their **first** answer, on the row for that question type (what, where, when…). Any answer that makes sense counts as right ("Where do you sleep?" "bed", "my room").
-7. When one type is steady, mix types in random order. Your BCBA tells you when to add who, why and how. ⚑
+7. When one type is steady, mix types in random order. Your BCBA tells you when to add who, why and how.
 
 ### If they get it wrong or don't respond
 
@@ -180,27 +176,25 @@ The learner answers what, where, when, who, why and how questions out loud, with
 
 ### When to stop and tell your BCBA
 
-- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
-- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
-- If they don't want to come back after a break, end calmly and write down what happened.
-- If a question seems to upset them, skip it and tell your BCBA. ⚑
-- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
+{{default:stop-core-simplified}}
+- If a question seems to upset them, skip it and tell your BCBA.
+- Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards
 
 - Praise that repeats the question and answer
 - Act out the answer for fun (pretend to sleep, put on a hat)
-- Preferred items or tokens, faded to praise over time ⚑
+- Preferred items or tokens, faded to praise over time
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner answers right on the first try, without pictures or help, across sessions. Each question type is checked on its own; one strong type doesn't make up for a weak one.
+Your BCBA sets the exact rule. Tell your BCBA when the learner answers right on the first try, without pictures or help, across sessions. Each question type is checked on its own; one strong type doesn't make up for a weak one.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of all three sources read on PMC (open access) on 2026-12-09.**
 - Small studies (2–3 children each). LaLonde et al. (2020) did not test which part of the game package mattered, and probes differed from baseline (imitation trials removed).
-- No source teaches who, why or how questions; those targets are ⚑.
+- No source teaches who, why or how questions; those targets are.

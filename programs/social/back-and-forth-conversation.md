@@ -135,11 +135,7 @@ The learner will keep a conversation going with adults and peers for several tur
 
 ## Assent and stopping
 
-- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
-- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
-- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
-- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
-- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+{{default:assent-core}}
 - The learner may end a conversation; teach a polite way to do so ("I have to go") and honor it ⚑.
 
 ## Reinforcement
@@ -155,7 +151,7 @@ The learner will keep a conversation going with adults and peers for several tur
 - New snacks and games (Sarokoff et al., 2001)
 - Without an adult in the room (Sarokoff et al., 2001)
 - Expect lower levels with new partners at first; Koegel et al. (2014) saw about half the trained level
-- Maintenance probes at intervals the BCBA sets
+- {{default:maintenance-probes}}
 
 ## Simplified protocol
 
@@ -166,7 +162,7 @@ The learner keeps a conversation going for several turns: answers, adds more, co
 ### Get ready
 
 - Topics the learner likes, plus common ones (school, weekend, food, pets)
-- Your BCBA tells you which way to teach: written scripts (early readers) or the "answer, tell more, ask back" card with a points sheet ⚑
+- Your BCBA tells you which way to teach: written scripts (early readers) or the "answer, tell more, ask back" card with a points sheet
 - A reward the learner chooses
 - Peers or new adults for practice, data sheet
 
@@ -196,32 +192,30 @@ The learner keeps a conversation going for several turns: answers, adds more, co
 
 1. Short answer, no detail or question: point to the card ("Tell more", "Ask back") and wait.
 2. Your BCBA may add role play for a missing piece: show the right and wrong way, practice, then hold up a reminder card in real talk.
-3. Off topic: see the Staying on Topic program. ⚑
+3. Off topic: see the Staying on Topic program.
 
 ### When to stop and tell your BCBA
 
-- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
-- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
-- If they don't want to come back after a break, end calmly and write down what happened.
-- If they want to end the talk, let them. ⚑
-- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
+{{default:stop-core-simplified}}
+- If they want to end the talk, let them.
+- Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards
 
 - Points traded for the reward they chose
 - The snack or game, as part of the script
-- Your real interest and replies; move to these as soon as you can ⚑
+- Your real interest and replies; move to these as soon as you can
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when, with a new partner for 10 minutes and no card, for 3 sessions, the partner says they enjoyed it and understood the learner, the learner makes relevant comments and questions (not only questions), and the chat ends in a friendly way.
+Your BCBA sets the exact rule. Tell your BCBA when, with a new partner for 10 minutes and no card, for 3 sessions, the partner says they enjoyed it and understood the learner, the learner makes relevant comments and questions (not only questions), and the chat ends in a friendly way.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Koegel et al. (2014) on PMC; Sarokoff et al. (2001) and Hood et al. (2017) via BACB/Wiley.
-- The "choose the route" split in step 2 is my suggestion, not from a study ⚑.
+- The "choose the route" split in step 2 is my suggestion, not from a study.
 - Sarokoff et al. (2001) had only 2 children; one made no unscripted comments in later probes.
 - Candidates not read: Charlop & Milstein (1989, JABA, 10.1901/jaba.1989.22-275, video modeling of conversation); Grosberg & Charlop (2017, JABA, 10.1002/jaba.403, text-message prompts); Custer et al. (2021, JABA, 10.1002/jaba.752, adults); Garcia-Albea et al. (2014, JABA, 10.1002/jaba.125, audio scripts).

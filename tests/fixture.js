@@ -2,13 +2,14 @@
 // "Reviewed" programs made here are synthetic test fixtures in a temp folder: they never touch
 // programs/ and never stand for a real BCBA approval.
 
-import { cpSync, mkdtempSync, readFileSync, writeFileSync, symlinkSync, readdirSync, rmSync, statSync } from "node:fs";
+import { cpSync, mkdtempSync, readFileSync, writeFileSync, symlinkSync, readdirSync, rmSync, statSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { tmpdir } from "node:os";
 import { fileURLToPath } from "node:url";
 import { execFileSync, spawnSync } from "node:child_process";
 import { load as yamlLoad, dump as yamlDump } from "js-yaml";
 import { contentHash } from "../scripts/lib/review.js";
+import { defaultsContentHash } from "../scripts/lib/defaults.js";
 
 export const REPO = join(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -68,7 +69,22 @@ export function writeProgram(root, slug, data, body) {
 
 /// Turns a program into a synthetic "reviewed" fixture: removes ⚑ markers, labels the title as a
 /// test fixture and records the matching content hash.
+/// Marks the fixture's copy of clinical-defaults.yml approved by the synthetic test reviewer, so
+/// synthetic "reviewed" programs that use defaults are valid. Never touches the real file.
+export function approveDefaultsSynthetic(root) {
+  const f = join(root, "clinical-defaults.yml");
+  if (!existsSync(f)) return;
+  const data = yamlLoad(readFileSync(f, "utf8"));
+  let text = readFileSync(f, "utf8")
+    .replace(/^status: .*$/m, "status: approved")
+    .replace(/^approvedBy: .*$/m, `approvedBy: "${TEST_REVIEWER}"`)
+    .replace(/^approvedDate: .*$/m, "approvedDate: 2000-01-01");
+  text = text.replace(/^approvedContentHash: .*\n/m, "").replace(/^(approvedDate: .*)$/m, `$1\napprovedContentHash: "${defaultsContentHash(data)}"`);
+  writeFileSync(f, text);
+}
+
 export function markSyntheticReviewed(root, slug) {
+  approveDefaultsSynthetic(root);
   let { data, body } = readProgram(root, slug);
   const strip = (v) => (typeof v === "string" ? v.replace(/ ?⚑/g, "") : Array.isArray(v) ? v.map(strip) : v && typeof v === "object" ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, strip(x)])) : v);
   data = strip(data);

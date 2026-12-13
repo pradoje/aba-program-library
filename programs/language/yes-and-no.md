@@ -106,11 +106,7 @@ The learner will answer yes and no in three separate uses, each taught and probe
 
 ## Assent and stopping
 
-- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
-- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
-- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
-- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
-- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+{{default:assent-core}}
 - Every "no" to an offer is honored right away, in practice and outside it ⚑.
 
 ## Reinforcement
@@ -164,11 +160,9 @@ Yes and no for three different things, taught and checked separately:
 
 ### When to stop and tell your BCBA
 
-- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
-- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
-- If they don't want to come back after a break, end calmly and write down what happened.
-- Always respect their no, during practice and the rest of the day. ⚑
-- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
+{{default:stop-core-simplified}}
+- Always respect their no, during practice and the rest of the day.
+- Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards
 
@@ -177,13 +171,13 @@ Yes and no for three different things, taught and checked separately:
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner answers offers on their own most of the time, and when picture and fact items are right on the first daily check for 3 days in a row, including untaught items. Report each kind separately.
+Your BCBA sets the exact rule. Tell your BCBA when the learner answers offers on their own most of the time, and when picture and fact items are right on the first daily check for 3 days in a row, including untaught items. Report each kind separately.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read on PMC (open access) on 2026-12-09.**
-- One study (3 boys). "No" to offers could not be taught for 2 of 3 because the "non-preferred" foods were not disliked enough, so use items the learner truly refuses ⚑. Generalization to everyday questions was not tested.
-- Holding a non-preferred food near the learner's mouth after a wrong "yes" (study procedure) may not be acceptable; the reviewing BCBA to decide whether to keep it ⚑.
+- One study (3 boys). "No" to offers could not be taught for 2 of 3 because the "non-preferred" foods were not disliked enough, so use items the learner truly refuses. Generalization to everyday questions was not tested.
+- Holding a non-preferred food near the learner's mouth after a wrong "yes" (study procedure) may not be acceptable; the reviewing BCBA to decide whether to keep it.

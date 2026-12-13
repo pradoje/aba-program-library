@@ -117,11 +117,7 @@ The learner will share toys, snacks and materials with adults and peers, both wh
 
 ## Assent and stopping
 
-- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
-- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
-- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
-- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
-- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+{{default:assent-core}}
 - The learner may say "no" to sharing a comfort item or a personal belonging, and that is accepted ⚑.
 
 ## Reinforcement
@@ -136,7 +132,7 @@ The learner will share toys, snacks and materials with adults and peers, both wh
 - Peers instead of adults (Marzullo-Kerth et al., 2011)
 - Art time, snack time and recess (Barton & Ascione, 1979)
 - New, unscripted offer phrases: reinforce them when they appear (Marzullo-Kerth et al., 2011)
-- Maintenance probes at intervals the BCBA sets
+- {{default:maintenance-probes}}
 
 ## Simplified protocol
 
@@ -148,7 +144,7 @@ The learner shares toys, snacks and materials: hands them over when asked, and h
 
 - 3 or more items from several groups the learner likes (art supplies, snacks, toys, gym equipment). Your BCBA keeps one group for testing.
 - 2–3 offer phrases ("Want to try it?", "Do you want some?")
-- A short video of a peer offering, if your BCBA uses one ⚑
+- A short video of a peer offering, if your BCBA uses one
 - Token board and rewards, peers for later, data sheet
 
 ### Steps
@@ -158,7 +154,7 @@ Use only shared things (class toys, art supplies, group snacks). Their own thing
 1. If they don't hand things over yet, start with asking: "Can I have a turn?" Reward handing it over, and teach the words too. "My turn first" or "Later" is OK too: say "OK, I'll wait" and ask again later.
 2. Offering on their own: while they're busy with an item, come within arm's reach, look interested, and wait. Don't ask.
 3. A right answer is holding the item toward you and saying an offer phrase. Change items and phrases.
-4. Mix in tries where sharing doesn't fit (you're busy, their snack is almost gone), so they don't offer every time. ⚑
+4. Mix in tries where sharing doesn't fit (you're busy, their snack is almost gone), so they don't offer every time.
 5. When they offer: "Thanks!", use the item, and give it back quickly. Give a token.
 6. Teach the other side too: "Yes, thanks" and "No, thanks." If a friend says no, they accept it. That counts as right.
 7. Then practice with peers, in free play and art time.
@@ -168,34 +164,32 @@ Use only shared things (class toys, art supplies, group snacks). Their own thing
 
 1. No offer when it fits: show the video of a peer offering, then try again.
 2. Still no offer: show them holding it out (guide their hand only if they're OK with touch) while the phrase plays, then fade the help.
-3. Offers when it doesn't fit: no reward, go on. ⚑
-4. Grabs from a peer: gently block, help them ask "Can I have a turn?" Says "no" or "later" to a peer about a shared toy: that's allowed; help them say when the peer can have it. ⚑
+3. Offers when it doesn't fit: no reward, go on.
+4. Grabs from a peer: gently block, help them ask "Can I have a turn?" Says "no" or "later" to a peer about a shared toy: that's allowed; help them say when the peer can have it.
 5. In free play, a few reminders per session are OK ("Remember to share").
 
 ### When to stop and tell your BCBA
 
-- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
-- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
-- If they don't want to come back after a break, end calmly and write down what happened.
-- Never make them share their comfort item or something that's only theirs. ⚑
-- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
+{{default:stop-core-simplified}}
+- Never make them share their comfort item or something that's only theirs.
+- Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards
 
 - A token, "Thanks!", and you use the item
 - Praise for sharing in free play
-- Give the item back quickly at first, so sharing feels safe ⚑
+- Give the item back quickly at first, so sharing feels safe
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner offers shared things on at least 8 of 9 chances for 4 sessions, with untaught items, and then shares with peers in free play.
+Your BCBA sets the exact rule. Tell your BCBA when the learner offers shared things on at least 8 of 9 chances for 4 sessions, with untaught items, and then shares with peers in free play.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Marzullo-Kerth et al. (2011) and Barton & Ascione (1979), both on PMC.
 - Barton & Ascione (1979) studied typical preschoolers, not autistic children. It is included for the spoken-versus-physical sharing finding and for teaching others to accept.
 - In Marzullo-Kerth et al. (2011), sharing was taught with adults; peer sharing was only probed. The 89% mastery figure comes from that study.
-- Example non-share situations in step 5 are my wording, not from the study ⚑.
+- Example non-share situations in step 5 are my wording, not from the study.

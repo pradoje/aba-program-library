@@ -69,6 +69,15 @@ export function substitute(text, defaults, { markPending = false } = {}) {
     const d = defaults.byId.get(id);
     if (!d) return token; // validate.js reports unknown tokens
     const t = d.text.trim();
-    return markPending && !defaults.approved ? `${PENDING_OPEN}${t}${PENDING_CLOSE}` : t;
+    if (!markPending || defaults.approved) return t;
+    // Wrap each line's text, leaving list markers outside so Markdown lists still parse.
+    return t
+      .split("\n")
+      .map((line) => line.replace(/^(\s*(?:[-*]|\d+[.)])\s+)?(.*\S.*)$/, (m, lead = "", body) => `${lead}${PENDING_OPEN}${body}${PENDING_CLOSE}`))
+      .join("\n");
   });
 }
+
+/// Removes preview markers (for programs.json, which the app reads).
+export const stripPending = (text) =>
+  typeof text === "string" ? text.split(PENDING_OPEN).join("").split(PENDING_CLOSE).join("") : text;

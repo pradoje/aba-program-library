@@ -118,11 +118,7 @@ When the learner wants information they do not have (where something is, who has
 
 ## Assent and stopping
 
-- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
-- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
-- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
-- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
-- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+{{default:assent-core}}
 - Never hide something the learner needs (their communication system, comfort item, food or water) to set up a question ⚑.
 
 ## Reinforcement
@@ -152,29 +148,27 @@ When the learner wants information they don't have, they ask a question ("Where 
 
 ### Steps
 
-1. Teach one question word at a time, in the order your BCBA sets. ⚑
+1. Teach one question word at a time, in the order your BCBA sets.
 2. **"Where?":** hide the item. When they need it, say the question for them to copy: "Where is spoon?" Answer ("It's in the green drawer") and let them get it.
 3. **"Who?":** when they ask "Where?", say "One of your teachers has it." Help them ask "Who has spoon?" Answer ("Blue has the spoon").
 4. Mix in routines where nothing is missing, so the routines stay fun.
 5. **"Why?":** set up a surprise. On half the tries, give the reason right away. On the other half, say nothing and wait.
 6. When they ask "Why?", give the reason and, if it fits, a fun activity that goes with it.
 7. After they copy you a few times, wait 2–3 seconds before helping. "Why?" on its own counts as correct.
-8. Don't praise the question. The answer is the reward. ⚑
+8. Don't praise the question. The answer is the reward.
 9. Teach one situation at a time. Check new situations without help before teaching them.
 
 ### If they get it wrong or don't respond
 
 1. No question: say the question for them to copy. Answer once they copy it.
-2. Asks when you already told them: answer again, short and kind. They may be checking something changed, fixing a mix-up, or just remembering. Write it down. If the same question repeats a lot, tell your BCBA. ⚑
+2. Asks when you already told them: answer again, short and kind. They may be checking something changed, fixing a mix-up, or just remembering. Write it down. If the same question repeats a lot, tell your BCBA.
 3. Wrong question word: repeat what you last said and help them ask the right question.
 
 ### When to stop and tell your BCBA
 
-- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
-- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
-- If they don't want to come back after a break, end calmly and write down what happened.
-- Don't hide their talker, comfort item, food or water to make them ask. ⚑
-- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
+{{default:stop-core-simplified}}
+- Don't hide their talker, comfort item, food or water to make them ask.
+- Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards
 
@@ -183,12 +177,12 @@ When the learner wants information they don't have, they ask a question ("Where 
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner asks on their own several times in a row across 2 days, and asks in new situations. What counts is that they got the information they needed.
+Your BCBA sets the exact rule. Tell your BCBA when the learner asks on their own several times in a row across 2 days, and asks in new situations. What counts is that they got the information they needed.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - "What?" and "Which?" are listed as targets but not directly tested here. Candidates: Shillingsburg et al. (2014, JABA, "who?" and "which?", doi 10.1002/jaba.101); Lechago et al. (2013, JABA, "how?", doi 10.1002/jaba.71); Sundberg et al. (2002, AVB, PMC2755388, scanned PDF).

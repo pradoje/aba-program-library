@@ -134,11 +134,7 @@ When the learner wants an adult or peer to look at something, notice them, or li
 
 ## Assent and stopping
 
-- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
-- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
-- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
-- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
-- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+{{default:assent-core}}
 - Some learners do not like being touched, tickled or looked at. Use only the kinds of attention this learner enjoys ⚑.
 
 ## Reinforcement
@@ -155,7 +151,7 @@ When the learner wants an adult or peer to look at something, notice them, or li
 - Natural moments (an airplane overhead, a finished drawing)
 - Classrooms: find out how that teacher expects to be approached (hand up vs. going to the desk) and teach that form; if you can't, teach several (Craft et al., 1998)
 - Videos that include the learner's own teacher as the adult (Plavnick & Ferreri, 2011)
-- Maintenance probes at intervals the BCBA sets ⚑
+- {{default:maintenance-probes}}
 
 ## Simplified protocol
 
@@ -175,40 +171,38 @@ The learner gets someone's attention the right way ("Look!", saying their name, 
 2. If they get your attention in any way (a word, your name, a wave, a tap, a point or a device message), respond right away with excitement: "Yes, the doll is upside down, so silly!" Add tickles or play.
 3. If they don't, show them a way: point and say "Look!", wave, or press "Look!" on their device. Then wait again. Don't move their hand unless your BCBA says to.
 4. After two good tries in a row, wait 2 seconds longer before helping. Don't go past about 13 seconds.
-5. If they point out something ordinary (a book on a shelf), tell them it's not something to talk about and guide them to something interesting. ⚑
-6. Later, teach other ways: "Watch me!", saying your name and waiting, a gentle tap. Turn slightly away or look busy so they have to get your attention. ⚑
+5. If they point out something ordinary (a book on a shelf), tell them it's not something to talk about and guide them to something interesting.
+6. Later, teach other ways: "Watch me!", saying your name and waiting, a gentle tap. Turn slightly away or look busy so they have to get your attention.
 7. School-age learners: teach them to ask about their work when half done and when finished, check you're not busy, raise a hand, wait, then speak. Two or three times per work period, not more. Use the check-off boxes your BCBA set up.
 
 ### If they get it wrong or don't respond
 
 1. No try: show them a way (point and say the word, wave, or press the button), then respond warmly to what they do.
-2. Grabbing your face or yelling: don't respond to that. Help them use the right way, then respond. ⚑
+2. Grabbing your face or yelling: don't respond to that. Help them use the right way, then respond.
 3. Same ordinary thing over and over: briefly guide them to something worth sharing.
 
 ### When to stop and tell your BCBA
 
-- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
-- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
-- If they don't want to come back after a break, end calmly and write down what happened.
-- Only use the kinds of attention this learner likes. If they pull away from a high five or tickle, stop that kind. ⚑
-- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
+{{default:stop-core-simplified}}
+- Only use the kinds of attention this learner likes. If they pull away from a high five or tickle, stop that kind.
+- Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards
 
 - Your attention is the reward: look, smile, comment with excitement, play.
-- Respond to every good try while the skill is new. ⚑
-- If attention isn't enough, pair it with a favorite item and fade that out. ⚑
+- Respond to every good try while the skill is new.
+- If attention isn't enough, pair it with a favorite item and fade that out.
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets your attention for almost every interesting item without help, in any way that works (word, name, wave, gesture or device), then with a new adult and room. Write down look-backs on a separate line.
+Your BCBA sets the exact rule. Tell your BCBA when the learner gets your attention for almost every interesting item without help, in any way that works (word, name, wave, gesture or device), then with a new adult and room. Write down look-backs on a separate line.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Taylor & Hoch (2008) open access on PMC on 2026-12-09.
 - ADDED 2026-12-09 (needs the reviewing BCBA's OK): Craft et al. (1998, read in full via BACB/Wiley) for steps 10–11; Plavnick & Ferreri (2011, read on PMC) for step 9. Craft's learners were 10–11-year-olds with developmental disabilities, not autism specifically.
-- Evidence gap: no study found that teaches "Watch me," name-calling or shoulder taps as attention requests (step 8 stays ⚑).
+- Evidence gap: no study found that teaches "Watch me," name-calling or shoulder taps as attention requests (step 8 stays).
 - Overlap: Showing and sharing interest (Social) covers joint attention more broadly; consider whether this program should focus on attention requests only.

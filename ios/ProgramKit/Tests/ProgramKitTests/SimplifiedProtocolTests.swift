@@ -80,6 +80,18 @@ final class SimplifiedProtocolTests: XCTestCase {
         XCTAssertEqual(positions, positions.sorted(), "sections follow the template order")
     }
 
+    func testPendingDefaultsOldAndNewFiles() throws {
+        let new = TestData.programJSON(id: "a", extra: ", \"pendingDefaults\": [\"assent-core\"]")
+        let old = TestData.programJSON(id: "b")
+        let index = try ProgramIndexDecoder.decode(TestData.indexJSON(programs: [new, old].joined(separator: ",")))
+        XCTAssertEqual(index.programs[0].pendingDefaults, ["assent-core"])
+        XCTAssertNotNil(index.programs[0].pendingDefaultsNote)
+        XCTAssertEqual(index.programs[1].pendingDefaults, [])
+        XCTAssertNil(index.programs[1].pendingDefaultsNote)
+        let html = ProtocolDocument.html(for: index.programs[0], exportDate: Date(), version: .regular)
+        XCTAssertTrue(html.contains("also waiting for BCBA approval"))
+    }
+
     func testStopPartIsKnown() {
         XCTAssertTrue(SimplifiedProtocol.partTitles.contains(SimplifiedProtocol.stopPartTitle))
         let parts = SimplifiedProtocol.parts("### Steps\n1. One.\n\n### When to stop and tell your BCBA\n- Stop.")

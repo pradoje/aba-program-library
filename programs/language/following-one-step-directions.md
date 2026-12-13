@@ -122,11 +122,7 @@ Fade prompts quickly; time-delay or most-to-least prompting can be used for new 
 
 ## Assent and stopping
 
-- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
-- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
-- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
-- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
-- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+{{default:assent-core}}
 - A clear refusal is recorded as "declined", not as an error, and is not prompted (see Teaching procedure) ⚑.
 
 ## Reinforcement
@@ -140,7 +136,7 @@ Fade prompts quickly; time-delay or most-to-least prompting can be used for new 
 - Different adults (to check that your cues are not doing the work) (Grow & LeBlanc, 2013)
 - Different rooms and real routines
 - Directions given from across the room ⚑
-- Maintenance probes at intervals the BCBA sets ⚑
+- {{default:maintenance-probes}}
 
 ## Simplified protocol
 
@@ -176,11 +172,9 @@ The learner understands and follows simple one-step directions ("Clap", "Get you
 
 ### When to stop and tell your BCBA
 
-- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
-- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
-- If they don't want to come back after a break, end calmly and write down what happened.
-- A clear no is not a mistake. Say "OK", write "declined" and move on. ⚑
-- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
+{{default:stop-core-simplified}}
+- A clear no is not a mistake. Say "OK", write "declined" and move on.
+- Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards
 
@@ -191,12 +185,12 @@ The learner understands and follows simple one-step directions ("Clap", "Get you
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner follows each direction within 10 seconds without help on about 80% of tries (not counting declines), 3 sessions in a row, with 2 adults.
+Your BCBA sets the exact rule. Tell your BCBA when the learner follows each direction within 10 seconds without help on about 80% of tries (not counting declines), 3 sessions in a row, with 2 adults.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Lines marked ⚑ in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Grow & LeBlanc (2013) on PMC (open access); Wilder et al. (2020) via BACB journal access (Wiley).
 - **Evidence gap:** Wilder et al. (2020) studied one hard direction with two boys who already understood it; it is about compliance more than learning new directions. Steps for teaching new directions come from Grow & LeBlanc's recommendations, not from a single study.

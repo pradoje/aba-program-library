@@ -7,6 +7,7 @@ import { fileURLToPath } from "node:url";
 import { load as yamlLoad } from "js-yaml";
 import { loadReviewers, findReviewer } from "./reviewers.js";
 import { evidenceSummary } from "./evidence.js";
+import { loadDefaults, substitute, tokensIn } from "./defaults.js";
 
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), "../..");
 
@@ -146,14 +147,37 @@ export const loadPublicReviewers = () => loadReviewers(ROOT).reviewers.map(publi
 
 /// Published programs, sorted by domain then title. `file` (path from the repo root) is kept
 /// separately so programs.json stays unchanged; the website uses it for "Suggest an edit".
-export function loadPrograms({ includeDrafts = false, includeBacklog = false, withFile = false } = {}) {
+/// Replaces {{default:<id>}} tokens (clinical-defaults.yml) in every text field of a program.
+/// With markPending, unapproved default text is wrapped in PENDING_OPEN/PENDING_CLOSE so a
+/// preview can highlight it; the website strips the markers before writing programs.json.
+/// Adds `pendingDefaults` (ids) when the program uses defaults that are not approved yet.
+export function withDefaults(p, defaults, { markPending = false } = {}) {
+  const used = new Set();
+  const sub = (v) => {
+    if (typeof v === "string") {
+      for (const id of tokensIn(v)) used.add(id);
+      return substitute(v, defaults, { markPending });
+    }
+    if (Array.isArray(v)) return v.map(sub);
+    return v;
+  };
+  const out = { ...p };
+  for (const k of [...BODY_KEYS, "masteryCriteria", "summary"]) if (out[k] != null) out[k] = sub(out[k]);
+  for (const k of ["prerequisites", "materials", "targets"]) if (out[k]) out[k] = sub(out[k]);
+  if (used.size && !defaults.approved) out.pendingDefaults = [...used].sort();
+  return out;
+}
+
+export function loadPrograms({ includeDrafts = false, includeBacklog = false, withFile = false, markPendingDefaults = false } = {}) {
   const all = walk(join(ROOT, "programs")).map((file) => {
     const p = parseProgram(file);
     return withFile ? { ...p, file: relative(ROOT, file).split("\\").join("/") } : p;
   });
   const { reviewers } = loadReviewers(ROOT);
+  const defaults = loadDefaults(ROOT);
   const shown = all
     .filter((p) => isPublished(p, { includeDrafts, includeBacklog }))
+    .map((p) => withDefaults(p, defaults, { markPending: markPendingDefaults }))
     .map((p) => withEvidence(withReviewer(p, reviewers)));
   const allSlugs = new Set(all.map((p) => p.slug));
   const publishedSlugs = new Set(shown.map((p) => p.slug));

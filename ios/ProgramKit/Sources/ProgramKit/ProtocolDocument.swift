@@ -104,6 +104,7 @@ public enum ProtocolDocument {
         }
         if !p.isReviewed {
             body += "<p class=\"pending\">BCBA review pending. This protocol is a draft and has not been approved for clinical use.</p>"
+            if let note = p.pendingDefaultsNote { body += "<p class=\"pending\">\(e(note))</p>" }
         }
         body += "<p class=\"disclaimer\">\(e(p.disclaimer))</p>"
 
@@ -135,6 +136,7 @@ public enum ProtocolDocument {
         body += "<p class=\"meta\">\(e(p.metaLine))</p>"
         if !p.isReviewed {
             body += "<p class=\"pending\">BCBA review pending. This protocol is a draft and has not been approved for clinical use.</p>"
+            if let note = p.pendingDefaultsNote { body += "<p class=\"pending\">\(e(note))</p>" }
         }
         body += "<p class=\"disclaimer\">\(e(p.disclaimer)) Ask your BCBA before changing any step.</p>"
         for part in p.simplifiedParts {
