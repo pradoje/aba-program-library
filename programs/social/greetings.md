@@ -92,6 +92,11 @@ version: "0.1"
 
 The learner will answer and start greetings and goodbyes with familiar and new people, in a form that fits their communication level, across settings.
 
+## When not to use this
+
+- The learner is uncomfortable with people coming close; work on that first with the BCBA ⚑.
+- Never require hugs, handshakes, eye contact or touch as part of a greeting ⚑.
+
 ## Teaching procedure
 
 1. **Pick the form, and accept every clear form.** A wave, a nod, a smile with a look, a word, a sign or a device message all count as a greeting. For learners who don't talk yet or are just starting, teach a wave (Stokes et al., 1974). For learners who repeat words, add "Hi"/"Bye" and the person's name. For learners who speak in sentences, use the fuller greeting from Hood et al. (2017): stand, shake hands, say hello, smile, share a fact about themselves and ask a question ⚑. Handshakes and other touch are optional: a learner who prefers a wave or a word instead is not marked wrong.
@@ -115,6 +120,15 @@ The learner will answer and start greetings and goodbyes with familiar and new p
 - No greeting within 10 s, when the learner has acknowledged the person and not declined: give the next prompt and reinforce the prompted greeting ⚑. A decline gets no prompt.
 - A part missing (older learners): show the cue card for that part and keep it up until the learner does it (Hood et al., 2017).
 - Waves that drift away from a clear wave: go back to brief extra teaching to sharpen the form; one child in Stokes et al. (1974) needed this.
+
+## Assent and stopping
+
+- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
+- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
+- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
+- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
+- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+- A turn away, "no", "not now" or moving off is a decline. Accept it and do not prompt (see Teaching procedure) ⚑.
 
 ## Reinforcement
 
@@ -163,6 +177,14 @@ A wave, nod, word, sign or device message all count. A handshake is never requir
 1. They noticed you and didn't say no, but no greeting within 10 seconds: give the next level of help and reward the helped greeting. ⚑
 2. Missed part (older learners): hold up that card until they do it.
 3. Waves get sloppy: do a little extra practice.
+
+### When to stop and tell your BCBA
+
+- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
+- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
+- If they don't want to come back after a break, end calmly and write down what happened.
+- Never ask for a hug, handshake or eye contact. ⚑
+- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
 
 ### Rewards
 

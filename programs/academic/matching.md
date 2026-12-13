@@ -82,6 +82,11 @@ version: "0.1"
 
 Goal A: the learner will match an object or picture to the identical one in an array of several choices, across new materials, instructors and settings. Goal B (separate, later): the learner will match items that are the same kind but not identical (two different spoons, a photo and a drawing of a dog).
 
+## When not to use this
+
+- The learner has vision difficulties that have not been checked ⚑.
+- The learner cannot sit at a table for short trials yet; teach on the floor or in play first, or ask the BCBA ⚑.
+
 ## Teaching procedure
 
 1. **Set up the array.** Place comparison items in a row or around the sample, spaced apart. Change their positions randomly on every trial so the learner cannot use position.
@@ -110,6 +115,15 @@ In Slocum et al. (2012) the only prompt was physical guidance after an error or 
 3. Move on with a mixed trial; return to the missed sample later in the session.
 4. If the learner always picks the same item or position, switch to blocked trials (above).
 5. If errors continue, add a choice or check the layout rather than going back to two choices ⚑.
+
+## Assent and stopping
+
+- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
+- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
+- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
+- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
+- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+- Physical guidance to the correct match is used only if the learner accepts touch and is not pulling away ⚑.
 
 ## Reinforcement
 
@@ -157,6 +171,14 @@ The learner matches an object or picture to the same one from a group of choices
 2. Do the same try again with no help. ⚑
 3. Move on, and come back to that sample later.
 4. Don't go back to only 2 choices. ⚑
+
+### When to stop and tell your BCBA
+
+- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
+- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
+- If they don't want to come back after a break, end calmly and write down what happened.
+- Only guide their hand if they are OK with it and not pulling away. ⚑
+- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
 
 ### Rewards
 

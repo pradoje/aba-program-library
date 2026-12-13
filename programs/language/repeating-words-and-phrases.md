@@ -91,6 +91,11 @@ version: "0.1"
 
 The learner will repeat words, and then short phrases, clearly and right after an adult says them, including words that were never directly taught.
 
+## When not to use this
+
+- The learner has a speech-sound or motor-speech difficulty that has not been assessed; involve a speech-language pathologist first ⚑.
+- The learner communicates well with sign, pictures or a device and repeating words is not part of their plan ⚑.
+
 ## Teaching procedure
 
 1. **Probe first.** Say each word on the probe list once and wait 5 seconds. Give no feedback. Score each answer as full (every syllable matches), partial (some syllables match) or incorrect (Sun et al., 2024). Mix in easy tasks and praise for sitting and listening.
@@ -116,6 +121,15 @@ Aravamudhan and Awasthi (2020) used:
 
 - After an unclear repeat, give the model again (with a prompt if needed) and a second chance (Aravamudhan & Awasthi, 2020).
 - In sound-matching practice, show the correct choice, replay the sound, say "This is the match," and give another chance. After 2 errors in a row, go back to prompted trials (Sun et al., 2024).
+
+## Assent and stopping
+
+- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
+- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
+- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
+- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
+- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+- Accept the learner's best attempt as the plan allows; repeated corrections of the same word can be discouraging ⚑.
 
 ## Reinforcement
 
@@ -161,6 +175,14 @@ The learner repeats words, then short phrases, clearly and right after you say t
 
 1. Unclear repeat: say it again (with help if needed) and give a second chance.
 2. Sound matching: show the right choice, replay the sound, say "This is the match," and try again. After 2 mistakes in a row, go back to helped tries.
+
+### When to stop and tell your BCBA
+
+- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
+- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
+- If they don't want to come back after a break, end calmly and write down what happened.
+- Don't keep correcting the same word over and over; it's discouraging. ⚑
+- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
 
 ### Rewards
 

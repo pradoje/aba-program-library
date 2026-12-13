@@ -8,11 +8,17 @@ struct ProtocolView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
             ProtocolSection("Goal") { MarkdownBlocksView(program.goal) }
+            if let text = program.whenNotToUse {
+                ProtocolSection("When not to use this") { MarkdownBlocksView(text) }
+            }
             ProtocolSection("Prerequisites") { BulletList(items: program.prerequisites) }
             ProtocolSection("Materials") { BulletList(items: program.materials) }
             ProtocolSection("Teaching procedure") { MarkdownBlocksView(program.teachingProcedure) }
             ProtocolSection("Prompting strategy") { MarkdownBlocksView(program.promptingStrategy) }
             ProtocolSection("Error correction") { MarkdownBlocksView(program.errorCorrection) }
+            if let text = program.assentAndStopping {
+                ProtocolSection("Assent and stopping") { MarkdownBlocksView(text) }
+            }
             ProtocolSection("Reinforcement") { MarkdownBlocksView(program.reinforcement) }
             ProtocolSection("Mastery criteria") { MarkdownText(program.masteryCriteria) }
             ProtocolSection("Generalization") { MarkdownBlocksView(program.generalization) }

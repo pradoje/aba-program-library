@@ -88,6 +88,11 @@ version: "0.1"
 
 The learner will follow simple one-step directions within 10 s, with different adults and in different places.
 
+## When not to use this
+
+- This program checks understanding of words. It is not for teaching a learner to comply with demands they want to refuse ⚑.
+- The learner has a hearing difficulty that has not been checked ⚑.
+
 ## Teaching procedure
 
 1. **Test understanding with neutral directions.** This program checks whether the learner understands the words. Teach and test with neutral, low-effort directions the learner has no reason to avoid (clap, touch your nose, give me the ball). Directions the learner would rather not follow, such as handing over a favorite item or stopping a preferred activity, are about willingness, not understanding; they belong in a separate, BCBA-written plan (see Accepting "No" and Waiting, and Asking for a Break) and are not used to measure this goal ⚑.
@@ -114,6 +119,15 @@ Fade prompts quickly; time-delay or most-to-least prompting can be used for new 
 
 - Move to the next help step after 10 s with no response. A clear refusal is recorded as "declined" and not prompted.
 - If the learner starts responding before you finish speaking, or does several actions in a row, the directions may be too similar: teach one of them in a new set with more different directions (Grow & LeBlanc, 2013).
+
+## Assent and stopping
+
+- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
+- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
+- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
+- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
+- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+- A clear refusal is recorded as "declined", not as an error, and is not prompted (see Teaching procedure) ⚑.
 
 ## Reinforcement
 
@@ -159,6 +173,14 @@ The learner understands and follows simple one-step directions ("Clap", "Get you
 1. No response after 10 seconds: go to the next help step.
 2. A clear "no" is not a mistake. Write "declined" and move on.
 3. Starts before you finish talking, or does several actions: the directions may be too alike. Tell your BCBA.
+
+### When to stop and tell your BCBA
+
+- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
+- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
+- If they don't want to come back after a break, end calmly and write down what happened.
+- A clear no is not a mistake. Say "OK", write "declined" and move on. ⚑
+- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
 
 ### Rewards
 

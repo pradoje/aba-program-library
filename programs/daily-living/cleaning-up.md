@@ -105,6 +105,11 @@ version: "0.1"
 
 The learner will put toys and materials back in their places when an activity ends or when asked, without further reminders.
 
+## When not to use this
+
+- Clean-up is used as a punishment or to end problem behavior ⚑.
+- The learner cannot yet follow a simple "Put it in" direction; teach that first ⚑.
+
 ## Teaching procedure
 
 1. **Set up the space** ⚑. Give each toy or material a container and a place, and mark each container and shelf with a picture or photo of what goes there. Keep the number of toys out small at first.
@@ -133,6 +138,15 @@ The learner will put toys and materials back in their places when an activity en
 2. **Stops before finishing:** check whether they want to save it ("Save it for later?"); otherwise point to what is left ("More toys") or to the schedule picture.
 3. **Does not start after the cue:** show the video or model again, then give more help on the first step (Reeve et al., 2007 showed the video again after errors).
 4. **Refuses or has problem behavior at clean-up:** make the task smaller (fewer items), make sure the next activity is something they like, and tell the BCBA ⚑. Do not clean up for the learner as a way to end problem behavior, and do not punish.
+
+## Assent and stopping
+
+- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
+- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
+- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
+- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
+- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+- Before clean-up, offer "Save it for later?" when stopping an activity matters to the learner (see Error correction) ⚑.
 
 ## Reinforcement
 
@@ -181,6 +195,14 @@ The learner puts toys and materials back where they go when an activity ends or 
 1. Wrong bin: point to the picture on the right bin and let them move it.
 2. Stops partway: point to what's left and say "More toys."
 3. Refuses or gets upset: make it smaller (fewer toys) and tell your BCBA. ⚑ Don't clean it up for them to stop the behavior.
+
+### When to stop and tell your BCBA
+
+- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
+- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
+- If they don't want to come back after a break, end calmly and write down what happened.
+- Don't use clean-up as a punishment. ⚑
+- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
 
 ### Rewards
 

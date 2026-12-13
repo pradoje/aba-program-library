@@ -22,8 +22,19 @@ public enum ProtocolVersion: String, CaseIterable, Identifiable, Sendable {
 
 /// The plain-language version of a protocol ("## Simplified protocol" in the program file).
 /// Its Markdown is split into parts by "### " headings, for example "What you're teaching",
-/// "Get ready", "Steps", "If they get it wrong or don't respond", "Rewards", "When it's learned".
+/// "Get ready", "Steps", "If they get it wrong or don't respond", "When to stop and tell your BCBA",
+/// "Rewards", "When it's learned". Parts are shown in the order written, so a part the app doesn't
+/// know yet still appears.
 public enum SimplifiedProtocol {
+    /// The parts a launch program has, in order (validate.js checks the same list).
+    /// "When to stop and tell your BCBA" is optional for backlog programs.
+    public static let partTitles = [
+        "What you're teaching", "Get ready", "Steps", "If they get it wrong or don't respond",
+        "When to stop and tell your BCBA", "Rewards", "When it's learned",
+    ]
+    /// The safety part, so views can make it easy to find.
+    public static let stopPartTitle = "When to stop and tell your BCBA"
+
     public struct Part: Hashable, Sendable {
         public var title: String
         /// Markdown for `MarkdownBlocks.parse`.

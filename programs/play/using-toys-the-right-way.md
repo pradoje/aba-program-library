@@ -101,6 +101,11 @@ version: "0.1"
 
 The learner will add new play actions with common toys, with several different actions per toy, on their own and with untaught toys, while keeping the safe ways of playing they already enjoy. Lining up, spinning or sorting toys is not an error; the goal is more options, not replacing the learner's play.
 
+## When not to use this
+
+- This program adds play options. It is not for stopping safe repetitive play such as lining up or spinning toys ⚑.
+- The learner shows no interest in toys yet; start with Exploring toys ⚑.
+
 ## Teaching procedure
 
 1. **Find the learner's play level.** Use a play-level assessment or careful observation, and choose actions the learner is just starting to show (emerging), not actions typical for their age. In Pane et al. (2022) only level-matched actions were learned ⚑.
@@ -128,6 +133,15 @@ The learner will add new play actions with common toys, with several different a
 3. If prompts are in use, go back one prompt level and praise the action. Hands-on prompts only if the learner accepts touch.
 4. Don't correct new, reasonable ways of playing; they show variety ⚑.
 5. If the learner pushes away your toy or moves away, they are saying no to joining right now; respect it and try later.
+
+## Assent and stopping
+
+- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
+- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
+- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
+- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
+- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+- Never take a toy away or block the learner's own safe play to get a new action ⚑.
 
 ## Reinforcement
 
@@ -174,6 +188,14 @@ The learner adds new ways to play with toys, like rolling a car or stacking bloc
 3. Mouthing a toy with small parts or that isn't safe: calmly swap it for a safe one and tell your BCBA. This is a safety issue, not a play mistake. ⚑
 4. They push your toy away or move away: they're saying no for now. Respect it and try later.
 5. Tell your BCBA if they never try the new actions.
+
+### When to stop and tell your BCBA
+
+- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
+- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
+- If they don't want to come back after a break, end calmly and write down what happened.
+- Never take away a toy or stop their own safe play to make them try something new. ⚑
+- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
 
 ### Rewards
 

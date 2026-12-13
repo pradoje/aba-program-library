@@ -85,6 +85,11 @@ version: "0.1"
 
 The learner will share toys, snacks and materials with adults and peers, both when asked and on their own, by holding the item out and making a spoken offer, and will accept offers from others.
 
+## When not to use this
+
+- Never ask the learner to share a comfort item or something that belongs only to them ⚑.
+- The learner gets upset or aggressive when handing over items; the BCBA plans that first ⚑.
+
 ## Teaching procedure
 
 1. **Separate common supplies from personal belongings** ⚑. Only common play supplies (shared toys, art and gym materials, a group snack) are used in teaching and counted toward mastery. Personal belongings (the learner's comfort object, own lunch, communication device, special toy from home) are always the learner's choice to share or not; never set up share trials with them or ask the learner to give them up.
@@ -109,6 +114,15 @@ The learner will share toys, snacks and materials with adults and peers, both wh
 - No offer when one fits: run the video model, then repeat the trial. If still no offer, use physical guidance and the recorded phrase (Marzullo-Kerth et al., 2011).
 - Offers when sharing does not fit: no reward, and move to the next trial ⚑.
 - Grabs or refuses a peer who asks: block gently, prompt "Can (name) have a turn?", then reinforce handing over ⚑.
+
+## Assent and stopping
+
+- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
+- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
+- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
+- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
+- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+- The learner may say "no" to sharing a comfort item or a personal belonging, and that is accepted ⚑.
 
 ## Reinforcement
 
@@ -157,6 +171,14 @@ Use only shared things (class toys, art supplies, group snacks). Their own thing
 3. Offers when it doesn't fit: no reward, go on. ⚑
 4. Grabs from a peer: gently block, help them ask "Can I have a turn?" Says "no" or "later" to a peer about a shared toy: that's allowed; help them say when the peer can have it. ⚑
 5. In free play, a few reminders per session are OK ("Remember to share").
+
+### When to stop and tell your BCBA
+
+- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
+- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
+- If they don't want to come back after a break, end calmly and write down what happened.
+- Never make them share their comfort item or something that's only theirs. ⚑
+- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
 
 ### Rewards
 

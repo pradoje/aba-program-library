@@ -99,6 +99,11 @@ version: "0.1"
 
 The learner will say (or sign) the name of common objects, pictures and familiar people when they are shown or come into view, without a model, across different examples, people and settings.
 
+## When not to use this
+
+- The learner cannot yet repeat words or close approximations, and has no other naming form set up (sign or device) ⚑.
+- The learner has hearing or vision difficulties that have not been checked; ask the BCBA to involve the right specialist first ⚑.
+
 ## Teaching procedure
 
 1. **Pick a small target set.** Start with about 3 items the learner sees often and that sound different from each other (e.g., *ball*, *shoe*, *apple*). Marchese et al. (2012) taught sets of 3 and accepted close approximations (e.g., "ook" for *book*) for a child with limited speech ⚑.
@@ -129,6 +134,15 @@ Two prompt types worked equally well in Leaf et al. (2016). Pick one for each le
 2. Wait up to the response window for the learner to repeat it. If they do, acknowledge it neutrally ("That's right, it's a bear") with no preferred item, as in Marchese et al. (2012). If not, end the trial after that one prompt.
 3. Optional ⚑: present a transfer trial (the same item again without a prompt). Marchese et al. (2012) did not use one.
 4. Move on with a mixed trial and return to the missed item later in the session.
+
+## Assent and stopping
+
+- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
+- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
+- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
+- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
+- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+- Long runs of naming trials can be tiring. Mix in easy items and short breaks ⚑.
 
 ## Reinforcement
 
@@ -180,6 +194,14 @@ The learner says (or signs) the names of everyday things, pictures and familiar 
 1. Say the full name right away: "Say 'bear.'"
 2. Wait up to the same time. If they repeat it, say calmly "That's right, it's a bear." No preferred item.
 3. Move on, and ask that item again later in the session.
+
+### When to stop and tell your BCBA
+
+- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
+- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
+- If they don't want to come back after a break, end calmly and write down what happened.
+- Mix in easy ones and take short breaks; lots of naming in a row is tiring. ⚑
+- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
 
 ### Rewards
 

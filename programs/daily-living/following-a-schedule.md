@@ -121,6 +121,11 @@ version: "0.1"
 
 The learner will use a picture or device schedule to complete a daily routine of several activities in order, and to move from one activity to the next, without adult reminders.
 
+## When not to use this
+
+- The learner cannot yet do the activities on the schedule, and is not learning them elsewhere ⚑.
+- The schedule is used to push through activities the learner is upset by; ask the BCBA to change the activity first ⚑.
+
 ## Teaching procedure
 
 1. **Choose the routine with the family** ⚑, such as getting ready in the morning or after-school time. Make sure the learner can already do each activity, or teach it first in its own program.
@@ -148,6 +153,15 @@ The learner will use a picture or device schedule to complete a daily routine of
 2. **Stops or wanders off:** restate the opening instruction once, or point back to the schedule (Jimenez-Gomez et al., 2021). If the learner asks for help or a break, give it; that is not an error.
 3. **Can't do an activity:** take that activity off the schedule for now and teach it in its own program ⚑.
 4. **Problem behavior at a certain activity:** tell the BCBA; consider moving a preferred activity right after it ⚑.
+
+## Assent and stopping
+
+- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
+- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
+- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
+- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
+- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+- Asking for help or a break is always allowed and is not an error (see Error correction) ⚑.
 
 ## Reinforcement
 
@@ -194,6 +208,14 @@ The learner uses a picture schedule (or a tablet or watch) to do a routine, like
 1. Skips a picture: point to the right picture.
 2. Stops or walks away: say "Check your schedule" once, or point to the schedule.
 3. Can't do one of the activities, or gets upset at one: tell your BCBA. ⚑
+
+### When to stop and tell your BCBA
+
+- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
+- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
+- If they don't want to come back after a break, end calmly and write down what happened.
+- Asking for help or a break is always OK. ⚑
+- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
 
 ### Rewards
 

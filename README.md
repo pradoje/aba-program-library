@@ -46,7 +46,7 @@ website/                  website styles and script (see website/README.md)
 Each file has two parts:
 
 - **Data header (YAML front matter):** `id`, `title`, `slug`, `domain`, `subsection`, `skillType` (always a list), optional `assessmentTags`, `summary`, `disclaimer`, `prerequisites`, `materials`, `masteryCriteria`, `targets`, `sources`, `status`, `reviewedBy`, `reviewedDate`, `version`.
-- **Body (Markdown):** these sections, in this order: Goal, Teaching procedure, Prompting strategy, Error correction, Reinforcement, Generalization. An optional "Notes for reviewers" section at the end is never published.
+- **Body (Markdown):** these sections, in this order: Goal, When not to use this, Teaching procedure, Prompting strategy, Error correction, Assent and stopping, Reinforcement, Generalization (the two safety sections are required for launch programs), then a Simplified protocol. An optional "Notes for reviewers" section at the end is never published.
 
 Start from [`templates/program-template.md`](templates/program-template.md).
 

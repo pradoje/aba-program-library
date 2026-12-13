@@ -101,6 +101,11 @@ version: "0.1"
 
 The learner will keep a conversation going with adults and peers for several turns by answering, adding related information, commenting and asking questions back, without scripts or prompts.
 
+## When not to use this
+
+- The learner does not yet speak in phrases or answer simple social questions; teach those first ⚑.
+- Topics that are personal or upsetting for the learner ⚑.
+
 ## Teaching procedure
 
 1. **Assess first.** Hold a few 5- to 10-minute conversations on common topics with a familiar adult and a new partner. Ask at least 10 open questions, then give a short reply and wait 3–5 s after each of the learner's turns. Count added detail, related comments and questions back (Koegel et al., 2014), and ask the partner the two rating questions afterward. Ask parents which conversation problems matter most (Hood et al., 2017).
@@ -127,6 +132,15 @@ The learner will keep a conversation going with adults and peers for several tur
 - Short answer with no detail or question: point to the card ("Tell more", "Ask back") and wait (Koegel et al., 2014; Hood et al., 2017).
 - In role play, after an error, show the right response and have the learner try again (Hood et al., 2017).
 - Off-topic turn: see Staying on topic ⚑.
+
+## Assent and stopping
+
+- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
+- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
+- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
+- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
+- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+- The learner may end a conversation; teach a polite way to do so ("I have to go") and honor it ⚑.
 
 ## Reinforcement
 
@@ -183,6 +197,14 @@ The learner keeps a conversation going for several turns: answers, adds more, co
 1. Short answer, no detail or question: point to the card ("Tell more", "Ask back") and wait.
 2. Your BCBA may add role play for a missing piece: show the right and wrong way, practice, then hold up a reminder card in real talk.
 3. Off topic: see the Staying on Topic program. ⚑
+
+### When to stop and tell your BCBA
+
+- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
+- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
+- If they don't want to come back after a break, end calmly and write down what happened.
+- If they want to end the talk, let them. ⚑
+- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
 
 ### Rewards
 

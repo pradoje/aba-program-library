@@ -31,14 +31,19 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const OFFLINE = process.argv.includes("--offline");
 
 const DISCLAIMER = "Run under the supervision of a BCBA.";
+// Every body section, in order. The two safety sections are required for launch programs and
+// optional for backlog programs; when present they must sit in these positions.
 const SECTIONS = [
   "Goal",
+  "When not to use this",
   "Teaching procedure",
   "Prompting strategy",
   "Error correction",
+  "Assent and stopping",
   "Reinforcement",
   "Generalization",
 ];
+const LAUNCH_ONLY_SECTIONS = new Set(["When not to use this", "Assent and stopping"]);
 const OPTIONAL_LAST_SECTION = "Notes for reviewers";
 // Optional plain-language version for behavior technicians. Comes right after Generalization.
 const SIMPLIFIED_SECTION = "Simplified protocol";
@@ -47,9 +52,11 @@ const SIMPLIFIED_PARTS = [
   "Get ready",
   "Steps",
   "If they get it wrong or don't respond",
+  "When to stop and tell your BCBA",
   "Rewards",
   "When it's learned",
 ];
+const LAUNCH_ONLY_PARTS = new Set(["When to stop and tell your BCBA"]);
 const FOLDERS = {
   Language: "language",
   Social: "social",
@@ -158,22 +165,29 @@ for (const file of [...programFiles, templateFile]) {
 
   // 3. Body sections and disclaimer.
   const headings = [...parts.body.matchAll(/^## (.+?)\s*$/gm)].map((m) => m[1]);
+  const isLaunch = data.release === "launch";
+  const expected = SECTIONS.filter((h) => isLaunch || !LAUNCH_ONLY_SECTIONS.has(h) || headings.includes(h));
   const required = headings.filter((h) => h !== OPTIONAL_LAST_SECTION && h !== SIMPLIFIED_SECTION);
-  const missing = SECTIONS.filter((s) => !headings.includes(s));
-  if (missing.length) fail(rel, `missing body section(s): ${missing.join(", ")}`);
-  else if (required.join("|") !== SECTIONS.join("|")) {
-    fail(rel, `body sections must be exactly, in this order: ${SECTIONS.join(", ")} (optionally followed by ${OPTIONAL_LAST_SECTION}). Found: ${headings.join(", ")}`);
+  const missing = expected.filter((s) => !headings.includes(s));
+  if (missing.length) {
+    const launchOnly = missing.filter((h) => LAUNCH_ONLY_SECTIONS.has(h));
+    fail(rel, `missing body section(s): ${missing.join(", ")}${launchOnly.length ? " (required for release: launch)" : ""}`);
+  } else if (required.join("|") !== expected.join("|")) {
+    fail(rel, `body sections must be, in this order: ${SECTIONS.join(", ")} (the safety sections "When not to use this" and "Assent and stopping" are optional only for backlog programs), optionally followed by ${SIMPLIFIED_SECTION} and ${OPTIONAL_LAST_SECTION}. Found: ${headings.join(", ")}`);
   }
   if (headings.includes(OPTIONAL_LAST_SECTION) && headings.at(-1) !== OPTIONAL_LAST_SECTION) {
     fail(rel, `"${OPTIONAL_LAST_SECTION}" must be the last section`);
   }
+  if (isLaunch && !headings.includes(SIMPLIFIED_SECTION)) fail(rel, `launch programs need a "${SIMPLIFIED_SECTION}" section`);
   if (headings.includes(SIMPLIFIED_SECTION)) {
     const after = headings[headings.indexOf(SIMPLIFIED_SECTION) - 1];
     if (after !== SECTIONS.at(-1)) fail(rel, `"${SIMPLIFIED_SECTION}" must come right after ${SECTIONS.at(-1)}`);
     const text = sectionText(parts.body, SIMPLIFIED_SECTION);
     const subs = [...text.matchAll(/^### (.+?)\s*$/gm)].map((m) => m[1]);
-    if (subs.join("|") !== SIMPLIFIED_PARTS.join("|")) {
-      fail(rel, `"${SIMPLIFIED_SECTION}" must have these ### parts, in this order: ${SIMPLIFIED_PARTS.join(", ")}. Found: ${subs.join(", ") || "none"}`);
+    const expectedParts = SIMPLIFIED_PARTS.filter((h) => isLaunch || !LAUNCH_ONLY_PARTS.has(h) || subs.includes(h));
+    if (subs.join("|") !== expectedParts.join("|")) {
+      fail(rel, `"${SIMPLIFIED_SECTION}" must have these ### parts, in this order: ${expectedParts.join(", ")}` +
+        `${isLaunch ? "" : ` ("When to stop and tell your BCBA" is required for launch programs)`}. Found: ${subs.join(", ") || "none"}`);
     }
     const steps = sectionText(text, "Steps", "### ");
     if ((steps.match(/^\d+\. /gm) || []).length < 3) fail(rel, `"${SIMPLIFIED_SECTION}" > Steps needs at least 3 numbered steps`);

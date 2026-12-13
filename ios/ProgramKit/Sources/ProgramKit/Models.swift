@@ -254,6 +254,12 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
     public var teachingProcedure: String
     public var promptingStrategy: String
     public var errorCorrection: String
+    /// Who the program is not for, and when to ask the BCBA first. Required for launch programs;
+    /// nil in backlog programs that don't have it yet and in older files.
+    public var whenNotToUse: String?
+    /// How the learner shows they want to stop, what the instructor does, and when to tell the BCBA.
+    /// Required for launch programs; nil in older files.
+    public var assentAndStopping: String?
     public var reinforcement: String
     public var generalization: String
     /// Plain-language version for behavior technicians ("### " parts; see `SimplifiedProtocol`).
@@ -267,7 +273,8 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
                 status: ReviewStatus, reviewedBy: String, reviewedDate: String, version: String, goal: String,
                 teachingProcedure: String, promptingStrategy: String, errorCorrection: String,
                 reinforcement: String, generalization: String, simplifiedProtocol: String? = nil,
-                reviewer: Reviewer? = nil, evidenceSummary: String? = nil) {
+                reviewer: Reviewer? = nil, evidenceSummary: String? = nil,
+                whenNotToUse: String? = nil, assentAndStopping: String? = nil) {
         self.id = id
         self.title = title
         self.slug = slug
@@ -291,6 +298,8 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
         self.teachingProcedure = teachingProcedure
         self.promptingStrategy = promptingStrategy
         self.errorCorrection = errorCorrection
+        self.whenNotToUse = whenNotToUse
+        self.assentAndStopping = assentAndStopping
         self.reinforcement = reinforcement
         self.generalization = generalization
         self.simplifiedProtocol = simplifiedProtocol
@@ -302,7 +311,7 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
         case id, title, slug, domain, subsection, skillType, assessmentTags, summary, disclaimer, prerequisites,
              materials, masteryCriteria, targets, sources, contributors, status, reviewedBy, reviewedDate, version,
              goal, teachingProcedure, promptingStrategy, errorCorrection, reinforcement, generalization,
-             simplifiedProtocol, reviewer, evidenceSummary
+             simplifiedProtocol, reviewer, evidenceSummary, whenNotToUse, assentAndStopping
     }
 
     public init(from decoder: Decoder) throws {
@@ -331,6 +340,8 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
         teachingProcedure = try c.decode(String.self, forKey: .teachingProcedure)
         promptingStrategy = try c.decode(String.self, forKey: .promptingStrategy)
         errorCorrection = try c.decode(String.self, forKey: .errorCorrection)
+        whenNotToUse = Self.optionalText(c, .whenNotToUse)
+        assentAndStopping = Self.optionalText(c, .assentAndStopping)
         reinforcement = try c.decode(String.self, forKey: .reinforcement)
         generalization = try c.decode(String.self, forKey: .generalization)
         let simplified = try c.decodeIfPresent(String.self, forKey: .simplifiedProtocol)?
@@ -338,6 +349,12 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
         simplifiedProtocol = simplified?.isEmpty == false ? simplified : nil
         reviewer = try? c.decodeIfPresent(Reviewer.self, forKey: .reviewer)
         evidenceSummary = try? c.decodeIfPresent(String.self, forKey: .evidenceSummary)
+    }
+
+    /// An optional Markdown section: nil when missing, not a string, or blank.
+    private static func optionalText(_ c: KeyedDecodingContainer<CodingKeys>, _ key: CodingKeys) -> String? {
+        let text = (try? c.decodeIfPresent(String.self, forKey: key))?.trimmingCharacters(in: .whitespacesAndNewlines)
+        return text?.isEmpty == false ? text : nil
     }
 }
 

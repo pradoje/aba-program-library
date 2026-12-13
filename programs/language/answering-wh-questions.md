@@ -100,6 +100,11 @@ version: "0.1"
 
 The learner will answer what, where, when, who, why and how questions about everyday things, out loud and without pictures, with different people.
 
+## When not to use this
+
+- The learner does not yet name common objects, actions and places; teach those first ⚑.
+- Questions about personal or upsetting topics (family problems, illness, loss); choose neutral topics ⚑.
+
 ## Teaching procedure
 
 1. **Test first.** Ask each question on a few days with no help. Pick missed questions whose answers the learner can already name or repeat (Ingvarsson & Hollobaugh, 2011).
@@ -122,6 +127,15 @@ The learner will answer what, where, when, who, why and how questions about ever
 
 - Prompt, praise the prompted answer, then repeat the question until the learner answers before the prompt (up to 5 times) (Kodak et al., 2012).
 - Or run 2 extra teaching trials for that question right away (Ingvarsson & Hollobaugh, 2011).
+
+## Assent and stopping
+
+- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
+- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
+- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
+- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
+- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+- If a question seems to upset the learner, drop it and choose a neutral topic ⚑.
 
 ## Reinforcement
 
@@ -163,6 +177,14 @@ The learner answers what, where, when, who, why and how questions out loud, with
 2. Praise the helped answer.
 3. Ask the same question again. Wait for them to answer before you help.
 4. Repeat up to 5 times, or run 2 extra practice tries of that question.
+
+### When to stop and tell your BCBA
+
+- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
+- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
+- If they don't want to come back after a break, end calmly and write down what happened.
+- If a question seems to upset them, skip it and tell your BCBA. ⚑
+- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
 
 ### Rewards
 

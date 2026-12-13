@@ -80,6 +80,11 @@ version: "0.1"
 
 The learner will touch, point to or give the item or picture an adult names, from a group of at least 3, across materials, people and settings.
 
+## When not to use this
+
+- The learner cannot yet match identical pictures; teach Matching first ⚑.
+- The learner has vision difficulties that have not been checked ⚑.
+
 ## Teaching procedure
 
 1. **Teach 3 items together from the start.** Show all 3 on every trial and change which one you ask for. Do not teach one item alone first (Grow & LeBlanc, 2013; Fisher et al., 2019).
@@ -104,6 +109,15 @@ Matching-picture prompt with a growing delay (Fisher et al., 2019):
 - If the learner keeps choosing one position, place the target elsewhere until they get 3 unprompted correct answers (Fisher et al., 2019).
 - If the learner does not look at all the pictures, wait for them to scan before saying the name (Fisher et al., 2019).
 - If two names sound alike, say them more distinctly or teach them in different sets (Fisher et al., 2019; Grow & LeBlanc, 2013).
+
+## Assent and stopping
+
+- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
+- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
+- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
+- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
+- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+- Keep the picture group small at first so the task does not become frustrating ⚑.
 
 ## Reinforcement
 
@@ -147,6 +161,14 @@ The learner touches, points to or gives you the item you name ("Cup") from a gro
 1. Do the same try again with help, until they pick it without help (up to 5 times).
 2. Keeps picking the same spot: put the right item somewhere else until they get 3 right.
 3. Two names sound alike: say them clearly, and tell your BCBA.
+
+### When to stop and tell your BCBA
+
+- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
+- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
+- If they don't want to come back after a break, end calmly and write down what happened.
+- Keep the group of pictures small at first so it doesn't get frustrating. ⚑
+- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
 
 ### Rewards
 

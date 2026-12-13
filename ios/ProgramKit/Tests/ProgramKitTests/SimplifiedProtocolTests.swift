@@ -53,6 +53,39 @@ final class SimplifiedProtocolTests: XCTestCase {
         XCTAssertNil(index.programs[2].simplifiedProtocol, "blank text counts as none")
     }
 
+    func testSafetySectionsDecodeOldAndNewFiles() throws {
+        let new = TestData.programJSON(id: "a", extra: ", \"whenNotToUse\": \"- Not for X.\", \"assentAndStopping\": \"- Stop if Y.\"")
+        let old = TestData.programJSON(id: "b")
+        let blank = TestData.programJSON(id: "c", extra: ", \"whenNotToUse\": \" \", \"assentAndStopping\": 3")
+        let index = try ProgramIndexDecoder.decode(TestData.indexJSON(programs: [new, old, blank].joined(separator: ",")))
+        XCTAssertEqual(index.programs.count, 3)
+        XCTAssertEqual(index.programs[0].whenNotToUse, "- Not for X.")
+        XCTAssertEqual(index.programs[0].assentAndStopping, "- Stop if Y.")
+        XCTAssertNil(index.programs[1].whenNotToUse)
+        XCTAssertNil(index.programs[1].assentAndStopping)
+        XCTAssertNil(index.programs[2].whenNotToUse, "blank text counts as none")
+        XCTAssertNil(index.programs[2].assentAndStopping, "a wrong type is dropped, not fatal")
+    }
+
+    func testSafetySectionsInRegularDocument() {
+        var p = TestData.program()
+        var html = ProtocolDocument.html(for: p, exportDate: Date(), version: .regular)
+        XCTAssertFalse(html.contains("When not to use this"))
+        p.whenNotToUse = "- Not for learners who X."
+        p.assentAndStopping = "- Stop when Y."
+        html = ProtocolDocument.html(for: p, exportDate: Date(), version: .regular)
+        let order = ["<h2>Goal</h2>", "<h2>When not to use this</h2>", "<h2>Error correction</h2>", "<h2>Assent and stopping</h2>", "<h2>Reinforcement</h2>"]
+        let positions = order.compactMap { html.range(of: $0)?.lowerBound }
+        XCTAssertEqual(positions.count, order.count, "every section is in the PDF")
+        XCTAssertEqual(positions, positions.sorted(), "sections follow the template order")
+    }
+
+    func testStopPartIsKnown() {
+        XCTAssertTrue(SimplifiedProtocol.partTitles.contains(SimplifiedProtocol.stopPartTitle))
+        let parts = SimplifiedProtocol.parts("### Steps\n1. One.\n\n### When to stop and tell your BCBA\n- Stop.")
+        XCTAssertEqual(parts.map(\.title), ["Steps", "When to stop and tell your BCBA"])
+    }
+
     func testSimplifiedDocument() {
         var p = TestData.program()
         p.simplifiedProtocol = Self.sample

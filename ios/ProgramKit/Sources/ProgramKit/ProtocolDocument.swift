@@ -109,11 +109,13 @@ public enum ProtocolDocument {
 
         body += section("Summary", paragraph(p.summary))
         body += section("Goal", blocks(p.goal))
+        if let text = p.whenNotToUse { body += section("When not to use this", blocks(text)) }
         body += section("Prerequisites", list(p.prerequisites))
         body += section("Materials", list(p.materials))
         body += section("Teaching procedure", blocks(p.teachingProcedure))
         body += section("Prompting strategy", blocks(p.promptingStrategy))
         body += section("Error correction", blocks(p.errorCorrection))
+        if let text = p.assentAndStopping { body += section("Assent and stopping", blocks(text)) }
         body += section("Reinforcement", blocks(p.reinforcement))
         body += section("Mastery criteria", paragraph(p.masteryCriteria))
         body += section("Generalization", blocks(p.generalization))

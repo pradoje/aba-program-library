@@ -19,6 +19,12 @@ export const SECTIONS = {
   Reinforcement: "reinforcement",
   Generalization: "generalization",
 };
+// Safety sections: required for launch programs (validate.js), optional for backlog programs,
+// so their keys are left out of programs.json when a program has none.
+export const SAFETY_SECTIONS = {
+  "When not to use this": "whenNotToUse",
+  "Assent and stopping": "assentAndStopping",
+};
 // Optional plain-language version for behavior technicians ("## Simplified protocol", with fixed
 // "### " parts). Kept as one Markdown string under `simplifiedProtocol`; left out when a program has none.
 export const SIMPLIFIED_HEADING = "Simplified protocol";
@@ -44,7 +50,7 @@ export function parseProgram(file) {
   const sections = {};
   const parts = body.split(/^## (.+?)\s*$/m);
   for (let i = 1; i < parts.length; i += 2) {
-    const key = SECTIONS[parts[i]];
+    const key = SECTIONS[parts[i]] ?? SAFETY_SECTIONS[parts[i]];
     if (key) sections[key] = parts[i + 1].trim();
     if (parts[i] === SIMPLIFIED_HEADING) sections.simplifiedProtocol = parts[i + 1].trim();
   }
@@ -107,7 +113,7 @@ export function isPublished(p, { includeDrafts = false, includeBacklog = false }
   return p.release === "launch" && (includeDrafts || p.status === "reviewed");
 }
 
-const BODY_KEYS = [...Object.values(SECTIONS), "simplifiedProtocol"];
+const BODY_KEYS = [...Object.values(SECTIONS), ...Object.values(SAFETY_SECTIONS), "simplifiedProtocol"];
 // A Markdown link to another program's page: [text](slug.html), (programs/slug.html) or (../programs/slug.html).
 const PROGRAM_LINK = /\[([^\]]+)\]\((?:\.\.\/)?(?:programs\/)?([a-z0-9]+(?:-[a-z0-9]+)*)\.html\)/g;
 

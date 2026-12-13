@@ -94,6 +94,12 @@ version: "0.1"
 
 When the learner is stuck, unsure, tired, hurt or in danger, they will ask a nearby adult for help (vocally, or with a sign, picture, device or call button chosen by the BCBA). As a separate goal, the learner will do more of the tasks they can do on their own. A request for help is always a reasonable message and is never punished. This holds across different tasks, adults and settings, including tasks never taught.
 
+## When not to use this
+
+- The task is unsafe or far too hard for the learner; change the task first ⚑.
+- The learner has no reliable way to ask yet (word, sign, card, device or call button); set one up first ⚑.
+- Never set up a problem the learner cannot fix or get help with, or leave them stuck in a way that is upsetting ⚑.
+
 ## Teaching procedure
 
 1. **Check the basics.** Make sure the learner can do each task when the materials work, can follow the task instructions, and can copy or read the help phrase (Rodriguez et al., 2017).
@@ -119,6 +125,15 @@ When the learner is stuck, unsure, tired, hurt or in danger, they will ask a nea
 - **Asks on a "can do it" trial:** not an error. Help a little and let them finish. Record it so the BCBA can see the independence data ⚑.
 - **Does not ask on a "can't do it" trial:** prompt at the next level; deliver help after the prompted request.
 - **Upset or problem behavior while stuck:** treat it first as a sign they need help. Make things safe, help, and model the request ("Help, please"). Any further plan for problem behavior comes from the learner's own behavior plan ⚑.
+
+## Assent and stopping
+
+- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
+- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
+- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
+- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
+- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+- Being stuck is the practice moment, so keep it short. If the learner gets upset, help right away; being upset is treated as a sign they need help ⚑.
 
 ## Reinforcement
 
@@ -164,6 +179,14 @@ The learner asks for help when they're stuck. Separately, they do more of the ta
 2. Asks on a "can do it" task: not a mistake. Help a little, let them finish, write it down. ⚑
 3. Doesn't ask on a "can't do it" task: help them ask, then help with the task.
 4. Upset while stuck: help first and make things safe. Then show "Help, please." Follow the behavior plan for anything more. ⚑
+
+### When to stop and tell your BCBA
+
+- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
+- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
+- If they don't want to come back after a break, end calmly and write down what happened.
+- If they get upset while stuck, help them right away. ⚑
+- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
 
 ### Rewards
 

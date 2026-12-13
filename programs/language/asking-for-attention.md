@@ -100,6 +100,11 @@ version: "0.1"
 
 When the learner wants an adult or peer to look at something, notice them, or listen, they will get that person's attention in a way that works and is comfortable for them (a word such as "Look!" or the person's name, a wave, a gentle tap, pointing, or a device message), instead of grabbing, yelling or problem behavior. Checking that the person is looking (a look back) is a separate, optional coordination goal, and is recorded separately. This happens across people, settings and situations.
 
+## When not to use this
+
+- The learner does not enjoy adult attention, or finds praise, looks or touch unpleasant; find what they do like first ⚑.
+- The learner's attention-seeking already includes unsafe behavior; the BCBA writes a function-based plan first ⚑.
+
 ## Teaching procedure
 
 1. **Set up reasons to share.** Place interesting or unusual items around the room: things the learner has never seen, or familiar things in odd places (a bike upside down, a toy horse wearing a wig). Change them often so they stay interesting (Taylor & Hoch, 2008).
@@ -126,6 +131,15 @@ When the learner wants an adult or peer to look at something, notice them, or li
 - **No bid within the delay:** prompt as above, then respond warmly.
 - **Inappropriate bids** (grabbing a face, yelling): do not respond to the inappropriate form; prompt the target form and respond to that ⚑.
 - **Bids about ordinary things over and over:** briefly redirect to something worth sharing (Taylor & Hoch, 2008).
+
+## Assent and stopping
+
+- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
+- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
+- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
+- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
+- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+- Some learners do not like being touched, tickled or looked at. Use only the kinds of attention this learner enjoys ⚑.
 
 ## Reinforcement
 
@@ -170,6 +184,14 @@ The learner gets someone's attention the right way ("Look!", saying their name, 
 1. No try: show them a way (point and say the word, wave, or press the button), then respond warmly to what they do.
 2. Grabbing your face or yelling: don't respond to that. Help them use the right way, then respond. ⚑
 3. Same ordinary thing over and over: briefly guide them to something worth sharing.
+
+### When to stop and tell your BCBA
+
+- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
+- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
+- If they don't want to come back after a break, end calmly and write down what happened.
+- Only use the kinds of attention this learner likes. If they pull away from a high five or tickle, stop that kind. ⚑
+- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
 
 ### Rewards
 

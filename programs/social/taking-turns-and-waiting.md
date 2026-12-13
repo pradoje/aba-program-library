@@ -79,6 +79,11 @@ version: "0.1"
 
 The learner will take turns in games and play with adults and peers, giving up the turn, waiting and watching during the other person's turn, and taking their own turn without prompts.
 
+## When not to use this
+
+- The learner gets upset or aggressive when handing over items; the BCBA plans that first ⚑.
+- Peers are not willing or are not supported by an adult ⚑.
+
 ## Teaching procedure
 
 1. **Pick a game and write the steps.** Choose a game the learner likes and break it into steps that include turns (for example "Roll the ball", "Give the turn", "Let go", "Wait for (name)'s turn", "Take your turn") (adapted from Liber et al., 2008).
@@ -103,6 +108,15 @@ The learner will take turns in games and play with adults and peers, giving up t
 - No response within 4 s of the prompt: record no response, then help the learner through the step (Liber et al., 2008).
 - Grabs during the peer's turn: block gently, point to the peer and say "(Name)'s turn, wait", then give the turn back quickly ⚑.
 - Gets upset or aggressive: peers step back and ask an adult for help (Harper et al., 2008).
+
+## Assent and stopping
+
+- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
+- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
+- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
+- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
+- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+- If the learner or a peer gets upset or aggressive, peers step back and an adult helps (see Error correction) ⚑.
 
 ## Reinforcement
 
@@ -150,6 +164,14 @@ The learner takes turns in games: gives the turn ("Your turn"), waits and watche
 1. No response within 4 seconds of your help: write it down, then guide them through the step.
 2. Grabs during the peer's turn: block gently, point to the peer, "Sam's turn, wait." Give their turn back quickly. ⚑
 3. Gets upset or aggressive: peers step back and get an adult.
+
+### When to stop and tell your BCBA
+
+- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
+- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
+- If they don't want to come back after a break, end calmly and write down what happened.
+- If anyone gets upset or rough, the kids step back and an adult helps. ⚑
+- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
 
 ### Rewards
 

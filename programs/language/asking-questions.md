@@ -82,6 +82,11 @@ version: "0.1"
 
 When the learner wants information they do not have (where something is, who has it, why something happened, what something is), they will ask a matching question, and will get the information they need. Asking again is fine when it helps (checking a change, fixing a misunderstanding, or remembering). This happens across people, routines and settings.
 
+## When not to use this
+
+- The learner does not yet ask for items with phrases; teach that first ⚑.
+- Hiding or moving items upsets the learner or leaves them without something they need ⚑.
+
 ## Teaching procedure
 
 1. **Teach one question word at a time.** "Where" and "who" fit missing-item routines; "why" fits surprising events (Lechago et al., 2010; Valentino et al., 2019) ⚑ order to be set by the BCBA.
@@ -110,6 +115,15 @@ When the learner wants information they do not have (where something is, who has
 - **No question within the delay:** model the question and answer once the learner copies it.
 - **Asks when the information was already given:** answer again, briefly and kindly. Asking again can be useful: to confirm a change ("Is the spoon still in the drawer?" after someone moved things), to repair a misunderstanding ("The green drawer or the blue one?"), or because the learner forgot. Record it, but do not score it as an error ⚑. Valentino et al. (2019) ended the trial without answering when a learner asked after the reason was given; that study condition is described in Sources and is not used here. If the same question repeats many times with no clear need, tell the BCBA (it may be a way to get attention, or worry), rather than refusing to answer.
 - **Wrong question word** ("Where?" when "Who?" is needed): repeat the prior answer ("One of your teachers has it") and model the correct question.
+
+## Assent and stopping
+
+- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
+- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
+- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
+- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
+- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+- Never hide something the learner needs (their communication system, comfort item, food or water) to set up a question ⚑.
 
 ## Reinforcement
 
@@ -153,6 +167,14 @@ When the learner wants information they don't have, they ask a question ("Where 
 1. No question: say the question for them to copy. Answer once they copy it.
 2. Asks when you already told them: answer again, short and kind. They may be checking something changed, fixing a mix-up, or just remembering. Write it down. If the same question repeats a lot, tell your BCBA. ⚑
 3. Wrong question word: repeat what you last said and help them ask the right question.
+
+### When to stop and tell your BCBA
+
+- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
+- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
+- If they don't want to come back after a break, end calmly and write down what happened.
+- Don't hide their talker, comfort item, food or water to make them ask. ⚑
+- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
 
 ### Rewards
 

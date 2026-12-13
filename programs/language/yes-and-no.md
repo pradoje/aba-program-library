@@ -76,6 +76,11 @@ version: "0.1"
 
 The learner will answer yes and no in three separate uses, each taught and probed on its own: (1) to offers, where the answer tells adults what the learner wants right now and is always honored, including a change of mind; (2) about what they see; and (3) about facts. Only (2) and (3) have correct answers that an adult can check. The learner may answer by speech, a nod or shake, a sign or a device.
 
+## When not to use this
+
+- This program teaches the learner to say yes and no. It is never a reason to ignore a learner's no in other programs ⚑.
+- Do not use foods or items the learner dislikes strongly enough to be upset by being offered them ⚑.
+
 ## Teaching procedure
 
 1. **Check each use separately.** Test yes and no for offers, pictures and facts, mixing yes and no items. A learner who answers offers may not answer pictures or facts, and the reverse (Shillingsburg et al., 2009).
@@ -98,6 +103,15 @@ The learner will answer yes and no in three separate uses, each taught and probe
 - **Offers: there is no error.** Honor the answer. If it seems to surprise the learner (they say yes, then push the item away), treat the new response as a change of mind and do what it says.
 - **Pictures and facts:** go back to the full spoken model on the next trial and work through the prompt steps again (Shillingsburg et al., 2009).
 - In Shillingsburg et al. (2009), a "yes" to a non-preferred food was treated as an error and the food stayed close for a few seconds. That study condition is described in Sources and is not used here.
+
+## Assent and stopping
+
+- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
+- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
+- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
+- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
+- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+- Every "no" to an offer is honored right away, in practice and outside it ⚑.
 
 ## Reinforcement
 
@@ -147,6 +161,14 @@ Yes and no for three different things, taught and checked separately:
 
 1. Offers: there's no wrong answer. Do what they said.
 2. Pictures and facts: go back to saying the full answer next try, then work down the help steps again.
+
+### When to stop and tell your BCBA
+
+- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
+- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
+- If they don't want to come back after a break, end calmly and write down what happened.
+- Always respect their no, during practice and the rest of the day. ⚑
+- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
 
 ### Rewards
 

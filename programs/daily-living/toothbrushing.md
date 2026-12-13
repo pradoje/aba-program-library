@@ -114,6 +114,12 @@ version: "0.1"
 
 The learner will brush their teeth on their own, including getting ready, brushing every part of the mouth for about 2 minutes, spitting out the extra toothpaste when able, and cleaning up, at natural times (morning and bedtime) at home and other places.
 
+## When not to use this
+
+- The learner does not yet accept a toothbrush or toothpaste in the mouth; start with tolerance work planned by the BCBA ⚑.
+- The learner has mouth pain, bleeding gums or a dental problem; ask the family to see a dentist first ⚑.
+- Swallowing or gagging difficulties; ask the BCBA and the family's health professional about a safe paste and amount first ⚑.
+
 ## Teaching procedure
 
 1. **Write a task analysis** of about 12–15 steps (see Targets). Horner & Keilitz (1975) used 15 steps; Esposito et al. (2024) used 12. Adjust it for the learner's toothbrush (manual or electric), sink and family routine ⚑.
@@ -144,6 +150,15 @@ Start each new step at "no help". As the learner learns, fewer prompt levels are
 2. If physical help is needed twice and the step still is not done, finish it with them and move on (Horner & Keilitz, 1975 ended training on that step for the session) ⚑.
 3. If they brush too briefly or miss an area, point to the missed area and prompt more brushing there.
 4. If they gag, cry or push the brush away, stop that step, give a short break, and tell the BCBA; the learner may need tolerance work first ⚑.
+
+## Assent and stopping
+
+- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
+- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
+- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
+- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
+- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+- Stop any step that causes gagging, crying or pushing the brush away, give a short break, and tell the BCBA (see Error correction) ⚑.
 
 ## Reinforcement
 
@@ -196,6 +211,14 @@ The steps: water on, wet brush, cap off, toothpaste on, cap on, brush outsides, 
 2. Missed part of the mouth: point to it and help them brush there.
 3. Still not done after guiding twice: finish it with them and move on.
 4. Gagging, crying or pushing the brush away: stop that step, give a short break, tell your BCBA. ⚑
+
+### When to stop and tell your BCBA
+
+- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
+- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
+- If they don't want to come back after a break, end calmly and write down what happened.
+- If they gag, cry or push the brush away, stop that step and give a short break. ⚑
+- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
 
 ### Rewards
 

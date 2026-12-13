@@ -93,6 +93,12 @@ version: "0.1"
 
 The learner will ask for wanted items and activities (by word, sign or picture, as chosen by the BCBA) when the item is present and wanted, without an adult first asking "What do you want?" or modeling the word, across different adults, settings and items. ⚑ Response form (vocal, sign, picture or device) set by the supervising BCBA for each learner.
 
+## When not to use this
+
+- The learner has no item or activity they clearly want right now; run a preference assessment first ⚑.
+- The learner has serious problem behavior when an adult holds an item; the BCBA writes a function-based plan before practice starts ⚑.
+- The item is a basic need (food at mealtimes, water, the bathroom, comfort); those are never held back for practice ⚑.
+
 ## Teaching procedure
 
 1. **Find what the learner wants right now.** Run a quick preference check before each session and let the learner sample items. Teaching only works when the learner is motivated for the item.
@@ -123,6 +129,15 @@ Note the prompt level on every opportunity.
 Two options, flagged for your choice ⚑:
 - **Model and deliver** (default): keep the item in view, give an immediate model of the correct request, and deliver the item when the learner copies it (possibly a smaller amount than for independent requests). On the next opportunity, use a slightly shorter delay before the model.
 If the learner shows problem behavior while waiting, shorten the wait and consult the BCBA about a function-based plan ⚑. Charlop et al. (1985) instead said "No," put the item away and started the next trial after no response; that is the study procedure, described in Sources, not an option here because it withholds an item the learner clearly wants.
+
+## Assent and stopping
+
+- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
+- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
+- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
+- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
+- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+- Holding an item out of reach is only for a few seconds. If the learner becomes upset while waiting, give the item and tell the BCBA ⚑.
 
 ## Reinforcement
 
@@ -174,6 +189,14 @@ The learner asks for things they want (by word, sign or picture, as your BCBA ch
 1. Keep the item in view, say the word right away, and give the item (maybe a smaller amount) when they copy it, or when they ask any clear way. Next time, wait a little less before helping. ⚑
 2. Never say "No" and put it away when they want it.
 3. Upset or problem behavior while waiting: shorten the wait, and tell your BCBA. ⚑
+
+### When to stop and tell your BCBA
+
+- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
+- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
+- If they don't want to come back after a break, end calmly and write down what happened.
+- If they get upset while you hold the item, give it to them and tell your BCBA. ⚑
+- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
 
 ### Rewards
 

@@ -566,20 +566,22 @@ function programParts(p, prefix = "") {
     ? ""
     : `<div class="draft-banner" role="note">${ICON.clock}<div><strong>Draft · BCBA review pending</strong><br>This version has not been reviewed by a BCBA yet. Wording may change. Items marked ⚑ are clinical decisions still waiting for BCBA approval.</div></div>`;
 
-  const sectionTitles = ["Goal", "Prerequisites", "Materials", "Teaching procedure", "Prompting strategy",
-    "Error correction", "Reinforcement", "Mastery criteria", "Generalization", "Example targets"];
+  const sectionTitles = ["Goal", ...(p.whenNotToUse ? ["When not to use this"] : []), "Prerequisites", "Materials",
+    "Teaching procedure", "Prompting strategy", "Error correction", ...(p.assentAndStopping ? ["Assent and stopping"] : []), "Reinforcement", "Mastery criteria", "Generalization", "Example targets"];
   const protocol = [
     protocolSection("Goal", blocksHTML(p.goal), prefix),
+    p.whenNotToUse ? protocolSection("When not to use this", blocksHTML(p.whenNotToUse), prefix) : "",
     protocolSection("Prerequisites", bulletList(p.prerequisites), prefix),
     protocolSection("Materials", bulletList(p.materials), prefix),
     protocolSection("Teaching procedure", blocksHTML(p.teachingProcedure), prefix),
     protocolSection("Prompting strategy", blocksHTML(p.promptingStrategy), prefix),
     protocolSection("Error correction", blocksHTML(p.errorCorrection), prefix),
+    p.assentAndStopping ? protocolSection("Assent and stopping", blocksHTML(p.assentAndStopping), prefix) : "",
     protocolSection("Reinforcement", blocksHTML(p.reinforcement), prefix),
     protocolSection("Mastery criteria", `<p>${inline(p.masteryCriteria)}</p>`, prefix),
     protocolSection("Generalization", blocksHTML(p.generalization), prefix),
     protocolSection("Example targets", `<div class="chip-flow">${p.targets.map((t) => `<span class="pill">${esc(t)}</span>`).join("")}</div>`, prefix),
-  ].join("\n");
+  ].filter(Boolean).join("\n");
 
   const sources = p.sources
     .map((s) => {
@@ -641,7 +643,7 @@ function reportPage(programs, contentVersion) {
   ${draftBanner}
   <p class="summary">${inline(p.summary)}</p>
   <p class="disclaimer">${ICON.shield}<span>${esc(p.disclaimer)}</span></p>
-  <p class="safety-note"><strong>Safety and stopping:</strong> Follow this program's steps for when to stop, when the learner says no or is upset, and when to tell the BCBA. They are in Error correction (regular protocol) and "If they get it wrong or don't respond" (simplified protocol), both included below.</p>
+  <p class="safety-note"><strong>Safety and stopping:</strong> Follow this program's steps for when to stop, when the learner says no or is upset, and when to tell the BCBA. ${p.assentAndStopping ? `They are in "When not to use this" and "Assent and stopping" (regular protocol) and "When to stop and tell your BCBA" (simplified protocol), all included below.` : `They are in Error correction (regular protocol) and "If they get it wrong or don't respond" (simplified protocol), both included below.`}</p>
 </header>
 <div class="panel${p.simplifiedProtocol ? " version-regular" : ""}">
 ${fallback}

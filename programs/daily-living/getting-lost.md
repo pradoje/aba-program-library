@@ -81,6 +81,12 @@ version: "0.1"
 
 If the learner gets separated from their caregiver in a store or other public place, they will call out for the caregiver and, if that doesn't work, find a worker and tell them "I'm lost" (or show a card).
 
+## When not to use this
+
+- No adult can keep the learner in sight at every moment of practice ⚑.
+- The learner runs off or heads for exits or roads; the BCBA writes a safety plan first ⚑.
+- Practicing being "lost" upsets the learner; stop and tell the BCBA ⚑.
+
 ## Teaching procedure
 
 1. **Plan safety** ⚑. During every practice, a named adult keeps the learner in sight at all times and close enough to reach them quickly; write down who that is before each session. The caregiver comes back immediately if the learner is upset, heads for an exit, a parking lot or a street, or if anything unsafe happens. Agree a way for the learner to signal for help that works for them (calling out, an "I'm lost" card, a device message, or a wristband or card with the caregiver's number that the family fills in) and keep it on the learner in every practice. Avoid areas with things the learner loves (toys, video games), which compete with the skill (Bergstrom et al., 2012).
@@ -109,6 +115,15 @@ If the learner gets separated from their caregiver in a store or other public pl
 2. **Leaves the store or goes to a shopper instead of a worker:** stop them safely, go back to the rules, and practice spotting workers ⚑.
 3. **Gets distracted by something they like:** move practice away from favorite items, then add them back gradually (Bergstrom et al., 2012 needed one extra session when a child played a video game instead).
 4. **Seems upset when "lost":** the caregiver returns right away and the trial ends; tell the BCBA ⚑ (Bergstrom et al., 2012 saw no distress in their three children, which does not mean a given learner will not be upset).
+
+## Assent and stopping
+
+- Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness ⚑.
+- When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach ⚑.
+- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response ⚑.
+- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened ⚑.
+- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness ⚑.
+- If the learner seems upset at any point, the caregiver comes back right away and practice ends for the day (see Error correction) ⚑.
 
 ## Reinforcement
 
@@ -155,6 +170,14 @@ If the learner can't find their parent in a store, they call out "Mom!" or "Dad!
 3. Gets distracted by toys or games: practice in a different part of the store.
 4. Seems upset: the parent comes back right away and practice stops. Tell your BCBA. ⚑
 5. Never run a surprise "lost" test unless your BCBA gives you the family's written plan for it.
+
+### When to stop and tell your BCBA
+
+- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
+- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their talker to get them to answer.
+- If they don't want to come back after a break, end calmly and write down what happened.
+- If they seem upset or head for an exit or the parking lot, the parent comes back right away and practice stops. ⚑
+- Tell your BCBA the same day if they often say no to this program or get upset. ⚑
 
 ### Rewards
 
