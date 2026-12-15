@@ -66,7 +66,7 @@ sources:
   role: Primary study
   design: single-case experimental design
   participants: 5
-  ages: "unconfirmed"
+  ages: "not confirmed from the full text"
   population: "3 with autism, 2 typically developing"
   evidenceNote: "Single-case design; the specific design was not confirmed from the full text."
   summary: A child's watch showed a picture for each activity at set times and vibrated every minute. Two typically developing children used it to complete a morning routine on their own, and three autistic boys used it to move through three 5-minute play activities and clean-up. With the watch, independent engagement was as high as or higher than with adult spoken prompts, and the children asked the adult for attention less often. Praise at the end was the only reward.
@@ -109,9 +109,10 @@ sources:
   population: "not applicable (guidance page, not a study)"
   summary: "The professional ethics code for BCBAs and BCaBAs. Cited for the general duties it sets out, such as protecting client dignity, privacy and welfare, obtaining consent, and supervising the people who carry out services. It does not prescribe the specific steps in this protocol."
 release: launch
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-15
+reviewedContentHash: "f5732136988fb3ad"
 version: "0.1"
 ---
 
