@@ -72,7 +72,7 @@ sources:
   role: Primary study
   design: single-case experimental design
   participants: 5
-  ages: "unconfirmed"
+  ages: "not confirmed from the full text"
   population: "3 with autism, 2 typically developing"
   evidenceNote: "Single-case design; the specific design was not confirmed from the full text."
   summary: A child's watch showed a picture for each activity at set times and vibrated every minute. Three autistic boys used it to move through three 5-minute play activities and then clean-up, and two typically developing children used it for a morning routine. With the watch, independent engagement was as high as or higher than with adult spoken prompts, and children asked the adult for attention less often. Praise at the end was the only reward.
@@ -93,9 +93,10 @@ sources:
   evidenceNote: "Single-case design; the specific design was not confirmed from the full text."
   summary: Three 5-year-olds with autism watched a short video, filmed over an adult's shoulder so that only the hands and materials showed, of a household task such as setting the table, feeding a pet, cleaning a fish bowl or mailing a letter. They watched it once before each try. All three learned their tasks, kept doing them without the video and a month later, and did them at home too. One child needed the screen lowered and a pointing cue to pay attention. The children already imitated, followed short directions and liked videos.
 release: launch
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-15
+reviewedContentHash: "b66482991fcea69a"
 version: "0.1"
 ---
 
