@@ -8,7 +8,8 @@
   --bg: #f2f2f7;
   --card: #ffffff;
   --label: #000000;
-  --secondary: rgba(60, 60, 67, 0.6);
+  /* Darker than iOS's 60% grey so small text meets WCAG AA contrast (4.5:1) on both backgrounds. */
+  --secondary: #6c6c70;
   --tertiary: rgba(60, 60, 67, 0.3);
   --separator: rgba(60, 60, 67, 0.29);
   --fill: rgba(118, 118, 128, 0.12);
@@ -109,7 +110,7 @@ button { font: inherit; color: inherit; }
   gap: 2px;
   font-size: 10px;
   font-weight: 500;
-  color: rgba(153, 153, 153, 1);
+  color: var(--secondary);
   padding: 2px 0;
 }
 .tab .icon { width: 25px; height: 25px; }
@@ -780,3 +781,9 @@ body.sheet-open { overflow: hidden; }
 /* Shared clinical default awaiting BCBA approval (clinical-defaults.yml); previews only */
 mark.default-pending { background: #e8f0ff; color: inherit; border-bottom: 1px dashed #5b7fd6; padding: 0 1px; }
 @media (prefers-color-scheme: dark) { mark.default-pending { background: #1f2d4d; border-bottom-color: #8fa9e8; } }
+
+/* Long email addresses and links wrap instead of widening the page on small phones. */
+main a[href^="mailto:"] { overflow-wrap: anywhere; }
+
+/* Links inside running text are underlined, so they don't rely on colour alone (WCAG 1.4.1). */
+main p a, main .bullets a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }

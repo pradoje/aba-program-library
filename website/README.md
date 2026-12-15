@@ -29,9 +29,15 @@ What the site includes:
   Vineland-3 tags (off by default) with the non-affiliation line, contact.
 - `programs.json`: the same format as the app's bundled copy, for the app's update check.
 
-Deploying: `.github/workflows/pages.yml` builds on every pull request and deploys to GitHub
-Pages on pushes to `main`, once the repository is public and Pages is set to
-**Source: GitHub Actions** (Settings > Pages).
+Search engines: the build writes `robots.txt`, `sitemap.xml` (reviewed programs plus the main
+pages), a canonical link and social-preview tags on every page, using `siteUrl` from `library.yml`
+(the `SITE_URL` environment variable overrides it). Preview builds (`--include-drafts`) are marked
+`noindex` and their `robots.txt` disallows everything. The site also has a **Privacy and terms** page,
+linked from every footer.
+
+`.github/workflows/pages.yml` builds the site on every pull request and push to `main` so a broken
+page is caught early. It no longer deploys to GitHub Pages: the site lives on Vercel, and a second
+copy would compete with it in search results.
 
 ### Vercel
 
@@ -44,6 +50,11 @@ detected settings, and deploy. Vercel runs `npm ci`, then builds into `dist/site
   drafts too (marked **BCBA review pending**). Use that only while the deployment is protected
   (Vercel > Settings > Deployment Protection > Vercel Authentication > All Deployments), so
   unreviewed programs are not public.
+
+**Visit counts (optional).** Turn on Web Analytics in the Vercel project (Analytics > Enable),
+copy the script path it shows (for example `/_vercel/insights/script.js`), and add it as the
+environment variable `SITE_ANALYTICS_SCRIPT` for Production. The next deploy adds the cookieless
+script to every page and a matching line to the privacy page. Preview builds never include it.
 
 Vercel deploys `main` as production. On the free (Hobby) plan with a private repository it only
 deploys commits authored by the Vercel account owner, so content reaches Vercel by merging pull

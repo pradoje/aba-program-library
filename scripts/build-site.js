@@ -11,8 +11,10 @@
 //
 // No framework and no new dependencies: plain HTML pages, one stylesheet and one small script
 // (website/assets/). The layout copies the iOS app: Search (Programs), Browse, Saved and About
-// tabs, and a program page with Protocol / Simplified / Sources. All links are relative, so the site works
-// at https://<user>.github.io/aba-program-library/ and when opened from disk.
+// tabs, and a program page with Protocol / Simplified / Sources. Links between pages are relative, so the
+// site also works when opened from disk. Canonical links, the sitemap and social-preview tags use the
+// full address from library.yml (siteUrl, or SITE_URL), because search engines need absolute URLs.
+// Preview builds (--include-drafts, --include-backlog) are marked noindex so they are never indexed.
 //
 // The site also publishes programs.json (same format as the app's bundled copy) so the app
 // can check it for updates later.
@@ -42,8 +44,20 @@ if (libraryErrors.length) {
   process.exit(1);
 }
 const REPO_URL = LIBRARY.repositoryURL;
-const REPO_NAME = (LIBRARY.repositoryURL || "https://github.com/pradoje/aba-program-library").split("/").pop();
 const CONTACT_EMAIL = LIBRARY.contactEmail;
+const SITE_URL = LIBRARY.siteURL;
+// Drafts and backlog builds are previews: never indexed by search engines.
+const NOINDEX = INCLUDE_DRAFTS || INCLUDE_BACKLOG;
+// Vercel Web Analytics (cookieless). Its script path is shown in Vercel > Analytics after it is enabled;
+// set it as SITE_ANALYTICS_SCRIPT in the Vercel project. Left out of preview builds.
+const ANALYTICS_SRC = NOINDEX ? "" : (process.env.SITE_ANALYTICS_SCRIPT || "").trim();
+if (ANALYTICS_SRC && !/^\/[\w./-]+\.js$/.test(ANALYTICS_SRC)) {
+  console.error(`SITE_ANALYTICS_SCRIPT must be a site path ending in .js, like /_vercel/insights/script.js (got "${ANALYTICS_SRC}")`);
+  process.exit(1);
+}
+// Shown in link previews (square, so the "summary" card). A wide 1200x630 image can replace it later.
+const SOCIAL_IMAGE = "assets/social-icon.png";
+const PRIVACY_UPDATED = "2026-12-15";
 
 // Planned subsections per domain, shown as "Coming: …" on Browse.
 // Keep in sync with ios/ProgramKit/Sources/ProgramKit/BrowseGroups.swift (from content-drafts/goal-list.md).
@@ -68,7 +82,7 @@ function inline(md) {
   let s = esc(md).split(PENDING_OPEN).join("\u0001").split(PENDING_CLOSE).join("\u0002");
   const codes = [];
   s = s.replace(/`([^`]+)`/g, (_, c) => `\u0000${codes.push(c) - 1}\u0000`);
-  s = s.replace(/\[([^\]]+)\]\(((?:https?:\/\/|[\w-]+\.html)[^\s)]*)\)/g, '<a href="$2">$1</a>');
+  s = s.replace(/\[([^\]]+)\]\(((?:https?:\/\/|mailto:|[\w-]+\.html)[^\s)]*)\)/g, '<a href="$2">$1</a>');
   s = s.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
   s = s.replace(/(^|[^*\w])\*(?!\s)(.+?)\*(?!\w)/g, "$1<em>$2</em>");
   s = s.replace(/\u0000(\d+)\u0000/g, (_, i) => `<code>${codes[i]}</code>`);
@@ -262,7 +276,29 @@ const TABS = [
   { id: "about", href: "about.html", label: "About", icon: ICON.info },
 ];
 
-function page({ title, description, base = "", tab, body, navBar = "", largeTitle, kind = tab || "plain" }) {
+/// path: the page's address relative to the site root ("index.html", "programs/x.html"), used for its
+/// canonical link and social tags. Pages without one (404) get neither.
+function page({ title, description, base = "", tab, body, navBar = "", largeTitle, kind = tab || "plain", path = "", ogType = "website", noindex = false }) {
+  const url = SITE_URL && path ? `${SITE_URL}/${path === "index.html" ? "" : path}` : "";
+  const meta = [
+    NOINDEX || noindex ? `<meta name="robots" content="noindex">` : "",
+    url ? `<link rel="canonical" href="${esc(url)}">` : "",
+    url
+      ? [
+          `<meta property="og:type" content="${ogType}">`,
+          `<meta property="og:site_name" content="${esc(SITE_NAME)}">`,
+          `<meta property="og:title" content="${esc(title)}">`,
+          `<meta property="og:description" content="${esc(description)}">`,
+          `<meta property="og:url" content="${esc(url)}">`,
+          `<meta property="og:image" content="${esc(`${SITE_URL}/${SOCIAL_IMAGE}`)}">`,
+          `<meta property="og:image:alt" content="${esc(`${SITE_NAME} logo`)}">`,
+          `<meta name="twitter:card" content="summary">`,
+        ].join("\n")
+      : "",
+    ANALYTICS_SRC
+      ? `<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>\n<script defer src="${esc(ANALYTICS_SRC)}"></script>`
+      : "",
+  ].filter(Boolean).join("\n");
   const tabs = TABS.map(
     (t) =>
       `<a href="${base}${t.href}" class="tab${t.id === tab ? " selected" : ""}"${t.id === tab ? ' aria-current="page"' : ""}>${t.icon}<span>${t.label}</span></a>`
@@ -274,7 +310,7 @@ function page({ title, description, base = "", tab, body, navBar = "", largeTitl
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
-<meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
+${meta ? meta + "\n" : ""}<meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <link rel="stylesheet" href="${base}assets/style.css">
 <link rel="icon" href="${base}assets/favicon.ico" sizes="any">
@@ -296,7 +332,7 @@ ${body}
 </main>
 <footer class="site-footer">
   <p class="footer-disclaimer">${ICON.shield}Run under the supervision of a BCBA.</p>
-  <p>Content <a href="${base}license-content.html">CC BY 4.0</a> · Code <a href="${base}license-code.html">MIT</a>${REPO_URL ? ` · <a href="${REPO_URL}">Contribute on GitHub</a>` : ""}</p>
+  <p>Content <a href="${base}license-content.html">CC BY 4.0</a> · Code <a href="${base}license-code.html">MIT</a> · <a href="${base}privacy.html">Privacy and terms</a>${REPO_URL ? ` · <a href="${REPO_URL}">Contribute on GitHub</a>` : ""}</p>
 </footer>
 </body>
 </html>
@@ -348,6 +384,7 @@ ${sorted.map((p) => card(p, "")).join("\n")}
     title: `${SITE_NAME} · Programs`,
     description: "Free, open ABA skill-acquisition programs with step-by-step protocols and real citations.",
     tab: "search",
+    path: "index.html",
     largeTitle: "Programs",
     body,
   });
@@ -391,6 +428,7 @@ ${coming.length ? `<p class="coming">Coming: ${esc(coming.join(", "))}</p>` : ""
     title: `${SITE_NAME} · Browse`,
     description: "Browse ABA programs by domain and subsection.",
     tab: "browse",
+    path: "browse.html",
     largeTitle: "Browse",
     body: programs.length ? `<div class="browse-layout">
 <nav class="domain-nav" aria-label="Domains">${DOMAIN_ORDER.map(
@@ -418,6 +456,7 @@ ${sorted.map((p) => card(p, "")).join("\n")}
     title: `${SITE_NAME} · Saved`,
     description: "Programs you saved in this browser.",
     tab: "saved",
+    path: "saved.html",
     largeTitle: "Saved",
     body,
   });
@@ -478,6 +517,7 @@ function aboutPage(programs, contentVersion) {
     title: `${SITE_NAME} · About`,
     description: "About the ABA Program Library.",
     tab: "about",
+    path: "about.html",
     largeTitle: "About",
     body,
   });
@@ -513,9 +553,10 @@ function correctionHref(p) {
 }
 
 /// The licence texts, served as pages so the site never has to link to the repository for them.
-function licensePage(file, title, slug) {
+function licensePage(file, title, path) {
   const text = licenseText(ROOT, file);
   return page({
+    path,
     title: `${SITE_NAME} · ${title}`,
     description: `${title} for the ABA Program Library.`,
     largeTitle: title,
@@ -572,6 +613,7 @@ ${REPO_URL && CONTACT_EMAIL ? `<h2 class="group-header">Prefer email?</h2><div c
     title: `${SITE_NAME} · Request a program`,
     description: "Ask for a new ABA program or goal to be added to the library.",
     tab: "request",
+    path: "request.html",
     largeTitle: "Request a program",
     body,
   });
@@ -768,6 +810,7 @@ ${articles}
     title: `${SITE_NAME} · Report`,
     description: "See the protocols for every program in a progress report on one page.",
     tab: "report",
+    path: "report.html",
     largeTitle: "Report",
     body,
   });
@@ -867,7 +910,49 @@ ${aside}
     base,
     tab: "search",
     kind: "program",
+    path: `programs/${p.slug}.html`,
+    ogType: "article",
     navBar,
+    body,
+  });
+}
+
+/// Privacy and terms for the website. Short because the site has no accounts, no cookies and no
+/// tracking beyond optional cookieless visit counts. The wording needs the maintainer's approval.
+function privacyPage() {
+  const contact = CONTACT_EMAIL
+    ? `Questions about this page: <a href="${esc(mailto(CONTACT_EMAIL, "Privacy"))}">${esc(CONTACT_EMAIL)}</a>.`
+    : "";
+  const body = `
+<p class="group-footer">Last updated ${PRIVACY_UPDATED}.</p>
+
+<h2 class="group-header">Privacy</h2>
+<div class="grouped-card">${bulletList([
+    "**No accounts and no cookies.** This site never asks for your name or email address, and it sets no cookies.",
+    "**Your saved programs stay on your device.** Saved programs, your report list and the \"Show assessment tags\" setting are kept in this browser's local storage. They are never sent to us. Clearing this site's data in your browser removes them.",
+    ...(ANALYTICS_SRC
+      ? ["**Visit counts.** We count visits with Vercel Web Analytics, which uses no cookies. It records the page, the site you came from, your country or region, and your browser, operating system and device type, and only as totals. It does not identify you or follow you to other websites."]
+      : []),
+    "**Hosting.** The site is hosted by Vercel, which handles technical request data such as IP addresses to deliver pages and block abuse, under [Vercel's privacy policy](https://vercel.com/legal/privacy-policy).",
+    "**Email.** If you write to us, we use your message and address only to reply and to improve the library. Please never include anything that could identify a client.",
+    "**Links to studies** go to publishers and PubMed, which have their own privacy policies.",
+  ])}</div>
+
+<h2 class="group-header">Terms of use</h2>
+<div class="grouped-card">${bulletList([
+    "**An educational resource for professionals.** The programs are general teaching protocols drawn from published research. They are not an individual treatment plan, a diagnosis or medical advice.",
+    "**Run under the supervision of a BCBA.** The supervising BCBA decides whether a program fits a learner and how to adapt it.",
+    "**Licences.** Program content may be shared and adapted under [CC BY 4.0](license-content.html) with credit. The code is under the [MIT License](license-code.html).",
+    "**No warranty.** The library is provided as is. We work to keep it accurate, and corrections are welcome.",
+    "**Not affiliated** with the BACB or with the publishers of VB-MAPP or Vineland.",
+  ])}
+${contact ? `<p class="fine">${contact}</p>` : ""}</div>`;
+  return page({
+    title: `${SITE_NAME} · Privacy and terms`,
+    description: "How the ABA Program Library handles your data, and the terms for using it.",
+    path: "privacy.html",
+    largeTitle: "Privacy and terms",
+    kind: "license",
     body,
   });
 }
@@ -892,8 +977,9 @@ writeFileSync(join(OUT, "saved.html"), savedPage(programs));
 writeFileSync(join(OUT, "report.html"), reportPage(programs, contentVersion));
 writeFileSync(join(OUT, "about.html"), aboutPage(programs, contentVersion));
 writeFileSync(join(OUT, "request.html"), requestPage());
-writeFileSync(join(OUT, "license-content.html"), licensePage("LICENSE-CONTENT", "Content licence (CC BY 4.0)"));
-writeFileSync(join(OUT, "license-code.html"), licensePage("LICENSE", "Code licence (MIT)"));
+writeFileSync(join(OUT, "privacy.html"), privacyPage());
+writeFileSync(join(OUT, "license-content.html"), licensePage("LICENSE-CONTENT", "Content licence (CC BY 4.0)", "license-content.html"));
+writeFileSync(join(OUT, "license-code.html"), licensePage("LICENSE", "Code licence (MIT)", "license-code.html"));
 for (const p of programs) writeFileSync(join(OUT, "programs", `${p.slug}.html`), programPage(p));
 writeFileSync(
   join(OUT, "programs.json"),
@@ -904,13 +990,38 @@ writeFileSync(
   page({
     title: `${SITE_NAME} · Not found`,
     description: "Page not found.",
-    // GitHub Pages serves 404.html at any missing path, so it links from the site root.
-    base: `/${REPO_NAME}/`,
+    // The host serves 404.html at any missing path, so its links start at the site root.
+    base: "/",
     tab: "",
+    noindex: true,
     largeTitle: "Not found",
-    body: `<div class="unavailable">${ICON.search}<h2>This page doesn't exist</h2><p><a href="/${REPO_NAME}/index.html">Search all programs</a></p></div>`,
+    body: `<div class="unavailable">${ICON.search}<h2>This page doesn't exist</h2><p><a href="/index.html">Search all programs</a></p></div>`,
   })
 );
+
+const isoDay = (d) => (d instanceof Date ? d.toISOString().slice(0, 10) : /^\d{4}-\d{2}-\d{2}$/.test(String(d)) ? String(d) : null);
+
+// robots.txt and sitemap.xml. Previews disallow everything; the public build lists every
+// indexable page (Saved is per-browser and 404 is not a page, so both are left out).
+writeFileSync(
+  join(OUT, "robots.txt"),
+  NOINDEX ? "User-agent: *\nDisallow: /\n" : `User-agent: *\nAllow: /\n${SITE_URL ? `\nSitemap: ${SITE_URL}/sitemap.xml\n` : ""}`
+);
+if (SITE_URL && !NOINDEX) {
+  const entries = [
+    ["", null], ["browse.html", null], ["report.html", null], ["request.html", null], ["about.html", null],
+    ["privacy.html", null], ["license-content.html", null], ["license-code.html", null],
+    ...[...programs]
+      .sort((a, b) => a.slug.localeCompare(b.slug))
+      .map((p) => [`programs/${p.slug}.html`, isoDay(p.reviewedDate)]),
+  ];
+  writeFileSync(
+    join(OUT, "sitemap.xml"),
+    `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
+      entries.map(([path, lastmod]) => `  <url><loc>${esc(`${SITE_URL}/${path}`)}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ""}</url>`).join("\n") +
+      `\n</urlset>\n`
+  );
+}
 
 // Unresolved template placeholders must never reach a published page (validate.js checks the
 // sources; this checks what was actually written, including text that comes from this script).

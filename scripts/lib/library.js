@@ -15,8 +15,8 @@ export const CREDIT_TEXT =
   "Adapted from the ABA Program Library, licensed under CC BY 4.0. Name the program and its version, " +
   "say what you changed, and keep the line \"Run under the supervision of a BCBA.\"";
 
-/// Returns { settings, errors }. settings: { repositoryPublic, repositoryURL, contactEmail }.
-/// SITE_CONTACT_EMAIL (environment) overrides contactEmail for the website.
+/// Returns { settings, errors }. settings: { repositoryPublic, repositoryURL, contactEmail, siteURL }.
+/// SITE_CONTACT_EMAIL and SITE_URL (environment) override contactEmail and siteUrl for the website.
 export function loadLibrarySettings(root, env = process.env) {
   const errors = [];
   const file = join(root, LIBRARY_FILE);
@@ -41,7 +41,13 @@ export function loadLibrarySettings(root, env = process.env) {
     if (EMAIL_RE.test(raw)) contactEmail = raw;
     else errors.push(`contact email "${raw}" is not an email address (${env.SITE_CONTACT_EMAIL ? "SITE_CONTACT_EMAIL" : LIBRARY_FILE})`);
   }
-  return { settings: { repositoryPublic, repositoryURL: repositoryPublic ? repositoryURL : null, contactEmail }, errors };
+  const rawSite = (env.SITE_URL ?? data.siteUrl ?? "").toString().trim().replace(/\/+$/, "");
+  let siteURL = null;
+  if (rawSite) {
+    if (/^https:\/\/[a-z0-9.-]+\.[a-z]{2,}$/i.test(rawSite)) siteURL = rawSite;
+    else errors.push(`site address "${rawSite}" must look like https://www.example.com (${env.SITE_URL ? "SITE_URL" : LIBRARY_FILE})`);
+  }
+  return { settings: { repositoryPublic, repositoryURL: repositoryPublic ? repositoryURL : null, contactEmail, siteURL }, errors };
 }
 
 /// A mailto: link with a subject and an optional body.

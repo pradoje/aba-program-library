@@ -1,14 +1,10 @@
 name: Website
 
-# Builds the public website from programs/ and deploys it to GitHub Pages.
-# Pull requests only build it (so a broken page is caught before merge); pushes to main also deploy.
+# Builds the public website from programs/ on every pull request and push to main, so a broken
+# page is caught before merge. It does not deploy: the site is hosted on Vercel (vercel.json), and a
+# second copy on GitHub Pages would split search ranking between two addresses.
 # The live site shows reviewed programs only (The reviewing BCBA's decision, 2026-12-08). Drafts are built
 # into a separate preview artifact on every run so they can be checked before review.
-#
-# GitHub Pages on the free plan needs a PUBLIC repository. While this repo is private the
-# deploy job is skipped. After making the repo public, turn Pages on once:
-#   Settings > Pages > Build and deployment > Source: GitHub Actions
-# and re-run this workflow (Actions > Website > Run workflow).
 
 on:
   pull_request:
@@ -22,7 +18,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: pages-${{ github.ref }}
+  group: website-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -45,23 +41,3 @@ jobs:
           retention-days: 14
       - name: Build the site (reviewed programs only)
         run: npm run build:site
-      - name: Upload the site
-        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && !github.event.repository.private
-        uses: actions/upload-pages-artifact@v4
-        with:
-          path: dist/site
-
-  deploy:
-    needs: build
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && !github.event.repository.private
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
