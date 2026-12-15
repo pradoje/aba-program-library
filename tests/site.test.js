@@ -86,3 +86,37 @@ test("the Report page tells users what is shared and what pasted text is kept", 
   assert.match(report, /Everything else you paste is discarded right away/);
   assert.match(report, /textarea id="paste-text" aria-describedby="paste-help" autocomplete="off"/);
 });
+
+test("the public build has SEO files, canonical links and a root-relative 404 page", () => {
+  const root = makeFixture(["toothbrushing", "using-toys-the-right-way"]);
+  markSyntheticReviewed(root, "toothbrushing");
+  const b = build(root, false);
+  assert.equal(b.code, 0, b.out);
+  const site = "https://www.abaprogramlibrary.com";
+  assert.match(b.read("robots.txt"), new RegExp(`Allow: /\\n\\nSitemap: ${site}/sitemap.xml`));
+  const sitemap = b.read("sitemap.xml");
+  assert.match(sitemap, new RegExp(`<loc>${site}/</loc>`));
+  assert.match(sitemap, new RegExp(`<loc>${site}/programs/toothbrushing.html</loc><lastmod>2000-01-01</lastmod>`));
+  assert.doesNotMatch(sitemap, /using-toys-the-right-way|saved\.html|404\.html/);
+  const page = b.read("programs/toothbrushing.html");
+  assert.match(page, new RegExp(`<link rel="canonical" href="${site}/programs/toothbrushing.html">`));
+  assert.match(page, /<meta property="og:image" content="https:\/\/www\.abaprogramlibrary\.com\/assets\/social-icon\.png">/);
+  assert.doesNotMatch(page, /name="robots"/);
+  assert.match(b.read("index.html"), new RegExp(`<link rel="canonical" href="${site}/">`));
+  const notFound = b.read("404.html");
+  assert.match(notFound, /href="\/assets\/style\.css"/);
+  assert.match(notFound, /<meta name="robots" content="noindex">/);
+  assert.doesNotMatch(notFound, /aba-program-library\//);
+  assert.match(b.read("privacy.html"), /No accounts and no cookies/);
+  assert.match(b.read("about.html"), /<a href="mailto:/);
+  assert.doesNotMatch(b.read("about.html"), /\]\(mailto:/);
+});
+
+test("preview builds are never indexed", () => {
+  const root = makeFixture(["toothbrushing"]);
+  const b = build(root, true);
+  assert.equal(b.code, 0, b.out);
+  assert.equal(b.read("robots.txt"), "User-agent: *\nDisallow: /\n");
+  assert.ok(!existsSync(join(root, "out/sitemap.xml")));
+  assert.match(b.read("index.html"), /<meta name="robots" content="noindex">/);
+});

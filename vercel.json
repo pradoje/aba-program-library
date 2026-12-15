@@ -3,5 +3,16 @@
   "framework": null,
   "installCommand": "npm ci",
   "buildCommand": "if [ \"$SITE_INCLUDE_DRAFTS\" = \"1\" ]; then node scripts/build-site.js --include-drafts; else npm run build:site; fi",
-  "outputDirectory": "dist/site"
+  "outputDirectory": "dist/site",
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, stale-while-revalidate=86400"
+        }
+      ]
+    }
+  ]
 }

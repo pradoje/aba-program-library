@@ -8,6 +8,11 @@ repository:
   # Set to true on the day the repository is made public.
   public: false
 
+# The website's public address, without a trailing slash. Used for canonical links, the sitemap,
+# robots.txt and social-preview tags, which search engines and link previews need as full URLs.
+# The SITE_URL environment variable overrides it. Leave it empty to build without them.
+siteUrl: https://www.abaprogramlibrary.com
+
 # Address the website shows for corrections and program requests. The SITE_CONTACT_EMAIL
 # environment variable (for example in Vercel) overrides it. Leave it empty to show no address.
 # The app's address is set separately in ios/ABAProgramLibrary/App/AppConfig.swift (contactEmail).
