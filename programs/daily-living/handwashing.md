@@ -110,8 +110,8 @@ The learner will wash and dry their hands on their own at natural times (after t
 
 ## When not to use this
 
-- The learner has cuts, a rash or sore skin, or soap or water hurts; ask the family's health professional first ⚑.
-- The learner does not yet accept water or soap on their hands; start with tolerance work planned by the BCBA ⚑.
+- The learner has cuts, a rash or sore skin, or soap or water hurts; ask the family's health professional first.
+- The learner does not yet accept water or soap on their hands; start with tolerance work planned by the BCBA.
 
 ## Teaching procedure
 
@@ -147,7 +147,7 @@ Griffen et al. (2024) found least-to-most worked for only one of four children a
 ## Assent and stopping
 
 {{default:assent-core}}
-- Check the water temperature before each run. If the water is too hot or cold, or the soap stings, stop and fix it before going on ⚑.
+- Check the water temperature before each run. If the water is too hot or cold, or the soap stings, stop and fix it before going on.
 - Physical guidance only if the learner accepts touch; otherwise model on your own hands (see Prompting strategy).
 
 ## Reinforcement

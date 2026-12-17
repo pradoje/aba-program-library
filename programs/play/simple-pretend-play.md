@@ -121,8 +121,8 @@ The learner will do simple pretend actions with toys during free play, without p
 
 ## When not to use this
 
-- The learner does not yet play with toys as intended; start with Using Toys the Right Way ⚑.
-- This program adds pretend options. It is not for stopping the learner's own safe play or interests ⚑.
+- The learner does not yet play with toys as intended; start with Using Toys the Right Way.
+- This program adds pretend options. It is not for stopping the learner's own safe play or interests.
 
 ## Teaching procedure
 

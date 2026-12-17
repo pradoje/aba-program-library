@@ -133,9 +133,9 @@ The learner will put on their pants, shirt, socks, shoes and jacket on their own
 
 ## When not to use this
 
-- The learner cannot yet take off simple clothes; teach Undressing first ⚑.
-- Dressing causes pain, or a motor or sensory difficulty has not been checked; ask an occupational or physical therapist first ⚑.
-- The family has not yet agreed who may help with dressing and where; agree on that first (see Teaching procedure step 2) ⚑.
+- The learner cannot yet take off simple clothes; teach Undressing first.
+- Dressing causes pain, or a motor or sensory difficulty has not been checked; ask an occupational or physical therapist first.
+- The family has not yet agreed who may help with dressing and where; agree on that first (see Teaching procedure step 2).
 
 ## Teaching procedure
 

@@ -94,8 +94,8 @@ The learner will copy an adult's actions with objects and body movements within 
 
 ## When not to use this
 
-- The learner's hearing or vision has not been checked, or they cannot yet see or feel the model in the way planned; check this first ⚑.
-- A movement is painful or not physically possible for the learner; ask an occupational or physical therapist for an adapted version first ⚑.
+- The learner's hearing or vision has not been checked, or they cannot yet see or feel the model in the way planned; check this first.
+- A movement is painful or not physically possible for the learner; ask an occupational or physical therapist for an adapted version first.
 
 ## Teaching procedure
 

@@ -97,8 +97,8 @@ The learner will use an activity schedule to move through several play or leisur
 
 ## When not to use this
 
-- The learner cannot yet finish the activities on the schedule, even with help; teach those activities first ⚑.
-- Being left alone, or an adult stepping away, upsets the learner; fade adult presence more slowly, as the BCBA decides ⚑.
+- The learner cannot yet finish the activities on the schedule, even with help; teach those activities first.
+- Being left alone, or an adult stepping away, upsets the learner; fade adult presence more slowly, as the BCBA decides.
 
 ## Teaching procedure
 
