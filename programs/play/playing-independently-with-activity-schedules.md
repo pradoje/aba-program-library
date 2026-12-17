@@ -49,6 +49,10 @@ sources:
   pmcid: PMC1297722
   url: "https://pubmed.ncbi.nlm.nih.gov/8473261/"
   role: Primary study
+  design: "single-case experimental design"
+  participants: 4
+  ages: "9–14 years"
+  population: "autism (boys)"
   summary: Four boys with autism (9–14 years) in a group home learned to follow a six-photo binder of leisure and homework activities during an hour of free time. Staff gave no spoken prompts; they guided from behind, then faded to following nearby and finally left. All four stayed on task and on schedule over 90% of the time, and kept doing so with photos reordered and new activities swapped in.
 - authors: Brodhead, M. T., Courtney, W. T., & Thaxton, J. R.
   year: 2018
@@ -61,6 +65,11 @@ sources:
   pmid: "29359369"
   url: "https://pubmed.ncbi.nlm.nih.gov/29359369/"
   role: Replication
+  design: "single-case experimental design"
+  participants: 3
+  ages: "4–9 years"
+  population: "autism"
+  evidenceNote: "Single-case design; the specific design was not confirmed from the full text."
   summary: "Three children with autism (ages 4 to 9) who played with only one tablet app learned to follow a picture schedule built into the tablet. Each step was: open the schedule, look at the picture, start a 2-minute timer, play the pictured app, close it when the timer ends, and go to the next page, with a favorite video app last. Teaching used physical guidance and no praise. All three moved through four apps per session, kept going with new apps, and fell back to one app when the schedule was removed."
 - authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
   year: 2016
@@ -68,12 +77,15 @@ sources:
   journal: American Speech-Language-Hearing Association (web page; first published in Brady et al., 2016, American Journal on Intellectual and Developmental Disabilities)
   url: "https://www.asha.org/NJC/Communication-Bill-of-Rights/"
   role: Guideline
+  design: "other"
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "not applicable (guidance page, not a study)"
   summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
-release: backlog
-status: reviewed
-reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-17
-reviewedContentHash: "54ec71dc8d88c21d"
+release: launch
+status: draft
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -82,6 +94,11 @@ version: "0.1"
 ## Goal
 
 The learner will use an activity schedule to move through several play or leisure activities on their own, from start to finish, without adult prompts, across different activity orders, new activities and settings.
+
+## When not to use this
+
+- The learner cannot yet finish the activities on the schedule, even with help; teach those activities first ⚑.
+- Being left alone, or an adult stepping away, upsets the learner; fade adult presence more slowly, as the BCBA decides ⚑.
 
 ## Teaching procedure
 
@@ -114,6 +131,12 @@ The learner will use an activity schedule to move through several play or leisur
 1. If the learner stops, skips a page, or picks the wrong materials, step in from behind with the least physical guidance needed to get back on track. Brodhead et al. (2018) guided the learner back one step, guided that step and the next one, then let go so the learner could try alone.
 2. Do not add verbal corrections.
 3. If one step is missed often, give more guidance for that step and fade more slowly.
+
+## Assent and stopping
+
+{{default:assent-core}}
+- Choosing to stop, skip or change an activity is honored and recorded as "chose to change", not as an error (see Teaching procedure step 4).
+- Physical guidance only if the learner accepts touch; stop at once if they pull away.
 
 ## Reinforcement
 
@@ -164,6 +187,12 @@ The learner follows a photo schedule on their own: opens the book, does each act
 1. Lost their place: point to the right step, or show it, then back off again.
 2. Don't add spoken corrections.
 3. If they miss the same step often, give more help on that step and fade it more slowly. Tell your BCBA.
+
+### When to stop and tell your BCBA
+
+{{default:stop-core-simplified}}
+- Choosing to stop or change an activity is always OK. Write "chose to change".
+- Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards
 

@@ -41,6 +41,10 @@ sources:
   pmcid: PMC1297853
   url: "https://pubmed.ncbi.nlm.nih.gov/7844057/"
   role: Primary study
+  design: "single-case experimental design"
+  participants: 4
+  ages: "about 3–4 years"
+  population: "autism"
   summary: Four children with autism (about 3–4 years) saw mixed vocal, toy-play and pantomime models, with praise and a small treat or tickle for copying within 6 s and no physical prompts; one third of models were never reinforced (probes). Copying spread to the unreinforced models of the same type once that type was taught, but not to the other types, so each type needs its own teaching.
 - authors: Ingersoll, B., & Schreibman, L.
   year: 2006
@@ -53,6 +57,10 @@ sources:
   pmid: "16568355"
   url: "https://pubmed.ncbi.nlm.nih.gov/16568355/"
   role: Primary study
+  design: "single-case experimental design"
+  participants: 5
+  ages: "2–4 years"
+  population: "autism"
   summary: "Five children with autism (ages 2 to 4, some nonverbal) got 10 weeks of play-based reciprocal imitation training, eight 20-minute floor sessions a week with duplicate toys. The adult first copied everything the child did and narrated it. Then, about once a minute, the adult modeled an action with a short phrase, up to three times. The child got praise and kept playing after copying, or was physically guided after the third model. Toy imitation rose for all five, carried over to new toys, rooms and adults, and lasted a month. Language, pretend play and joint attention also improved."
 - authors: Miller, S. A., Rodriguez, N. M., & Rourke, A. J.
   year: 2015
@@ -65,12 +73,16 @@ sources:
   pmid: "25684255"
   url: "https://pubmed.ncbi.nlm.nih.gov/25684255/"
   role: Primary study
+  design: "single-case experimental design"
+  participants: 1
+  ages: "2 years"
+  population: "autism"
+  evidenceNote: "Single-case design; the specific design was not confirmed from the full text."
   summary: "A 2-year-old with autism who had not learned motor imitation was taught body movements he could not see himself do, such as touching his ear. He sat facing a mirror, with the adult behind him modeling and a second adult giving physical prompts. Prompts were faded from full guidance to a 2-s delay. Movements taught with the mirror reached mastery in about half the sessions of those taught face to face, and stayed accurate when the mirror was removed."
-release: backlog
-status: reviewed
-reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-17
-reviewedContentHash: "e80361cf886fad62"
+release: launch
+status: draft
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -79,6 +91,11 @@ version: "0.1"
 ## Goal
 
 The learner will copy an adult's actions with objects and body movements within a few seconds of seeing them, including new actions not directly taught, in structured trials and during play, across different people and settings.
+
+## When not to use this
+
+- The learner's hearing or vision has not been checked, or they cannot yet see or feel the model in the way planned; check this first ⚑.
+- A movement is painful or not physically possible for the learner; ask an occupational or physical therapist for an adapted version first ⚑.
 
 ## Teaching procedure
 
@@ -118,6 +135,11 @@ Fade prompts as soon as the learner responds correctly across consecutive trials
 3. Present a transfer trial (same model, no prompt).
 4. Move on with a mixed trial; return to the missed action later.
 5. In play, keep corrections brief and return to following the learner's lead.
+
+## Assent and stopping
+
+{{default:assent-core}}
+- Physical guidance only if the learner accepts touch; otherwise model again or move on (see Prompting strategy).
 
 ## Reinforcement
 
@@ -166,6 +188,12 @@ Your BCBA picks how to help.
 3. Then show it again with no help.
 4. Body movements they can't see: your BCBA may use a mirror.
 5. In play, keep help short and go back to following their lead.
+
+### When to stop and tell your BCBA
+
+{{default:stop-core-simplified}}
+- Only guide their hands if they are OK with it and not pulling away.
+- Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards
 

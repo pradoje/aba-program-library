@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": "3f538906d0f7",
+  "contentVersion": "bc47ae4e18ae",
   "reviewers": [
     {
       "name": "Juan Prado",
@@ -1959,6 +1959,161 @@
       "evidenceSummary": "3 studies: 3 single-case, 12 participants"
     },
     {
+      "id": "prog-getting-dressed-001",
+      "title": "Getting dressed",
+      "slug": "getting-dressed",
+      "domain": "Daily Living",
+      "subsection": "Dressing",
+      "skillType": [
+        "Self-care",
+        "Chaining"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Personal"
+        }
+      ],
+      "summary": "Teaches the learner to put on their own pants, shirt, socks, shoes and jacket, the right way round and in a sensible order, using a task analysis, chaining, a picture schedule, prompts that fade and praise, with caregivers taught to run the same steps at home.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Takes off simple clothing with little help (see Undressing)",
+        "Follows a simple one-step instruction or a picture cue",
+        "Accepts help with dressing, either the adult doing a step or guiding their hands (helpful, not required)",
+        "Can sit on a chair or bench and stand with support for a few minutes"
+      ],
+      "materials": [
+        "Easy clothing to start (elastic-waist pants or shorts, a loose T-shirt with a clear front picture or tag, short socks, slip-on or hook-and-loop shoes)",
+        "Written task analysis for this learner",
+        "Optional: picture schedule with photos of the learner doing each step (Lim et al., 2021)",
+        "Clothes laid out the same way each time (for example, front side down, tag toward the learner)",
+        "Data sheet (step-by-step task analysis), pen or app",
+        "Reinforcers identified by a recent preference assessment"
+      ],
+      "masteryCriteria": "Set by the supervising BCBA for each learner: each new step independent on 2–3 consecutive trials before the next step is added (Preas & Mathews, 2021 used 2), and the whole routine independent on 3 consecutive opportunities, then confirmed at home on a school or work morning.",
+      "targets": [
+        "Put on pants, shorts or a skirt (pick up by the waist, tag at the back, one leg, the other leg, stand and pull up)",
+        "Put on a pullover shirt (pick up by the bottom, thumbs inside, over the head, one arm, the other arm, pull down)",
+        "Put on socks (hold open, toes in, pull over the heel, pull up)",
+        "Put on slip-on or hook-and-loop shoes (right shoe on right foot, push in, fasten the strap)",
+        "Put on a jacket or coat (see Fasteners for zipping and buttoning)",
+        "Underwear and pajamas once the main items are learned",
+        "Full dressing routine from clothes laid out, then from choosing clothes in a drawer"
+      ],
+      "sources": [
+        {
+          "authors": "Lim, N., O'Reilly, M. F., Londono, F. V., & Russell-George, A.",
+          "year": "2021",
+          "title": "Overcoming language barriers between interventionists and immigrant parents of children with autism spectrum disorder",
+          "journal": "Journal of Autism and Developmental Disorders",
+          "volume": "51",
+          "issue": "8",
+          "pages": "2876–2890",
+          "doi": "10.1007/s10803-020-04754-3",
+          "pmid": "33068219",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33068219/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 4,
+          "ages": "children 4–8 years",
+          "population": "Spanish-speaking mothers of 5 autistic children",
+          "summary": "Four Spanish-speaking mothers of five autistic children aged 4–8 learned, from short Spanish video clips and role-play, to teach a 13-step undress-and-dress routine at home. The steps included picking up pants laid out with the tag facing the child, one leg then the other, pulling up, and picking up the shirt by the bottom corners, thumbs inside the neck, head through, one arm then the other, pulling down. Mothers used a photo schedule of the child and least-to-most prompts (gesture, words, physical help). Three of four mothers used the steps correctly with their child and four of five children did more steps alone, about half to two thirds of steps at follow-up."
+        },
+        {
+          "authors": "Preas, E. J., & Mathews, T. L.",
+          "year": "2021",
+          "title": "Evaluation of caregiver training procedures to teach activities of daily living skills",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "14",
+          "issue": "4",
+          "pages": "958–973",
+          "doi": "10.1007/s40617-020-00513-z",
+          "pmid": "34868809",
+          "pmcid": "PMC8586411",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34868809/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 8,
+          "ages": "children 3–5 years",
+          "population": "caregivers of autistic children",
+          "summary": "Eight parents of autistic 3–5-year-olds learned to teach handwashing with forward chaining, most-to-least prompts with a 2-s wait, hand-over-hand guidance through the untaught steps, praise for a help-free taught step and a toy only after the chain if that step was done alone. Live feedback alone and full behavioral skills training both brought parents to over 90% correct within a few sessions. Putting on a jacket (10 steps) was the untrained test skill; parents only partly carried the method over to it, and the children gained few new steps in the short study."
+        },
+        {
+          "authors": "Slocum, S. K., & Tiger, J. H.",
+          "year": "2011",
+          "title": "An assessment of the efficiency of and child preference for forward and backward chaining",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "44",
+          "issue": "4",
+          "pages": "793–805",
+          "doi": "10.1901/jaba.2011.44-793",
+          "pmid": "22219530",
+          "pmcid": "PMC3251282",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22219530/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 4,
+          "ages": "10–12 years",
+          "population": "learning or attention difficulties",
+          "evidenceNote": "Single-case design; the specific design was not confirmed from the full text.",
+          "summary": "Four 10–12-year-olds with learning or attention difficulties learned 3- to 18-step movement sequences by forward and by backward chaining. Both methods worked, differences were small and not consistent within a child, and children chose both about equally over no teaching. The tasks were arbitrary movement sequences, not self-care."
+        },
+        {
+          "authors": "Bryson, A. M., & Zea, M. D.",
+          "year": "2024",
+          "title": "The effects of motor fluency on dressing tasks and decreasing escape behaviors",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "17",
+          "issue": "1",
+          "pages": "316–322",
+          "doi": "10.1007/s40617-023-00839-4",
+          "pmid": "38405294",
+          "pmcid": "PMC10891001",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38405294/",
+          "role": "Primary study",
+          "design": "case study without experimental control",
+          "participants": 2,
+          "ages": "4 years",
+          "population": "autism",
+          "summary": "Two autistic 4-year-olds who could already dress with most steps done alone took a long time and showed escape behavior (crying, asking for help right away, throwing clothes). Therapists picked out the arm and hand movements behind their slow steps (reaching, pulling a resistance band, pushing and pulling a cart, stretching a rubber band over a shoe like a sock, pulling a headband over the head like a shirt collar) and practiced them in short timed bursts. Total dressing time for shirt, pants, socks and shoes fell from about 15 and 8 minutes to under 4 and 3, and escape behavior dropped. A simple before-and-after design, so cause is not proven."
+        },
+        {
+          "authors": "Vascelli, L., & Iacomini, S.",
+          "year": "2025",
+          "title": "Enhancing living skills in Dravet syndrome through precision teaching: A component-composite approach with an environmental modification",
+          "journal": "Tizard Learning Disability Review",
+          "volume": "30",
+          "issue": "1",
+          "pages": "63–70",
+          "doi": "10.1108/TLDR-12-2023-0033",
+          "url": "https://doi.org/10.1108/TLDR-12-2023-0033",
+          "role": "Primary study",
+          "design": "case study without experimental control",
+          "participants": 1,
+          "ages": "14 years",
+          "population": "Dravet syndrome with autistic traits",
+          "summary": "A 14-year-old with Dravet syndrome, autistic traits and motor difficulties could not put on a zip jacket hanging on a hook. The jacket was laid on a table instead, giving a 7-step routine he could start, and the step he could not do (reaching back for the second sleeve) was practiced on its own as a timed game of reaching behind his shoulder for a toy block. Correct steps per minute rose sharply and held up at home, though less a month later. Single case, no experimental control."
+        }
+      ],
+      "contributors": [],
+      "release": "launch",
+      "status": "draft",
+      "reviewedBy": "pending",
+      "reviewedDate": "pending",
+      "version": "0.1",
+      "goal": "The learner will put on their pants, shirt, socks, shoes and jacket on their own, the right way round and in a sensible order, at natural dressing times at home and in other places.",
+      "whenNotToUse": "- The learner cannot yet take off simple clothes; teach Undressing first ⚑.\n- Dressing causes pain, or a motor or sensory difficulty has not been checked; ask an occupational or physical therapist first ⚑.\n- The family has not yet agreed who may help with dressing and where; agree on that first (see Teaching procedure step 2) ⚑.",
+      "teachingProcedure": "1. **Write a task analysis** for each item (see Targets) and link them into one routine. Lim et al. (2021) used 13 steps for pants and shirt (with undressing); Preas & Mathews (2021) used 10 steps for a jacket.\n2. **Practice in private, and let the learner choose**. Dressing practice happens in a private place (bedroom or bathroom with the door closed, or behind a screen), with only the adults the family has agreed to. Offer a choice of garments (two shirts suitable for the weather, for example) and let the learner pick. The learner can ask for help with any particular step (a word, sign, gesture or device message); give that help, and record the step as \"help requested\", which is not an error.\n3. **Start with easy clothes** that are loose and stretchy, with a clear front (a picture) or a tag that shows the back. Lay them out the same way every time, for example pants with the tag facing the learner, as in Lim et al. (2021).\n4. **Baseline.** At a natural time say \"Get dressed\" (or \"Put on your shirt\") and record which steps the learner does with no help. Do not prompt during baseline.\n5. **Choose a chaining method**. Forward and backward chaining were about equally fast in Slocum & Tiger (2011). Backward chaining fits many clothing items: you do the early steps, the learner does the last one (pull the shirt down, pull the pants up) and gets the reward right away. Preas & Mathews (2021) used forward chaining. Teaching the whole routine with prompts on every step is an option for learners who already do several steps.\n6. **Help with untaught steps the way the learner prefers.** Clothes have to end up on, so the adult helps with the steps not yet being taught: by doing that step for the learner, or by guiding their hands if the learner accepts that. Preas & Mathews (2021) guided hand-over-hand through untaught steps.\n7. **Record participation on every step.** For each step, record: did it alone, did part of it, asked for help, or adult did it. This shows independent participation even before whole garments are independent.\n8. **Use a picture schedule if useful.** Lim et al. (2021) made a photo schedule of the child doing each step, sized and arranged the way the child was used to at school (one child needed larger photos in a vertical strip). Point to the next photo as a cue, then fade it.\n9. **Teach at natural times** (morning, after a bath, after swimming) and add short extra practice with one item, for example a jacket before going outside.\n10. **Train caregivers** to run the same steps. Model each step and each level of help, let them practice with you playing the child, then coach them live with the learner. Preas & Mathews (2021) found live feedback alone or full behavioral skills training both worked within a few sessions; Lim et al. (2021) used short video clips of each step. Practise each new item with the caregiver, because the method did not carry over well to an untrained item.\n11. **Choose the setting carefully.** In Lim et al. (2021), one child did better once sessions moved from his \"break room\" to the bathroom. Use a calm place linked with dressing.\n12. **Practice a stuck movement on its own**. If the learner knows the steps but is very slow or upset on one, find the movement behind it (pulling up, reaching back for a sleeve, stretching a sock open) and practice it as a short timed game several times a day, then try the dressing step again. Bryson & Zea (2024) used games such as stretching a rubber band over a shoe and pulling a headband over the head; Vascelli & Iacomini (2025) had the learner reach behind the shoulder for a block. Check with an occupational therapist where one is involved.\n13. **Change the setup if a step cannot be started**. For example, lay the jacket open on a table or the bed instead of on a hook (Vascelli & Iacomini, 2025), or sit down for pants and socks.\n14. **Move to harder clothes** (tighter items, long sleeves, underwear, socks with heels, clothes taken from a drawer) only after the easy versions are learned.\n15. **Review data every few sessions** and adjust the step size, prompt or reinforcer for any step that is not improving.",
+      "promptingStrategy": "Two options:\n- **Least-to-most** (Lim et al., 2021): wait about 3–5 s, then a gesture (point to the item or the next photo), then a short instruction (\"Thumbs inside\"), then physical help.\n- **Most-to-least with a 2-s delay** (Preas & Mathews, 2021): on the step being taught, wait 2 s, then help hand-over-hand; once that step is learned, help on it with a gesture first, then physical help if needed.\n\nFade physical help from the hands to the wrist, elbow and shoulder. Fade the photo schedule once the routine is independent.",
+      "errorCorrection": "1. If the learner starts the wrong step or does a step the wrong way (head into an arm hole, both legs in one leg hole), stop them gently, undo the step and give the next level of help. Lim et al. (2021) modeled clips of exactly these errors for parents.\n2. If the same step is wrong twice in a row, use more help on that step for the next few tries.\n3. If clothing ends up backward or inside out, help fix it right away rather than leaving it, and add a cue (tag, picture on the front) if it keeps happening.\n4. If the learner cries, runs off or hurts themselves during dressing, stay calm and stop the practice. Keep them safe (follow their safety plan if they are hurting themselves), help them get dressed the quickest comfortable way (doing it for them if they accept), and tell the BCBA; Lim et al. (2021) saw this often at the start. Slow, effortful steps can drive this; Bryson & Zea (2024) saw escape behavior drop once the hard movements got easier.",
+      "assentAndStopping": "- Watch for signs the learner does not want to go on: saying or signing \"no\" or \"stop\", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness.\n- When you see one, pause. Acknowledge it (\"OK, you want a break\"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach.\n- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response.\n- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened.\n- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness.\n- Practice stays private, and help with any step the learner asks for is always given (see Teaching procedure step 2).\n- If the learner cries, runs off or is hurt, stop practice and help them get dressed the quickest comfortable way (see Error correction).",
+      "reinforcement": "- Short, specific praise right after the step being taught when it is done with no help (\"You pulled your shirt down!\"). Preas & Mathews (2021) gave no praise for a prompted taught step.\n- A preferred item or activity after the whole routine, mainly when the taught step was done with no help (Preas & Mathews, 2021)\n- Over time, the next activity (breakfast, going outside, a favorite show) takes over as the reward",
+      "generalization": "- Home (mornings, after the bath) as well as clinic or school (gym, swimming, coat before recess)\n- Different caregivers using the same steps and prompts; train each caregiver on more than one item\n- Different clothes (shorts and pants, short and long sleeves, different shoes), then choosing clothes from a drawer for the weather\n- Standing and sitting; different rooms\n- Maintenance probes after mastery, at intervals the BCBA sets for each learner (for example, 2, 4 and 8 weeks; for longer routines, 1, 3 and 6 months)",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner puts on their pants, shirt, socks, shoes and jacket on their own, the right way round.\n\n### Get ready\n\n- Easy clothes to start: stretchy pants, a loose T-shirt with a picture on the front, short socks, slip-on or hook-and-loop shoes\n- Lay the clothes out the same way every time (for example, tag facing the learner)\n- A private place to practice (door closed or behind a screen)\n- Two outfits to choose from, right for the weather\n- Your BCBA's written step list for this learner\n- Picture steps, if used\n- Data sheet (one line per step), praise and a reward for the end\n\n### Steps\n\n1. At a natural time (morning, after a bath), in a private place, let them pick between two outfits. Then say \"Get dressed\" or \"Put on your shirt.\"\n2. Your BCBA will tell you which step you are teaching. Help with the other steps so the clothes end up on: do them for them, or guide their hands if they are OK with that. Often you teach the last step first (for example, pulling the shirt down) and add earlier steps later.\n3. On the step you are teaching, give the help your BCBA chose. One way: wait about 3–5 seconds, then point to the item or picture, then tell them the step (\"Thumbs inside\"), then guide their hands.\n4. Praise right away when they do the step with no help.\n5. When they are dressed, give the reward (biggest when the step was done alone).\n6. If one step is slow or upsetting, your BCBA may add a short practice game for that movement (like stretching a rubber band over a shoe) or change the setup (jacket laid on the bed).\n7. If they ask for help with a step, give it. Write \"asked for help\" (not wrong).\n8. Write down each step: did it alone, did part, asked for help, or you did it.\n\n### If they get it wrong or don't respond\n\n1. Wrong way (head in an arm hole, two legs in one leg hole): stop gently, undo it, and help them do it right.\n2. Wrong twice in a row on the same step: give more help on that step next time.\n3. Backward or inside out: fix it together right away.\n4. Crying, running off or hurting themselves: stay calm and stop practice. Keep them safe, help them get dressed the easiest way, and tell your BCBA.\n\n### When to stop and tell your BCBA\n\n- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.\n- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their AAC to get them to answer.\n- If they don't want to come back after a break, end calmly and write down what happened.\n- Asking for help with a step is always OK. Give the help.\n- Tell your BCBA the same day if they often say no to this program or get upset.\n\n### Rewards\n\n- Quick praise right after the step you are teaching, when they do it alone\n- A favorite thing when they finish\n- Over time, breakfast, going outside or the next fun thing is the reward\n\n### When it's learned\n\nYour BCBA sets the exact rule. Tell your BCBA when the learner gets dressed with no help 3 times in a row, then at home with a caregiver.",
+      "evidenceSummary": "5 studies: 3 single-case, 2 case study, 19 participants"
+    },
+    {
       "id": "prog-getting-lost-001",
       "title": "Getting lost",
       "slug": "getting-lost",
@@ -2062,6 +2217,136 @@
         "certificationNumber": "1-20-42600"
       },
       "evidenceSummary": "2 studies: 1 narrative review, 1 single-case, 3 participants"
+    },
+    {
+      "id": "prog-handwashing-001",
+      "title": "Handwashing",
+      "slug": "handwashing",
+      "domain": "Daily Living",
+      "subsection": "Hygiene",
+      "skillType": [
+        "Self-care"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Personal"
+        }
+      ],
+      "summary": "Teaches the learner to wash and dry their hands on their own, using a step-by-step task analysis, prompts that fade, and optional video or picture models.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Can stand at a sink (with a step stool if needed) for a minute or two",
+        "Tolerates water and soap on hands",
+        "Basic hand use (grasp, pump soap, rub hands together); imitates simple actions (Griffen et al., 2024 thought missing imitation and fine motor skills may explain why some children made little progress)"
+      ],
+      "materials": [
+        "Sink reachable by the learner (step stool if needed)",
+        "Soap (pump or bar) and towel or paper towels",
+        "Written task analysis for this learner",
+        "Optional: picture sequence of the steps or a short video model on a tablet",
+        "Data sheet (step-by-step task analysis), pen or app",
+        "Reinforcers identified by a recent preference assessment"
+      ],
+      "masteryCriteria": "Set by the supervising BCBA for each learner: each step counts as mastered after 2 consecutive independent trials (Preas & Mathews, 2021, forward chaining); the whole routine is mastered at 100% of steps independent on 3 consecutive opportunities (the child criterion in Griffen et al., 2024), then confirmed at a second sink and with a second adult.",
+      "targets": [
+        "Turn on the water",
+        "Wet hands",
+        "Get soap (pump or press dispenser)",
+        "Rub hands together (palms, backs, between fingers, under the nails) for about 20 s",
+        "Rinse hands",
+        "Turn off the water",
+        "Dry hands with a towel",
+        "Throw paper towel away or hang up towel"
+      ],
+      "sources": [
+        {
+          "authors": "Campbell, J. E., Morgan, M., Barnett, V., & Spreat, S.",
+          "year": "2015",
+          "title": "Handheld devices and video modeling to enhance the learning of self-help skills in adolescents with autism spectrum disorder",
+          "journal": "OTJR: Occupation, Participation and Health",
+          "volume": "35",
+          "issue": "2",
+          "pages": "95–100",
+          "doi": "10.1177/1539449215570040",
+          "pmid": "26460472",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26460472/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 3,
+          "ages": "adolescents (exact ages not confirmed from the full text)",
+          "population": "autism",
+          "summary": "Three adolescents with autism watched a handwashing video model on a handheld player; the results suggested video modeling improved their learning of the handwashing routine."
+        },
+        {
+          "authors": "Griffen, B., Lorah, E. R., Caldwell, N., Hantula, D. A., Nosek, J., Tincani, M., & Lemley, S.",
+          "year": "2024",
+          "title": "The effects of artificial intelligence on implementors' fidelity of instructional strategies during handwashing acquisition in children with autism",
+          "journal": "Journal of Developmental and Physical Disabilities",
+          "volume": "36",
+          "issue": "5",
+          "pages": "793–819",
+          "doi": "10.1007/s10882-023-09937-1",
+          "pmid": "39280780",
+          "pmcid": "PMC11399164",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39280780/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 4,
+          "ages": "children 5–6 years",
+          "population": "autistic children and their behavior technicians",
+          "summary": "Four RBTs taught an 11-step handwashing routine to 5–6-year-olds with autism at natural times (1–4 times a day) using total task chaining, a 3-s wait and least-to-most prompts. A tablet job aid raised staff accuracy to over 90%, but only one child mastered the routine; the authors point to missing prerequisite skills, too few practice opportunities, unplanned reinforcement and not switching prompts when progress stalled."
+        },
+        {
+          "authors": "Preas, E. J., & Mathews, T. L.",
+          "year": "2021",
+          "title": "Evaluation of caregiver training procedures to teach activities of daily living skills",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "14",
+          "issue": "4",
+          "pages": "958–973",
+          "doi": "10.1007/s40617-020-00513-z",
+          "pmid": "34868809",
+          "pmcid": "PMC8586411",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34868809/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 8,
+          "ages": "children 3–5 years",
+          "population": "caregivers of autistic children",
+          "summary": "Eight parents of 3–5-year-olds with autism learned to teach a 10-step handwashing routine with forward chaining, a 2-s prompt delay, most-to-least prompting on the step being taught, guided completion of the remaining steps and a preferred toy only when the taught step was independent. Both live feedback and behavioral skills training got parents to accurate teaching that held up at home and over time; the paper reports caregiver accuracy rather than child progress."
+        },
+        {
+          "authors": "Centers for Disease Control and Prevention",
+          "year": "2026",
+          "title": "About Handwashing / Hand Hygiene Frequently Asked Questions",
+          "journal": "CDC Clean Hands (web page, accessed December 2026)",
+          "url": "https://www.cdc.gov/clean-hands/faq/",
+          "role": "Guideline",
+          "design": "other",
+          "participants": "not applicable",
+          "ages": "not applicable",
+          "population": "not applicable (guidance page, not a study)",
+          "summary": "Public-health guidance: scrub for 20 seconds, and scrub all areas of the hands, including the palms, backs, between the fingers and under the fingernails. Cited for the scrub areas and duration, not as a test of this protocol."
+        }
+      ],
+      "contributors": [],
+      "release": "launch",
+      "status": "draft",
+      "reviewedBy": "pending",
+      "reviewedDate": "pending",
+      "version": "0.1",
+      "goal": "The learner will wash and dry their hands on their own at natural times (after toileting, before meals, when hands are dirty), across different sinks, people and settings.",
+      "whenNotToUse": "- The learner has cuts, a rash or sore skin, or soap or water hurts; ask the family's health professional first ⚑.\n- The learner does not yet accept water or soap on their hands; start with tolerance work planned by the BCBA ⚑.",
+      "teachingProcedure": "1. **Write a task analysis** of about 10–11 steps for this learner (see Targets), adjusted to the sinks they use most. Both studies built theirs from published handwashing steps (Griffen et al., 2024 used CDC guidance).\n2. **Baseline.** At a natural time, give the instruction (\"Wash your hands\") and let the learner do as much as they can with no prompts or rewards. End the probe after about 30 s of no response or off-task behavior (Preas & Mathews, 2021). Record each step as independent or not. Run at least 3 baseline probes.\n3. **Find preferred items** with a short preference assessment and keep the top choices nearby for the end of the routine.\n4. **Choose a chaining method**:\n   - **Total task chaining** (prompt every step each time), as in Griffen et al. (2024).\n   - **Forward chaining** (Preas & Mathews, 2021): steps the learner already does on their own are \"mastered\" steps; the first step they cannot do is the **training step**; the adult guides the learner through every later step. When the training step is independent on 2 consecutive trials, the next step becomes the training step.\n5. **Optional model.** Show a short video or picture sequence of the steps right before washing (Campbell et al., 2015). A picture guide posted at the sink can also stay as a long-term support the learner uses on their own.\n   **Rub step: what and how long.** CDC guidance is to scrub the backs of the hands, between the fingers and under the nails for at least 20 seconds. Teach the learner to rub palms, backs, between the fingers and under the nails (scratching the soapy fingertips on the other palm). Pick a duration cue the learner finds comfortable: counting to 20 together, a short song or rhyme the learner likes, a quiet visual sand timer, or a picture count strip. Avoid loud alarms. The cue is a support, not a rule about which song to sing.\n6. **Run the routine at natural times**, several times a day. Each run is one trial. Make sure everyone who helps the learner wash (home and school) uses the same steps and prompts, because Griffen et al. (2024) suspected inconsistent help between sessions slowed learning.\n7. **Get attention, then give the instruction** (\"Wash your hands\") once the learner is looking at you or oriented to the sink.\n8. **Prompt each step** as needed (see Prompting strategy) and record the prompt level for each step. Record \"independent with picture guide\" as its own level, separate from both \"fully independent\" and any adult prompt: a learner who follows the posted pictures with no adult help is doing the step on their own with a support, which is a real outcome, but it is different from an adult pointing to the picture (a gestural prompt).\n9. **Reinforce** as described below.\n10. **Review data every few sessions.** If there is no progress after 3–4 sessions, change something (for example switch prompt order, add model prompts, check prerequisites or strengthen reinforcement) instead of continuing as is (Griffen et al., 2024).\n11. **Fade supports.** Remove the picture sequence or video once steps are independent.",
+      "promptingStrategy": "Pick one prompt plan and write it down so every adult runs it the same way:\n- **Least-to-most with a 3-s wait** (Griffen et al., 2024): wait 3 s; if the learner has not started the step, give a gestural prompt (point to the faucet, soap), then partial physical, then full physical, until the step is done. Physical prompts are used only if the learner accepts touch; otherwise use a model on your own hands.\n- **Most-to-least with a 2-s delay** (Preas & Mathews, 2021): on the training step, wait 2 s, then guide the learner hand-over-hand. Once the step is mastered, fade the prompt to a gesture. On steps the learner already knows, wait 2 s, then gesture, then physical if needed. Guide the learner hand-over-hand through the steps not yet taught.\nGriffen et al. (2024) found least-to-most worked for only one of four children and suggest trying most-to-least or model prompts when a learner is not progressing.",
+      "errorCorrection": "1. If the learner skips a step, does it wrong, or does not start within the wait time, prompt right away at the next level for that step, before they move on.\n2. Continue the routine from that step.\n3. For a prompted training step, finish the routine with guidance but hold back praise and the preferred item (see Reinforcement).\n4. If the same step is missed often, teach it separately or use a more intrusive prompt first for that step.",
+      "assentAndStopping": "- Watch for signs the learner does not want to go on: saying or signing \"no\" or \"stop\", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness.\n- When you see one, pause. Acknowledge it (\"OK, you want a break\"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach.\n- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response.\n- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened.\n- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness.\n- Check the water temperature before each run. If the water is too hot or cold, or the soap stings, stop and fix it before going on ⚑.\n- Physical guidance only if the learner accepts touch; otherwise model on your own hands (see Prompting strategy).",
+      "reinforcement": "- **Right after an independent training step:** short, specific praise (\"Nice rubbing with soap!\") (Preas & Mathews, 2021).\n- **At the end of the routine:** praise plus a preferred toy or activity, but only if the training step was done independently; give neither for a prompted training step.\n- In total task chaining, praise each independent step briefly and give a preferred item at the end.\n- Check that praise actually works as a reinforcer for this learner; Griffen et al. (2024) note that unplanned praise may have been too weak for some children.\n- Thin reinforcement to natural consequences (eating, going to play) as the skill becomes fluent.",
+      "generalization": "- Different sinks (home, school, public restrooms, kitchen sink); Preas & Mathews (2021) checked at home or in a community bathroom\n- Different faucets (handles, levers, motion-sensor), soap types and dryers (towel, paper, air dryer)\n- Different adults giving the instruction, then no instruction (washing at natural times)\n- Caregivers trained to run the same steps (live feedback or behavioral skills training both worked in Preas & Mathews, 2021)\n- Maintenance probes after mastery, at intervals the BCBA sets for each learner (for example, 2, 4 and 8 weeks; for longer routines, 1, 3 and 6 months)",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner washes and dries their hands on their own at the right times (after the toilet, before meals, when dirty).\n\n### Get ready\n\n- A sink they can reach (step stool if needed), soap, towel or paper towels\n- Your BCBA's written step list for this learner\n- Picture sequence or short video, if used\n- Preferred items, data sheet (one line per step)\n- Your BCBA's choice of method and help plan. Everyone (home and school) uses the same one.\n\n### Steps\n\nThe steps: turn on water, wet hands, get soap, rub hands (front, back, between fingers and under the nails) for about 20 seconds, rinse, turn off water, dry hands, throw away or hang up the towel.\n\nFor the 20 seconds, use the cue your BCBA picked that the learner likes: counting to 20 together, a short song they like, or a quiet sand timer. No loud alarms.\n\n1. At a natural time, wait until they look at you or the sink. Say \"Wash your hands.\"\n2. If used, show the picture sequence or video first.\n3. Go through each step. Write down for each one: on their own, on their own using the picture guide, or what help you gave. If you point to the picture, that counts as your help, not \"on their own\".\n4. Help the way your BCBA picked:\n   - **Little to more help:** wait 3 seconds. Point, then show on your own hands, then guide a little, then guide fully. Guide only if they are OK with touch.\n   - **Or the \"training step\" way:** steps they know, they do alone. On the first step they can't do, wait 2 seconds, then guide hand over hand. Guide them through all later steps. When they do the training step alone 2 times in a row, the next step becomes the training step.\n5. Practice several times a day at natural times.\n6. Remove the pictures or video once steps are learned.\n\n### If they get it wrong or don't respond\n\n1. Skips a step, does it wrong or doesn't start: help right away at the next level, before they move on.\n2. Keep going from that step.\n3. If the training step needed help, finish with guidance but no praise or preferred item.\n4. Same step missed a lot, or no progress after 3–4 sessions: tell your BCBA.\n\n### When to stop and tell your BCBA\n\n- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.\n- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their AAC to get them to answer.\n- If they don't want to come back after a break, end calmly and write down what happened.\n- Check the water temperature first. Stop if the water or soap bothers them.\n- Tell your BCBA the same day if they often say no to this program or get upset.\n\n### Rewards\n\n- Short, specific praise right after doing the training step alone (\"Nice rubbing with soap!\")\n- At the end: praise plus a favorite toy or activity, only if the training step was done alone\n- Over time, the natural next thing (eating, playing) is the reward\n\n### When it's learned\n\nYour BCBA sets the exact rule. Tell your BCBA when the learner does every step alone 3 times in a row, then at another sink and with another adult.",
+      "evidenceSummary": "3 studies: 3 single-case, 15 participants"
     },
     {
       "id": "prog-toothbrushing-001",
@@ -2334,6 +2619,378 @@
         "certificationNumber": "1-20-42600"
       },
       "evidenceSummary": "3 studies: 3 single-case, 6 participants"
+    },
+    {
+      "id": "prog-playing-independently-with-activity-schedules-001",
+      "title": "Playing on Their Own Longer (Activity Schedules)",
+      "slug": "playing-independently-with-activity-schedules",
+      "domain": "Play",
+      "subsection": "Playing alone",
+      "skillType": [
+        "Play",
+        "Self-management"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Independent Play",
+          "level": "2-3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Play and Leisure"
+        }
+      ],
+      "summary": "Teaches the learner to follow a photo or picture activity schedule to move through several play activities on their own, staying busy for longer without adult prompts.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Completes at least a few play activities or simple tasks with help",
+        "Matches pictures to objects (helpful)",
+        "Turns pages in a book or swipes on a tablet"
+      ],
+      "materials": [
+        "Activity schedule (a small binder with one photo per page, or a tablet app)",
+        "Photos of each activity and its materials",
+        "Activity materials stored in labeled bins or shelves that match the photos",
+        "Timer, if some activities have a set length",
+        "Data sheet (on-task and on-schedule, prompts per step), pen or app",
+        "Reinforcers identified by a recent preference assessment, including one shown at the end of the schedule"
+      ],
+      "masteryCriteria": "Set by the supervising BCBA for each learner: on task and on the correct schedule page in at least 80% of observed intervals across 5 consecutive sessions with no adult nearby (the teaching-phase end point in MacDuff et al., 1993), then again with the photos reordered and with new photos.",
+      "targets": [
+        "Opens the schedule and looks at the first photo",
+        "Gets the matching materials",
+        "Completes the activity (e.g., puzzle, shape sorter, coloring page, Lego model)",
+        "Puts materials away",
+        "Turns to the next page and repeats",
+        "Completes a 3-activity schedule, then 5, then 7 or more",
+        "Plays for longer periods (e.g., 5, 10, 15+ minutes)"
+      ],
+      "sources": [
+        {
+          "authors": "MacDuff, G. S., Krantz, P. J., & McClannahan, L. E.",
+          "year": "1993",
+          "title": "Teaching children with autism to use photographic activity schedules: Maintenance and generalization of complex response chains",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "26",
+          "issue": "1",
+          "pages": "89–97",
+          "doi": "10.1901/jaba.1993.26-89",
+          "pmid": "8473261",
+          "pmcid": "PMC1297722",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8473261/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 4,
+          "ages": "9–14 years",
+          "population": "autism (boys)",
+          "summary": "Four boys with autism (9–14 years) in a group home learned to follow a six-photo binder of leisure and homework activities during an hour of free time. Staff gave no spoken prompts; they guided from behind, then faded to following nearby and finally left. All four stayed on task and on schedule over 90% of the time, and kept doing so with photos reordered and new activities swapped in."
+        },
+        {
+          "authors": "Brodhead, M. T., Courtney, W. T., & Thaxton, J. R.",
+          "year": "2018",
+          "title": "Using activity schedules to promote varied application use in children with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "51",
+          "issue": "1",
+          "pages": "80–86",
+          "doi": "10.1002/jaba.435",
+          "pmid": "29359369",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29359369/",
+          "role": "Replication",
+          "design": "single-case experimental design",
+          "participants": 3,
+          "ages": "4–9 years",
+          "population": "autism",
+          "evidenceNote": "Single-case design; the specific design was not confirmed from the full text.",
+          "summary": "Three children with autism (ages 4 to 9) who played with only one tablet app learned to follow a picture schedule built into the tablet. Each step was: open the schedule, look at the picture, start a 2-minute timer, play the pictured app, close it when the timer ends, and go to the next page, with a favorite video app last. Teaching used physical guidance and no praise. All three moved through four apps per session, kept going with new apps, and fell back to one app when the schedule was removed."
+        },
+        {
+          "authors": "National Joint Committee for the Communication Needs of Persons With Severe Disabilities",
+          "year": "2016",
+          "title": "Communication Bill of Rights",
+          "journal": "American Speech-Language-Hearing Association (web page; first published in Brady et al., 2016, American Journal on Intellectual and Developmental Disabilities)",
+          "url": "https://www.asha.org/NJC/Communication-Bill-of-Rights/",
+          "role": "Guideline",
+          "design": "other",
+          "participants": "not applicable",
+          "ages": "not applicable",
+          "population": "not applicable (guidance page, not a study)",
+          "summary": "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
+        }
+      ],
+      "contributors": [],
+      "release": "launch",
+      "status": "draft",
+      "reviewedBy": "pending",
+      "reviewedDate": "pending",
+      "version": "0.1",
+      "goal": "The learner will use an activity schedule to move through several play or leisure activities on their own, from start to finish, without adult prompts, across different activity orders, new activities and settings.",
+      "whenNotToUse": "- The learner cannot yet finish the activities on the schedule, even with help; teach those activities first ⚑.\n- Being left alone, or an adult stepping away, upsets the learner; fade adult presence more slowly, as the BCBA decides ⚑.",
+      "teachingProcedure": "1. **Choose activities** the learner can already finish with some help and that have a clear end (puzzles, shape sorters, simple crafts). Put a preferred activity or item at the end of the schedule.\n2. **Build the schedule.** One photo per page, in a binder or app. MacDuff et al. (1993) used six photos, each in the middle of its own page in a plastic sleeve, showing the materials on a plain background (e.g., a snack shown as a plate with two cookies). Store materials where the learner can get them, including in other rooms. Define what \"finished\" means for each activity (e.g., all puzzle pieces placed, all worksheet items done).\n3. **Baseline.** Give one general instruction (\"Please find something to do\") with the schedule present, then give no more prompts. Record on-task behavior and whether the learner is on the right page.\n4. **Orient first, then use the least help that works**. Before teaching, go through the schedule with the learner where they can see you, and agree how they can ask for help or a break (word, sign, card, device). Then give the general instruction and wait about 10 s. If the learner does not start, point to the schedule, then model the step. If more help is needed and the learner accepts touch, guide gently; stop if they pull away. MacDuff et al. (1993) used silent graduated guidance from behind from the start, guiding by the hands through each step: get the binder, open it, point to the photo, get the materials, do the activity to its end, put things away, turn the page. Give no spoken prompts or praise during the chain; after the first point to the schedule, help only by modeling or guiding. MacDuff et al. stopped guiding during an activity only when it was finished, or when time ran out.\n   **Choosing to finish or change is not losing their place**. If the learner clearly chooses to stop an activity early, skip it, or swap it for another (says or signs \"done\", \"no\", \"change\", puts it away and turns the page, or picks another choice), honor it and record \"chose to change\". Record \"off schedule\" only when the learner has lost their place (wandering, on the wrong page, stuck between steps). Tell the BCBA if an activity is often changed; it may need replacing.\n5. **Fade physical guidance** as fast as the learner allows: full guidance → lighter guidance → moving the hand contact up the arm (spatial fading) → shadowing (hands close but not touching). Return to guidance if the learner goes off task or stops for a long time.\n6. **Fade adult presence.** Once the learner stays on task with shadowing, step back gradually and finally leave the room. In MacDuff et al. (1993) the adult had faded completely within each setting (living room, then bedrooms).\n7. **Reorder and replace photos** once the learner is independent, so they follow the schedule rather than memorizing the order.\n8. **Lengthen the schedule** and the time spent on each activity in steps.\n9. **Tablet version (Brodhead et al., 2018).** For a learner who uses a tablet, the schedule can be pages in a slides app, one picture per page. Each step is:\n   - Open the schedule.\n   - Look at the next picture.\n   - Start a short timer (2 minutes in the study).\n   - Open and use the pictured app until the timer ends.\n   - Close it and return to the schedule.\n\n   Put a favorite app (e.g., videos) last. Vary the order of the leisure apps in the schedule between sessions (Brodhead et al., 2018, also shuffled icon positions every session). **Never move the learner's communication app or its vocabulary**: if the learner uses the same tablet to communicate, keep the communication app in one fixed, easy-to-reach spot on the home screen (or the dock), keep its pages and words where they always are, and let the learner open it at any point in the schedule. Only leisure choices are varied. Before starting, pre-teach two skills to 80% over 2 sessions: opening the app that matches a picture, and closing an app when the timer sounds. Then teach the whole chain as in step 4, guiding physically only if the learner accepts touch.",
+      "promptingStrategy": "- Graduated guidance from behind, faded to spatial fading, shadowing, then distance, then no adult nearby (MacDuff et al., 1993).\n- No spoken prompts or questions during the schedule, so the photos (not the adult) guide behavior. In MacDuff et al. (1993) the only words were the one general instruction at the start.\n- Record which steps needed prompts so fading can focus on those steps.",
+      "errorCorrection": "1. If the learner stops, skips a page, or picks the wrong materials, step in from behind with the least physical guidance needed to get back on track. Brodhead et al. (2018) guided the learner back one step, guided that step and the next one, then let go so the learner could try alone.\n2. Do not add verbal corrections.\n3. If one step is missed often, give more guidance for that step and fade more slowly.",
+      "assentAndStopping": "- Watch for signs the learner does not want to go on: saying or signing \"no\" or \"stop\", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness.\n- When you see one, pause. Acknowledge it (\"OK, you want a break\"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach.\n- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response.\n- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened.\n- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness.\n- Choosing to stop, skip or change an activity is honored and recorded as \"chose to change\", not as an error (see Teaching procedure step 4).\n- Physical guidance only if the learner accepts touch; stop at once if they pull away.",
+      "reinforcement": "- Place preferred activities in the schedule itself. Brodhead et al. (2018) also gave no praise or rewards from the adult, only a favorite video app at the end. MacDuff et al. (1993) put a snack, a favorite game and TV in the second half of each schedule and gave no other rewards from the adult.\n- Optional: early on, add brief reinforcement within the schedule (e.g., a small treat after a page) and fade it out.\n- Give praise after the learner finishes, not during, to avoid adult attention becoming a prompt.\n- Thin end-of-schedule reinforcement as the schedule becomes routine.",
+      "generalization": "- New activity order (shuffle the photos); MacDuff et al. (1993) moved four of six photos and performance held\n- New activities and new photos (two of six swapped for new leisure activities in that study)\n- Different settings (home, classroom, after-school program)\n- Written word schedules or checklists for learners who read\n- Tablet schedules and new apps (Brodhead et al., 2018). In that study, performance dropped when the schedule was removed, and the schedule itself was never faded. Plan for fading separately\n- Different adults setting up the schedule\n- Maintenance probes after mastery, at intervals the BCBA sets for each learner (for example, 2, 4 and 8 weeks; for longer routines, 1, 3 and 6 months)",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner follows a photo schedule on their own: opens the book, does each activity, puts it away, and turns the page, with no adult help.\n\n### Get ready\n\n- A small binder with one photo per page, one page per activity\n- 3 activities the learner can already finish, each with a clear end (puzzle, shape sorter, simple craft)\n- A favorite activity or item on the last page\n- Timer if an activity has a set length\n- Tablet version only if your BCBA picked it\n\n### Steps\n\n1. Set the activities on a shelf or table in the same spots. Put the binder where the learner starts.\n2. Give one general direction, like \"Go play,\" and nothing else.\n3. Before you start, go through the schedule with them and remind them how to ask for help or a break.\n4. Wait about 10 seconds. If they don't start, point to the schedule. Still not: show them the step. Guide their hands only if your BCBA says so and they are OK with it.\n5. Keep talking to a minimum during the schedule. The photos guide them, not you.\n6. As they do more alone, use less help: pointing, then standing close, then farther and farther away.\n7. If they choose to stop an activity, skip it or swap it (\"done\", \"change\"), that's OK. Write \"chose to change\", not \"off schedule\". Write \"off schedule\" only if they seem lost.\n8. On a tablet: never move their talking (communication) app or its words. Only change the order of the play apps.\n9. Mix up the order of the photos between sessions so they follow the book, not a habit.\n10. Your BCBA will add new activities and longer schedules (3, then 5, then 7 or more).\n\n### If they get it wrong or don't respond\n\n1. Lost their place: point to the right step, or show it, then back off again.\n2. Don't add spoken corrections.\n3. If they miss the same step often, give more help on that step and fade it more slowly. Tell your BCBA.\n\n### When to stop and tell your BCBA\n\n- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.\n- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their AAC to get them to answer.\n- If they don't want to come back after a break, end calmly and write down what happened.\n- Choosing to stop or change an activity is always OK. Write \"chose to change\".\n- Tell your BCBA the same day if they often say no to this program or get upset.\n\n### Rewards\n\n- The favorite activity at the end of the schedule\n- Praise after they finish the whole schedule, not during it\n- Small rewards between pages only if your BCBA says so, faded out later\n\n### When it's learned\n\nYour BCBA sets the exact rule. Tell your BCBA when the learner stays on task and on the right page for almost the whole session, across several sessions, with no adult nearby.",
+      "evidenceSummary": "2 studies: 2 single-case, 7 participants"
+    },
+    {
+      "id": "prog-simple-pretend-play-001",
+      "title": "Simple Pretend Play",
+      "slug": "simple-pretend-play",
+      "domain": "Play",
+      "subsection": "Pretend play",
+      "skillType": [
+        "Play",
+        "Imitation"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Independent Play",
+          "level": "2"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Play and Leisure"
+        }
+      ],
+      "summary": "Teaches the learner to pretend with toys (feed a doll, talk on a toy phone, drive a car to the \"store\"), using modeling or video models and following the learner's interests, then linking actions into short play sequences.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Plays with some toys as intended (e.g., rolls a car, stacks blocks)",
+        "Imitates actions with objects when shown",
+        "For video modeling: watches a short video on a screen for 30–60 s and already imitates actions from video or live models (both learners in MacDonald et al., 2009 had a history of learning play from video)"
+      ],
+      "materials": [
+        "Pretend-play sets (e.g., doll and bottle, toy kitchen and food, toy phone, cars and garage, doctor kit)",
+        "Optional: the real objects that match a toy set (e.g., real flowers and a vase), plus 2 to 3 toy versions that look more or less like the real thing (Agana et al., 2025)",
+        "Duplicate toys, so the adult and learner each have a set for modeling",
+        "Optional: short videos of an adult or peer doing the play actions (made by the team), showing each action with a matching phrase",
+        "Data sheet (trial-by-trial and probe), pen or app",
+        "Reinforcers identified by a recent preference assessment"
+      ],
+      "masteryCriteria": "Set by the supervising BCBA for each learner, with imitated and self-generated play recorded separately: does the target play actions without prompts on 80% of opportunities across 3 consecutive sessions (for example, at least 8 of 10), with at least one untaught toy set and one other adult; and shows at least one self-generated pretend action (not modeled) per session in free play. For scripted video-model sequences, MacDonald et al. (2009) used about 85% of the script's actions and phrases in 2 consecutive play sessions without the video.",
+      "targets": [
+        "Feeds a doll or stuffed animal with a spoon or bottle",
+        "Puts a doll to bed and covers it",
+        "Talks on a toy phone",
+        "Pretends to eat or drink from toy food or cups",
+        "Drives a car and makes car sounds",
+        "Stirs a pot and \"serves\" food",
+        "Links 2–3 actions in order (e.g., cook, serve, eat)",
+        "Uses one object as another and names it (e.g., a bowl as a hat, a block as a phone) (Lee et al., 2019)"
+      ],
+      "sources": [
+        {
+          "authors": "Stahmer, A. C.",
+          "year": "1995",
+          "title": "Teaching symbolic play skills to children with autism using pivotal response training",
+          "journal": "Journal of Autism and Developmental Disorders",
+          "volume": "25",
+          "issue": "2",
+          "pages": "123–141",
+          "doi": "10.1007/BF02178500",
+          "pmid": "7559281",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7559281/",
+          "role": "Primary study",
+          "design": "other",
+          "participants": 7,
+          "ages": "not confirmed from the full text",
+          "population": "autism, compared with language-matched typically developing children",
+          "evidenceNote": "Design not confirmed: no full text was available, only the abstract.",
+          "summary": "Using pivotal response training, seven children with autism learned complex and creative pretend play at levels similar to language-matched typically developing peers; most generalized to new toys, places and play partners and kept the skills 3 months later."
+        },
+        {
+          "authors": "MacDonald, R., Sacramone, S., Mansfield, R., Wiltz, K., & Ahearn, W. H.",
+          "year": "2009",
+          "title": "Using video modeling to teach reciprocal pretend play to children with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "42",
+          "issue": "1",
+          "pages": "43–55",
+          "doi": "10.1901/jaba.2009.42-43",
+          "pmid": "19721729",
+          "pmcid": "PMC2649844",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19721729/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 2,
+          "ages": "5 and 7 years",
+          "population": "autism, each paired with a typically developing peer",
+          "summary": "Two children with autism (5 and 7 years), each paired with a typically developing peer, watched a video of two adults acting out a 14–17-step play script twice, then played for 4 minutes with no prompts or rewards. Both learned their part of three scripts (airport, zoo, grill), kept them about a month later, and cooperative play and back-and-forth talk rose sharply; new unscripted play stayed limited. Both children already had strong imitation and prior video-modeling experience."
+        },
+        {
+          "authors": "Agana, T. R. T., Sidener, T. M., Rodriguez, N. M., Reeve, S. A., & Pane, H. M.",
+          "year": "2025",
+          "title": "An analysis of the generalization of pretend play from real objects to toys",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "58",
+          "issue": "3",
+          "pages": "478–489",
+          "doi": "10.1002/jaba.70017",
+          "pmid": "40493445",
+          "pmcid": "PMC12302316",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40493445/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 3,
+          "ages": "7–8 years",
+          "population": "autism",
+          "evidenceNote": "Single-case design; the specific design was not confirmed from the full text.",
+          "summary": "Three children with autism (ages 7 to 8) were taught two-step everyday actions with real objects, such as smelling a real flower and putting it in a vase, or building a snack. They were then tested with toy versions that looked more or less like the real thing. Teaching used least-to-most prompts, with the item only after unprompted actions. All three ended up doing the actions with the toys, without rewards for toy play. Some targets also needed a prompt: \"Can you show me what else you can do with the toys?\""
+        },
+        {
+          "authors": "Lee, G. T., Feng, H., Xu, S., & Jin, S.-J.",
+          "year": "2019",
+          "title": "Increasing \"object-substitution\" symbolic play in young children with autism spectrum disorders",
+          "journal": "Behavior Modification",
+          "volume": "43",
+          "issue": "1",
+          "pages": "82–114",
+          "doi": "10.1177/0145445517739276",
+          "pmid": "29090595",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29090595/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 5,
+          "ages": "3–6 years",
+          "population": "autism",
+          "summary": "Five children with autism (ages 3 to 6) who could talk, imitate and play with toys as intended, but never used one object as another, were taught to do so. The adult held up an everyday object (a bowl), asked what it could be, and prompted with pictures of look-alike things (a hat), then with a spoken model and action. Each object had 5 practiced ideas. All five children reached 5 or more ideas per object, came up with some untaught ones, and kept them a week later. Two children checked 10 months later offered mostly new ideas. Few carried the skill to untaught objects."
+        }
+      ],
+      "contributors": [],
+      "release": "launch",
+      "status": "draft",
+      "reviewedBy": "pending",
+      "reviewedDate": "pending",
+      "version": "0.1",
+      "goal": "The learner will do simple pretend actions with toys during free play, without prompts, and begin to link actions into short sequences, across different toys, people and settings.",
+      "whenNotToUse": "- The learner does not yet play with toys as intended; start with Using Toys the Right Way ⚑.\n- This program adds pretend options. It is not for stopping the learner's own safe play or interests ⚑.",
+      "teachingProcedure": "1. **Pick toy sets the learner likes** and that fit their interests. Let the learner choose between sets when possible (a core part of pivotal response training, Stahmer 1995).\n2. **Baseline.** Give the learner the toy set for a few minutes of free play. Record which pretend actions happen without help.\n3. **Choose 2–3 target actions** per toy set.\n4. **Model the action** with your own matching toys (e.g., you feed your doll), with simple words (\"Baby's hungry. Yum!\").\n5. **Give the learner a chance** to do the same, waiting about 5 s.\n6. **If the learner does something else, follow it**. If the learner does a different pretend action (the doll goes to sleep instead of eating), that is an original idea: join in, comment on it (\"Night night, baby!\") and record it as self-generated play. Then, if you want, invite the target action as an alternative (\"Maybe baby wants a snack after?\"), without requiring it.\n7. **Prompt as needed** (see Prompting strategy).\n8. **Record imitated and self-generated play separately.** Imitated: the learner copies an action the adult or video modeled. Self-generated: the learner does a pretend action that was not modeled in that session. Both are progress; self-generated play is the long-term goal.\n9. **Reinforce** attempts and correct actions with natural, playful follow-up (see Reinforcement).\n10. **Video option** (MacDonald et al., 2009). For learners who attend well to screens and already imitate:\n   - Make a short video of an adult acting out the play scene with the same toys, with an action and a short phrase at each step (e.g., \"Time to feed the baby,\" then the spoon goes to the doll's mouth). Base the phrases on what children that age actually say while playing.\n   - Set up the toys on the floor the same way each time. Show the video twice, then say \"It's time to play\" and give about 4 minutes of play.\n   - Do not prompt or add rewards during this play time; count which modeled actions and phrases happen.\n   - When the learner does most of the script for 2 sessions without the video, move to a new toy set and check the old one about a month later.\n   - For pretend play with a peer, the same video can show two roles; see \"Role play\" and \"Cooperative play\".\n11. **Real-object option (Agana et al., 2025).** Use this for actions the learner sees in daily life but doesn't do in play:\n   - **Pick the actions with the family.** Choose two-step actions the learner has seen at home (smell a flower then put it in a vase, feed a pet fish, iron a shirt).\n   - **Teach them with the real objects first.** Hand the objects over (\"Here are flowers for you\") and wait 10 s. Then prompt least-to-most, 3 s apart: model with \"Copy me\", then (only if the learner accepts touch) partial and full physical. Give praise and a preferred item for unprompted actions, and praise only for prompted ones. Move on after 3 sessions in a row at 100%.\n   - **Then test with toy versions** (\"Here are toys to play with\") for up to 60 s, with no prompts or rewards. Use three toy versions per set, from very realistic to less so, and mix them across trials.\n   - **If toy play stays low**, wait 5 s, then ask once: \"Can you show me what else you can do with the toys?\"\n   - **Start with ordered routines.** Actions with a fixed order and a finished result (building a snack) carried over to toys more easily than unordered ones (smelling, then putting in a vase).\n12. **Object-substitution option (Lee et al., 2019).** For learners who talk in sentences and already play with toys as intended:\n    - **Pick 4–5 everyday objects** the learner can name and say the use of (bowl, cup, block). For each, choose 5 look-alike things the learner can name (a bowl could be a hat, a boat, a turtle shell). Make a small picture card for each.\n    - **Ask the question.** Hold up the object: \"What is this? What do you do with it?\" Then: \"What can you pretend this is? Show me as many as you can.\" Wait 3 s.\n    - **Prompt with a picture.** If the learner stops before 5 ideas, show one picture card they haven't used. Wait 3 s.\n    - **Then model.** If the picture doesn't work, say and show it (\"You can pretend the bowl is a hat,\" and put it on your head), then \"Now you do it.\" Go through all 5 cards this way, one at a time, in a random order.\n    - **Drop a card** once the learner says and acts out that idea without help on 2 checks in a row.\n    - **Break up rote lists.** If the learner gives the same ideas in the same order twice, cut in after the question (\"A hat, and what else?\").\n    - **Check before teaching each day** with no prompts. Start the next object once the learner gives 1 idea on the current one, and do 3 short rounds per object per day.\n13. **Vary and expand.** Once an action is solid, model a slight variation (feed a different animal, use a different spoon), then link actions into short sequences.\n14. **Fade the adult model** over time so the learner plays on their own.",
+      "promptingStrategy": "- Model (adult does the action with a matching toy) → gestural (point to the toy) → invite an alternative (\"What else could baby do?\"). Physical guidance is not used by default for pretend play; it is used only if the BCBA plans it for a particular learner and the learner accepts touch.\n- Use a short time delay before modeling as the learner gets more independent.\n- Video model: shown twice right before play, then removed once the learner does most of the script without it. In MacDonald et al. (2009) the video was the only prompt.\nReinforce reasonable attempts, not just perfect copies, to keep play fun (a PRT element).",
+      "errorCorrection": "Pretend play should stay fun, so error correction is light:\n1. If the learner does not respond, model the action again, or invite another idea. If they do something different, follow their idea.\n2. If they keep doing something else, let them; record their own play and try the target another time.\n3. If the learner seems uninterested, switch to a different toy set they choose.",
+      "assentAndStopping": "- Watch for signs the learner does not want to go on: saying or signing \"no\" or \"stop\", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness.\n- When you see one, pause. Acknowledge it (\"OK, you want a break\"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach.\n- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response.\n- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened.\n- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness.\n- The learner's own pretend ideas are followed and never corrected (see Teaching procedure step 6).\n- Physical guidance is not used by default (see Prompting strategy).",
+      "reinforcement": "- Natural reinforcement in play: excitement, silly sound effects, continuing the play story, access to more of the toy set.\n- Reinforce attempts as well as correct actions (PRT).\n- Add other preferred items only if natural reinforcement is not enough.\n- Fade added reinforcers as play becomes reinforcing on its own.",
+      "generalization": "- New toy sets not used in teaching, including toys that look less like the real object (Agana et al., 2025)\n- Toy play about things the learner does with real objects at home (e.g., brushing teeth), checked without teaching (Agana et al., 2025)\n- Different play partners (caregivers, siblings, peers)\n- Different settings (home, classroom, playground)\n- Untaught pretend actions (new ideas the learner makes up). Scripted video teaching produced only a little new, unscripted play in MacDonald et al. (2009), so plan extra steps for variety (e.g., model a variation, use several videos per theme)\n- Pretending with peers (see \"Role play\" and \"Cooperative play\")\n- Object substitution with untaught objects. In Lee et al. (2019), only 3 of 5 children did this, and only with 1–2 ideas, after several objects were mastered. Teach several objects and check new ones, and check whether the learner starts this play on their own in free play (the study only tested answers to the adult's question)\n- Maintenance probes after mastery, at intervals the BCBA sets for each learner (for example, 2, 4 and 8 weeks; for longer routines, 1, 3 and 6 months)",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner does simple pretend actions with toys, like feeding a doll, pouring pretend tea, or driving a car.\n\n### Get ready\n\n- Toy sets the learner likes, two of each (one for you, one for them)\n- Let them choose the toy set when you can\n- A short play video, real objects, or extra objects only if your BCBA picked that option\n\n### Steps\n\n1. Sit with the learner and set out both toy sets.\n2. Do a pretend action with your toy and say a short word (\"Yum!\").\n3. Wait about 5 seconds for them to do the same.\n4. If they do something different (the doll sleeps instead of eats), that's their own idea: join in and say something about it. Then you can invite yours (\"Maybe baby wants a snack?\"), but they don't have to.\n   If they don't do anything, point to their toy, or show it again. Don't guide their hands unless your BCBA says so and they are OK with it.\n5. Use less help as soon as you can. Wait a little before modeling as they get better.\n6. Do your BCBA's chosen option if there is one:\n   - **Video:** show the video twice right before play, then play.\n   - **Real objects:** do the action with the real thing first, then with the toy.\n   - **Using one thing as another:** \"This bowl can be a hat!\"\n7. Use more than one toy set so the play carries over to new toys.\n8. Write down two things separately: actions they copied from you, and their own new ideas.\n\n### If they get it wrong or don't respond\n\n1. Show the action again, or invite another idea. If they do their own thing, follow it.\n2. Accept close tries. Keep it fun.\n3. If they seem bored, switch to a different toy set they choose.\n\n### When to stop and tell your BCBA\n\n- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.\n- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their AAC to get them to answer.\n- If they don't want to come back after a break, end calmly and write down what happened.\n- Never take a toy away or stop their own play to get them to copy you.\n- Tell your BCBA the same day if they often say no to this program or get upset.\n\n### Rewards\n\n- The play itself and your excitement\n- Praise for tries, not only perfect copies\n- Other rewards only if your BCBA says so\n\n### When it's learned\n\nYour BCBA sets the exact rule. Tell your BCBA when the learner does the pretend actions with no help most of the time across several sessions, including with a new toy set.",
+      "evidenceSummary": "4 studies: 3 single-case, 1 other, 17 participants"
+    },
+    {
+      "id": "prog-imitating-actions-001",
+      "title": "Imitating Actions (Motor and Object Imitation)",
+      "slug": "imitating-actions",
+      "domain": "Academic",
+      "subsection": "Copying actions",
+      "skillType": [
+        "Imitation"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Motor Imitation",
+          "level": "1"
+        }
+      ],
+      "summary": "Teaches the learner to copy body movements and actions with toys right after seeing them, first in structured trials and then during play, so they can learn new skills by watching others.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Attends to the instructor for a few seconds when the instructor gets their attention",
+        "Accepts gentle physical guidance of hands and arms (helpful, not required)",
+        "Sits or stands near the instructor for short teaching trials"
+      ],
+      "materials": [
+        "Pairs of matching toys, one for the instructor and one for the learner (e.g., two cars, two drums, two shakers, two blocks)",
+        "Open space for gross motor actions",
+        "Data sheet (trial-by-trial and probe), pen or app",
+        "Reinforcers identified by a recent preference assessment"
+      ],
+      "masteryCriteria": "Set by the supervising BCBA for each learner: 80–90% independent correct (within about 6 s of the model) across 2–3 consecutive sessions with two instructors for each target, and, for each imitation type taught (toy actions, gestures, sounds/words), correct imitation of new, untaught actions of that type on first presentation (generalized imitation probes).",
+      "targets": [
+        "Actions with objects: push a car, bang a drum, shake a shaker, put a block in a cup",
+        "Gross motor: clap hands, wave, stomp feet, arms up, touch head",
+        "Fine motor: open and close hands, point, thumbs up",
+        "Two-step actions (e.g., clap then arms up)",
+        "Imitating during play and songs, without \"Do this\""
+      ],
+      "sources": [
+        {
+          "authors": "Young, J. M., Krantz, P. J., McClannahan, L. E., & Poulson, C. L.",
+          "year": "1994",
+          "title": "Generalized imitation and response-class formation in children with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "27",
+          "issue": "4",
+          "pages": "685–697",
+          "doi": "10.1901/jaba.1994.27-685",
+          "pmid": "7844057",
+          "pmcid": "PMC1297853",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7844057/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 4,
+          "ages": "about 3–4 years",
+          "population": "autism",
+          "summary": "Four children with autism (about 3–4 years) saw mixed vocal, toy-play and pantomime models, with praise and a small treat or tickle for copying within 6 s and no physical prompts; one third of models were never reinforced (probes). Copying spread to the unreinforced models of the same type once that type was taught, but not to the other types, so each type needs its own teaching."
+        },
+        {
+          "authors": "Ingersoll, B., & Schreibman, L.",
+          "year": "2006",
+          "title": "Teaching reciprocal imitation skills to young children with autism using a naturalistic behavioral approach: Effects on language, pretend play, and joint attention",
+          "journal": "Journal of Autism and Developmental Disorders",
+          "volume": "36",
+          "issue": "4",
+          "pages": "487–505",
+          "doi": "10.1007/s10803-006-0089-y",
+          "pmid": "16568355",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16568355/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 5,
+          "ages": "2–4 years",
+          "population": "autism",
+          "summary": "Five children with autism (ages 2 to 4, some nonverbal) got 10 weeks of play-based reciprocal imitation training, eight 20-minute floor sessions a week with duplicate toys. The adult first copied everything the child did and narrated it. Then, about once a minute, the adult modeled an action with a short phrase, up to three times. The child got praise and kept playing after copying, or was physically guided after the third model. Toy imitation rose for all five, carried over to new toys, rooms and adults, and lasted a month. Language, pretend play and joint attention also improved."
+        },
+        {
+          "authors": "Miller, S. A., Rodriguez, N. M., & Rourke, A. J.",
+          "year": "2015",
+          "title": "Do mirrors facilitate acquisition of motor imitation in children diagnosed with autism?",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "48",
+          "issue": "1",
+          "pages": "194–198",
+          "doi": "10.1002/jaba.187",
+          "pmid": "25684255",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25684255/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 1,
+          "ages": "2 years",
+          "population": "autism",
+          "evidenceNote": "Single-case design; the specific design was not confirmed from the full text.",
+          "summary": "A 2-year-old with autism who had not learned motor imitation was taught body movements he could not see himself do, such as touching his ear. He sat facing a mirror, with the adult behind him modeling and a second adult giving physical prompts. Prompts were faded from full guidance to a 2-s delay. Movements taught with the mirror reached mastery in about half the sessions of those taught face to face, and stayed accurate when the mirror was removed."
+        }
+      ],
+      "contributors": [],
+      "release": "launch",
+      "status": "draft",
+      "reviewedBy": "pending",
+      "reviewedDate": "pending",
+      "version": "0.1",
+      "goal": "The learner will copy an adult's actions with objects and body movements within a few seconds of seeing them, including new actions not directly taught, in structured trials and during play, across different people and settings.",
+      "whenNotToUse": "- The learner's hearing or vision has not been checked, or they cannot yet see or feel the model in the way planned; check this first ⚑.\n- A movement is painful or not physically possible for the learner; ask an occupational or physical therapist for an adapted version first ⚑.",
+      "teachingProcedure": "1. **Pick targets across types.** Young et al. (1994) found imitation spread within a type (toy actions, gestures/pantomime, sounds and words) but not between types, so include targets from each type you want the learner to imitate. Toy actions in that study used 2–3 movements with one toy (e.g., put a person in a car, push it up a ramp, roll it down); gestures included things like \"eating\" with a pretend scoop or a \"telescope\" with the hands.\n2. **Start with object imitation** using duplicate toys, since these are often easier than body movements.\n3. **Baseline.** Model each action once and wait about 6 s (Young et al., 1994). Record whether the learner copies it (all, or all but one, of the movements counts as a match), with no prompts or praise.\n4. **Structured trials.** Before each model, check that the learner can perceive it: they are oriented toward you and watching your hands or the toy, or (for a learner with low vision) are touching or hearing the action as agreed with the team. Looking at the adult's face is not required. In Young et al. (1994) the adult said \"Look at me,\" raised a hand, waited about 2 s for the learner to sit quietly and look, then said \"Ready\" and modeled the action. Wait about 6 s for a response. Some programs add \"Do this\".\n   **Adapted movements count.** Score the action as copied if it matches the model in the way the learner's body allows (for example, a one-handed clap against the thigh, a smaller arm raise, a movement made seated). The BCBA, with an occupational or physical therapist where involved, writes down the accepted version for each learner.\n5. **Prompt as needed** (see Prompting strategy).\n6. **Reinforce** correct imitation right away.\n7. **Mix trials.** Rotate targets and types in a set order that never shows the same type more than twice in a row, and intersperse mastered actions so the learner must watch each model. Young et al. (1994) used about 27 models per session, 9 of each type.\n8. **Probe genuinely new actions** within every session without reinforcement (about a third of models in that study) to check for generalized imitation. A probe action must be one the learner has never been taught and is not already doing in their own play; check the baseline list and the play notes before using it. Use each probe action only once as a \"new\" probe, then record it as practiced.\n9. **Naturalistic practice (reciprocal imitation training, Ingersoll & Schreibman, 2006).** Play on the floor with two of each toy, using toys the learner picks and changing them often. Build it up in phases (2 weeks each in the study):\n   - **Phase 1:** only copy the learner's own actions, gestures and sounds, and narrate what you're both doing (\"Push, push!\").\n   - **Phase 2:** keep copying, but about once a minute model an action the learner already knows, using the same toy they're holding. Pair it with a short phrase, and model it up to three times.\n   - **Phase 3:** add new actions with the same toy.\n   - **Phase 4:** add known actions with a different toy.\n   - **Phase 5:** add new actions with a different toy.\n\n   If the learner copies, praise and let them keep playing. If not after the third model, gently guide the action (only if the learner accepts touch) and praise, or simply keep playing. That is about 20 models per 20-minute session.\n10. **Build up** to two-step actions and imitation during songs and group games.",
+      "promptingStrategy": "Young et al. (1994) used no physical prompts: if the learner did not copy within 6 s, the adult simply went on to the next model, and reinforcement alone built imitation. For one child who copied little, the adult first gave two easy, known instructions (e.g., \"Clap hands\", \"Say hi\") and praised them before each model, which helped (a \"high-probability\" sequence).\nFor learners who do not start copying this way, a prompt plan is a common next step:\n- Full physical guidance → partial physical (e.g., at the elbow) → independent, only if the learner accepts touch; stop if they pull away.\n- **Prompt-delay steps (Miller et al., 2015):** 0-s full physical → 2-s delay to full physical → 0-s partial physical (two fingers under the forearm, guiding halfway), then full physical after 2 s if needed → 2-s delay to full physical. Move on after 2 sessions in a row at 90% or more. A second adult behind the learner gives the physical prompts, so the model and the prompt come from different people.\n- **Mirror option for body movements the learner can't see (Miller et al., 2015):** seat the learner facing a large mirror, with the adult behind and to one side. Get eye contact in the mirror, then model. This roughly halved sessions to mastery for one 2-year-old, and the movements held without the mirror. Use 10-trial sessions mixing two movements, with the same movement no more than twice in a row. Mastery was 3 sessions in a row at 90% or more independent.\n- In naturalistic play, model up to three times before guiding the action physically (Ingersoll & Schreibman, 2006).\nFade prompts as soon as the learner responds correctly across consecutive trials. Note the prompt level on every trial.",
+      "errorCorrection": "1. Simplest option (Young et al., 1994): give no feedback and move on to the next model.\n2. Common alternative: after an incorrect response or no response, model the action again and immediately give a prompt to the correct action.\n3. Present a transfer trial (same model, no prompt).\n4. Move on with a mixed trial; return to the missed action later.\n5. In play, keep corrections brief and return to following the learner's lead.",
+      "assentAndStopping": "- Watch for signs the learner does not want to go on: saying or signing \"no\" or \"stop\", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness.\n- When you see one, pause. Acknowledge it (\"OK, you want a break\"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach.\n- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response.\n- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened.\n- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness.\n- Physical guidance only if the learner accepts touch; otherwise model again or move on (see Prompting strategy).",
+      "reinforcement": "- Praise plus a small edible, sip of a drink, or physical fun (pat, tickle, hug) within about 2 s of a correct imitation in structured trials (Young et al., 1994).\n- In play, natural reinforcement (continuing the fun activity, the adult's excitement, the toy's effect).\n- Richer reinforcement for independent than for prompted imitation.\n- Thin to intermittent reinforcement once imitation is accurate; leave new-action probes unreinforced.",
+      "generalization": "- New, untaught actions on the first try (generalized imitation)\n- Different instructors, caregivers and peers as models\n- Different settings (home, classroom, playground)\n- Imitation in songs, circle time and games (e.g., \"Simon says\")\n- Imitating peers (see \"Copying peers\")\n- Maintenance probes after mastery, at intervals the BCBA sets for each learner (for example, 2, 4 and 8 weeks; for longer routines, 1, 3 and 6 months)",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner copies your actions with toys and body movements (push a car, clap, arms up) within a few seconds, including new actions they weren't taught.\n\n### Get ready\n\n- Two of each toy, one for you and one for the learner (two cars, two drums, two shakers)\n- Open space for big movements\n- Your BCBA's list of actions (toy actions, body movements, gestures)\n- Preferred items, data sheet\n\n### Steps\n\n1. Make sure they can see what you are doing: they are facing you and watching your hands or the toy. They don't need to look at your face. Then say \"Ready\" (or \"Do this\") and do the action.\n2. Wait about 6 seconds.\n3. They copy it: praise plus a small snack, sip, or tickle (if they like tickles) within 2 seconds. Their own version of the move counts if it is the one your BCBA wrote down (for example, a smaller arm raise or a seated version).\n4. Mix actions and types. Don't do the same type more than twice in a row. Add actions they already know.\n5. In each session, try some new actions with no reward, to check if they copy new things. Use only actions from your BCBA's \"never taught\" list that they don't already do in play.\n6. **Play version:** play on the floor with two of each toy. First just copy what they do and talk about it (\"Push, push!\"). Later, about once a minute, do an action with the same toy they're holding, up to 3 times. If they copy, praise and keep playing. If not, gently guide them if they are OK with touch, or just keep playing.\n7. Later, add two-step actions and copying during songs and group games.\n\n### If they get it wrong or don't respond\n\nYour BCBA picks how to help.\n1. Simplest: no feedback, just go to the next action.\n2. Or: show the action again and guide them right away (full hand help, then at the elbow, then none), only if they are OK with touch. A second adult behind them can do the guiding.\n3. Then show it again with no help.\n4. Body movements they can't see: your BCBA may use a mirror.\n5. In play, keep help short and go back to following their lead.\n\n### When to stop and tell your BCBA\n\n- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.\n- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their AAC to get them to answer.\n- If they don't want to come back after a break, end calmly and write down what happened.\n- Only guide their hands if they are OK with it and not pulling away.\n- Tell your BCBA the same day if they often say no to this program or get upset.\n\n### Rewards\n\n- Praise plus a small snack, sip or physical fun within 2 seconds\n- In play, keeping the fun going and your excitement\n- More for copying on their own than with help\n\n### When it's learned\n\nYour BCBA sets the exact rule. Tell your BCBA when the learner copies about 80–90% of actions on their own within 6 seconds, for 2–3 sessions with 2 adults, and copies new actions the first time.",
+      "evidenceSummary": "3 studies: 3 single-case, 10 participants"
     },
     {
       "id": "prog-matching-001",

@@ -49,6 +49,11 @@ sources:
   pmid: "7559281"
   url: "https://pubmed.ncbi.nlm.nih.gov/7559281/"
   role: Primary study
+  design: "other"
+  participants: 7
+  ages: "not confirmed from the full text"
+  population: "autism, compared with language-matched typically developing children"
+  evidenceNote: "Design not confirmed: no full text was available, only the abstract."
   summary: Using pivotal response training, seven children with autism learned complex and creative pretend play at levels similar to language-matched typically developing peers; most generalized to new toys, places and play partners and kept the skills 3 months later.
 - authors: MacDonald, R., Sacramone, S., Mansfield, R., Wiltz, K., & Ahearn, W. H.
   year: 2009
@@ -62,6 +67,10 @@ sources:
   pmcid: PMC2649844
   url: "https://pubmed.ncbi.nlm.nih.gov/19721729/"
   role: Primary study
+  design: "single-case experimental design"
+  participants: 2
+  ages: "5 and 7 years"
+  population: "autism, each paired with a typically developing peer"
   summary: Two children with autism (5 and 7 years), each paired with a typically developing peer, watched a video of two adults acting out a 14–17-step play script twice, then played for 4 minutes with no prompts or rewards. Both learned their part of three scripts (airport, zoo, grill), kept them about a month later, and cooperative play and back-and-forth talk rose sharply; new unscripted play stayed limited. Both children already had strong imitation and prior video-modeling experience.
 - authors: Agana, T. R. T., Sidener, T. M., Rodriguez, N. M., Reeve, S. A., & Pane, H. M.
   year: 2025
@@ -75,6 +84,11 @@ sources:
   pmcid: PMC12302316
   url: "https://pubmed.ncbi.nlm.nih.gov/40493445/"
   role: Primary study
+  design: "single-case experimental design"
+  participants: 3
+  ages: "7–8 years"
+  population: "autism"
+  evidenceNote: "Single-case design; the specific design was not confirmed from the full text."
   summary: "Three children with autism (ages 7 to 8) were taught two-step everyday actions with real objects, such as smelling a real flower and putting it in a vase, or building a snack. They were then tested with toy versions that looked more or less like the real thing. Teaching used least-to-most prompts, with the item only after unprompted actions. All three ended up doing the actions with the toys, without rewards for toy play. Some targets also needed a prompt: \"Can you show me what else you can do with the toys?\""
 - authors: Lee, G. T., Feng, H., Xu, S., & Jin, S.-J.
   year: 2019
@@ -87,12 +101,15 @@ sources:
   pmid: "29090595"
   url: "https://pubmed.ncbi.nlm.nih.gov/29090595/"
   role: Primary study
+  design: "single-case experimental design"
+  participants: 5
+  ages: "3–6 years"
+  population: "autism"
   summary: "Five children with autism (ages 3 to 6) who could talk, imitate and play with toys as intended, but never used one object as another, were taught to do so. The adult held up an everyday object (a bowl), asked what it could be, and prompted with pictures of look-alike things (a hat), then with a spoken model and action. Each object had 5 practiced ideas. All five children reached 5 or more ideas per object, came up with some untaught ones, and kept them a week later. Two children checked 10 months later offered mostly new ideas. Few carried the skill to untaught objects."
-release: backlog
-status: reviewed
-reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-17
-reviewedContentHash: "33c33b94f0065b6a"
+release: launch
+status: draft
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -101,6 +118,11 @@ version: "0.1"
 ## Goal
 
 The learner will do simple pretend actions with toys during free play, without prompts, and begin to link actions into short sequences, across different toys, people and settings.
+
+## When not to use this
+
+- The learner does not yet play with toys as intended; start with Using Toys the Right Way ⚑.
+- This program adds pretend options. It is not for stopping the learner's own safe play or interests ⚑.
 
 ## Teaching procedure
 
@@ -149,6 +171,12 @@ Pretend play should stay fun, so error correction is light:
 1. If the learner does not respond, model the action again, or invite another idea. If they do something different, follow their idea.
 2. If they keep doing something else, let them; record their own play and try the target another time.
 3. If the learner seems uninterested, switch to a different toy set they choose.
+
+## Assent and stopping
+
+{{default:assent-core}}
+- The learner's own pretend ideas are followed and never corrected (see Teaching procedure step 6).
+- Physical guidance is not used by default (see Prompting strategy).
 
 ## Reinforcement
 
@@ -200,6 +228,12 @@ The learner does simple pretend actions with toys, like feeding a doll, pouring 
 1. Show the action again, or invite another idea. If they do their own thing, follow it.
 2. Accept close tries. Keep it fun.
 3. If they seem bored, switch to a different toy set they choose.
+
+### When to stop and tell your BCBA
+
+{{default:stop-core-simplified}}
+- Never take a toy away or stop their own play to get them to copy you.
+- Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards
 

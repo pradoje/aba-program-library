@@ -46,6 +46,10 @@ sources:
   pmid: "33068219"
   url: "https://pubmed.ncbi.nlm.nih.gov/33068219/"
   role: Primary study
+  design: "single-case experimental design"
+  participants: 4
+  ages: "children 4–8 years"
+  population: "Spanish-speaking mothers of 5 autistic children"
   summary: Four Spanish-speaking mothers of five autistic children aged 4–8 learned, from short Spanish video clips and role-play, to teach a 13-step undress-and-dress routine at home. The steps included picking up pants laid out with the tag facing the child, one leg then the other, pulling up, and picking up the shirt by the bottom corners, thumbs inside the neck, head through, one arm then the other, pulling down. Mothers used a photo schedule of the child and least-to-most prompts (gesture, words, physical help). Three of four mothers used the steps correctly with their child and four of five children did more steps alone, about half to two thirds of steps at follow-up.
 - authors: Preas, E. J., & Mathews, T. L.
   year: 2021
@@ -59,6 +63,10 @@ sources:
   pmcid: PMC8586411
   url: "https://pubmed.ncbi.nlm.nih.gov/34868809/"
   role: Primary study
+  design: "single-case experimental design"
+  participants: 8
+  ages: "children 3–5 years"
+  population: "caregivers of autistic children"
   summary: Eight parents of autistic 3–5-year-olds learned to teach handwashing with forward chaining, most-to-least prompts with a 2-s wait, hand-over-hand guidance through the untaught steps, praise for a help-free taught step and a toy only after the chain if that step was done alone. Live feedback alone and full behavioral skills training both brought parents to over 90% correct within a few sessions. Putting on a jacket (10 steps) was the untrained test skill; parents only partly carried the method over to it, and the children gained few new steps in the short study.
 - authors: Slocum, S. K., & Tiger, J. H.
   year: 2011
@@ -72,6 +80,11 @@ sources:
   pmcid: PMC3251282
   url: "https://pubmed.ncbi.nlm.nih.gov/22219530/"
   role: Primary study
+  design: "single-case experimental design"
+  participants: 4
+  ages: "10–12 years"
+  population: "learning or attention difficulties"
+  evidenceNote: "Single-case design; the specific design was not confirmed from the full text."
   summary: Four 10–12-year-olds with learning or attention difficulties learned 3- to 18-step movement sequences by forward and by backward chaining. Both methods worked, differences were small and not consistent within a child, and children chose both about equally over no teaching. The tasks were arbitrary movement sequences, not self-care.
 - authors: Bryson, A. M., & Zea, M. D.
   year: 2024
@@ -85,6 +98,10 @@ sources:
   pmcid: PMC10891001
   url: "https://pubmed.ncbi.nlm.nih.gov/38405294/"
   role: Primary study
+  design: "case study without experimental control"
+  participants: 2
+  ages: "4 years"
+  population: "autism"
   summary: Two autistic 4-year-olds who could already dress with most steps done alone took a long time and showed escape behavior (crying, asking for help right away, throwing clothes). Therapists picked out the arm and hand movements behind their slow steps (reaching, pulling a resistance band, pushing and pulling a cart, stretching a rubber band over a shoe like a sock, pulling a headband over the head like a shirt collar) and practiced them in short timed bursts. Total dressing time for shirt, pants, socks and shoes fell from about 15 and 8 minutes to under 4 and 3, and escape behavior dropped. A simple before-and-after design, so cause is not proven.
 - authors: Vascelli, L., & Iacomini, S.
   year: 2025
@@ -96,12 +113,15 @@ sources:
   doi: 10.1108/TLDR-12-2023-0033
   url: "https://doi.org/10.1108/TLDR-12-2023-0033"
   role: Primary study
+  design: "case study without experimental control"
+  participants: 1
+  ages: "14 years"
+  population: "Dravet syndrome with autistic traits"
   summary: A 14-year-old with Dravet syndrome, autistic traits and motor difficulties could not put on a zip jacket hanging on a hook. The jacket was laid on a table instead, giving a 7-step routine he could start, and the step he could not do (reaching back for the second sleeve) was practiced on its own as a timed game of reaching behind his shoulder for a toy block. Correct steps per minute rose sharply and held up at home, though less a month later. Single case, no experimental control.
-release: backlog
-status: reviewed
-reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-17
-reviewedContentHash: "190808b1db112765"
+release: launch
+status: draft
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -110,6 +130,12 @@ version: "0.1"
 ## Goal
 
 The learner will put on their pants, shirt, socks, shoes and jacket on their own, the right way round and in a sensible order, at natural dressing times at home and in other places.
+
+## When not to use this
+
+- The learner cannot yet take off simple clothes; teach Undressing first ⚑.
+- Dressing causes pain, or a motor or sensory difficulty has not been checked; ask an occupational or physical therapist first ⚑.
+- The family has not yet agreed who may help with dressing and where; agree on that first (see Teaching procedure step 2) ⚑.
 
 ## Teaching procedure
 
@@ -143,6 +169,12 @@ Fade physical help from the hands to the wrist, elbow and shoulder. Fade the pho
 2. If the same step is wrong twice in a row, use more help on that step for the next few tries.
 3. If clothing ends up backward or inside out, help fix it right away rather than leaving it, and add a cue (tag, picture on the front) if it keeps happening.
 4. If the learner cries, runs off or hurts themselves during dressing, stay calm and stop the practice. Keep them safe (follow their safety plan if they are hurting themselves), help them get dressed the quickest comfortable way (doing it for them if they accept), and tell the BCBA; Lim et al. (2021) saw this often at the start. Slow, effortful steps can drive this; Bryson & Zea (2024) saw escape behavior drop once the hard movements got easier.
+
+## Assent and stopping
+
+{{default:assent-core}}
+- Practice stays private, and help with any step the learner asks for is always given (see Teaching procedure step 2).
+- If the learner cries, runs off or is hurt, stop practice and help them get dressed the quickest comfortable way (see Error correction).
 
 ## Reinforcement
 
@@ -191,6 +223,12 @@ The learner puts on their pants, shirt, socks, shoes and jacket on their own, th
 2. Wrong twice in a row on the same step: give more help on that step next time.
 3. Backward or inside out: fix it together right away.
 4. Crying, running off or hurting themselves: stay calm and stop practice. Keep them safe, help them get dressed the easiest way, and tell your BCBA.
+
+### When to stop and tell your BCBA
+
+{{default:stop-core-simplified}}
+- Asking for help with a step is always OK. Give the help.
+- Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards
 

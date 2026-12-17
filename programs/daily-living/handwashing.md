@@ -45,6 +45,10 @@ sources:
   pmid: "26460472"
   url: "https://pubmed.ncbi.nlm.nih.gov/26460472/"
   role: Primary study
+  design: "single-case experimental design"
+  participants: 3
+  ages: "adolescents (exact ages not confirmed from the full text)"
+  population: "autism"
   summary: Three adolescents with autism watched a handwashing video model on a handheld player; the results suggested video modeling improved their learning of the handwashing routine.
 - authors: Griffen, B., Lorah, E. R., Caldwell, N., Hantula, D. A., Nosek, J., Tincani, M., & Lemley, S.
   year: 2024
@@ -58,6 +62,10 @@ sources:
   pmcid: PMC11399164
   url: "https://pubmed.ncbi.nlm.nih.gov/39280780/"
   role: Primary study
+  design: "single-case experimental design"
+  participants: 4
+  ages: "children 5–6 years"
+  population: "autistic children and their behavior technicians"
   summary: Four RBTs taught an 11-step handwashing routine to 5–6-year-olds with autism at natural times (1–4 times a day) using total task chaining, a 3-s wait and least-to-most prompts. A tablet job aid raised staff accuracy to over 90%, but only one child mastered the routine; the authors point to missing prerequisite skills, too few practice opportunities, unplanned reinforcement and not switching prompts when progress stalled.
 - authors: Preas, E. J., & Mathews, T. L.
   year: 2021
@@ -71,6 +79,10 @@ sources:
   pmcid: PMC8586411
   url: "https://pubmed.ncbi.nlm.nih.gov/34868809/"
   role: Primary study
+  design: "single-case experimental design"
+  participants: 8
+  ages: "children 3–5 years"
+  population: "caregivers of autistic children"
   summary: Eight parents of 3–5-year-olds with autism learned to teach a 10-step handwashing routine with forward chaining, a 2-s prompt delay, most-to-least prompting on the step being taught, guided completion of the remaining steps and a preferred toy only when the taught step was independent. Both live feedback and behavioral skills training got parents to accurate teaching that held up at home and over time; the paper reports caregiver accuracy rather than child progress.
 - authors: Centers for Disease Control and Prevention
   year: 2026
@@ -78,12 +90,15 @@ sources:
   journal: CDC Clean Hands (web page, accessed December 2026)
   url: "https://www.cdc.gov/clean-hands/faq/"
   role: Guideline
+  design: "other"
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "not applicable (guidance page, not a study)"
   summary: "Public-health guidance: scrub for 20 seconds, and scrub all areas of the hands, including the palms, backs, between the fingers and under the fingernails. Cited for the scrub areas and duration, not as a test of this protocol."
-release: backlog
-status: reviewed
-reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-17
-reviewedContentHash: "50b34882debf7d4a"
+release: launch
+status: draft
+reviewedBy: pending
+reviewedDate: pending
 version: "0.1"
 ---
 
@@ -92,6 +107,11 @@ version: "0.1"
 ## Goal
 
 The learner will wash and dry their hands on their own at natural times (after toileting, before meals, when hands are dirty), across different sinks, people and settings.
+
+## When not to use this
+
+- The learner has cuts, a rash or sore skin, or soap or water hurts; ask the family's health professional first ⚑.
+- The learner does not yet accept water or soap on their hands; start with tolerance work planned by the BCBA ⚑.
 
 ## Teaching procedure
 
@@ -123,6 +143,12 @@ Griffen et al. (2024) found least-to-most worked for only one of four children a
 2. Continue the routine from that step.
 3. For a prompted training step, finish the routine with guidance but hold back praise and the preferred item (see Reinforcement).
 4. If the same step is missed often, teach it separately or use a more intrusive prompt first for that step.
+
+## Assent and stopping
+
+{{default:assent-core}}
+- Check the water temperature before each run. If the water is too hot or cold, or the soap stings, stop and fix it before going on ⚑.
+- Physical guidance only if the learner accepts touch; otherwise model on your own hands (see Prompting strategy).
 
 ## Reinforcement
 
@@ -175,6 +201,12 @@ For the 20 seconds, use the cue your BCBA picked that the learner likes: countin
 2. Keep going from that step.
 3. If the training step needed help, finish with guidance but no praise or preferred item.
 4. Same step missed a lot, or no progress after 3–4 sessions: tell your BCBA.
+
+### When to stop and tell your BCBA
+
+{{default:stop-core-simplified}}
+- Check the water temperature first. Stop if the water or soap bothers them.
+- Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards
 
