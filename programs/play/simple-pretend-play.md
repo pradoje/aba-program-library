@@ -107,9 +107,10 @@ sources:
   population: "autism"
   summary: "Five children with autism (ages 3 to 6) who could talk, imitate and play with toys as intended, but never used one object as another, were taught to do so. The adult held up an everyday object (a bowl), asked what it could be, and prompted with pictures of look-alike things (a hat), then with a spoken model and action. Each object had 5 practiced ideas. All five children reached 5 or more ideas per object, came up with some untaught ones, and kept them a week later. Two children checked 10 months later offered mostly new ideas. Few carried the skill to untaught objects."
 release: launch
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-17
+reviewedContentHash: "fd3cc34b5c63cc87"
 version: "0.1"
 ---
 
