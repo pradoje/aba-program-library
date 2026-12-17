@@ -80,9 +80,10 @@ sources:
   role: Guideline
   summary: "Public-health guidance: scrub for 20 seconds, and scrub all areas of the hands, including the palms, backs, between the fingers and under the fingernails. Cited for the scrub areas and duration, not as a test of this protocol."
 release: backlog
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-17
+reviewedContentHash: "50b34882debf7d4a"
 version: "0.1"
 ---
 
