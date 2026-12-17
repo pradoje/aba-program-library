@@ -135,7 +135,7 @@ Fade prompts as soon as the learner responds correctly across consecutive trials
 - Different settings (home, classroom, playground)
 - Imitation in songs, circle time and games (e.g., "Simon says")
 - Imitating peers (see "Copying peers")
-- Maintenance probes at intervals the BCBA sets (for example, 2, 4 and 8 weeks) ⚑
+- {{default:maintenance-probes}}
 
 ## Simplified protocol
 
@@ -147,43 +147,43 @@ The learner copies your actions with toys and body movements (push a car, clap, 
 
 - Two of each toy, one for you and one for the learner (two cars, two drums, two shakers)
 - Open space for big movements
-- Your BCBA's list of actions (toy actions, body movements, gestures) ⚑
+- Your BCBA's list of actions (toy actions, body movements, gestures)
 - Preferred items, data sheet
 
 ### Steps
 
-1. Make sure they can see what you are doing: they are facing you and watching your hands or the toy. They don't need to look at your face. Then say "Ready" (or "Do this") and do the action. ⚑
+1. Make sure they can see what you are doing: they are facing you and watching your hands or the toy. They don't need to look at your face. Then say "Ready" (or "Do this") and do the action.
 2. Wait about 6 seconds.
 3. They copy it: praise plus a small snack, sip, or tickle (if they like tickles) within 2 seconds. Their own version of the move counts if it is the one your BCBA wrote down (for example, a smaller arm raise or a seated version).
 4. Mix actions and types. Don't do the same type more than twice in a row. Add actions they already know.
-5. In each session, try some new actions with no reward, to check if they copy new things. Use only actions from your BCBA's "never taught" list that they don't already do in play. ⚑
-6. **Play version:** play on the floor with two of each toy. First just copy what they do and talk about it ("Push, push!"). Later, about once a minute, do an action with the same toy they're holding, up to 3 times. If they copy, praise and keep playing. If not, gently guide them if they are OK with touch, or just keep playing. ⚑
+5. In each session, try some new actions with no reward, to check if they copy new things. Use only actions from your BCBA's "never taught" list that they don't already do in play.
+6. **Play version:** play on the floor with two of each toy. First just copy what they do and talk about it ("Push, push!"). Later, about once a minute, do an action with the same toy they're holding, up to 3 times. If they copy, praise and keep playing. If not, gently guide them if they are OK with touch, or just keep playing.
 7. Later, add two-step actions and copying during songs and group games.
 
 ### If they get it wrong or don't respond
 
-Your BCBA picks how to help. ⚑
+Your BCBA picks how to help.
 1. Simplest: no feedback, just go to the next action.
 2. Or: show the action again and guide them right away (full hand help, then at the elbow, then none), only if they are OK with touch. A second adult behind them can do the guiding.
 3. Then show it again with no help.
-4. Body movements they can't see: your BCBA may use a mirror. ⚑
-5. In play, keep help short and go back to following their lead. ⚑
+4. Body movements they can't see: your BCBA may use a mirror.
+5. In play, keep help short and go back to following their lead.
 
 ### Rewards
 
 - Praise plus a small snack, sip or physical fun within 2 seconds
 - In play, keeping the fun going and your excitement
-- More for copying on their own than with help ⚑
+- More for copying on their own than with help
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner copies about 80–90% of actions on their own within 6 seconds, for 2–3 sessions with 2 adults, and copies new actions the first time.
+Your BCBA sets the exact rule. Tell your BCBA when the learner copies about 80–90% of actions on their own within 6 seconds, for 2–3 sessions with 2 adults, and copies new actions the first time.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Young et al. (1994) full text read 2026-12-08 (open access on PMC, PMC1297853, scanned PDF):** attending routine, 6-s wait, match scoring, session structure, unreinforced probes and the no-prompt approach now come from it. Ingersoll & Schreibman (2006) full text read 2026-12-08 via ProQuest. The reciprocal imitation phases, model rate, three-model rule and physical prompt now come from it. **Added for the reviewing BCBA's OK ⚑:** Miller et al. (2015, JABA), read in full 2026-12-08 via the publisher. It supplies the prompt-delay steps and the mirror option. It is a single-child study. The prompt hierarchy and object-before-motor ordering are from common practice ⚑.
+- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Young et al. (1994) full text read 2026-12-08 (open access on PMC, PMC1297853, scanned PDF):** attending routine, 6-s wait, match scoring, session structure, unreinforced probes and the no-prompt approach now come from it. Ingersoll & Schreibman (2006) full text read 2026-12-08 via ProQuest. The reciprocal imitation phases, model rate, three-model rule and physical prompt now come from it. **Added for the reviewing BCBA's OK:** Miller et al. (2015, JABA), read in full 2026-12-08 via the publisher. It supplies the prompt-delay steps and the mirror option. It is a single-child study. The prompt hierarchy and object-before-motor ordering are from common practice.
 - Vineland tag: Gross Motor is approximate; imitation is not a Vineland subdomain. Consider dropping the Vineland tag.
 - Domain fit: imitation sits in Academic > Copying actions per the goal list, though it is often thought of as an early learning skill.

@@ -117,7 +117,7 @@ The learner will put on their pants, shirt, socks, shoes and jacket on their own
 3. **Start with easy clothes** that are loose and stretchy, with a clear front (a picture) or a tag that shows the back. Lay them out the same way every time, for example pants with the tag facing the learner, as in Lim et al. (2021) ⚑.
 4. **Baseline.** At a natural time say "Get dressed" (or "Put on your shirt") and record which steps the learner does with no help. Do not prompt during baseline.
 5. **Choose a chaining method** ⚑. Forward and backward chaining were about equally fast in Slocum & Tiger (2011). Backward chaining fits many clothing items: you do the early steps, the learner does the last one (pull the shirt down, pull the pants up) and gets the reward right away. Preas & Mathews (2021) used forward chaining. Teaching the whole routine with prompts on every step is an option for learners who already do several steps.
-6. **Help with untaught steps the way the learner prefers.** Clothes have to end up on, so the adult helps with the steps not yet being taught: by doing that step for the learner, or by guiding their hands if the learner accepts that. Preas & Mathews (2021) guided hand-over-hand through untaught steps ⚑.
+6. **Help with untaught steps the way the learner prefers.** Clothes have to end up on, so the adult helps with the steps not yet being taught: by doing that step for the learner, or by guiding their hands if the learner accepts that. Preas & Mathews (2021) guided hand-over-hand through untaught steps.
 7. **Record participation on every step.** For each step, record: did it alone, did part of it, asked for help, or adult did it. This shows independent participation even before whole garments are independent.
 8. **Use a picture schedule if useful.** Lim et al. (2021) made a photo schedule of the child doing each step, sized and arranged the way the child was used to at school (one child needed larger photos in a vertical strip). Point to the next photo as a cue, then fade it ⚑.
 9. **Teach at natural times** (morning, after a bath, after swimming) and add short extra practice with one item, for example a jacket before going outside ⚑.
@@ -145,7 +145,7 @@ Fade physical help from the hands to the wrist, elbow and shoulder. Fade the pho
 
 ## Reinforcement
 
-- Short, specific praise right after the step being taught when it is done with no help ("You pulled your shirt down!"). Preas & Mathews (2021) gave no praise for a prompted taught step ⚑.
+- Short, specific praise right after the step being taught when it is done with no help ("You pulled your shirt down!"). Preas & Mathews (2021) gave no praise for a prompted taught step.
 - A preferred item or activity after the whole routine, mainly when the taught step was done with no help (Preas & Mathews, 2021) ⚑
 - Over time, the next activity (breakfast, going outside, a favorite show) takes over as the reward ⚑
 
@@ -155,7 +155,7 @@ Fade physical help from the hands to the wrist, elbow and shoulder. Fade the pho
 - Different caregivers using the same steps and prompts; train each caregiver on more than one item ⚑
 - Different clothes (shorts and pants, short and long sleeves, different shoes), then choosing clothes from a drawer for the weather ⚑
 - Standing and sitting; different rooms
-- Maintenance probes at intervals the BCBA sets (for example, 1, 3 and 6 months) ⚑
+- {{default:maintenance-probes}}
 
 ## Simplified protocol
 
@@ -165,8 +165,8 @@ The learner puts on their pants, shirt, socks, shoes and jacket on their own, th
 
 ### Get ready
 
-- Easy clothes to start: stretchy pants, a loose T-shirt with a picture on the front, short socks, slip-on or hook-and-loop shoes ⚑
-- Lay the clothes out the same way every time (for example, tag facing the learner) ⚑
+- Easy clothes to start: stretchy pants, a loose T-shirt with a picture on the front, short socks, slip-on or hook-and-loop shoes
+- Lay the clothes out the same way every time (for example, tag facing the learner)
 - A private place to practice (door closed or behind a screen)
 - Two outfits to choose from, right for the weather
 - Your BCBA's written step list for this learner
@@ -176,11 +176,11 @@ The learner puts on their pants, shirt, socks, shoes and jacket on their own, th
 ### Steps
 
 1. At a natural time (morning, after a bath), in a private place, let them pick between two outfits. Then say "Get dressed" or "Put on your shirt."
-2. Your BCBA will tell you which step you are teaching. Help with the other steps so the clothes end up on: do them for them, or guide their hands if they are OK with that. Often you teach the last step first (for example, pulling the shirt down) and add earlier steps later. ⚑
-3. On the step you are teaching, give the help your BCBA chose. One way: wait about 3–5 seconds, then point to the item or picture, then tell them the step ("Thumbs inside"), then guide their hands. ⚑
+2. Your BCBA will tell you which step you are teaching. Help with the other steps so the clothes end up on: do them for them, or guide their hands if they are OK with that. Often you teach the last step first (for example, pulling the shirt down) and add earlier steps later.
+3. On the step you are teaching, give the help your BCBA chose. One way: wait about 3–5 seconds, then point to the item or picture, then tell them the step ("Thumbs inside"), then guide their hands.
 4. Praise right away when they do the step with no help.
 5. When they are dressed, give the reward (biggest when the step was done alone).
-6. If one step is slow or upsetting, your BCBA may add a short practice game for that movement (like stretching a rubber band over a shoe) or change the setup (jacket laid on the bed). ⚑
+6. If one step is slow or upsetting, your BCBA may add a short practice game for that movement (like stretching a rubber band over a shoe) or change the setup (jacket laid on the bed).
 7. If they ask for help with a step, give it. Write "asked for help" (not wrong).
 8. Write down each step: did it alone, did part, asked for help, or you did it.
 
@@ -189,24 +189,24 @@ The learner puts on their pants, shirt, socks, shoes and jacket on their own, th
 1. Wrong way (head in an arm hole, two legs in one leg hole): stop gently, undo it, and help them do it right.
 2. Wrong twice in a row on the same step: give more help on that step next time.
 3. Backward or inside out: fix it together right away.
-4. Crying, running off or hurting themselves: stay calm and stop practice. Keep them safe, help them get dressed the easiest way, and tell your BCBA. ⚑
+4. Crying, running off or hurting themselves: stay calm and stop practice. Keep them safe, help them get dressed the easiest way, and tell your BCBA.
 
 ### Rewards
 
 - Quick praise right after the step you are teaching, when they do it alone
-- A favorite thing when they finish ⚑
-- Over time, breakfast, going outside or the next fun thing is the reward ⚑
+- A favorite thing when they finish
+- Over time, breakfast, going outside or the next fun thing is the reward
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner gets dressed with no help 3 times in a row, then at home with a caregiver.
+Your BCBA sets the exact rule. Tell your BCBA when the learner gets dressed with no help 3 times in a row, then at home with a caregiver.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification note:** Citations checked against PubMed on 2026-12-10. Full text read 2026-12-10: Lim et al. (2021) via ProQuest; Preas & Mathews (2021), Slocum & Tiger (2011) and Bryson & Zea (2024) on PMC; Vascelli & Iacomini (2025) via ProQuest.
-- **Evidence note:** Both dressing studies are mainly parent-training studies. Child gains in Lim et al. (2021) were moderate (about half to two thirds of steps), and children in Preas & Mathews (2021) gained few jacket steps because the jacket was only a test skill. Slocum & Tiger (2011) used movement sequences, not clothing. Bryson & Zea (2024) and Vascelli & Iacomini (2025) are case studies without experimental control, and they come from precision teaching; the timed component practice is a clinical choice for the reviewing BCBA ⚑. Twarek, Cihon & Eshleman (2010), which they cite (component practice for socks, T-shirt and underwear in autistic children), was not found or read (citation not yet verified).
+- **Evidence note:** Both dressing studies are mainly parent-training studies. Child gains in Lim et al. (2021) were moderate (about half to two thirds of steps), and children in Preas & Mathews (2021) gained few jacket steps because the jacket was only a test skill. Slocum & Tiger (2011) used movement sequences, not clothing. Bryson & Zea (2024) and Vascelli & Iacomini (2025) are case studies without experimental control, and they come from precision teaching; the timed component practice is a clinical choice for the reviewing BCBA. Twarek, Cihon & Eshleman (2010), which they cite (component practice for socks, T-shirt and underwear in autistic children), was not found or read (citation not yet verified).
 - Preas & Mathews (2021) jacket task analysis is in their online supplement (not read); it was adapted from Sewell, Collins, Hemmeter & Schuster (1998, J Early Intervention) (citation not yet verified).
 - Not read (full text not reachable): Matson et al. (1990) Res Dev Disabil 11(4):361–378, 10.1016/0891-4222(90)90023-2 (whole-task teaching of pants, shirt and socks; ScienceDirect CAPTCHA); Sisson, Kilwein & Van Hasselt (1988) Res Dev Disabil 9(4):419–432, 10.1016/0891-4222(88)90035-2 (graduated guidance for socks, pants and shirt, with generalization to similar garments); Piccin et al. (2018) Epidemiol Psychiatr Sci 27(2):127–132, PMC6998956 (video modeling for hygiene skills, a commentary-style piece, not checked).

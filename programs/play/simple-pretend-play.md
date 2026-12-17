@@ -165,7 +165,7 @@ Pretend play should stay fun, so error correction is light:
 - Untaught pretend actions (new ideas the learner makes up). Scripted video teaching produced only a little new, unscripted play in MacDonald et al. (2009), so plan extra steps for variety (e.g., model a variation, use several videos per theme) ⚑
 - Pretending with peers (see "Role play" and "Cooperative play")
 - Object substitution with untaught objects. In Lee et al. (2019), only 3 of 5 children did this, and only with 1–2 ideas, after several objects were mastered. Teach several objects and check new ones, and check whether the learner starts this play on their own in free play (the study only tested answers to the adult's question) ⚑
-- Maintenance probes at intervals the BCBA sets (for example, 2, 4 and 8 weeks) ⚑
+- {{default:maintenance-probes}}
 
 ## Simplified protocol
 
@@ -176,45 +176,45 @@ The learner does simple pretend actions with toys, like feeding a doll, pouring 
 ### Get ready
 
 - Toy sets the learner likes, two of each (one for you, one for them)
-- Let them choose the toy set when you can ⚑
-- A short play video, real objects, or extra objects only if your BCBA picked that option ⚑
+- Let them choose the toy set when you can
+- A short play video, real objects, or extra objects only if your BCBA picked that option
 
 ### Steps
 
 1. Sit with the learner and set out both toy sets.
 2. Do a pretend action with your toy and say a short word ("Yum!").
-3. Wait about 5 seconds for them to do the same. ⚑
+3. Wait about 5 seconds for them to do the same.
 4. If they do something different (the doll sleeps instead of eats), that's their own idea: join in and say something about it. Then you can invite yours ("Maybe baby wants a snack?"), but they don't have to.
    If they don't do anything, point to their toy, or show it again. Don't guide their hands unless your BCBA says so and they are OK with it.
-5. Use less help as soon as you can. Wait a little before modeling as they get better. ⚑
+5. Use less help as soon as you can. Wait a little before modeling as they get better.
 6. Do your BCBA's chosen option if there is one:
-   - **Video:** show the video twice right before play, then play. ⚑
-   - **Real objects:** do the action with the real thing first, then with the toy. ⚑
-   - **Using one thing as another:** "This bowl can be a hat!" ⚑
+   - **Video:** show the video twice right before play, then play.
+   - **Real objects:** do the action with the real thing first, then with the toy.
+   - **Using one thing as another:** "This bowl can be a hat!"
 7. Use more than one toy set so the play carries over to new toys.
 8. Write down two things separately: actions they copied from you, and their own new ideas.
 
 ### If they get it wrong or don't respond
 
 1. Show the action again, or invite another idea. If they do their own thing, follow it.
-2. Accept close tries. Keep it fun. ⚑
-3. If they seem bored, switch to a different toy set they choose. ⚑
+2. Accept close tries. Keep it fun.
+3. If they seem bored, switch to a different toy set they choose.
 
 ### Rewards
 
 - The play itself and your excitement
-- Praise for tries, not only perfect copies ⚑
-- Other rewards only if your BCBA says so ⚑
+- Praise for tries, not only perfect copies
+- Other rewards only if your BCBA says so
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does the pretend actions with no help most of the time across several sessions, including with a new toy set.
+Your BCBA sets the exact rule. Tell your BCBA when the learner does the pretend actions with no help most of the time across several sessions, including with a new toy set.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **MacDonald et al. (2009) full text read 2026-12-08 (open access on PMC, PMC2649844):** the video-modeling steps, session length, mastery suggestion and limits on new play come from it. It teaches reciprocal play with a peer (closer to "Role play"); it is cited here for the video-modeling option. Stahmer (1995) had no publisher full text available; ProQuest (checked 2026-12-08) has the abstract only. Its summary and the PRT elements are still from the abstract. It is kept as the only source for the PRT approach. **Added for the reviewing BCBA's OK ⚑:** Agana et al. (2025, JABA, open access, PMC12302316), read in full 2026-12-08. It supplies the real-object option, the prompt order and the toy-test format. Its participants were 7 to 8 years old and already did single pretend actions.
-- **Added for the reviewing BCBA's OK ⚑:** Lee et al. (2019, Behavior Modification), read in full 2026-12-08 via Sage. It supplies the object-substitution option (step 10). Suggested mastery for that option, from the study: 5 or more different ideas, each named and acted out, on 3 checks in a row, for each object. Its learners already spoke in sentences, so the option is not for early learners.
+- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **MacDonald et al. (2009) full text read 2026-12-08 (open access on PMC, PMC2649844):** the video-modeling steps, session length, mastery suggestion and limits on new play come from it. It teaches reciprocal play with a peer (closer to "Role play"); it is cited here for the video-modeling option. Stahmer (1995) had no publisher full text available; ProQuest (checked 2026-12-08) has the abstract only. Its summary and the PRT elements are still from the abstract. It is kept as the only source for the PRT approach. **Added for the reviewing BCBA's OK:** Agana et al. (2025, JABA, open access, PMC12302316), read in full 2026-12-08. It supplies the real-object option, the prompt order and the toy-test format. Its participants were 7 to 8 years old and already did single pretend actions.
+- **Added for the reviewing BCBA's OK:** Lee et al. (2019, Behavior Modification), read in full 2026-12-08 via Sage. It supplies the object-substitution option (step 10). Suggested mastery for that option, from the study: 5 or more different ideas, each named and acted out, on 3 checks in a row, for each object. Its learners already spoke in sentences, so the option is not for early learners.
 - "Pivotal response training" is the name of a specific approach; mentioning it is descriptive. Please confirm you're comfortable with that.

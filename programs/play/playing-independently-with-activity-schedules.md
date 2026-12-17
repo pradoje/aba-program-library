@@ -129,7 +129,7 @@ The learner will use an activity schedule to move through several play or leisur
 - Written word schedules or checklists for learners who read ⚑
 - Tablet schedules and new apps (Brodhead et al., 2018). In that study, performance dropped when the schedule was removed, and the schedule itself was never faded. Plan for fading separately ⚑
 - Different adults setting up the schedule
-- Maintenance probes at intervals the BCBA sets (for example, 2, 4 and 8 weeks) ⚑
+- {{default:maintenance-probes}}
 
 ## Simplified protocol
 
@@ -140,45 +140,45 @@ The learner follows a photo schedule on their own: opens the book, does each act
 ### Get ready
 
 - A small binder with one photo per page, one page per activity
-- 3 activities the learner can already finish, each with a clear end (puzzle, shape sorter, simple craft) ⚑
+- 3 activities the learner can already finish, each with a clear end (puzzle, shape sorter, simple craft)
 - A favorite activity or item on the last page
-- Timer if an activity has a set length ⚑
-- Tablet version only if your BCBA picked it ⚑
+- Timer if an activity has a set length
+- Tablet version only if your BCBA picked it
 
 ### Steps
 
 1. Set the activities on a shelf or table in the same spots. Put the binder where the learner starts.
-2. Give one general direction, like "Go play," and nothing else. ⚑
+2. Give one general direction, like "Go play," and nothing else.
 3. Before you start, go through the schedule with them and remind them how to ask for help or a break.
 4. Wait about 10 seconds. If they don't start, point to the schedule. Still not: show them the step. Guide their hands only if your BCBA says so and they are OK with it.
-5. Keep talking to a minimum during the schedule. The photos guide them, not you. ⚑
+5. Keep talking to a minimum during the schedule. The photos guide them, not you.
 6. As they do more alone, use less help: pointing, then standing close, then farther and farther away.
 7. If they choose to stop an activity, skip it or swap it ("done", "change"), that's OK. Write "chose to change", not "off schedule". Write "off schedule" only if they seem lost.
 8. On a tablet: never move their talking (communication) app or its words. Only change the order of the play apps.
 9. Mix up the order of the photos between sessions so they follow the book, not a habit.
-10. Your BCBA will add new activities and longer schedules (3, then 5, then 7 or more). ⚑
+10. Your BCBA will add new activities and longer schedules (3, then 5, then 7 or more).
 
 ### If they get it wrong or don't respond
 
 1. Lost their place: point to the right step, or show it, then back off again.
-2. Don't add spoken corrections. ⚑
-3. If they miss the same step often, give more help on that step and fade it more slowly. Tell your BCBA. ⚑
+2. Don't add spoken corrections.
+3. If they miss the same step often, give more help on that step and fade it more slowly. Tell your BCBA.
 
 ### Rewards
 
 - The favorite activity at the end of the schedule
-- Praise after they finish the whole schedule, not during it ⚑
-- Small rewards between pages only if your BCBA says so, faded out later ⚑
+- Praise after they finish the whole schedule, not during it
+- Small rewards between pages only if your BCBA says so, faded out later
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner stays on task and on the right page for almost the whole session, across several sessions, with no adult nearby.
+Your BCBA sets the exact rule. Tell your BCBA when the learner stays on task and on the right page for almost the whole session, across several sessions, with no adult nearby.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **MacDuff et al. (1993) full text read 2026-12-08 (open access on PMC, PMC1297722, scanned PDF):** binder set-up, the single instruction and 10-s wait, guidance from behind with no spoken prompts, the fading steps, the 80% / 5-session criterion and the reorder and new-photo tests now come from it. **Source swap for the reviewing BCBA's OK ⚑:** Bryan & Gast (2000, J Autism Dev Disord) was replaced by Brodhead et al. (2018, JABA), read in full 2026-12-08 via the publisher. Bryan & Gast was paywalled and not read. It was a classroom replication of the same graduated-guidance method already covered by MacDuff et al. Brodhead et al. adds a tablet version and an error-correction detail.
-- MacDuff et al. worked with boys aged 9–14 in a group home, in 60-minute sessions; adjust schedule length for younger learners ⚑.
+- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **MacDuff et al. (1993) full text read 2026-12-08 (open access on PMC, PMC1297722, scanned PDF):** binder set-up, the single instruction and 10-s wait, guidance from behind with no spoken prompts, the fading steps, the 80% / 5-session criterion and the reorder and new-photo tests now come from it. **Source swap for the reviewing BCBA's OK:** Bryan & Gast (2000, J Autism Dev Disord) was replaced by Brodhead et al. (2018, JABA), read in full 2026-12-08 via the publisher. Bryan & Gast was paywalled and not read. It was a classroom replication of the same graduated-guidance method already covered by MacDuff et al. Brodhead et al. adds a tablet version and an error-correction detail.
+- MacDuff et al. worked with boys aged 9–14 in a group home, in 60-minute sessions; adjust schedule length for younger learners.
 - Overlap: "Following a schedule" in Daily Living could reuse this procedure for chores and routines.

@@ -95,7 +95,7 @@ The learner will wash and dry their hands on their own at natural times (after t
 ## Teaching procedure
 
 1. **Write a task analysis** of about 10–11 steps for this learner (see Targets), adjusted to the sinks they use most. Both studies built theirs from published handwashing steps (Griffen et al., 2024 used CDC guidance).
-2. **Baseline.** At a natural time, give the instruction ("Wash your hands") and let the learner do as much as they can with no prompts or rewards. End the probe after about 30 s of no response or off-task behavior (Preas & Mathews, 2021) ⚑. Record each step as independent or not. Run at least 3 baseline probes.
+2. **Baseline.** At a natural time, give the instruction ("Wash your hands") and let the learner do as much as they can with no prompts or rewards. End the probe after about 30 s of no response or off-task behavior (Preas & Mathews, 2021). Record each step as independent or not. Run at least 3 baseline probes.
 3. **Find preferred items** with a short preference assessment and keep the top choices nearby for the end of the routine.
 4. **Choose a chaining method** ⚑:
    - **Total task chaining** (prompt every step each time), as in Griffen et al. (2024).
@@ -114,7 +114,7 @@ The learner will wash and dry their hands on their own at natural times (after t
 Pick one prompt plan and write it down so every adult runs it the same way ⚑:
 - **Least-to-most with a 3-s wait** (Griffen et al., 2024): wait 3 s; if the learner has not started the step, give a gestural prompt (point to the faucet, soap), then partial physical, then full physical, until the step is done. Physical prompts are used only if the learner accepts touch; otherwise use a model on your own hands.
 - **Most-to-least with a 2-s delay** (Preas & Mathews, 2021): on the training step, wait 2 s, then guide the learner hand-over-hand. Once the step is mastered, fade the prompt to a gesture. On steps the learner already knows, wait 2 s, then gesture, then physical if needed. Guide the learner hand-over-hand through the steps not yet taught.
-Griffen et al. (2024) found least-to-most worked for only one of four children and suggest trying most-to-least or model prompts when a learner is not progressing ⚑.
+Griffen et al. (2024) found least-to-most worked for only one of four children and suggest trying most-to-least or model prompts when a learner is not progressing.
 
 ## Error correction
 
@@ -137,7 +137,7 @@ Griffen et al. (2024) found least-to-most worked for only one of four children a
 - Different faucets (handles, levers, motion-sensor), soap types and dryers (towel, paper, air dryer)
 - Different adults giving the instruction, then no instruction (washing at natural times)
 - Caregivers trained to run the same steps (live feedback or behavioral skills training both worked in Preas & Mathews, 2021)
-- Maintenance probes at intervals the BCBA sets (for example, 2, 4 and 8 weeks) ⚑
+- {{default:maintenance-probes}}
 
 ## Simplified protocol
 
@@ -149,49 +149,49 @@ The learner washes and dries their hands on their own at the right times (after 
 
 - A sink they can reach (step stool if needed), soap, towel or paper towels
 - Your BCBA's written step list for this learner
-- Picture sequence or short video, if used ⚑
+- Picture sequence or short video, if used
 - Preferred items, data sheet (one line per step)
-- Your BCBA's choice of method and help plan. Everyone (home and school) uses the same one. ⚑
+- Your BCBA's choice of method and help plan. Everyone (home and school) uses the same one.
 
 ### Steps
 
-The steps: turn on water, wet hands, get soap, rub hands (front, back, between fingers and under the nails) for about 20 seconds ⚑, rinse, turn off water, dry hands, throw away or hang up the towel.
+The steps: turn on water, wet hands, get soap, rub hands (front, back, between fingers and under the nails) for about 20 seconds, rinse, turn off water, dry hands, throw away or hang up the towel.
 
 For the 20 seconds, use the cue your BCBA picked that the learner likes: counting to 20 together, a short song they like, or a quiet sand timer. No loud alarms.
 
 1. At a natural time, wait until they look at you or the sink. Say "Wash your hands."
 2. If used, show the picture sequence or video first.
 3. Go through each step. Write down for each one: on their own, on their own using the picture guide, or what help you gave. If you point to the picture, that counts as your help, not "on their own".
-4. Help the way your BCBA picked: ⚑
+4. Help the way your BCBA picked:
    - **Little to more help:** wait 3 seconds. Point, then show on your own hands, then guide a little, then guide fully. Guide only if they are OK with touch.
    - **Or the "training step" way:** steps they know, they do alone. On the first step they can't do, wait 2 seconds, then guide hand over hand. Guide them through all later steps. When they do the training step alone 2 times in a row, the next step becomes the training step.
 5. Practice several times a day at natural times.
-6. Remove the pictures or video once steps are learned. ⚑
+6. Remove the pictures or video once steps are learned.
 
 ### If they get it wrong or don't respond
 
 1. Skips a step, does it wrong or doesn't start: help right away at the next level, before they move on.
 2. Keep going from that step.
 3. If the training step needed help, finish with guidance but no praise or preferred item.
-4. Same step missed a lot, or no progress after 3–4 sessions: tell your BCBA. ⚑
+4. Same step missed a lot, or no progress after 3–4 sessions: tell your BCBA.
 
 ### Rewards
 
 - Short, specific praise right after doing the training step alone ("Nice rubbing with soap!")
-- At the end: praise plus a favorite toy or activity, only if the training step was done alone ⚑
-- Over time, the natural next thing (eating, playing) is the reward ⚑
+- At the end: praise plus a favorite toy or activity, only if the training step was done alone
+- Over time, the natural next thing (eating, playing) is the reward
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner does every step alone 3 times in a row, then at another sink and with another adult.
+Your BCBA sets the exact rule. Tell your BCBA when the learner does every step alone 3 times in a row, then at another sink and with another adult.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Full text read 2026-12-08 (open access on PMC):** Griffen et al. (2024, PMC11399164) and the newly added Preas & Mathews (2021, PMC8586411). Campbell et al. (2015) is paywalled with no open copy found; its summary is still from the abstract.
 - **New source added:** Preas & Mathews (2021) was added because the original two sources were weak (flagged earlier). It gives a clear forward-chaining procedure for handwashing, but it measured how accurately parents taught, not how much children learned. Please confirm you want it in.
 - **Evidence note:** Child outcomes are still thin. Griffen et al. had 1 of 4 children master the routine; Preas & Mathews did not report child progress. Consider adding a stronger handwashing or self-care chaining source if you know one.
 - Total task vs forward chaining and least-to-most vs most-to-least are left as your choice; the program lists both with their sources.
-- The "20 seconds" scrub time follows public-health guidance, not these papers ⚑.
+- The "20 seconds" scrub time follows public-health guidance, not these papers.
