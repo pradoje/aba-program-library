@@ -14,26 +14,26 @@ assessmentTags:
 summary: Teaches the learner to put on their own pants, shirt, socks, shoes and jacket, the right way round and in a sensible order, using a task analysis, chaining, a picture schedule, prompts that fade and praise, with caregivers taught to run the same steps at home.
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
-- Takes off simple clothing with little help (see Undressing) ⚑
+- Takes off simple clothing with little help (see Undressing)
 - Follows a simple one-step instruction or a picture cue
-- Tolerates hand-over-hand help on arms and legs ⚑
+- Accepts help with dressing, either the adult doing a step or guiding their hands (helpful, not required)
 - Can sit on a chair or bench and stand with support for a few minutes
 materials:
-- Easy clothing to start (elastic-waist pants or shorts, a loose T-shirt with a clear front picture or tag, short socks, slip-on or hook-and-loop shoes) ⚑
+- Easy clothing to start (elastic-waist pants or shorts, a loose T-shirt with a clear front picture or tag, short socks, slip-on or hook-and-loop shoes)
 - Written task analysis for this learner
 - "Optional: picture schedule with photos of the learner doing each step (Lim et al., 2021)"
-- Clothes laid out the same way each time (for example, front side down, tag toward the learner) ⚑
+- Clothes laid out the same way each time (for example, front side down, tag toward the learner)
 - Data sheet (step-by-step task analysis), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: each new step independent on 2–3 consecutive trials before the next step is added (Preas & Mathews, 2021 used 2), and the whole routine independent on 3 consecutive opportunities, then confirmed at home on a school or work morning."
+masteryCriteria: "Set by the supervising BCBA for each learner: each new step independent on 2–3 consecutive trials before the next step is added (Preas & Mathews, 2021 used 2), and the whole routine independent on 3 consecutive opportunities, then confirmed at home on a school or work morning."
 targets:
 - Put on pants, shorts or a skirt (pick up by the waist, tag at the back, one leg, the other leg, stand and pull up)
 - Put on a pullover shirt (pick up by the bottom, thumbs inside, over the head, one arm, the other arm, pull down)
 - Put on socks (hold open, toes in, pull over the heel, pull up)
-- Put on slip-on or hook-and-loop shoes (right shoe on right foot ⚑, push in, fasten the strap)
-- Put on a jacket or coat (see Fasteners for zipping and buttoning) ⚑
-- Underwear and pajamas once the main items are learned ⚑
-- Full dressing routine from clothes laid out, then from choosing clothes in a drawer ⚑
+- Put on slip-on or hook-and-loop shoes (right shoe on right foot, push in, fasten the strap)
+- Put on a jacket or coat (see Fasteners for zipping and buttoning)
+- Underwear and pajamas once the main items are learned
+- Full dressing routine from clothes laid out, then from choosing clothes in a drawer
 sources:
 - authors: Lim, N., O'Reilly, M. F., Londono, F. V., & Russell-George, A.
   year: 2021
@@ -112,48 +112,48 @@ The learner will put on their pants, shirt, socks, shoes and jacket on their own
 
 ## Teaching procedure
 
-1. **Write a task analysis** for each item (see Targets) and link them into one routine. Lim et al. (2021) used 13 steps for pants and shirt (with undressing); Preas & Mathews (2021) used 10 steps for a jacket ⚑.
-2. **Practice in private, and let the learner choose** ⚑. Dressing practice happens in a private place (bedroom or bathroom with the door closed, or behind a screen), with only the adults the family has agreed to. Offer a choice of garments (two shirts suitable for the weather, for example) and let the learner pick. The learner can ask for help with any particular step (a word, sign, gesture or device message); give that help, and record the step as "help requested", which is not an error.
-3. **Start with easy clothes** that are loose and stretchy, with a clear front (a picture) or a tag that shows the back. Lay them out the same way every time, for example pants with the tag facing the learner, as in Lim et al. (2021) ⚑.
+1. **Write a task analysis** for each item (see Targets) and link them into one routine. Lim et al. (2021) used 13 steps for pants and shirt (with undressing); Preas & Mathews (2021) used 10 steps for a jacket.
+2. **Practice in private, and let the learner choose**. Dressing practice happens in a private place (bedroom or bathroom with the door closed, or behind a screen), with only the adults the family has agreed to. Offer a choice of garments (two shirts suitable for the weather, for example) and let the learner pick. The learner can ask for help with any particular step (a word, sign, gesture or device message); give that help, and record the step as "help requested", which is not an error.
+3. **Start with easy clothes** that are loose and stretchy, with a clear front (a picture) or a tag that shows the back. Lay them out the same way every time, for example pants with the tag facing the learner, as in Lim et al. (2021).
 4. **Baseline.** At a natural time say "Get dressed" (or "Put on your shirt") and record which steps the learner does with no help. Do not prompt during baseline.
-5. **Choose a chaining method** ⚑. Forward and backward chaining were about equally fast in Slocum & Tiger (2011). Backward chaining fits many clothing items: you do the early steps, the learner does the last one (pull the shirt down, pull the pants up) and gets the reward right away. Preas & Mathews (2021) used forward chaining. Teaching the whole routine with prompts on every step is an option for learners who already do several steps.
+5. **Choose a chaining method**. Forward and backward chaining were about equally fast in Slocum & Tiger (2011). Backward chaining fits many clothing items: you do the early steps, the learner does the last one (pull the shirt down, pull the pants up) and gets the reward right away. Preas & Mathews (2021) used forward chaining. Teaching the whole routine with prompts on every step is an option for learners who already do several steps.
 6. **Help with untaught steps the way the learner prefers.** Clothes have to end up on, so the adult helps with the steps not yet being taught: by doing that step for the learner, or by guiding their hands if the learner accepts that. Preas & Mathews (2021) guided hand-over-hand through untaught steps.
 7. **Record participation on every step.** For each step, record: did it alone, did part of it, asked for help, or adult did it. This shows independent participation even before whole garments are independent.
-8. **Use a picture schedule if useful.** Lim et al. (2021) made a photo schedule of the child doing each step, sized and arranged the way the child was used to at school (one child needed larger photos in a vertical strip). Point to the next photo as a cue, then fade it ⚑.
-9. **Teach at natural times** (morning, after a bath, after swimming) and add short extra practice with one item, for example a jacket before going outside ⚑.
-10. **Train caregivers** to run the same steps. Model each step and each level of help, let them practice with you playing the child, then coach them live with the learner. Preas & Mathews (2021) found live feedback alone or full behavioral skills training both worked within a few sessions; Lim et al. (2021) used short video clips of each step. Practise each new item with the caregiver, because the method did not carry over well to an untrained item ⚑.
-11. **Choose the setting carefully.** In Lim et al. (2021), one child did better once sessions moved from his "break room" to the bathroom. Use a calm place linked with dressing ⚑.
-12. **Practice a stuck movement on its own** ⚑. If the learner knows the steps but is very slow or upset on one, find the movement behind it (pulling up, reaching back for a sleeve, stretching a sock open) and practice it as a short timed game several times a day, then try the dressing step again. Bryson & Zea (2024) used games such as stretching a rubber band over a shoe and pulling a headband over the head; Vascelli & Iacomini (2025) had the learner reach behind the shoulder for a block. Check with an occupational therapist where one is involved ⚑.
-13. **Change the setup if a step cannot be started** ⚑. For example, lay the jacket open on a table or the bed instead of on a hook (Vascelli & Iacomini, 2025), or sit down for pants and socks.
-14. **Move to harder clothes** (tighter items, long sleeves, underwear, socks with heels, clothes taken from a drawer) only after the easy versions are learned ⚑.
-15. **Review data every few sessions** and adjust the step size, prompt or reinforcer for any step that is not improving ⚑.
+8. **Use a picture schedule if useful.** Lim et al. (2021) made a photo schedule of the child doing each step, sized and arranged the way the child was used to at school (one child needed larger photos in a vertical strip). Point to the next photo as a cue, then fade it.
+9. **Teach at natural times** (morning, after a bath, after swimming) and add short extra practice with one item, for example a jacket before going outside.
+10. **Train caregivers** to run the same steps. Model each step and each level of help, let them practice with you playing the child, then coach them live with the learner. Preas & Mathews (2021) found live feedback alone or full behavioral skills training both worked within a few sessions; Lim et al. (2021) used short video clips of each step. Practise each new item with the caregiver, because the method did not carry over well to an untrained item.
+11. **Choose the setting carefully.** In Lim et al. (2021), one child did better once sessions moved from his "break room" to the bathroom. Use a calm place linked with dressing.
+12. **Practice a stuck movement on its own**. If the learner knows the steps but is very slow or upset on one, find the movement behind it (pulling up, reaching back for a sleeve, stretching a sock open) and practice it as a short timed game several times a day, then try the dressing step again. Bryson & Zea (2024) used games such as stretching a rubber band over a shoe and pulling a headband over the head; Vascelli & Iacomini (2025) had the learner reach behind the shoulder for a block. Check with an occupational therapist where one is involved.
+13. **Change the setup if a step cannot be started**. For example, lay the jacket open on a table or the bed instead of on a hook (Vascelli & Iacomini, 2025), or sit down for pants and socks.
+14. **Move to harder clothes** (tighter items, long sleeves, underwear, socks with heels, clothes taken from a drawer) only after the easy versions are learned.
+15. **Review data every few sessions** and adjust the step size, prompt or reinforcer for any step that is not improving.
 
 ## Prompting strategy
 
-Two options ⚑:
+Two options:
 - **Least-to-most** (Lim et al., 2021): wait about 3–5 s, then a gesture (point to the item or the next photo), then a short instruction ("Thumbs inside"), then physical help.
 - **Most-to-least with a 2-s delay** (Preas & Mathews, 2021): on the step being taught, wait 2 s, then help hand-over-hand; once that step is learned, help on it with a gesture first, then physical help if needed.
 
-Fade physical help from the hands to the wrist, elbow and shoulder. Fade the photo schedule once the routine is independent ⚑.
+Fade physical help from the hands to the wrist, elbow and shoulder. Fade the photo schedule once the routine is independent.
 
 ## Error correction
 
-1. If the learner starts the wrong step or does a step the wrong way (head into an arm hole, both legs in one leg hole), stop them gently, undo the step and give the next level of help. Lim et al. (2021) modeled clips of exactly these errors for parents ⚑.
-2. If the same step is wrong twice in a row, use more help on that step for the next few tries ⚑.
-3. If clothing ends up backward or inside out, help fix it right away rather than leaving it, and add a cue (tag, picture on the front) if it keeps happening ⚑.
-4. If the learner cries, runs off or hurts themselves during dressing, stay calm and stop the practice. Keep them safe (follow their safety plan if they are hurting themselves), help them get dressed the quickest comfortable way (doing it for them if they accept), and tell the BCBA; Lim et al. (2021) saw this often at the start ⚑. Slow, effortful steps can drive this; Bryson & Zea (2024) saw escape behavior drop once the hard movements got easier ⚑.
+1. If the learner starts the wrong step or does a step the wrong way (head into an arm hole, both legs in one leg hole), stop them gently, undo the step and give the next level of help. Lim et al. (2021) modeled clips of exactly these errors for parents.
+2. If the same step is wrong twice in a row, use more help on that step for the next few tries.
+3. If clothing ends up backward or inside out, help fix it right away rather than leaving it, and add a cue (tag, picture on the front) if it keeps happening.
+4. If the learner cries, runs off or hurts themselves during dressing, stay calm and stop the practice. Keep them safe (follow their safety plan if they are hurting themselves), help them get dressed the quickest comfortable way (doing it for them if they accept), and tell the BCBA; Lim et al. (2021) saw this often at the start. Slow, effortful steps can drive this; Bryson & Zea (2024) saw escape behavior drop once the hard movements got easier.
 
 ## Reinforcement
 
 - Short, specific praise right after the step being taught when it is done with no help ("You pulled your shirt down!"). Preas & Mathews (2021) gave no praise for a prompted taught step.
-- A preferred item or activity after the whole routine, mainly when the taught step was done with no help (Preas & Mathews, 2021) ⚑
-- Over time, the next activity (breakfast, going outside, a favorite show) takes over as the reward ⚑
+- A preferred item or activity after the whole routine, mainly when the taught step was done with no help (Preas & Mathews, 2021)
+- Over time, the next activity (breakfast, going outside, a favorite show) takes over as the reward
 
 ## Generalization
 
 - Home (mornings, after the bath) as well as clinic or school (gym, swimming, coat before recess)
-- Different caregivers using the same steps and prompts; train each caregiver on more than one item ⚑
-- Different clothes (shorts and pants, short and long sleeves, different shoes), then choosing clothes from a drawer for the weather ⚑
+- Different caregivers using the same steps and prompts; train each caregiver on more than one item
+- Different clothes (shorts and pants, short and long sleeves, different shoes), then choosing clothes from a drawer for the weather
 - Standing and sitting; different rooms
 - {{default:maintenance-probes}}
 

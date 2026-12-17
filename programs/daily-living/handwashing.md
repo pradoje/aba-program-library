@@ -14,8 +14,8 @@ summary: Teaches the learner to wash and dry their hands on their own, using a s
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Can stand at a sink (with a step stool if needed) for a minute or two
-- Tolerates water and soap on hands ⚑
-- Basic hand use (grasp, pump soap, rub hands together); imitates simple actions ⚑ (Griffen et al., 2024 thought missing imitation and fine motor skills may explain why some children made little progress)
+- Tolerates water and soap on hands
+- Basic hand use (grasp, pump soap, rub hands together); imitates simple actions (Griffen et al., 2024 thought missing imitation and fine motor skills may explain why some children made little progress)
 materials:
 - Sink reachable by the learner (step stool if needed)
 - Soap (pump or bar) and towel or paper towels
@@ -23,12 +23,12 @@ materials:
 - "Optional: picture sequence of the steps or a short video model on a tablet"
 - Data sheet (step-by-step task analysis), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: each step counts as mastered after 2 consecutive independent trials (Preas & Mathews, 2021, forward chaining); the whole routine is mastered at 100% of steps independent on 3 consecutive opportunities (the child criterion in Griffen et al., 2024), then confirmed at a second sink and with a second adult."
+masteryCriteria: "Set by the supervising BCBA for each learner: each step counts as mastered after 2 consecutive independent trials (Preas & Mathews, 2021, forward chaining); the whole routine is mastered at 100% of steps independent on 3 consecutive opportunities (the child criterion in Griffen et al., 2024), then confirmed at a second sink and with a second adult."
 targets:
 - Turn on the water
 - Wet hands
 - Get soap (pump or press dispenser)
-- Rub hands together (front, back, between fingers) for about 20 s ⚑
+- Rub hands together (palms, backs, between fingers, under the nails) for about 20 s
 - Rinse hands
 - Turn off the water
 - Dry hands with a towel
@@ -97,21 +97,21 @@ The learner will wash and dry their hands on their own at natural times (after t
 1. **Write a task analysis** of about 10–11 steps for this learner (see Targets), adjusted to the sinks they use most. Both studies built theirs from published handwashing steps (Griffen et al., 2024 used CDC guidance).
 2. **Baseline.** At a natural time, give the instruction ("Wash your hands") and let the learner do as much as they can with no prompts or rewards. End the probe after about 30 s of no response or off-task behavior (Preas & Mathews, 2021). Record each step as independent or not. Run at least 3 baseline probes.
 3. **Find preferred items** with a short preference assessment and keep the top choices nearby for the end of the routine.
-4. **Choose a chaining method** ⚑:
+4. **Choose a chaining method**:
    - **Total task chaining** (prompt every step each time), as in Griffen et al. (2024).
    - **Forward chaining** (Preas & Mathews, 2021): steps the learner already does on their own are "mastered" steps; the first step they cannot do is the **training step**; the adult guides the learner through every later step. When the training step is independent on 2 consecutive trials, the next step becomes the training step.
-5. **Optional model.** Show a short video or picture sequence of the steps right before washing (Campbell et al., 2015) ⚑. A picture guide posted at the sink can also stay as a long-term support the learner uses on their own.
+5. **Optional model.** Show a short video or picture sequence of the steps right before washing (Campbell et al., 2015). A picture guide posted at the sink can also stay as a long-term support the learner uses on their own.
    **Rub step: what and how long.** CDC guidance is to scrub the backs of the hands, between the fingers and under the nails for at least 20 seconds. Teach the learner to rub palms, backs, between the fingers and under the nails (scratching the soapy fingertips on the other palm). Pick a duration cue the learner finds comfortable: counting to 20 together, a short song or rhyme the learner likes, a quiet visual sand timer, or a picture count strip. Avoid loud alarms. The cue is a support, not a rule about which song to sing.
 6. **Run the routine at natural times**, several times a day. Each run is one trial. Make sure everyone who helps the learner wash (home and school) uses the same steps and prompts, because Griffen et al. (2024) suspected inconsistent help between sessions slowed learning.
 7. **Get attention, then give the instruction** ("Wash your hands") once the learner is looking at you or oriented to the sink.
 8. **Prompt each step** as needed (see Prompting strategy) and record the prompt level for each step. Record "independent with picture guide" as its own level, separate from both "fully independent" and any adult prompt: a learner who follows the posted pictures with no adult help is doing the step on their own with a support, which is a real outcome, but it is different from an adult pointing to the picture (a gestural prompt).
 9. **Reinforce** as described below.
-10. **Review data every few sessions.** If there is no progress after 3–4 sessions, change something (for example switch prompt order, add model prompts, check prerequisites or strengthen reinforcement) instead of continuing as is (Griffen et al., 2024) ⚑.
-11. **Fade supports.** Remove the picture sequence or video once steps are independent ⚑.
+10. **Review data every few sessions.** If there is no progress after 3–4 sessions, change something (for example switch prompt order, add model prompts, check prerequisites or strengthen reinforcement) instead of continuing as is (Griffen et al., 2024).
+11. **Fade supports.** Remove the picture sequence or video once steps are independent.
 
 ## Prompting strategy
 
-Pick one prompt plan and write it down so every adult runs it the same way ⚑:
+Pick one prompt plan and write it down so every adult runs it the same way:
 - **Least-to-most with a 3-s wait** (Griffen et al., 2024): wait 3 s; if the learner has not started the step, give a gestural prompt (point to the faucet, soap), then partial physical, then full physical, until the step is done. Physical prompts are used only if the learner accepts touch; otherwise use a model on your own hands.
 - **Most-to-least with a 2-s delay** (Preas & Mathews, 2021): on the training step, wait 2 s, then guide the learner hand-over-hand. Once the step is mastered, fade the prompt to a gesture. On steps the learner already knows, wait 2 s, then gesture, then physical if needed. Guide the learner hand-over-hand through the steps not yet taught.
 Griffen et al. (2024) found least-to-most worked for only one of four children and suggest trying most-to-least or model prompts when a learner is not progressing.
@@ -121,15 +121,15 @@ Griffen et al. (2024) found least-to-most worked for only one of four children a
 1. If the learner skips a step, does it wrong, or does not start within the wait time, prompt right away at the next level for that step, before they move on.
 2. Continue the routine from that step.
 3. For a prompted training step, finish the routine with guidance but hold back praise and the preferred item (see Reinforcement).
-4. If the same step is missed often, teach it separately or use a more intrusive prompt first for that step ⚑.
+4. If the same step is missed often, teach it separately or use a more intrusive prompt first for that step.
 
 ## Reinforcement
 
 - **Right after an independent training step:** short, specific praise ("Nice rubbing with soap!") (Preas & Mathews, 2021).
-- **At the end of the routine:** praise plus a preferred toy or activity, but only if the training step was done independently; give neither for a prompted training step ⚑.
+- **At the end of the routine:** praise plus a preferred toy or activity, but only if the training step was done independently; give neither for a prompted training step.
 - In total task chaining, praise each independent step briefly and give a preferred item at the end.
-- Check that praise actually works as a reinforcer for this learner; Griffen et al. (2024) note that unplanned praise may have been too weak for some children ⚑.
-- Thin reinforcement to natural consequences (eating, going to play) as the skill becomes fluent ⚑.
+- Check that praise actually works as a reinforcer for this learner; Griffen et al. (2024) note that unplanned praise may have been too weak for some children.
+- Thin reinforcement to natural consequences (eating, going to play) as the skill becomes fluent.
 
 ## Generalization
 

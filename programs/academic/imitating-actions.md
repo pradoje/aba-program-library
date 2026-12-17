@@ -10,26 +10,23 @@ assessmentTags:
 - tool: VB-MAPP
   area: Motor Imitation
   level: "1"
-- tool: Vineland-3
-  domain: Motor Skills
-  subdomain: Gross Motor
 summary: Teaches the learner to copy body movements and actions with toys right after seeing them, first in structured trials and then during play, so they can learn new skills by watching others.
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Attends to the instructor for a few seconds when the instructor gets their attention
-- Tolerates gentle physical guidance of hands and arms ⚑
+- Accepts gentle physical guidance of hands and arms (helpful, not required)
 - Sits or stands near the instructor for short teaching trials
 materials:
 - Pairs of matching toys, one for the instructor and one for the learner (e.g., two cars, two drums, two shakers, two blocks)
 - Open space for gross motor actions
 - Data sheet (trial-by-trial and probe), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: 80–90% independent correct (within about 6 s of the model) across 2–3 consecutive sessions with two instructors for each target, and, for each imitation type taught (toy actions, gestures, sounds/words), correct imitation of new, untaught actions of that type on first presentation (generalized imitation probes)."
+masteryCriteria: "Set by the supervising BCBA for each learner: 80–90% independent correct (within about 6 s of the model) across 2–3 consecutive sessions with two instructors for each target, and, for each imitation type taught (toy actions, gestures, sounds/words), correct imitation of new, untaught actions of that type on first presentation (generalized imitation probes)."
 targets:
 - "Actions with objects: push a car, bang a drum, shake a shaker, put a block in a cup"
 - "Gross motor: clap hands, wave, stomp feet, arms up, touch head"
-- "Fine motor: open and close hands, point, thumbs up ⚑"
-- Two-step actions (e.g., clap then arms up) ⚑
+- "Fine motor: open and close hands, point, thumbs up"
+- Two-step actions (e.g., clap then arms up)
 - Imitating during play and songs, without "Do this"
 sources:
 - authors: Young, J. M., Krantz, P. J., McClannahan, L. E., & Poulson, C. L.
@@ -85,15 +82,15 @@ The learner will copy an adult's actions with objects and body movements within 
 ## Teaching procedure
 
 1. **Pick targets across types.** Young et al. (1994) found imitation spread within a type (toy actions, gestures/pantomime, sounds and words) but not between types, so include targets from each type you want the learner to imitate. Toy actions in that study used 2–3 movements with one toy (e.g., put a person in a car, push it up a ramp, roll it down); gestures included things like "eating" with a pretend scoop or a "telescope" with the hands.
-2. **Start with object imitation** using duplicate toys, since these are often easier than body movements ⚑.
+2. **Start with object imitation** using duplicate toys, since these are often easier than body movements.
 3. **Baseline.** Model each action once and wait about 6 s (Young et al., 1994). Record whether the learner copies it (all, or all but one, of the movements counts as a match), with no prompts or praise.
-4. **Structured trials.** Before each model, check that the learner can perceive it: they are oriented toward you and watching your hands or the toy, or (for a learner with low vision) are touching or hearing the action as agreed with the team. Looking at the adult's face is not required. In Young et al. (1994) the adult said "Look at me," raised a hand, waited about 2 s for the learner to sit quietly and look, then said "Ready" and modeled the action. Wait about 6 s for a response. Some programs add "Do this" ⚑.
+4. **Structured trials.** Before each model, check that the learner can perceive it: they are oriented toward you and watching your hands or the toy, or (for a learner with low vision) are touching or hearing the action as agreed with the team. Looking at the adult's face is not required. In Young et al. (1994) the adult said "Look at me," raised a hand, waited about 2 s for the learner to sit quietly and look, then said "Ready" and modeled the action. Wait about 6 s for a response. Some programs add "Do this".
    **Adapted movements count.** Score the action as copied if it matches the model in the way the learner's body allows (for example, a one-handed clap against the thigh, a smaller arm raise, a movement made seated). The BCBA, with an occupational or physical therapist where involved, writes down the accepted version for each learner.
 5. **Prompt as needed** (see Prompting strategy).
 6. **Reinforce** correct imitation right away.
 7. **Mix trials.** Rotate targets and types in a set order that never shows the same type more than twice in a row, and intersperse mastered actions so the learner must watch each model. Young et al. (1994) used about 27 models per session, 9 of each type.
-8. **Probe genuinely new actions** within every session without reinforcement (about a third of models in that study) to check for generalized imitation ⚑. A probe action must be one the learner has never been taught and is not already doing in their own play; check the baseline list and the play notes before using it. Use each probe action only once as a "new" probe, then record it as practiced.
-9. **Naturalistic practice (reciprocal imitation training, Ingersoll & Schreibman, 2006) ⚑.** Play on the floor with two of each toy, using toys the learner picks and changing them often. Build it up in phases (2 weeks each in the study):
+8. **Probe genuinely new actions** within every session without reinforcement (about a third of models in that study) to check for generalized imitation. A probe action must be one the learner has never been taught and is not already doing in their own play; check the baseline list and the play notes before using it. Use each probe action only once as a "new" probe, then record it as practiced.
+9. **Naturalistic practice (reciprocal imitation training, Ingersoll & Schreibman, 2006).** Play on the floor with two of each toy, using toys the learner picks and changing them often. Build it up in phases (2 weeks each in the study):
    - **Phase 1:** only copy the learner's own actions, gestures and sounds, and narrate what you're both doing ("Push, push!").
    - **Phase 2:** keep copying, but about once a minute model an action the learner already knows, using the same toy they're holding. Pair it with a short phrase, and model it up to three times.
    - **Phase 3:** add new actions with the same toy.
@@ -106,27 +103,27 @@ The learner will copy an adult's actions with objects and body movements within 
 ## Prompting strategy
 
 Young et al. (1994) used no physical prompts: if the learner did not copy within 6 s, the adult simply went on to the next model, and reinforcement alone built imitation. For one child who copied little, the adult first gave two easy, known instructions (e.g., "Clap hands", "Say hi") and praised them before each model, which helped (a "high-probability" sequence).
-For learners who do not start copying this way, a prompt plan is a common next step ⚑:
+For learners who do not start copying this way, a prompt plan is a common next step:
 - Full physical guidance → partial physical (e.g., at the elbow) → independent, only if the learner accepts touch; stop if they pull away.
 - **Prompt-delay steps (Miller et al., 2015):** 0-s full physical → 2-s delay to full physical → 0-s partial physical (two fingers under the forearm, guiding halfway), then full physical after 2 s if needed → 2-s delay to full physical. Move on after 2 sessions in a row at 90% or more. A second adult behind the learner gives the physical prompts, so the model and the prompt come from different people.
-- **Mirror option for body movements the learner can't see (Miller et al., 2015) ⚑:** seat the learner facing a large mirror, with the adult behind and to one side. Get eye contact in the mirror, then model. This roughly halved sessions to mastery for one 2-year-old, and the movements held without the mirror. Use 10-trial sessions mixing two movements, with the same movement no more than twice in a row. Mastery was 3 sessions in a row at 90% or more independent.
-- In naturalistic play, model up to three times before guiding the action physically (Ingersoll & Schreibman, 2006) ⚑.
-Fade prompts as soon as the learner responds correctly across consecutive trials ⚑. Note the prompt level on every trial.
+- **Mirror option for body movements the learner can't see (Miller et al., 2015):** seat the learner facing a large mirror, with the adult behind and to one side. Get eye contact in the mirror, then model. This roughly halved sessions to mastery for one 2-year-old, and the movements held without the mirror. Use 10-trial sessions mixing two movements, with the same movement no more than twice in a row. Mastery was 3 sessions in a row at 90% or more independent.
+- In naturalistic play, model up to three times before guiding the action physically (Ingersoll & Schreibman, 2006).
+Fade prompts as soon as the learner responds correctly across consecutive trials. Note the prompt level on every trial.
 
 ## Error correction
 
 1. Simplest option (Young et al., 1994): give no feedback and move on to the next model.
-2. Common alternative ⚑: after an incorrect response or no response, model the action again and immediately give a prompt to the correct action.
+2. Common alternative: after an incorrect response or no response, model the action again and immediately give a prompt to the correct action.
 3. Present a transfer trial (same model, no prompt).
 4. Move on with a mixed trial; return to the missed action later.
-5. In play, keep corrections brief and return to following the learner's lead ⚑.
+5. In play, keep corrections brief and return to following the learner's lead.
 
 ## Reinforcement
 
 - Praise plus a small edible, sip of a drink, or physical fun (pat, tickle, hug) within about 2 s of a correct imitation in structured trials (Young et al., 1994).
 - In play, natural reinforcement (continuing the fun activity, the adult's excitement, the toy's effect).
-- Richer reinforcement for independent than for prompted imitation ⚑.
-- Thin to intermittent reinforcement once imitation is accurate; leave new-action probes unreinforced ⚑.
+- Richer reinforcement for independent than for prompted imitation.
+- Thin to intermittent reinforcement once imitation is accurate; leave new-action probes unreinforced.
 
 ## Generalization
 
@@ -185,5 +182,5 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Young et al. (1994) full text read 2026-12-08 (open access on PMC, PMC1297853, scanned PDF):** attending routine, 6-s wait, match scoring, session structure, unreinforced probes and the no-prompt approach now come from it. Ingersoll & Schreibman (2006) full text read 2026-12-08 via ProQuest. The reciprocal imitation phases, model rate, three-model rule and physical prompt now come from it. **Added for the reviewing BCBA's OK:** Miller et al. (2015, JABA), read in full 2026-12-08 via the publisher. It supplies the prompt-delay steps and the mirror option. It is a single-child study. The prompt hierarchy and object-before-motor ordering are from common practice.
-- Vineland tag: Gross Motor is approximate; imitation is not a Vineland subdomain. Consider dropping the Vineland tag.
+- Vineland tag: dropped at review (Gross Motor was only approximate; imitation is not a Vineland subdomain).
 - Domain fit: imitation sits in Academic > Copying actions per the goal list, though it is often thought of as an early learning skill.

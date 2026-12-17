@@ -18,24 +18,24 @@ summary: Teaches the learner to follow a photo or picture activity schedule to m
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Completes at least a few play activities or simple tasks with help
-- Matches pictures to objects (helpful) ⚑
+- Matches pictures to objects (helpful)
 - Turns pages in a book or swipes on a tablet
 materials:
 - Activity schedule (a small binder with one photo per page, or a tablet app)
 - Photos of each activity and its materials
 - Activity materials stored in labeled bins or shelves that match the photos
-- Timer, if some activities have a set length ⚑
+- Timer, if some activities have a set length
 - Data sheet (on-task and on-schedule, prompts per step), pen or app
 - Reinforcers identified by a recent preference assessment, including one shown at the end of the schedule
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: on task and on the correct schedule page in at least 80% of observed intervals across 5 consecutive sessions with no adult nearby (the teaching-phase end point in MacDuff et al., 1993), then again with the photos reordered and with new photos."
+masteryCriteria: "Set by the supervising BCBA for each learner: on task and on the correct schedule page in at least 80% of observed intervals across 5 consecutive sessions with no adult nearby (the teaching-phase end point in MacDuff et al., 1993), then again with the photos reordered and with new photos."
 targets:
 - Opens the schedule and looks at the first photo
 - Gets the matching materials
 - Completes the activity (e.g., puzzle, shape sorter, coloring page, Lego model)
 - Puts materials away
 - Turns to the next page and repeats
-- Completes a 3-activity schedule, then 5, then 7 or more ⚑
-- Plays for longer periods (e.g., 5, 10, 15+ minutes) ⚑
+- Completes a 3-activity schedule, then 5, then 7 or more
+- Plays for longer periods (e.g., 5, 10, 15+ minutes)
 sources:
 - authors: MacDuff, G. S., Krantz, P. J., & McClannahan, L. E.
   year: 1993
@@ -84,41 +84,41 @@ The learner will use an activity schedule to move through several play or leisur
 
 ## Teaching procedure
 
-1. **Choose activities** the learner can already finish with some help and that have a clear end (puzzles, shape sorters, simple crafts) ⚑. Put a preferred activity or item at the end of the schedule.
+1. **Choose activities** the learner can already finish with some help and that have a clear end (puzzles, shape sorters, simple crafts). Put a preferred activity or item at the end of the schedule.
 2. **Build the schedule.** One photo per page, in a binder or app. MacDuff et al. (1993) used six photos, each in the middle of its own page in a plastic sleeve, showing the materials on a plain background (e.g., a snack shown as a plate with two cookies). Store materials where the learner can get them, including in other rooms. Define what "finished" means for each activity (e.g., all puzzle pieces placed, all worksheet items done).
 3. **Baseline.** Give one general instruction ("Please find something to do") with the schedule present, then give no more prompts. Record on-task behavior and whether the learner is on the right page.
-4. **Orient first, then use the least help that works** ⚑. Before teaching, go through the schedule with the learner where they can see you, and agree how they can ask for help or a break (word, sign, card, device). Then give the general instruction and wait about 10 s. If the learner does not start, point to the schedule, then model the step. If more help is needed and the learner accepts touch, guide gently; stop if they pull away. MacDuff et al. (1993) used silent graduated guidance from behind from the start, guiding by the hands through each step: get the binder, open it, point to the photo, get the materials, do the activity to its end, put things away, turn the page. Give no spoken prompts, gestures or praise during the chain ⚑. MacDuff et al. stopped guiding during an activity only when it was finished, or when time ran out.
-   **Choosing to finish or change is not losing their place** ⚑. If the learner clearly chooses to stop an activity early, skip it, or swap it for another (says or signs "done", "no", "change", puts it away and turns the page, or picks another choice), honor it and record "chose to change". Record "off schedule" only when the learner has lost their place (wandering, on the wrong page, stuck between steps). Tell the BCBA if an activity is often changed; it may need replacing.
+4. **Orient first, then use the least help that works**. Before teaching, go through the schedule with the learner where they can see you, and agree how they can ask for help or a break (word, sign, card, device). Then give the general instruction and wait about 10 s. If the learner does not start, point to the schedule, then model the step. If more help is needed and the learner accepts touch, guide gently; stop if they pull away. MacDuff et al. (1993) used silent graduated guidance from behind from the start, guiding by the hands through each step: get the binder, open it, point to the photo, get the materials, do the activity to its end, put things away, turn the page. Give no spoken prompts or praise during the chain; after the first point to the schedule, help only by modeling or guiding. MacDuff et al. stopped guiding during an activity only when it was finished, or when time ran out.
+   **Choosing to finish or change is not losing their place**. If the learner clearly chooses to stop an activity early, skip it, or swap it for another (says or signs "done", "no", "change", puts it away and turns the page, or picks another choice), honor it and record "chose to change". Record "off schedule" only when the learner has lost their place (wandering, on the wrong page, stuck between steps). Tell the BCBA if an activity is often changed; it may need replacing.
 5. **Fade physical guidance** as fast as the learner allows: full guidance → lighter guidance → moving the hand contact up the arm (spatial fading) → shadowing (hands close but not touching). Return to guidance if the learner goes off task or stops for a long time.
 6. **Fade adult presence.** Once the learner stays on task with shadowing, step back gradually and finally leave the room. In MacDuff et al. (1993) the adult had faded completely within each setting (living room, then bedrooms).
 7. **Reorder and replace photos** once the learner is independent, so they follow the schedule rather than memorizing the order.
 8. **Lengthen the schedule** and the time spent on each activity in steps.
-9. **Tablet version (Brodhead et al., 2018) ⚑.** For a learner who uses a tablet, the schedule can be pages in a slides app, one picture per page. Each step is:
+9. **Tablet version (Brodhead et al., 2018).** For a learner who uses a tablet, the schedule can be pages in a slides app, one picture per page. Each step is:
    - Open the schedule.
    - Look at the next picture.
    - Start a short timer (2 minutes in the study).
    - Open and use the pictured app until the timer ends.
    - Close it and return to the schedule.
 
-   Put a favorite app (e.g., videos) last. Vary the order of the leisure apps in the schedule between sessions (Brodhead et al., 2018, also shuffled icon positions every session). **Never move the learner's communication app or its vocabulary** ⚑: if the learner uses the same tablet to communicate, keep the communication app in one fixed, easy-to-reach spot on the home screen (or the dock), keep its pages and words where they always are, and let the learner open it at any point in the schedule. Only leisure choices are varied. Before starting, pre-teach two skills to 80% over 2 sessions: opening the app that matches a picture, and closing an app when the timer sounds. Then teach the whole chain with physical guidance.
+   Put a favorite app (e.g., videos) last. Vary the order of the leisure apps in the schedule between sessions (Brodhead et al., 2018, also shuffled icon positions every session). **Never move the learner's communication app or its vocabulary**: if the learner uses the same tablet to communicate, keep the communication app in one fixed, easy-to-reach spot on the home screen (or the dock), keep its pages and words where they always are, and let the learner open it at any point in the schedule. Only leisure choices are varied. Before starting, pre-teach two skills to 80% over 2 sessions: opening the app that matches a picture, and closing an app when the timer sounds. Then teach the whole chain as in step 4, guiding physically only if the learner accepts touch.
 
 ## Prompting strategy
 
 - Graduated guidance from behind, faded to spatial fading, shadowing, then distance, then no adult nearby (MacDuff et al., 1993).
-- No spoken prompts, questions or gestures during the schedule, so the photos (not the adult) guide behavior. In MacDuff et al. (1993) the only words were the one general instruction at the start ⚑.
+- No spoken prompts or questions during the schedule, so the photos (not the adult) guide behavior. In MacDuff et al. (1993) the only words were the one general instruction at the start.
 - Record which steps needed prompts so fading can focus on those steps.
 
 ## Error correction
 
 1. If the learner stops, skips a page, or picks the wrong materials, step in from behind with the least physical guidance needed to get back on track. Brodhead et al. (2018) guided the learner back one step, guided that step and the next one, then let go so the learner could try alone.
-2. Do not add verbal corrections ⚑.
-3. If one step is missed often, give more guidance for that step and fade more slowly ⚑.
+2. Do not add verbal corrections.
+3. If one step is missed often, give more guidance for that step and fade more slowly.
 
 ## Reinforcement
 
 - Place preferred activities in the schedule itself. Brodhead et al. (2018) also gave no praise or rewards from the adult, only a favorite video app at the end. MacDuff et al. (1993) put a snack, a favorite game and TV in the second half of each schedule and gave no other rewards from the adult.
-- Optional ⚑: early on, add brief reinforcement within the schedule (e.g., a small treat after a page) and fade it out.
-- Give praise after the learner finishes, not during, to avoid adult attention becoming a prompt ⚑.
+- Optional: early on, add brief reinforcement within the schedule (e.g., a small treat after a page) and fade it out.
+- Give praise after the learner finishes, not during, to avoid adult attention becoming a prompt.
 - Thin end-of-schedule reinforcement as the schedule becomes routine.
 
 ## Generalization
@@ -126,8 +126,8 @@ The learner will use an activity schedule to move through several play or leisur
 - New activity order (shuffle the photos); MacDuff et al. (1993) moved four of six photos and performance held
 - New activities and new photos (two of six swapped for new leisure activities in that study)
 - Different settings (home, classroom, after-school program)
-- Written word schedules or checklists for learners who read ⚑
-- Tablet schedules and new apps (Brodhead et al., 2018). In that study, performance dropped when the schedule was removed, and the schedule itself was never faded. Plan for fading separately ⚑
+- Written word schedules or checklists for learners who read
+- Tablet schedules and new apps (Brodhead et al., 2018). In that study, performance dropped when the schedule was removed, and the schedule itself was never faded. Plan for fading separately
 - Different adults setting up the schedule
 - {{default:maintenance-probes}}
 
