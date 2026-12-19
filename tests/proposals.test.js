@@ -24,13 +24,18 @@ function allText(dir) {
 }
 
 test("no build output contains proposed wording", () => {
-  const root = makeFixture(["greetings", "toothbrushing"]);
+  // Every program a proposal targets, plus one that only uses the shared defaults.
+  const targets = loadProposals(REPO).proposals.map((p) => p.target.program).filter(Boolean);
+  const root = makeFixture([...new Set(["greetings", ...targets])]);
   cpSync(join(REPO, "proposals"), join(root, "proposals"), { recursive: true });
   assert.equal(run(root, "build-site.js", ["--include-drafts", "--out", "site"]).code, 0);
+  assert.equal(run(root, "build-index.js", ["--include-drafts", "--out", "site/index-copy.json"]).code, 0);
   const text = allText(join(root, "site"));
   for (const p of loadProposals(REPO).proposals.filter((p) => p.status !== "applied")) {
-    const phrase = p.proposed.replace(/^- /, "").slice(0, 60);
-    assert.ok(!text.includes(phrase), `${p.id} leaked into the site`);
+    // The longest run of new words in the proposal must not appear anywhere in the build.
+    const added = wordDiff(p.original, p.proposed).filter(([op]) => op === "+").map(([, t]) => t.trim()).sort((a, b) => b.length - a.length)[0];
+    assert.ok(added && added.length > 12, p.id);
+    assert.ok(!text.includes(added), `${p.id} leaked into the site: "${added}"`);
   }
 });
 
