@@ -100,9 +100,10 @@ sources:
   population: "35 matrix-training articles (40 experiments)"
   summary: "A systematic review of 35 articles (40 experiments) that used matrix training, where some combinations in a grid are taught and the rest are tested. It describes who took part, what was taught, the results, maintenance and social validity, and finds that studies set up matrix training in many different ways. Summary from the published abstract. Cited for the overall body of matrix-training research, not as a test of this exact protocol."
 release: launch
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-19
+reviewedContentHash: "133ad8a25fd7f06b"
 version: "0.1"
 ---
 

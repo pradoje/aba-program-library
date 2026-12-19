@@ -83,9 +83,10 @@ sources:
   population: "51 tact-teaching studies (2000–2019) with 215 children with autism"
   summary: "A review of 51 studies (2000–2019, 215 children with autism) that taught children to name things they see, hear or feel. Of the studies whose data allowed an effect size, 87% showed a high or excellent effect. Few studies planned for generalization; the authors recommend teaching with many examples and everyday objects, and mixing structured and natural teaching. Cited for the overall body of naming research, not as a test of this exact protocol."
 release: launch
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-19
+reviewedContentHash: "1cdd56fe6bcea987"
 version: "0.1"
 ---
 
