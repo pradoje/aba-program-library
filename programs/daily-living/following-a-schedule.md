@@ -14,7 +14,7 @@ assessmentTags:
 - tool: Vineland-3
   domain: Daily Living Skills
   subdomain: Personal
-summary: "Teaches the learner to use a picture, photo or device schedule to move through a daily routine (such as getting ready in the morning or after-school chores and play) on their own, starting with the least help that works (pointing or modeling), using light hand guidance only if it is accepted and needed, with no spoken prompts, then fading the adult away. MacDuff et al. (1993) used guidance from behind; that is described in Sources."
+summary: "Teaches the learner to use a picture, photo or device schedule to move through a daily routine (such as getting ready in the morning or after-school chores and play) on their own, starting with the least help that works (pointing or modeling), using light hand guidance only if it is accepted and needed, with no spoken prompts, then fading the adult away."
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Matches a photo or picture to the real object or place
