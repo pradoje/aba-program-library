@@ -1007,6 +1007,7 @@ function methodsPage(programs) {
 
 <h2 class="group-header">Who reviews</h2>
 <div class="grouped-card">${reviewers}
+<p>The reviewer is a BCBA with clinical experience with children and adults across skill acquisition, functional communication, adaptive living skills and behavior reduction.</p>
 <p>A BCBA certification shows training and supervised experience in behavior analysis in general. It does not by itself show expertise in every skill area in this library, and you should weigh the review with that in mind.</p>
 <p class="fine">Certification can be verified in the BACB certificant registry.</p></div>
 
@@ -1039,12 +1040,20 @@ function methodsPage(programs) {
     "The protocol steps are not copied from any single paper. They describe common practice, and are checked against the papers that were read in full and against the reviews cited.",
   ])}</div>
 
+<h2 class="group-header">Use of AI tools</h2>
+<div class="grouped-card">${bulletList([
+    "AI-assisted tools were used while drafting the programs and during the literature review, for example to help find studies and write first drafts of protocols and summaries.",
+    "The maintaining BCBA personally reviews every program before it is published and takes responsibility for what is published.",
+    "AI-assisted content has its own limits, especially around accuracy and the interpretation of research. That is another reason independent review is wanted.",
+  ])}</div>
+
 <h2 class="group-header">Known limits</h2>
 <div class="grouped-card">${bulletList([
     "One reviewer, who also runs the library. No independent review yet.",
     "No formal appraisal of each study's quality, and no systematic search.",
     "Most cited studies are single-case experiments with a few participants each, often young autistic children, so results may not carry over to other learners.",
     "Some study details come from abstracts only, as marked.",
+    "AI-assisted tools were used in drafting and the literature review, so errors of accuracy or interpretation are possible even after review.",
     "Programs are general teaching guides. They are a starting point for a BCBA's own assessment and clinical judgment, not an individual treatment plan.",
     `Published so far: ${n.reviewed} reviewed programs. More are in review.`,
   ])}</div>
