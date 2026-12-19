@@ -1,0 +1,21 @@
+# Proposed patch for answering-wh-questions. Not published. See proposals/README.md.
+id: answering-wh-questions-vocal-scope
+title: "Answering WH Questions: label the spoken-only scope and point to a separately reviewed AAC version"
+kind: substantive
+target:
+  program: answering-wh-questions
+  section: Goal
+baseVersion: '0.2'
+original: "The learner will answer what, where, when, who, why and how questions about everyday things,\
+  \ out loud and without pictures, with different people."
+proposed: "The learner will answer what, where, when, who, why and how questions about everyday things,\
+  \ out loud and without pictures, with different people. This program is written for spoken answers.\
+  \ For a learner who answers by sign or AAC, the BCBA adapts it; access to the learner's own communication\
+  \ system is never removed, and the difference that matters is that no picture supplies the answer."
+rationale: "The goal is spoken-only. The brief asks to either label that scope clearly or offer reviewed\
+  \ alternatives. Labelling the scope now is the smaller change; a separately reviewed sign/AAC version\
+  \ can come later."
+basis: Clinical judgment.
+decisionNeeded: "Label the scope (this proposal), or ask for a separately reviewed sign/AAC adaptation\
+  \ as well?"
+status: proposed

@@ -1,0 +1,22 @@
+# Proposed patch for toothbrushing. Not published. See proposals/README.md.
+id: toothbrushing-criteria-alternatives
+title: "Toothbrushing (simplified): show both mastery rules as alternatives the BCBA picks"
+kind: substantive
+target:
+  program: toothbrushing
+  section: "When it's learned"
+baseVersion: '0.2'
+original: "Tell your BCBA when the learner does every step alone in 2 of 3 sessions in a row,"
+proposed: "Tell your BCBA when the learner does every step alone in 2 of 3 sessions in a row, or in 3\
+  \ sessions in a row if that is the rule your BCBA picked,"
+rationale: "The regular protocol gives two alternative criteria; the simplified version shows only one,\
+  \ so a technician could report mastery under a rule the BCBA did not choose."
+basis: "The program's own mastery criteria (Horner & Keilitz, 1975, or 100% for 3 sessions)."
+decisionNeeded: "Accept? Separately: should brushing quality (for example plaque or coverage checked by\
+  \ a caregiver or dental professional) be tracked apart from sequence independence? That needs qualified\
+  \ oral-health input and is not proposed here."
+flags:
+- program: toothbrushing
+  question: "Oral-health questions (brushing time, quality checks, fluoride) should go to a dental professional;\
+    \ no medical advice is proposed."
+status: proposed

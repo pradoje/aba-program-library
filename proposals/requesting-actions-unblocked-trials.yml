@@ -1,0 +1,20 @@
+# Proposed patch for requesting-actions. Not published. See proposals/README.md.
+id: requesting-actions-unblocked-trials
+title: "Requesting Actions: replace 'most trials where nothing is blocked' with a number the BCBA sets"
+kind: substantive
+target:
+  program: requesting-actions
+  section: masteryCriteria
+baseVersion: '0.1'
+original: "with no requests on most trials where nothing is blocked (Shillingsburg et al., 2013)"
+proposed: "and, on trials where nothing is blocked, requests on no more than a number of trials the BCBA\
+  \ writes in the learner's plan (for example, no more than 1 of 5; Shillingsburg et al., 2013 checked\
+  \ unblocked trials but this library has not confirmed the exact number they used)"
+rationale: "'Most' is not measurable. No approved number exists in the program, so the proposal leaves\
+  \ the number to the supervising BCBA and gives a labelled example."
+basis: "Clinical judgment; the study's exact unblocked-trial criterion was not confirmed from the full\
+  \ text."
+decisionNeeded: "Accept a BCBA-set number with '1 of 5' as a labelled example, or give the number you\
+  \ want as the library default? Also say whether an appropriate social request on an unblocked trial\
+  \ (for example asking to do it together) counts against the learner."
+status: proposed

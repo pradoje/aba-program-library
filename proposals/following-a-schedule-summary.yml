@@ -1,0 +1,19 @@
+# Proposed patch for following-a-schedule. Not published. See proposals/README.md.
+id: following-a-schedule-summary
+title: "Following a Schedule: make the summary match 'least help first'"
+kind: substantive
+target:
+  program: following-a-schedule
+  section: summary
+baseVersion: '0.2'
+original: "using graduated guidance from behind with no spoken prompts, then fading the adult away."
+proposed: "starting with the least help that works (pointing or modeling), using light hand guidance only\
+  \ if it is accepted and needed, with no spoken prompts, then fading the adult away. MacDuff et al. (1993)\
+  \ used guidance from behind; that is described in Sources."
+rationale: "The summary describes the 1993 study's graduated guidance as the method, but Teaching procedure\
+  \ step 5 and Prompting strategy now start with pointing or modeling and use guidance only if accepted.\
+  \ The card is the first thing a reader sees."
+basis: "The program's own Teaching procedure and Prompting strategy."
+decisionNeeded: "Accept? Also consider tracking time engaged, correct schedule location and independent\
+  \ transitions as three separate measures (not proposed as text yet)."
+status: proposed
