@@ -474,7 +474,7 @@ function aboutPage(programs, contentVersion) {
 
 <h2 class="group-header">How content is written</h2>
 <div class="grouped-card">${bulletList([
-    "Read [How programs are made](how-programs-are-made.html) for who reviews the programs, how the research was found and graded, how AI was used, and known limits.",
+    "Read [How programs are made](how-programs-are-made.html) for who reviews the programs, how the research was found and graded and known limits.",
     "Every protocol is an original, plain-language summary. No journal articles or passages are included on this site.",
     "Every source links to its DOI, PubMed or publisher page.",
     "Each study lists its design, number of participants, their ages and who took part. Most ABA studies are small single-case experiments; the library shows those details rather than giving a strength grade.",
