@@ -25,12 +25,12 @@ materials:
 - A 3 × 3 grid plan (3 colors × 3 shapes)
 - Preferred items for reinforcement
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: single colors and shapes, 3 correct probes in a row each; combinations, at least 8 of 9 correct for 2 consecutive sessions on taught cards, then at least 8 of 9 on 2 of 3 probe sessions for untaught grids (Frampton et al., 2019)."
+masteryCriteria: "Set by the supervising BCBA for each learner. Single colors and shapes, 3 correct probes in a row each; combinations, at least 8 of 9 correct for 2 consecutive sessions on taught cards, then at least 8 of 9 on 2 of 3 probe sessions for untaught grids (Frampton et al., 2019)."
 targets:
 - Colors (red, blue, yellow, green, orange, purple, then less common colors)
 - Shapes (circle, square, triangle, star, heart, rectangle)
 - Color + shape ("red triangle")
-- Color + object ("blue car") ⚑
+- Color + object ("blue car")
 sources:
 - authors: Frampton, S. E., Thompson, T. M., Bartlett, B. L., Hansen, B., & Shillingsburg, M. A.
   year: 2019
@@ -44,6 +44,11 @@ sources:
   pmcid: PMC6745564
   url: "https://pubmed.ncbi.nlm.nih.gov/31976237/"
   role: Primary study
+  design: single-case experimental design
+  participants: 6
+  ages: "not confirmed from the full text"
+  population: "autism"
+  evidenceNote: "Single-case design; the specific design was not confirmed from the full text."
   summary: Six children with autism who knew colors and shapes separately were taught only 3 color-shape combinations (the diagonal of a 3 × 3 grid), shown on cards with "What is it?". Training took about 4 sessions. Three children then named all untaught combinations in that grid and in two new grids; the other three needed a few booster sessions on the same 3 cards before they did.
 - authors: Bergmann, S., Van Den Elzen, G., Kodak, T., Niland, H., & Dawson, D.
   year: 2022
@@ -57,11 +62,48 @@ sources:
   pmcid: PMC9170853
   url: "https://pubmed.ncbi.nlm.nih.gov/35719426/"
   role: Primary study
+  design: single-case experimental design
+  participants: 3
+  ages: "not confirmed from the full text"
+  population: "autism"
+  evidenceNote: "Single-case design; the specific design was not confirmed from the full text."
   summary: Three boys with autism learned color + object names (uncommon colors such as olive or moss) or animal + action names. Teaching the single words and the combinations together in the same session led to the most untaught combinations for two of three boys; teaching single words first needed more rounds. Teaching used an immediate model, then a 5-s wait, with richer rewards for unprompted answers once the learner was 40% correct.
-release: backlog
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+- authors: Bak, M. S., Dueñas, A. D., Avendaño, S. M., Graham, A. C., & Stanley, T.
+  year: 2021
+  title: "Tact instruction for children with autism spectrum disorder: A review"
+  journal: Autism & Developmental Language Impairments
+  volume: "6"
+  pages: "2396941521999010"
+  doi: 10.1177/2396941521999010
+  pmid: "36381533"
+  pmcid: PMC9620673
+  url: "https://pubmed.ncbi.nlm.nih.gov/36381533/"
+  role: Review
+  design: systematic review or meta-analysis
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "51 tact-teaching studies (2000–2019) with 215 children with autism"
+  summary: "A review of 51 studies (2000–2019, 215 children with autism) that taught children to name things they see, hear or feel. Of the studies whose data allowed an effect size, 87% showed a high or excellent effect. Few studies planned for generalization; the authors recommend teaching with many examples and everyday objects, and mixing structured and natural teaching. Cited for the overall body of naming research, not as a test of this exact protocol."
+- authors: Kemmerer, A. R., Vladescu, J. C., Carrow, J. N., Sidener, T. M., & Deshais, M. A.
+  year: 2021
+  title: A systematic review of the matrix training literature
+  journal: Behavioral Interventions
+  volume: "36"
+  issue: "2"
+  pages: 473–495
+  doi: 10.1002/bin.1780
+  url: "https://onlinelibrary.wiley.com/doi/10.1002/bin.1780"
+  role: Review
+  design: systematic review or meta-analysis
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "35 matrix-training articles (40 experiments)"
+  summary: "A systematic review of 35 articles (40 experiments) that used matrix training, where some combinations in a grid are taught and the rest are tested. It describes who took part, what was taught, the results, maintenance and social validity, and finds that studies set up matrix training in many different ways. Summary from the published abstract. Cited for the overall body of matrix-training research, not as a test of this exact protocol."
+release: launch
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-19
+reviewedContentHash: "133ad8a25fd7f06b"
 version: "0.1"
 ---
 
@@ -71,6 +113,14 @@ version: "0.1"
 
 The learner will name colors and shapes of pictures and objects, and will name both together ("green circle", "red car") for combinations that were never directly taught, across materials, people and settings.
 
+**How this fits the research.** Teaching learners to name colors and shapes, and then both together, is common practice in ABA language programs, and matrix training is a common way to get untaught combinations. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 2 small single-case studies with 9 participants in total (children with autism). Both started with colors and shapes the children already knew. A review of 51 tact-teaching studies with 215 children with autism (Bak et al., 2021) found high or excellent effects for most naming procedures, and a systematic review of 35 matrix-training articles (Kemmerer et al., 2021) found the approach widely used but set up in many different ways.
+
+## When not to use this
+
+- The learner does not yet match colors and shapes (start with Matching) or name common objects (start with Naming Objects and Pictures).
+- The learner does not yet copy 2-word phrases: teach single colors and shapes only, and wait on combinations.
+- The learner keeps mixing up the same colors (for example red and green): ask the family about a vision or color-vision check before teaching those colors.
+
 ## Teaching procedure
 
 1. **Teach single colors and shapes first** (or alongside, see step 6). Show a solid color card or a black shape outline and ask "What is it?" Frampton et al. (2019) required 3 correct probes in a row for each before combinations.
@@ -79,9 +129,9 @@ The learner will name colors and shapes of pictures and objects, and will name b
 4. **Teach the diagonal.** 9-trial sessions: each diagonal card 3 times, mixed. Allow 3 s for an answer. Reinforce correct answers with praise and the chosen item.
 5. **Re-test all grids** with no prompts or feedback, and record each untaught cell separately. Untaught combinations may or may not appear for a given learner; this is something to test, not to assume. If the untaught cells are not yet correct, run booster sessions on the same diagonal and test again, or teach those cells directly (Frampton et al., 2019).
    **Vary the examples.** Use different sizes, materials and shades of each color and shape (a light and a dark blue, a big and a small triangle, a paper and a wooden one), so the learner names the feature, not one card.
-   **Decide what "What is it?" asks for, before scoring** ⚑. "What is it?" is a general question; "Triangle", "Red" and "Red triangle" are all true answers. On single-feature cards, any correct name counts. In the combination phase, either ask a question that asks for both ("What color and shape?" or "Tell me about it") or count a single correct feature as partially correct (record it as "partial", not as wrong). Write the rule on the data sheet so every adult scores the same way.
-6. **If the learner struggles to combine,** try teaching the single words and the combinations in the same session: ask for the color, then the object, then both ("What color?" → "What is it?" → "What is it?" for the whole) (Bergmann et al., 2022 "simultaneous" arrangement) ⚑.
-7. **Move to objects** (colored blocks, cars, cups) and to everyday colors ("Your shirt is ___") ⚑.
+   **Decide what "What is it?" asks for, before scoring**. "What is it?" is a general question; "Triangle", "Red" and "Red triangle" are all true answers. On single-feature cards, any correct name counts. In the combination phase, either ask a question that asks for both ("What color and shape?" or "Tell me about it") or count a single correct feature as partially correct (record it as "partial", not as wrong). Write the rule on the data sheet so every adult scores the same way.
+6. **If the learner struggles to combine,** try teaching the single words and the combinations in the same session: ask for the color, then the object, then both ("What color?" → "What is it?" → "What is it?" for the whole) (Bergmann et al., 2022 "simultaneous" arrangement).
+7. **Move to objects** (colored blocks, cars, cups) and to everyday colors ("Your shirt is ___").
 
 ## Prompting strategy
 
@@ -97,18 +147,23 @@ Frampton et al. (2019):
 3. If correct, give an easy known task, then ask a third time (spaced trial).
 4. Praise only for the copy and check trial; praise and the preferred item for a correct spaced trial. If an error happens in the sequence, model once more and end the trial with no reward.
 
+## Assent and stopping
+
+{{default:assent-core}}
+- If the learner keeps mixing up the same colors, pause those colors and tell the BCBA. It may be a color-vision difference, not an error to correct.
+
 ## Reinforcement
 
 - Praise plus access to a preferred item, chosen by the learner at the start of each session.
 - Once correct unprompted answers reach about 40%, give the item only for unprompted answers and praise for prompted ones (Bergmann et al., 2022).
-- After mastery, thin to about every other correct answer before testing (Bergmann et al., 2022) ⚑.
+- After mastery, thin to about every other correct answer before testing (Bergmann et al., 2022).
 
 ## Generalization
 
 - Untaught combinations and new grids (both studies)
 - Real objects, clothing, toys and books
-- New people and settings; telehealth sessions also worked in a later replication (Osos et al., 2024, not read) ⚑
-- Maintenance probes at intervals the BCBA sets ⚑
+- New people and settings
+- {{default:maintenance-probes}}
 
 ## Simplified protocol
 
@@ -119,7 +174,7 @@ The learner names colors and shapes, and both together ("red triangle", "blue ca
 ### Get ready
 
 - Solid color cards, shape outline cards, and color-shape cards (or colored objects)
-- Your BCBA's 3 × 3 grid: which cards to teach and which to test ⚑
+- Your BCBA's 3 × 3 grid: which cards to teach and which to test
 - Preferred items (learner picks at the start), data sheet
 
 ### Steps
@@ -130,8 +185,8 @@ The learner names colors and shapes, and both together ("red triangle", "blue ca
 4. Right answer ("Red triangle"): praise and give the preferred item. If they name only one part ("Triangle") and you asked "What is it?", write "partial", not wrong, and ask "What color?"
 5. Test all the cards with no help and no feedback. Mark each untaught card right or not yet; they may or may not come on their own. If they aren't right yet, your BCBA will add practice or teach them directly.
 6. Use different shades, sizes and materials (light and dark blue, big and small triangles).
-7. If combining is hard, ask in a row: "What color?", "What is it?", then "What is it?" for the whole. ⚑
-8. Later, use objects and everyday colors ("Your shirt is ___"). ⚑
+7. If combining is hard, ask in a row: "What color?", "What is it?", then "What is it?" for the whole.
+8. Later, use objects and everyday colors ("Your shirt is ___").
 
 ### If they get it wrong or don't respond
 
@@ -141,6 +196,11 @@ The learner names colors and shapes, and both together ("red triangle", "blue ca
 4. Praise only for steps 1–2. Praise plus the item if the third try is right.
 5. Any mistake in this sequence: say it once more and move on with no reward.
 
+### When to stop and tell your BCBA
+
+{{default:stop-core-simplified}}
+- If they keep mixing up the same colors (like red and green), stop practicing those and tell your BCBA. It may be how they see color.
+
 ### Rewards
 
 - Praise plus the item they picked
@@ -148,13 +208,13 @@ The learner names colors and shapes, and both together ("red triangle", "blue ca
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when taught cards are 8 of 9 right for 2 sessions and untaught cards are mostly right too.
+Your BCBA sets the exact rule. Tell your BCBA when taught cards are 8 of 9 right for 2 sessions and untaught cards are mostly right too.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - Neither study taught first colors from scratch; both started with known colors/shapes. Teaching a first color list uses the general naming procedure in Naming Objects and Pictures.
-- Osos et al. (2024, AVB, PMC11926282, telehealth color-shape matrix) not read; mentioned only as a candidate.
+- **Added 2026-12-19:** evidence details for each source; the "How this fits the research" note; two reviews, Bak et al. (2021, tact teaching, full text read on PMC) and Kemmerer et al. (2021, matrix training, summary from the published abstract, details checked on Crossref). Ages and designs that could not be re-checked use the "not confirmed from the full text" wording. The unread telehealth study (Osos et al., 2024) is no longer mentioned. The reviewing BCBA accepted every flagged line as written on 2026-12-19.
