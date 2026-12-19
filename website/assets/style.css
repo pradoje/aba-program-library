@@ -822,3 +822,6 @@ main p a, main .bullets a { text-decoration: underline; text-decoration-thicknes
 /* The paste sheet scrolls as a whole once the preview grows. */
 #paste { overflow-y: auto; }
 #paste-preview:empty { display: none; }
+.copy-fallback { width: 100%; min-height: 6rem; margin-top: 0.5rem; font: inherit; }
+.steps-list { margin: 0; padding-left: 1.4rem; }
+.steps-list li { margin: 0.4rem 0; }

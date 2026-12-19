@@ -237,6 +237,11 @@
 
   // ---------- About: For BCBAs switch ----------
   function setupTagsSwitch() {
+    var compact = document.getElementById("compact-setting");
+    if (compact) {
+      compact.checked = store.get("aba.compact", "0") === "1";
+      compact.addEventListener("change", function () { store.set("aba.compact", compact.checked ? "1" : "0"); });
+    }
     var sw = document.getElementById("show-tags");
     if (!sw) return;
     sw.checked = store.get("aba.showTags", "0") === "1";
@@ -262,12 +267,27 @@
       var copy = e.target.closest("[data-copy]");
       if (copy) {
         var text = copy.dataset.copy;
-        var done = function () {
-          var span = copy.querySelector("span");
-          span.textContent = "Copied";
-          setTimeout(function () { span.textContent = "Copy citation"; }, 1800);
+        var span = copy.querySelector("span");
+        var original = copy.dataset.copyLabel || "Copy citation";
+        var say = function (t) {
+          span.textContent = t;
+          setTimeout(function () { span.textContent = original; }, 2200);
         };
-        if (navigator.clipboard) navigator.clipboard.writeText(text).then(done, function () {});
+        // Clipboard can be unavailable (older browsers, insecure pages): fall back to a prompt-free
+        // selection the user can copy by hand.
+        var fallback = function () {
+          var ta = document.createElement("textarea");
+          ta.value = text;
+          ta.setAttribute("readonly", "");
+          ta.className = "copy-fallback";
+          copy.insertAdjacentElement("afterend", ta);
+          ta.select();
+          var ok = false;
+          try { ok = document.execCommand("copy"); } catch (err) {}
+          if (ok) { ta.remove(); say("Copied"); } else say("Select the text and copy it");
+        };
+        if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(function () { say("Copied"); }, fallback);
+        else fallback();
         return;
       }
       // Print or save as PDF: the regular protocol or the simplified one for behavior technicians.
@@ -357,6 +377,17 @@
           "&body=" + encodeURIComponent(body.replace(/\*\*/g, "").replace(/_/g, ""));
       var link = document.getElementById("request-link");
       link.href = url;
+      var copyBtn = document.getElementById("request-copy");
+      var copyText = document.getElementById("request-copy-text");
+      if (copyBtn && copyText) {
+        copyText.value = "Subject: New program: " + name + "\n\n" + body.replace(/\*\*/g, "").replace(/_/g, "");
+        copyBtn.onclick = function () {
+          var done = function () { copyBtn.textContent = "Copied"; };
+          var manual = function () { copyText.hidden = false; copyText.select(); copyBtn.textContent = "Select the text below and copy it"; };
+          if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(copyText.value).then(done, manual);
+          else manual();
+        };
+      }
       document.getElementById("request-fallback").hidden = false;
       if (form.dataset.repo) { try { window.open(url, "_blank", "noopener"); } catch (err) {} }
       else window.location.href = url;

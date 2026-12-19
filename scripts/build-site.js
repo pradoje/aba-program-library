@@ -59,7 +59,7 @@ if (ANALYTICS_SRC && !/^\/[\w./-]+\.js$/.test(ANALYTICS_SRC)) {
 }
 // Shown in link previews (square, so the "summary" card). A wide 1200x630 image can replace it later.
 const SOCIAL_IMAGE = "assets/social-icon.png";
-const PRIVACY_UPDATED = "2026-12-15";
+const PRIVACY_UPDATED = "2026-12-19";
 
 // Planned subsections per domain, shown as "Coming: …" on Browse.
 // Keep in sync with ios/ProgramKit/Sources/ProgramKit/BrowseGroups.swift (from content-drafts/goal-list.md).
@@ -380,7 +380,7 @@ ${body}
 </main>
 <footer class="site-footer">
   <p class="footer-disclaimer">${ICON.shield}Run under the supervision of a BCBA.</p>
-  <p>Content <a href="${base}license-content.html">CC BY 4.0</a> · Code <a href="${base}license-code.html">MIT</a> · <a href="${base}how-programs-are-made.html">How programs are made</a> · <a href="${base}privacy.html">Privacy and terms</a>${REPO_URL ? ` · <a href="${REPO_URL}">Contribute on GitHub</a>` : ""}${DONATE_URL ? ` · <a href="${esc(DONATE_URL)}" rel="noopener">Support the library</a>` : ""}</p>
+  <p>Content <a href="${base}license-content.html">CC BY 4.0</a> · Code <a href="${base}license-code.html">MIT</a> · <a href="${base}how-programs-are-made.html">How programs are made</a> · <a href="${base}contribute.html">Contribute</a> · <a href="${base}privacy.html">Privacy and terms</a>${REPO_URL ? ` · <a href="${REPO_URL}">Contribute on GitHub</a>` : ""}${DONATE_URL ? ` · <a href="${esc(DONATE_URL)}" rel="noopener">Support the library</a>` : ""}</p>
 </footer>
 </body>
 </html>
@@ -534,6 +534,9 @@ function aboutPage(programs, contentVersion) {
   const body = `
 <div class="grouped-card accent-row">${ICON.shield}<strong>Run under the supervision of a BCBA.</strong></div>
 
+<h2 class="group-header">Why this library exists</h2>
+<div class="grouped-card"><p>I'm Juan Prado, a Board Certified Behavior Analyst. I started ABA Program Library because clinicians often spend hours rebuilding programs that colleagues have already developed. My goal is to make those ideas easier to share, check against the research, and improve together.</p></div>
+
 <h2 class="group-header">Who this library is for</h2>
 <div class="grouped-card"><p>Behavior analysts (BCBAs and BCaBAs), the behavior technicians they supervise, and caregivers working with a BCBA. Each program has a regular protocol for supervisors and a plain-language simplified protocol for technicians. It is not a self-guided treatment plan.</p></div>
 
@@ -556,24 +559,30 @@ function aboutPage(programs, contentVersion) {
 <div class="grouped-card">${REVIEWERS.length ? bulletList(REVIEWERS.map(reviewerWithCertification)) : "<p>No reviewers listed yet.</p>"}
 <p class="fine">Certification can be verified in the BACB certificant registry.</p></div>
 
-<h2 class="group-header">For BCBAs</h2>
+<h2 class="group-header" id="display-settings">Display settings</h2>
 <div class="grouped-card">
   <label class="toggle-row">
     <span><span class="toggle-title">Show assessment tags</span>
     <span class="toggle-sub">Adds VB-MAPP area and level and Vineland-3 subdomain to each protocol</span></span>
     <input type="checkbox" class="switch" id="show-tags" role="switch">
   </label>
+  <label class="toggle-row">
+    <span><span class="toggle-title">Compact program list</span>
+    <span class="toggle-sub">Shows each search result as its title and area only</span></span>
+    <input type="checkbox" class="switch" id="compact-setting" role="switch">
+  </label>
 </div>
+<p class="group-footer">Settings are kept only in this browser. Assessment tags are approximate matches made by hand, for orientation only; no assessment items or wording are used.</p>
 <p class="group-footer">VB-MAPP and Vineland are trademarks of their respective owners. This site is not affiliated with or endorsed by them.</p>
 
 <h2 class="group-header">Contribute</h2>
-<div class="grouped-card">${bulletList(contributeLines())}</div>
+<div class="grouped-card">${bulletList([...contributeLines(), "Ways to help, how contributions are reviewed, and how reviewers can join: [Contribute](contribute.html)."])}</div>
 
 ${DONATE_URL ? `<h2 class="group-header">Support the library</h2>
 <div class="grouped-card"><p>The library is free and open source, and it will stay that way. If it helps your work, you can <a href="${esc(DONATE_URL)}" rel="noopener">buy us a coffee</a>. Donations are optional and don't change what you can use.</p></div>
 
 ` : ""}<h2 class="group-header">How to credit this library</h2>
-<div class="grouped-card"><p>${esc(CREDIT_TEXT)}</p></div>
+<div class="grouped-card"><p>${esc(CREDIT_TEXT)}</p><p>Each program has a <strong>Copy attribution</strong> button that writes this for you. See the <a href="license-content.html">content licence</a> for the formal terms.</p></div>
 
 <h2 class="group-header">Licences</h2>
 <div class="grouped-card">${bulletList([
@@ -620,12 +629,30 @@ function contactLine() {
 /// public, otherwise an email; null when neither is set up.
 function correctionHref(p) {
   if (REPO_URL) return `${REPO_URL}/issues/new?template=correction.md&title=${encodeURIComponent(`Correction: ${p.title}`)}`;
-  if (CONTACT_EMAIL) return mailto(CONTACT_EMAIL, `Correction: ${p.title} (version ${p.version})`, "What is wrong, and where in the protocol? Please don't include client details.\n\n");
+  if (CONTACT_EMAIL) {
+    const url = SITE_URL ? `${SITE_URL}/programs/${p.slug}.html` : `programs/${p.slug}.html`;
+    return mailto(CONTACT_EMAIL, `Correction: ${p.title} (version ${p.version})`,
+      `Program: ${p.title}\nProgram ID: ${p.id}\nVersion: ${p.version}\nPage: ${url}\n\nWhat is wrong, and where (Protocol, Simplified or Sources)?\n\n\nA correction and a summary of it may be published with the program's history. Please don't include anything that could identify a client.\n`);
+  }
   return null;
 }
 
+/// Short, plain-language help above the full CC BY 4.0 text. The licence text below it is the
+/// formal terms; this is the library's recommended way to give credit.
+function attributionHelper() {
+  return `<h2 class="group-header">Using a program: how to give credit</h2>
+<div class="grouped-card">${bulletList([
+    "You may copy, share and adapt any program, also commercially, as long as you give credit, link to the licence and say whether you changed it.",
+    "Easiest: use **Copy attribution** on the program's page. It writes the program's title, version, web address, credit and licence link, and leaves a place to describe your changes.",
+    "Example: \"Handwashing\" (version 0.2), ABA Program Library contributors, https://www.abaprogramlibrary.com/programs/handwashing.html. Licensed under CC BY 4.0. Changes: shortened the task analysis to 8 steps.",
+    "We also ask (this is our recommendation, not a licence term) that you keep the line \"Run under the supervision of a BCBA.\"",
+    "The full licence text below is the formal terms. If anything here differs from it, the licence text applies.",
+  ])}</div>
+<h2 class="group-header">Full licence text</h2>`;
+}
+
 /// The licence texts, served as pages so the site never has to link to the repository for them.
-function licensePage(file, title, path) {
+function licensePage(file, title, path, intro = "") {
   const text = licenseText(ROOT, file);
   return page({
     path,
@@ -633,7 +660,7 @@ function licensePage(file, title, path) {
     description: `${title} for the ABA Program Library.`,
     largeTitle: title,
     kind: "license",
-    body: `<div class="card license"><pre class="license-text">${esc(text)}</pre></div>`,
+    body: `${intro}<div class="card license"><pre class="license-text">${esc(text)}</pre></div>`,
   });
 }
 
@@ -643,6 +670,9 @@ function requestPage() {
 <p class="lead">Is there a skill you'd like a program for? Tell us what learners need, and a BCBA will consider it for the library.</p>
 
 ${REPO_URL || CONTACT_EMAIL ? `<form class="grouped-form" id="request-form" ${REPO_URL ? `data-repo="${esc(REPO_URL)}"` : `data-email="${esc(CONTACT_EMAIL)}"`} novalidate>
+  ${REPO_URL
+    ? `<div class="privacy" role="note">${ICON.shield}<p><strong>Requests are public.</strong> They are posted on GitHub where anyone can read them. Don't include names, photos or any details that could identify a learner or family.</p></div>`
+    : `<div class="privacy" role="note">${ICON.shield}<p><strong>Requests go to the library's maintainers by email.</strong> Don't include names, photos or any details that could identify a learner or family.</p></div>`}
   <h2 class="group-header">The program</h2>
   <div class="grouped-card fields">
     <label class="field"><span>Skill or goal <em class="req">required</em></span>
@@ -663,13 +693,14 @@ ${REPO_URL || CONTACT_EMAIL ? `<form class="grouped-form" id="request-form" ${RE
       <textarea name="other" rows="3" maxlength="2000"></textarea></label>
   </div>
 
-  ${REPO_URL
-    ? `<div class="privacy" role="note">${ICON.shield}<p><strong>Requests are public.</strong> They are posted on GitHub where anyone can read them. Don't include names, photos or any details that could identify a learner or family.</p></div>`
-    : `<div class="privacy" role="note">${ICON.shield}<p><strong>Requests go to the library's maintainers by email.</strong> Don't include names, photos or any details that could identify a learner or family.</p></div>`}
-
   <p class="form-error" id="request-error" role="alert" hidden></p>
   <button type="submit" class="primary-button">${REPO_URL ? "Continue on GitHub" : "Continue in your email app"}</button>
-  <p class="center" id="request-fallback" hidden><a id="request-link" href="#" target="_blank" rel="noopener">${REPO_URL ? "GitHub didn't open? Open your request ›" : "Email didn't open? Open your request ›"}</a></p>
+  <div class="center" id="request-fallback" hidden>
+    <p id="request-status" role="status">${REPO_URL ? "Your request opened on GitHub. It is posted only when you submit it there." : "Your email app should have opened with the request. We receive it only when you press Send there."}</p>
+    <p><a id="request-link" href="#" target="_blank" rel="noopener">${REPO_URL ? "GitHub didn't open? Open your request ›" : "Email didn't open? Open your request ›"}</a></p>
+    ${CONTACT_EMAIL ? `<p>No email app? <button type="button" class="link-button" id="request-copy">Copy the request</button> and send it from any email to ${esc(CONTACT_EMAIL)}.</p>
+    <textarea id="request-copy-text" class="copy-fallback" readonly hidden aria-label="Request text to copy"></textarea>` : ""}
+  </div>
   <p class="fine center">${REPO_URL ? "Opens a pre-filled request on GitHub. You'll need a free GitHub account to send it." : `Opens a pre-filled email to ${esc(CONTACT_EMAIL)}.`}</p>
 </form>` : `<div class="grouped-card"><p>Requests open soon. A contact address will be listed here.</p></div>`}
 
@@ -903,6 +934,14 @@ ${searchDataScript(programs)}
   });
 }
 
+/// Attribution for one program, for the Copy attribution button: title, version, canonical URL,
+/// credit, licence link and an editable change statement. This is the library's recommended
+/// wording; the formal terms are the CC BY 4.0 licence itself.
+function attributionText(p) {
+  const url = SITE_URL ? `${SITE_URL}/programs/${p.slug}.html` : `programs/${p.slug}.html`;
+  return `"${p.title}" (version ${p.version}), ABA Program Library contributors, ${url}. Licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: [describe what you changed, or write "none"]. Run under the supervision of a BCBA.`;
+}
+
 function programPage(p) {
   const base = "../";
   // GitHub links only while the repository is public; corrections go by email otherwise.
@@ -941,6 +980,8 @@ function programPage(p) {
   <div class="card aside-card aside-actions">
     <button type="button" class="link-button" data-print="regular">${ICON.share}<span>Print regular protocol</span></button>
     <button type="button" class="link-button" data-print="simplified">${ICON.list}<span>Print simplified protocol</span></button>
+    <button type="button" class="link-button" data-copy="${esc(attributionText(p))}" data-copy-label="Copy attribution">${ICON.copy}<span>Copy attribution</span></button>
+    <a href="${base}about.html#display-settings">${ICON.info}Display settings</a>
     ${editLink}
     ${correctionLink}
   </div>
@@ -1017,7 +1058,8 @@ function privacyPage() {
 <h2 class="group-header">Privacy</h2>
 <div class="grouped-card">${bulletList([
     "**No accounts and no cookies.** This site never asks for your name or email address, and it sets no cookies.",
-    "**Your saved programs stay on your device.** Saved programs, your report list and the \"Show assessment tags\" setting are kept in this browser's local storage. They are never sent to us. Clearing this site's data in your browser removes them.",
+    "**Your saved programs stay on your device.** Saved programs, your report list and the display settings (\"Show assessment tags\", \"Compact program list\") are kept in this browser's local storage. They are never sent to us. Clearing this site's data in your browser removes them. Anyone else who uses this browser can see them.",
+    "**Pasted lists.** Text you paste into Report's \"Paste a list\" is read in your browser and discarded; only the program names you confirm are kept, in this browser. A shared Report link contains program names only, and it always opens the current version of each program, not a fixed copy.",
     ...(ANALYTICS_SRC
       ? ["**Visit counts.** We count visits with Vercel Web Analytics, which uses no cookies. It records the page, the site you came from, your country or region, and your browser, operating system and device type, and only as totals. It does not identify you or follow you to other websites."]
       : []),
@@ -1113,6 +1155,7 @@ function methodsPage(programs) {
     "Each protocol describes a procedure that is common practice in ABA. The cited studies are examples of that practice, not proof that the exact protocol works for every learner. Each program says this in a short **How this fits the research** note.",
     "That note gives a plain strength-of-evidence count: how many studies, of what kind, and how many participants in total. It also names a systematic review where one exists.",
     "Each source lists its design, number of participants, their ages and who took part. We show these details instead of giving a grade, because no formal quality rating has been applied to the studies.",
+    "Participant totals on cards and in the research notes add up primary studies only. A review's own counts stay in its entry and are never added. We have not checked whether different studies share participants, so a total may count some people twice.",
     `Across the ${n.programs} published programs there are ${n.sources} different sources: ${n.singleCase} single-case experiments, ${n.systematic} systematic reviews or meta-analyses, ${n.groupTrials} group studies, and the rest narrative reviews, guidelines or other designs. Most of the evidence is small single-case research.`,
   ])}</div>
 
@@ -1128,6 +1171,12 @@ function methodsPage(programs) {
     "AI-assisted tools were used while drafting the programs and during the literature review, for example to help find studies and write first drafts of protocols and summaries.",
     "The maintaining BCBA personally reviews every program before it is published and takes responsibility for what is published.",
     "AI-assisted content has its own limits, especially around accuracy and the interpretation of research. That is another reason independent review is wanted.",
+  ])}</div>
+
+<h2 class="group-header">In place now, and planned</h2>
+<div class="grouped-card">${bulletList([
+    "**In place:** one BCBA review per version, recorded by a script with a fingerprint of the approved text; the site refuses to show an approval that no longer matches; dated review history on each program; study details per source; proposed clinical changes kept out of the site until approved.",
+    "**Planned, not done:** independent BCBA reviewers; specialist (AAC, speech-language, occupational therapy) review for programs in their areas; a published quality rating for single-case research; a systematic search for each program.",
   ])}</div>
 
 <h2 class="group-header">Known limits</h2>
@@ -1157,6 +1206,64 @@ function methodsPage(programs) {
   });
 }
 
+/// Contribute: who can help and how, how contributions are reviewed, and what is not built yet.
+/// Uses only working routes (Request, Report a problem by email, the contact address). No
+/// contributor or reviewer is named here who has not agreed to it.
+function contributePage() {
+  const email = CONTACT_EMAIL ? `<a href="${esc(mailto(CONTACT_EMAIL, "Contributing to the ABA Program Library"))}">${esc(CONTACT_EMAIL)}</a>` : "";
+  const reviewerMail = CONTACT_EMAIL ? `<a href="${esc(mailto(CONTACT_EMAIL, "Reviewing for the ABA Program Library", "Your name and credential:\nCertification number (for the public registry check):\nAreas you have experience in:\nAny conflicts of interest (for example, you sell a related product or curriculum):\n"))}">write to ${esc(CONTACT_EMAIL)}</a>` : "contact the maintainers";
+  const body = `
+<p class="lead">The library is built by the people who use it. Everyone is welcome: practitioners, technicians, autistic people and other learners, advocates, caregivers, teachers and therapists.</p>
+<div class="privacy" role="note">${ICON.shield}<p><strong>Never send anything that could identify a client</strong>: no names, initials, ages, places, photos, session notes or reports. Describe the program or the problem only.</p></div>
+
+<h2 class="group-header">Ways to help</h2>
+<div class="grouped-card">${bulletList([
+    "**Request a program** that isn't here: [Request](request.html).",
+    "**Report a mistake** in a protocol, a simplified protocol, a study summary or a citation: use **Report a problem** on the program's page. It fills in the program's ID and version for you.",
+    "**Suggest research**: a study or review we missed, with its DOI or link.",
+    "**Plain-language and accessibility feedback**: wording a technician or caregiver found hard, and anything on the site that doesn't work with a screen reader, keyboard, zoom or your device.",
+    "**Social validity feedback**: whether a goal or procedure feels respectful and useful to the learners and families it is for. Autistic people's and caregivers' views are especially wanted.",
+    "**Materials** you made yourself and can share under CC BY 4.0 (data sheets, visuals). Please don't send material you didn't make or don't have the right to share.",
+    "**Write a program** with the library's template, as a BCBA or with one.",
+    `**Review programs** as a BCBA, or as an AAC, speech-language or occupational therapy specialist for programs in your area: ${reviewerMail}.`,
+  ])}${email ? `<p>Everything above goes to ${email} for now.</p>` : ""}</div>
+
+<h2 class="group-header">How a contribution is handled</h2>
+<div class="grouped-card"><ol class="steps-list">
+  <li><strong>Intake.</strong> A maintainer reads every message. Nothing is published automatically.</li>
+  <li><strong>Evidence check.</strong> Citations are looked up at the DOI, PubMed or publisher page; study details are checked against the full text where we can read it, and marked "not confirmed" where we can't.</li>
+  <li><strong>Clinical review.</strong> A BCBA reviews the change against the reviewer checklist. Changes to goals, response definitions, prompts, criteria, safety rules or technician steps always need this.</li>
+  <li><strong>Revisions.</strong> The reviewer may ask for changes. Differences of opinion are recorded and settled by the reviewing BCBA, or by a second reviewer when one is available.</li>
+  <li><strong>Versioned release.</strong> The approved program gets a new version number. Its earlier reviews stay in its review history.</li>
+  <li><strong>Later corrections.</strong> Corrections, retractions of cited studies and new evidence reopen a program for review, and the change is recorded in its history.</li>
+</ol></div>
+
+<h2 class="group-header">For reviewers</h2>
+<div class="grouped-card">${bulletList([
+    "Reviewers are listed publicly with their credential and certification number, which a maintainer checks in the certifying body's registry before adding them.",
+    "Each reviewer discloses conflicts of interest (for example, selling a related curriculum or product) when they join. A reviewer does not give the independent review of a program they helped write.",
+    "Independent reviews are wanted first for programs about safety, intimate care, physical assistance and behavior reduction.",
+    "The site shows \"Independently reviewed\" only after a documented review by a qualified reviewer who did not develop that version. None has happened yet.",
+  ])}</div>
+
+<h2 class="group-header">Not built yet</h2>
+<div class="grouped-card">${bulletList([
+    "Submitting directly on this site, tracking the status of a request, voting on requests and a public roadmap are planned, not available. For now everything goes by email.",
+    ...(REPO_URL ? [] : ["The source files will be on GitHub once the repository is public."]),
+  ])}</div>
+
+<h2 class="group-header">Credit</h2>
+<div class="grouped-card"><p>Contributors are credited with their permission in the program's history and, in future, on a contributors list. Nobody is listed without agreeing to it.</p></div>`;
+  return page({
+    title: `${SITE_NAME} · Contribute`,
+    description: "How to request, correct, write and review programs for the ABA Program Library.",
+    path: "contribute.html",
+    largeTitle: "Contribute",
+    kind: "license",
+    body,
+  });
+}
+
 // ---------- build ----------
 
 const REVIEWERS = loadPublicReviewers();
@@ -1180,7 +1287,8 @@ writeFileSync(join(OUT, "about.html"), aboutPage(programs, contentVersion));
 writeFileSync(join(OUT, "request.html"), requestPage());
 writeFileSync(join(OUT, "privacy.html"), privacyPage());
 writeFileSync(join(OUT, "how-programs-are-made.html"), methodsPage(programs));
-writeFileSync(join(OUT, "license-content.html"), licensePage("LICENSE-CONTENT", "Content licence (CC BY 4.0)", "license-content.html"));
+writeFileSync(join(OUT, "contribute.html"), contributePage());
+writeFileSync(join(OUT, "license-content.html"), licensePage("LICENSE-CONTENT", "Content licence (CC BY 4.0)", "license-content.html", attributionHelper()));
 writeFileSync(join(OUT, "license-code.html"), licensePage("LICENSE", "Code licence (MIT)", "license-code.html"));
 for (const p of programs) writeFileSync(join(OUT, "programs", `${p.slug}.html`), programPage(p));
 writeFileSync(
@@ -1211,7 +1319,7 @@ writeFileSync(
 );
 if (SITE_URL && !NOINDEX) {
   const entries = [
-    ["", null], ["browse.html", null], ["report.html", null], ["request.html", null], ["about.html", null], ["how-programs-are-made.html", null],
+    ["", null], ["browse.html", null], ["report.html", null], ["request.html", null], ["about.html", null], ["how-programs-are-made.html", null], ["contribute.html", null],
     ["privacy.html", null], ["license-content.html", null], ["license-code.html", null],
     ...[...programs]
       .sort((a, b) => a.slug.localeCompare(b.slug))
