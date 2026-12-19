@@ -66,12 +66,34 @@ sources:
   ages: "third grade"
   population: "autism"
   summary: Two third-graders with autism, fully included in a general education class, spent recess alone and never took turns with peers. Six typical classmates were trained over 7 short sessions, using cue cards and role play, to get the child's attention, offer choices of activities, narrate their own play, praise attempts and offer turns. Two trained peers then played with each child at recess. Turns rose from none to about 12 per 10 minutes for one boy and to 1 to 2.5 for the other, and both started more interactions. Gains held when peers stopped using the strategies on purpose. One boy began waiting in line for handball on his own.
+- authors: Wang, S.-Y., Parrila, R., & Cui, Y.
+  year: 2013
+  title: "Meta-analysis of social skills interventions of single-case research for individuals with autism spectrum disorders: Results from three-level HLM"
+  journal: Journal of Autism and Developmental Disorders
+  volume: "43"
+  issue: "7"
+  pages: 1701–1716
+  doi: 10.1007/s10803-012-1726-2
+  pmid: "23212808"
+  url: "https://pubmed.ncbi.nlm.nih.gov/23212808/"
+  role: Review
+  design: systematic review or meta-analysis
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "115 single-case social-skills studies with 343 autistic participants"
+  evidenceNote: "Summary from the published abstract."
+  summary: "A meta-analysis of 115 single-case studies (343 autistic participants) of interventions that taught social skills. On average the interventions had a clear positive effect. Intervention length, participants' age and gender, and how fully studies were reported did not change the effect; studies with stronger designs (multiple baseline or reversal) showed larger effects. Cited for the overall body of social-skills research, not as a test of this exact protocol."
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-13
-reviewedContentHash: "23e98c21769714bf"
-version: "0.1"
+reviewedDate: 2026-12-19
+reviewedContentHash: "19c6a462daf0273f"
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-13"
+  note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -79,6 +101,8 @@ version: "0.1"
 ## Goal
 
 The learner will take turns in games and play with adults and peers, giving up the turn, waiting and watching during the other person's turn, and taking their own turn without prompts.
+
+**How this fits the research.** Teaching turn-taking with structured games, prompts that fade and practice with peers is common practice in ABA social-skills programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 2 small single-case studies with 5 participants in total (autistic children aged about 6–9). A meta-analysis of 115 single-case social-skills studies with 343 autistic participants (Wang et al., 2013) found a clear positive average effect, with larger effects in the studies with stronger designs.
 
 ## When not to use this
 
@@ -187,3 +211,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - Neither study isolated turn-taking. Liber taught a whole play routine that included turns; Harper measured turns and initiations after peer training. Both had 2 or 3 participants. Searches of JABA, BAP, Behav Interv and Behav Modif found no study that targeted turn-taking alone.
 - Waiting for an item an adult controls is already covered in "Accepting no and waiting" (Ghaemmaghami 2016, Hanley 2014).
 - Candidate not read: Lee & Schertz (2020, JADD, doi 10.1007/s10803-019-03979-1), a brief report on turn-taking and joint attention in toddlers (descriptive, not teaching).
+- **Added 2026-12-19 (research-note pass after the Reddit feedback):** the "How this fits the research" note at the end of Goal, and the review source Wang et al. (2013, social skills). Study and participant counts in the note come from each source's evidence details.

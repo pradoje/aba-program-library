@@ -70,6 +70,23 @@ sources:
   population: "severe intellectual disability and deaf-blindness"
   evidenceNote: "Two-phase multielement design (baseline, then intervention) with one adult with intellectual disability and deaf-blindness (confirmed from the full text)."
   summary: A 65-year-old man with severe intellectual disability and deaf-blindness was taught to press a pager button to call for help during his own daily routines when something was missing or not working (bidet switched off, no utensils at a meal, empty shirt drawer). Staff used most-to-least prompting, then a 1–3 s prompt delay, and mixed in trials where nothing was wrong. He learned to call for help on every "need help" trial and never when help wasn't needed, including in new problem situations.
+- authors: McCammon, M. N., Wolfe, K., & Check, A. R.
+  year: 2024
+  title: A review of the environmental variables included in mand training interventions
+  journal: The Analysis of Verbal Behavior
+  volume: "40"
+  issue: "2"
+  pages: 345–378
+  doi: 10.1007/s40616-024-00211-9
+  pmid: "40124242"
+  pmcid: PMC11925842
+  url: "https://pubmed.ncbi.nlm.nih.gov/40124242/"
+  role: Review
+  design: systematic review or meta-analysis
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "45 single-case mand-training studies with 118 preschool-aged children"
+  summary: "A systematic review of 45 single-case studies (118 preschool-aged participants) that taught young children to ask for things. Most studies checked preferences to choose what to teach, set up the learner's motivation before teaching, and gave exactly what was asked for. Few checked that the learner showed interest before prompting, taught both when the item was wanted and when it was not, or watched whether the learner used what they got. The authors conclude the research cannot yet say which of these parts are essential. Cited for the overall body of mand-training research, not as a test of this exact protocol."
 - authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
   year: 2016
   title: Communication Bill of Rights
@@ -84,9 +101,14 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-13
-reviewedContentHash: "cfb2c1ac1453c5be"
-version: "0.1"
+reviewedDate: 2026-12-19
+reviewedContentHash: "9ea21d925b6e74be"
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-13"
+  note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -94,6 +116,8 @@ version: "0.1"
 ## Goal
 
 When the learner is stuck, unsure, tired, hurt or in danger, they will ask a nearby adult for help (vocally, or with a sign, picture, device or call button chosen by the BCBA). As a separate goal, the learner will do more of the tasks they can do on their own. A request for help is always a reasonable message and is never punished. This holds across different tasks, adults and settings, including tasks never taught.
+
+**How this fits the research.** Setting up tasks the learner cannot finish alone and teaching them to ask for help, with prompts that are then faded, is common practice in ABA mand training. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 2 small single-case studies with 4 participants in total (3 autistic children aged 4–8 and one 65-year-old adult with severe intellectual disability and deaf-blindness). A systematic review of 45 single-case mand-training studies with 118 preschool-aged participants (McCammon et al., 2024) found that most studies set up the learner's motivation and gave exactly what was asked for, but could not yet say which parts of mand training are essential.
 
 ## When not to use this
 
@@ -201,3 +225,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Rodriguez et al. (2017) via the publisher on 2026-12-09; Thompson & Hanson (2024) open access on PMC.
 - Thompson & Hanson is a single adult with deaf-blindness, included for the non-vocal (button/device) route and use inside daily routines. Rodriguez et al. is the main procedure.
 - "Teach the learner to try first" is the key design choice in both studies: requesting help without trying can reduce independence.
+- **Added 2026-12-19 (research-note pass after the Reddit feedback):** the "How this fits the research" note at the end of Goal, and the review source McCammon et al. (2024, mand training). Study and participant counts in the note come from each source's evidence details.

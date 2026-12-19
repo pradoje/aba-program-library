@@ -72,12 +72,34 @@ sources:
   ages: "preschool"
   population: "typically developing"
   summary: Thirty-two typical preschoolers were taught spoken sharing (asking a peer to share or offering to share), physical sharing (handing over or using items together), both, or nothing. Teaching used a reason for sharing, instructions, a child model and rehearsal, then prompts and praise during free play. Teaching spoken sharing raised physical sharing too, and these gains lasted and carried over to art time. Teaching physical sharing alone did not last. Refusals did not rise. The authors note that offers work best when other children are also taught to accept them.
+- authors: Wang, S.-Y., Parrila, R., & Cui, Y.
+  year: 2013
+  title: "Meta-analysis of social skills interventions of single-case research for individuals with autism spectrum disorders: Results from three-level HLM"
+  journal: Journal of Autism and Developmental Disorders
+  volume: "43"
+  issue: "7"
+  pages: 1701–1716
+  doi: 10.1007/s10803-012-1726-2
+  pmid: "23212808"
+  url: "https://pubmed.ncbi.nlm.nih.gov/23212808/"
+  role: Review
+  design: systematic review or meta-analysis
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "115 single-case social-skills studies with 343 autistic participants"
+  evidenceNote: "Summary from the published abstract."
+  summary: "A meta-analysis of 115 single-case studies (343 autistic participants) of interventions that taught social skills. On average the interventions had a clear positive effect. Intervention length, participants' age and gender, and how fully studies were reported did not change the effect; studies with stronger designs (multiple baseline or reversal) showed larger effects. Cited for the overall body of social-skills research, not as a test of this exact protocol."
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-13
-reviewedContentHash: "acf5669fc7cd5b31"
-version: "0.1"
+reviewedDate: 2026-12-19
+reviewedContentHash: "4bf97aabc02d4d4d"
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-13"
+  note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -85,6 +107,8 @@ version: "0.1"
 ## Goal
 
 The learner will share toys, snacks and materials with adults and peers, both when asked and on their own, by holding the item out and making a spoken offer, and will accept offers from others.
+
+**How this fits the research.** Teaching sharing with models, prompts that fade and practice with peers is common practice in ABA social-skills programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 1 small single-case study with 4 participants (autistic boys aged 7–8) and 1 older group study from 1979 with 32 typically developing preschoolers. A meta-analysis of 115 single-case social-skills studies with 343 autistic participants (Wang et al., 2013) found a clear positive average effect, with larger effects in the studies with stronger designs.
 
 ## When not to use this
 
@@ -194,3 +218,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - Barton & Ascione (1979) studied typical preschoolers, not autistic children. It is included for the spoken-versus-physical sharing finding and for teaching others to accept.
 - In Marzullo-Kerth et al. (2011), sharing was taught with adults; peer sharing was only probed. The 89% mastery figure comes from that study.
 - Example non-share situations in step 5 are my wording, not from the study.
+- **Added 2026-12-19 (research-note pass after the Reddit feedback):** the "How this fits the research" note at the end of Goal, and the review source Wang et al. (2013, social skills). Study and participant counts in the note come from each source's evidence details.

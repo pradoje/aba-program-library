@@ -86,12 +86,33 @@ sources:
   population: "autism"
   evidenceNote: "Repeated-acquisition design (confirmed from the full text)."
   summary: "Three children with autism (about 3.5 years) were taught 24 object names, half with the object alone and half with the object plus \"What is it?\", in 12-trial sessions with a growing echoic prompt delay. Two children learned faster with the question in most comparisons, and all three named more objects with the question at a 4-week check. After each set was learned, short play sessions checked naming without prompts: all three named objects there, though one child did so only from the second set on."
+- authors: Bak, M. S., Dueñas, A. D., Avendaño, S. M., Graham, A. C., & Stanley, T.
+  year: 2021
+  title: "Tact instruction for children with autism spectrum disorder: A review"
+  journal: Autism & Developmental Language Impairments
+  volume: "6"
+  pages: "2396941521999010"
+  doi: 10.1177/2396941521999010
+  pmid: "36381533"
+  pmcid: PMC9620673
+  url: "https://pubmed.ncbi.nlm.nih.gov/36381533/"
+  role: Review
+  design: systematic review or meta-analysis
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "51 tact-teaching studies (2000–2019) with 215 children with autism"
+  summary: "A review of 51 studies (2000–2019, 215 children with autism) that taught children to name things they see, hear or feel. Of the studies whose data allowed an effect size, 87% showed a high or excellent effect. Few studies planned for generalization; the authors recommend teaching with many examples and everyday objects, and mixing structured and natural teaching. Cited for the overall body of naming research, not as a test of this exact protocol."
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-13
-reviewedContentHash: "e0fee9f8cf591b7e"
-version: "0.1"
+reviewedDate: 2026-12-19
+reviewedContentHash: "22bbbf1d90fcf04e"
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-13"
+  note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -99,6 +120,8 @@ version: "0.1"
 ## Goal
 
 The learner will say (or sign) the name of common objects, pictures and familiar people when they are shown or come into view, without a model, across different examples, people and settings.
+
+**How this fits the research.** Teaching learners to name objects, pictures and people with prompts that fade, many examples and practice in everyday settings is common practice in ABA language programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 3 small single-case studies with 10 participants in total (autistic children aged about 3–8). A review of 51 tact-teaching studies with 215 children with autism (Bak et al., 2021) found high or excellent effects for most naming procedures, but few studies planned for names to carry over to new pictures, people and places.
 
 ## When not to use this
 
@@ -215,3 +238,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Marchese et al. (2012) full text read 2026-12-08 (open access on PMC, PMC3469293):** set size, 9-trial sessions, 3-s wait, single echoic prompt with neutral acknowledgment, reinforcement schedule and mastery suggestion come from it. **Leaf et al. (2016) full text read 2026-12-08 via the publisher:** the prompt levels, the rules for moving between levels, the probe format and the mastery alternative come from it. **Added for the reviewing BCBA's OK:** LaLonde et al. (2020, The Analysis of Verbal Behavior, open access on PMC, PMC7736390), read in full 2026-12-08. It supplies the "start with the question" tip and the play check. Correction: the earlier draft said the choices get "closer in sound or meaning". The paper actually moves from known to unknown distractor names.
 - "Familiar people" tacts may need photos of real people in the learner's life; the app should not ship photos of real people.
+- **Added 2026-12-19 (research-note pass after the Reddit feedback):** the "How this fits the research" note at the end of Goal, and the review source Bak et al. (2021, tact teaching). Study and participant counts in the note come from each source's evidence details.

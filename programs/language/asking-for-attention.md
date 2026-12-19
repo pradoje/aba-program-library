@@ -87,12 +87,34 @@ sources:
   ages: "4.5–6.5 years"
   population: "autism"
   summary: Four children with autism (4.5 to 6.5 years) who did not yet talk first had a test of what their gestures were for; for one child the gestures got adult attention. Each child then watched short phone videos of a peer asking an adult for something and getting it, right before the same situation was set up (for attention, the adult sat about a meter away doing paperwork while the child had low-interest toys). Children learned the requests whose videos matched what their gestures were for, and used them in class with new materials, but mostly did not learn the unmatched requests. The child whose gestures were for attention learned picture-exchange requests rather than spoken ones.
+- authors: McCammon, M. N., Wolfe, K., & Check, A. R.
+  year: 2024
+  title: A review of the environmental variables included in mand training interventions
+  journal: The Analysis of Verbal Behavior
+  volume: "40"
+  issue: "2"
+  pages: 345–378
+  doi: 10.1007/s40616-024-00211-9
+  pmid: "40124242"
+  pmcid: PMC11925842
+  url: "https://pubmed.ncbi.nlm.nih.gov/40124242/"
+  role: Review
+  design: systematic review or meta-analysis
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "45 single-case mand-training studies with 118 preschool-aged children"
+  summary: "A systematic review of 45 single-case studies (118 preschool-aged participants) that taught young children to ask for things. Most studies checked preferences to choose what to teach, set up the learner's motivation before teaching, and gave exactly what was asked for. Few checked that the learner showed interest before prompting, taught both when the item was wanted and when it was not, or watched whether the learner used what they got. The authors conclude the research cannot yet say which of these parts are essential. Cited for the overall body of mand-training research, not as a test of this exact protocol."
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-13
-reviewedContentHash: "0d861bc896d8cd79"
-version: "0.1"
+reviewedDate: 2026-12-19
+reviewedContentHash: "0e784af4bdb3bf44"
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-13"
+  note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -100,6 +122,8 @@ version: "0.1"
 ## Goal
 
 When the learner wants an adult or peer to look at something, notice them, or listen, they will get that person's attention in a way that works and is comfortable for them (a word such as "Look!" or the person's name, a wave, a gentle tap, pointing, or a device message), instead of grabbing, yelling or problem behavior. Checking that the person is looking (a look back) is a separate, optional coordination goal, and is recorded separately. This happens across people, settings and situations.
+
+**How this fits the research.** Teaching learners a clear, comfortable way to get someone's attention, so that grabbing or yelling is no longer needed, is common practice in ABA communication programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 3 small single-case studies with 11 participants in total (7 autistic children aged about 3–8 and 4 fourth-grade students with developmental disabilities). A systematic review of 45 single-case mand-training studies with 118 preschool-aged participants (McCammon et al., 2024) found that most studies set up the learner's motivation and gave exactly what was asked for, but could not yet say which parts of mand training are essential.
 
 ## When not to use this
 
@@ -207,3 +231,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - ADDED 2026-12-09 (needs the reviewing BCBA's OK): Craft et al. (1998, read in full via Wiley) for steps 10–11; Plavnick & Ferreri (2011, read on PMC) for step 9. Craft's learners were 10–11-year-olds with developmental disabilities, not autism specifically.
 - Evidence gap: no study found that teaches "Watch me," name-calling or shoulder taps as attention requests (step 8 stays).
 - Overlap: Showing and sharing interest (Social) covers joint attention more broadly; consider whether this program should focus on attention requests only.
+- **Added 2026-12-19 (research-note pass after the Reddit feedback):** the "How this fits the research" note at the end of Goal, and the review source McCammon et al. (2024, mand training). Study and participant counts in the note come from each source's evidence details.

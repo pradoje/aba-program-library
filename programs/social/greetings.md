@@ -68,6 +68,23 @@ sources:
   ages: "8 years and two teenagers"
   population: "autism"
   summary: Two teenagers and one 8-year-old with autism who spoke in sentences were assessed in a planned greeting and conversation, then taught the missing skills. For greetings, a new adult walked in during a conversation and waited about 20 s for the learner to greet first. Skills included standing and shaking hands, saying hello, smiling, giving a fact about themselves and asking a question. Teaching used behavioral skills training (explain why, watch an adult model right and wrong examples, role-play), then a printed cue card held up after a mistake in real greetings. Skills carried over to new adults and lasted 1 to 4 months.
+- authors: Wang, S.-Y., Parrila, R., & Cui, Y.
+  year: 2013
+  title: "Meta-analysis of social skills interventions of single-case research for individuals with autism spectrum disorders: Results from three-level HLM"
+  journal: Journal of Autism and Developmental Disorders
+  volume: "43"
+  issue: "7"
+  pages: 1701–1716
+  doi: 10.1007/s10803-012-1726-2
+  pmid: "23212808"
+  url: "https://pubmed.ncbi.nlm.nih.gov/23212808/"
+  role: Review
+  design: systematic review or meta-analysis
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "115 single-case social-skills studies with 343 autistic participants"
+  evidenceNote: "Summary from the published abstract."
+  summary: "A meta-analysis of 115 single-case studies (343 autistic participants) of interventions that taught social skills. On average the interventions had a clear positive effect. Intervention length, participants' age and gender, and how fully studies were reported did not change the effect; studies with stronger designs (multiple baseline or reversal) showed larger effects. Cited for the overall body of social-skills research, not as a test of this exact protocol."
 - authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
   year: 2016
   title: Communication Bill of Rights
@@ -82,9 +99,14 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-13
-reviewedContentHash: "f0036cf0f85fe62e"
-version: "0.1"
+reviewedDate: 2026-12-19
+reviewedContentHash: "350414b557013d43"
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-13"
+  note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -92,6 +114,8 @@ version: "0.1"
 ## Goal
 
 The learner will answer and start greetings and goodbyes with familiar and new people, in a form that fits their communication level, across settings.
+
+**How this fits the research.** Teaching greetings and goodbyes with instructions, modeling, role-play and feedback, then practice with real people, is common practice in ABA social-skills programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 2 small single-case studies with 7 participants in total (4 learners aged 10–13 with severe intellectual disability, in a 1974 study, and 3 autistic learners, one aged 8 and two teenagers). A meta-analysis of 115 single-case social-skills studies with 343 autistic participants (Wang et al., 2013) found a clear positive average effect, with larger effects in the studies with stronger designs.
 
 ## When not to use this
 
@@ -200,3 +224,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - Stokes et al. (1974) uses dated language in its title; participants were institutionalized children with intellectual disability, not autism specifically. Hood et al. (2017) participants were verbal and mostly teenagers.
 - Hood et al. also taught conversation skills; those are used in the Conversation programs.
 - Candidate not read: Reichow & Sabornie (2009, JADD, doi 10.1007/s10803-009-0814-4), Social Story for spoken greetings with an 11-year-old.
+- **Added 2026-12-19 (research-note pass after the Reddit feedback):** the "How this fits the research" note at the end of Goal, and the review source Wang et al. (2013, social skills). Study and participant counts in the note come from each source's evidence details.

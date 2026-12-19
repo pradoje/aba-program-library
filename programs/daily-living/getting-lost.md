@@ -68,12 +68,34 @@ sources:
   ages: "not applicable"
   population: "safety-skills research with children"
   summary: A review of safety-skills research. Skills should be tested in realistic situations where the child does not know it is a test; generalization needs planning (fading the trainer, many places and people); maintenance checks should continue past 3 months; parents can deliver training; and learners with developmental disabilities may need extra prompting, tangible rewards or video models.
+- authors: Dixon, D. R., Bergstrom, R., Smith, M. N., & Tarbox, J.
+  year: 2010
+  title: "A review of research on procedures for teaching safety skills to persons with developmental disabilities"
+  journal: Research in Developmental Disabilities
+  volume: "31"
+  issue: "5"
+  pages: 985–994
+  doi: 10.1016/j.ridd.2010.03.007
+  pmid: "20427149"
+  url: "https://pubmed.ncbi.nlm.nih.gov/20427149/"
+  role: Review
+  design: narrative review
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "research on teaching safety skills to people with developmental disabilities (number of studies not stated in the abstract)"
+  evidenceNote: "Summary from the published abstract; full text not read."
+  summary: "A review of research on teaching safety skills (such as crossing the street, fire safety and responding to strangers) to people with developmental disabilities. Across many skills, people and settings, prompting, reinforcement and role-play were generally effective teaching methods, but how well skills carried over to real situations varied from study to study. Cited for the overall body of safety-skills research, not as a test of this exact protocol."
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-13
-reviewedContentHash: "717b0f2fed0cad0f"
-version: "0.1"
+reviewedDate: 2026-12-19
+reviewedContentHash: "866e67fee6b8730a"
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-13"
+  note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -81,6 +103,8 @@ version: "0.1"
 ## Goal
 
 If the learner gets separated from their caregiver in a store or other public place, they will call out for the caregiver and, if that doesn't work, find a worker and tell them "I'm lost" (or show a card).
+
+**How this fits the research.** Teaching safety responses with instructions, modeling, rehearsal and feedback, then practicing in realistic situations, is common practice in ABA safety-skills programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 1 small single-case study with 3 participants (autistic boys aged 10–11). Two reviews of safety-skills research (Dixon et al., 2010; Baruni & Miltenberger, 2022) found that prompting, reinforcement and role-play generally work, but that skills learned in practice do not always carry over to real situations without planning.
 
 ## When not to use this
 
@@ -193,3 +217,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - **Option for nonspeaking learners** (card or device) is not from a study read for this program.
 - Not read: Taylor, Hughes & Richard (2004) JABA 37(1):79–82 (PMC1284480; teens with autism responded to a vibrating pager by handing a help card to an adult; scanned PDF); a 2018 JABA study on teaching help-seeking when lost to individuals with ASD (PMID 29521417; Wiley access unavailable in this session). Both should be read before review.
 - The Bergstrom et al. score of 3 counted finding a worker and saying "I'm lost" even without first calling out.
+- **Added 2026-12-19 (research-note pass after the Reddit feedback):** the "How this fits the research" note at the end of Goal, and the review source Dixon et al. (2010, safety skills). Study and participant counts in the note come from each source's evidence details.

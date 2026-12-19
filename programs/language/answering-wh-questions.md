@@ -87,12 +87,33 @@ sources:
   population: "autism (boys)"
   evidenceNote: "Adapted alternating treatments design within a nonconcurrent multiple baseline (confirmed from the full text)."
   summary: Two young boys with autism who often repeated parts of questions instead of answering them were taught to answer simple questions (such as "What says moo?"). Saying the answer for the child to repeat, with a prompt delay that grew over sessions and repeated practice after each miss, worked best and also reduced repeating the question. Showing a picture of the answer worked for one boy. A procedure that asked the child to stay quiet and then point to a picture did not help.
+- authors: Vladescu, J. C., Conry, H., & Schnell-Peskin, L. K.
+  year: 2026
+  title: "A systematic review of empirical intraverbal research: 2021–2025"
+  journal: Behavioral Interventions
+  volume: "41"
+  issue: "4"
+  pages: e70137
+  doi: 10.1002/bin.70137
+  url: "https://doi.org/10.1002/bin.70137"
+  role: Review
+  design: systematic review or meta-analysis
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "50 intraverbal research articles (66 experiments) published 2021–2025"
+  evidenceNote: "Summary from the published abstract (checked on Crossref)."
+  summary: "A systematic review of 50 research articles (66 experiments) from 2021 to 2025 that taught or studied intraverbals, that is, answering what someone says with words rather than naming what is seen. It updates an earlier review of 2015–2020 research. Intraverbal research keeps growing, and most experiments taught answers that depend on more than one part of what was said (for example, both the question word and the topic), which is what answering wh-questions requires. Cited for the overall body of intraverbal research, not as a test of this exact protocol."
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-13
-reviewedContentHash: "2d0112fe4629a9f8"
-version: "0.1"
+reviewedDate: 2026-12-19
+reviewedContentHash: "96b91fb7199b6069"
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-13"
+  note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -100,6 +121,8 @@ version: "0.1"
 ## Goal
 
 The learner will answer what, where, when, who, why and how questions about everyday things, out loud and without pictures, with different people.
+
+**How this fits the research.** Teaching learners to answer what, where, who and why questions, with prompts that fade and many different questions, is common practice in ABA intraverbal programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 3 small single-case studies with 7 participants in total (autistic children aged 4–5). A systematic review of 50 intraverbal research articles (66 experiments) from 2021–2025 (Vladescu et al., 2026) found this research is growing and that most experiments taught answers that depend on more than one part of the question, as wh-questions do.
 
 ## When not to use this
 
@@ -199,3 +222,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of all three sources read on PMC (open access) on 2026-12-09.**
 - Small studies (2–3 children each). LaLonde et al. (2020) did not test which part of the game package mattered, and probes differed from baseline (imitation trials removed).
 - No source teaches who, why or how questions; those targets are.
+- **Added 2026-12-19 (research-note pass after the Reddit feedback):** the "How this fits the research" note at the end of Goal, and the review source Vladescu et al. (2026, intraverbals). Study and participant counts in the note come from each source's evidence details.

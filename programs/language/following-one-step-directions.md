@@ -64,6 +64,24 @@ sources:
   population: "autism (boys)"
   evidenceNote: "Single-case design; the specific design was not confirmed from the full text."
   summary: Two 5-year-old boys with autism did not follow a hard direction ("Give me the iPad"). Neither three-step guided compliance (say it, then say and show it, then say it and guide) nor a snack for following the direction worked alone. Combined, giving a snack only when the boy followed the first spoken direction, they worked for both boys. The snack was then thinned to about every third time with no loss of compliance.
+- authors: Hume, K., Steinbrenner, J. R., Odom, S. L., Morin, K. L., Nowell, S. W., Tomaszewski, B., Szendrey, S., McIntyre, N. S., Yücesoy-Özkan, S., & Savage, M. N.
+  year: 2021
+  title: "Evidence-based practices for children, youth, and young adults with autism: Third generation review"
+  journal: Journal of Autism and Developmental Disorders
+  volume: "51"
+  issue: "11"
+  pages: 4013–4032
+  doi: 10.1007/s10803-020-04844-2
+  pmid: "33449225"
+  pmcid: PMC8510990
+  url: "https://pubmed.ncbi.nlm.nih.gov/33449225/"
+  role: Review
+  design: systematic review or meta-analysis
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "972 intervention articles (1990–2017) with autistic participants from birth to 22 years"
+  evidenceNote: "Practice counts are from Table 2 of the full text on PMC. A correction was published in 2023 (J Autism Dev Disord 53(1):514)."
+  summary: "A systematic review of autism intervention research published from 1990 to 2017 (972 articles in total, most of them single-case studies with preschool and elementary-aged children). It names 28 teaching practices with enough evidence to count as evidence-based, among them prompting (140 articles), reinforcement (106), video modeling (97), naturalistic intervention (75), social skills training (74), visual supports (65), parent-implemented intervention (55), peer-based instruction (44), discrete trial training (38), time delay (31), modeling (28) and task analysis (13). Cited for the teaching methods this program is built from, not as a test of this exact protocol."
 - authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
   year: 2016
   title: Communication Bill of Rights
@@ -78,9 +96,14 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-13
-reviewedContentHash: "73431e982c3e44ba"
-version: "0.1"
+reviewedDate: 2026-12-19
+reviewedContentHash: "dfe00bdb3357de3f"
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-13"
+  note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -88,6 +111,8 @@ version: "0.1"
 ## Goal
 
 The learner will follow simple one-step directions within 10 s, with different adults and in different places.
+
+**How this fits the research.** Teaching learners to follow simple directions with prompts that fade and rewards for following through is common practice in ABA listener programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 1 small single-case study with 2 participants (autistic boys aged 5), plus practice recommendations for teaching listener skills (Grow & LeBlanc, 2013). A large systematic review of 972 autism intervention articles (Hume et al., 2021) lists the methods this program is built from, such as prompting (140 articles), reinforcement (106) and discrete trial training (38), among its 28 evidence-based practices.
 
 ## When not to use this
 
@@ -195,3 +220,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Grow & LeBlanc (2013) on PMC (open access); Wilder et al. (2020) via Wiley.
 - **Evidence gap:** Wilder et al. (2020) studied one hard direction with two boys who already understood it; it is about compliance more than learning new directions. Steps for teaching new directions come from Grow & LeBlanc's recommendations, not from a single study.
+- **Added 2026-12-19 (research-note pass after the Reddit feedback):** the "How this fits the research" note at the end of Goal, and the review source Hume et al. (2021, autism evidence-based practices; practice counts read from Table 2 of the PMC full text). Study and participant counts in the note come from each source's evidence details.

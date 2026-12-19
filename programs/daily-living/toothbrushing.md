@@ -90,6 +90,24 @@ sources:
   population: "autism"
   evidenceNote: "Pilot randomized trial; outcome was plaque, not brushing skill (from the abstract)."
   summary: Families of 18 children with autism received a one-minute video twice a day for 3 weeks, either a child modeling brushing each part of the mouth for 30 s or a control video. Plaque fell in both groups, more in the modeling group, but the difference was not significant and many families dropped out. The authors suggest the daily reminders themselves may have helped make brushing part of the routine.
+- authors: Floríndez, L. I., Como, D. H., Law, E., Tran, C. F., Johnson, R., Polido, J. C., Cermak, S. A., & Stein Duker, L. I.
+  year: 2025
+  title: "Oral care interventions for autistic individuals: A systematic review"
+  journal: Autism
+  volume: "29"
+  issue: "1"
+  pages: 41–52
+  doi: 10.1177/13623613241260171
+  pmid: "39056277"
+  pmcid: PMC11659067
+  url: "https://pubmed.ncbi.nlm.nih.gov/39056277/"
+  role: Review
+  design: systematic review or meta-analysis
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "36 oral-care intervention studies with autistic children and adults"
+  evidenceNote: "Summary from the published abstract."
+  summary: "A systematic review of 36 studies of oral-care interventions for autistic people, covering both toothbrushing at home and dental visits. Most home-care studies used visual supports (pictures, schedules or video) to prepare for or guide brushing. The authors found support for these home-based visual interventions, but rated most studies as only adequate or weak in how they reported their evidence, and found almost no research with autistic adults. Cited for the overall body of oral-care research, not as a test of this exact protocol."
 - authors: National Health Service (England)
   year: 2026
   title: Looking after children's teeth
@@ -104,9 +122,14 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-13
-reviewedContentHash: "44eefde7098ae8cc"
-version: "0.1"
+reviewedDate: 2026-12-19
+reviewedContentHash: "374784b8a672f9af"
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-13"
+  note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -114,6 +137,8 @@ version: "0.1"
 ## Goal
 
 The learner will brush their teeth on their own, including getting ready, brushing every part of the mouth for about 2 minutes, spitting out the extra toothpaste when able, and cleaning up, at natural times (morning and bedtime) at home and other places.
+
+**How this fits the research.** Breaking toothbrushing into small steps (a task analysis) and teaching them with pictures or video, prompts that fade and rewards is common practice in ABA daily-living programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 3 small studies with 34 participants in total: 1 single-case study from 1975 (8 learners aged 9–17 with intellectual disability), 1 before-and-after study with no control group (8 autistic children aged 5–10) and 1 small pilot randomized trial that measured plaque rather than brushing skill (18 autistic children aged 5–14). A systematic review of 36 oral-care studies with autistic people (Floríndez et al., 2025) found support for visual supports used at home, but rated most studies as only adequate or weak in how they reported their evidence.
 
 ## When not to use this
 
@@ -235,3 +260,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - **Evidence note:** The single-case JABA study is old (1975) and with adolescents with intellectual disability, not autism. Esposito et al. (2024) is with autistic children but is a pre-post study without reliability data. Popple et al. (2016) measured plaque, not independent steps, and lost most families.
 - **Dental guidance:** brushing time per area, toothpaste amount and electric vs manual brush are dental questions. The draft uses the study values; please confirm or point to the family's dentist.
 - Not read (dental RCTs that measured plaque, not skills; could be added): Piraneh et al. (2023) JADD 10.1007/s10803-022-05679-9 (PMC9308951); Gharavi et al. (2024) Spec Care Dentist 10.1111/scd.13052; Gandhi et al. (2024) Spec Care Dentist 10.1111/scd.12916.
+- **Added 2026-12-19 (research-note pass after the Reddit feedback):** the "How this fits the research" note at the end of Goal, and the review source Floríndez et al. (2025, oral care). Study and participant counts in the note come from each source's evidence details.

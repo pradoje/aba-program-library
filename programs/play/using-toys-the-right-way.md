@@ -88,12 +88,34 @@ sources:
   ages: "8 years"
   population: "autism"
   summary: "An 8-year-old girl with autism who spun toys was taught play with child-led modeling, most-to-least prompts and praise. On days when she first had free time to spin objects until she stopped on her own, she played more and spun toys less in the following session. One child, pilot study."
+- authors: Barton, E. E., Murray, R., O'Flaherty, C., Sweeney, E. M., & Gossett, S.
+  year: 2020
+  title: "Teaching object play to young children with disabilities: A systematic review of methods and rigor"
+  journal: American Journal on Intellectual and Developmental Disabilities
+  volume: "125"
+  issue: "1"
+  pages: 14–36
+  doi: 10.1352/1944-7558-125.1.14
+  pmid: "31877263"
+  url: "https://pubmed.ncbi.nlm.nih.gov/31877263/"
+  role: Review
+  design: systematic review or meta-analysis
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "27 single-case object-play studies with children with disabilities aged 5 or younger"
+  evidenceNote: "Summary from the published abstract."
+  summary: "A systematic review of 27 single-case studies that taught object (toy) play to children with disabilities aged 5 or younger. The studies generally showed positive results, but weaknesses in study quality and rigor limit how far those results can be trusted, and the authors call for more careful replications. Cited for the overall body of toy-play research, not as a test of this exact protocol."
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-13
-reviewedContentHash: "71e74be23f34c19a"
-version: "0.1"
+reviewedDate: 2026-12-19
+reviewedContentHash: "e89b912e9793f1bd"
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-13"
+  note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -101,6 +123,8 @@ version: "0.1"
 ## Goal
 
 The learner will add new play actions with common toys, with several different actions per toy, on their own and with untaught toys, while keeping the safe ways of playing they already enjoy. Lining up, spinning or sorting toys is not an error; the goal is more options, not replacing the learner's play.
+
+**How this fits the research.** Adding new play actions with prompts that fade, while leaving the learner's own safe ways of playing alone, is common practice in ABA play programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 3 small single-case studies with 6 participants in total (autistic children aged 4–8). A systematic review of 27 single-case studies that taught toy play to children aged 5 or younger with disabilities (Barton et al., 2020) found positive results overall, but weak to moderate study quality limits how far those results can be trusted.
 
 ## When not to use this
 
@@ -211,3 +235,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - Pane et al. (2022) taught pretend-self actions (e.g., banana to ear as a phone). Using its modeling rules for basic toy actions is an extension.
 - In Pane et al. (2022), 3 of 4 children's play talk lagged behind play actions.
 - Grow et al. (2017) and Lang et al. (2009) each studied one child.
+- **Added 2026-12-19 (research-note pass after the Reddit feedback):** the "How this fits the research" note at the end of Goal, and the review source Barton et al. (2020, object play). Study and participant counts in the note come from each source's evidence details.

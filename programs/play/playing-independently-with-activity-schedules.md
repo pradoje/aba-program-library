@@ -71,6 +71,23 @@ sources:
   population: "autism"
   evidenceNote: "Single-case design; the specific design was not confirmed from the full text."
   summary: "Three children with autism (ages 4 to 9) who played with only one tablet app learned to follow a picture schedule built into the tablet. Each step was: open the schedule, look at the picture, start a 2-minute timer, play the pictured app, close it when the timer ends, and go to the next page, with a favorite video app last. Teaching used physical guidance and no praise. All three moved through four apps per session, kept going with new apps, and fell back to one app when the schedule was removed."
+- authors: Koyama, T., & Wang, H.-T.
+  year: 2011
+  title: "Use of activity schedule to promote independent performance of individuals with autism and other intellectual disabilities: A review"
+  journal: Research in Developmental Disabilities
+  volume: "32"
+  issue: "6"
+  pages: 2235–2242
+  doi: 10.1016/j.ridd.2011.05.003
+  pmid: "21645988"
+  url: "https://pubmed.ncbi.nlm.nih.gov/21645988/"
+  role: Review
+  design: systematic review or meta-analysis
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "23 experimental activity-schedule studies with people with autism or intellectual disabilities"
+  evidenceNote: "Summary from the published abstract."
+  summary: "A review of 23 experimental studies in which learners with autism or other intellectual disabilities were taught to use their own activity schedule for several activities. Schedules increased engagement and on-task behavior most often, and also helped learners start and move between activities on their own and, in some studies, arrange their own schedule. Few studies measured social validity or had caregivers run the schedules. Cited for the overall body of activity-schedule research, not as a test of this exact protocol."
 - authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
   year: 2016
   title: Communication Bill of Rights
@@ -85,9 +102,14 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-17
-reviewedContentHash: "ab7aa2ead6619b84"
-version: "0.1"
+reviewedDate: 2026-12-19
+reviewedContentHash: "561b2200f8c5bb16"
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-17"
+  note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -95,6 +117,8 @@ version: "0.1"
 ## Goal
 
 The learner will use an activity schedule to move through several play or leisure activities on their own, from start to finish, without adult prompts, across different activity orders, new activities and settings.
+
+**How this fits the research.** Teaching learners to follow an activity schedule through several play activities, with adult prompts given from behind and faded, is common practice in ABA play and leisure programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 2 small single-case studies with 7 participants in total (autistic learners aged 4–14). A review of 23 experimental activity-schedule studies (Koyama & Wang, 2011) found that schedules helped learners with autism or intellectual disabilities stay engaged, start and move between activities on their own and, in some studies, arrange their own schedules.
 
 ## When not to use this
 
@@ -213,3 +237,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **MacDuff et al. (1993) full text read 2026-12-08 (open access on PMC, PMC1297722, scanned PDF):** binder set-up, the single instruction and 10-s wait, guidance from behind with no spoken prompts, the fading steps, the 80% / 5-session criterion and the reorder and new-photo tests now come from it. **Source swap for the reviewing BCBA's OK:** Bryan & Gast (2000, J Autism Dev Disord) was replaced by Brodhead et al. (2018, JABA), read in full 2026-12-08 via the publisher. Bryan & Gast was paywalled and not read. It was a classroom replication of the same graduated-guidance method already covered by MacDuff et al. Brodhead et al. adds a tablet version and an error-correction detail.
 - MacDuff et al. worked with boys aged 9–14 in a group home, in 60-minute sessions; adjust schedule length for younger learners.
 - Overlap: "Following a schedule" in Daily Living could reuse this procedure for chores and routines.
+- **Added 2026-12-19 (research-note pass after the Reddit feedback):** the "How this fits the research" note at the end of Goal, and the review source Koyama & Wang (2011, activity schedules). Study and participant counts in the note come from each source's evidence details.
