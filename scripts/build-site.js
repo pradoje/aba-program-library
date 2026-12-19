@@ -1211,7 +1211,9 @@ function methodsPage(programs) {
 /// contributor or reviewer is named here who has not agreed to it.
 function contributePage() {
   const email = CONTACT_EMAIL ? `<a href="${esc(mailto(CONTACT_EMAIL, "Contributing to the ABA Program Library"))}">${esc(CONTACT_EMAIL)}</a>` : "";
-  const reviewerMail = CONTACT_EMAIL ? `<a href="${esc(mailto(CONTACT_EMAIL, "Reviewing for the ABA Program Library", "Your name and credential:\nCertification number (for the public registry check):\nAreas you have experience in:\nAny conflicts of interest (for example, you sell a related product or curriculum):\n"))}">write to ${esc(CONTACT_EMAIL)}</a>` : "contact the maintainers";
+  const reviewerMail = CONTACT_EMAIL
+    ? `[write to ${CONTACT_EMAIL}](${mailto(CONTACT_EMAIL, "Reviewing for the ABA Program Library", "Your name and credential:\nCertification number, for the public registry check:\nAreas you have experience in:\nAny conflicts of interest, for example a related product or curriculum you sell:\n")})`
+    : "contact the maintainers";
   const body = `
 <p class="lead">The library is built by the people who use it. Everyone is welcome: practitioners, technicians, autistic people and other learners, advocates, caregivers, teachers and therapists.</p>
 <div class="privacy" role="note">${ICON.shield}<p><strong>Never send anything that could identify a client</strong>: no names, initials, ages, places, photos, session notes or reports. Describe the program or the problem only.</p></div>

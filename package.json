@@ -22,7 +22,8 @@
     "build:site:preview": "node scripts/build-site.js --include-drafts --out dist/site-preview",
     "review:status": "node scripts/review-status.js",
     "proposals:check": "node scripts/proposals.js",
-    "proposals:packet": "node scripts/proposals.js --packet"
+    "proposals:packet": "node scripts/proposals.js --packet",
+    "build:materials": "node scripts/build-materials.js"
   },
   "devDependencies": {
     "ajv": "8.20.0",
