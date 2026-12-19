@@ -42,6 +42,9 @@ export function searchData(programs, terms) {
   const shown = new Set(programs.map((p) => p.slug));
   return {
     programs: programs.map((p) => ({ slug: p.slug, title: p.title, formerTitles: p.formerTitles || [], text: searchText(p) })),
-    terms: terms.map((t) => ({ ...t, programs: t.programs.filter((s) => shown.has(s)), related: t.related.filter((s) => shown.has(s)) })),
+    terms: terms
+      .map((t) => ({ ...t, programs: t.programs.filter((s) => shown.has(s)), related: t.related.filter((s) => shown.has(s)) }))
+      // A term whose programs are all unpublished is left out entirely, so nothing hints at them.
+      .filter((t) => t.programs.length || t.related.length || t.planned),
   };
 }

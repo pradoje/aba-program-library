@@ -30,8 +30,15 @@ export function makeFixture(slugs, { release = "launch" } = {}) {
   cpSync(join(REPO, "package.json"), join(root, "package.json"));
   // Synthetic reviewer: fixtures never carry a real person's name or certification.
   writeFileSync(join(root, "reviewers.yml"), TEST_REVIEWERS);
-  for (const f of ["clinical-defaults.yml", "library.yml", "search-terms.yml", "LICENSE", "LICENSE-CONTENT"]) {
+  for (const f of ["clinical-defaults.yml", "library.yml", "LICENSE", "LICENSE-CONTENT"]) {
     try { cpSync(join(REPO, f), join(root, f)); } catch {}
+  }
+  // Curated search terms, limited to the programs this fixture keeps (validate.js refuses unknown slugs).
+  const termsFile = join(REPO, "search-terms.yml");
+  if (existsSync(termsFile)) {
+    const keep = (list) => (list || []).filter((s) => slugs.includes(s));
+    const terms = (yamlLoad(readFileSync(termsFile, "utf8")).terms || []).map((t) => ({ ...t, programs: keep(t.programs), related: keep(t.related) }));
+    writeFileSync(join(root, "search-terms.yml"), yamlDump({ terms }, { lineWidth: -1 }));
   }
   // Fixtures start with unapproved defaults, whatever state the real file is in.
   unapproveDefaultsSynthetic(root);
