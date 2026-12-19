@@ -118,12 +118,34 @@ sources:
   ages: "14 years"
   population: "Dravet syndrome with autistic traits"
   summary: A 14-year-old with Dravet syndrome, autistic traits and motor difficulties could not put on a zip jacket hanging on a hook. The jacket was laid on a table instead, giving a 7-step routine he could start, and the step he could not do (reaching back for the second sleeve) was practiced on its own as a timed game of reaching behind his shoulder for a toy block. Correct steps per minute rose sharply and held up at home, though less a month later. Single case, no experimental control.
+- authors: Hume, K., Steinbrenner, J. R., Odom, S. L., Morin, K. L., Nowell, S. W., Tomaszewski, B., Szendrey, S., McIntyre, N. S., Yücesoy-Özkan, S., & Savage, M. N.
+  year: 2021
+  title: "Evidence-based practices for children, youth, and young adults with autism: Third generation review"
+  journal: Journal of Autism and Developmental Disorders
+  volume: "51"
+  issue: "11"
+  pages: 4013–4032
+  doi: 10.1007/s10803-020-04844-2
+  pmid: "33449225"
+  pmcid: PMC8510990
+  url: "https://pubmed.ncbi.nlm.nih.gov/33449225/"
+  role: Review
+  design: systematic review or meta-analysis
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "972 intervention articles (1990–2017) with autistic participants from birth to 22 years"
+  evidenceNote: "Practice counts are from Table 2 of the full text on PMC. A correction was published in 2023 (J Autism Dev Disord 53(1):514)."
+  summary: "A systematic review of autism intervention research published from 1990 to 2017 (972 articles in total, most of them single-case studies with preschool and elementary-aged children). It names 28 teaching practices with enough evidence to count as evidence-based, among them prompting (140 articles), reinforcement (106), video modeling (97), naturalistic intervention (75), social skills training (74), visual supports (65), parent-implemented intervention (55), peer-based instruction (44), discrete trial training (38), time delay (31), modeling (28) and task analysis (13). Cited for the teaching methods this program is built from, not as a test of this exact protocol."
 release: launch
-status: reviewed
-reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-17
-reviewedContentHash: "693ce109e660771c"
-version: "0.1"
+status: draft
+reviewedBy: pending
+reviewedDate: pending
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-17"
+  note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -131,6 +153,8 @@ version: "0.1"
 ## Goal
 
 The learner will put on their pants, shirt, socks, shoes and jacket on their own, the right way round and in a sensible order, at natural dressing times at home and in other places.
+
+**How this fits the research.** Breaking dressing into small steps (a task analysis), teaching them with chaining and prompts that fade, and coaching caregivers to teach at real dressing times is common practice in ABA daily-living programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 3 small single-case studies and 2 case reports without experimental control, with 19 participants in total (in 2 of the studies the participants were parents and caregivers of autistic children aged 3–8 learning to teach dressing; the others were 4 children aged 10–12 with learning or attention difficulties and 3 learners aged 4–14 with autism or autistic traits). A large systematic review of 972 autism intervention articles (Hume et al., 2021) lists the methods this program is built from, such as task analysis (13 articles), parent-implemented intervention (55) and prompting (140), among its 28 evidence-based practices.
 
 ## When not to use this
 
@@ -250,3 +274,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - **Evidence note:** Both dressing studies are mainly parent-training studies. Child gains in Lim et al. (2021) were moderate (about half to two thirds of steps), and children in Preas & Mathews (2021) gained few jacket steps because the jacket was only a test skill. Slocum & Tiger (2011) used movement sequences, not clothing. Bryson & Zea (2024) and Vascelli & Iacomini (2025) are case studies without experimental control, and they come from precision teaching; the timed component practice is a clinical choice for the reviewing BCBA. Twarek, Cihon & Eshleman (2010), which they cite (component practice for socks, T-shirt and underwear in autistic children), was not found or read (citation not yet verified).
 - Preas & Mathews (2021) jacket task analysis is in their online supplement (not read); it was adapted from Sewell, Collins, Hemmeter & Schuster (1998, J Early Intervention) (citation not yet verified).
 - Not read (full text not reachable): Matson et al. (1990) Res Dev Disabil 11(4):361–378, 10.1016/0891-4222(90)90023-2 (whole-task teaching of pants, shirt and socks; ScienceDirect CAPTCHA); Sisson, Kilwein & Van Hasselt (1988) Res Dev Disabil 9(4):419–432, 10.1016/0891-4222(88)90035-2 (graduated guidance for socks, pants and shirt, with generalization to similar garments); Piccin et al. (2018) Epidemiol Psychiatr Sci 27(2):127–132, PMC6998956 (video modeling for hygiene skills, a commentary-style piece, not checked).
+- **Added 2026-12-19 (research-note pass after the Reddit feedback):** the "How this fits the research" note at the end of Goal, and the review source Hume et al. (2021, autism evidence-based practices; practice counts read from Table 2 of the PMC full text). Study and participant counts in the note come from each source's evidence details.

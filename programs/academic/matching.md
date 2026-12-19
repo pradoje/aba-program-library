@@ -69,12 +69,34 @@ sources:
   population: "autism"
   evidenceNote: "A one-child case report; the procedure details were not confirmed from the full text."
   summary: A 5-year-old with autism matched spoken names to pictures well but failed picture-to-picture matching with four choices after training with two. Training with three choices, then four, fixed this and carried over to numbers, letters and new pictures. At the table he matched poorly until the cards were laid out like the computer screen, showing that small setup changes can break matching.
+- authors: Hume, K., Steinbrenner, J. R., Odom, S. L., Morin, K. L., Nowell, S. W., Tomaszewski, B., Szendrey, S., McIntyre, N. S., Yücesoy-Özkan, S., & Savage, M. N.
+  year: 2021
+  title: "Evidence-based practices for children, youth, and young adults with autism: Third generation review"
+  journal: Journal of Autism and Developmental Disorders
+  volume: "51"
+  issue: "11"
+  pages: 4013–4032
+  doi: 10.1007/s10803-020-04844-2
+  pmid: "33449225"
+  pmcid: PMC8510990
+  url: "https://pubmed.ncbi.nlm.nih.gov/33449225/"
+  role: Review
+  design: systematic review or meta-analysis
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "972 intervention articles (1990–2017) with autistic participants from birth to 22 years"
+  evidenceNote: "Practice counts are from Table 2 of the full text on PMC. A correction was published in 2023 (J Autism Dev Disord 53(1):514)."
+  summary: "A systematic review of autism intervention research published from 1990 to 2017 (972 articles in total, most of them single-case studies with preschool and elementary-aged children). It names 28 teaching practices with enough evidence to count as evidence-based, among them prompting (140 articles), reinforcement (106), video modeling (97), naturalistic intervention (75), social skills training (74), visual supports (65), parent-implemented intervention (55), peer-based instruction (44), discrete trial training (38), time delay (31), modeling (28) and task analysis (13). Cited for the teaching methods this program is built from, not as a test of this exact protocol."
 release: launch
-status: reviewed
-reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-13
-reviewedContentHash: "d198f67b434d2af7"
-version: "0.1"
+status: draft
+reviewedBy: pending
+reviewedDate: pending
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-13"
+  note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -82,6 +104,8 @@ version: "0.1"
 ## Goal
 
 Goal A: the learner will match an object or picture to the identical one in an array of several choices, across new materials, instructors and settings. Goal B (separate, later): the learner will match items that are the same kind but not identical (two different spoons, a photo and a drawing of a dog).
+
+**How this fits the research.** Teaching matching at the table with an array of choices, prompts that fade and many different materials is common practice in ABA early learning programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 1 small single-case study and 1 case report without experimental control, with 2 participants in total (autistic children aged 2 and 5). We did not find a recent systematic review on teaching matching. A large systematic review of 972 autism intervention articles (Hume et al., 2021) lists the methods this program is built from, such as discrete trial training (38 articles), prompting (140) and time delay (31), among its 28 evidence-based practices.
 
 ## When not to use this
 
@@ -193,3 +217,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - Both studies are still small (1 child each). Slocum et al. mention a published recommendation to use more than two choices and errorless methods; consider adding a review on matching-to-sample with autism if you know a good open one.
 - The instruction "Match" vs. no instruction: both studies used an instruction or a fixed routine. Flagged for your choice.
 - No Vineland tag is set; matching has no clear Vineland subdomain.
+- **Added 2026-12-19 (research-note pass after the Reddit feedback):** the "How this fits the research" note at the end of Goal, and the review source Hume et al. (2021, autism evidence-based practices; practice counts read from Table 2 of the PMC full text). Study and participant counts in the note come from each source's evidence details.

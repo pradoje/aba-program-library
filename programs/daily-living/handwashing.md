@@ -84,6 +84,24 @@ sources:
   ages: "children 3–5 years"
   population: "caregivers of autistic children"
   summary: Eight parents of 3–5-year-olds with autism learned to teach a 10-step handwashing routine with forward chaining, a 2-s prompt delay, most-to-least prompting on the step being taught, guided completion of the remaining steps and a preferred toy only when the taught step was independent. Both live feedback and behavioral skills training got parents to accurate teaching that held up at home and over time; the paper reports caregiver accuracy rather than child progress.
+- authors: Hume, K., Steinbrenner, J. R., Odom, S. L., Morin, K. L., Nowell, S. W., Tomaszewski, B., Szendrey, S., McIntyre, N. S., Yücesoy-Özkan, S., & Savage, M. N.
+  year: 2021
+  title: "Evidence-based practices for children, youth, and young adults with autism: Third generation review"
+  journal: Journal of Autism and Developmental Disorders
+  volume: "51"
+  issue: "11"
+  pages: 4013–4032
+  doi: 10.1007/s10803-020-04844-2
+  pmid: "33449225"
+  pmcid: PMC8510990
+  url: "https://pubmed.ncbi.nlm.nih.gov/33449225/"
+  role: Review
+  design: systematic review or meta-analysis
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "972 intervention articles (1990–2017) with autistic participants from birth to 22 years"
+  evidenceNote: "Practice counts are from Table 2 of the full text on PMC. A correction was published in 2023 (J Autism Dev Disord 53(1):514)."
+  summary: "A systematic review of autism intervention research published from 1990 to 2017 (972 articles in total, most of them single-case studies with preschool and elementary-aged children). It names 28 teaching practices with enough evidence to count as evidence-based, among them prompting (140 articles), reinforcement (106), video modeling (97), naturalistic intervention (75), social skills training (74), visual supports (65), parent-implemented intervention (55), peer-based instruction (44), discrete trial training (38), time delay (31), modeling (28) and task analysis (13). Cited for the teaching methods this program is built from, not as a test of this exact protocol."
 - authors: Centers for Disease Control and Prevention
   year: 2026
   title: About Handwashing / Hand Hygiene Frequently Asked Questions
@@ -96,11 +114,15 @@ sources:
   population: "not applicable (guidance page, not a study)"
   summary: "Public-health guidance: scrub for 20 seconds, and scrub all areas of the hands, including the palms, backs, between the fingers and under the fingernails. Cited for the scrub areas and duration, not as a test of this protocol."
 release: launch
-status: reviewed
-reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-17
-reviewedContentHash: "ca61f2dd78002308"
-version: "0.1"
+status: draft
+reviewedBy: pending
+reviewedDate: pending
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-17"
+  note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -108,6 +130,8 @@ version: "0.1"
 ## Goal
 
 The learner will wash and dry their hands on their own at natural times (after toileting, before meals, when hands are dirty), across different sinks, people and settings.
+
+**How this fits the research.** Breaking handwashing into small steps (a task analysis) and teaching it at natural times with prompts that fade is common practice in ABA daily-living programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 3 small single-case studies with 15 participants in total (3 autistic adolescents, 4 behavior technicians teaching autistic children aged 5–6, and 8 caregivers of autistic children aged 3–5). In the technician study only one child mastered the routine. A large systematic review of 972 autism intervention articles (Hume et al., 2021) lists the methods this program is built from, such as task analysis (13 articles), prompting (140) and parent-implemented intervention (55), among its 28 evidence-based practices.
 
 ## When not to use this
 
@@ -229,3 +253,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - **Evidence note:** Child outcomes are still thin. Griffen et al. had 1 of 4 children master the routine; Preas & Mathews did not report child progress. Consider adding a stronger handwashing or self-care chaining source if you know one.
 - Total task vs forward chaining and least-to-most vs most-to-least are left as your choice; the program lists both with their sources.
 - The "20 seconds" scrub time follows public-health guidance, not these papers.
+- **Added 2026-12-19 (research-note pass after the Reddit feedback):** the "How this fits the research" note at the end of Goal, and the review source Hume et al. (2021, autism evidence-based practices; practice counts read from Table 2 of the PMC full text). Study and participant counts in the note come from each source's evidence details.

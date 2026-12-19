@@ -67,12 +67,34 @@ sources:
   ages: "not applicable"
   population: "practice recommendations for teaching listener skills"
   summary: A practice paper that draws on the research to give five recommendations for teaching listener skills. Make sure the learner is attending to the instruction and the materials. Remove accidental cues such as glances, hand position and voice tone. Teach several targets mixed together from the start (not one at a time), use short instructions, rotate positions evenly, and pick wrong choices that differ in the key feature. Choose a prompt that can be faded, and give better rewards for unprompted answers. Finally, check for and fix faulty stimulus control (such as position bias or answering before the instruction ends).
+- authors: Hume, K., Steinbrenner, J. R., Odom, S. L., Morin, K. L., Nowell, S. W., Tomaszewski, B., Szendrey, S., McIntyre, N. S., Yücesoy-Özkan, S., & Savage, M. N.
+  year: 2021
+  title: "Evidence-based practices for children, youth, and young adults with autism: Third generation review"
+  journal: Journal of Autism and Developmental Disorders
+  volume: "51"
+  issue: "11"
+  pages: 4013–4032
+  doi: 10.1007/s10803-020-04844-2
+  pmid: "33449225"
+  pmcid: PMC8510990
+  url: "https://pubmed.ncbi.nlm.nih.gov/33449225/"
+  role: Review
+  design: systematic review or meta-analysis
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "972 intervention articles (1990–2017) with autistic participants from birth to 22 years"
+  evidenceNote: "Practice counts are from Table 2 of the full text on PMC. A correction was published in 2023 (J Autism Dev Disord 53(1):514)."
+  summary: "A systematic review of autism intervention research published from 1990 to 2017 (972 articles in total, most of them single-case studies with preschool and elementary-aged children). It names 28 teaching practices with enough evidence to count as evidence-based, among them prompting (140 articles), reinforcement (106), video modeling (97), naturalistic intervention (75), social skills training (74), visual supports (65), parent-implemented intervention (55), peer-based instruction (44), discrete trial training (38), time delay (31), modeling (28) and task analysis (13). Cited for the teaching methods this program is built from, not as a test of this exact protocol."
 release: launch
-status: reviewed
-reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-13
-reviewedContentHash: "0e4cb04ffb6e029b"
-version: "0.1"
+status: draft
+reviewedBy: pending
+reviewedDate: pending
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-13"
+  note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -80,6 +102,8 @@ version: "0.1"
 ## Goal
 
 The learner will touch, point to or give the item or picture an adult names, from a group of at least 3, across materials, people and settings.
+
+**How this fits the research.** Teaching learners to point to, touch or give a named item from a group, with prompts that fade, is common practice in ABA listener programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 1 small single-case study with 4 participants (autistic children aged 3–5), plus practice recommendations for teaching listener skills (Grow & LeBlanc, 2013). A large systematic review of 972 autism intervention articles (Hume et al., 2021) lists the methods this program is built from, such as discrete trial training (38 articles), prompting (140) and reinforcement (106), among its 28 evidence-based practices.
 
 ## When not to use this
 
@@ -181,3 +205,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - Fisher et al. (2019) studied learners who had not yet learned any items by name but could copy words and match pictures; they recommend teaching those two skills first.
+- **Added 2026-12-19 (research-note pass after the Reddit feedback):** the "How this fits the research" note at the end of Goal, and the review source Hume et al. (2021, autism evidence-based practices; practice counts read from Table 2 of the PMC full text). Study and participant counts in the note come from each source's evidence details.

@@ -92,12 +92,34 @@ sources:
   population: "autism"
   evidenceNote: "Single-case design; the specific design was not confirmed from the full text."
   summary: Three 5-year-olds with autism watched a short video, filmed over an adult's shoulder so that only the hands and materials showed, of a household task such as setting the table, feeding a pet, cleaning a fish bowl or mailing a letter. They watched it once before each try. All three learned their tasks, kept doing them without the video and a month later, and did them at home too. One child needed the screen lowered and a pointing cue to pay attention. The children already imitated, followed short directions and liked videos.
+- authors: Hume, K., Steinbrenner, J. R., Odom, S. L., Morin, K. L., Nowell, S. W., Tomaszewski, B., Szendrey, S., McIntyre, N. S., Yücesoy-Özkan, S., & Savage, M. N.
+  year: 2021
+  title: "Evidence-based practices for children, youth, and young adults with autism: Third generation review"
+  journal: Journal of Autism and Developmental Disorders
+  volume: "51"
+  issue: "11"
+  pages: 4013–4032
+  doi: 10.1007/s10803-020-04844-2
+  pmid: "33449225"
+  pmcid: PMC8510990
+  url: "https://pubmed.ncbi.nlm.nih.gov/33449225/"
+  role: Review
+  design: systematic review or meta-analysis
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "972 intervention articles (1990–2017) with autistic participants from birth to 22 years"
+  evidenceNote: "Practice counts are from Table 2 of the full text on PMC. A correction was published in 2023 (J Autism Dev Disord 53(1):514)."
+  summary: "A systematic review of autism intervention research published from 1990 to 2017 (972 articles in total, most of them single-case studies with preschool and elementary-aged children). It names 28 teaching practices with enough evidence to count as evidence-based, among them prompting (140 articles), reinforcement (106), video modeling (97), naturalistic intervention (75), social skills training (74), visual supports (65), parent-implemented intervention (55), peer-based instruction (44), discrete trial training (38), time delay (31), modeling (28) and task analysis (13). Cited for the teaching methods this program is built from, not as a test of this exact protocol."
 release: launch
-status: reviewed
-reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-15
-reviewedContentHash: "b66482991fcea69a"
-version: "0.1"
+status: draft
+reviewedBy: pending
+reviewedDate: pending
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-15"
+  note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -105,6 +127,8 @@ version: "0.1"
 ## Goal
 
 The learner will put toys and materials back in their places when an activity ends or when asked, without further reminders.
+
+**How this fits the research.** Teaching cleanup with pictures, a short video model, prompts that fade and rewards is common practice in ABA daily-living programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 3 small single-case studies with 12 participants in total (10 autistic children, aged 5–6 where reported, and 2 typically developing children). A large systematic review of 972 autism intervention articles (Hume et al., 2021) lists the methods this program is built from, such as video modeling (97 articles), visual supports (65) and prompting (140), among its 28 evidence-based practices.
 
 ## When not to use this
 
@@ -218,3 +242,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - **Evidence gap:** no study teaching toy clean-up on its own was found. Reeve et al. taught helping in general (including putting items on a shelf and wiping), and Jimenez-Gomez et al. included clean-up as one schedule step. Picture-labeled bins and starting with one toy are common practice.
 - **Page numbers:** ProQuest lists Shipley-Benamou et al. as starting on p. 165; Crossref lists pp. 166–177. Crossref used.
 - Not read: Fjellstedt & Sulzer-Azaroff (1973) JABA 6(1):125–130 (PMC1310814; tokens shortened delay to putting toys away; scanned PDF, Wiley ePDF access not available in this session); Pierce & Schreibman (1994) JABA 27(3):471–481 (PMC1297828; pictorial self-management of daily living skills; same access problem).
+- **Added 2026-12-19 (research-note pass after the Reddit feedback):** the "How this fits the research" note at the end of Goal, and the review source Hume et al. (2021, autism evidence-based practices; practice counts read from Table 2 of the PMC full text). Study and participant counts in the note come from each source's evidence details.

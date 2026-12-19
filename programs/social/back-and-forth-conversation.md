@@ -88,12 +88,33 @@ sources:
   ages: "8 years and two teenagers"
   population: "autism"
   summary: Two teenagers and one 8-year-old with autism, all in regular classes, were taught conversation skills chosen from a direct assessment and parent input. Skills included following a new topic with two related turns, changing the topic when the partner looked bored, and saying "thank you" after a compliment. Teaching was behavioral skills training (reason, models of right and wrong responses, 10-trial role play), then real conversations in which a printed card showing the skill was held up after a miss. Two participants also needed rewards for correct responses. Skills reached high levels with the trainer and generally carried over to new adults and, for the child, a new peer. Gains lasted up to 4 months.
+- authors: Wang, S.-Y., Parrila, R., & Cui, Y.
+  year: 2013
+  title: "Meta-analysis of social skills interventions of single-case research for individuals with autism spectrum disorders: Results from three-level HLM"
+  journal: Journal of Autism and Developmental Disorders
+  volume: "43"
+  issue: "7"
+  pages: 1701–1716
+  doi: 10.1007/s10803-012-1726-2
+  pmid: "23212808"
+  url: "https://pubmed.ncbi.nlm.nih.gov/23212808/"
+  role: Review
+  design: systematic review or meta-analysis
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "115 single-case social-skills studies with 343 autistic participants"
+  evidenceNote: "Summary from the published abstract."
+  summary: "A meta-analysis of 115 single-case studies (343 autistic participants) of interventions that taught social skills. On average the interventions had a clear positive effect. Intervention length, participants' age and gender, and how fully studies were reported did not change the effect; studies with stronger designs (multiple baseline or reversal) showed larger effects. Cited for the overall body of social-skills research, not as a test of this exact protocol."
 release: launch
-status: reviewed
-reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-13
-reviewedContentHash: "f3c5477761086478"
-version: "0.1"
+status: draft
+reviewedBy: pending
+reviewedDate: pending
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-13"
+  note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -101,6 +122,8 @@ version: "0.1"
 ## Goal
 
 The learner will keep a conversation going with adults and peers for several turns by answering, adding related information, commenting and asking questions back, without scripts or prompts.
+
+**How this fits the research.** Teaching conversation turns with models, scripts that are faded, and practice with different partners is common practice in ABA social-skills programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 3 small single-case studies with 8 participants in total (autistic learners from about 5 years old to teenagers). A meta-analysis of 115 single-case social-skills studies with 343 autistic participants (Wang et al., 2013) found a clear positive average effect, with larger effects in the studies with stronger designs.
 
 ## When not to use this
 
@@ -220,3 +243,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - The "choose the route" split in step 2 is my suggestion, not from a study.
 - Sarokoff et al. (2001) had only 2 children; one made no unscripted comments in later probes.
 - Candidates not read: Charlop & Milstein (1989, JABA, 10.1901/jaba.1989.22-275, video modeling of conversation); Grosberg & Charlop (2017, JABA, 10.1002/jaba.403, text-message prompts); Custer et al. (2021, JABA, 10.1002/jaba.752, adults); Garcia-Albea et al. (2014, JABA, 10.1002/jaba.125, audio scripts).
+- **Added 2026-12-19 (research-note pass after the Reddit feedback):** the "How this fits the research" note at the end of Goal, and the review source Wang et al. (2013, social skills). Study and participant counts in the note come from each source's evidence details.

@@ -86,6 +86,23 @@ sources:
   population: "autism"
   evidenceNote: "Single-case design; the specific design was not confirmed from the full text."
   summary: Three 5-year-olds with autism learned household tasks such as setting the table and feeding a pet from a short over-the-shoulder video watched before each try, and kept doing them without the video. Cited here as one way to teach a single activity before it goes on the schedule.
+- authors: Koyama, T., & Wang, H.-T.
+  year: 2011
+  title: "Use of activity schedule to promote independent performance of individuals with autism and other intellectual disabilities: A review"
+  journal: Research in Developmental Disabilities
+  volume: "32"
+  issue: "6"
+  pages: 2235–2242
+  doi: 10.1016/j.ridd.2011.05.003
+  pmid: "21645988"
+  url: "https://pubmed.ncbi.nlm.nih.gov/21645988/"
+  role: Review
+  design: systematic review or meta-analysis
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "23 experimental activity-schedule studies with people with autism or intellectual disabilities"
+  evidenceNote: "Summary from the published abstract."
+  summary: "A review of 23 experimental studies in which learners with autism or other intellectual disabilities were taught to use their own activity schedule for several activities. Schedules increased engagement and on-task behavior most often, and also helped learners start and move between activities on their own and, in some studies, arrange their own schedule. Few studies measured social validity or had caregivers run the schedules. Cited for the overall body of activity-schedule research, not as a test of this exact protocol."
 - authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
   year: 2016
   title: Communication Bill of Rights
@@ -109,11 +126,15 @@ sources:
   population: "not applicable (guidance page, not a study)"
   summary: "The professional ethics code for BCBAs and BCaBAs. Cited for the general duties it sets out, such as protecting client dignity, privacy and welfare, obtaining consent, and supervising the people who carry out services. It does not prescribe the specific steps in this protocol."
 release: launch
-status: reviewed
-reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-15
-reviewedContentHash: "f5732136988fb3ad"
-version: "0.1"
+status: draft
+reviewedBy: pending
+reviewedDate: pending
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-15"
+  note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -121,6 +142,8 @@ version: "0.1"
 ## Goal
 
 The learner will use a picture or device schedule to complete a daily routine of several activities in order, and to move from one activity to the next, without adult reminders.
+
+**How this fits the research.** Teaching learners to follow a picture or device schedule, with adult prompts given from behind and faded, is common practice in ABA programs for independence. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 3 small single-case studies with 12 participants in total (10 autistic learners, aged 5–14 where reported, and 2 typically developing children). A review of 23 experimental activity-schedule studies (Koyama & Wang, 2011) found that schedules helped learners with autism or intellectual disabilities stay engaged, start and move between activities on their own and, in some studies, arrange their own schedules.
 
 ## When not to use this
 
@@ -231,3 +254,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - **Overlap:** this program uses the same method as Play › Playing independently with activity schedules, applied to daily routines and chores. Consider cross-linking the two.
 - **Population:** MacDuff et al. worked with boys aged 9–14 in a group home with leisure and homework activities, not self-care routines. Jimenez-Gomez et al. tested the morning routine only with typically developing children. Use for self-care routines with autistic learners extrapolates.
 - Not read: Pierce & Schreibman (1994) JABA 27(3):471–481 (PMC1297828; children with autism used picture books to do daily living tasks such as setting the table and making the bed with no adult present; scanned PDF, and Wiley ePDF access was not available in this session). It is the most direct study for this program and should be read before review.
+- **Added 2026-12-19 (research-note pass after the Reddit feedback):** the "How this fits the research" note at the end of Goal, and the review source Koyama & Wang (2011, activity schedules). Study and participant counts in the note come from each source's evidence details.

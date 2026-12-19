@@ -69,6 +69,23 @@ sources:
   population: "autism (boys)"
   evidenceNote: "Single-case design; the specific design was not confirmed from the full text."
   summary: Seven boys with autism (about 6–12 years) were shown a favorite snack or drink and immediately heard "I want (item)". After 3 correct copies, the adult waited 2 s longer before modeling, up to 10 s. All seven learned to ask on their own (18 of 20 trials) and used the request with a new room, a new person and untaught items.
+- authors: McCammon, M. N., Wolfe, K., & Check, A. R.
+  year: 2024
+  title: A review of the environmental variables included in mand training interventions
+  journal: The Analysis of Verbal Behavior
+  volume: "40"
+  issue: "2"
+  pages: 345–378
+  doi: 10.1007/s40616-024-00211-9
+  pmid: "40124242"
+  pmcid: PMC11925842
+  url: "https://pubmed.ncbi.nlm.nih.gov/40124242/"
+  role: Review
+  design: systematic review or meta-analysis
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "45 single-case mand-training studies with 118 preschool-aged children"
+  summary: "A systematic review of 45 single-case studies (118 preschool-aged participants) that taught young children to ask for things. Most studies checked preferences to choose what to teach, set up the learner's motivation before teaching, and gave exactly what was asked for. Few checked that the learner showed interest before prompting, taught both when the item was wanted and when it was not, or watched whether the learner used what they got. The authors conclude the research cannot yet say which of these parts are essential. Cited for the overall body of mand-training research, not as a test of this exact protocol."
 - authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
   year: 2016
   title: Communication Bill of Rights
@@ -81,11 +98,15 @@ sources:
   population: "not applicable (guidance page, not a study)"
   summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
 release: launch
-status: reviewed
-reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-13
-reviewedContentHash: "2f9d7a17a675280b"
-version: "0.1"
+status: draft
+reviewedBy: pending
+reviewedDate: pending
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-13"
+  note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -93,6 +114,8 @@ version: "0.1"
 ## Goal
 
 The learner will ask for wanted items and activities (by word, sign or picture, as chosen by the BCBA) when the item is present and wanted, without an adult first asking "What do you want?" or modeling the word, across different adults, settings and items. Response form (vocal, sign, picture or device) set by the supervising BCBA for each learner.
+
+**How this fits the research.** Teaching learners to ask for things they want at the moment they want them, and fading prompts with a short wait, is common practice in ABA mand training. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 2 small single-case studies with 10 participants in total (3 learners aged 6–18 with developmental disabilities and 7 autistic boys aged about 6–12), and both are older studies (1985 and 2004). A systematic review of 45 single-case mand-training studies with 118 preschool-aged participants (McCammon et al., 2024) found that most studies set up the learner's motivation and gave exactly what was asked for, but could not yet say which parts of mand training are essential.
 
 ## When not to use this
 
@@ -209,3 +232,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Full text of both sources read 2026-12-08 (open access on PMC: Charlop et al. 1985, PMC1308002, scanned PDF; Bourret et al. 2004, PMC1284489).** The delay steps, criterion, trial-ending error rule, 1-minute assessment and the three matched approaches now come from those papers. Both used food, drinks and leisure items with older children and teens.
 - Overlap: PECS covers picture-based requesting in depth. Later programs in this subsection (asking for actions, help, missing items) build on this one.
+- **Added 2026-12-19 (research-note pass after the Reddit feedback):** the "How this fits the research" note at the end of Goal, and the review source McCammon et al. (2024, mand training). Study and participant counts in the note come from each source's evidence details.

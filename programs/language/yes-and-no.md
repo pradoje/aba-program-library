@@ -52,6 +52,24 @@ sources:
   population: "autism (boys)"
   evidenceNote: "Multiple baseline design across verbal operants (confirmed from the full text)."
   summary: Three boys with autism (about 3 to 7 years old) were taught to say yes and no in three situations, when offered a food ("Do you want...?"), about a picture ("Is this a dog?") and about a fact ("Does a dog say moo?"). For offers, a "yes" to a food the child did not want was scored as an error and the food stayed close for a few seconds. Teaching used a full spoken model of the answer, then just the first sound, then no help. Learning one item usually spread to other items of the same kind, but learning yes or no in one situation did not spread to the other situations. Each had to be taught, and fact questions needed the most teaching.
+- authors: Hume, K., Steinbrenner, J. R., Odom, S. L., Morin, K. L., Nowell, S. W., Tomaszewski, B., Szendrey, S., McIntyre, N. S., Yücesoy-Özkan, S., & Savage, M. N.
+  year: 2021
+  title: "Evidence-based practices for children, youth, and young adults with autism: Third generation review"
+  journal: Journal of Autism and Developmental Disorders
+  volume: "51"
+  issue: "11"
+  pages: 4013–4032
+  doi: 10.1007/s10803-020-04844-2
+  pmid: "33449225"
+  pmcid: PMC8510990
+  url: "https://pubmed.ncbi.nlm.nih.gov/33449225/"
+  role: Review
+  design: systematic review or meta-analysis
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "972 intervention articles (1990–2017) with autistic participants from birth to 22 years"
+  evidenceNote: "Practice counts are from Table 2 of the full text on PMC. A correction was published in 2023 (J Autism Dev Disord 53(1):514)."
+  summary: "A systematic review of autism intervention research published from 1990 to 2017 (972 articles in total, most of them single-case studies with preschool and elementary-aged children). It names 28 teaching practices with enough evidence to count as evidence-based, among them prompting (140 articles), reinforcement (106), video modeling (97), naturalistic intervention (75), social skills training (74), visual supports (65), parent-implemented intervention (55), peer-based instruction (44), discrete trial training (38), time delay (31), modeling (28) and task analysis (13). Cited for the teaching methods this program is built from, not as a test of this exact protocol."
 - authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
   year: 2016
   title: Communication Bill of Rights
@@ -64,11 +82,15 @@ sources:
   population: "not applicable (guidance page, not a study)"
   summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
 release: launch
-status: reviewed
-reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-13
-reviewedContentHash: "99d6c2b2b099524d"
-version: "0.1"
+status: draft
+reviewedBy: pending
+reviewedDate: pending
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-13"
+  note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -76,6 +98,8 @@ version: "0.1"
 ## Goal
 
 The learner will answer yes and no in three separate uses, each taught and probed on its own: (1) to offers, where the answer tells adults what the learner wants right now and is always honored, including a change of mind; (2) about what they see; and (3) about facts. Only (2) and (3) have correct answers that an adult can check. The learner may answer by speech, a nod or shake, a sign or a device.
+
+**How this fits the research.** Teaching yes and no as separate skills (answering offers, answering about what the learner sees, and answering about facts) is common practice in ABA language programs, and honoring every yes or no to an offer follows the right to accept and refuse in the NJC Communication Bill of Rights. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 1 small single-case study with 3 participants (autistic boys aged about 3–7). We did not find a systematic review on teaching yes and no. A large systematic review of 972 autism intervention articles (Hume et al., 2021) lists the methods this program is built from, such as discrete trial training (38 articles), prompting (140) and reinforcement (106), among its 28 evidence-based practices.
 
 ## When not to use this
 
@@ -182,3 +206,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read on PMC (open access) on 2026-12-09.**
 - One study (3 boys). "No" to offers could not be taught for 2 of 3 because the "non-preferred" foods were not disliked enough, so use items the learner truly refuses. Generalization to everyday questions was not tested.
 - Holding a non-preferred food near the learner's mouth after a wrong "yes" (study procedure) may not be acceptable; the reviewing BCBA to decide whether to keep it.
+- **Added 2026-12-19 (research-note pass after the Reddit feedback):** the "How this fits the research" note at the end of Goal, and the review source Hume et al. (2021, autism evidence-based practices; practice counts read from Table 2 of the PMC full text). Study and participant counts in the note come from each source's evidence details.

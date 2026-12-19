@@ -79,12 +79,32 @@ sources:
   population: "autism"
   evidenceNote: "Single-case design; the specific design was not confirmed from the full text."
   summary: "A 2-year-old with autism who had not learned motor imitation was taught body movements he could not see himself do, such as touching his ear. He sat facing a mirror, with the adult behind him modeling and a second adult giving physical prompts. Prompts were faded from full guidance to a 2-s delay. Movements taught with the mirror reached mastery in about half the sessions of those taught face to face, and stayed accurate when the mirror was removed."
+- authors: Ledford, J. R., & Windsor, S. A.
+  year: 2021
+  title: "Systematic review of interventions designed to teach imitation to young children with disabilities"
+  journal: Topics in Early Childhood Special Education
+  volume: "42"
+  issue: "2"
+  pages: 202–214
+  doi: 10.1177/02711214211007190
+  url: "https://doi.org/10.1177/02711214211007190"
+  role: Review
+  design: systematic review or meta-analysis
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "34 sources on teaching imitation to young children with disabilities"
+  evidenceNote: "Summary from the published abstract (checked on Crossref)."
+  summary: "A systematic review of 34 sources that taught imitation to young children with disabilities, using either repeated table trials or teaching built into play and routines. Results were more often positive when imitation was the main thing measured and was measured during teaching. In the higher-quality studies, teaching built into play more often showed a clear effect. The authors recommend cues, prompts and rewards for imitation, starting with toddlers, paying attention to why a child imitates, and teaching in varied settings. Cited for the overall body of imitation research, not as a test of this exact protocol."
 release: launch
-status: reviewed
-reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-17
-reviewedContentHash: "acf101b2f8b5191b"
-version: "0.1"
+status: draft
+reviewedBy: pending
+reviewedDate: pending
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-17"
+  note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -92,6 +112,8 @@ version: "0.1"
 ## Goal
 
 The learner will copy an adult's actions with objects and body movements within a few seconds of seeing them, including new actions not directly taught, in structured trials and during play, across different people and settings.
+
+**How this fits the research.** Teaching learners to copy actions with toys and body movements, both at the table and during play, is common practice in ABA early learning programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 3 small single-case studies with 10 participants in total (autistic children aged about 2–4). A systematic review of 34 sources on teaching imitation to young children with disabilities (Ledford & Windsor, 2021) found positive results for both table and play-based teaching, with play-based teaching more often showing a clear effect in the higher-quality studies.
 
 ## When not to use this
 
@@ -214,3 +236,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Young et al. (1994) full text read 2026-12-08 (open access on PMC, PMC1297853, scanned PDF):** attending routine, 6-s wait, match scoring, session structure, unreinforced probes and the no-prompt approach now come from it. Ingersoll & Schreibman (2006) full text read 2026-12-08 via ProQuest. The reciprocal imitation phases, model rate, three-model rule and physical prompt now come from it. **Added for the reviewing BCBA's OK:** Miller et al. (2015, JABA), read in full 2026-12-08 via the publisher. It supplies the prompt-delay steps and the mirror option. It is a single-child study. The prompt hierarchy and object-before-motor ordering are from common practice.
 - Vineland tag: dropped at review (Gross Motor was only approximate; imitation is not a Vineland subdomain).
 - Domain fit: imitation sits in Academic > Copying actions per the goal list, though it is often thought of as an early learning skill.
+- **Added 2026-12-19 (research-note pass after the Reddit feedback):** the "How this fits the research" note at the end of Goal, and the review source Ledford & Windsor (2021, imitation). Study and participant counts in the note come from each source's evidence details.

@@ -67,6 +67,24 @@ sources:
   ages: "27–36 months"
   population: "toddlers in early intervention for developmental delays"
   summary: Five toddlers (27 to 36 months) whose repeated words were unclear practiced matching sounds on a tablet app, choosing which of two buttons made the same sound, word or phrase as a sample. Steps moved from very different sounds to words that differ only slightly. Each step was mastered after 3 correct in a row. Four of the five toddlers then repeated more of 20 two-syllable words clearly; one toddler who had only just started talking did not improve.
+- authors: Hume, K., Steinbrenner, J. R., Odom, S. L., Morin, K. L., Nowell, S. W., Tomaszewski, B., Szendrey, S., McIntyre, N. S., Yücesoy-Özkan, S., & Savage, M. N.
+  year: 2021
+  title: "Evidence-based practices for children, youth, and young adults with autism: Third generation review"
+  journal: Journal of Autism and Developmental Disorders
+  volume: "51"
+  issue: "11"
+  pages: 4013–4032
+  doi: 10.1007/s10803-020-04844-2
+  pmid: "33449225"
+  pmcid: PMC8510990
+  url: "https://pubmed.ncbi.nlm.nih.gov/33449225/"
+  role: Review
+  design: systematic review or meta-analysis
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "972 intervention articles (1990–2017) with autistic participants from birth to 22 years"
+  evidenceNote: "Practice counts are from Table 2 of the full text on PMC. A correction was published in 2023 (J Autism Dev Disord 53(1):514)."
+  summary: "A systematic review of autism intervention research published from 1990 to 2017 (972 articles in total, most of them single-case studies with preschool and elementary-aged children). It names 28 teaching practices with enough evidence to count as evidence-based, among them prompting (140 articles), reinforcement (106), video modeling (97), naturalistic intervention (75), social skills training (74), visual supports (65), parent-implemented intervention (55), peer-based instruction (44), discrete trial training (38), time delay (31), modeling (28) and task analysis (13). Cited for the teaching methods this program is built from, not as a test of this exact protocol."
 - authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
   year: 2016
   title: Communication Bill of Rights
@@ -79,11 +97,15 @@ sources:
   population: "not applicable (guidance page, not a study)"
   summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
 release: launch
-status: reviewed
-reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-13
-reviewedContentHash: "cbe5fabbb124bd4a"
-version: "0.1"
+status: draft
+reviewedBy: pending
+reviewedDate: pending
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-13"
+  note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -91,6 +113,8 @@ version: "0.1"
 ## Goal
 
 The learner will repeat words, and then short phrases, clearly and right after an adult says them, including words that were never directly taught.
+
+**How this fits the research.** Teaching learners to repeat sounds, words and then phrases right after a model, with rewards for closer and clearer tries, is common practice in ABA early language programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 2 small single-case studies with 7 participants in total (2 autistic teenagers aged 11 and 15 with speech sound disorder, and 5 toddlers aged 27–36 months with developmental delays). We did not find a systematic review on repeating (echoic) training. A large systematic review of 972 autism intervention articles (Hume et al., 2021) lists the methods this program is built from, such as modeling (28 articles), prompting (140) and reinforcement (106), among its 28 evidence-based practices.
 
 ## When not to use this
 
@@ -196,3 +220,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - Aravamudhan and Awasthi (2020) worked with 2 older children (11 and 15) on blends at the start of words. Sun et al. (2024) worked with 5 toddlers; one did not improve, and the authors suggest that learners who just started talking may also need work on making the sounds. Neither study teaches phrases; step 9 is not from these sources.
 - Speech sound work overlaps with speech-language pathology; coordinate with the learner's SLP.
+- **Added 2026-12-19 (research-note pass after the Reddit feedback):** the "How this fits the research" note at the end of Goal, and the review source Hume et al. (2021, autism evidence-based practices; practice counts read from Table 2 of the PMC full text). Study and participant counts in the note come from each source's evidence details.

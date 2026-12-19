@@ -51,7 +51,7 @@ test("the site shows evidence per source, the card line and a design filter", ()
   assert.equal(run(root, "build-site.js", ["--include-drafts", "--out", "site"]).code, 0);
   const page = readFileSync(join(root, "site/programs/greetings.html"), "utf8");
   assert.match(page, /<strong>Evidence:<\/strong> Single-case experimental design · 4 participants · 10–13 years · severe intellectual disability/);
-  assert.match(page, /2 studies: 2 single-case, 7 participants/);
+  assert.match(page, /3 studies: 2 single-case, 1 systematic review, 7 participants/);
   const index = readFileSync(join(root, "site/index.html"), "utf8");
   assert.match(index, /<select id="design"/);
   assert.match(index, /<option value="randomized trial">Randomized trial<\/option>/);

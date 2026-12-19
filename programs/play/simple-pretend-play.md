@@ -106,12 +106,33 @@ sources:
   ages: "3–6 years"
   population: "autism"
   summary: "Five children with autism (ages 3 to 6) who could talk, imitate and play with toys as intended, but never used one object as another, were taught to do so. The adult held up an everyday object (a bowl), asked what it could be, and prompted with pictures of look-alike things (a hat), then with a spoken model and action. Each object had 5 practiced ideas. All five children reached 5 or more ideas per object, came up with some untaught ones, and kept them a week later. Two children checked 10 months later offered mostly new ideas. Few carried the skill to untaught objects."
+- authors: Kuhaneck, H., Spitzer, S. L., & Bodison, S. C.
+  year: 2020
+  title: "A systematic review of interventions to improve the occupation of play in children with autism"
+  journal: "OTJR: Occupation, Participation and Health"
+  volume: "40"
+  issue: "2"
+  pages: 83–98
+  doi: 10.1177/1539449219880531
+  pmid: "31642399"
+  url: "https://pubmed.ncbi.nlm.nih.gov/31642399/"
+  role: Review
+  design: systematic review or meta-analysis
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "20 play-intervention papers (1980–2019) with autistic children"
+  evidenceNote: "Summary from the published abstract."
+  summary: "A systematic review of 20 papers (1980–2019) on interventions to improve play in autistic children; the search included pretend and imaginative play. Interventions included parent education, changed toys or play spaces, the adult imitating the child, and modeling by an adult, a peer or video. Imitating the child and modeling for the child had moderate to strong support; other strategies had weaker or mixed support. Cited for the overall body of play research, not as a test of this exact protocol."
 release: launch
-status: reviewed
-reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-17
-reviewedContentHash: "fd3cc34b5c63cc87"
-version: "0.1"
+status: draft
+reviewedBy: pending
+reviewedDate: pending
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-17"
+  note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -119,6 +140,8 @@ version: "0.1"
 ## Goal
 
 The learner will do simple pretend actions with toys during free play, without prompts, and begin to link actions into short sequences, across different toys, people and settings.
+
+**How this fits the research.** Teaching pretend play by modeling actions with toys (live, by a peer or on video), prompting and fading, and following the learner's lead is common practice in ABA play programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 3 small single-case studies and 1 small study whose design could not be confirmed, with 17 participants in total (autistic children, aged 3–8 where reported). A systematic review of 20 play-intervention papers with autistic children (Kuhaneck et al., 2020) found moderate to strong support for modeling and for the adult imitating the child, with weaker or mixed support for other strategies.
 
 ## When not to use this
 
@@ -254,3 +277,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **MacDonald et al. (2009) full text read 2026-12-08 (open access on PMC, PMC2649844):** the video-modeling steps, session length, mastery suggestion and limits on new play come from it. It teaches reciprocal play with a peer (closer to "Role play"); it is cited here for the video-modeling option. Stahmer (1995) had no publisher full text available; ProQuest (checked 2026-12-08) has the abstract only. Its summary and the PRT elements are still from the abstract. It is kept as the only source for the PRT approach. **Added for the reviewing BCBA's OK:** Agana et al. (2025, JABA, open access, PMC12302316), read in full 2026-12-08. It supplies the real-object option, the prompt order and the toy-test format. Its participants were 7 to 8 years old and already did single pretend actions.
 - **Added for the reviewing BCBA's OK:** Lee et al. (2019, Behavior Modification), read in full 2026-12-08 via Sage. It supplies the object-substitution option (step 10). Suggested mastery for that option, from the study: 5 or more different ideas, each named and acted out, on 3 checks in a row, for each object. Its learners already spoke in sentences, so the option is not for early learners.
 - "Pivotal response training" is the name of a specific approach; mentioning it is descriptive. Please confirm you're comfortable with that.
+- **Added 2026-12-19 (research-note pass after the Reddit feedback):** the "How this fits the research" note at the end of Goal, and the review source Kuhaneck et al. (2020, play). Study and participant counts in the note come from each source's evidence details.
