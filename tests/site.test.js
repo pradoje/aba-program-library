@@ -110,6 +110,13 @@ test("the public build has SEO files, canonical links and a root-relative 404 pa
   assert.match(b.read("privacy.html"), /No accounts and no cookies/);
   assert.match(b.read("about.html"), /<a href="mailto:/);
   assert.doesNotMatch(b.read("about.html"), /\]\(mailto:/);
+  const methods = b.read("how-programs-are-made.html");
+  assert.match(methods, /no independent or peer review/);
+  assert.match(methods, /How AI was used/);
+  assert.match(methods, /\d+ different sources/);
+  assert.match(sitemap, /how-programs-are-made\.html/);
+  assert.match(b.read("about.html"), /href="how-programs-are-made\.html"/);
+  assert.match(page, /href="\.\.\/how-programs-are-made\.html"/);
 });
 
 test("preview builds are never indexed", () => {

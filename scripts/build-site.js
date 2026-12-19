@@ -332,7 +332,7 @@ ${body}
 </main>
 <footer class="site-footer">
   <p class="footer-disclaimer">${ICON.shield}Run under the supervision of a BCBA.</p>
-  <p>Content <a href="${base}license-content.html">CC BY 4.0</a> · Code <a href="${base}license-code.html">MIT</a> · <a href="${base}privacy.html">Privacy and terms</a>${REPO_URL ? ` · <a href="${REPO_URL}">Contribute on GitHub</a>` : ""}</p>
+  <p>Content <a href="${base}license-content.html">CC BY 4.0</a> · Code <a href="${base}license-code.html">MIT</a> · <a href="${base}how-programs-are-made.html">How programs are made</a> · <a href="${base}privacy.html">Privacy and terms</a>${REPO_URL ? ` · <a href="${REPO_URL}">Contribute on GitHub</a>` : ""}</p>
 </footer>
 </body>
 </html>
@@ -474,6 +474,7 @@ function aboutPage(programs, contentVersion) {
 
 <h2 class="group-header">How content is written</h2>
 <div class="grouped-card">${bulletList([
+    "Read [How programs are made](how-programs-are-made.html) for who reviews the programs, how the research was found and graded, how AI was used, and known limits.",
     "Every protocol is an original, plain-language summary. No journal articles or passages are included on this site.",
     "Every source links to its DOI, PubMed or publisher page.",
     "Each study lists its design, number of participants, their ages and who took part. Most ABA studies are small single-case experiments; the library shows those details rather than giving a strength grade.",
@@ -957,6 +958,116 @@ ${contact ? `<p class="fine">${contact}</p>` : ""}</div>`;
   });
 }
 
+/// Counts for the "How programs are made" page, worked out from the programs in this build so the
+/// page never goes out of date. A source cited by several programs is counted once.
+function methodStats(programs) {
+  const unique = new Map();
+  for (const p of programs) for (const s of p.sources || []) unique.set(s.doi || s.url || s.title, s);
+  const sources = [...unique.values()];
+  const has = (re) => (s) => re.test(String(s.design || ""));
+  const notConfirmed = sources.filter((s) =>
+    [s.design, s.participants, s.ages, s.population, s.evidenceNote].some((v) => /not confirmed/i.test(String(v ?? "")))
+  ).length;
+  return {
+    programs: programs.length,
+    reviewed: programs.filter(isReviewed).length,
+    sources: sources.length,
+    singleCase: sources.filter(has(/single-case/i)).length,
+    systematic: sources.filter(has(/systematic review|meta-analysis/i)).length,
+    groupTrials: sources.filter(has(/randomized|group comparison/i)).length,
+    notConfirmed,
+    withReview: programs.filter((p) => (p.sources || []).some((s) => /systematic review|meta-analysis/i.test(String(s.design || "")))).length,
+  };
+}
+
+/// "How programs are made": the review process, the reviewer, where the program list and the
+/// research came from, how evidence is described, AI-assisted drafting and known limits.
+/// Written in answer to a BCBA's public questions; the wording needs the maintainer's approval.
+function methodsPage(programs) {
+  const n = methodStats(programs);
+  const reviewers = REVIEWERS.length
+    ? bulletList(REVIEWERS.map(reviewerWithCertification))
+    : "<p>No reviewers listed yet.</p>";
+  const contact = CONTACT_EMAIL ? `[${CONTACT_EMAIL}](${mailto(CONTACT_EMAIL, "BCBA reviewer")})` : "";
+  const body = `
+<div class="grouped-card"><p>This page explains how the programs in this library are written, checked and sourced, including what is not done yet. It is meant to help you decide how much to rely on a program. In short: each program is a summary of common ABA teaching practice with published studies as examples. <strong>One BCBA</strong> reviews every program before it is published. There has been <strong>no independent or peer review</strong> yet. Drafts were written with help from an AI assistant.</p></div>
+
+<h2 class="group-header">What "BCBA reviewed" means here</h2>
+<div class="grouped-card">${bulletList([
+    `**One reviewer.** Every published program has been read and approved by the BCBA listed below. Right now that is the only reviewer, and it is also the person who runs the library. No second BCBA, outside expert or peer-review process has checked the programs yet.`,
+    "**What the review checks:** that the steps are clinically sound and safe for the skill; that each study summary and its details (design, number of participants, ages) match the cited paper; that citations and links are correct; that the text is original; that the safety sections fit the skill; and that every clinical choice not taken directly from a study (a prompt delay, a mastery criterion, a stopping rule) is acceptable as written.",
+    "**What it does not do:** it is not a formal rating of each study's methodological quality, it is not a systematic review, and it is not a review of any learner's individual plan.",
+    "**A review covers one version.** If a program changes after it is approved, the site marks it **BCBA review pending** again until it is reviewed again. Earlier reviews stay listed on the program with the version they covered.",
+    "**How it is enforced.** Approvals are recorded by a script, not typed by hand. It refuses to approve a program that still has an open flag, a placeholder, or a study detail marked unconfirmed, and it stores a fingerprint of the approved text so any later change is detected.",
+  ])}</div>
+
+<h2 class="group-header">Who reviews</h2>
+<div class="grouped-card">${reviewers}
+<p>A BCBA certification shows training and supervised experience in behavior analysis in general. It does not by itself show expertise in every skill area in this library, and you should weigh the review with that in mind.</p>
+<p class="fine">Certification can be verified in the BACB certificant registry.</p></div>
+
+<h2 class="group-header">Where the program list came from</h2>
+<div class="grouped-card">${bulletList([
+    "The list of programs was written first, as a list of skills commonly taught in early ABA programs, grouped into this library's own five areas (Language, Social, Play, Daily Living, Academic). The research for each program was searched for afterwards.",
+    "VB-MAPP areas and Vineland-3 subdomains were used as a reference while the list was put together, and each program was then matched to the closest area by hand. Those matches are approximate and appear only as optional tags for BCBAs (the \"Show assessment tags\" switch on the About page). No assessment item, milestone or wording is used.",
+    "VB-MAPP and Vineland are trademarks of their respective owners. This library is not affiliated with or endorsed by them.",
+  ])}</div>
+
+<h2 class="group-header">How the research was found</h2>
+<div class="grouped-card">${bulletList([
+    "For each program we searched PubMed, PubMed Central, Crossref and journal publishers' sites for studies that taught that skill, mostly in behavior-analytic journals. Where a systematic review or meta-analysis of the procedure exists, it is cited, so a program does not rest on one or two papers.",
+    "The search was thorough but not systematic: there was no registered protocol, no fixed search strings and no second person screening results. Relevant studies may have been missed.",
+    "Every citation links to its DOI, PubMed or publisher page so you can check it. No article text or PDF is copied onto this site; summaries are written in our own words.",
+  ])}</div>
+
+<h2 class="group-header">How the evidence is described</h2>
+<div class="grouped-card">${bulletList([
+    "Each protocol describes a procedure that is common practice in ABA. The cited studies are examples of that practice, not proof that the exact protocol works for every learner. Each program says this in a short **How this fits the research** note.",
+    "That note gives a plain strength-of-evidence count: how many studies, of what kind, and how many participants in total. It also names a systematic review where one exists.",
+    "Each source lists its design, number of participants, their ages and who took part. We show these details instead of giving a grade, because no formal quality rating has been applied to the studies.",
+    `Across the ${n.programs} published programs there are ${n.sources} different sources: ${n.singleCase} single-case experiments, ${n.systematic} systematic reviews or meta-analyses, ${n.groupTrials} group studies, and the rest narrative reviews, guidelines or other designs. Most of the evidence is small single-case research.`,
+  ])}</div>
+
+<h2 class="group-header">Full text and abstracts</h2>
+<div class="grouped-card">${bulletList([
+    "Most sources were read in full. Some could not be, usually because the paper is behind a paywall we could not get through.",
+    `For those, the summary was written from the abstract and the publisher's details, and any detail the abstract does not give (for example the exact single-case design or the participants' ages) is written as **not confirmed from the full text**. Right now that applies to at least one detail of ${n.notConfirmed} of the ${n.sources} sources.`,
+    "The protocol steps are not copied from any single paper. They describe common practice, and are checked against the papers that were read in full and against the reviews cited.",
+  ])}</div>
+
+<h2 class="group-header">How AI was used</h2>
+<div class="grouped-card">${bulletList([
+    "Drafts were written with help from an AI assistant (Claude, made by Anthropic). It searched the databases above, read the papers that were available, and wrote first drafts of the protocols, the study summaries and the evidence details.",
+    "While drafting, any line that made a clinical choice not taken directly from a study was flagged, and any study detail it could not confirm was marked as unconfirmed. A program cannot be approved until every flag has been cleared by the reviewing BCBA.",
+    "The reviewing BCBA decides what is published, and the BCBA review described above applies to every published program. AI drafting can still produce errors, which is one more reason corrections are welcome.",
+  ])}</div>
+
+<h2 class="group-header">Known limits</h2>
+<div class="grouped-card">${bulletList([
+    "One reviewer, who also runs the library. No independent review yet.",
+    "No formal appraisal of each study's quality, and no systematic search.",
+    "Most cited studies are single-case experiments with a few participants each, often young autistic children, so results may not carry over to other learners.",
+    "Some study details come from abstracts only, as marked.",
+    "Programs are general teaching guides. They are a starting point for a BCBA's own assessment and clinical judgment, not an individual treatment plan.",
+    `Published so far: ${n.reviewed} reviewed programs. More are in review.`,
+  ])}</div>
+
+<h2 class="group-header">Help make it better</h2>
+<div class="grouped-card">${bulletList([
+    `**BCBAs who want to review programs** are very welcome, in any skill area. Reviewers are listed on this page with their certification number. ${contact ? `Write to ${contact}.` : ""}`,
+    "**Found a mistake** in a protocol, a study summary or a citation? Use **Report a problem** on the program, or the Contribute section of the [About page](about.html). Corrections are public, so describe the problem only and never include anything that could identify a client.",
+    "**Plans:** add independent BCBA reviewers, and look at applying a published quality rating for single-case research to the cited studies.",
+  ])}</div>`;
+  return page({
+    title: `${SITE_NAME} · How programs are made`,
+    description: "How the ABA Program Library's programs are written, sourced and reviewed, and their known limits.",
+    path: "how-programs-are-made.html",
+    largeTitle: "How programs are made",
+    kind: "license",
+    body,
+  });
+}
+
 // ---------- build ----------
 
 const REVIEWERS = loadPublicReviewers();
@@ -978,6 +1089,7 @@ writeFileSync(join(OUT, "report.html"), reportPage(programs, contentVersion));
 writeFileSync(join(OUT, "about.html"), aboutPage(programs, contentVersion));
 writeFileSync(join(OUT, "request.html"), requestPage());
 writeFileSync(join(OUT, "privacy.html"), privacyPage());
+writeFileSync(join(OUT, "how-programs-are-made.html"), methodsPage(programs));
 writeFileSync(join(OUT, "license-content.html"), licensePage("LICENSE-CONTENT", "Content licence (CC BY 4.0)", "license-content.html"));
 writeFileSync(join(OUT, "license-code.html"), licensePage("LICENSE", "Code licence (MIT)", "license-code.html"));
 for (const p of programs) writeFileSync(join(OUT, "programs", `${p.slug}.html`), programPage(p));
@@ -1009,7 +1121,7 @@ writeFileSync(
 );
 if (SITE_URL && !NOINDEX) {
   const entries = [
-    ["", null], ["browse.html", null], ["report.html", null], ["request.html", null], ["about.html", null],
+    ["", null], ["browse.html", null], ["report.html", null], ["request.html", null], ["about.html", null], ["how-programs-are-made.html", null],
     ["privacy.html", null], ["license-content.html", null], ["license-code.html", null],
     ...[...programs]
       .sort((a, b) => a.slug.localeCompare(b.slug))
