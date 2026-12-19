@@ -9,12 +9,19 @@ import { evidenceSummary } from "../scripts/lib/evidence.js";
 
 const src = (design, participants, role = "Primary study") => ({ role, design, participants });
 
-test("card line counts studies by design and adds participants; guidance pages are not studies", () => {
+test("card line separates primary studies, reviews and guidance; only primary participants are added", () => {
   assert.equal(evidenceSummary({ sources: [src("single-case experimental design", 3), src("single-case experimental design", 2), src("randomized controlled trial", 39), src("other", "not applicable", "Guideline")] }),
-    "3 studies: 2 single-case, 1 randomized trial, 44 participants");
+    "3 primary studies (2 single-case, 1 randomized trial; 44 participants) · 1 guidance source");
   assert.equal(evidenceSummary({ sources: [src("single-case experimental design", 3), src("single-case experimental design", "unconfirmed")] }),
-    "2 studies: 2 single-case, at least 3 participants");
+    "2 single-case studies (at least 3 participants)");
   assert.equal(evidenceSummary({ sources: [{ role: "Primary study" }, { role: "Review" }] }), "2 studies cited");
+  // Asking for a Break or Saying No, as reviewed on 2026-12-19: 2 primary studies with 5
+  // participants, 1 systematic review and 2 guidance sources. The review's own counts stay in its entry.
+  assert.equal(evidenceSummary({ sources: [src("single-case experimental design", 2), src("single-case experimental design", 3),
+    src("systematic review or meta-analysis", "not applicable", "Review"), src("other", "not applicable", "Guideline"), src("other", "not applicable", "Guideline")] }),
+    "2 single-case studies (5 participants) · 1 systematic review · 2 guidance sources");
+  // A narrative review is a review even when its role says Primary study.
+  assert.equal(evidenceSummary({ sources: [src("narrative review", "not applicable")] }), "No primary studies · 1 narrative review");
 });
 
 test("launch programs need design, participants, ages and population on every source; backlog does not", () => {
@@ -51,7 +58,7 @@ test("the site shows evidence per source, the card line and a design filter", ()
   assert.equal(run(root, "build-site.js", ["--include-drafts", "--out", "site"]).code, 0);
   const page = readFileSync(join(root, "site/programs/greetings.html"), "utf8");
   assert.match(page, /<strong>Evidence:<\/strong> Single-case experimental design · 4 participants · 10–13 years · severe intellectual disability/);
-  assert.match(page, /3 studies: 2 single-case, 1 systematic review, 7 participants/);
+  assert.match(page, /2 single-case studies \(7 participants\) · 1 systematic review/);
   const index = readFileSync(join(root, "site/index.html"), "utf8");
   assert.match(index, /<select id="design"/);
   assert.match(index, /<option value="randomized trial">Randomized trial<\/option>/);

@@ -30,22 +30,53 @@ export const UNCONFIRMED = "unconfirmed";
 /// Studies are every source except guidance pages (role Guideline).
 export const studiesOf = (p) => p.sources.filter((s) => s.role !== "Guideline");
 
-/// "3 studies: 2 single-case, 1 randomized trial, 44 participants". Falls back to the old
-/// "N studies cited" for programs without evidence details (backlog drafts).
+const REVIEW_DESIGNS = new Set(["systematic review or meta-analysis", "narrative review"]);
+
+/// How a source is counted: "primary" (an investigation with its own participants, replications
+/// included), "review" (systematic or narrative review: its participants are other studies' and are
+/// never added to the primary total) or "guidance" (professional guidance, role Guideline).
+export function sourceKind(s) {
+  if (s.role === "Guideline") return "guidance";
+  if (s.role === "Review" || REVIEW_DESIGNS.has(s.design)) return "review";
+  return "primary";
+}
+
+const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
+
+/// Card line, e.g. "2 single-case studies (5 participants) · 1 systematic review · 2 guidance sources".
+/// Participants are added up from primary studies only, and only where a study's count is known;
+/// "at least" marks a total with an unknown count. Samples are not checked for overlap (the
+/// methodology page says so). Falls back to "N sources cited" without evidence details.
 export function evidenceSummary(p) {
-  const studies = studiesOf(p);
-  const n = studies.length;
-  const count = n === 1 ? "1 study" : `${n} studies`;
-  if (!n) return "No studies cited";
-  if (!studies.every((s) => DESIGNS.includes(s.design))) return n === 1 ? "1 study cited" : `${n} studies cited`;
-  const byDesign = new Map();
-  for (const s of studies) byDesign.set(DESIGN_SHORT[s.design], (byDesign.get(DESIGN_SHORT[s.design]) || 0) + 1);
-  const designs = [...byDesign.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([d, k]) => `${k} ${d}`);
-  const counted = studies.filter((s) => Number.isInteger(s.participants));
-  const total = counted.reduce((a, s) => a + s.participants, 0);
-  const unknown = studies.some((s) => s.participants === UNCONFIRMED);
-  const people = counted.length ? `${unknown ? "at least " : ""}${total} participant${total === 1 ? "" : "s"}` : null;
-  return `${count}: ${[...designs, people].filter(Boolean).join(", ")}`;
+  const sources = p.sources || [];
+  if (!sources.length) return "No sources cited";
+  if (!sources.every((s) => s.role === "Guideline" || DESIGNS.includes(s.design))) {
+    const n = studiesOf(p).length;
+    return n ? (n === 1 ? "1 study cited" : `${n} studies cited`) : "No studies cited";
+  }
+  const primary = sources.filter((s) => sourceKind(s) === "primary");
+  const reviews = sources.filter((s) => sourceKind(s) === "review");
+  const guidance = sources.filter((s) => sourceKind(s) === "guidance");
+  const parts = [];
+  if (primary.length) {
+    const byDesign = new Map();
+    for (const s of primary) byDesign.set(DESIGN_SHORT[s.design], (byDesign.get(DESIGN_SHORT[s.design]) || 0) + 1);
+    const counted = primary.filter((s) => Number.isInteger(s.participants));
+    const total = counted.reduce((a, s) => a + s.participants, 0);
+    const unknown = primary.some((s) => !Number.isInteger(s.participants));
+    const people = counted.length ? `${unknown ? "at least " : ""}${plural(total, "participant", "participants")}` : "participants not confirmed";
+    const label = byDesign.size === 1
+      ? `${plural(primary.length, `${[...byDesign.keys()][0]} study`, `${[...byDesign.keys()][0]} studies`)}`
+      : `${plural(primary.length, "primary study", "primary studies")} (${[...byDesign.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([d, k]) => `${k} ${d}`).join(", ")})`;
+    parts.push(byDesign.size === 1 ? `${label} (${people})` : label.replace(/\)$/, `; ${people})`));
+  } else {
+    parts.push("No primary studies");
+  }
+  const byReview = new Map();
+  for (const s of reviews) byReview.set(DESIGN_SHORT[s.design] || "review", (byReview.get(DESIGN_SHORT[s.design] || "review") || 0) + 1);
+  for (const [d, k] of [...byReview.entries()].sort((a, b) => a[0].localeCompare(b[0]))) parts.push(plural(k, d, `${d}s`));
+  if (guidance.length) parts.push(plural(guidance.length, "guidance source", "guidance sources"));
+  return parts.join(" · ");
 }
 
 /// Short design labels a program's studies use, for the design filter.

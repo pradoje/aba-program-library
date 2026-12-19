@@ -24,7 +24,7 @@ import { join, resolve } from "node:path";
 import { createHash } from "node:crypto";
 import { ROOT, DOMAIN_ORDER, loadPrograms, loadPublicReviewers } from "./lib/programs.js";
 import { reviewerWithCertification } from "./lib/reviewers.js";
-import { sourceEvidenceLine, studyDesigns, DESIGN_SHORT } from "./lib/evidence.js";
+import { sourceEvidenceLine, studyDesigns, DESIGN_SHORT, sourceKind } from "./lib/evidence.js";
 import { PLACEHOLDER_RE } from "./lib/review.js";
 import { PENDING_OPEN, PENDING_CLOSE, stripPending, DEFAULT_TOKEN } from "./lib/defaults.js";
 import { loadLibrarySettings, libraryIndexBlock, licenseText, mailto, CREDIT_TEXT } from "./lib/library.js";
@@ -733,8 +733,7 @@ function programParts(p, prefix = "") {
     protocolSection("Example targets", `<div class="chip-flow">${p.targets.map((t) => `<span class="pill">${esc(t)}</span>`).join("")}</div>`, prefix),
   ].filter(Boolean).join("\n");
 
-  const sources = p.sources
-    .map((s) => {
+  const sourceCard = (s) => {
       const c = apa(s);
       const pub = publisherURL(s);
       const pm = pubMedURL(s);
@@ -752,8 +751,17 @@ function programParts(p, prefix = "") {
   </p>
   ${pm ? `<p class="also"><a href="${esc(pm)}" rel="noopener">Also on PubMed ›</a></p>` : ""}
 </article>`;
-    })
-    .join("\n");
+  };
+  // Grouped by kind so primary evidence, reviews and professional guidance are never mixed up.
+  const SOURCE_GROUPS = [
+    ["primary", "Primary studies", "Investigations with their own participants. The participant total on this page adds up these studies only; we have not checked whether any of them share participants."],
+    ["review", "Reviews", "Reviews summarize other studies. Their study and participant counts are given in their own entries and are not added to the total above."],
+    ["guidance", "Professional guidance", "Guidance from professional or public-health organizations. Not research studies."],
+  ];
+  const sources = `<p class="evidence-overview"><strong>Evidence at a glance:</strong> ${esc(p.evidenceSummary)}</p>` + SOURCE_GROUPS.map(([kind, heading, note]) => {
+    const list = p.sources.filter((s) => sourceKind(s) === kind);
+    return list.length ? `<h3 class="group-header source-group">${heading} · ${list.length}</h3><p class="fine pad">${note}</p>\n${list.map(sourceCard).join("\n")}` : "";
+  }).join("\n");
 
   const simplified = simplifiedHTML(p, prefix);
   const simplifiedTitles = simplifiedParts(p.simplifiedProtocol).map((x) => x.title).filter(Boolean);

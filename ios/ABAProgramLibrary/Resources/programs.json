@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": "8cedb9c6c97a",
+  "contentVersion": "9e75d7edf145",
   "reviewers": [
     {
       "name": "Juan Prado",
@@ -180,7 +180,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "4 studies: 3 single-case, 1 systematic review, 7 participants"
+      "evidenceSummary": "3 single-case studies (7 participants) · 1 systematic review"
     },
     {
       "id": "prog-asking-for-a-break-or-saying-no-001",
@@ -338,7 +338,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "3 studies: 2 single-case, 1 systematic review, 5 participants"
+      "evidenceSummary": "2 single-case studies (5 participants) · 1 systematic review · 2 guidance sources"
     },
     {
       "id": "prog-asking-for-attention-001",
@@ -496,7 +496,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "4 studies: 3 single-case, 1 systematic review, 11 participants"
+      "evidenceSummary": "3 single-case studies (11 participants) · 1 systematic review"
     },
     {
       "id": "prog-asking-for-clarification-001",
@@ -609,7 +609,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "2 studies: 2 single-case, 8 participants"
+      "evidenceSummary": "2 single-case studies (8 participants)"
     },
     {
       "id": "prog-asking-for-help-001",
@@ -761,7 +761,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "3 studies: 2 single-case, 1 systematic review, 4 participants"
+      "evidenceSummary": "2 single-case studies (4 participants) · 1 systematic review · 1 guidance source"
     },
     {
       "id": "prog-asking-for-missing-items-001",
@@ -866,7 +866,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "2 studies: 1 single-case, 1 systematic review, 3 participants"
+      "evidenceSummary": "1 single-case study (3 participants) · 1 systematic review"
     },
     {
       "id": "prog-asking-questions-001",
@@ -1003,7 +1003,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "3 studies: 2 single-case, 1 systematic review, 6 participants"
+      "evidenceSummary": "2 single-case studies (6 participants) · 1 systematic review"
     },
     {
       "id": "prog-describing-words-adjectives-001",
@@ -1163,7 +1163,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "5 studies: 3 single-case, 2 systematic review, 9 participants"
+      "evidenceSummary": "3 single-case studies (9 participants) · 2 systematic reviews"
     },
     {
       "id": "prog-finding-items-001",
@@ -1298,7 +1298,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "3 studies: 1 narrative review, 1 single-case, 1 systematic review, 4 participants"
+      "evidenceSummary": "1 single-case study (4 participants) · 1 narrative review · 1 systematic review"
     },
     {
       "id": "prog-following-one-step-directions-001",
@@ -1443,7 +1443,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "3 studies: 1 narrative review, 1 single-case, 1 systematic review, 2 participants"
+      "evidenceSummary": "1 single-case study (2 participants) · 1 narrative review · 1 systematic review · 1 guidance source"
     },
     {
       "id": "prog-naming-actions-001",
@@ -1584,7 +1584,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "4 studies: 2 single-case, 2 systematic review, 8 participants"
+      "evidenceSummary": "2 single-case studies (8 participants) · 2 systematic reviews"
     },
     {
       "id": "prog-naming-body-parts-001",
@@ -1738,7 +1738,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "4 studies: 3 single-case, 1 systematic review, 9 participants"
+      "evidenceSummary": "3 single-case studies (9 participants) · 1 systematic review · 1 guidance source"
     },
     {
       "id": "prog-naming-colors-and-shapes-001",
@@ -1881,7 +1881,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "4 studies: 2 single-case, 2 systematic review, 9 participants"
+      "evidenceSummary": "2 single-case studies (9 participants) · 2 systematic reviews"
     },
     {
       "id": "prog-naming-objects-and-pictures-001",
@@ -2035,7 +2035,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "4 studies: 3 single-case, 1 systematic review, 10 participants"
+      "evidenceSummary": "3 single-case studies (10 participants) · 1 systematic review"
     },
     {
       "id": "prog-naming-parts-and-features-001",
@@ -2159,7 +2159,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "3 studies: 2 single-case, 1 systematic review, 6 participants"
+      "evidenceSummary": "2 single-case studies (6 participants) · 1 systematic review"
     },
     {
       "id": "prog-repeating-words-and-phrases-001",
@@ -2307,7 +2307,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "3 studies: 2 single-case, 1 systematic review, 7 participants"
+      "evidenceSummary": "2 single-case studies (7 participants) · 1 systematic review · 1 guidance source"
     },
     {
       "id": "prog-requesting-actions-001",
@@ -2446,7 +2446,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "3 studies: 2 single-case, 1 systematic review, 8 participants"
+      "evidenceSummary": "2 single-case studies (8 participants) · 1 systematic review · 1 guidance source"
     },
     {
       "id": "prog-requesting-favorite-items-001",
@@ -2595,7 +2595,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "3 studies: 2 single-case, 1 systematic review, 10 participants"
+      "evidenceSummary": "2 single-case studies (10 participants) · 1 systematic review · 1 guidance source"
     },
     {
       "id": "prog-requesting-with-sentences-and-describing-words-001",
@@ -2734,7 +2734,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "3 studies: 2 single-case, 1 systematic review, 6 participants"
+      "evidenceSummary": "2 single-case studies (6 participants) · 1 systematic review · 1 guidance source"
     },
     {
       "id": "prog-yes-and-no-001",
@@ -2865,7 +2865,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "2 studies: 1 single-case, 1 systematic review, 3 participants"
+      "evidenceSummary": "1 single-case study (3 participants) · 1 systematic review · 1 guidance source"
     },
     {
       "id": "prog-back-and-forth-conversation-001",
@@ -3022,7 +3022,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "4 studies: 3 single-case, 1 systematic review, 8 participants"
+      "evidenceSummary": "3 single-case studies (8 participants) · 1 systematic review"
     },
     {
       "id": "prog-greetings-001",
@@ -3170,7 +3170,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "3 studies: 2 single-case, 1 systematic review, 7 participants"
+      "evidenceSummary": "2 single-case studies (7 participants) · 1 systematic review · 1 guidance source"
     },
     {
       "id": "prog-sharing-001",
@@ -3309,7 +3309,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "3 studies: 1 group comparison, 1 single-case, 1 systematic review, 36 participants"
+      "evidenceSummary": "2 primary studies (1 group comparison, 1 single-case; 36 participants) · 1 systematic review"
     },
     {
       "id": "prog-taking-turns-and-waiting-001",
@@ -3442,7 +3442,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "3 studies: 2 single-case, 1 systematic review, 5 participants"
+      "evidenceSummary": "2 single-case studies (5 participants) · 1 systematic review"
     },
     {
       "id": "prog-cleaning-up-001",
@@ -3604,7 +3604,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "4 studies: 3 single-case, 1 systematic review, 12 participants"
+      "evidenceSummary": "3 single-case studies (12 participants) · 1 systematic review"
     },
     {
       "id": "prog-following-a-schedule-001",
@@ -3785,7 +3785,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "4 studies: 3 single-case, 1 systematic review, 12 participants"
+      "evidenceSummary": "3 single-case studies (12 participants) · 1 systematic review · 2 guidance sources"
     },
     {
       "id": "prog-getting-dressed-001",
@@ -3975,7 +3975,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "6 studies: 3 single-case, 2 case study, 1 systematic review, 19 participants"
+      "evidenceSummary": "5 primary studies (3 single-case, 2 case study; 19 participants) · 1 systematic review"
     },
     {
       "id": "prog-getting-lost-001",
@@ -4108,7 +4108,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "3 studies: 2 narrative review, 1 single-case, 3 participants"
+      "evidenceSummary": "1 single-case study (3 participants) · 2 narrative reviews"
     },
     {
       "id": "prog-handwashing-001",
@@ -4273,7 +4273,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "4 studies: 3 single-case, 1 systematic review, 15 participants"
+      "evidenceSummary": "3 single-case studies (15 participants) · 1 systematic review · 1 guidance source"
     },
     {
       "id": "prog-toothbrushing-001",
@@ -4444,7 +4444,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "4 studies: 1 other, 1 randomized trial, 1 single-case, 1 systematic review, 34 participants"
+      "evidenceSummary": "3 primary studies (1 other, 1 randomized trial, 1 single-case; 34 participants) · 1 systematic review · 1 guidance source"
     },
     {
       "id": "prog-using-toys-the-right-way-001",
@@ -4602,7 +4602,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "4 studies: 3 single-case, 1 systematic review, 6 participants"
+      "evidenceSummary": "3 single-case studies (6 participants) · 1 systematic review"
     },
     {
       "id": "prog-playing-independently-with-activity-schedules-001",
@@ -4753,7 +4753,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "3 studies: 2 single-case, 1 systematic review, 7 participants"
+      "evidenceSummary": "2 single-case studies (7 participants) · 1 systematic review · 1 guidance source"
     },
     {
       "id": "prog-simple-pretend-play-001",
@@ -4930,7 +4930,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "5 studies: 3 single-case, 1 other, 1 systematic review, 17 participants"
+      "evidenceSummary": "4 primary studies (3 single-case, 1 other; 17 participants) · 1 systematic review"
     },
     {
       "id": "prog-imitating-actions-001",
@@ -5075,7 +5075,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "4 studies: 3 single-case, 1 systematic review, 10 participants"
+      "evidenceSummary": "3 single-case studies (10 participants) · 1 systematic review"
     },
     {
       "id": "prog-matching-001",
@@ -5211,7 +5211,7 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "3 studies: 1 case study, 1 single-case, 1 systematic review, 2 participants"
+      "evidenceSummary": "2 primary studies (1 case study, 1 single-case; 2 participants) · 1 systematic review"
     }
   ]
 }
