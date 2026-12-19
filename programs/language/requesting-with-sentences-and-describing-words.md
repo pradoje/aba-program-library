@@ -43,6 +43,11 @@ sources:
   pmcid: PMC1868824
   url: "https://pubmed.ncbi.nlm.nih.gov/17471798/"
   role: Primary study
+  design: single-case experimental design
+  participants: 3
+  ages: "preschool age (exact ages not confirmed from the full text)"
+  population: "preschoolers at risk for language delay"
+  evidenceNote: "Reversal and multiple baseline designs (from the published abstract)."
   summary: Three preschoolers at risk for language delay first had their usual way of asking identified (often grabbing or whining). Items were then given for 30 s only after a single-word or framed request ("I want the cars, please"), with a spoken model that was faded by a delay that grew 1 s after each correct request. Teaching one or two framed requests led to framed requests for other toy sets that were never taught, for all three children.
 - authors: Betz, A. M., Higbee, T. S., Kelley, K. N., Sellers, T. P., & Pollard, J. S.
   year: 2011
@@ -56,15 +61,41 @@ sources:
   pmcid: PMC3120073
   url: "https://pubmed.ncbi.nlm.nih.gov/21709793/"
   role: Primary study
+  design: single-case experimental design
+  participants: 3
+  ages: "3–4 years"
+  population: "autism"
+  evidenceNote: "Single-case design; the specific design was not confirmed from the full text."
   summary: Three preschoolers with autism (3–4 years) who always asked for snacks the same way ("I want ___") were taught new frames ("Can I please have ___?", "I would like ___") with a recorded script on a button that was faded word by word. When each frame was rewarded only the first time it was used in a session, the children began using more different ways of asking.
+- authors: McCammon, M. N., Wolfe, K., & Check, A. R.
+  year: 2024
+  title: A review of the environmental variables included in mand training interventions
+  journal: The Analysis of Verbal Behavior
+  volume: "40"
+  issue: "2"
+  pages: 345–378
+  doi: 10.1007/s40616-024-00211-9
+  pmid: "40124242"
+  pmcid: PMC11925842
+  url: "https://pubmed.ncbi.nlm.nih.gov/40124242/"
+  role: Review
+  design: systematic review or meta-analysis
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "45 single-case mand-training studies with 118 preschool-aged children"
+  summary: "A systematic review of 45 single-case studies (118 preschool-aged participants) that taught young children to ask for things. Most studies checked preferences to choose what to teach, set up the learner's motivation before teaching, and gave exactly what was asked for. Few checked that the learner showed interest before prompting, taught both when the item was wanted and when it was not, or watched whether the learner used what they got. The authors conclude the research cannot yet say which of these parts are essential. Cited for the overall body of mand-training research, not as a test of this exact protocol."
 - authors: National Joint Committee for the Communication Needs of Persons With Severe Disabilities
   year: 2016
   title: Communication Bill of Rights
   journal: American Speech-Language-Hearing Association (web page; first published in Brady et al., 2016, American Journal on Intellectual and Developmental Disabilities)
   url: "https://www.asha.org/NJC/Communication-Bill-of-Rights/"
   role: Guideline
+  design: other
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "not applicable (guidance page, not a study)"
   summary: "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
-release: backlog
+release: launch
 status: draft
 reviewedBy: pending
 reviewedDate: pending
@@ -76,6 +107,14 @@ version: "0.1"
 ## Goal
 
 The learner's understandable requests (a word, sign, picture, device message or gesture) will always be honored. Building on that, the learner will learn to ask with full phrases (subject + verb + item, e.g., "I want the puzzle, please"), will use several different polite forms rather than one fixed phrase, and will add a describing word when there is a real choice to make (two sizes, two colors), across people and settings.
+
+**How this fits the research.** ⚑ Honoring a request and modeling a slightly longer phrase, and teaching new ways to ask once one phrase is solid, is common practice in ABA and language intervention. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 2 small single-case studies with 6 participants in total (3 preschoolers at risk for language delay and 3 autistic children aged 3 to 4). Describing words in requests were not tested in these studies. A systematic review of 45 single-case mand-training studies with 118 preschool-aged participants (McCammon et al., 2024) found that most studies set up the learner's motivation and gave exactly what was asked for, but could not yet say which parts of mand training are essential.
+
+## When not to use this
+
+- ⚑ The learner does not yet ask for many items with single words, signs, pictures or a device (start with Requesting Favorite Items).
+- Never hold back an item the learner clearly asked for until they say a longer phrase.
+- For learners who use AAC, the BCBA (and speech therapist, if involved) sets up phrase options on the device before this program starts.
 
 ## Teaching procedure
 
@@ -100,6 +139,11 @@ The learner's understandable requests (a word, sign, picture, device message or 
 - **Unclear request:** ask a choice question ("The big one or the small one?") and accept any clear answer.
 - **Same frame repeated** (variety phase only): model a different frame next time; the request is still honored ⚑.
 - Problem behavior: follow the learner's behavior plan; once calm, model the request.
+
+## Assent and stopping
+
+{{default:assent-core}}
+- ⚑ If modeling or practice sets frustrate the learner, give the item without a model and keep practice sets short; tell the BCBA.
 
 ## Reinforcement
 
@@ -134,15 +178,20 @@ The learner already asks in some way. Always give what they ask for when you und
 3. In short practice sets, wait up to 5 seconds before saying the phrase, so they have a chance to say it themselves.
 4. Write down two things: the request was honored, and whether they used the phrase on their own.
 5. If they only ever use one phrase, show new ones with the script button or card ("Can I please have").
-6. Describing words: offer two versions that really differ (big cookie, small cookie). If you can't tell which they want, ask "Which one?" and accept a word, point or button. Say "the big cookie" as you give it. ⚑
+6. Describing words: offer two versions that really differ (big cookie, small cookie). If you can't tell which they want, ask "Which one?" and accept a word, point or button. Say "the big cookie" as you give it.
 7. If there's only one, one word is enough: give it right away.
 
 ### If they get it wrong or don't respond
 
 1. Short request you understand: give the item and say the full phrase once.
 2. Unclear request: ask "This one or that one?" and accept any clear answer.
-3. Same phrase every time (variety phase only): show a different phrase next time. Still give the item. ⚑
+3. Same phrase every time (variety phase only): show a different phrase next time. Still give the item.
 4. Problem behavior: follow the behavior plan. When calm, show the request.
+
+### When to stop and tell your BCBA
+
+{{default:stop-core-simplified}}
+- If your models frustrate them, just give the item and keep practice short. Tell your BCBA.
 
 ### Rewards
 
@@ -151,13 +200,14 @@ The learner already asks in some way. Always give what they ask for when you und
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when about 80% of requests are full phrases on their own (before you say anything) for 3 sessions, also for new items, they use several different phrases, and they name the difference when there are two versions.
+Your BCBA sets the exact rule. Tell your BCBA when about 80% of requests are full phrases on their own (before you say anything) for 3 sessions, also for new items, they use several different phrases, and they name the difference when there are two versions.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
+- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - Describing words in requests (adjectives) are not directly tested in these sources. Owen et al. (2024, JABA, doi 10.1002/jaba.1026, qualifying autoclitics) and Sellers et al. (2016, AVB, PMC4883552) are candidates to add after reading.
+- **Added 2026-12-19:** McCammon et al. (2024), a systematic review, for the strength-of-evidence note. Its summary is from the published abstract; the PMC full text was not available to the tools used. Hernandez's designs are from the abstract; Betz's design and Hernandez's exact ages could not be re-checked, so they use the "not confirmed from the full text" wording.
 - Hernandez et al.'s participants were preschoolers at risk for language delay (not all autistic).
