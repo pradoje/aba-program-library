@@ -1,0 +1,28 @@
+# Proposed patch for getting-lost. Not published. See proposals/README.md.
+id: getting-lost-scoring-consistency
+title: "Getting lost: make baseline credit and the mastery score agree, for speech, card and AAC"
+kind: substantive
+target:
+  program: getting-lost
+  section: masteryCriteria
+baseVersion: '0.2'
+original: "score of 3 (called out, found a worker, said \"I'm lost\")"
+proposed: "score of 3 (called out or signaled for the caregiver, found a worker, and told the worker \"\
+  I'm lost\" by speech, card or device; going straight to a worker and telling them also scores 3, as\
+  \ in baseline)"
+rationale: "Teaching procedure step 3 gives full credit (3) for going straight to a worker and saying\
+  \ \"I'm lost\" without calling out, and accepts the card; the mastery rule lists calling out and only\
+  \ \"said\". These should agree, and should name the card and AAC the program already allows."
+basis: "Clinical judgment; Bergstrom et al. (2012) scoring as described in the program. The choice between\
+  \ the two readings is a clinical decision."
+decisionNeeded: "Which rule do you want? (a) Going straight to a worker counts as 3 everywhere (proposed\
+  \ text), or (b) calling out is required for mastery, and baseline step 3 changes to match. Either way,\
+  \ card and device responses count."
+flags:
+- program: getting-lost
+  question: "Consider showing the title as \"Getting help when separated\" (old title kept in formerTitles\
+    \ so links, saved lists and searches still work). A title change is a content change and needs re-approval."
+status: applied
+decision: "Accepted as proposed: option (a). The rename flag is still open."
+decidedBy: "Juan Prado, BCBA"
+decidedDate: "2026-12-19"

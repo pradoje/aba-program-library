@@ -1,0 +1,92 @@
+# Curated search terms: abbreviations and everyday names that clinicians, caregivers and
+# progress reports use for the skills in this library. Read by the website build
+# (scripts/lib/search.js) for Search and for Report's "Paste a list". Changing this file changes no
+# program and no approval.
+#
+#   terms     what people type or paste (case, accents, hyphens, plurals and spacing don't matter)
+#   programs  the programs this term names exactly. Search ranks them first, and a pasted line
+#             that names exactly one of them is added without asking.
+#   related   programs that are relevant but are not the whole of what the term means. Search
+#             shows them under "Related programs", and Paste a list asks before adding any.
+#   note      shown above related programs, in plain words. Say what the programs are not.
+#   planned   a topic the library does not have yet: Search and Paste a list say so and link to
+#             Request, and never suggest it is live.
+#
+# Only list a program under `programs` when the term really means that program. When in doubt,
+# use `related`. Slugs that the build does not publish are ignored.
+
+terms:
+  - terms: [toothbrushing, tooth brushing, brushing teeth, brush teeth, teeth brushing, brushing your teeth]
+    programs: [toothbrushing]
+  - terms: [handwashing, hand washing, washing hands, wash hands]
+    programs: [handwashing]
+  - terms: [receptive ID, receptive identification, receptive labeling, receptive labelling, receptive objects]
+    programs: [finding-items]
+  - terms: [matching, match to sample, matching to sample, identical matching, nonidentical matching, MTS]
+    programs: [matching]
+  - terms: [mand, manding, early mands, mand training, requesting]
+    programs: [requesting-favorite-items]
+    related: [requesting-actions, requesting-with-sentences-and-describing-words, asking-for-help, asking-for-missing-items, asking-for-attention, asking-for-a-break-or-saying-no, asking-questions, asking-for-clarification]
+    note: These programs each teach one kind of request (mand).
+  - terms: [FCT, functional communication training, functional communication]
+    related: [asking-for-a-break-or-saying-no, asking-for-help, asking-for-attention, requesting-favorite-items, requesting-actions]
+    note: These programs teach communication responses that are often taught in FCT. None of them is a complete FCT plan, which needs a functional assessment and a behavior plan written by the BCBA.
+  - terms: [AAC, augmentative and alternative communication, speech generating device, SGD, communication device, PECS, picture exchange]
+    related: [requesting-favorite-items, asking-for-a-break-or-saying-no, asking-for-help, yes-and-no, requesting-actions]
+    note: These programs accept AAC (a device, picture card or sign) as the learner's response. None of them teaches how to choose or set up an AAC system.
+  - terms: [LR, listener responding, listener response, listener skills, receptive language]
+    related: [finding-items, following-one-step-directions, naming-actions, naming-body-parts]
+    note: “LR” here means listener responding. These programs teach responding to what someone says.
+  - terms: [tact, tacting, tacts, labeling, labelling, expressive labeling, expressive ID, naming]
+    programs: [naming-objects-and-pictures]
+    related: [naming-actions, naming-body-parts, naming-colors-and-shapes, naming-parts-and-features, describing-words-adjectives]
+    note: These programs each teach naming (tacting) one kind of thing.
+  - terms: [intraverbal, intraverbals, WH questions, wh-questions]
+    programs: [answering-wh-questions]
+    related: [back-and-forth-conversation, yes-and-no, asking-for-clarification]
+  - terms: [echoic, echoics, vocal imitation, verbal imitation]
+    programs: [repeating-words-and-phrases]
+  - terms: [motor imitation, imitation, gross motor imitation, object imitation]
+    programs: [imitating-actions]
+  - terms: [ADL, ADLs, activities of daily living, self-care, self care, daily living skills]
+    related: [handwashing, toothbrushing, getting-dressed, cleaning-up, following-a-schedule]
+    note: Daily living programs in this library.
+  - terms: [NET, natural environment teaching, incidental teaching]
+    related: [requesting-favorite-items, requesting-actions, asking-for-missing-items, asking-for-attention]
+    note: These programs include teaching during everyday activities. None of them is a guide to NET as a whole.
+  - terms: [dressing, getting dressed, putting on clothes]
+    programs: [getting-dressed]
+  - terms: [elopement, getting lost, lost, separated, wandering, safety skills]
+    related: [getting-lost]
+    note: This program teaches asking for help when separated from a caregiver. It is not a plan for elopement or wandering, which needs the BCBA's own safety assessment.
+  - terms: [activity schedule, activity schedules, independent play]
+    programs: [playing-independently-with-activity-schedules]
+    related: [following-a-schedule]
+  - terms: [visual schedule, picture schedule, schedule following]
+    programs: [following-a-schedule]
+  - terms: [pretend play, symbolic play, play skills]
+    related: [simple-pretend-play, using-toys-the-right-way, playing-independently-with-activity-schedules]
+  - terms: [toy play, functional play, appropriate toy play]
+    programs: [using-toys-the-right-way]
+  - terms: [turn taking, turn-taking, waiting]
+    programs: [taking-turns-and-waiting]
+  - terms: [conversation, conversation skills, reciprocal conversation]
+    programs: [back-and-forth-conversation]
+  - terms: [joint attention, bids for attention]
+    related: [asking-for-attention]
+  - terms: [break, break request, requesting a break, refusal, saying no, rejecting, protesting]
+    programs: [asking-for-a-break-or-saying-no]
+  - terms: [help, requesting help, help request]
+    programs: [asking-for-help]
+  - terms: [yes no, yes/no, yes and no]
+    programs: [yes-and-no]
+  - terms: [toileting, toilet training, potty training, using the toilet]
+    planned: Toileting
+  - terms: [mealtime, feeding, eating]
+    planned: Mealtime
+  - terms: [reading, sight words]
+    planned: Reading
+  - terms: [writing, handwriting, fine motor]
+    planned: Writing & fine motor
+  - terms: [math, counting, numbers]
+    planned: Math

@@ -51,8 +51,10 @@ test("earlier approvals are shown with the version they covered, never as curren
   assert.equal(b.code, 0, b.out);
   const page = b.read("programs/accepting-no-and-waiting.html");
   assert.match(page, /BCBA review pending/);
-  assert.match(page, /Earlier reviews \(they do not cover this version\)/);
-  assert.match(page, /Version 1\.0: reviewed by BCBA on 2026-12-10/);
+  assert.match(page, /Earlier reviews covered earlier versions only/);
+  assert.match(page, /<strong>Version 1\.0<\/strong>, reviewed by BCBA on 2026-12-10/);
+  // The later version is still waiting, so the history says so instead of "addressed".
+  assert.match(page, /Version 1\.1 is awaiting review\./);
 });
 
 test("the build refuses to publish an unresolved placeholder", () => {
@@ -83,8 +85,9 @@ test("the Report page tells users what is shared and what pasted text is kept", 
   const root = makeFixture(["toothbrushing"]);
   const report = build(root).read("report.html");
   assert.match(report, /Sharing sends a link with only the program names/);
-  assert.match(report, /Everything else you paste is discarded right away/);
-  assert.match(report, /textarea id="paste-text" aria-describedby="paste-help" autocomplete="off"/);
+  assert.match(report, /your text is not shown again, saved, put in links or sent anywhere/);
+  assert.match(report, /<strong>Program names only\.<\/strong>/);
+  assert.match(report, /textarea id="paste-text" aria-describedby="paste-warning paste-help" autocomplete="off"/);
 });
 
 test("the public build has SEO files, canonical links and a root-relative 404 page", () => {

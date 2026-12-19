@@ -1,0 +1,22 @@
+# Proposed patch for asking-for-help. Not published. See proposals/README.md.
+id: asking-for-help-denominator
+title: "Asking for Help: say that 11 of 12 is pooled across the two sessions"
+kind: substantive
+target:
+  program: asking-for-help
+  section: masteryCriteria
+baseVersion: '0.2'
+original: asks for help on at least 11 of 12 opportunities (any form)
+proposed: "asks for help on at least 11 of the 12 'can't do it' opportunities pooled across the two sessions\
+  \ (6 per session; any form)"
+rationale: "Each 12-trial session has 6 'can't do it' and 6 'can do it' trials (Teaching procedure step\
+  \ 3), so 12 asking opportunities only exist across both sessions. The current wording can be read as\
+  \ 12 per session."
+basis: "The program's own session plan (3 tasks × 4 presentations, half 'can't'), adapted from Rodriguez\
+  \ et al. (2017)."
+decisionNeeded: "Is pooled across two sessions what you intended? If you meant per session, the session\
+  \ plan would need 12 'can't do it' trials each."
+status: applied
+decision: "Accepted as proposed."
+decidedBy: "Juan Prado, BCBA"
+decidedDate: "2026-12-19"

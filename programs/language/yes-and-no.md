@@ -85,13 +85,17 @@ release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
 reviewedDate: 2026-12-19
-reviewedContentHash: "2c4e532dc8be8ff4"
+reviewedContentHash: "a3a8a1cfdae9ed53"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-13"
   note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
-version: "0.2"
+- version: "0.2"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-19"
+  note: "Covers version 0.2 only. Version 0.3 applies accepted proposals from the December 19, 2026 review packet (yes-and-no-simplified-numbers)."
+version: "0.3"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -197,7 +201,7 @@ Yes and no for three different things, taught and checked separately:
 
 ### When it's learned
 
-Your BCBA sets the exact rule. Tell your BCBA when the learner answers offers on their own most of the time, and when picture and fact items are right on the first daily check for 3 days in a row, including untaught items. Report each kind separately.
+Your BCBA sets the exact rule. Tell your BCBA when the learner answers at least 8 of 10 offers on their own across 2 sessions (any answer counts, and every answer is honored), and when picture and fact items are right on the first daily check for 3 days in a row, including untaught items. Report each kind separately.
 
 ## Notes for reviewers
 

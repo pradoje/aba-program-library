@@ -123,13 +123,17 @@ release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
 reviewedDate: 2026-12-19
-reviewedContentHash: "374784b8a672f9af"
+reviewedContentHash: "2f80eee887de7259"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-13"
   note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
-version: "0.2"
+- version: "0.2"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-19"
+  note: "Covers version 0.2 only. Version 0.3 applies accepted proposals from the December 19, 2026 review packet (toothbrushing-criteria-alternatives)."
+version: "0.3"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -249,7 +253,7 @@ The steps: water on, wet brush, cap off, toothpaste on, cap on, brush outsides, 
 
 ### When it's learned
 
-Your BCBA sets the exact rule. Tell your BCBA when the learner does every step alone in 2 of 3 sessions in a row, then at home with a caregiver.
+Your BCBA sets the exact rule. Tell your BCBA when the learner does every step alone in 2 of 3 sessions in a row, or in 3 sessions in a row if that is the rule your BCBA picked, then at home with a caregiver.
 
 ## Notes for reviewers
 

@@ -1,0 +1,24 @@
+# Proposed patch for handwashing. Not published. See proposals/README.md.
+id: handwashing-task-analysis-mapping
+title: "Handwashing: explain how the 8 grouped example steps map to a 10–11-step task analysis"
+kind: substantive
+target:
+  program: handwashing
+  section: Teaching procedure
+baseVersion: '0.2'
+original: "1. **Write a task analysis** of about 10–11 steps for this learner (see Targets), adjusted\
+  \ to the sinks they use most."
+proposed: "1. **Write a task analysis** of about 10–11 steps for this learner (see Targets), adjusted\
+  \ to the sinks they use most. The 8 example targets group some steps together (for example, \"Rub hands\
+  \ together\" covers palms, backs, between fingers and under the nails); split them into the steps you\
+  \ will score, and score step and whole-routine mastery on your written task analysis."
+rationale: "The example targets list 8 grouped steps while the procedure asks for 10–11, so readers can't\
+  \ tell which list mastery is scored on."
+basis: "The program's own procedure; Griffen et al. (2024) used an 11-step and Preas & Mathews (2021)\
+  \ a 10-step routine."
+decisionNeeded: "Accept? A printable editable task analysis is drafted separately as a pilot material\
+  \ (preview only)."
+status: applied
+decision: "Accepted as proposed."
+decidedBy: "Juan Prado, BCBA"
+decidedDate: "2026-12-19"

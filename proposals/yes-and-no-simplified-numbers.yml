@@ -1,0 +1,19 @@
+# Proposed patch for yes-and-no. Not published. See proposals/README.md.
+id: yes-and-no-simplified-numbers
+title: "Yes and No (simplified): replace 'most of the time' for offers with the real rule"
+kind: substantive
+target:
+  program: yes-and-no
+  section: "When it's learned"
+baseVersion: '0.2'
+original: Tell your BCBA when the learner answers offers on their own most of the time,
+proposed: "Tell your BCBA when the learner answers at least 8 of 10 offers on their own across 2 sessions\
+  \ (any answer counts, and every answer is honored),"
+rationale: "Uses the offers criterion already in the regular protocol and keeps the rule that offer answers\
+  \ are never scored right or wrong."
+basis: "The program's own mastery criteria."
+decisionNeeded: Accept?
+status: applied
+decision: "Accepted as proposed."
+decidedBy: "Juan Prado, BCBA"
+decidedDate: "2026-12-19"

@@ -27,7 +27,7 @@ materials:
 - A heavy and a light box; a high shelf with and without a step stool
 - Small preferred items or activities for finishing the task
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "Set by the supervising BCBA for each learner, two separate measures across two sessions of 12 mixed trials, then on a set of tasks never taught (adapted from Rodriguez et al., 2017): (1) Asking: on 'can't do it' trials, asks for help on at least 11 of 12 opportunities (any form). (2) Independent performance: on 'can do it' trials, completes the task on their own on at least 80% of trials. A request for help on a 'can do it' trial is recorded, but it is not an error and is always honored; it lowers only measure (2) if the learner then did not do the task."
+masteryCriteria: "Set by the supervising BCBA for each learner, two separate measures across two sessions of 12 mixed trials, then on a set of tasks never taught (adapted from Rodriguez et al., 2017): (1) Asking: on 'can't do it' trials, asks for help on at least 11 of the 12 'can't do it' opportunities pooled across the two sessions (6 per session; any form). (2) Independent performance: on 'can do it' trials, completes the task on their own on at least 80% of trials. A request for help on a 'can do it' trial is recorded, but it is not an error and is always honored; it lowers only measure (2) if the learner then did not do the task."
 targets:
 - Opening tight containers (jar, water bottle, glue stick)
 - Using a broken or empty tool (marker, pencil with no lead, scissors)
@@ -102,13 +102,17 @@ release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
 reviewedDate: 2026-12-19
-reviewedContentHash: "9ea21d925b6e74be"
+reviewedContentHash: "daeb8f4d5b7c2b3c"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-13"
   note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
-version: "0.2"
+- version: "0.2"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-19"
+  note: "Covers version 0.2 only. Version 0.3 applies accepted proposals from the December 19, 2026 review packet (asking-for-help-denominator, asking-for-help-simplified-numbers)."
+version: "0.3"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -215,7 +219,7 @@ The learner asks for help when they're stuck. Separately, they do more of the ta
 
 ### When it's learned
 
-Your BCBA sets the exact rule. Tell your BCBA when the learner asks for help almost every time they're stuck, and does most "can do" tasks on their own, for two sessions, then on new tasks. The two are scored separately.
+Your BCBA sets the exact rule. Tell your BCBA when, over two sessions, the learner asks for help on at least 11 of the 12 "can't do it" tries, and does at least 80% of the "can do it" tries on their own (10 of 12), then does the same with new tasks. The two are scored separately.
 
 ## Notes for reviewers
 

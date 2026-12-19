@@ -8,6 +8,7 @@ import { load as yamlLoad } from "js-yaml";
 import { loadReviewers, findReviewer } from "./reviewers.js";
 import { evidenceSummary } from "./evidence.js";
 import { loadDefaults, substitute, tokensIn } from "./defaults.js";
+import { contentHash } from "./review.js";
 
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), "../..");
 
@@ -140,6 +141,7 @@ function withReviewer(p, reviewers) {
 
 export const publicReviewer = (r) => ({
   name: r.name, credential: r.credential, certifyingBody: r.certifyingBody, certificationNumber: r.certificationNumber,
+  ...(r.maintainer ? { maintainer: true } : {}),
 });
 
 /// Every reviewer, for the About page and the app's About screen (programs.json "reviewers").
@@ -168,13 +170,53 @@ export function withDefaults(p, defaults, { markPending = false } = {}) {
   return out;
 }
 
-export function loadPrograms({ includeDrafts = false, includeBacklog = false, withFile = false, markPendingDefaults = false } = {}) {
-  const all = walk(join(ROOT, "programs")).map((file) => {
-    const p = parseProgram(file);
-    return withFile ? { ...p, file: relative(ROOT, file).split("\\").join("/") } : p;
-  });
+/// Why a program marked `status: reviewed` cannot count as reviewed in this build, or null when its
+/// approval is current. validate.js reports the same problems; this is the build's own safety
+/// net, so a build that skips validation still cannot publish an approval that no longer matches
+/// the content, names an unknown reviewer, or rests on clinical defaults that are not approved.
+export function approvalProblem(file, reviewers, defaults) {
+  const text = readFileSync(file, "utf8").replace(/\r\n/g, "\n");
+  const m = text.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
+  if (!m) return "missing front matter";
+  const data = yamlLoad(m[1]);
+  if (data.status !== "reviewed") return null;
+  if (!findReviewer(reviewers, data.reviewedBy)) return `reviewer "${data.reviewedBy}" is not in reviewers.yml`;
+  if (data.reviewedContentHash !== contentHash(data, m[2])) return "content changed after the review (fingerprint does not match)";
+  if (tokensIn(m[1] + "\n" + m[2]).length && !defaults.approved) return "uses clinical defaults that are not approved";
+  return null;
+}
+
+/// Second reviews recorded in `additionalReviews`. Only an entry whose reviewer is listed in
+/// reviewers.yml, is not a maintainer of the library, and whose fingerprint matches the current
+/// content counts as an independent review of this edition. Nothing here creates a review.
+export function independentReviews(file, reviewers) {
+  const text = readFileSync(file, "utf8").replace(/\r\n/g, "\n");
+  const m = text.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
+  if (!m) return [];
+  const data = yamlLoad(m[1]);
+  const hash = contentHash(data, m[2]);
+  return (data.additionalReviews || [])
+    .map((r) => ({ r, reviewer: findReviewer(reviewers, r.reviewedBy) }))
+    .filter(({ r, reviewer }) => reviewer && !reviewer.maintainer && r.reviewedContentHash === hash && String(r.reviewedBy) !== String(data.reviewedBy))
+    .map(({ r, reviewer }) => ({ ...publicReviewer(reviewer), reviewedDate: String(r.reviewedDate), version: String(data.version) }));
+}
+
+export function loadPrograms({ includeDrafts = false, includeBacklog = false, withFile = false, markPendingDefaults = false, onWarning = null } = {}) {
   const { reviewers } = loadReviewers(ROOT);
   const defaults = loadDefaults(ROOT);
+  const all = walk(join(ROOT, "programs")).map((file) => {
+    let p = parseProgram(file);
+    const problem = approvalProblem(file, reviewers, defaults);
+    if (problem) {
+      // Treated as a draft: never published by the default build, shown as "review pending" in previews.
+      (onWarning || console.warn)(`${relative(ROOT, file)}: not treated as reviewed (${problem}). Run npm run validate.`);
+      p = { ...p, status: "draft", reviewedBy: "pending", reviewedDate: "pending" };
+    } else if (p.status === "reviewed") {
+      const extra = independentReviews(file, reviewers);
+      if (extra.length) p = { ...p, independentReviews: extra };
+    }
+    return withFile ? { ...p, file: relative(ROOT, file).split("\\").join("/") } : p;
+  });
   const shown = all
     .filter((p) => isPublished(p, { includeDrafts, includeBacklog }))
     .map((p) => withDefaults(p, defaults, { markPending: markPendingDefaults }))

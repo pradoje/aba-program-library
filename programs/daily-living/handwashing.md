@@ -117,13 +117,17 @@ release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
 reviewedDate: 2026-12-19
-reviewedContentHash: "151e0348ffb638d7"
+reviewedContentHash: "d47560871d5fd1a0"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-17"
   note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
-version: "0.2"
+- version: "0.2"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-19"
+  note: "Covers version 0.2 only. Version 0.3 applies accepted proposals from the December 19, 2026 review packet (handwashing-task-analysis-mapping)."
+version: "0.3"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -141,7 +145,7 @@ The learner will wash and dry their hands on their own at natural times (after t
 
 ## Teaching procedure
 
-1. **Write a task analysis** of about 10–11 steps for this learner (see Targets), adjusted to the sinks they use most. Both studies built theirs from published handwashing steps (Griffen et al., 2024 used CDC guidance).
+1. **Write a task analysis** of about 10–11 steps for this learner (see Targets), adjusted to the sinks they use most. The 8 example targets group some steps together (for example, "Rub hands together" covers palms, backs, between fingers and under the nails); split them into the steps you will score, and score step and whole-routine mastery on your written task analysis. Both studies built theirs from published handwashing steps (Griffen et al., 2024 used CDC guidance).
 2. **Baseline.** At a natural time, give the instruction ("Wash your hands") and let the learner do as much as they can with no prompts or rewards. End the probe after about 30 s of no response or off-task behavior (Preas & Mathews, 2021). Record each step as independent or not. Run at least 3 baseline probes.
 3. **Find preferred items** with a short preference assessment and keep the top choices nearby for the end of the routine.
 4. **Choose a chaining method**:

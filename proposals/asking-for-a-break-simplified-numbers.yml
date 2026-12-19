@@ -1,0 +1,19 @@
+# Proposed patch for asking-for-a-break-or-saying-no. Not published. See proposals/README.md.
+id: asking-for-a-break-simplified-numbers
+title: "Asking for a Break (simplified): replace 'almost every time' with the real Part A rule"
+kind: substantive
+target:
+  program: asking-for-a-break-or-saying-no
+  section: "When it's learned"
+baseVersion: '0.1'
+original: Tell your BCBA when the learner asks for breaks on their own almost every time.
+proposed: "Tell your BCBA when the learner asks for breaks on their own on at least 80% of chances (for\
+  \ example 8 of 10) in 2 sessions in a row."
+rationale: "Uses the Part A criterion already in the regular protocol. Part B stays as written: honoring\
+  \ 'no' never depends on a score."
+basis: "The program's own mastery criteria (Gerow et al., 2020 prompt-fading criterion)."
+decisionNeeded: Accept?
+status: applied
+decision: "Accepted as proposed."
+decidedBy: "Juan Prado, BCBA"
+decidedDate: "2026-12-19"

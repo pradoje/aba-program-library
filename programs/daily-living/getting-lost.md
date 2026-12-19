@@ -11,7 +11,7 @@ assessmentTags:
 - tool: Vineland-3
   domain: Daily Living Skills
   subdomain: Community
-summary: Teaches the learner what to do if they get separated from their caregiver in a store or other public place (call out for the caregiver, then find a worker and say "I'm lost"), using rules, role-play in real stores and praise, with checks where the learner does not know it is a test.
+summary: "Teaches the learner what to do if they get separated from their caregiver in a store or other public place (call out for the caregiver, then find a worker and say \"I'm lost\"), using rules, planned role-play in real stores with an adult keeping the learner in sight the whole time, and praise. Unannounced checks are used only if the BCBA and the family decide on them in writing."
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Calls out or says short phrases, or has a card or device to show "I'm lost"
@@ -31,7 +31,7 @@ targets:
 - Stay with the worker until the caregiver comes
 - Give their name and caregiver's name when the worker asks (see Personal safety information)
 - Do the same in a new store
-masteryCriteria: "Set by the supervising BCBA for each learner: score of 3 (called out, found a worker, said \"I'm lost\") on 2 training trials in a row, then on a trial with no trainer present, and then on checks in at least 2 untrained stores (unannounced checks only if the BCBA and family agree in writing; Bergstrom et al., 2012)."
+masteryCriteria: "Set by the supervising BCBA for each learner: score of 3 (called out or signaled for the caregiver, found a worker, and told the worker \"I'm lost\" by speech, card or device; going straight to a worker and telling them also scores 3, as in baseline) on 2 training trials in a row, then on a trial with no trainer present, and then on checks in at least 2 untrained stores (unannounced checks only if the BCBA and family agree in writing; Bergstrom et al., 2012)."
 sources:
 - authors: Bergstrom, R., Najdowski, A. C., & Tarbox, J.
   year: 2012
@@ -89,13 +89,17 @@ release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
 reviewedDate: 2026-12-19
-reviewedContentHash: "866e67fee6b8730a"
+reviewedContentHash: "ed5a5b5dba75eb27"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-13"
   note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
-version: "0.2"
+- version: "0.2"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-19"
+  note: "Covers version 0.2 only. Version 0.3 applies accepted proposals from the December 19, 2026 review packet (getting-lost-scoring-consistency, getting-lost-summary-planned-role-play)."
+version: "0.3"
 ---
 
 > **Run under the supervision of a BCBA.**

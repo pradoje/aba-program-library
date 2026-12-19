@@ -13,6 +13,10 @@
 #   credential           e.g. BCBA or BCBA-D
 #   certifyingBody       e.g. BACB
 #   certificationNumber  as shown in the certifying body's registry (quoted)
+#   maintainer           true for a reviewer who also maintains the library and helps develop the
+#                        programs. The site then says so next to their approvals, and their
+#                        approval never counts as an independent review (see additionalReviews in
+#                        CONTRIBUTING.md). Leave it out for an independent reviewer.
 
 reviewers:
   - id: juan-prado
@@ -20,3 +24,4 @@ reviewers:
     credential: BCBA
     certifyingBody: BACB
     certificationNumber: "1-20-42600"
+    maintainer: true

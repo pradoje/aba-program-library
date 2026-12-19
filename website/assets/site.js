@@ -24,63 +24,89 @@
     return (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   }
 
+  // The one search index (assets/search.js), built from the JSON a page embeds.
+  var searchIndex = null;
+  function getIndex() {
+    if (searchIndex) return searchIndex;
+    var el = document.getElementById("search-data");
+    if (!el || !window.ABASearch) return null;
+    try { searchIndex = window.ABASearch.buildIndex(JSON.parse(el.textContent)); } catch (e) { searchIndex = null; }
+    return searchIndex;
+  }
+
   // ---------- Search (index.html) ----------
   function setupSearch() {
     var input = document.getElementById("q");
     var list = document.getElementById("results");
     if (!input || !list) return;
     var cards = Array.prototype.slice.call(list.querySelectorAll(".program-card"));
+    var bySlug = {};
+    cards.forEach(function (c) { bySlug[c.dataset.slug] = c; });
     var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
     var label = document.getElementById("result-label");
     var empty = document.getElementById("empty");
+    var relatedWrap = document.getElementById("related-wrap");
+    var relatedList = document.getElementById("related");
+    var relatedNote = document.getElementById("related-note");
+    var plannedNote = document.getElementById("planned-note");
+    var reset = document.getElementById("reset-filters");
+    var compactToggle = document.getElementById("compact-toggle");
     var domain = "";
     var designSelect = document.getElementById("design");
+    var index = getIndex();
 
     var params = new URLSearchParams(location.search);
     if (params.get("q")) input.value = params.get("q");
     if (params.get("domain")) domain = params.get("domain");
     if (params.get("design") && designSelect) designSelect.value = params.get("design");
 
-    function update() {
-      var words = normalize(input.value).split(/\s+/).filter(Boolean);
-      var scored = [];
-      cards.forEach(function (card) {
-        var design = designSelect ? designSelect.value : "";
-        var okDomain = (!domain || card.dataset.domain === domain) &&
-          (!design || (card.dataset.designs || "").split("|").indexOf(design) >= 0);
-        var hay = normalize(card.dataset.search);
-        var ok = okDomain && words.every(function (w) { return hay.indexOf(w) >= 0; });
-        card.hidden = !ok;
-        if (ok) {
-          var title = normalize(card.dataset.title);
-          var score = 0;
-          if (words.length && title.indexOf(words.join(" ")) >= 0) score += 2;
-          if (words.length && words.every(function (w) { return title.indexOf(w) >= 0; })) score += 1;
-          scored.push([card, score]);
-        }
-      });
-      // Title matches first, then by title (ProgramSearch.results in the app).
-      scored.sort(function (a, b) {
-        return b[1] - a[1] || a[0].dataset.title.localeCompare(b[0].dataset.title, "en");
-      });
-      scored.forEach(function (pair) { list.appendChild(pair[0]); });
+    function passesFilters(card) {
+      var design = designSelect ? designSelect.value : "";
+      return (!domain || card.dataset.domain === domain) &&
+        (!design || (card.dataset.designs || "").split("|").indexOf(design) >= 0);
+    }
 
-      var n = scored.length;
-      var dz = designSelect && designSelect.value ? " with a " + designSelect.value + " study" : "";
-      label.textContent = (n === 1 ? "1 program" : n + " programs") + (domain ? " in " + domain : "") + dz;
+    function update() {
       var q = input.value.trim();
+      var result = index ? window.ABASearch.search(index, q) : { matches: cards.map(function (c) { return { slug: c.dataset.slug }; }), related: [] };
+      var shown = [];
+      result.matches.forEach(function (m) { var c = bySlug[m.slug]; if (c && passesFilters(c)) shown.push(c); });
+      var related = result.related.map(function (s) { return bySlug[s]; }).filter(function (c) { return c && passesFilters(c); });
+      cards.forEach(function (c) { c.hidden = true; });
+      shown.forEach(function (c) { c.hidden = false; list.appendChild(c); });
+      related.forEach(function (c) { c.hidden = false; relatedList.appendChild(c); });
+      // Cards not shown go back to the main list, so the next search starts from one place.
+      cards.forEach(function (c) { if (c.hidden && c.parentNode !== list) list.appendChild(c); });
+      relatedWrap.hidden = related.length === 0;
+      relatedNote.textContent = result.note || "Programs related to “" + (result.term || q) + "”. Check each one fits what you need.";
+
+      plannedNote.hidden = !result.planned;
+      if (result.planned) {
+        plannedNote.textContent = "";
+        plannedNote.appendChild(document.createTextNode("“" + result.planned + "” is a planned topic. There is no program for it yet. "));
+        var a = document.createElement("a");
+        a.href = "request.html?topic=" + encodeURIComponent(result.planned);
+        a.textContent = "Request it ›";
+        plannedNote.appendChild(a);
+      }
+
+      var n = shown.length;
+      var dz = designSelect && designSelect.value ? " with a " + designSelect.value + " study" : "";
+      label.textContent = (n === 1 ? "1 program" : n + " programs") + (domain ? " in " + domain : "") + dz +
+        (related.length ? " · " + related.length + " related" : "");
       // A build with no programs shows its own empty-library card instead.
-      empty.hidden = n > 0 || !!empty.dataset.none;
+      empty.hidden = n + related.length > 0 || !!empty.dataset.none || !!result.planned;
       empty.textContent = empty.dataset.none
         ? "No programs are published yet. Programs appear here after a BCBA reviews them."
         : q
-        ? "No programs match “" + q + "” yet."
+        ? "No programs match “" + q + "” yet. Try another word, browse by area, or request a program."
         : "No programs in " + (domain || "this domain") + " yet. More are being drafted.";
       chips.forEach(function (c) {
         var on = c.dataset.domain === domain;
         c.classList.toggle("selected", on);
         c.setAttribute("aria-pressed", on ? "true" : "false");
       });
+      if (reset) reset.hidden = !(q || domain || (designSelect && designSelect.value));
 
       var url = new URL(location.href);
       if (q) url.searchParams.set("q", q); else url.searchParams.delete("q");
@@ -94,6 +120,25 @@
     chips.forEach(function (c) {
       c.addEventListener("click", function () { domain = c.dataset.domain; update(); });
     });
+    if (reset) reset.addEventListener("click", function () {
+      input.value = "";
+      domain = "";
+      if (designSelect) designSelect.value = "";
+      update();
+      input.focus();
+    });
+    if (compactToggle) {
+      var setCompact = function (on) {
+        document.documentElement.classList.toggle("compact-cards", on);
+        compactToggle.setAttribute("aria-pressed", on ? "true" : "false");
+      };
+      setCompact(store.get("aba.compact", "0") === "1");
+      compactToggle.addEventListener("click", function () {
+        var on = compactToggle.getAttribute("aria-pressed") !== "true";
+        store.set("aba.compact", on ? "1" : "0");
+        setCompact(on);
+      });
+    }
     update();
   }
 
@@ -113,7 +158,8 @@
       document.querySelectorAll("[data-bookmark]").forEach(function (b) {
         var on = s.indexOf(b.dataset.bookmark) >= 0;
         b.setAttribute("aria-pressed", on ? "true" : "false");
-        b.setAttribute("aria-label", on ? "Remove from saved" : "Save program");
+        var name = b.dataset.title ? " " + b.dataset.title : " program";
+        b.setAttribute("aria-label", (on ? "Remove from saved:" : "Save") + name);
         b.title = on ? "Remove from saved" : "Save program";
       });
       var list = document.querySelector("[data-saved-list]");
@@ -191,6 +237,11 @@
 
   // ---------- About: For BCBAs switch ----------
   function setupTagsSwitch() {
+    var compact = document.getElementById("compact-setting");
+    if (compact) {
+      compact.checked = store.get("aba.compact", "0") === "1";
+      compact.addEventListener("change", function () { store.set("aba.compact", compact.checked ? "1" : "0"); });
+    }
     var sw = document.getElementById("show-tags");
     if (!sw) return;
     sw.checked = store.get("aba.showTags", "0") === "1";
@@ -216,12 +267,27 @@
       var copy = e.target.closest("[data-copy]");
       if (copy) {
         var text = copy.dataset.copy;
-        var done = function () {
-          var span = copy.querySelector("span");
-          span.textContent = "Copied";
-          setTimeout(function () { span.textContent = "Copy citation"; }, 1800);
+        var span = copy.querySelector("span");
+        var original = copy.dataset.copyLabel || "Copy citation";
+        var say = function (t) {
+          span.textContent = t;
+          setTimeout(function () { span.textContent = original; }, 2200);
         };
-        if (navigator.clipboard) navigator.clipboard.writeText(text).then(done, function () {});
+        // Clipboard can be unavailable (older browsers, insecure pages): fall back to a prompt-free
+        // selection the user can copy by hand.
+        var fallback = function () {
+          var ta = document.createElement("textarea");
+          ta.value = text;
+          ta.setAttribute("readonly", "");
+          ta.className = "copy-fallback";
+          copy.insertAdjacentElement("afterend", ta);
+          ta.select();
+          var ok = false;
+          try { ok = document.execCommand("copy"); } catch (err) {}
+          if (ok) { ta.remove(); say("Copied"); } else say("Select the text and copy it");
+        };
+        if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(function () { say("Copied"); }, fallback);
+        else fallback();
         return;
       }
       // Print or save as PDF: the regular protocol or the simplified one for behavior technicians.
@@ -276,6 +342,9 @@
     var form = document.getElementById("request-form");
     if (!form) return;
     var error = document.getElementById("request-error");
+    // "Request it" links from planned topics prefill the public topic name only.
+    var topic = new URLSearchParams(location.search).get("topic");
+    if (topic && form.elements.name && !form.elements.name.value) form.elements.name.value = topic.slice(0, 80);
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       var f = form.elements;
@@ -308,6 +377,17 @@
           "&body=" + encodeURIComponent(body.replace(/\*\*/g, "").replace(/_/g, ""));
       var link = document.getElementById("request-link");
       link.href = url;
+      var copyBtn = document.getElementById("request-copy");
+      var copyText = document.getElementById("request-copy-text");
+      if (copyBtn && copyText) {
+        copyText.value = "Subject: New program: " + name + "\n\n" + body.replace(/\*\*/g, "").replace(/_/g, "");
+        copyBtn.onclick = function () {
+          var done = function () { copyBtn.textContent = "Copied"; };
+          var manual = function () { copyText.hidden = false; copyText.select(); copyBtn.textContent = "Select the text below and copy it"; };
+          if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(copyText.value).then(done, manual);
+          else manual();
+        };
+      }
       document.getElementById("request-fallback").hidden = false;
       if (form.dataset.repo) { try { window.open(url, "_blank", "noopener"); } catch (err) {} }
       else window.location.href = url;
@@ -463,6 +543,8 @@
     function closeSheets() {
       var ta = document.getElementById("paste-text");
       if (ta) ta.value = "";
+      var pv = document.getElementById("paste-preview");
+      if (pv) pv.innerHTML = "";
       document.querySelectorAll(".sheet").forEach(function (s) { s.hidden = true; });
       backdrop.hidden = true;
       document.body.classList.remove("sheet-open");
@@ -492,62 +574,153 @@
     // Pasted text is never kept when the page is left or hidden.
     window.addEventListener("pagehide", function () { var ta = document.getElementById("paste-text"); if (ta) ta.value = ""; });
 
-    // Paste a list: match each line to a program title.
-    var candidates = boxes.map(function (b) {
-      var title = b.dataset.title;
-      var names = [norm(title), norm(title.replace(/\([^)]*\)/g, "")), norm(b.value.replace(/-/g, " "))];
-      // Earlier titles of renamed programs, so an old progress report still matches.
-      (b.dataset.former || "").split("\n").forEach(function (f) { if (f) names.push(norm(f)); });
-      var paren = title.match(/\(([^)]*)\)/);
-      if (paren) names.push(norm(paren[1]));
-      return { slug: b.value, names: names.filter(Boolean) };
-    });
-    function match(line) {
-      var n = norm(line);
-      if (!n) return null;
-      var exact = candidates.filter(function (c) { return c.names.indexOf(n) >= 0; });
-      if (exact.length === 1) return exact[0].slug;
-      if (n.length < 4) return null;
-      var loose = candidates.filter(function (c) {
-        return c.names.some(function (x) { return x.indexOf(n) >= 0 || n.indexOf(x) >= 0; });
-      });
-      return loose.length === 1 ? loose[0].slug : null;
+    // Paste a list: each line is matched with the same index as Search. Exact, unique names are
+    // ready to add; anything else needs a choice. Pasted text can hold client details, so the box is
+    // emptied as soon as it is read and no line's text is ever shown again, stored or sent:
+    // the preview refers to lines by number and shows only program titles.
+    var index = getIndex();
+    var titleOf = function (slug) { return bySlug[slug] ? bySlug[slug].dataset.title : slug; };
+    var preview = document.getElementById("paste-preview");
+    var pending = [];
+    function el(tag, cls, text) {
+      var e = document.createElement(tag);
+      if (cls) e.className = cls;
+      if (text != null) e.textContent = text;
+      return e;
     }
-    // Pasted text can hold client details. Only matched program slugs are kept; every other line
-    // is dropped as soon as it is read, and the box is emptied even if something goes wrong.
+    function renderPreview(rows) {
+      preview.innerHTML = "";
+      pending = [];
+      var table = el("ol", "paste-rows");
+      var seen = {};
+      list.forEach(function (s) { seen[s] = "list"; });
+      var counts = { ready: 0, choose: 0, skipped: 0 };
+      rows.forEach(function (r) {
+        if (r.status === "empty") return;
+        var li = el("li", "paste-row");
+        li.appendChild(el("span", "paste-line", "Line " + r.line));
+        var info = el("span", "paste-info");
+        if (r.status === "exact") {
+          if (seen[r.slug]) {
+            info.textContent = titleOf(r.slug) + (seen[r.slug] === "list" ? " · already in the report" : " · duplicate of an earlier line");
+            li.classList.add("is-skip");
+            counts.skipped++;
+          } else {
+            seen[r.slug] = "paste";
+            var cb = el("input");
+            cb.type = "checkbox";
+            cb.checked = true;
+            cb.value = r.slug;
+            cb.setAttribute("aria-label", "Add " + titleOf(r.slug));
+            var lab = el("label", "check-row");
+            lab.appendChild(cb);
+            lab.appendChild(el("span", null, titleOf(r.slug) + " · exact match"));
+            info.appendChild(lab);
+            pending.push(cb);
+            counts.ready++;
+          }
+        } else if (r.status === "suggest") {
+          info.appendChild(el("span", "paste-ask", "No exact match. Choose one, or leave it out:"));
+          if (r.note) info.appendChild(el("span", "fine paste-note", r.note));
+          var group = "pick-" + r.line;
+          var opts = r.slugs.concat([""]);
+          opts.forEach(function (slug) {
+            var lab = el("label", "check-row");
+            var rb = el("input");
+            rb.type = "radio";
+            rb.name = group;
+            rb.value = slug;
+            rb.checked = slug === "";
+            lab.appendChild(rb);
+            lab.appendChild(el("span", null, slug ? titleOf(slug) + (seen[slug] ? " (already listed)" : "") : "Leave this line out"));
+            info.appendChild(lab);
+            if (slug) pending.push(rb);
+          });
+          counts.choose++;
+        } else if (r.status === "planned") {
+          info.textContent = "“" + r.planned + "” is a planned topic, not a program yet. Left out.";
+          li.classList.add("is-skip");
+          counts.skipped++;
+        } else {
+          info.textContent = "No program found. Left out. You can add it with Add programs, or request it.";
+          li.classList.add("is-skip");
+          counts.skipped++;
+        }
+        li.appendChild(info);
+        table.appendChild(li);
+      });
+      if (!table.children.length) {
+        preview.appendChild(el("p", "fine", "Nothing to add: the box was empty."));
+        return;
+      }
+      preview.appendChild(el("p", "paste-summary", counts.ready + " ready to add · " + counts.choose + " to choose · " + counts.skipped + " left out"));
+      preview.appendChild(table);
+      var add = el("button", "primary-button", "Add selected programs");
+      add.type = "button";
+      add.id = "paste-confirm";
+      var cancel = el("button", "link-button", "Cancel");
+      cancel.type = "button";
+      add.addEventListener("click", function () {
+        var added = 0;
+        pending.forEach(function (input) {
+          if (input.checked && input.value && list.indexOf(input.value) < 0) { list.push(input.value); added++; }
+        });
+        pending = [];
+        save();
+        render();
+        preview.innerHTML = "";
+        document.getElementById("paste-result").textContent = "Added " + added + (added === 1 ? " program." : " programs.");
+      });
+      cancel.addEventListener("click", function () { pending = []; preview.innerHTML = ""; document.getElementById("paste-result").textContent = "Nothing was added."; });
+      var bar = el("p", "paste-actions");
+      bar.appendChild(add);
+      bar.appendChild(cancel);
+      preview.appendChild(bar);
+    }
     document.getElementById("paste-add").addEventListener("click", function () {
       var ta = document.getElementById("paste-text");
       var out = document.getElementById("paste-result");
-      var added = 0, already = 0, missed = 0, failed = false;
+      out.textContent = "";
+      var rows = [];
       try {
-        var lines = ta.value.split(/\r?\n/).map(function (l) { return l.trim(); }).filter(Boolean);
+        var lines = ta.value.split(/\r?\n/);
         ta.value = "";
-        lines.forEach(function (l) {
-          var slug = match(l);
-          if (!slug) missed++;
-          else if (list.indexOf(slug) >= 0) already++;
-          else { list.push(slug); added++; }
+        lines.forEach(function (l, i) {
+          var m = index ? window.ABASearch.matchLine(index, l) : { status: "none" };
+          m.line = i + 1;
+          rows.push(m);
         });
         lines = null;
-        save();
-        render();
+        renderPreview(rows);
       } catch (e) {
-        failed = true;
+        preview.innerHTML = "";
+        out.textContent = "Something went wrong. Nothing you pasted was kept. Try again or use Add programs.";
       } finally {
         ta.value = "";
       }
-      out.textContent = failed
-        ? "Something went wrong. Nothing you pasted was kept. Try again or use Add programs."
-        : "Added " + added + (added === 1 ? " program" : " programs") +
-          (already ? " (" + already + " already in the report)" : "") + "." +
-          (missed ? " " + missed + (missed === 1 ? " line didn't" : " lines didn't") +
-            " match a program and " + (missed === 1 ? "was" : "were") + " discarded. Add those with Add programs, or request them." : "");
     });
 
+    var undoList = null;
+    var undoBar = document.getElementById("report-undo");
     document.getElementById("report-clear").addEventListener("click", function () {
+      undoList = list.slice();
       list = [];
       save();
       render();
+      if (undoBar) { undoBar.hidden = false; document.getElementById("report-undo-button").focus(); }
+    });
+    if (undoBar) document.getElementById("report-undo-button").addEventListener("click", function () {
+      if (undoList) { list = undoList; undoList = null; save(); render(); }
+      undoBar.hidden = true;
+    });
+    var fromSaved = document.getElementById("report-from-saved");
+    if (fromSaved) fromSaved.addEventListener("click", function () {
+      var added = 0;
+      saved().forEach(function (s) { if (bySlug[s] && list.indexOf(s) < 0) { list.push(s); added++; } });
+      save();
+      render();
+      var out = document.getElementById("report-saved-result");
+      if (out) out.textContent = added ? "Added " + added + (added === 1 ? " saved program." : " saved programs.") : "No saved programs to add.";
     });
 
     // A shared link (report.html?p=slug1,slug2) loads that list; ask before replacing a different one.

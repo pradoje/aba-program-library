@@ -1,0 +1,22 @@
+# Proposed patch for getting-lost. Not published. See proposals/README.md.
+id: getting-lost-summary-planned-role-play
+title: "Getting lost: lead the summary with planned role-play, not unannounced checks"
+kind: substantive
+target:
+  program: getting-lost
+  section: summary
+baseVersion: '0.2'
+original: "using rules, role-play in real stores and praise, with checks where the learner does not know\
+  \ it is a test."
+proposed: "using rules, planned role-play in real stores with an adult keeping the learner in sight the\
+  \ whole time, and praise. Unannounced checks are used only if the BCBA and the family decide on them\
+  \ in writing."
+rationale: "The search card and summary currently mention unannounced tests before anything else, while\
+  \ the protocol makes planned, disclosed role-play the default. The summary should match the protocol."
+basis: "The program's own Teaching procedure step 1 (planned role-play is the default; unannounced checks\
+  \ only by written BCBA and family decision)."
+decisionNeeded: Accept the new summary wording?
+status: applied
+decision: "Accepted as proposed."
+decidedBy: "Juan Prado, BCBA"
+decidedDate: "2026-12-19"

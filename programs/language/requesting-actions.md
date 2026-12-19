@@ -23,7 +23,7 @@ materials:
 - "3–5 preferred activities that need an adult's action to continue (a leisure-only tablet or toy with a lock or cover, video, music player, toy in a tight container or closed toy box, swing). Never lock or block a device the learner uses to communicate."
 - "Objects that can block a view or path (folder, clipboard, a person standing in front of the TV)"
 - "Communication board, device page or pictures for action words, if non-vocal"
-masteryCriteria: "Set by the supervising BCBA for each learner. Independent action requests on at least 9 of 10 consecutive opportunities when help is needed, with no requests on most trials where nothing is blocked (Shillingsburg et al., 2013), then the same with a new adult, setting and untaught item."
+masteryCriteria: "Set by the supervising BCBA for each learner. Independent action requests on at least 9 of 10 consecutive opportunities when help is needed, and, on trials where nothing is blocked, requests on no more than a number of trials the BCBA writes in the learner's plan (for example, no more than 1 of 5; Shillingsburg et al., 2013 checked unblocked trials but this library has not confirmed the exact number they used), then the same with a new adult, setting and untaught item."
 targets:
 - '"Open" (container, door, bag)'
 - '"Unlock" or "Turn on" (tablet, computer, toy)'
@@ -99,8 +99,13 @@ release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
 reviewedDate: 2026-12-19
-reviewedContentHash: "95043658cc28aedc"
-version: "0.1"
+reviewedContentHash: "855a994cf6203eee"
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-19"
+  note: "Covers version 0.1 only. Version 0.2 applies accepted proposals from the December 19, 2026 review packet (requesting-actions-unblocked-trials)."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**

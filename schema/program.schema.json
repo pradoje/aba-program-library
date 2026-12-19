@@ -185,6 +185,21 @@
         }
       }
     },
+    "additionalReviews": {
+      "description": "Further reviews of the current version by other reviewers listed in reviewers.yml. Each entry is written only when that reviewer approves this exact content, with the fingerprint from npm run review:hash. An entry counts as an independent review only when its reviewer is not a maintainer and its fingerprint matches the current content. Never invent entries.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["reviewedBy", "reviewedDate", "reviewedContentHash"],
+        "properties": {
+          "reviewedBy": { "type": "string", "minLength": 3 },
+          "reviewedDate": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+          "reviewedContentHash": { "type": "string", "pattern": "^[0-9a-f]{16}$" },
+          "note": { "type": "string" }
+        }
+      }
+    },
     "formerTitles": {
       "description": "Earlier titles of this program. Keeps search, saved programs and pasted report lists working after a rename. The id and slug never change.",
       "type": "array",
