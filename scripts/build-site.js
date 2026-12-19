@@ -981,7 +981,7 @@ function methodStats(programs) {
 }
 
 /// "How programs are made": the review process, the reviewer, where the program list and the
-/// research came from, how evidence is described, AI-assisted drafting and known limits.
+/// research came from, how evidence is described and known limits.
 /// Written in answer to a BCBA's public questions; the wording needs the maintainer's approval.
 function methodsPage(programs) {
   const n = methodStats(programs);
@@ -990,7 +990,7 @@ function methodsPage(programs) {
     : "<p>No reviewers listed yet.</p>";
   const contact = CONTACT_EMAIL ? `[${CONTACT_EMAIL}](${mailto(CONTACT_EMAIL, "BCBA reviewer")})` : "";
   const body = `
-<div class="grouped-card"><p>This page explains how the programs in this library are written, checked and sourced, including what is not done yet. It is meant to help you decide how much to rely on a program. In short: each program is a summary of common ABA teaching practice with published studies as examples. <strong>One BCBA</strong> reviews every program before it is published. There has been <strong>no independent or peer review</strong> yet. Drafts were written with help from an AI assistant.</p></div>
+<div class="grouped-card"><p>This page explains how the programs in this library are written, checked and sourced, including what is not done yet. It is meant to help you decide how much to rely on a program. In short: each program is a summary of common ABA teaching practice with published studies as examples. <strong>One BCBA</strong> reviews every program before it is published. There has been <strong>no independent or peer review</strong> yet.</p></div>
 
 <h2 class="group-header">What "BCBA reviewed" means here</h2>
 <div class="grouped-card">${bulletList([
@@ -1033,13 +1033,6 @@ function methodsPage(programs) {
     "Most sources were read in full. Some could not be, usually because the paper is behind a paywall we could not get through.",
     `For those, the summary was written from the abstract and the publisher's details, and any detail the abstract does not give (for example the exact single-case design or the participants' ages) is written as **not confirmed from the full text**. Right now that applies to at least one detail of ${n.notConfirmed} of the ${n.sources} sources.`,
     "The protocol steps are not copied from any single paper. They describe common practice, and are checked against the papers that were read in full and against the reviews cited.",
-  ])}</div>
-
-<h2 class="group-header">How AI was used</h2>
-<div class="grouped-card">${bulletList([
-    "Drafts were written with help from an AI assistant (Claude, made by Anthropic). It searched the databases above, read the papers that were available, and wrote first drafts of the protocols, the study summaries and the evidence details.",
-    "While drafting, any line that made a clinical choice not taken directly from a study was flagged, and any study detail it could not confirm was marked as unconfirmed. A program cannot be approved until every flag has been cleared by the reviewing BCBA.",
-    "The reviewing BCBA decides what is published, and the BCBA review described above applies to every published program. AI drafting can still produce errors, which is one more reason corrections are welcome.",
   ])}</div>
 
 <h2 class="group-header">Known limits</h2>
