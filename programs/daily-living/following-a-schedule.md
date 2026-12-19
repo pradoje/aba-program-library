@@ -126,9 +126,10 @@ sources:
   population: "not applicable (guidance page, not a study)"
   summary: "The professional ethics code for BCBAs and BCaBAs. Cited for the general duties it sets out, such as protecting client dignity, privacy and welfare, obtaining consent, and supervising the people who carry out services. It does not prescribe the specific steps in this protocol."
 release: launch
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-19
+reviewedContentHash: "0af7aa1128626256"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"

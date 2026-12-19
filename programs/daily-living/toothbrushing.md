@@ -120,9 +120,10 @@ sources:
   population: "not applicable (guidance page, not a study)"
   summary: "Public-health advice: brush twice a day for about 2 minutes with fluoride toothpaste (a smear under 3, a pea-sized amount from 3 to 6), and from age 3 spit out after brushing without rinsing so the fluoride keeps working. Cited for those points; a learner's dentist may advise differently."
 release: launch
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-19
+reviewedContentHash: "2f80eee887de7259"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"

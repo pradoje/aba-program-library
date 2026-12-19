@@ -104,9 +104,10 @@ sources:
   evidenceNote: "Summary from the published abstract (checked on Crossref)."
   summary: "A systematic review of 50 research articles (66 experiments) from 2021 to 2025 that taught or studied intraverbals, that is, answering what someone says with words rather than naming what is seen. It updates an earlier review of 2015–2020 research. Intraverbal research keeps growing, and most experiments taught answers that depend on more than one part of what was said (for example, both the question word and the topic), which is what answering wh-questions requires. Cited for the overall body of intraverbal research, not as a test of this exact protocol."
 release: launch
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-19
+reviewedContentHash: "bafb3b713b5e810b"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
