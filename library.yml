@@ -17,3 +17,7 @@ siteUrl: https://www.abaprogramlibrary.com
 # environment variable (for example in Vercel) overrides it. Leave it empty to show no address.
 # The app's address is set separately in ios/ABAProgramLibrary/App/AppConfig.swift (contactEmail).
 contactEmail: abaprogramlibrary@gmail.com
+
+# Donation page, shown as "Support the library" in the website footer and on the About page.
+# Leave it empty to show no donation link.
+donateUrl: https://buymeacoffee.com/ABAprogramlibrary

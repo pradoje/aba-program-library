@@ -45,6 +45,7 @@ if (libraryErrors.length) {
 }
 const REPO_URL = LIBRARY.repositoryURL;
 const CONTACT_EMAIL = LIBRARY.contactEmail;
+const DONATE_URL = LIBRARY.donateURL;
 const SITE_URL = LIBRARY.siteURL;
 // Drafts and backlog builds are previews: never indexed by search engines.
 const NOINDEX = INCLUDE_DRAFTS || INCLUDE_BACKLOG;
@@ -332,7 +333,7 @@ ${body}
 </main>
 <footer class="site-footer">
   <p class="footer-disclaimer">${ICON.shield}Run under the supervision of a BCBA.</p>
-  <p>Content <a href="${base}license-content.html">CC BY 4.0</a> · Code <a href="${base}license-code.html">MIT</a> · <a href="${base}privacy.html">Privacy and terms</a>${REPO_URL ? ` · <a href="${REPO_URL}">Contribute on GitHub</a>` : ""}</p>
+  <p>Content <a href="${base}license-content.html">CC BY 4.0</a> · Code <a href="${base}license-code.html">MIT</a> · <a href="${base}privacy.html">Privacy and terms</a>${REPO_URL ? ` · <a href="${REPO_URL}">Contribute on GitHub</a>` : ""}${DONATE_URL ? ` · <a href="${esc(DONATE_URL)}" rel="noopener">Support the library</a>` : ""}</p>
 </footer>
 </body>
 </html>
@@ -500,7 +501,10 @@ function aboutPage(programs, contentVersion) {
 <h2 class="group-header">Contribute</h2>
 <div class="grouped-card">${bulletList(contributeLines())}</div>
 
-<h2 class="group-header">How to credit this library</h2>
+${DONATE_URL ? `<h2 class="group-header">Support the library</h2>
+<div class="grouped-card"><p>The library is free and open source, and it will stay that way. If it helps your work, you can <a href="${esc(DONATE_URL)}" rel="noopener">buy us a coffee</a>. Donations are optional and don't change what you can use.</p></div>
+
+` : ""}<h2 class="group-header">How to credit this library</h2>
 <div class="grouped-card"><p>${esc(CREDIT_TEXT)}</p></div>
 
 <h2 class="group-header">Licences</h2>

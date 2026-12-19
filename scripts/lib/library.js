@@ -15,7 +15,7 @@ export const CREDIT_TEXT =
   "Adapted from the ABA Program Library, licensed under CC BY 4.0. Name the program and its version, " +
   "say what you changed, and keep the line \"Run under the supervision of a BCBA.\"";
 
-/// Returns { settings, errors }. settings: { repositoryPublic, repositoryURL, contactEmail, siteURL }.
+/// Returns { settings, errors }. settings: { repositoryPublic, repositoryURL, contactEmail, siteURL, donateURL }.
 /// SITE_CONTACT_EMAIL and SITE_URL (environment) override contactEmail and siteUrl for the website.
 export function loadLibrarySettings(root, env = process.env) {
   const errors = [];
@@ -47,7 +47,13 @@ export function loadLibrarySettings(root, env = process.env) {
     if (/^https:\/\/[a-z0-9.-]+\.[a-z]{2,}$/i.test(rawSite)) siteURL = rawSite;
     else errors.push(`site address "${rawSite}" must look like https://www.example.com (${env.SITE_URL ? "SITE_URL" : LIBRARY_FILE})`);
   }
-  return { settings: { repositoryPublic, repositoryURL: repositoryPublic ? repositoryURL : null, contactEmail, siteURL }, errors };
+  const rawDonate = (data.donateUrl ?? "").toString().trim();
+  let donateURL = null;
+  if (rawDonate) {
+    if (/^https:\/\/[^\s"'<>]+$/i.test(rawDonate)) donateURL = rawDonate;
+    else errors.push(`${LIBRARY_FILE}: donateUrl "${rawDonate}" must be an https:// address`);
+  }
+  return { settings: { repositoryPublic, repositoryURL: repositoryPublic ? repositoryURL : null, contactEmail, siteURL, donateURL }, errors };
 }
 
 /// A mailto: link with a subject and an optional body.
