@@ -72,9 +72,10 @@ sources:
   evidenceNote: "Single-case design; the specific design was not confirmed from the full text."
   summary: "Four preschool children, with and without disabilities, who often answered questions inappropriately were first taught to say \"I don't know\" and then \"I don't know, please tell me\" after questions they could not answer. Both responses spread to untaught questions and to other teachers. After the first step, some children also began saying \"I don't know\" to questions they knew. Teaching \"I don't know, please tell me\", with rewards kept for correct answers, led to correct answers for some of the previously unknown questions."
 release: launch
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-19
+reviewedContentHash: "01b7871c9bf5a8f1"
 version: "0.1"
 ---
 

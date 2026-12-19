@@ -66,9 +66,10 @@ sources:
   population: "45 single-case mand-training studies with 118 preschool-aged children"
   summary: "A systematic review of 45 single-case studies (118 preschool-aged participants) that taught young children to ask for things. Most studies checked preferences to choose what to teach, set up the learner's motivation before teaching, and gave exactly what was asked for. Few checked that the learner showed interest before prompting, taught both when the item was wanted and when it was not, or watched whether the learner used what they got. The authors conclude the research cannot yet say which of these parts are essential. Cited for the overall body of mand-training research, not as a test of this exact protocol."
 release: launch
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-19
+reviewedContentHash: "76e242f4e0f2ca68"
 version: "0.1"
 ---
 
