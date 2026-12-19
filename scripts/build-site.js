@@ -26,6 +26,7 @@ import { ROOT, DOMAIN_ORDER, loadPrograms, loadPublicReviewers } from "./lib/pro
 import { reviewerWithCertification } from "./lib/reviewers.js";
 import { sourceEvidenceLine, studyDesigns, DESIGN_SHORT, sourceKind } from "./lib/evidence.js";
 import { PLACEHOLDER_RE } from "./lib/review.js";
+import { loadSearchTerms, searchData } from "./lib/search.js";
 import { PENDING_OPEN, PENDING_CLOSE, stripPending, DEFAULT_TOKEN } from "./lib/defaults.js";
 import { loadLibrarySettings, libraryIndexBlock, licenseText, mailto, CREDIT_TEXT } from "./lib/library.js";
 
@@ -292,7 +293,7 @@ function reviewRecord(p) {
 const studies = (p) => `<span class="studies">${ICON.book}${studiesLabel(p)}</span>`;
 
 const bookmarkButton = (p) =>
-  `<button class="bookmark" type="button" data-bookmark="${esc(p.slug)}" aria-pressed="false" aria-label="Save program" title="Save program">${ICON.bookmark}</button>`;
+  `<button class="bookmark" type="button" data-bookmark="${esc(p.slug)}" data-title="${esc(p.title)}" aria-pressed="false" aria-label="Save ${esc(p.title)}" title="Save program">${ICON.bookmark}</button>`;
 
 const programHref = (p, base) => `${base}programs/${p.slug}.html`;
 
@@ -363,6 +364,7 @@ ${meta ? meta + "\n" : ""}<meta name="theme-color" content="#F2F2F7" media="(pre
 <link rel="icon" href="${base}assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="${base}assets/apple-touch-icon.png">
 <script>try{if(localStorage.getItem("aba.showTags")==="1")document.documentElement.classList.add("show-tags")}catch(e){}</script>
+<script src="${base}assets/search.js" defer></script>
 <script src="${base}assets/site.js" defer></script>
 </head>
 <body class="page-${kind}">
@@ -398,6 +400,12 @@ const emptyLibrary = () => `<div class="unavailable empty-library" role="status"
   <p class="fine">Run under the supervision of a BCBA.</p>
 </div>`;
 
+/// The data for website/assets/search.js, embedded as JSON so search works without a request.
+function searchDataScript(programs) {
+  const json = JSON.stringify(searchData(programs, SEARCH_TERMS)).replace(/</g, "\\u003c");
+  return `<script type="application/json" id="search-data">${json}</script>`;
+}
+
 function searchPage(programs) {
   const sorted = [...programs].sort((a, b) => a.title.localeCompare(b.title, "en"));
   const chips = ["All", ...DOMAIN_ORDER]
@@ -406,7 +414,12 @@ function searchPage(programs) {
         `<button type="button" class="chip${i === 0 ? " selected" : ""}" data-domain="${i === 0 ? "" : esc(d)}" aria-pressed="${i === 0}">${esc(d)}</button>`
     )
     .join("");
-  const body = `
+  const stats = methodStats(programs);
+  const intro = programs.length
+    ? `<div class="home-intro"><p class="home-tagline"><strong>ABA programs, built together.</strong> Free teaching protocols, plain-language guides for technicians, and the research behind each program.</p>
+<p class="home-stats">${stats.programs} ${stats.programs === 1 ? "program" : "programs"} · ${stats.sources} sources · <a href="how-programs-are-made.html">How programs are made and reviewed ›</a></p></div>`
+    : "";
+  const body = `${intro}
 <form class="search" role="search" action="index.html" onsubmit="return false">
   <label class="search-field">${ICON.search}<span class="sr-only">Search</span>
     <input id="q" name="q" type="search" placeholder="Search programs, targets, skills" autocomplete="off" spellcheck="false">
@@ -419,12 +432,21 @@ ${programs.length ? `<label class="design-filter"><span>Study design</span>
     ${Object.values(DESIGN_SHORT).filter((d) => programs.some((p) => studyDesigns(p).includes(d))).map((d) => `<option value="${esc(d)}">${esc(d.charAt(0).toUpperCase() + d.slice(1))}</option>`).join("")}
   </select>
 </label>` : ""}
-<p class="result-label" id="result-label" aria-live="polite">${programs.length === 1 ? "1 program" : `${programs.length} programs`}</p>
+<div class="result-bar"><p class="result-label" id="result-label" aria-live="polite">${programs.length === 1 ? "1 program" : `${programs.length} programs`}</p>
+${programs.length ? `<button type="button" class="link-button" id="reset-filters" hidden>Reset search and filters</button>
+<button type="button" class="link-button" id="compact-toggle" aria-pressed="false">Compact list</button>` : ""}</div>
 ${programs.length ? "" : emptyLibrary()}
+<p class="planned-note" id="planned-note" role="status" hidden></p>
 <div class="card-list" id="results">
 ${sorted.map((p) => card(p, "")).join("\n")}
 </div>
+<section class="related-wrap" id="related-wrap" aria-labelledby="related-title" hidden>
+  <h2 class="group-header" id="related-title">Related programs</h2>
+  <p class="fine pad" id="related-note"></p>
+  <div class="card-list" id="related"></div>
+</section>
 <p class="empty" id="empty" hidden data-none="${programs.length ? "" : "1"}">${programs.length ? "" : NONE_YET}</p>
+${searchDataScript(programs)}
 <p class="request-cta">Don't see what you need? <a href="request.html">Request a program ›</a></p>`;
   return page({
     title: `${SITE_NAME} · Programs`,
@@ -825,9 +847,11 @@ ${reviewRecord(p)}
 <div class="report-toolbar">
   <button type="button" class="pill-button" data-open="picker">${ICON.plus}<span>Add programs</span></button>
   <button type="button" class="pill-button" data-open="paste">${ICON.copy}<span>Paste a list</span></button>
+  <button type="button" class="pill-button" id="report-from-saved">${ICON.bookmark}<span>Add saved programs</span></button>
   <span class="toolbar-spacer"></span>
   ${shareMenu()}
 </div>
+<p class="fine" id="report-saved-result" aria-live="polite"></p>
 <p class="fine report-note" id="share-note">Sharing sends a link with only the program names in this list. Anyone who opens it sees the latest version of each program on this site when they open it, with its version number and review status. Nothing about a client is in the link. Your list is kept only in this browser. Don't add client names or details.</p>
 
 <div class="import-banner" id="report-import" role="alert" hidden>
@@ -841,6 +865,7 @@ ${reviewRecord(p)}
   <p>Tap <strong>Add programs</strong> or <strong>Paste a list</strong> to build a report.</p>
 </div>
 
+<p class="report-undo" id="report-undo" role="status" hidden>List cleared. <button type="button" class="link-button" id="report-undo-button">Undo</button></p>
 <section id="report-contents" hidden>
   <h2 class="group-header">In this report · <span id="report-count"></span></h2>
   <p class="fine">Shows the latest content on this site (content ${esc(contentVersion)}). Each program shows the version and review status you are seeing.</p>
@@ -852,6 +877,7 @@ ${reviewRecord(p)}
 ${articles}
 </div>
 
+${searchDataScript(programs)}
 <div class="sheet-backdrop" id="sheet-backdrop" hidden></div>
 <div class="sheet" id="picker" role="dialog" aria-modal="true" aria-labelledby="picker-title" hidden>
   <div class="sheet-head"><h2 id="picker-title">Add programs</h2><button type="button" class="link-button strong" data-close>Done</button></div>
@@ -860,9 +886,11 @@ ${articles}
 </div>
 <div class="sheet" id="paste" role="dialog" aria-modal="true" aria-labelledby="paste-title" hidden>
   <div class="sheet-head"><h2 id="paste-title">Paste a list</h2><button type="button" class="link-button strong" data-close>Done</button></div>
-  <p class="fine" id="paste-help">One program per line, for example copied from a progress report. Numbers and bullets are fine. Only lines that match a program are kept, as program names. Everything else you paste is discarded right away: it is not saved, not put in links and not sent anywhere.</p>
-  <label class="field"><span class="sr-only">Program names</span><textarea id="paste-text" aria-describedby="paste-help" autocomplete="off" spellcheck="false" rows="8" placeholder="Requesting favorite items&#10;Handwashing&#10;Matching"></textarea></label>
-  <button type="button" class="primary-button" id="paste-add">Add to report</button>
+  <p class="paste-warning" id="paste-warning"><strong>Program names only.</strong> Don't paste a whole report, and never names, initials, dates of birth or anything else that identifies a client.</p>
+  <p class="fine" id="paste-help">One program per line. Numbers, bullets and common names (for example “Receptive ID” or “Brushing teeth”) are fine. You'll see what matched before anything is added. The box is emptied as soon as you check the list; your text is not shown again, saved, put in links or sent anywhere. Only the programs you confirm are kept.</p>
+  <label class="field"><span class="sr-only">Program names</span><textarea id="paste-text" aria-describedby="paste-warning paste-help" autocomplete="off" spellcheck="false" rows="8" placeholder="Requesting favorite items&#10;Handwashing&#10;Matching"></textarea></label>
+  <button type="button" class="primary-button" id="paste-add">Check list</button>
+  <div id="paste-preview" aria-live="polite"></div>
   <p id="paste-result" aria-live="polite"></p>
 </div>`;
   return page({
@@ -1132,6 +1160,7 @@ function methodsPage(programs) {
 // ---------- build ----------
 
 const REVIEWERS = loadPublicReviewers();
+const SEARCH_TERMS = loadSearchTerms(ROOT, null).terms;
 const programs = loadPrograms({ includeDrafts: INCLUDE_DRAFTS, includeBacklog: INCLUDE_BACKLOG, withFile: true, markPendingDefaults: true });
 // programs.json (read by the app) carries the plain wording, without preview markers.
 const unmark = (v) => (typeof v === "string" ? stripPending(v) : Array.isArray(v) ? v.map(unmark) : v);

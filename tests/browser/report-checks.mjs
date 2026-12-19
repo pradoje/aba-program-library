@@ -13,7 +13,7 @@ let chromium;
 try { ({ chromium } = require("playwright")); } catch { console.log("SKIP: Playwright is not installed."); process.exit(0); }
 
 const SHOTS = process.env.SHOTS_DIR || null;
-const root = makeFixture(["handwashing", "using-toys-the-right-way", "accepting-no-and-waiting"]);
+const root = makeFixture(["handwashing", "using-toys-the-right-way", "accepting-no-and-waiting", "toothbrushing", "matching", "finding-items", "asking-for-help"]);
 markSyntheticReviewed(root, "handwashing");
 const b = run(root, "build-site.js", ["--include-drafts", "--out", "out"]);
 if (b.code) { console.error(b.out); process.exit(1); }
@@ -47,6 +47,14 @@ try {
   await page.fill("#paste-text", [CLIENT, NOTE, "Handwashing", "Using Toys the Right Way"].join("\n"));
   const reqBefore = requests.length;
   await page.click("#paste-add");
+  const previewText = await page.textContent("#paste-preview");
+  const taAfterCheck = await page.inputValue("#paste-text");
+  check("paste box emptied as soon as the list is checked", taAfterCheck === "");
+  check("preview refers to lines by number, never echoes them", /Line 1/.test(previewText) && !/Fakeperson|tantrum/.test(previewText), previewText.slice(0, 120));
+  check("preview counts ready and left-out lines", /2 ready to add · 0 to choose · 2 left out/.test(previewText), previewText.slice(0, 80));
+  const storedBeforeConfirm = await page.evaluate(() => localStorage.getItem("aba.report"));
+  check("nothing is added before confirming", !storedBeforeConfirm || storedBeforeConfirm === "[]", storedBeforeConfirm);
+  await page.click("#paste-confirm");
   const stored = await page.evaluate(() => JSON.stringify(Object.assign({}, localStorage)) + JSON.stringify(Object.assign({}, sessionStorage)));
   const ta = await page.inputValue("#paste-text");
   const result = await page.textContent("#paste-result");
@@ -56,7 +64,7 @@ try {
   check("pasted client text not in browser storage", !stored.includes("Fakeperson") && !stored.includes("tantrum"));
   check("paste box emptied", ta === "");
   check("unmatched text not echoed on the page", !html.includes("Fakeperson") && !html.includes("tantrum"), result);
-  check("result tells how many lines were discarded", /2 lines didn't match a program and were discarded/.test(result), result);
+  check("result tells how many programs were added", /Added 2 programs/.test(result), result);
   check("paste sent no network requests", requests.length === reqBefore && outbound.length === 0, outbound.join(", "));
 
   await page.keyboard.press("Escape");
@@ -78,10 +86,38 @@ try {
   await page.evaluate(() => { const s = Storage.prototype.setItem; Storage.prototype.setItem = function () { throw new Error("boom"); }; window.__restore = () => (Storage.prototype.setItem = s); });
   await page.fill("#paste-text", CLIENT + "\nMatching");
   await page.click("#paste-add");
+  if (await page.$("#paste-confirm")) await page.click("#paste-confirm");
   const ta2 = await page.inputValue("#paste-text");
   const stored2 = await page.evaluate(() => { window.__restore(); return JSON.stringify(Object.assign({}, localStorage)); });
   check("error path: paste box emptied and client text not stored", ta2 === "" && !stored2.includes("Fakeperson"));
   await page.keyboard.press("Escape");
+
+  // The five-line paste from the public review: four exact matches, FCT needs a choice.
+  await page.evaluate(() => localStorage.setItem("aba.report", "[]"));
+  await page.reload();
+  await page.click('[data-open="paste"]');
+  await page.fill("#paste-text", "Handwashing\nMatching\nReceptive ID\nBrushing teeth\nFCT");
+  await page.click("#paste-add");
+  const five = await page.textContent("#paste-preview");
+  check("five-line paste: 4 ready, 1 to choose", /4 ready to add · 1 to choose · 0 left out/.test(five), five.slice(0, 90));
+  check("FCT row explains it is not a complete FCT plan", /None of them is a complete FCT plan/.test(five));
+  await page.click("#paste-confirm");
+  await page.keyboard.press("Escape");
+  const fiveList = await page.evaluate(() => JSON.parse(localStorage.getItem("aba.report")));
+  check("five-line paste adds the 4 confirmed programs only", JSON.stringify(fiveList) === '["handwashing","matching","finding-items","toothbrushing"]', JSON.stringify(fiveList));
+  // Duplicates are flagged, not added twice.
+  await page.click('[data-open="paste"]');
+  await page.fill("#paste-text", "Matching\n- matching\n2) Handwashing");
+  await page.click("#paste-add");
+  const dup = await page.textContent("#paste-preview");
+  check("duplicates are shown as already listed", /already in the report/.test(dup) && /0 ready to add/.test(dup), dup.slice(0, 90));
+  await page.keyboard.press("Escape");
+  // Clear, then undo.
+  await page.click("#report-clear");
+  await page.click("#report-undo-button");
+  const undone = await page.evaluate(() => JSON.parse(localStorage.getItem("aba.report")).length);
+  check("clear list can be undone", undone === 4, String(undone));
+  await page.evaluate(() => localStorage.setItem("aba.report", JSON.stringify(["handwashing", "using-toys-the-right-way"])));
 
   // Reload: still only slugs.
   await page.reload();
@@ -89,7 +125,7 @@ try {
 
   // Report contents: each program shows title, version and status in text.
   const articles = await page.$$eval(".report-program:not([hidden])", (as) => as.map((a) => a.innerText));
-  check("two programs shown", articles.length === 2);
+  check("two programs shown", articles.length === 2, String(articles.length));
   check("reviewed fixture shows reviewed status in words", /Status: BCBA reviewed \(version/.test(articles[0]));
   check("pending program shows pending status in words", /Status: Draft, BCBA review pending/.test(articles[1]));
   check("each program shows the supervision line and safety note", articles.every((a) => /Run under the supervision of a BCBA\./.test(a) && /Safety and stopping:/.test(a)));
@@ -134,7 +170,23 @@ try {
   await k.focus("#q");
   await k.keyboard.type("wash");
   const label = await k.textContent("#result-label");
-  check("keyboard search updates the announced result count", /1 program/.test(label), label);
+  check("keyboard search updates the announced result count", /^1 program/.test(label), label);
+  // Search regressions on the built page.
+  for (const [q, slug] of [["brushing teeth", "toothbrushing"], ["tooth brushing", "toothbrushing"], ["receptive ID", "finding-items"], ["Matching", "matching"]]) {
+    await k.goto(BASE + "index.html?q=" + encodeURIComponent(q));
+    const first = await k.$$eval("#results .program-card", (cs) => (cs.find((c) => !c.hidden) || {}).dataset?.slug);
+    check(`search "${q}" puts ${slug} first`, first === slug, String(first));
+  }
+  await k.goto(BASE + "index.html?q=FCT");
+  const rel = await k.evaluate(() => [document.getElementById("related-wrap").hidden, document.getElementById("related-note").textContent]);
+  check("FCT shows labeled related programs", rel[0] === false && /not|None/.test(rel[1]), rel[1]);
+  await k.goto(BASE + "index.html?q=toileting");
+  const planned = await k.evaluate(() => [document.getElementById("planned-note").hidden, document.getElementById("planned-note").textContent, document.getElementById("empty").hidden]);
+  check("toileting says planned, with a request link, and nothing live", planned[0] === false && /planned topic/.test(planned[1]) && planned[2] === true, planned[1]);
+  await k.goto(BASE + "index.html?q=handwash&domain=Language");
+  await k.click("#reset-filters");
+  const resetCount = await k.textContent("#result-label");
+  check("reset filters shows every program again", /^7 programs/.test(resetCount), resetCount);
   await k.goto(BASE + "programs/using-toys-the-right-way.html");
   await k.focus("#tab-protocol");
   await k.keyboard.press("ArrowRight");

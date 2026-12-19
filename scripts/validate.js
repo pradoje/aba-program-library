@@ -95,6 +95,7 @@ function splitFrontMatter(text) {
   return m ? { header: m[1], body: m[2] } : null;
 }
 
+import { loadSearchTerms } from "./lib/search.js";
 const schema = JSON.parse(readFileSync(join(ROOT, "schema/program.schema.json"), "utf8"));
 const ajv = new Ajv2020({ allErrors: true, strict: false });
 const validateSchema = ajv.compile(schema);
@@ -285,6 +286,9 @@ async function checkDoi(doi) {
   }
   return "doi.org kept failing";
 }
+
+// 7. Curated search terms name real programs.
+for (const e of loadSearchTerms(ROOT, new Set(seenSlugs.keys())).errors) errors.push(e);
 
 if (OFFLINE) {
   console.log(`Skipped online DOI check for ${dois.size} DOI(s) (--offline).`);

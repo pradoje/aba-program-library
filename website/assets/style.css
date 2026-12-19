@@ -797,3 +797,28 @@ main p a, main .bullets a { text-decoration: underline; text-decoration-thicknes
 .history-note { display: block; font-style: italic; }
 .history-after { display: block; }
 @media print { .review-history { display: block; } .review-history > * { display: block !important; } }
+
+/* Home intro, result bar, related programs, compact cards */
+.home-intro { margin: 0 0 0.75rem; }
+.home-tagline { margin: 0 0 0.25rem; }
+.home-stats { margin: 0; font-size: 0.875rem; color: var(--secondary); }
+.result-bar { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 1rem; }
+.result-bar .result-label { margin-right: auto; }
+.planned-note { padding: 0.75rem 1rem; border-radius: 12px; background: var(--card, #fff); }
+.related-wrap { margin-top: 1.5rem; }
+.compact-cards .program-card .summary { display: none; }
+.compact-cards .program-card .meta { margin-bottom: 0.25rem; }
+#compact-toggle[aria-pressed="true"]::before { content: "✓ "; }
+/* Paste a list preview */
+.paste-warning { padding: 0.6rem 0.8rem; border-radius: 10px; border: 1px solid var(--separator, #c6c6c8); }
+.paste-rows { list-style: none; padding: 0; margin: 0.5rem 0; }
+.paste-row { display: grid; grid-template-columns: 4.5rem 1fr; gap: 0.5rem; padding: 0.5rem 0; border-top: 1px solid var(--separator, #c6c6c8); }
+.paste-row.is-skip .paste-info { color: var(--secondary); }
+.paste-line { font-variant-numeric: tabular-nums; font-weight: 600; }
+.paste-info { display: flex; flex-direction: column; gap: 0.25rem; }
+.paste-ask { font-weight: 600; }
+.paste-actions { display: flex; gap: 1rem; align-items: center; }
+.report-undo { margin-top: 0.25rem; }
+/* The paste sheet scrolls as a whole once the preview grows. */
+#paste { overflow-y: auto; }
+#paste-preview:empty { display: none; }

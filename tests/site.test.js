@@ -85,8 +85,9 @@ test("the Report page tells users what is shared and what pasted text is kept", 
   const root = makeFixture(["toothbrushing"]);
   const report = build(root).read("report.html");
   assert.match(report, /Sharing sends a link with only the program names/);
-  assert.match(report, /Everything else you paste is discarded right away/);
-  assert.match(report, /textarea id="paste-text" aria-describedby="paste-help" autocomplete="off"/);
+  assert.match(report, /your text is not shown again, saved, put in links or sent anywhere/);
+  assert.match(report, /<strong>Program names only\.<\/strong>/);
+  assert.match(report, /textarea id="paste-text" aria-describedby="paste-warning paste-help" autocomplete="off"/);
 });
 
 test("the public build has SEO files, canonical links and a root-relative 404 page", () => {

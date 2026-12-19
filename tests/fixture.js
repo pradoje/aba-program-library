@@ -30,7 +30,7 @@ export function makeFixture(slugs, { release = "launch" } = {}) {
   cpSync(join(REPO, "package.json"), join(root, "package.json"));
   // Synthetic reviewer: fixtures never carry a real person's name or certification.
   writeFileSync(join(root, "reviewers.yml"), TEST_REVIEWERS);
-  for (const f of ["clinical-defaults.yml", "library.yml", "LICENSE", "LICENSE-CONTENT"]) {
+  for (const f of ["clinical-defaults.yml", "library.yml", "search-terms.yml", "LICENSE", "LICENSE-CONTENT"]) {
     try { cpSync(join(REPO, f), join(root, f)); } catch {}
   }
   // Fixtures start with unapproved defaults, whatever state the real file is in.
