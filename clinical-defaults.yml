@@ -22,9 +22,10 @@
 #   them by hand. While status is unapproved, no program that uses a default can be approved.
 #   Changing any text after approval makes validation fail until the defaults are approved again.
 
-status: unapproved
-approvedBy: pending
-approvedDate: pending
+status: approved
+approvedBy: "Juan Prado, BCBA"
+approvedDate: 2026-12-19
+approvedContentHash: "40eb17eee80639f9"
 
 defaults:
   - id: assent-core
