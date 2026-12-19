@@ -81,6 +81,10 @@ The same text is on the website's About page, the app's About screen and every e
 
 Questions, corrections and program requests: abaprogramlibrary@gmail.com. Please never include details that could identify a learner or family. The website's address is set in [`library.yml`](library.yml) (or `SITE_CONTACT_EMAIL` in Vercel); the app's is `contactEmail` in `ios/ABAProgramLibrary/App/AppConfig.swift`.
 
+## Support the library
+
+The library is free and open source, and it will stay that way. If it helps your work, you can [buy us a coffee](https://buymeacoffee.com/ABAprogramlibrary). The website's link is set by `donateUrl` in [`library.yml`](library.yml).
+
 ## Licences
 
 - **Program content** (everything in `programs/` and `templates/`): [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-CONTENT). You may share and adapt it with credit.
