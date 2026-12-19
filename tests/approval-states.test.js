@@ -63,7 +63,7 @@ test("changed shared clinical defaults take every program that uses them out of 
   markSyntheticReviewed(root, "greetings");
   assert.match(readFileSync(join(root, "programs/social/greetings.md"), "utf8"), /\{\{default:/);
   const f = join(root, "clinical-defaults.yml");
-  writeFileSync(f, readFileSync(f, "utf8").replace("end the session calmly on an easy step", "end the activity"));
+  writeFileSync(f, readFileSync(f, "utf8").replace("Tell the BCBA the same day", "Tell the BCBA this week"));
   const r = run(root, "build-site.js", ["--out", "site"]);
   assert.match(r.out, /clinical defaults that are not approved/);
   assert.deepEqual(readdirSync(join(root, "site/programs")), []);

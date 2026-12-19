@@ -104,23 +104,26 @@ sources:
   evidenceNote: "Summary from the published abstract (checked on Crossref)."
   summary: "A systematic review of 50 research articles (66 experiments) from 2021 to 2025 that taught or studied intraverbals, that is, answering what someone says with words rather than naming what is seen. It updates an earlier review of 2015–2020 research. Intraverbal research keeps growing, and most experiments taught answers that depend on more than one part of what was said (for example, both the question word and the topic), which is what answering wh-questions requires. Cited for the overall body of intraverbal research, not as a test of this exact protocol."
 release: launch
-status: reviewed
-reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-19
-reviewedContentHash: "96b91fb7199b6069"
+status: draft
+reviewedBy: pending
+reviewedDate: pending
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-13"
   note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
-version: "0.2"
+- version: "0.2"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-19"
+  note: "Covers version 0.2 only. Version 0.3 applies accepted proposals from the December 19, 2026 review packet (answering-wh-questions-vocal-scope)."
+version: "0.3"
 ---
 
 > **Run under the supervision of a BCBA.**
 
 ## Goal
 
-The learner will answer what, where, when, who, why and how questions about everyday things, out loud and without pictures, with different people.
+The learner will answer what, where, when, who, why and how questions about everyday things, out loud and without pictures, with different people. This program is written for spoken answers. For a learner who answers by sign or AAC, the BCBA adapts it; access to the learner's own communication system is never removed, and the difference that matters is that no picture supplies the answer.
 
 **How this fits the research.** Teaching learners to answer what, where, who and why questions, with prompts that fade and many different questions, is common practice in ABA intraverbal programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 3 small single-case studies with 7 participants in total (autistic children aged 4–5). A systematic review of 50 intraverbal research articles (66 experiments) from 2021–2025 (Vladescu et al., 2026) found this research is growing and that most experiments taught answers that depend on more than one part of the question, as wh-questions do.
 

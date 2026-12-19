@@ -2,7 +2,7 @@
 // build output (site, programs.json) may contain proposed wording before it is approved.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync, readdirSync, statSync, writeFileSync, cpSync } from "node:fs";
+import { readFileSync, readdirSync, statSync, writeFileSync, cpSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 import { makeFixture, run, REPO } from "./fixture.js";
 import { loadProposals, checkProposal, wordDiff } from "../scripts/lib/proposals.js";
@@ -41,9 +41,13 @@ test("no build output contains proposed wording", () => {
 
 test("a proposal whose excerpt no longer matches is refused", () => {
   const root = makeFixture(["greetings"]);
-  cpSync(join(REPO, "proposals"), join(root, "proposals"), { recursive: true });
+  mkdirSync(join(root, "proposals"), { recursive: true });
+  writeFileSync(join(root, "proposals/synthetic-default.yml"), [
+    "id: synthetic-default", "title: Synthetic", "kind: presentation", "target:", "  default: assent-core",
+    "baseVersion: unapproved", 'original: "Tell the BCBA the same day"', 'proposed: "Tell the BCBA today"',
+    "rationale: test", "basis: test", "decisionNeeded: test", "status: proposed", ""].join("\n"));
   const f = join(root, "clinical-defaults.yml");
-  writeFileSync(f, readFileSync(f, "utf8").replace("end the session calmly on an easy step", "stop"));
+  writeFileSync(f, readFileSync(f, "utf8").replace("Tell the BCBA the same day", "Tell the BCBA soon"));
   const r = run(root, "proposals.js");
   assert.notEqual(r.code, 0);
   assert.match(r.out, /no longer in clinical-defaults\.yml/);

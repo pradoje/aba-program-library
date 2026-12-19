@@ -22,4 +22,7 @@ flags:
 - program: getting-lost
   question: "Consider showing the title as \"Getting help when separated\" (old title kept in formerTitles\
     \ so links, saved lists and searches still work). A title change is a content change and needs re-approval."
-status: proposed
+status: applied
+decision: "Accepted as proposed: option (a). The rename flag is still open."
+decidedBy: "Juan Prado, BCBA"
+decidedDate: "2026-12-19"

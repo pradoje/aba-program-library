@@ -13,4 +13,7 @@ rationale: "Uses the offers criterion already in the regular protocol and keeps 
   \ are never scored right or wrong."
 basis: "The program's own mastery criteria."
 decisionNeeded: Accept?
-status: proposed
+status: applied
+decision: "Accepted as proposed."
+decidedBy: "Juan Prado, BCBA"
+decidedDate: "2026-12-19"

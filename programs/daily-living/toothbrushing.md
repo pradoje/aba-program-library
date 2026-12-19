@@ -120,16 +120,19 @@ sources:
   population: "not applicable (guidance page, not a study)"
   summary: "Public-health advice: brush twice a day for about 2 minutes with fluoride toothpaste (a smear under 3, a pea-sized amount from 3 to 6), and from age 3 spit out after brushing without rinsing so the fluoride keeps working. Cited for those points; a learner's dentist may advise differently."
 release: launch
-status: reviewed
-reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-19
-reviewedContentHash: "374784b8a672f9af"
+status: draft
+reviewedBy: pending
+reviewedDate: pending
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-13"
   note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
-version: "0.2"
+- version: "0.2"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-19"
+  note: "Covers version 0.2 only. Version 0.3 applies accepted proposals from the December 19, 2026 review packet (toothbrushing-criteria-alternatives)."
+version: "0.3"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -249,7 +252,7 @@ The steps: water on, wet brush, cap off, toothpaste on, cap on, brush outsides, 
 
 ### When it's learned
 
-Your BCBA sets the exact rule. Tell your BCBA when the learner does every step alone in 2 of 3 sessions in a row, then at home with a caregiver.
+Your BCBA sets the exact rule. Tell your BCBA when the learner does every step alone in 2 of 3 sessions in a row, or in 3 sessions in a row if that is the rule your BCBA picked, then at home with a caregiver.
 
 ## Notes for reviewers
 

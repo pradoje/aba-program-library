@@ -22,10 +22,9 @@
 #   them by hand. While status is unapproved, no program that uses a default can be approved.
 #   Changing any text after approval makes validation fail until the defaults are approved again.
 
-status: approved
-approvedBy: "Juan Prado, BCBA"
-approvedDate: 2026-12-13
-approvedContentHash: "6f8e231755673ac5"
+status: unapproved
+approvedBy: pending
+approvedDate: pending
 
 defaults:
   - id: assent-core
@@ -35,7 +34,7 @@ defaults:
       - Watch for signs the learner does not want to go on: saying or signing "no" or "stop", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness.
       - When you see one, pause. Acknowledge it ("OK, you want a break"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach.
       - Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response.
-      - If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened.
+      - If the learner declines to return after a break, end this teaching activity without requiring another response. Acknowledge their communication, support the transition, and document what happened. If the learner independently chooses to return, offer an easy or preferred activity.
       - Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness.
 
   - id: stop-core-simplified
@@ -44,7 +43,7 @@ defaults:
     text: |
       - Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.
       - Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their AAC to get them to answer.
-      - If they don't want to come back after a break, end calmly and write down what happened.
+      - If they say no to coming back after a break, stop this activity. Don't ask for one more try. Tell them you heard them, help them move to the next thing, and write down what happened. If they choose to come back on their own, start with something easy or something they like.
 
   - id: maintenance-probes
     title: Maintenance probes

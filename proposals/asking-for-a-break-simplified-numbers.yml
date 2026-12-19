@@ -13,4 +13,7 @@ rationale: "Uses the Part A criterion already in the regular protocol. Part B st
   \ 'no' never depends on a score."
 basis: "The program's own mastery criteria (Gerow et al., 2020 prompt-fading criterion)."
 decisionNeeded: Accept?
-status: proposed
+status: applied
+decision: "Accepted as proposed."
+decidedBy: "Juan Prado, BCBA"
+decidedDate: "2026-12-19"

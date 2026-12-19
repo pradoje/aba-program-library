@@ -14,7 +14,7 @@ assessmentTags:
 - tool: Vineland-3
   domain: Daily Living Skills
   subdomain: Personal
-summary: Teaches the learner to use a picture, photo or device schedule to move through a daily routine (such as getting ready in the morning or after-school chores and play) on their own, using graduated guidance from behind with no spoken prompts, then fading the adult away.
+summary: "Teaches the learner to use a picture, photo or device schedule to move through a daily routine (such as getting ready in the morning or after-school chores and play) on their own, starting with the least help that works (pointing or modeling), using light hand guidance only if it is accepted and needed, with no spoken prompts, then fading the adult away. MacDuff et al. (1993) used guidance from behind; that is described in Sources."
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Matches a photo or picture to the real object or place
@@ -126,16 +126,19 @@ sources:
   population: "not applicable (guidance page, not a study)"
   summary: "The professional ethics code for BCBAs and BCaBAs. Cited for the general duties it sets out, such as protecting client dignity, privacy and welfare, obtaining consent, and supervising the people who carry out services. It does not prescribe the specific steps in this protocol."
 release: launch
-status: reviewed
-reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-19
-reviewedContentHash: "e6baf59f497a4ac5"
+status: draft
+reviewedBy: pending
+reviewedDate: pending
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-15"
   note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
-version: "0.2"
+- version: "0.2"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-19"
+  note: "Covers version 0.2 only. Version 0.3 applies accepted proposals from the December 19, 2026 review packet (following-a-schedule-summary)."
+version: "0.3"
 ---
 
 > **Run under the supervision of a BCBA.**
