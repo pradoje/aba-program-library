@@ -19,7 +19,7 @@ assessmentTags:
 summary: Teaches the learner to ask for a break ("Break, please", "All done") or to say "No thanks" or "Stop" instead of problem behavior. It has two separate parts, asking for a break from work, and saying "No thanks" or "Stop" to optional offers or contact, which adults honor right away.
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
-- "A functional assessment by the BCBA shows that problem behavior gets the learner out of tasks or activities (escape) ⚑"
+- "A functional assessment by the BCBA shows that problem behavior gets the learner out of tasks or activities (escape)"
 - Can copy a short word or phrase, or use a picture card, sign or device
 - Some instructions the learner can do with prompting
 materials:
@@ -28,12 +28,12 @@ materials:
 - Break card or device button, if non-vocal (Gerow et al., 2020 used colored picture cards)
 - Timer
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review. Part A (break from work): independent break requests on at least 80% of opportunities across 2 consecutive sessions (the prompt-fading criterion in Gerow et al., 2020). Problem behavior and any increase in the work before a break are tracked under the learner's separate, individually reviewed behavior plan, not as part of this mastery rule. Part B (No thanks / Stop): scored on the learner's side only, as the number of clear refusals they communicated; every clear refusal of an optional offer or contact is honored, so there is nothing for the learner to earn."
+masteryCriteria: "Set by the supervising BCBA for each learner. Part A (break from work): independent break requests on at least 80% of opportunities across 2 consecutive sessions (the prompt-fading criterion in Gerow et al., 2020). Problem behavior and any increase in the work before a break are tracked under the learner's separate, individually reviewed behavior plan, not as part of this mastery rule. Part B (No thanks / Stop): scored on the learner's side only, as the number of clear refusals they communicated; every clear refusal of an optional offer or contact is honored, so there is nothing for the learner to earn."
 targets:
 - '"Break, please"'
 - '"All done"'
-- '"No thanks" (refusing an offered item or activity) ⚑'
-- '"Stop" (ending an activity someone else is doing to them, e.g., tickles) ⚑'
+- '"No thanks" (refusing an offered item or activity)'
+- '"Stop" (ending an activity someone else is doing to them, e.g., tickles)'
 - Break card, sign or device button for non-vocal learners
 sources:
 - authors: Gerow, S., Radhakrishnan, S., Davis, T. N., Hodges, A., & Feind, A.
@@ -127,24 +127,24 @@ This program has two separate parts.
 
 **Part B, "No thanks" and "Stop".** When someone offers something optional or is doing an optional activity with the learner's body (tickles, hugs, rough play, hair play), the learner can refuse or end it with "No thanks", "Stop", a sign, a card, a device message, or a clear gesture such as pulling away or pushing a hand away. Adults stop at once. There is no work requirement and no waiting in Part B.
 
-**How this fits the research.** ⚑ Part A is functional communication training (FCT), one of the most widely used and most studied ABA treatments for problem behavior. The two studies cited are examples of it, not proof that this exact protocol works for every learner: together they had 5 participants (2 boys aged 5 and 6, and 3 children aged 3 to 11, all autistic). The wider evidence is much larger. A meta-analysis of 34 single-case FCT studies with 79 autistic children aged 2 to 8 (Blair et al., 2025) found large reductions in problem behavior, though only about 3 in 10 of those studies met strict design standards. Part B is not based on a study; it follows the right to refuse in the NJC Communication Bill of Rights.
+**How this fits the research.** Part A is functional communication training (FCT), one of the most widely used and most studied ABA treatments for problem behavior. The two studies cited are examples of it, not proof that this exact protocol works for every learner: together they had 5 participants (2 boys aged 5 and 6, and 3 children aged 3 to 11, all autistic). The wider evidence is much larger. A meta-analysis of 34 single-case FCT studies with 79 autistic children aged 2 to 8 (Blair et al., 2025) found large reductions in problem behavior, though only about 3 in 10 of those studies met strict design standards. Part B is not based on a study; it follows the right to refuse in the NJC Communication Bill of Rights.
 
 ## When not to use this
 
-- ⚑ Part A needs a functional assessment by the BCBA showing that problem behavior gets the learner out of tasks. Without one, do not start Part A.
-- ⚑ Part A is not a plan for problem behavior on its own. Demand fading, extinction and safety steps belong in the learner's individually reviewed behavior plan.
+- Part A needs a functional assessment by the BCBA showing that problem behavior gets the learner out of tasks. Without one, do not start Part A.
+- Part A is not a plan for problem behavior on its own. Demand fading, extinction and safety steps belong in the learner's individually reviewed behavior plan.
 - Part B does not cover safety or essential personal and medical care; those follow the learner's other plans.
 
 ## Teaching procedure
 
-1. **Start from the assessment.** This program replaces problem behavior that gets the learner out of tasks. The BCBA confirms that function first (Gerow et al., 2020 ran a functional analysis; Hanley et al., 2014 used an interview-informed analysis) ⚑.
+1. **Start from the assessment.** This program replaces problem behavior that gets the learner out of tasks. The BCBA confirms that function first (Gerow et al., 2020 ran a functional analysis; Hanley et al., 2014 used an interview-informed analysis).
 2. **Choose the request and the break.** Pick one short request the learner can say or press ("Break, please" or "All done"). Decide what the break looks like: Gerow et al. (2020) gave a 20-second break with the adult playing with moderately preferred toys.
 3. **Baseline.** Present the usual tasks about every 10 s with least-to-most prompts (spoken, spoken + model, spoken + physical) and note what happens.
 4. **Teach the request with an easy requirement.** Present one task. After the learner finishes it (without needing the highest prompt), prompt the request and give the break right away (Gerow et al., 2020).
 5. **Fade the prompt.** Start with an immediate model (0-s delay). After 3 trials in a row with no problem behavior, wait 3 s longer before prompting, up to 12 s. Stop prompting once the learner asks on their own on at least 80% of trials in 2 sessions in a row (Gerow et al., 2020).
-6. **Raising the work before a break is a separate plan** ⚑. Gerow et al. (2020) raised the requirement in steps (1 → 2 → 4 → 8 tasks) once requests were independent and problem behavior was down at least 80% from baseline for 2 sessions. In this library that step, and any decision to withhold a break after problem behavior (extinction), belongs in the learner's own behavior plan, written and reviewed by the BCBA for that learner. Technicians follow that plan; they do not start demand fading from this page.
+6. **Raising the work before a break is a separate plan**. Gerow et al. (2020) raised the requirement in steps (1 → 2 → 4 → 8 tasks) once requests were independent and problem behavior was down at least 80% from baseline for 2 sessions. In this library that step, and any decision to withhold a break after problem behavior (extinction), belongs in the learner's own behavior plan, written and reviewed by the BCBA for that learner. Technicians follow that plan; they do not start demand fading from this page.
 7. **If the learner asks before the work set in their plan is done,** praise the asking, restate the deal ("You can have a break after 2 more"), and say how many tasks are left (Gerow et al., 2020). If the learner shows distress, pain, illness or asks for help, treat that as its own need (help, comfort, or a break) rather than an early request.
-8. **Part B: "No thanks" and "Stop" (honored right away)** ⚑. These steps are common practice and follow the NJC Communication Bill of Rights (the right to refuse and to have communication acknowledged); the source studies did not test them.
+8. **Part B: "No thanks" and "Stop" (honored right away)**. These steps are common practice and follow the NJC Communication Bill of Rights (the right to refuse and to have communication acknowledged); the source studies did not test them.
    - **Optional contact** (tickles, hugs, rough play, hair play, sitting on a lap): stop immediately at any clear withdrawal: a word, a sign, a card or device message, pulling away, pushing a hand away, turning away, or a distressed sound. Do not ask the learner to say "Stop" first, and do not count down. After stopping, you may model the word or sign ("Stop") once, without asking them to repeat it. Practice in play: start a game the learner likes, pause, model "Stop" or "More", and do what they choose.
    - **Optional offers** (an item, food, game or activity they don't have to do): offer, and if the learner refuses in any clear way, take it away and accept it. Model "No thanks" once if useful. Never keep offering until they use the "right" words.
    - **Not optional** (safety, essential personal or medical care): these are not part of this program. The BCBA and family agree on them in advance, and the learner's other plans say how to explain, offer choices within the routine, and pause safely. A refusal there is still acknowledged in words ("I hear you, you want to stop").
@@ -159,19 +159,19 @@ This program has two separate parts.
 ## Error correction
 
 - **Part B (No thanks / Stop):** there is no error correction. Stop the contact or remove the offer at the first clear refusal.
-- **Problem behavior during work (Part A):** follow the learner's individually reviewed behavior plan ⚑. Whether problem behavior ever leads to a break (extinction) is decided there by the BCBA, with a safety plan; it is not a default of this program. Gerow et al. (2020) waited at least 3 s after problem behavior stopped before prompting the request.
+- **Problem behavior during work (Part A):** follow the learner's individually reviewed behavior plan. Whether problem behavior ever leads to a break (extinction) is decided there by the BCBA, with a safety plan; it is not a default of this program. Gerow et al. (2020) waited at least 3 s after problem behavior stopped before prompting the request.
 - **No request when the requirement is met:** prompt at the current delay level.
 - **Request before the requirement is met:** acknowledge it, restate the requirement and remaining tasks, and continue (Gerow et al., 2020).
 
 ## Assent and stopping
 
 {{default:assent-core}}
-- ⚑ Part B is itself the learner's way to say no: honor every clear "No thanks" or "Stop" right away. A request for a break that comes with distress, pain or illness is treated as that need, not as an early request.
+- Part B is itself the learner's way to say no: honor every clear "No thanks" or "Stop" right away. A request for a break that comes with distress, pain or illness is treated as that need, not as an early request.
 
 ## Reinforcement
 
 - The break itself is the reinforcer. Give it right after a correct request once the requirement is met.
-- Gerow et al. (2020) used 20-s breaks with play and attention; set the break length with the BCBA ⚑.
+- Gerow et al. (2020) used 20-s breaks with play and attention; set the break length with the BCBA.
 - As the work requirement grows, keep the break high quality so the learner keeps asking instead of escaping through problem behavior.
 - Hanley et al. (2014) found requests could be honored only 20% to 50% of the time once the learner also had a tolerance response; see Accepting "No" and Waiting.
 

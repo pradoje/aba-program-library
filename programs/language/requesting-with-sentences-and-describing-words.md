@@ -18,18 +18,18 @@ disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - Asks for many items with single words (see Requesting Favorite Items)
 - Can copy 3–4 word phrases
-- Can name the items and the describing features to be used (colors, sizes) ⚑
+- Can name the items and the describing features to be used (colors, sizes)
 materials:
 - Preferred toys or snacks grouped into small sets, out of reach but visible
 - "For describing words: two or more versions of the same item that differ by one feature (big/small car, red/blue cup)"
 - Optional voice-recorder button or written card for scripts (Betz et al., 2011)
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review: in probes with no models, the learner uses a framed request on at least 80% of requests across 3 consecutive sessions, including items never taught (Hernandez et al., 2007); at least 3 different frames used in a session without prompts (Betz et al., 2011); and when two versions of an item are offered, names the distinguishing feature on at least 8 of 10 trials. Recorded separately: every understandable request was honored."
+masteryCriteria: "Set by the supervising BCBA for each learner. In probes with no models, the learner uses a framed request on at least 80% of requests across 3 consecutive sessions, including items never taught (Hernandez et al., 2007); at least 3 different frames used in a session without prompts (Betz et al., 2011); and when two versions of an item are offered, names the distinguishing feature on at least 8 of 10 trials. Recorded separately: every understandable request was honored."
 targets:
 - '"I want ___, please"'
 - '"Can I have ___?" / "May I have ___?"'
 - '"I would like ___" / "I need ___"'
-- 'Describing words in requests: "the big one", "the red car", "more juice" ⚑'
+- 'Describing words in requests: "the big one", "the red car", "more juice"'
 sources:
 - authors: Hernandez, E., Hanley, G. P., Ingvarsson, E. T., & Tiger, J. H.
   year: 2007
@@ -108,11 +108,11 @@ version: "0.1"
 
 The learner's understandable requests (a word, sign, picture, device message or gesture) will always be honored. Building on that, the learner will learn to ask with full phrases (subject + verb + item, e.g., "I want the puzzle, please"), will use several different polite forms rather than one fixed phrase, and will add a describing word when there is a real choice to make (two sizes, two colors), across people and settings.
 
-**How this fits the research.** ⚑ Honoring a request and modeling a slightly longer phrase, and teaching new ways to ask once one phrase is solid, is common practice in ABA and language intervention. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 2 small single-case studies with 6 participants in total (3 preschoolers at risk for language delay and 3 autistic children aged 3 to 4). Describing words in requests were not tested in these studies. A systematic review of 45 single-case mand-training studies with 118 preschool-aged participants (McCammon et al., 2024) found that most studies set up the learner's motivation and gave exactly what was asked for, but could not yet say which parts of mand training are essential.
+**How this fits the research.** Honoring a request and modeling a slightly longer phrase, and teaching new ways to ask once one phrase is solid, is common practice in ABA and language intervention. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 2 small single-case studies with 6 participants in total (3 preschoolers at risk for language delay and 3 autistic children aged 3 to 4). Describing words in requests were not tested in these studies. A systematic review of 45 single-case mand-training studies with 118 preschool-aged participants (McCammon et al., 2024) found that most studies set up the learner's motivation and gave exactly what was asked for, but could not yet say which parts of mand training are essential.
 
 ## When not to use this
 
-- ⚑ The learner does not yet ask for many items with single words, signs, pictures or a device (start with Requesting Favorite Items).
+- The learner does not yet ask for many items with single words, signs, pictures or a device (start with Requesting Favorite Items).
 - Never hold back an item the learner clearly asked for until they say a longer phrase.
 - For learners who use AAC, the BCBA (and speech therapist, if involved) sets up phrase options on the device before this program starts.
 
@@ -120,12 +120,12 @@ The learner's understandable requests (a word, sign, picture, device message or 
 
 1. **Find out how the learner asks now.** Set out preferred items and record every way the learner asks for 3-minute periods: grabbing or whining, single words, or phrases (Hernandez et al., 2007).
 2. **Set up the opportunity.** Place a set of preferred items on the table, in view but out of reach. Hernandez et al. (2007) gave 30 s of access after each accepted request; Betz et al. (2011) used 5-minute snack sessions with 3 snacks chosen from a quick preference check.
-3. **Honor the request, then model the phrase** ⚑. If the learner asks with one word, a sign, a picture, a device message or a point and you know what they want, give it. As you hand it over, model the frame the learner is closest to ("I want the cars, please"). Phrase-only access (Hernandez et al., 2007, where single words did not get the item) is a study condition, described in Sources, and is not the default here (NJC Communication Bill of Rights). Grabbing an item from someone else is redirected to asking, and then the request is honored.
+3. **Honor the request, then model the phrase**. If the learner asks with one word, a sign, a picture, a device message or a point and you know what they want, give it. As you hand it over, model the frame the learner is closest to ("I want the cars, please"). Phrase-only access (Hernandez et al., 2007, where single words did not get the item) is a study condition, described in Sources, and is not the default here (NJC Communication Bill of Rights). Grabbing an item from someone else is redirected to asking, and then the request is honored.
 4. **Practice the frame in short teaching sets, without holding back what was understood.** In planned practice, pause for up to 5 s before modeling so the learner has a chance to use the frame on their own; model it if they don't. The delay can grow 1 s after each framed request and shrink 1 s after a shorter one (Hernandez et al., 2007). Record whether the frame was unprompted, separately from whether the request was honored.
 5. **Check for spread.** After one or two frames are taught, check whether the learner uses framed requests for other items without teaching. All three children in Hernandez et al. (2007) did.
 6. **Build variety.** If the learner only ever uses one frame, teach new frames with a script (a recorded button or written card that says "Can I please have"). Guide the learner to use the script if they ask in another way twice in a row. Fade the script one word at a time from the end ("I would like" → "I would" → "I" → button only → colored sticker only), moving on after 90% correct in a session (Betz et al., 2011).
-7. **Notice new frames** ⚑. In Betz et al. (2011) each frame earned the snack only the first time it was used in a session, which increased the number of different frames. Here, every request is honored; new frames get extra praise or a bigger choice instead.
-8. **Add describing words only where they matter.** Offer two versions of an item that differ in one way the learner cares about (a big and a small cookie, the red and the blue car). If the learner says only "car" and it is unclear which one, ask "Which one?" and accept a word, point or device message; model "the big car" as you give it ⚑. When only one item is there, one word already identifies it: honor it right away (common practice; not tested in these sources).
+7. **Notice new frames**. In Betz et al. (2011) each frame earned the snack only the first time it was used in a session, which increased the number of different frames. Here, every request is honored; new frames get extra praise or a bigger choice instead.
+8. **Add describing words only where they matter.** Offer two versions of an item that differ in one way the learner cares about (a big and a small cookie, the red and the blue car). If the learner says only "car" and it is unclear which one, ask "Which one?" and accept a word, point or device message; model "the big car" as you give it. When only one item is there, one word already identifies it: honor it right away (common practice; not tested in these sources).
 
 ## Prompting strategy
 
@@ -137,18 +137,18 @@ The learner's understandable requests (a word, sign, picture, device message or 
 
 - **Short request that you understand:** give the item and model the full frame once. Do not hold the item until the learner repeats it.
 - **Unclear request:** ask a choice question ("The big one or the small one?") and accept any clear answer.
-- **Same frame repeated** (variety phase only): model a different frame next time; the request is still honored ⚑.
+- **Same frame repeated** (variety phase only): model a different frame next time; the request is still honored.
 - Problem behavior: follow the learner's behavior plan; once calm, model the request.
 
 ## Assent and stopping
 
 {{default:assent-core}}
-- ⚑ If modeling or practice sets frustrate the learner, give the item without a model and keep practice sets short; tell the BCBA.
+- If modeling or practice sets frustrate the learner, give the item without a model and keep practice sets short; tell the BCBA.
 
 ## Reinforcement
 
 - The requested item, given right away after any understandable request.
-- Extra enthusiasm, or a bigger choice, for new frames and describing words, if the learner likes it ⚑.
+- Extra enthusiasm, or a bigger choice, for new frames and describing words, if the learner likes it.
 - Betz et al. (2011) gave the snack only the first time each frame was used in a session; that study condition is not used here because it withholds understood requests.
 
 ## Generalization
@@ -156,7 +156,7 @@ The learner's understandable requests (a word, sign, picture, device message or 
 - Untaught items and toy sets (Hernandez et al., 2007 tested this directly)
 - Natural snack time with other children and family members present (Betz et al., 2011)
 - Different adults and settings
-- Follow-up probes 1 and 2 weeks later (Betz et al., 2011) ⚑
+- {{default:maintenance-probes}}
 
 ## Simplified protocol
 

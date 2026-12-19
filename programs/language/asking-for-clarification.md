@@ -29,11 +29,11 @@ materials:
 - A card or device page with "I don't know, please tell me", "Can you say that again?" and "What does ___ mean?", for learners who use them
 - Optional preferred items for correct answers (Ingvarsson & Hollobaugh, 2010 added edibles for one learner)
 - Data sheet (trial-by-trial and probe), pen or app
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review, scored as two separate skills across 2 consecutive sessions: (1) asking for information after at least 80% of unknown questions (Ingvarsson & Hollobaugh, 2010), and (2) asking for a repeat or a rephrase after at least 80% of questions that were not heard or were unclear; known questions still answered correctly; then with untaught questions and the classroom teacher. A trial counts when the learner's request matched what they needed and the partner's reply gave it to them (the information, or the question said again or more simply). Any communication form counts (speech, sign, card or device)."
+masteryCriteria: "Set by the supervising BCBA for each learner. Scored as two separate skills across 2 consecutive sessions: (1) asking for information after at least 80% of unknown questions (Ingvarsson & Hollobaugh, 2010), and (2) asking for a repeat or a rephrase after at least 80% of questions that were not heard or were unclear; known questions still answered correctly; then with untaught questions and the classroom teacher. A trial counts when the learner's request matched what they needed and the partner's reply gave it to them (the information, or the question said again or more simply). Any communication form counts (speech, sign, card or device)."
 targets:
 - '"I don''t know, please tell me" (unknown questions)'
-- '"What?" or "Can you say that again?" (did not hear) ⚑'
-- '"I don''t understand" (unclear instruction) ⚑'
+- '"What?" or "Can you say that again?" (did not hear)'
+- '"I don''t understand" (unclear instruction)'
 sources:
 - authors: Ingvarsson, E. T., & Hollobaugh, T.
   year: 2010
@@ -84,11 +84,11 @@ version: "0.1"
 
 When asked a question the learner does not know, or given an instruction they did not hear or understand, the learner will say "I don't know, please tell me" (or another clarification request), listen to the answer, and use it. The learner will still answer questions they do know. This happens with different adults, questions and settings.
 
-**How this fits the research.** ⚑ Teaching a learner to say "I don't know, please tell me", and to ask for a repeat or simpler words, is common practice in ABA language programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 2 small single-case studies with 8 participants in total (4 autistic boys, and 4 preschool children with and without disabilities). Asking for a repeat ("Can you say that again?") and for simpler words were not tested in these studies. No systematic review or meta-analysis of this skill was found.
+**How this fits the research.** Teaching a learner to say "I don't know, please tell me", and to ask for a repeat or simpler words, is common practice in ABA language programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 2 small single-case studies with 8 participants in total (4 autistic boys, and 4 preschool children with and without disabilities). Asking for a repeat ("Can you say that again?") and for simpler words were not tested in these studies. No systematic review or meta-analysis of this skill was found.
 
 ## When not to use this
 
-- ⚑ The learner does not yet answer some simple questions or copy short phrases (start with Answering WH Questions or Repeating Words and Phrases).
+- The learner does not yet answer some simple questions or copy short phrases (start with Answering WH Questions or Repeating Words and Phrases).
 - Check hearing first if the learner often seems not to hear; "Can you say that again?" does not replace a hearing check.
 - Do not use questions that are upsetting or personal for the learner, or ones the family has not agreed to.
 
@@ -100,9 +100,9 @@ When asked a question the learner does not know, or given an instruction they di
 4. **Teach with one unknown set.** After an unknown question, prompt right away: "How much is a dime? Say 'I don't know, please tell me.'" When the learner says it, give the answer ("A dime is 10 cents"), have them repeat it ("10 cents"), and praise (Ingvarsson & Hollobaugh, 2010).
 5. **Delay the prompt.** After two correct copies in a row, wait 5 s before prompting. Go back to an immediate prompt if the learner gives neither the phrase nor the answer twice in a row (Ingvarsson & Hollobaugh, 2010).
 6. **Keep known questions in every session** and do not prompt the phrase for them, so the learner keeps answering what they know.
-7. **Watch for answers being learned.** As answers are given, the learner should start answering previously unknown questions correctly. If not, add a stronger reward for correct answers or teach those answers directly (Ingvarsson & Hollobaugh, 2010) ⚑.
-8. **Extend to other clarification requests** ("What?" or "Can you say that again?" when they did not hear, "I don't understand" or "What does ___ mean?" for unclear wording) using the same prompt and delay steps ⚑ (common practice; not tested in the source).
-9. **Teach the difference with paired examples** ⚑. Unknown answers and unclear questions need different help:
+7. **Watch for answers being learned.** As answers are given, the learner should start answering previously unknown questions correctly. If not, add a stronger reward for correct answers or teach those answers directly (Ingvarsson & Hollobaugh, 2010).
+8. **Extend to other clarification requests** ("What?" or "Can you say that again?" when they did not hear, "I don't understand" or "What does ___ mean?" for unclear wording) using the same prompt and delay steps (common practice; not tested in the source).
+9. **Teach the difference with paired examples**. Unknown answers and unclear questions need different help:
    - *Asking for information:* a clear question the learner does not know ("What's the capital of Peru?"). Good request: "I don't know, please tell me." Helpful reply: the answer ("Lima").
    - *Asking for a repeat:* the same kind of question said too quietly, too fast, or over noise. Good request: "Can you say that again?" Helpful reply: the question said again, clearly.
    - *Asking for a rephrase:* a question with a word the learner doesn't know ("What's your favorite beverage?"). Good request: "What does 'beverage' mean?" or "I don't understand." Helpful reply: simpler words ("What's your favorite drink?").
@@ -116,20 +116,20 @@ When asked a question the learner does not know, or given an instruction they di
 
 ## Error correction
 
-- **Wrong guess on an unknown question:** say nothing about it, move on (baseline rule), and prompt the phrase on the next teaching trial ⚑.
-- **Says the phrase for a known question:** give the answer anyway (they may be unsure, which is fine) but watch for this pattern; if it grows, the BCBA may need to change consequences ⚑ (Ingvarsson & Hollobaugh, 2010 mention this risk).
+- **Wrong guess on an unknown question:** say nothing about it, move on (baseline rule), and prompt the phrase on the next teaching trial.
+- **Says the phrase for a known question:** give the answer anyway (they may be unsure, which is fine) but watch for this pattern; if it grows, the BCBA may need to change consequences (Ingvarsson & Hollobaugh, 2010 mention this risk).
 - **Does not repeat the given answer:** prompt "Say '10 cents.'"
 
 ## Assent and stopping
 
 {{default:assent-core}}
-- ⚑ Saying "I don't know" is always an acceptable answer and is never corrected or met with disappointment. If the learner seems anxious about being asked questions, use more known questions and keep sessions short.
+- Saying "I don't know" is always an acceptable answer and is never corrected or met with disappointment. If the learner seems anxious about being asked questions, use more known questions and keep sessions short.
 
 ## Reinforcement
 
 - Praise correct answers to any question, describing what was right ("That's right, a cow says moo").
 - The answer itself reinforces "please tell me"; then praise the learner for repeating it.
-- If correct answers stay low, add preferred items for correct answers and thin the schedule after a while (Ingvarsson & Hollobaugh, 2010 did this for one learner) ⚑.
+- If correct answers stay low, add preferred items for correct answers and thin the schedule after a while (Ingvarsson & Hollobaugh, 2010 did this for one learner).
 
 ## Generalization
 
