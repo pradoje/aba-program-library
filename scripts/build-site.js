@@ -1054,9 +1054,9 @@ function methodsPage(programs) {
 
 <h2 class="group-header">Help make it better</h2>
 <div class="grouped-card">${bulletList([
-    `**BCBAs who want to review programs** are very welcome, in any skill area. Reviewers are listed on this page with their certification number. ${contact ? `Write to ${contact}.` : ""}`,
+    `**BCBAs who want to review programs** are very welcome. The goal is for BCBAs with experience in different areas to create and review programs, so the library keeps growing with as much expertise behind it as possible. Reviewers are listed on this page with their certification number. ${contact ? `Write to ${contact}.` : ""}`,
     "**Found a mistake** in a protocol, a study summary or a citation? Use **Report a problem** on the program, or the Contribute section of the [About page](about.html). Corrections are public, so describe the problem only and never include anything that could identify a client.",
-    "**Plans:** add independent BCBA reviewers, and look at applying a published quality rating for single-case research to the cited studies.",
+    "**Plans:** we are just getting started. Next steps are adding independent BCBA reviewers and looking at a published quality rating for single-case research to apply to the cited studies.",
   ])}</div>`;
   return page({
     title: `${SITE_NAME} · How programs are made`,
