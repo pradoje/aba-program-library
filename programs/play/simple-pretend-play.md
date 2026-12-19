@@ -124,9 +124,10 @@ sources:
   evidenceNote: "Summary from the published abstract."
   summary: "A systematic review of 20 papers (1980–2019) on interventions to improve play in autistic children; the search included pretend and imaginative play. Interventions included parent education, changed toys or play spaces, the adult imitating the child, and modeling by an adult, a peer or video. Imitating the child and modeling for the child had moderate to strong support; other strategies had weaker or mixed support. Cited for the overall body of play research, not as a test of this exact protocol."
 release: launch
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-19
+reviewedContentHash: "bc2253dd8a706756"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"

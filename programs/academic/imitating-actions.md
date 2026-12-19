@@ -96,9 +96,10 @@ sources:
   evidenceNote: "Summary from the published abstract (checked on Crossref)."
   summary: "A systematic review of 34 sources that taught imitation to young children with disabilities, using either repeated table trials or teaching built into play and routines. Results were more often positive when imitation was the main thing measured and was measured during teaching. In the higher-quality studies, teaching built into play more often showed a clear effect. The authors recommend cues, prompts and rewards for imitation, starting with toddlers, paying attention to why a child imitates, and teaching in varied settings. Cited for the overall body of imitation research, not as a test of this exact protocol."
 release: launch
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-19
+reviewedContentHash: "6da7a42fc4f18190"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"

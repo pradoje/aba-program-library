@@ -106,9 +106,10 @@ sources:
   evidenceNote: "Summary from the published abstract."
   summary: "A systematic review of 27 single-case studies that taught object (toy) play to children with disabilities aged 5 or younger. The studies generally showed positive results, but weaknesses in study quality and rigor limit how far those results can be trusted, and the authors call for more careful replications. Cited for the overall body of toy-play research, not as a test of this exact protocol."
 release: launch
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-19
+reviewedContentHash: "e89b912e9793f1bd"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"

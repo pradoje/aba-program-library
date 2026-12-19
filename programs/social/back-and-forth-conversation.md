@@ -106,9 +106,10 @@ sources:
   evidenceNote: "Summary from the published abstract."
   summary: "A meta-analysis of 115 single-case studies (343 autistic participants) of interventions that taught social skills. On average the interventions had a clear positive effect. Intervention length, participants' age and gender, and how fully studies were reported did not change the effect; studies with stronger designs (multiple baseline or reversal) showed larger effects. Cited for the overall body of social-skills research, not as a test of this exact protocol."
 release: launch
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-19
+reviewedContentHash: "850f205e0a377e28"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
