@@ -42,6 +42,9 @@ export function loadReviewers(root) {
     reviewers.push({
       id: r?.id, name: r?.name, credential: r?.credential,
       certifyingBody: r?.certifyingBody || "BACB", certificationNumber: r?.certificationNumber,
+      // true for a reviewer who also maintains the library (and so helped develop the programs
+      // they review). Their approval is never shown as an independent review.
+      maintainer: r?.maintainer === true,
     });
   });
   return { reviewers, errors };

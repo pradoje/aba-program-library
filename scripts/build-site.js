@@ -224,23 +224,68 @@ const shareMenu = () => `<span class="share-wrap">
 
 const reviewBadge = (p) =>
   isReviewed(p)
-    ? `<span class="badge badge-reviewed">${ICON.seal}BCBA reviewed</span>`
+    ? p.independentReviews?.length
+      ? `<span class="badge badge-reviewed">${ICON.seal}Independently reviewed</span>`
+      : `<span class="badge badge-reviewed">${ICON.seal}BCBA reviewed</span>`
     : `<span class="badge badge-pending">${ICON.clock}BCBA review pending</span>`;
 
 /// "Jane Doe, BCBA (BACB certification 1-00-00000)", from reviewers.yml via loadPrograms.
 const reviewedByText = (p) => (p.reviewer ? reviewerWithCertification(p.reviewer) : p.reviewedBy);
 
-/// Review record shown under the protocol. A pending review never shows "Reviewed by pending";
-/// earlier approvals are listed with the version they covered.
+/// Short explanation shown next to the badge: who reviewed which version when, and whether that
+/// reviewer also develops the library. Derived from the same fields as the badge.
+function reviewExplanation(p, base = "") {
+  const how = `<a href="${base}how-programs-are-made.html">How review works</a>`;
+  if (!isReviewed(p)) return `<p class="review-note">Version ${esc(p.version)} has not been approved by a BCBA yet. ${how}</p>`;
+  const who = p.reviewer ? `${p.reviewer.name}, ${p.reviewer.credential}` : p.reviewedBy;
+  const role = p.reviewer?.maintainer
+    ? " The reviewer also maintains this library and helped develop this program."
+    : "";
+  const independent = (p.independentReviews || []).map((r) => `${r.name}, ${r.credential} (${r.reviewedDate})`);
+  const second = independent.length
+    ? ` Independently reviewed by ${esc(independent.join("; "))}, who did not develop this edition.`
+    : " No independent second review yet.";
+  return `<p class="review-note">Reviewed by ${esc(who)} on ${esc(p.reviewedDate)} · version ${esc(p.version)}.${role}${second} This is a clinical review, not journal peer review. ${how}</p>`;
+}
+
+const versionKey = (v) => String(v).split(".").map(Number);
+const compareVersions = (a, b) => {
+  const [x, y] = [versionKey(a), versionKey(b)];
+  for (let i = 0; i < Math.max(x.length, y.length); i++) if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) - (y[i] || 0);
+  return 0;
+};
+
+/// Review record shown under the protocol: the current status first, then earlier reviews in a
+/// collapsed, dated history. Notes written into an earlier review ("version 0.2 needs a fresh
+/// review") are shown as what they were, a dated note from that time, followed by what happened
+/// later, so a past request never reads like a task that is still open. The records themselves
+/// are never edited.
 function reviewRecord(p) {
   const now = isReviewed(p)
     ? `Reviewed by ${esc(reviewedByText(p))} on ${esc(p.reviewedDate)}. Covers version ${esc(p.version)}.`
     : `Version ${esc(p.version)}. BCBA review pending.`;
-  const history = (p.reviewHistory || [])
-    .map((h) => `<li>Version ${esc(h.version)}: reviewed by ${esc(h.reviewedBy)} on ${esc(h.reviewedDate)}.${h.note ? " " + esc(h.note) : ""}</li>`)
+  const earlier = (p.reviewHistory || []).slice().sort((a, b) => compareVersions(a.version, b.version) || String(a.reviewedDate).localeCompare(String(b.reviewedDate)));
+  const later = (h) => {
+    const next = earlier.find((x) => compareVersions(x.version, h.version) > 0);
+    if (next) return `Version ${esc(next.version)} was reviewed on ${esc(next.reviewedDate)}.`;
+    if (compareVersions(p.version, h.version) > 0) {
+      return isReviewed(p)
+        ? `Addressed: version ${esc(p.version)} was reviewed on ${esc(p.reviewedDate)}.`
+        : `Version ${esc(p.version)} is awaiting review.`;
+    }
+    return "";
+  };
+  const items = earlier
+    .map((h) => {
+      const note = h.note ? ` <span class="history-note">Note recorded with that review: “${esc(h.note)}”</span>` : "";
+      const after = later(h);
+      return `<li><strong>Version ${esc(h.version)}</strong>, reviewed by ${esc(h.reviewedBy)} on ${esc(h.reviewedDate)}.${note}${after ? ` <span class="history-after">${after}</span>` : ""}</li>`;
+    })
     .join("");
   return `<div class="reviewed-line"><p><strong>Review status:</strong> ${now}</p>${
-    history ? `<p>Earlier reviews (they do not cover this version):</p><ul class="history">${history}</ul>` : ""
+    items
+      ? `<details class="review-history"><summary>Review history (${earlier.length} earlier ${earlier.length === 1 ? "version" : "versions"})</summary><p class="fine">Earlier reviews covered earlier versions only. Shown oldest first.</p><ol class="history">${items}</ol></details>`
+      : ""
   }</div>`;
 }
 
@@ -745,6 +790,7 @@ function reportPage(programs, contentVersion) {
   ${tags}
   <p class="badges">${reviewBadge(p)}<span class="version">Version ${esc(p.version)}</span>${studies(p)}</p>
   <p class="status-text"><strong>Status:</strong> ${isReviewed(p) ? `BCBA reviewed (version ${esc(p.version)}, ${esc(p.reviewedDate)}). Reviewed by ${esc(reviewedByText(p))}.` : `Draft, BCBA review pending (version ${esc(p.version)})`}</p>
+  ${reviewExplanation(p, "")}
   ${draftBanner}
   <p class="summary">${inline(p.summary)}</p>
   <p class="disclaimer">${ICON.shield}<span>${esc(p.disclaimer)}</span></p>
@@ -870,6 +916,7 @@ function programPage(p) {
   <p class="meta">${esc(metaLine(p))}</p>
   ${tags}
   <p class="badges">${reviewBadge(p)}<span class="version">v${esc(p.version)}</span>${studies(p)}</p>
+  ${reviewExplanation(p, base)}
   ${draftBanner}
   <p class="summary">${inline(p.summary)}</p>
   <p class="disclaimer">${ICON.shield}<span>${esc(p.disclaimer)}</span></p>

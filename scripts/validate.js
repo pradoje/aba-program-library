@@ -234,6 +234,17 @@ for (const file of [...programFiles, templateFile]) {
     }
   }
 
+  // 4a. Second reviews must name a listed reviewer other than the main one and match the content.
+  if (!isTemplate && Array.isArray(data.additionalReviews)) {
+    const hash = contentHash(data, parts.body);
+    for (const r of data.additionalReviews) {
+      if (!findReviewer(reviewers, r.reviewedBy)) fail(rel, `additionalReviews: "${r.reviewedBy}" is not a reviewer in ${REVIEWERS_FILE}`);
+      if (String(r.reviewedBy) === String(data.reviewedBy)) fail(rel, `additionalReviews: "${r.reviewedBy}" is already the main reviewer`);
+      if (data.status !== "reviewed") fail(rel, "additionalReviews is only allowed on a reviewed program");
+      if (r.reviewedContentHash !== hash) fail(rel, `additionalReviews: the review by "${r.reviewedBy}" covers different content (fingerprint ${r.reviewedContentHash}, content is now ${hash}). Move it into reviewHistory.`);
+    }
+  }
+
   // 4b. No unresolved placeholders in anything published.
   if (!isTemplate) {
     const header = JSON.stringify(data);

@@ -51,8 +51,10 @@ test("earlier approvals are shown with the version they covered, never as curren
   assert.equal(b.code, 0, b.out);
   const page = b.read("programs/accepting-no-and-waiting.html");
   assert.match(page, /BCBA review pending/);
-  assert.match(page, /Earlier reviews \(they do not cover this version\)/);
-  assert.match(page, /Version 1\.0: reviewed by BCBA on 2026-12-10/);
+  assert.match(page, /Earlier reviews covered earlier versions only/);
+  assert.match(page, /<strong>Version 1\.0<\/strong>, reviewed by BCBA on 2026-12-10/);
+  // The later version is still waiting, so the history says so instead of "addressed".
+  assert.match(page, /Version 1\.1 is awaiting review\./);
 });
 
 test("the build refuses to publish an unresolved placeholder", () => {
