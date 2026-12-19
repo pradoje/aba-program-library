@@ -1,0 +1,14 @@
+id: withdrawal-of-assent-simplified
+title: "Simplified 'When to stop': don't ask for one more try after a learner says no to coming back"
+kind: substantive
+target:
+  default: stop-core-simplified
+baseVersion: "6f8e231755673ac5"
+original: "- If they don't want to come back after a break, end calmly and write down what happened."
+proposed: "- If they say no to coming back after a break, stop this activity. Don't ask for one more try. Tell them you heard them, help them move to the next thing, and write down what happened. If they choose to come back on their own, start with something easy or something they like."
+rationale: >-
+  Plain-language version of withdrawal-of-assent-core for behavior technicians. Same meaning:
+  no further response is required, the learner's "no" is acknowledged, and the activity ends.
+basis: Clinical judgment; matches the proposed regular-protocol wording.
+decisionNeeded: Accept together with withdrawal-of-assent-core? The two should change together.
+status: proposed

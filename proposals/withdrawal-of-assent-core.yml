@@ -1,0 +1,33 @@
+id: withdrawal-of-assent-core
+title: "Assent and stopping: don't require another response after a learner declines to return"
+kind: substantive
+target:
+  default: assent-core
+baseVersion: "6f8e231755673ac5"
+original: "- If the learner does not want to come back after a break, end the session calmly on an easy step and write down what happened."
+proposed: "- If the learner declines to return after a break, end this teaching activity without requiring another response. Acknowledge their communication, support the transition, and document what happened. If the learner independently chooses to return, offer an easy or preferred activity."
+rationale: >-
+  "End the session calmly on an easy step" can be read as "get one more response first", which
+  asks for a response after the learner has said no. The proposed wording ends the activity
+  without another demand, keeps the learner's communication honored, and keeps the option of an
+  easy or preferred activity only if the learner chooses to come back. It also says "teaching
+  activity" instead of "session", so it is not read as ending scheduled services.
+basis: >-
+  Clinical judgment, consistent with the library's existing assent rules (pause, acknowledge,
+  never guide a learner who is pulling away) and the BACB Ethics Code's emphasis on client
+  dignity and assent. Wording from the December 19, 2026 review brief.
+decisionNeeded: >-
+  Accept this wording for the shared "Assent and stopping" core used by all 35 published
+  programs? Accepting it reopens review of clinical-defaults.yml and therefore every program.
+flags:
+  - program: toothbrushing
+    question: "Toothbrushing is essential care. If the learner declines, does a caregiver still brush (outside teaching), and should the program say who decides and how?"
+  - program: handwashing
+    question: "Handwashing before eating or after toileting is a health need. Should the program separate ending the teaching activity from how hands still get cleaned?"
+  - program: getting-dressed
+    question: "Getting dressed may be needed to leave the house. Should the program say how dressing still happens when teaching ends?"
+  - program: getting-lost
+    question: "Safety skill taught in planned role-play. Keep its own stop rules; check that 'support the transition' fits ending a community role-play (reunite immediately)."
+  - program: following-a-schedule
+    question: "Transitions are the skill itself. Check that ending the teaching activity does not read as removing the schedule."
+status: proposed
