@@ -11,7 +11,8 @@
     }
   ],
   "library": {
-    "repositoryPublic": false,
+    "repositoryPublic": true,
+    "repositoryURL": "https://github.com/pradoje/aba-program-library",
     "credit": "Adapted from the ABA Program Library, licensed under CC BY 4.0. Name the program and its version, say what you changed, and keep the line \"Run under the supervision of a BCBA.\"",
     "licenses": [
       {

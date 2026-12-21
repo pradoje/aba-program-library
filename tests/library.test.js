@@ -57,7 +57,12 @@ test("public repository: GitHub links come back, from the one setting", () => {
   const program = readFileSync(join(root, "site/programs/toothbrushing.html"), "utf8");
   assert.match(program, /https:\/\/github\.com\/example\/library\/edit\/main\/programs\//);
   assert.match(program, /issues\/new\?template=correction\.md/);
-  assert.match(readFileSync(join(root, "site/request.html"), "utf8"), /data-repo="https:\/\/github\.com\/example\/library"/);
+  assert.match(program, /href="mailto:team@example\.org\?subject=Correction%3A[^"]*"[^>]*>.*Report by email/, "email stays an option");
+  const request = readFileSync(join(root, "site/request.html"), "utf8");
+  assert.match(request, /data-repo="https:\/\/github\.com\/example\/library"/);
+  assert.match(request, /data-email="team@example\.org"/);
+  assert.match(request, /data-via="email">Send by email instead/);
+  assert.doesNotMatch(allText(join(root, "site"), /\.html$/), /everything goes by email|once the repository is public/i);
   assert.equal(run(root, "build-index.js", ["--include-drafts", "--out", "index.json"]).code, 0);
   const lib = JSON.parse(readFileSync(join(root, "index.json"), "utf8")).library;
   assert.equal(lib.repositoryPublic, true);
@@ -80,9 +85,9 @@ test("the credit line is the same in README, the app's PDF footer and the build"
   assert.ok(swift.includes(JSON.stringify(CREDIT_TEXT).slice(1, -1)), "Library.swift creditText");
 });
 
-test("the real repository settings: private for now, with the library's contact address", () => {
+test("the real repository settings: public, with the library's contact address", () => {
   const text = readFileSync(join(REPO, "library.yml"), "utf8");
-  assert.match(text, /public: false/);
+  assert.match(text, /public: true/);
   const app = readFileSync(join(REPO, "ios/ABAProgramLibrary/App/AppConfig.swift"), "utf8");
   assert.match(app, /static let remoteIndexURL: URL\? = nil/);
 });

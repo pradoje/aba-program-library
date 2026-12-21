@@ -59,7 +59,7 @@ if (ANALYTICS_SRC && !/^\/[\w./-]+\.js$/.test(ANALYTICS_SRC)) {
 }
 // Shown in link previews (square, so the "summary" card). A wide 1200x630 image can replace it later.
 const SOCIAL_IMAGE = "assets/social-icon.png";
-const PRIVACY_UPDATED = "2026-12-19";
+const PRIVACY_UPDATED = "2026-12-21";
 
 // Planned subsections per domain, shown as "Coming: …" on Browse.
 // Keep in sync with ios/ProgramKit/Sources/ProgramKit/BrowseGroups.swift (from content-drafts/goal-list.md).
@@ -612,7 +612,7 @@ function contributeLines() {
     lines.push(`Every program is a Markdown file on GitHub. Use **Suggest an edit** on any program, or read the [contributing guide](${REPO_URL}/blob/main/CONTRIBUTING.md).`);
   }
   lines.push("Need a program that isn't here? [Request a program](request.html).");
-  if (REPO_URL) lines.push(`Found a mistake? [Report a correction](${REPO_URL}/issues/new?template=correction.md). Corrections are public. ${privacy}`);
+  if (REPO_URL) lines.push(`Found a mistake? [Report a correction](${REPO_URL}/issues/new?template=correction.md)${CONTACT_EMAIL ? ` or [email it](${mailto(CONTACT_EMAIL, "Correction")})` : ""}. Corrections on GitHub are public. ${privacy}`);
   else if (CONTACT_EMAIL) lines.push(`Found a mistake? [Email a correction](${mailto(CONTACT_EMAIL, "Correction")}). ${privacy}`);
   return lines;
 }
@@ -628,7 +628,12 @@ function contactLine() {
 /// Where "Report a problem" on a program page goes: a GitHub issue while the repository is
 /// public, otherwise an email; null when neither is set up.
 function correctionHref(p) {
-  if (REPO_URL) return `${REPO_URL}/issues/new?template=correction.md&title=${encodeURIComponent(`Correction: ${p.title}`)}`;
+  if (REPO_URL) return `${REPO_URL}/issues/new?template=correction.md&title=${encodeURIComponent(`Correction: ${p.title} (version ${p.version})`)}`;
+  return correctionMailto(p);
+}
+
+/// The same report as a pre-filled email, for people without a GitHub account; null without an address.
+function correctionMailto(p) {
   if (CONTACT_EMAIL) {
     const url = SITE_URL ? `${SITE_URL}/programs/${p.slug}.html` : `programs/${p.slug}.html`;
     return mailto(CONTACT_EMAIL, `Correction: ${p.title} (version ${p.version})`,
@@ -669,9 +674,9 @@ function requestPage() {
   const body = `
 <p class="lead">Is there a skill you'd like a program for? Tell us what learners need, and a BCBA will consider it for the library.</p>
 
-${REPO_URL || CONTACT_EMAIL ? `<form class="grouped-form" id="request-form" ${REPO_URL ? `data-repo="${esc(REPO_URL)}"` : `data-email="${esc(CONTACT_EMAIL)}"`} novalidate>
+${REPO_URL || CONTACT_EMAIL ? `<form class="grouped-form" id="request-form" ${[REPO_URL && `data-repo="${esc(REPO_URL)}"`, CONTACT_EMAIL && `data-email="${esc(CONTACT_EMAIL)}"`].filter(Boolean).join(" ")} novalidate>
   ${REPO_URL
-    ? `<div class="privacy" role="note">${ICON.shield}<p><strong>Requests are public.</strong> They are posted on GitHub where anyone can read them. Don't include names, photos or any details that could identify a learner or family.</p></div>`
+    ? `<div class="privacy" role="note">${ICON.shield}<p><strong>Requests on GitHub are public.</strong> Anyone can read them.${CONTACT_EMAIL ? " Requests by email go only to the library's maintainers." : ""} Don't include names, photos or any details that could identify a learner or family.</p></div>`
     : `<div class="privacy" role="note">${ICON.shield}<p><strong>Requests go to the library's maintainers by email.</strong> Don't include names, photos or any details that could identify a learner or family.</p></div>`}
   <h2 class="group-header">The program</h2>
   <div class="grouped-card fields">
@@ -695,21 +700,20 @@ ${REPO_URL || CONTACT_EMAIL ? `<form class="grouped-form" id="request-form" ${RE
 
   <p class="form-error" id="request-error" role="alert" hidden></p>
   <button type="submit" class="primary-button">${REPO_URL ? "Continue on GitHub" : "Continue in your email app"}</button>
+  ${REPO_URL && CONTACT_EMAIL ? `<button type="submit" class="secondary-button" data-via="email">Send by email instead</button>` : ""}
   <div class="center" id="request-fallback" hidden>
     <p id="request-status" role="status">${REPO_URL ? "Your request opened on GitHub. It is posted only when you submit it there." : "Your email app should have opened with the request. We receive it only when you press Send there."}</p>
     <p><a id="request-link" href="#" target="_blank" rel="noopener">${REPO_URL ? "GitHub didn't open? Open your request ›" : "Email didn't open? Open your request ›"}</a></p>
     ${CONTACT_EMAIL ? `<p>No email app? <button type="button" class="link-button" id="request-copy">Copy the request</button> and send it from any email to ${esc(CONTACT_EMAIL)}.</p>
     <textarea id="request-copy-text" class="copy-fallback" readonly hidden aria-label="Request text to copy"></textarea>` : ""}
   </div>
-  <p class="fine center">${REPO_URL ? "Opens a pre-filled request on GitHub. You'll need a free GitHub account to send it." : `Opens a pre-filled email to ${esc(CONTACT_EMAIL)}.`}</p>
+  <p class="fine center">${REPO_URL ? `Opens a pre-filled request. GitHub needs a free account${CONTACT_EMAIL ? "; email doesn't" : ""}.` : `Opens a pre-filled email to ${esc(CONTACT_EMAIL)}.`}</p>
 </form>` : `<div class="grouped-card"><p>Requests open soon. A contact address will be listed here.</p></div>`}
-
-${REPO_URL && CONTACT_EMAIL ? `<h2 class="group-header">Prefer email?</h2><div class="grouped-card"><p>Write to <a href="${esc(mailto(CONTACT_EMAIL, "Program request"))}">${esc(CONTACT_EMAIL)}</a>. Please don't include details that could identify a learner.</p></div>` : ""}
 
 <h2 class="group-header">Before you ask</h2>
 <div class="grouped-card">${bulletList([
     "Check [Browse](browse.html): planned topics are listed under each domain as \"Coming\".",
-    ...(REPO_URL ? [`See [requests other people have made](${REPO_URL}/issues?q=label%3Anew-program) and add a 👍 to ones you'd use.`] : []),
+    ...(REPO_URL ? [`See [requests other people have made](${REPO_URL}/issues?q=is%3Aissue+in%3Atitle+%22New+program%22) and add a 👍 to ones you'd use.`] : []),
     "Requests are reviewed by a BCBA. Not every request becomes a program.",
   ])}</div>`;
   return page({
@@ -949,6 +953,7 @@ function programPage(p) {
   const fileLink = REPO_URL ? `<a href="${REPO_URL}/blob/main/${p.file}">View source file</a>` : "";
   const correction = correctionHref(p);
   const correctionLink = correction ? `<a href="${esc(correction)}">${ICON.flag}Report a problem</a>` : "";
+  const emailLink = REPO_URL && CONTACT_EMAIL ? `<a href="${esc(correctionMailto(p))}">${ICON.flag}Report by email</a>` : "";
 
   const { tags, draftBanner, sectionTitles, protocol, simplified, simplifiedTitles, sources } = programParts(p);
 
@@ -984,6 +989,7 @@ function programPage(p) {
     <a href="${base}about.html#display-settings">${ICON.info}Display settings</a>
     ${editLink}
     ${correctionLink}
+    ${emailLink}
   </div>
 </aside>`;
 
@@ -1027,6 +1033,7 @@ ${sources}
 ${editLink || correctionLink || fileLink ? `<div class="contribute">
   ${editLink}
   ${correctionLink}
+  ${emailLink}
   ${fileLink}
 </div>` : ""}
 </div>
@@ -1065,6 +1072,7 @@ function privacyPage() {
       : []),
     "**Hosting.** The site is hosted by Vercel, which handles technical request data such as IP addresses to deliver pages and block abuse, under [Vercel's privacy policy](https://vercel.com/legal/privacy-policy).",
     "**Email.** If you write to us, we use your message and address only to reply and to improve the library. Please never include anything that could identify a client.",
+    ...(REPO_URL ? ["**GitHub.** Requests and corrections you post on GitHub are public and show your GitHub username. GitHub handles them under [its privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)."] : []),
     "**Links to studies** go to publishers and PubMed, which have their own privacy policies.",
   ])}</div>
 
@@ -1193,7 +1201,7 @@ function methodsPage(programs) {
 <h2 class="group-header">Help make it better</h2>
 <div class="grouped-card">${bulletList([
     `**BCBAs who want to review programs** are very welcome. The goal is for BCBAs with experience in different areas to create and review programs, so the library keeps growing with as much expertise behind it as possible. Reviewers are listed on this page with their certification number. ${contact ? `Write to ${contact}.` : ""}`,
-    "**Found a mistake** in a protocol, a study summary or a citation? Use **Report a problem** on the program, or the Contribute section of the [About page](about.html). Corrections are public, so describe the problem only and never include anything that could identify a client.",
+    "**Found a mistake** in a protocol, a study summary or a citation? Use **Report a problem** on the program, or the Contribute section of the [About page](about.html). Corrections on GitHub are public, so describe the problem only and never include anything that could identify a client.",
     "**Plans:** we are just getting started. Next steps are adding independent BCBA reviewers and looking at a published quality rating for single-case research to apply to the cited studies.",
   ])}</div>`;
   return page({
@@ -1207,7 +1215,7 @@ function methodsPage(programs) {
 }
 
 /// Contribute: who can help and how, how contributions are reviewed, and what is not built yet.
-/// Uses only working routes (Request, Report a problem by email, the contact address). No
+/// Uses only working routes (Request, Report a problem, GitHub issues once the repository is public, the contact address). No
 /// contributor or reviewer is named here who has not agreed to it.
 function contributePage() {
   const email = CONTACT_EMAIL ? `<a href="${esc(mailto(CONTACT_EMAIL, "Contributing to the ABA Program Library"))}">${esc(CONTACT_EMAIL)}</a>` : "";
@@ -1221,14 +1229,14 @@ function contributePage() {
 <h2 class="group-header">Ways to help</h2>
 <div class="grouped-card">${bulletList([
     "**Request a program** that isn't here: [Request](request.html).",
-    "**Report a mistake** in a protocol, a simplified protocol, a study summary or a citation: use **Report a problem** on the program's page. It fills in the program's ID and version for you.",
+    "**Report a mistake** in a protocol, a simplified protocol, a study summary or a citation: use **Report a problem** on the program's page. It fills in the program's title and version for you.",
     "**Suggest research**: a study or review we missed, with its DOI or link.",
     "**Plain-language and accessibility feedback**: wording a technician or caregiver found hard, and anything on the site that doesn't work with a screen reader, keyboard, zoom or your device.",
     "**Social validity feedback**: whether a goal or procedure feels respectful and useful to the learners and families it is for. Autistic people's and caregivers' views are especially wanted.",
     "**Materials** you made yourself and can share under CC BY 4.0 (data sheets, visuals). Please don't send material you didn't make or don't have the right to share.",
     "**Write a program** with the library's template, as a BCBA or with one.",
     `**Review programs** as a BCBA, or as an AAC, speech-language or occupational therapy specialist for programs in your area: ${reviewerMail}.`,
-  ])}${email ? `<p>Everything above goes to ${email} for now.</p>` : ""}</div>
+  ])}${email ? `<p>${REPO_URL ? `For anything above, open a <a href="${REPO_URL}/issues">GitHub issue</a> (public, needs a free account) or write to ${email}. To write or edit a program, start with the <a href="${REPO_URL}/blob/main/CONTRIBUTING.md">contributing guide</a>.` : `Everything above goes to ${email} for now.`}</p>` : ""}</div>
 
 <h2 class="group-header">How a contribution is handled</h2>
 <div class="grouped-card"><ol class="steps-list">
@@ -1250,7 +1258,9 @@ function contributePage() {
 
 <h2 class="group-header">Not built yet</h2>
 <div class="grouped-card">${bulletList([
-    "Submitting directly on this site, tracking the status of a request, voting on requests and a public roadmap are planned, not available. For now everything goes by email.",
+    REPO_URL
+      ? "Submitting directly on this site and a public roadmap are planned, not available. For now requests and corrections go through GitHub or email."
+      : "Submitting directly on this site, tracking the status of a request, voting on requests and a public roadmap are planned, not available. For now everything goes by email.",
     ...(REPO_URL ? [] : ["The source files will be on GitHub once the repository is public."]),
   ])}</div>
 

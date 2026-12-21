@@ -3,10 +3,10 @@
 
 repository:
   url: https://github.com/pradoje/aba-program-library
-  # false while the GitHub repository is private: the website and the app then show no GitHub
-  # links at all, serve both licence texts themselves, and take corrections and requests by email.
-  # Set to true on the day the repository is made public.
-  public: false
+  # true: the website and the app link to GitHub, and corrections and requests can go through GitHub
+  # issues or email. false (for a private repository): no GitHub links at all, email only.
+  # Set to true on 2026-12-21, when the repository was made public.
+  public: true
 
 # The website's public address, without a trailing slash. Used for canonical links, the sitemap,
 # robots.txt and social-preview tags, which search engines and link previews need as full URLs.
