@@ -6,7 +6,7 @@ Thank you for helping. This library only works if every program is accurate, wri
 
 ## Ways to contribute
 
-- **Suggest a program** or **report a mistake** (a wrong citation, a broken link, an unclear step or a clinical concern): while the repository is private, email abaprogramlibrary@gmail.com or use the Request page on the website. Once it is public, open a *New program request* or *Correction* issue on GitHub.
+- **Suggest a program** or **report a mistake** (a wrong citation, a broken link, an unclear step or a clinical concern): [open an issue on GitHub](https://github.com/pradoje/aba-program-library/issues/new/choose) and pick *New program request* or *Correction*. Issues are public. No GitHub account? Email abaprogramlibrary@gmail.com instead.
 - **Write or edit a program:** open a pull request (steps below).
 
 Never include anything that could identify a learner or family: no names, initials, ages, locations, schools, diagnosis details, photos or session notes.
