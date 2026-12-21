@@ -367,16 +367,23 @@
         "**Anything else**", f.other.value.trim() || none, "",
         "_Sent from the website's Request a program page._",
       ].join("\n");
-      // A GitHub issue while the repository is public; otherwise an email to the maintainers.
-      var url = form.dataset.repo
-        ? form.dataset.repo + "/issues/new?labels=new-program" +
-          "&title=" + encodeURIComponent("New program: " + name) +
+      // A GitHub issue while the repository is public; an email to the maintainers otherwise, or
+      // when the person picks "Send by email instead". No labels parameter: GitHub only accepts it
+      // from people who can manage the repository's labels.
+      var viaGitHub = !!form.dataset.repo && !(e.submitter && e.submitter.dataset.via === "email");
+      var url = viaGitHub
+        ? form.dataset.repo + "/issues/new" +
+          "?title=" + encodeURIComponent("New program: " + name) +
           "&body=" + encodeURIComponent(body)
         : "mailto:" + form.dataset.email +
           "?subject=" + encodeURIComponent("New program: " + name) +
           "&body=" + encodeURIComponent(body.replace(/\*\*/g, "").replace(/_/g, ""));
       var link = document.getElementById("request-link");
       link.href = url;
+      link.textContent = viaGitHub ? "GitHub didn't open? Open your request \u203a" : "Email didn't open? Open your request \u203a";
+      document.getElementById("request-status").textContent = viaGitHub
+        ? "Your request opened on GitHub. It is posted only when you submit it there."
+        : "Your email app should have opened with the request. We receive it only when you press Send there.";
       var copyBtn = document.getElementById("request-copy");
       var copyText = document.getElementById("request-copy-text");
       if (copyBtn && copyText) {
@@ -389,7 +396,7 @@
         };
       }
       document.getElementById("request-fallback").hidden = false;
-      if (form.dataset.repo) { try { window.open(url, "_blank", "noopener"); } catch (err) {} }
+      if (viaGitHub) { try { window.open(url, "_blank", "noopener"); } catch (err) {} }
       else window.location.href = url;
     });
   }

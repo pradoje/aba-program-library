@@ -643,6 +643,20 @@ html { scroll-padding-top: 64px; }
   cursor: pointer;
 }
 .primary-button:hover { filter: brightness(1.08); }
+.secondary-button {
+  display: block;
+  width: 100%;
+  margin: 0 0 8px;
+  border: 1px solid var(--accent);
+  border-radius: 12px;
+  padding: 13px;
+  background: none;
+  color: var(--accent);
+  font: inherit;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+}
 .request-cta { text-align: center; font-size: 15px; color: var(--secondary); margin: 20px 0 4px; }
 @media (min-width: 1000px) {
   .page-request .content, .page-request .site-header, .page-request .site-footer { max-width: 860px; }

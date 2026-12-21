@@ -50,12 +50,12 @@ test("corrections carry the program ID and version; the request page never claim
   assert.match(href, /Program ID: prog-handwashing/);
   assert.match(href, /Version: [0-9.]+/);
   const req = read("request.html");
-  assert.match(req, /We receive it only when you press Send there/);
+  assert.match(req, /posted only when you submit it there/);
   assert.doesNotMatch(req, /has been sent|was sent|request sent/i);
   assert.ok(req.indexOf("Don't include names") < req.indexOf('name="what"'), "privacy warning comes before the free-text fields");
 });
 
-test("About has the display settings and the founder introduction; no GitHub links while the repo is private", () => {
+test("About has the display settings and the founder introduction; GitHub links and the email address are both shown", () => {
   const read = built();
   const about = read("about.html");
   assert.match(about, /id="display-settings"/);
@@ -64,5 +64,6 @@ test("About has the display settings and the founder introduction; no GitHub lin
   assert.match(about, /not affiliated with or endorsed by them/);
   assert.match(about, /I'm Juan Prado, a Board Certified Behavior Analyst/);
   assert.doesNotMatch(about, /clinical director/i);
-  for (const f of ["index.html", "about.html", "contribute.html", "programs/handwashing.html"]) assert.doesNotMatch(read(f), /github\.com/, f);
+  for (const f of ["index.html", "about.html", "contribute.html", "programs/handwashing.html"]) assert.match(read(f), /github\.com\/pradoje\/aba-program-library/, f);
+  for (const f of ["about.html", "contribute.html", "programs/handwashing.html"]) assert.match(read(f), /href="mailto:abaprogramlibrary@gmail\.com/, f);
 });
