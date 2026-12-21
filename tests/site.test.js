@@ -107,7 +107,7 @@ test("the public build has SEO files, canonical links and a root-relative 404 pa
   assert.doesNotMatch(page, /name="robots"/);
   assert.match(b.read("index.html"), new RegExp(`<link rel="canonical" href="${site}/">`));
   const notFound = b.read("404.html");
-  assert.match(notFound, /href="\/assets\/style\.css"/);
+  assert.match(notFound, /href="\/assets\/style\.css\?v=[0-9a-f]{10}"/);
   assert.match(notFound, /<meta name="robots" content="noindex">/);
   assert.doesNotMatch(notFound, /aba-program-library\//);
   assert.match(b.read("privacy.html"), /No accounts and no cookies/);

@@ -4,6 +4,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
+import { createHash } from "node:crypto";
 import { makeFixture, markSyntheticReviewed, run } from "./fixture.js";
 
 function built() {
@@ -66,4 +67,14 @@ test("About has the display settings and the founder introduction; GitHub links 
   assert.doesNotMatch(about, /clinical director/i);
   for (const f of ["index.html", "about.html", "contribute.html", "programs/handwashing.html"]) assert.match(read(f), /github\.com\/pradoje\/aba-program-library/, f);
   for (const f of ["about.html", "contribute.html", "programs/handwashing.html"]) assert.match(read(f), /href="mailto:abaprogramlibrary@gmail\.com/, f);
+});
+
+test("pages load the stylesheet and scripts by content fingerprint, so an old cached copy is never reused", () => {
+  const read = built();
+  for (const f of ["request.html", "programs/handwashing.html"]) {
+    for (const name of ["style.css", "search.js", "site.js"]) {
+      const v = createHash("sha256").update(read(`assets/${name}`)).digest("hex").slice(0, 10);
+      assert.ok(read(f).includes(`assets/${name}?v=${v}"`), `${f}: ${name}`);
+    }
+  }
 });

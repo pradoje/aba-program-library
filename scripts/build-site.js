@@ -59,6 +59,16 @@ if (ANALYTICS_SRC && !/^\/[\w./-]+\.js$/.test(ANALYTICS_SRC)) {
 }
 // Shown in link previews (square, so the "summary" card). A wide 1200x630 image can replace it later.
 const SOCIAL_IMAGE = "assets/social-icon.png";
+/// An asset's address with a short fingerprint of its content. Browsers keep assets for an hour or
+/// more (vercel.json), so without it a new page could be shown with the previous stylesheet or script.
+const assetVersions = new Map();
+function asset(name) {
+  if (!assetVersions.has(name)) {
+    assetVersions.set(name, createHash("sha256").update(readFileSync(join(ROOT, "website/assets", name))).digest("hex").slice(0, 10));
+  }
+  return `assets/${name}?v=${assetVersions.get(name)}`;
+}
+
 const PRIVACY_UPDATED = "2026-12-21";
 
 // Planned subsections per domain, shown as "Coming: …" on Browse.
@@ -359,13 +369,13 @@ function page({ title, description, base = "", tab, body, navBar = "", largeTitl
 <meta name="description" content="${esc(description)}">
 ${meta ? meta + "\n" : ""}<meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-<link rel="stylesheet" href="${base}assets/style.css">
+<link rel="stylesheet" href="${base}${asset("style.css")}">
 <link rel="icon" href="${base}assets/favicon.ico" sizes="any">
 <link rel="icon" href="${base}assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="${base}assets/apple-touch-icon.png">
 <script>try{if(localStorage.getItem("aba.showTags")==="1")document.documentElement.classList.add("show-tags")}catch(e){}</script>
-<script src="${base}assets/search.js" defer></script>
-<script src="${base}assets/site.js" defer></script>
+<script src="${base}${asset("search.js")}" defer></script>
+<script src="${base}${asset("site.js")}" defer></script>
 </head>
 <body class="page-${kind}">
 <a class="skip" href="#main">Skip to content</a>
