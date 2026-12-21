@@ -15,7 +15,7 @@ Contributor --pull request--> GitHub repo --auto-check--> BCBA review --merge-->
 ```
 
 1. Every program is one Markdown file in `programs/<domain>/`, with a YAML data header at the top.
-2. Anyone can suggest a new program or a correction (by email while the repository is private, see Contact below).
+2. Anyone can suggest a new program or a correction (in a [GitHub issue](https://github.com/pradoje/aba-program-library/issues/new/choose), or by email, see Contact below).
 3. Automatic checks confirm the file follows [`schema/program.schema.json`](schema/program.schema.json) and that every DOI resolves.
 4. A BCBA reviewer listed in [`reviewers.yml`](reviewers.yml) checks clinical accuracy and that each summary matches its source.
 5. The maintainer records the approval with `npm run approve -- <slug>`, which writes the reviewer, the date and a content hash. A program is published only when it is `release: launch` **and** `status: reviewed`.
@@ -79,7 +79,7 @@ The same text is on the website's About page, the app's About screen and every e
 
 ## Contact
 
-Questions, corrections and program requests: abaprogramlibrary@gmail.com. Please never include details that could identify a learner or family. The website's address is set in [`library.yml`](library.yml) (or `SITE_CONTACT_EMAIL` in Vercel); the app's is `contactEmail` in `ios/ABAProgramLibrary/App/AppConfig.swift`.
+For corrections and program requests, [open an issue on GitHub](https://github.com/pradoje/aba-program-library/issues/new/choose). If you have a question or don't have a GitHub account, email abaprogramlibrary@gmail.com. Issues are public. Please never include details that could identify a learner or family. The website's address is set in [`library.yml`](library.yml) (or `SITE_CONTACT_EMAIL` in Vercel); the app's is `contactEmail` in `ios/ABAProgramLibrary/App/AppConfig.swift`.
 
 ## Support the library
 
