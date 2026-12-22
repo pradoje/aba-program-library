@@ -186,9 +186,10 @@ sources:
   evidenceNote: "Summary and evidence details from the published abstract; the full text was not read."
   summary: "A review of 26 studies (65 participants with autism) that taught some word combinations and tested the rest, the approach often called matrix training. Effects were high for learning the taught combinations, for using untaught ones and for keeping them over time, and 18 studies met quality standards with or without reservations. Summary from the published abstract. Cited for the overall body of research, not as a test of this exact protocol."
 release: launch
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-22
+reviewedContentHash: "f829894c5d42d715"
 version: "0.1"
 ---
 

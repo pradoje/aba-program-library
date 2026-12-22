@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": "6ec5c9a53fca",
+  "contentVersion": "5ae872025246",
   "reviewers": [
     {
       "name": "Juan Prado",
@@ -163,6 +163,8 @@
       "related": [
         "finding-items",
         "following-one-step-directions",
+        "following-multi-step-directions",
+        "responding-to-name",
         "finding-by-color-size-and-description",
         "finding-by-function-parts-or-group",
         "naming-actions",
@@ -193,9 +195,73 @@
         "describing-words-adjectives",
         "naming-categories",
         "naming-sounds",
-        "describing-pictures"
+        "telling-how-they-feel",
+        "describing-pictures",
+        "prepositions"
       ],
       "note": "These programs each teach naming (tacting) one kind of thing.",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "preposition",
+        "prepositions",
+        "place words",
+        "spatial relations",
+        "spatial concepts"
+      ],
+      "programs": [
+        "prepositions"
+      ],
+      "related": [],
+      "note": "",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "pronoun",
+        "pronouns",
+        "personal pronouns",
+        "possessive pronouns",
+        "deictic",
+        "perspective pronouns"
+      ],
+      "programs": [
+        "pronouns"
+      ],
+      "related": [],
+      "note": "",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "RTN",
+        "response to name",
+        "responds to name",
+        "name response",
+        "answering to name"
+      ],
+      "programs": [
+        "responding-to-name"
+      ],
+      "related": [],
+      "note": "",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "multistep directions",
+        "multi step directions",
+        "two step directions",
+        "2 step directions",
+        "multistep instructions",
+        "joint control"
+      ],
+      "programs": [
+        "following-multi-step-directions"
+      ],
+      "related": [],
+      "note": "",
       "planned": ""
     },
     {
@@ -222,6 +288,21 @@
       ],
       "programs": [
         "finding-by-color-size-and-description"
+      ],
+      "related": [],
+      "note": "",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "pain",
+        "hurt",
+        "pain reporting",
+        "private events",
+        "body sensations"
+      ],
+      "programs": [
+        "telling-how-they-feel"
       ],
       "related": [],
       "note": "",
@@ -2354,6 +2435,189 @@
       "evidenceSummary": "1 single-case study (4 participants) · 1 narrative review · 1 systematic review"
     },
     {
+      "id": "prog-following-multi-step-directions-001",
+      "title": "Following Multi-Step Directions",
+      "slug": "following-multi-step-directions",
+      "domain": "Language",
+      "subsection": "Understanding & following directions",
+      "skillType": [
+        "Listener",
+        "Echoic"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Listener Responding",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Receptive"
+        }
+      ],
+      "summary": "Teaches the learner to follow two-step directions in order, including new ones and ones for another room, using a memory support: repeating the direction first, or another one, such as signs or pictures, if that does not fit.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Follows many one-step directions (see Following One-Step Directions)",
+        "Names and finds the objects used (see Naming Objects and Pictures; Finding Items)",
+        "For repeating practice: repeats phrases of 4 or more words, or can sign them"
+      ],
+      "materials": [
+        "Known objects placed around a room, plus extra objects",
+        "A table with a cover (cloth or cardboard) for repeating practice",
+        "Pictures or a short written list, if the BCBA picks them",
+        "Preferred items chosen by a recent preference assessment",
+        "Data sheet with columns for each action, the order and the support used, pen or app"
+      ],
+      "masteryCriteria": "Set by the supervising BCBA for each learner. Suggested: at least 80% of new two-step directions done correctly and in order on the first try (children in Vosters & Luczynski, 2020, reached 85–97%). Each rehearsal step moves on after 6 of 6 directions correct for 2 sessions in a row. Repeating the direction aloud is a support, not a scored requirement.",
+      "targets": [
+        "Two related steps (\"Get your cup and put it in the sink\")",
+        "Two unrelated steps (\"Bring me the book and put the spoon in the bag\")",
+        "Directions for things in another room",
+        "Three steps (later, see step 11)"
+      ],
+      "sources": [
+        {
+          "authors": "Vosters, M. E., & Luczynski, K. C.",
+          "year": "2020",
+          "title": "Emergent completion of multistep instructions via joint control",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "53",
+          "issue": "3",
+          "pages": "1432–1451",
+          "doi": "10.1002/jaba.670",
+          "pmid": "32027032",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32027032/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 3,
+          "ages": "5 to 6 years",
+          "population": "autism",
+          "summary": "Three 5- and 6-year-old children with autism learned to repeat a direction to themselves out loud until they finished it. Teaching went in four steps, from \"hand me three things\" after a 10-s wait up to two-step directions with a wait before each step. Afterward, the children completed 85–97% of brand-new two-step directions in another room on the first try, including at home or at school. Repeating aloud and knowing the names of the objects were both needed; singing instead of repeating, or using objects they could not name, stopped success."
+        },
+        {
+          "authors": "Axe, J. B., & Sainato, D. M.",
+          "year": "2010",
+          "title": "Matrix training of preliteracy skills with preschoolers with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "43",
+          "issue": "4",
+          "pages": "635–652",
+          "doi": "10.1901/jaba.2010.43-635",
+          "pmid": "21541149",
+          "pmcid": "PMC2998256",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21541149/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 4,
+          "ages": "4 to 5 years",
+          "population": "autism",
+          "evidenceNote": "Multiple-probe design across sets of directions.",
+          "summary": "Four preschoolers with autism learned directions that joined an action and a picture (\"circle the pepper\", \"underline the deer\"). Only some pairs from a grid of 6 actions and 6 pictures were taught. Two children then followed the untaught pairs after the smallest amount of teaching; the other two needed more teaching first. Three of the four also used the actions with pictures, letters and numbers they already knew."
+        },
+        {
+          "authors": "Tu, J. C.",
+          "year": "2006",
+          "title": "The role of joint control in the manded selection responses of both vocal and non-vocal children with autism",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "22",
+          "issue": "1",
+          "pages": "191–207",
+          "doi": "10.1007/BF03393039",
+          "pmid": "22477356",
+          "pmcid": "PMC2774589",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22477356/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 8,
+          "ages": "6 to 13 years",
+          "population": "autism",
+          "evidenceNote": "Two experiments (4 children who spoke and 4 who did not). The design label was not confirmed.",
+          "summary": "Eight children with autism, four who spoke and four who did not, were asked to find named pictures. Being able to name the pictures was usually not enough. Most began to choose correctly once they were taught to keep repeating the name, aloud or with signs, until they found the match. This then worked with new pictures once their names were learned."
+        },
+        {
+          "authors": "Zhou, L., Hu, X., Qi, X., Chen, J., Xu, L., Wang, L., Cong, L., & Mao, N.",
+          "year": "2025",
+          "title": "Teaching listener selection to children with autism: Emphasizing the role of joint control",
+          "journal": "Behavioral Interventions",
+          "volume": "40",
+          "issue": "4",
+          "pages": "e70041",
+          "doi": "10.1002/bin.70041",
+          "url": "https://doi.org/10.1002/bin.70041",
+          "role": "Replication",
+          "design": "single-case experimental design",
+          "participants": 6,
+          "ages": "5 to 9 years",
+          "population": "autism",
+          "evidenceNote": "Adapted alternating-treatments design. The repeating method also gave far more prompts and praise per trial, so the two methods were not evenly matched.",
+          "summary": "Six Chinese-speaking boys with autism were taught to find a named flower among three pictures in two ways. All six met the goal when they were taught to say the name, keep saying it, and then choose. None met it with the usual prompt-and-reward teaching in about the same number of sessions. All of them could already repeat three-syllable words."
+        },
+        {
+          "authors": "Ampuero, M. E., & Miklos, M.",
+          "year": "2019",
+          "title": "The effect of joint control training on the performance of multiply controlled behavior: A systematic literature review relevant to children with autism spectrum disorder and other developmental disabilities",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "35",
+          "issue": "2",
+          "pages": "149–171",
+          "doi": "10.1007/s40616-019-00116-y",
+          "pmid": "31976228",
+          "pmcid": "PMC6877676",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31976228/",
+          "role": "Review",
+          "design": "systematic review or meta-analysis",
+          "participants": "not applicable",
+          "ages": "not applicable",
+          "population": "12 studies with 78 participants, 15 of them with a disability",
+          "summary": "A review of 12 studies on teaching people to repeat something to themselves until they find or finish the match (joint control). Only 3 of the 12 studies, with 15 participants, included people with autism or intellectual disability; the others were with children and adults without a disability. The authors call the approach promising and ask for more research. Cited for the overall body of research, not as a test of this exact protocol."
+        },
+        {
+          "authors": "Grow, L., & LeBlanc, L.",
+          "year": "2013",
+          "title": "Teaching receptive language skills: Recommendations for instructors",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "6",
+          "issue": "1",
+          "pages": "56–75",
+          "doi": "10.1007/BF03391791",
+          "pmid": "25729507",
+          "pmcid": "PMC3680153",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25729507/",
+          "role": "Review",
+          "design": "narrative review",
+          "participants": "not applicable",
+          "ages": "not applicable",
+          "population": "practice recommendations for teaching listener skills",
+          "summary": "A practice paper that draws on the research to give five recommendations for teaching listener skills. Make sure the learner is attending to the instruction and the materials. Remove accidental cues such as glances, hand position and voice tone. Teach several targets mixed together from the start (not one at a time), use short instructions, rotate positions evenly, and pick wrong choices that differ in the key feature. Choose a prompt that can be faded, and give better rewards for unprompted answers. Finally, check for and fix faulty stimulus control (such as position bias or answering before the instruction ends)."
+        }
+      ],
+      "contributors": [],
+      "release": "launch",
+      "status": "reviewed",
+      "reviewedBy": "Juan Prado, BCBA",
+      "reviewedDate": "2026-12-22",
+      "version": "0.1",
+      "goal": "The learner will complete two-step directions in the order given, including new combinations and directions for things in another room. Three-step directions come later.\n\n**How this fits the research.** Teaching longer directions by building up from known one-step directions is common practice in ABA language programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: one small single-case study with 3 children taught two-step directions the way this protocol does (Vosters & Luczynski, 2020). Three related single-case studies with 18 participants with autism taught one-step action-and-picture directions or finding what was named. A review of 12 studies on repeating to yourself (joint control) found it promising, but only 15 of its 78 participants had a disability (Ampuero & Miklos, 2019).",
+      "whenNotToUse": "- The learner does not yet follow many one-step directions (start with Following One-Step Directions).\n- The learner cannot yet find or name the objects used. In Vosters and Luczynski (2020), directions with objects the children could not name failed.",
+      "teachingProcedure": "1. **Build the directions from known parts.** List actions and objects the learner already knows. Mark some combinations to teach and keep others for testing, so you can see whether new ones come without teaching (Axe & Sainato, 2010).\n2. **Decide what is scored.** Record whether the first action was right, whether the second was right, and whether they were in order. Repeating the direction aloud is not scored.\n3. **Teach repeating the direction as the memory support.** If the learner does not like it or does not speak, the BCBA picks another, such as signs or pictures. If the learner asks to hear the direction again, say it again. The BCBA decides how to score that. Record the support used.\n4. **Test first.** Give 6 new two-step directions with objects in another room (\"Pick up the crayon and put the grapes in the bag\"). Give no help. If the learner does well, skip to step 10.\n5. **Teach repeating,** unless the BCBA has picked another support. Steps 6 to 9 follow Vosters and Luczynski (2020). Use 6 directions per session, and different objects for teaching and testing.\n6. **One action, three objects.** Cover the objects on a table. Say \"Hand me the ___, ___ and ___.\" The learner keeps repeating it for 10 s. Uncover the objects.\n7. **One action, two objects.** \"Put the doll under the bridge\", with the same 10-s wait.\n8. **Two actions together.** Wait 15 s while the learner repeats, and have them keep repeating after the cover comes off.\n9. **Two actions, one at a time.** The learner repeats for 15 s, does the first action, keeps repeating for another 15 s, then does the second.\n10. **Test new two-step directions** in the other room, then at home or school. In the study, children completed 85–97% of new directions.\n11. **Add a third step** only when two-step directions are steady, and test it the same way. The study did not test three steps.",
+      "promptingStrategy": "- **To keep the learner repeating:** point to them during the wait (Vosters & Luczynski, 2020).\n- **If the whole direction is too long to repeat:** practice the parts first, then the whole (Vosters & Luczynski, 2020).\n- **For learners who sign or do not speak:** they can repeat with signs. Four children in Tu (2006) learned to find named pictures this way.\n- **For learners who use pictures or a list:** point to the next picture, then fade the pointing.\n- **For a new action-and-object pair:** show it, then use pointing, then no help (Axe & Sainato, 2010). Guide hands only if the learner accepts touch.\n- Do not look at or point to the objects during tests (Grow & LeBlanc, 2013).",
+      "errorCorrection": "- **During repeating practice:** if the learner stops for more than 3 s or says it wrong, start the same direction again. The study allowed up to 8 restarts. Stop sooner if the learner is frustrated.\n- **Wrong action or wrong order:** give no reward and go on to the next direction. Come back to it later.\n- **Asks to hear it again:** say it again. Score it the way the BCBA has set.\n- **The same step is missed again and again:** check that part as a one-step direction, and reteach it alone if needed.",
+      "assentAndStopping": "- Watch for signs the learner does not want to go on: saying or signing \"no\" or \"stop\", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness.\n- When you see one, pause. Acknowledge it (\"OK, you want a break\"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach.\n- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response.\n- If the learner declines to return after a break, end this teaching activity without requiring another response. Acknowledge their communication, support the transition, and document what happened. If the learner independently chooses to return, offer an easy or preferred activity.\n- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness.\n- If the learner does not like repeating aloud, stop and tell the BCBA, who picks another support, such as signs or pictures.\n- \"I forgot\" and \"Say it again\" are good self-advocacy. Praise them.",
+      "reinforcement": "- Praise plus a preferred item for each direction done correctly. The learner picks the item before the session (Vosters & Luczynski, 2020).\n- Give more for directions done without help than with help (Grow & LeBlanc, 2013).",
+      "generalization": "- New combinations of known actions and objects\n- Other rooms, home and school, with caregivers and teachers\n- Useful everyday directions (\"Get your cup and put it in the sink\")\n- After 6 weeks, check again. The children in Vosters and Luczynski (2020) were checked then\n- Maintenance probes after mastery, at intervals the BCBA sets for each learner (for example, 2, 4 and 8 weeks; for longer routines, 1, 3 and 6 months)",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner follows 2-step directions in order (\"Get your cup and put it in the sink\"), even when the things are in another room.\n\n### Get ready\n\n- Things the learner can name, placed around the room, plus a few extras\n- A table and a cover (cloth or cardboard) for repeating practice\n- The memory help: repeating the direction, or another one your BCBA picked, such as signs or pictures\n- Your BCBA tells you which step the learner is on\n- Preferred items (the learner picks one first), data sheet\n\n### Steps\n\n1. Give the direction once, in a normal voice. Don't look at or point to the things.\n2. Let them use their memory help. If they ask \"Say it again?\", say it again and write it down. Your BCBA tells you how to score it.\n3. Write down: first action right? Second action right? In order? Which help did they use?\n4. **Repeating practice,** unless your BCBA picked another memory help. Do 6 directions each session. Point to the learner to keep them repeating. The steps are: (a) 3 covered things, \"Hand me the ___, ___ and ___\", wait 10 seconds, uncover; (b) one action with 2 things, wait 10 seconds; (c) two actions together, wait 15 seconds; (d) two actions one at a time, repeating for 15 seconds before each.\n5. Test new 2-step directions in another room, then at home or school.\n6. Add a third step only when your BCBA tells you to.\n\n### If they get it wrong or don't respond\n\n1. Repeating practice: if they stop for more than 3 seconds or say it wrong, start that direction again. Stop if they get frustrated.\n2. Too long to repeat? Practice the parts, then the whole.\n3. Wrong action or wrong order: no reward. Go on and come back to it later.\n\n### When to stop and tell your BCBA\n\n- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.\n- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their AAC to get them to answer.\n- If they say no to coming back after a break, stop this activity. Don't ask for one more try. Tell them you heard them, help them move to the next thing, and write down what happened. If they choose to come back on their own, start with something easy or something they like.\n- If they don't like repeating out loud, stop and tell your BCBA, who can pick another memory help.\n- Tell your BCBA if they always miss the same step.\n\n### Rewards\n\n- Praise plus the item they picked for each direction done right\n- More for doing it without help\n\n### When it's learned\n\nYour BCBA sets the exact rule. Tell your BCBA when about 80% of new 2-step directions are right and in order on the first try.",
+      "reviewer": {
+        "name": "Juan Prado",
+        "credential": "BCBA",
+        "certifyingBody": "BACB",
+        "certificationNumber": "1-20-42600",
+        "maintainer": true
+      },
+      "evidenceSummary": "4 single-case studies (21 participants) · 1 narrative review · 1 systematic review"
+    },
+    {
       "id": "prog-following-one-step-directions-001",
       "title": "Following One-Step Directions",
       "slug": "following-one-step-directions",
@@ -3521,6 +3785,447 @@
       "evidenceSummary": "3 single-case studies (6 participants) · 1 systematic review"
     },
     {
+      "id": "prog-prepositions-001",
+      "title": "Prepositions (Spatial Relations)",
+      "slug": "prepositions",
+      "domain": "Language",
+      "subsection": "Naming things",
+      "skillType": [
+        "Listener",
+        "Tact"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Tact",
+          "level": "3"
+        },
+        {
+          "tool": "VB-MAPP",
+          "area": "Listener Responding",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Receptive"
+        }
+      ],
+      "summary": "Teaches the learner to place objects where asked and to describe where things are, using matrix training so a few taught object–preposition pairs can lead to untaught combinations.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Attends to materials and the instructor for short teaching trials",
+        "Follows simple one-step directions with objects (see Following One-Step Directions)",
+        "Finds the objects used when they are named (see Finding Items)",
+        "For saying where things are: names the objects used and copies short phrases (Pauwels et al., 2015, list these as likely helpful)"
+      ],
+      "materials": [
+        "3–4 familiar, preferred objects (for example car, ball, block, figurine)",
+        "1–3 reference objects that allow all target places (for example box, cup, chair, table)",
+        "A grid of objects and place words, planned by the BCBA",
+        "Clear containers for play teaching",
+        "Preferred items chosen by a recent preference assessment",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "Set by the supervising BCBA for each learner, with placing (listener) and saying (tact) scored separately. At least 8 of 9 independent correct in 2 consecutive 9-trial blocks, with each of 3 taught combinations shown 3 times (Pauwels et al., 2015). Then a count the BCBA sets on untaught combinations, and correct use with a new person, a new place and new item positions (McGee et al., 1985, checked all three).",
+      "targets": [
+        "in",
+        "on",
+        "under",
+        "next to",
+        "behind",
+        "in front of",
+        "between",
+        "over / above",
+        "out of / off (contrast with in/on)"
+      ],
+      "sources": [
+        {
+          "authors": "McGee, G. G., Krantz, P. J., & McClannahan, L. E.",
+          "year": "1985",
+          "title": "The facilitative effects of incidental teaching on preposition use by autistic children",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "18",
+          "issue": "1",
+          "pages": "17–31",
+          "doi": "10.1901/jaba.1985.18-17",
+          "pmid": "3997695",
+          "pmcid": "PMC1307984",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3997695/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 3,
+          "ages": "6 to 11 years",
+          "population": "autism",
+          "summary": "Three boys with autism (6–11 years) learned three pairs of prepositions, one of each pair at a desk and the other through incidental teaching, where the child asked for a toy or snack placed in a spot around a box on low shelves and had to say where it was. Both methods taught the words in similar time, but incidental teaching led to more correct use with new teachers, a new room and new item positions, and to more spontaneous use in free play."
+        },
+        {
+          "authors": "Pauwels, A. A., Ahearn, W. H., & Cohen, S. J.",
+          "year": "2015",
+          "title": "Recombinative generalization of tacts through matrix training with individuals with autism spectrum disorder",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "31",
+          "issue": "2",
+          "pages": "200–214",
+          "doi": "10.1007/s40616-015-0038-y",
+          "pmid": "27606212",
+          "pmcid": "PMC4883563",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27606212/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 3,
+          "ages": "13 to 20 years",
+          "population": "autism",
+          "summary": "Three young women with autism (13–20 years) learned to describe kitchen items placed around a box (\"strainer above box\") through matrix training. After a few taught combinations, two of them described most untaught combinations correctly; the third needed much more teaching and generalized only partly. Naming the objects generalized more easily than naming the prepositions."
+        },
+        {
+          "authors": "Lee, G. T., Sun, Y., Xu, S., & Kang, K.",
+          "year": "2025",
+          "title": "Using matrix training to promote recombinative generalization by children on the autism spectrum in China",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "58",
+          "issue": "4",
+          "pages": "794–804",
+          "doi": "10.1002/jaba.70025",
+          "pmid": "40679444",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40679444/",
+          "role": "Replication",
+          "design": "single-case experimental design",
+          "participants": 4,
+          "ages": "4 to 7 years",
+          "population": "autism",
+          "evidenceNote": "Concurrent multiple-probe design across participants. The study was not designed to compare the two ways of grouping targets.",
+          "summary": "Four boys on the autism spectrum who could name the objects were taught to say 3 or 4 object + place word combinations from a grid. Three then said all 12 untaught combinations and one said 10 of 12, and all four could follow directions with them. The two boys taught two combinations at a time needed fewer trials and kept the skill for 4 to 8 weeks. The two taught all of them at once lost some of the naming but still followed the directions."
+        },
+        {
+          "authors": "Frisch, S. A., & Schumaker, J. B.",
+          "year": "1974",
+          "title": "Training generalized receptive prepositions in retarded children",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "7",
+          "issue": "4",
+          "pages": "611–621",
+          "doi": "10.1901/jaba.1974.7-611",
+          "pmid": "4443328",
+          "pmcid": "PMC1311675",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4443328/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 3,
+          "ages": "3 to 11 years",
+          "population": "developmental disabilities (one child also described as showing autistic behaviors)",
+          "evidenceNote": "Multiple-baseline design across place words. The title uses the terms of its time.",
+          "summary": "Three children learned to follow directions with \"next to\", \"under\" and \"on top of\" by placing objects, with hand guidance that was gradually reduced, praise and a small treat. New examples were taught until the children could follow directions with objects never used in teaching. Two children could not tell two place words apart until the second word had also been taught by itself."
+        },
+        {
+          "authors": "Hicks, S. C., Bethune, K. S., Wood, C. L., Cooke, N. L., & Mims, P. J.",
+          "year": "2011",
+          "title": "Effects of direct instruction on the acquisition of prepositions by students with intellectual disabilities",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "44",
+          "issue": "3",
+          "pages": "675–679",
+          "doi": "10.1901/jaba.2011.44-675",
+          "pmid": "21941404",
+          "pmcid": "PMC3177355",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21941404/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 2,
+          "ages": "14 years",
+          "population": "intellectual disability",
+          "evidenceNote": "Place words were taught one after another; the design label was not confirmed.",
+          "summary": "Two teenagers with intellectual disability were shown clear examples and near misses of each place word (\"this is on\", \"this is not on\"), then named the place with other objects and followed directions with it. Both learned quickly. They used the words well with a storybook and less evenly on a scavenger hunt."
+        },
+        {
+          "authors": "Sailor, W., & Taman, T.",
+          "year": "1972",
+          "title": "Stimulus factors in the training of prepositional usage in three autistic children",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "5",
+          "issue": "2",
+          "pages": "183–190",
+          "doi": "10.1901/jaba.1972.5-183",
+          "pmid": "16795338",
+          "pmcid": "PMC1310749",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16795338/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 3,
+          "ages": "not confirmed from the full text",
+          "population": "autism",
+          "evidenceNote": "Summary and evidence details from the published abstract; the full text was not read.",
+          "summary": "Three autistic children were taught to say \"in\" and \"on\". Two of them used the words correctly only when each word was taught with its own objects, not when the same objects were used for both. Summary from the published abstract."
+        },
+        {
+          "authors": "Kodak, T., Campbell, V., Bergmann, S., LeBlanc, B., Kurtz-Nelson, E., Cariveau, T., Haq, S., Zemantic, P., & Mahon, J.",
+          "year": "2016",
+          "title": "Examination of efficacious, efficient, and socially valid error-correction procedures to teach sight words and prepositions to children with autism spectrum disorder",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "49",
+          "issue": "3",
+          "pages": "532–547",
+          "doi": "10.1002/jaba.310",
+          "pmid": "27150389",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27150389/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 5,
+          "ages": "4 to 10 years",
+          "population": "autism",
+          "evidenceNote": "Compared error-correction procedures within each child. Only 1 of the 5 children (age 4) worked on prepositions.",
+          "summary": "Five children with autism (ages 4 to 10) were taught with five ways of handling errors. Only one child (age 4) worked on prepositions in pictures, such as a toy under a table. No feedback alone never led to mastery. Showing the answer without asking for a repeat worked for most children, but not for the prepositions learner, who rarely repeated it. He learned fastest when he had to repeat the model (once, or three times). Children's preferred method was often not the fastest one."
+        },
+        {
+          "authors": "Simeone, P. J., Schlosser, R. W., Frampton, S. E., Shane, H. C., & Wendt, O.",
+          "year": "2023",
+          "title": "Miniature linguistic systems for individuals with autism spectrum disorder: A systematic review and meta-analysis",
+          "journal": "Journal of Speech, Language, and Hearing Research",
+          "volume": "66",
+          "issue": "5",
+          "pages": "1802–1825",
+          "doi": "10.1044/2023_JSLHR-22-00353",
+          "pmid": "37040739",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37040739/",
+          "role": "Review",
+          "design": "systematic review or meta-analysis",
+          "participants": "not applicable",
+          "ages": "not applicable",
+          "population": "26 studies with 65 participants with autism",
+          "evidenceNote": "Summary and evidence details from the published abstract; the full text was not read.",
+          "summary": "A review of 26 studies (65 participants with autism) that taught some word combinations and tested the rest, the approach often called matrix training. Effects were high for learning the taught combinations, for using untaught ones and for keeping them over time, and 18 studies met quality standards with or without reservations. Summary from the published abstract. Cited for the overall body of research, not as a test of this exact protocol."
+        }
+      ],
+      "contributors": [],
+      "release": "launch",
+      "status": "reviewed",
+      "reviewedBy": "Juan Prado, BCBA",
+      "reviewedDate": "2026-12-22",
+      "version": "0.1",
+      "goal": "The learner will follow directions that name a place (\"Put the ball under the box\") and say where things are (\"Ball under box\"), across new objects, people and settings. The supervising BCBA sets the answer form (a phrase or a full sentence).\n\n**How this fits the research.** Teaching place words by placing objects and by saying where things are is common practice in ABA language programs, and teaching only some object and place-word combinations in a grid (matrix training) is a common way to get untaught ones. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 7 small single-case studies in which 19 participants worked on place words (children, teenagers and young adults, most of them with autism). Sixteen of them were taught to say the words; the other 3 were taught only to follow directions with them. Results were good overall but uneven: some learners needed many more lessons than others. A review of 26 matrix-training studies with 65 participants with autism (Simeone et al., 2023) found high effects for taught and untaught combinations.",
+      "whenNotToUse": "- The learner does not yet find or name the objects used (start with Finding Items or Naming Objects and Pictures).\n- The learner does not yet follow simple one-step directions (start with Following One-Step Directions).\n- Do not use small objects with a learner who puts things in their mouth.",
+      "teachingProcedure": "1. **Pick targets and build the grid.** List objects down one side and place words across the top. Start with 2–3 clearly different words, such as *in*, *on* and *under*, and one box or cup the learner already names. Mark a diagonal set to teach, so each object and each place word appears in one taught cell. The rest are tests (Pauwels et al., 2015). Consider teaching two pairs at a time, then mixing them all. In Lee et al. (2025), the two boys taught this way needed fewer trials and kept the skill better, though the study did not set out to compare.\n2. **Baseline every cell** with no prompts or feedback, for placing (\"Put the ball on the box\") and for saying (\"Where is the ball?\").\n3. **Show what the word means.** Show clear examples and near misses: \"This is on. This is not on.\" (Hicks et al., 2011).\n4. **Placing trial.** Say \"Put the [object] [place word] the [box]\" once. Wait for the learner to place it. Frisch and Schumaker (1974) allowed 10 s and laid containers on their side, so the container did not give the answer away.\n5. **Saying trial.** Place the object yourself and ask \"Where is the [object]?\" Wait up to 10 s (Pauwels et al., 2015). Accept the object and place word in the right order (\"ball under\", \"ball under the box\").\n6. **Mix trials.** Rotate words, objects, and placing and saying, so no answer follows a pattern. Record placing and saying on separate rows.\n7. **If the learner mixes up two place words,** teach one by itself until it works with new objects, then the other by itself, and only then mix them (Frisch & Schumaker, 1974). Using different objects for each word at first can also help (Sailor & Taman, 1972).\n8. **Test untaught cells** once the taught set is mastered. If they are not correct, teach more cells that share objects or words with the taught ones, and test again. One learner in Pauwels et al. (2015) needed about 130 sessions.\n9. **Add place words** one at a time, such as *next to*, *behind*, *in front of* and *between*.\n10. **Teach during play** (adapted from McGee et al., 1985). Put favorite toys in clear containers in different places around a box. When the learner asks for one, ask once, playfully, \"Where is the car?\" If they do not answer, say it for them to copy (\"Under the box\"). **Give the toy once they say it, alone or with help,** and praise the answer. Play teaching carried over to new people and places better than desk teaching.",
+      "promptingStrategy": "- **Placing:** guide only as much as needed and reduce the help over trials until the learner places the object alone. Frisch and Schumaker (1974) used hand guidance, faded gradually, until 5 correct in a row without help. Offer pointing and showing first, and use hand guidance only if the learner accepts touch.\n- **Saying** (Pauwels et al., 2015), in 9-trial blocks:\n   - full model right away (\"Ball under box\")\n   - full model after 2 s\n   - first two parts after 2 s (\"Ball under…\")\n   - first word after 2 s (\"Ball…\")\n   - no prompt\n- Move up a step after 8 of 9 correct in a block. Move back a step after 2 errors in a row or 3 errors in a block.",
+      "errorCorrection": "For an error or no answer:\n1. Give no reinforcement for the error.\n2. Say the correct answer right away (\"The car is under the box\") and give up to 5 s for the learner to repeat it.\n3. **Encourage a repeat.** For the one child in Kodak et al. (2016) who worked on place words, hearing the answer did not work, because he rarely repeated it. Repeating it once, or 3 times, did.\n4. For placing, show the right spot and give the direction again with help.\n5. Go on with a different trial, then come back to the missed one later in the session.\n\nDo not simply move on without feedback; in Kodak et al. (2016) that never led to mastery. The best correction differed between children, so if errors go on, the BCBA can compare a few options with this learner.",
+      "assentAndStopping": "- Watch for signs the learner does not want to go on: saying or signing \"no\" or \"stop\", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness.\n- When you see one, pause. Acknowledge it (\"OK, you want a break\"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach.\n- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response.\n- If the learner declines to return after a break, end this teaching activity without requiring another response. Acknowledge their communication, support the transition, and document what happened. If the learner independently chooses to return, offer an easy or preferred activity.\n- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness.",
+      "reinforcement": "- Correct answers: specific praise (\"You said the car is under the box!\") plus a brief turn with a preferred item. McGee et al. (1985) gave about 5 s with a toy or a bite of food in desk teaching.\n- Prompted answers: give the item at first. Change to praise only once unprompted answers reach 40% for 2 sessions in a row (Kodak et al., 2016).\n- In play, the reinforcer is the toy the learner asked for, given after the answer, alone or with help (McGee et al., 1985).",
+      "generalization": "- Untaught combinations from the grid\n- New objects and new boxes, chairs, tables and shelves\n- New people and places, and play and routines (McGee et al., 1985)\n- The learner's own body (\"Stand behind the chair\"), then picture books\n- During teaching, recheck taught combinations about every third session, and reteach any missed twice (Pauwels et al., 2015)\n- Maintenance probes after mastery, at intervals the BCBA sets for each learner (for example, 2, 4 and 8 weeks; for longer routines, 1, 3 and 6 months)\n- When checking later, check saying as well as placing: two of the four boys in Lee et al. (2025) lost some of the naming within 4–8 weeks",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner follows directions with place words (\"Put the ball **on** the box\") and says where things are (\"Ball **under** box\").\n\n### Get ready\n\n- 3–4 favorite objects (car, ball, block) and a box, cup or chair\n- Your BCBA's grid: which pairs to teach and which to test\n- The answer your BCBA wants (a phrase or a sentence)\n- Preferred items, data sheet\n\n### Steps\n\n1. Show what the word means: \"This is on. This is not on.\"\n2. **Placing try:** say \"Put the ball under the box\" once. Wait up to 10 seconds.\n3. **Saying try:** put the object somewhere and ask \"Where is the ball?\" Wait up to 10 seconds. \"Ball under box\" counts as right.\n4. Help with placing: point, then show them. Guide their hand only if they are OK with touch. Give less help each time.\n5. Help with saying. Move up a step after 8 of 9 right, and back a step after 2 mistakes in a row or 3 in a block. The steps are: (a) say the whole answer right away; (b) say the whole answer after 2 seconds; (c) say \"Ball under…\" after 2 seconds; (d) say \"Ball…\" after 2 seconds; (e) no help.\n6. Mix place words, objects, and placing and saying. Write placing and saying on separate lines.\n7. When the taught pairs are learned, test the others without help.\n8. In play, put favorite toys in clear containers in, on, under or next to a box. When they ask for one, ask \"Where is the car?\" once. If they don't answer, say \"Under the box\" for them to copy. Give the toy once they say it, alone or with help.\n\n### If they get it wrong or don't respond\n\n1. No reward for the mistake.\n2. Say the right answer (\"The car is under the box\"). Wait up to 5 seconds for them to say it back.\n3. For placing, show the right spot and try again with help.\n4. Go on, and come back to that one later in the session.\n\n### When to stop and tell your BCBA\n\n- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.\n- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their AAC to get them to answer.\n- If they say no to coming back after a break, stop this activity. Don't ask for one more try. Tell them you heard them, help them move to the next thing, and write down what happened. If they choose to come back on their own, start with something easy or something they like.\n- Tell your BCBA if they keep mixing up the same two place words.\n\n### Rewards\n\n- Praise that says what they did (\"You said the car is under the box!\") plus a short turn with a toy or another favorite\n- Your BCBA tells you when to change to praise only for answers with help\n- In play, the reward is the toy they asked for, once they say where it is\n\n### When it's learned\n\nYour BCBA sets the exact rule. Tell your BCBA when taught pairs are at least 8 of 9 right on their own in 2 blocks in a row, counted separately for placing and for saying, how many untaught pairs are right, and whether it works with a new person and place.",
+      "reviewer": {
+        "name": "Juan Prado",
+        "credential": "BCBA",
+        "certifyingBody": "BACB",
+        "certificationNumber": "1-20-42600",
+        "maintainer": true
+      },
+      "evidenceSummary": "7 single-case studies (23 participants) · 1 systematic review"
+    },
+    {
+      "id": "prog-pronouns-001",
+      "title": "Pronouns (Personal and Possessive)",
+      "slug": "pronouns",
+      "domain": "Language",
+      "subsection": "Naming things",
+      "skillType": [
+        "Listener",
+        "Tact",
+        "Intraverbal"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Tact",
+          "level": "3"
+        },
+        {
+          "tool": "VB-MAPP",
+          "area": "Listener Responding",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Receptive"
+        }
+      ],
+      "summary": "Teaches the learner to follow and say pronouns that switch depending on who is talking (my/your, mine/yours, I/you, me/you), one pair at a time.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Attends to the instructor and materials for short teaching trials",
+        "Follows one-step directions with body parts and objects",
+        "Names the body parts and objects used",
+        "Speaks in sentences of about four words or more (as the learner in Morgenstern et al., 2019, did)",
+        "Reads short phrases, if written prompts will be used",
+        "Is comfortable with the instructor sitting close and touching shared materials"
+      ],
+      "materials": [
+        "Objects that clearly belong to the learner and to the instructor, with a second set for checking new items",
+        "Pairs of matching picture cards, for I/you",
+        "Removable tape and picture cards for shirts, for me/you",
+        "Cards with the learner's correct answers written out, or a second adult to prompt",
+        "Preferred items chosen by a recent preference assessment",
+        "Data sheet with columns for who is talking and who owns the item, pen or app"
+      ],
+      "masteryCriteria": "Set by the supervising BCBA for each learner. All 12 trials independent and correct (6 listener and 6 speaker, mixed) for 3 sessions in a row for a pair, then a check with new materials, a different adult and a different room (Morgenstern et al., 2019).",
+      "targets": [
+        "mine / yours",
+        "I / you",
+        "me / you",
+        "my / your",
+        "he / she / they (later, see step 10)",
+        "What do I see? / What do you see? (later, see step 11)"
+      ],
+      "sources": [
+        {
+          "authors": "Morgenstern, B. D., Causin, K. G., & Weinlein, J. L.",
+          "year": "2019",
+          "title": "Teaching pronouns to individuals with autism",
+          "journal": "Behavioral Interventions",
+          "volume": "34",
+          "issue": "4",
+          "pages": "525–533",
+          "doi": "10.1002/bin.1685",
+          "url": "https://doi.org/10.1002/bin.1685",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 1,
+          "ages": "16 years",
+          "population": "autism",
+          "evidenceNote": "Multiple-probe design across four pronoun pairs.",
+          "summary": "A 16-year-old with autism learned four pronoun pairs (mine/yours, I/you, me/you, my/your). Listener and speaker trials were mixed in each 12-trial session. She started with two fully prompted sessions, then moved to a 3-s prompt delay. Speaker prompts were written answers, so she never heard the wrong pronoun. Each pair reached 100% over 3 sessions and carried over to new materials, a new adult and a new room. The authors note it is one step toward everyday use, not a full curriculum."
+        },
+        {
+          "authors": "Hegde, M. N., & Gierut, J.",
+          "year": "1979",
+          "title": "The operant training and generalization of pronouns and a verb form in a language delayed child",
+          "journal": "Journal of Communication Disorders",
+          "volume": "12",
+          "issue": "1",
+          "pages": "23–34",
+          "doi": "10.1016/0021-9924(79)90018-2",
+          "pmid": "422745",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/422745/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 1,
+          "ages": "preschool age (exact age not confirmed)",
+          "population": "language delay",
+          "evidenceNote": "Multiple-baseline design across three pronouns and one verb form. Summary and evidence details from the published abstract; the full text was not read.",
+          "summary": "A child with a language delay was taught three pronouns and the verb \"are\" one at a time with modeling and reinforcement; trained responses generalized to untrained stimuli. The abstract does not list which pronouns were taught."
+        },
+        {
+          "authors": "Belisle, J., Dixon, M. R., Stanley, C. R., Munoz, B., & Daar, J. H.",
+          "year": "2016",
+          "title": "Teaching foundational perspective-taking skills to children with autism using the PEAK-T curriculum: Single-reversal \"I-You\" deictic frames",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "49",
+          "issue": "4",
+          "pages": "965–969",
+          "doi": "10.1002/jaba.324",
+          "pmid": "27279459",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27279459/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 3,
+          "ages": "12 to 18 years",
+          "population": "autism",
+          "evidenceNote": "Multiple-baseline design across participants with multiple probes. One author receives royalties from the curriculum used.",
+          "summary": "Three boys with autism who could already answer simple \"I\" and \"you\" questions were taught a switched one: \"If I were you and you were me, what would you see?\" All three learned it and answered it with new cards. Two could then also answer \"What would I see?\" without teaching. The third needed both questions taught together."
+        },
+        {
+          "authors": "Chastain, A. N., & Dixon, M. R.",
+          "year": "2025",
+          "title": "Development of a generalized deictic framing repertoire in an autistic child",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "18",
+          "issue": "1",
+          "pages": "253–259",
+          "doi": "10.1007/s40617-024-01017-w",
+          "pmid": "40092336",
+          "pmcid": "PMC11904039",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40092336/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 1,
+          "ages": "8 years",
+          "population": "autism",
+          "evidenceNote": "Multiple-baseline design across three skills. The authors report small royalties from the curriculum used (second author).",
+          "summary": "An 8-year-old autistic boy could already answer \"What do I see?\" and \"What do you see?\" with a two-sided card. He was then taught switched questions (\"If I were you and you were me, who would I be?\"), along with here/there and now/then. He learned what was taught, but the switched \"I\" and \"you\" answers did not carry over to new tasks by themselves."
+        },
+        {
+          "authors": "Finnegan, E. G., Asaro-Saddler, K., & Zajic, M. C.",
+          "year": "2021",
+          "title": "Production and comprehension of pronouns in individuals with autism: A meta-analysis and systematic review",
+          "journal": "Autism",
+          "volume": "25",
+          "issue": "1",
+          "pages": "3–17",
+          "doi": "10.1177/1362361320949103",
+          "pmid": "32838535",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32838535/",
+          "role": "Review",
+          "design": "systematic review or meta-analysis",
+          "participants": "not applicable",
+          "ages": "not applicable",
+          "population": "20 studies of how people with autism understand and use pronouns",
+          "evidenceNote": "Summary and evidence details from the published abstract; the full text was not read.",
+          "summary": "Across 20 studies, autistic and typically developing groups differed in overall pronoun use but not significantly in personal or possessive pronouns; skills varied widely, so assessment should consider each person's language level and first language."
+        },
+        {
+          "authors": "Grow, L., & LeBlanc, L.",
+          "year": "2013",
+          "title": "Teaching receptive language skills: Recommendations for instructors",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "6",
+          "issue": "1",
+          "pages": "56–75",
+          "doi": "10.1007/BF03391791",
+          "pmid": "25729507",
+          "pmcid": "PMC3680153",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25729507/",
+          "role": "Review",
+          "design": "narrative review",
+          "participants": "not applicable",
+          "ages": "not applicable",
+          "population": "practice recommendations for teaching listener skills",
+          "summary": "A practice paper that draws on the research to give five recommendations for teaching listener skills. Make sure the learner is attending to the instruction and the materials. Remove accidental cues such as glances, hand position and voice tone. Teach several targets mixed together from the start (not one at a time), use short instructions, rotate positions evenly, and pick wrong choices that differ in the key feature. Choose a prompt that can be faded, and give better rewards for unprompted answers. Finally, check for and fix faulty stimulus control (such as position bias or answering before the instruction ends)."
+        }
+      ],
+      "contributors": [],
+      "release": "launch",
+      "status": "reviewed",
+      "reviewedBy": "Juan Prado, BCBA",
+      "reviewedDate": "2026-12-22",
+      "version": "0.1",
+      "goal": "The learner will follow directions with pronouns that switch with the speaker (\"Touch **your** ear\", \"Touch **my** ear\") and use the right pronoun to say who has or owns something (\"The backpack is **mine**\", \"**You** get the fish\"), with new people, materials and places. The supervising BCBA chooses the pairs and the answer form (a word, a phrase or a sentence).\n\n**How this fits the research.** Teaching pronouns in pairs, both by following and by saying, is common practice in ABA language programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 4 small single-case studies with 6 participants in total (5 with autism, 1 with a language delay). Only one of them, with a single 16-year-old, taught these pairs the way this protocol does (Morgenstern et al., 2019). Two others taught \"I\" and \"you\" through perspective questions. A review of 20 studies describes how people with autism understand and use pronouns (Finnegan et al., 2021), but we found no review of ways to teach them.",
+      "whenNotToUse": "- The learner does not yet follow one-step directions or name the objects and body parts used (start with Following One-Step Directions, Naming Objects and Pictures, or Naming Body Parts).\n- The learner communicates in single words. The learner in the main study already spoke in sentences of about four words or more.",
+      "teachingProcedure": "1. **Baseline the pairs.** Test *mine/yours*, *I/you*, *me/you* and *my/your*, following and saying, with no prompts and no feedback. Mix in 2–4 easy tasks the learner knows, with praise.\n2. **Teach one pair at a time, starting with the one the learner knows best.** That was the order in Morgenstern et al. (2019): *mine/yours*, *I/you*, *me/you*, then *my/your*. Each pair took about 4 to 12 sessions after the two starter sessions.\n3. **Make it obvious who has what** (Morgenstern et al., 2019). For *mine/yours*, sit side by side with one of the learner's things and one of yours. For *I/you*, each of you holds a picture that matches one on the table. For *me/you*, tape a picture card to each person's shirt. For *my/your*, sit facing each other and use body parts.\n4. **Run 12-trial sessions, 6 following and 6 saying, mixed.** Do not give the same trial more than twice in a row, and switch item positions at least twice (Morgenstern et al., 2019).\n5. **Following trial.** Use the pronoun in a short direction: \"Touch the one that is yours.\"\n6. **Saying trial.** Ask whose it is or where it is: \"Tell me whose backpack this is.\" The learner answers from their own side: \"The backpack is mine.\"\n7. **Score from the speaker's side.** On each data row write who is talking and who owns the item. With the learner's own backpack, \"yours\" is right when you are talking and \"mine\" is right when they are. Keep following and saying in separate columns.\n8. **Start with help right away.** For the first 2 sessions of each pair, prompt every trial at once. After that, give the direction and wait 3 s (Morgenstern et al., 2019).\n9. **Keep pronouns out of your feedback.** Say \"Nice!\" or \"That's right\", not \"Yes, that's yours\", so you do not model the wrong side (Morgenstern et al., 2019).\n10. **Check, then extend.** When a pair is learned, test it with new things, another adult and another room, keep checking it, and start the next pair. Then teach *he, she* and *they*, using the pronouns each person uses for themselves, with a third person present. None of the cited studies is known to have taught these.\n11. **Later step: perspective questions.** Show a card with a different picture on each side and ask \"What do you see?\" and \"What do I see?\" (Chastain & Dixon, 2025). Leave switched questions (\"If I were you…\") until these are easy; the boys in Belisle et al. (2016) were 12 to 18 and already answered the simple ones.",
+      "promptingStrategy": "If you say \"your shoe\" for the learner to copy, the learner says the wrong word. Prompts must come from the learner's side.\n- **Saying, for learners who read:** show a card with the learner's full correct sentence right after the question (Morgenstern et al., 2019).\n- **Saying, for learners who do not read:** a second adult sits beside or behind the learner and says the answer as the learner would (\"The backpack is mine\"), then says less of it over time. This is common practice; the cited study used only written prompts.\n- **Following:** point to the right item. Guide the learner's hand only if they accept touch.\n- **Fading:** go from help right away to a 3-s wait. Record the help used on each trial.",
+      "errorCorrection": "For a wrong or incomplete answer, or no answer within 3 s:\n1. Give no reward.\n2. Give the same direction again with help right away.\n3. Give it a third time and wait 3 s. Praise a correct answer.\n4. If it is still wrong, go back to an easy task and tell the BCBA if this keeps happening.\n\nHegde and Gierut (1979) also used a punishment procedure for errors. This protocol does not.",
+      "assentAndStopping": "- Watch for signs the learner does not want to go on: saying or signing \"no\" or \"stop\", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness.\n- When you see one, pause. Acknowledge it (\"OK, you want a break\"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach.\n- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response.\n- If the learner declines to return after a break, end this teaching activity without requiring another response. Acknowledge their communication, support the transition, and document what happened. If the learner independently chooses to return, offer an easy or preferred activity.\n- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness.\n- If the learner is upset about someone touching or holding their things, use other items.\n- Outside teaching, respond to what the learner means even if the pronoun is switched. \"You want juice\" can still be a request for juice.",
+      "reinforcement": "- Praise right answers without using a pronoun.\n- Add a preferred item or activity, and give more for answers without help than for answers with help (Grow & LeBlanc, 2013).\n- In Morgenstern et al. (2019) praise was enough during sessions, with a preferred activity and breaks outside them.",
+      "generalization": "- New items, a different adult and a different room (Morgenstern et al., 2019)\n- Play, snack, dressing and turn-taking, where \"my turn\" and \"your turn\" come up naturally\n- Sentences with two pronouns (\"Give me my cup\"). The study's authors warn these may need their own teaching\n- Requests as well as comments\n- Maintenance probes after mastery, at intervals the BCBA sets for each learner (for example, 2, 4 and 8 weeks; for longer routines, 1, 3 and 6 months)",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner follows and says words that switch with the speaker: \"my / your\", \"mine / yours\", \"I / you\" and \"me / you\".\n\n### Get ready\n\n- Things that clearly belong to the learner and things that belong to you\n- Matching picture cards, and tape to stick cards on shirts\n- Answer cards, if the learner reads, or a second adult to help\n- The pair your BCBA picked. Teach one pair at a time.\n- Preferred items, data sheet\n\n### Steps\n\n1. Set up so it is clear who owns what. Switch sides often.\n2. Do 12 tries: 6 following and 6 saying, mixed.\n3. **Following:** \"Touch the one that is yours.\" They touch their own thing.\n4. **Saying:** \"Tell me whose backpack this is.\" They answer from their side: \"The backpack is mine.\"\n5. Write down who was talking and whose thing it was. The same backpack is \"yours\" when you talk and \"mine\" when they talk.\n6. First 2 sessions: help right away on every try. After that, wait 3 seconds first.\n7. **Don't say the answer from your side for them to copy.** Show the answer card, or have the second adult say it as the learner would.\n8. For following, point to the right thing. Guide their hand only if they are OK with touch.\n9. Praise without pronouns: \"Nice!\", not \"Yes, that's yours.\"\n\n### If they get it wrong or don't respond\n\n1. No reward.\n2. Ask again and help right away.\n3. Ask a third time and wait 3 seconds. Praise if it's right.\n4. Still wrong? Do something easy, then go on.\n\n### When to stop and tell your BCBA\n\n- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.\n- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their AAC to get them to answer.\n- If they say no to coming back after a break, stop this activity. Don't ask for one more try. Tell them you heard them, help them move to the next thing, and write down what happened. If they choose to come back on their own, start with something easy or something they like.\n- Tell your BCBA if they start copying your pronoun (\"yours\" for their own thing) more often than before.\n- Outside of lessons, answer what they mean, even if the word is switched.\n\n### Rewards\n\n- Praise with no pronouns, plus a favorite item or activity\n- More for answers without help\n\n### When it's learned\n\nYour BCBA sets the exact rule. Tell your BCBA when all 12 tries are right without help for 3 sessions in a row, and whether it works with new things, another adult and another room.",
+      "reviewer": {
+        "name": "Juan Prado",
+        "credential": "BCBA",
+        "certifyingBody": "BACB",
+        "certificationNumber": "1-20-42600",
+        "maintainer": true
+      },
+      "evidenceSummary": "4 single-case studies (6 participants) · 1 narrative review · 1 systematic review"
+    },
+    {
       "id": "prog-repeating-words-and-phrases-001",
       "title": "Repeating Words and Phrases",
       "slug": "repeating-words-and-phrases",
@@ -4102,6 +4807,350 @@
         "maintainer": true
       },
       "evidenceSummary": "2 single-case studies (6 participants) · 1 systematic review · 1 guidance source"
+    },
+    {
+      "id": "prog-responding-to-name-001",
+      "title": "Responding to Name",
+      "slug": "responding-to-name",
+      "domain": "Language",
+      "subsection": "Understanding & following directions",
+      "skillType": [
+        "Listener",
+        "Social"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Listener Responding",
+          "level": "1"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Receptive"
+        }
+      ],
+      "summary": "Teaches the learner to look toward the person who calls their name, even while busy playing, and to tell their own name from other names. Held eye contact is not asked for.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Hearing checked (see When not to use this)",
+        "Plays with at least a few toys",
+        "Preferred items known from a recent preference assessment"
+      ],
+      "materials": [
+        "4–5 toys the learner likes, to keep them busy between trials",
+        "A preferred item to give for responding, if needed",
+        "A list of other names that do not sound like the learner's name",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "Set by the supervising BCBA for each learner. In Conine et al. (2025): responds to their own name without help on at least 4 of 6 trials for 3 sessions in a row, with no drop, while rarely responding to other names (own-name percentage ÷ own-name plus other-name percentages is at least 0.8), across at least 2 people and 2 days. Then check a second place.",
+      "targets": [
+        "Looks toward the caller within 5 s of their name while playing",
+        "Responds from a distance and from behind",
+        "Responds to different people and in busy places",
+        "Tells their own name from other names"
+      ],
+      "sources": [
+        {
+          "authors": "Conine, D. E., Vollmer, T. R., & Bolívar, H. A.",
+          "year": "2020",
+          "title": "Response to name in children with autism: Treatment, generalization, and maintenance",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "53",
+          "issue": "2",
+          "pages": "744–766",
+          "doi": "10.1002/jaba.635",
+          "pmid": "31486075",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31486075/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 4,
+          "ages": "not confirmed from the full text",
+          "population": "autism",
+          "evidenceNote": "Multielement design.",
+          "summary": "Four children with autism were taught to look up when their name was called while they played, and other names were called too so that the children learned to respond only to their own. Everyday social replies alone, and social replies plus prompts, did not help. All four children needed a preferred snack or toy after looking up; two needed both, and one also needed bigger rewards for unprompted looks. Rewards were then thinned to about 1 in every 3 to 10 looks. Responding spread to other adults, other positions in the room and a busy playroom, though it was strongest once the treatment was used there too."
+        },
+        {
+          "authors": "Conine, D. E., Vollmer, T. R., Barlow, M. A., Grauerholz-Fisher, E., Dela Rosa, C. M., & Petronelli, A. K.",
+          "year": "2020",
+          "title": "Assessment and treatment of response to name for children with autism spectrum disorder: Toward an efficient intervention model",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "53",
+          "issue": "4",
+          "pages": "2024–2052",
+          "doi": "10.1002/jaba.737",
+          "pmid": "32578223",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32578223/",
+          "role": "Replication",
+          "design": "single-case experimental design",
+          "participants": 13,
+          "ages": "3 to 11 years",
+          "population": "autism",
+          "evidenceNote": "Multielement design with a nonconcurrent multiple baseline across participants. Two of the 13 children had also taken part in Conine, Vollmer & Bolívar (2020).",
+          "summary": "Thirteen children with autism were first called by name with only natural, friendly replies. Four already met the goal, so they were not taught. Of the other nine, two learned with preferred items and no prompts, six learned once prompts were added, and one left the study early. Sessions had 6 own-name and 3 other-name trials. Two children responded to every name at first and learned the difference only with more practice. Items were thinned to about every 6th response. Two children needed the full teaching again in a new place."
+        },
+        {
+          "authors": "Conine, D. E., Dumas, L. A., Collum, S. A., Wilson, L. N., Gayman, C. M., Keller, C. E., & Marya, V.",
+          "year": "2025",
+          "title": "Evaluating a screening-to-intervention model with caregiver training for response to name among children with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "58",
+          "issue": "1",
+          "pages": "164–181",
+          "doi": "10.1002/jaba.2931",
+          "pmid": "39688147",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39688147/",
+          "role": "Replication",
+          "design": "single-case experimental design",
+          "participants": 6,
+          "ages": "3 to 13 years",
+          "population": "autism",
+          "evidenceNote": "Multielement design with a nonconcurrent multiple baseline across participants. The same 6 children, with 7 caregivers, took part in both studies in the paper.",
+          "summary": "Two linked studies with six children with autism. First, a short check of how each child responded to their name was used to choose where teaching started. All six met the goal, two of them with no prompts, and the average was fewer trials than in earlier research. Then seven caregivers were taught to run the program. Children began responding to caregivers on their own, but this did not last for four of the six until the caregivers were trained. For the two whose responding did last, it dropped when caregivers started by giving an item only now and then."
+        },
+        {
+          "authors": "Hale, M. N., Stewart, S., Gutierrez, A., Jacobs, J., Palacios, V., & Espanola, E.",
+          "year": "2026",
+          "title": "Stimulus-stimulus pairing followed by differential reinforcement to increase responding to name in children with autism",
+          "journal": "Behavioral Interventions",
+          "volume": "42",
+          "issue": "1",
+          "pages": "e70173",
+          "doi": "10.1002/bin.70173",
+          "url": "https://doi.org/10.1002/bin.70173",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 3,
+          "ages": "3 to 7 years",
+          "population": "autism",
+          "evidenceNote": "Nonconcurrent multiple-baseline design across participants. Every child had pairing before rewards, so the study cannot show whether pairing was needed.",
+          "summary": "Three boys with autism who did not respond to their names first heard their name followed right away by a favorite snack, whether or not they responded. After 3 to 12 sets of 5 pairings, all three began to turn toward the caller, but they often turned for other names too. They told the names apart only after responding to their own name was rewarded, first for any turn and then for a full turn with a look toward the adult. No prompts were used."
+        },
+        {
+          "authors": "Grow, L., & LeBlanc, L.",
+          "year": "2013",
+          "title": "Teaching receptive language skills: Recommendations for instructors",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "6",
+          "issue": "1",
+          "pages": "56–75",
+          "doi": "10.1007/BF03391791",
+          "pmid": "25729507",
+          "pmcid": "PMC3680153",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25729507/",
+          "role": "Review",
+          "design": "narrative review",
+          "participants": "not applicable",
+          "ages": "not applicable",
+          "population": "practice recommendations for teaching listener skills",
+          "summary": "A practice paper that draws on the research to give five recommendations for teaching listener skills. Make sure the learner is attending to the instruction and the materials. Remove accidental cues such as glances, hand position and voice tone. Teach several targets mixed together from the start (not one at a time), use short instructions, rotate positions evenly, and pick wrong choices that differ in the key feature. Choose a prompt that can be faded, and give better rewards for unprompted answers. Finally, check for and fix faulty stimulus control (such as position bias or answering before the instruction ends)."
+        }
+      ],
+      "contributors": [],
+      "release": "launch",
+      "status": "reviewed",
+      "reviewedBy": "Juan Prado, BCBA",
+      "reviewedDate": "2026-12-22",
+      "version": "0.1",
+      "goal": "The learner will look toward the person who says their name, or respond in another way the BCBA has chosen, within 5 s, while playing or busy, with different people and in different places, and will tell their own name from other names.\n\n**How this fits the research.** Teaching a learner to respond to their name with friendly replies, prompts and preferred items is common practice in ABA early-learner programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 4 small single-case reports with 24 children with autism in total (2 of them took part in two of the studies). We found no review of ways to teach this skill.",
+      "whenNotToUse": "- Hearing has not been checked. Ask the family about a hearing test first.\n- The learner already responds to their name most of the time. In Conine, Vollmer, Barlow et al. (2020), 4 of 13 children already met the goal at the first check and were not taught.",
+      "teachingProcedure": "1. **Decide what counts.** Count a look toward the caller within 5 s, of any length. Do not ask for held eye contact. The BCBA can also count pausing or answering, in the way the learner communicates. In the Conine studies, only a look toward the adult's eyes, of any length, counted. Hale et al. (2026) counted a turn with a look toward the adult. Record which form the learner used.\n2. **Set up play.** Give the learner 4–5 toys. Sit nearby and leave about 20 s between trials without talking, so the learner is busy when you call (Conine, Vollmer & Bolívar, 2020).\n3. **Mix in other names.** Run 9 trials a session: 6 with the learner's name and 3 with other names, in random order (Conine, Vollmer, Barlow et al., 2020). Do not use names that sound like the learner's.\n4. **Start with a friendly reply only.** When the learner responds to their name, smile and say something short (\"Hi! Cool tower!\"). Run at least 3 sessions this way first. They show whether teaching is needed and where to start (Conine, Vollmer, Barlow et al., 2020; Conine et al., 2025).\n5. **If that is not enough, add a preferred item** right after the learner responds, along with the friendly reply. If one item is not enough, give more at once or a longer turn (Conine, Vollmer, Barlow et al., 2020).\n6. **Add a prompt only if needed.** If there is no response within 5 s, say the name again with the least help that works (see Prompting strategy). Start here if the learner almost never responded in step 4. Two of 6 children in Conine et al. (2025) learned without prompts. Another way to start, without prompts, is pairing: say the name and give a favorite snack right away, 5 times, whether or not the learner responds. Then test, and reward responses to their own name (Hale et al., 2026).\n7. **After another name,** carry on. Give no reply or item. A glance toward a voice is natural, so record it and do not correct it.\n8. **Thin the item, keep the reply.** Once the skill is learned, give the item after about every 2nd response, then every 3rd, then every 6th. Go back a step if responding drops. Keep the friendly reply every time (Conine et al., 2025).\n9. **Teach in new places and with new people.** Use the same steps with another adult, from behind, across the room and in a busy playroom. Some children need the full teaching again in the new place (Conine, Vollmer, Barlow et al., 2020).\n10. **Teach caregivers to run it.** Explain, show, practice and give feedback. Have caregivers start by giving the item every time, then thin it. In Conine et al. (2025), responding to caregivers did not last for 4 of 6 children until the caregivers were trained.\n11. **Make the name worth answering.** Outside lessons, do not say the learner's name mostly to give a demand or end something fun.",
+      "promptingStrategy": "Try a few prompts briefly and pick the least help that works. From least to most, adapted from Conine, Vollmer and Bolívar (2020):\n- A few extra words (\"Sam, over here\")\n- A tap on the shoulder, only if the learner is comfortable with touch\n- Moving your fingers from in front of the learner toward your face\n- Moving the toy they are using toward you\n- Moving a preferred item toward you\n- Gently pausing the toy before you call, only if nothing above works and the learner accepts it (Conine, Vollmer, Barlow et al., 2020)\n\nDo not hold or turn the learner's head. Change your voice and position so the name is the signal, not the setup (Grow & LeBlanc, 2013).",
+      "errorCorrection": "- No response within 5 s: say the name again with the chosen prompt. The studies allowed up to 5 tries, though that many were rarely needed (Conine, Vollmer, Barlow et al., 2020). Then go back to play and wait for the next trial.\n- Responds to another name: carry on, record it and give no item. If this happens often, tell the BCBA. In Hale et al. (2026), children told their name apart from others only after responding to their own name was rewarded.",
+      "assentAndStopping": "- Watch for signs the learner does not want to go on: saying or signing \"no\" or \"stop\", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness.\n- When you see one, pause. Acknowledge it (\"OK, you want a break\"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach.\n- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response.\n- If the learner declines to return after a break, end this teaching activity without requiring another response. Acknowledge their communication, support the transition, and document what happened. If the learner independently chooses to return, offer an easy or preferred activity.\n- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness.\n- If the learner is deeply engaged or turns away again and again, stop calling and try later. Being called many times in a row can be annoying.",
+      "reinforcement": "- A friendly reply after every response to their own name\n- A preferred item, if replies alone do not work. Give more for responses without help than with help (Conine et al., 2025)\n- Plan for an item now and then, even after the skill is learned. In Conine, Vollmer and Bolívar (2020), responding dropped below the goal when items stopped completely",
+      "generalization": "- Other adults, caregivers and brothers or sisters\n- From behind, from across the room, and in busy places\n- Nicknames the family uses\n- Maintenance probes after mastery, at intervals the BCBA sets for each learner (for example, 2, 4 and 8 weeks; for longer routines, 1, 3 and 6 months)",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner looks toward you within 5 seconds of hearing their name, even when busy. A quick look is enough. Don't ask them to hold eye contact.\n\n### Get ready\n\n- 4–5 toys they like\n- A favorite snack or toy to give, if your BCBA has added one\n- A list of other names that don't sound like theirs\n- Data sheet\n\n### Steps\n\n1. Let them play. Sit nearby and don't talk between tries (about 20 seconds).\n2. Do 9 tries: 6 with their name and 3 with other names, in a mixed order.\n3. Change your voice and where you are.\n4. They look toward you within 5 seconds, or respond in another way your BCBA counts (such as pausing or answering): smile and say something short (\"Hi! Cool tower!\").\n5. If your BCBA has added it, give the favorite item too.\n6. No response in 5 seconds: say the name again with the help your BCBA picked.\n7. After another name, just go on. Write down if they looked.\n8. When it's learned, give the item less often (about every 2nd, then 3rd, then 6th time). Keep the friendly reply every time.\n9. Practice with other people, from behind, across the room and in busy places.\n\n### If they get it wrong or don't respond\n\n1. No response: try again with help, then back to play. Your BCBA tells you how many times.\n2. They look when you say another name: that's natural. Write it down and go on.\n\n### When to stop and tell your BCBA\n\n- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.\n- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their AAC to get them to answer.\n- If they say no to coming back after a break, stop this activity. Don't ask for one more try. Tell them you heard them, help them move to the next thing, and write down what happened. If they choose to come back on their own, start with something easy or something they like.\n- Never hold or turn their head.\n- Tell your BCBA if they stop responding to sounds in general, or if you wonder about their hearing.\n\n### Rewards\n\n- A friendly reply every time\n- A favorite item if your BCBA has added one, with more for responses without help\n- Outside lessons, don't use their name only for \"stop\" or \"come do this\"\n\n### When it's learned\n\nYour BCBA sets the exact rule. Tell your BCBA when they respond to their own name without help at least 4 of 6 times, 3 sessions in a row, and rarely respond to other names. Also say whether it works with another person, on another day and in another place.",
+      "reviewer": {
+        "name": "Juan Prado",
+        "credential": "BCBA",
+        "certifyingBody": "BACB",
+        "certificationNumber": "1-20-42600",
+        "maintainer": true
+      },
+      "evidenceSummary": "4 single-case studies (26 participants) · 1 narrative review"
+    },
+    {
+      "id": "prog-telling-how-they-feel-001",
+      "title": "Telling How They Feel (Body Sensations and Pain)",
+      "slug": "telling-how-they-feel",
+      "domain": "Language",
+      "subsection": "Naming things",
+      "skillType": [
+        "Tact"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Tact",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to tell others what they feel in their body and where (\"That feels prickly on my arm\", \"My tummy hurts\"), and to ask for help when something hurts.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Names or points to some body parts (see Naming Body Parts)",
+        "Copies 4–6 word phrases, or uses pictures, signs or a device to comment",
+        "For touch practice only: is comfortable with light touch from safe objects"
+      ],
+      "materials": [
+        "Safe, comfortable objects with distinct textures (feather, soft brush, cool cloth, smooth stone, sponge)",
+        "A small screen or cloth so the learner cannot see which object is used",
+        "Body picture, faces scale and pictures of things that help",
+        "Picture stories of someone getting hurt, or a doll",
+        "The written plan for what to do when the learner reports pain",
+        "Preferred items for reinforcement",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "Set by the supervising BCBA for each learner. Sensations: at least 80% unprompted correct for 2 consecutive days on the taught sensation and body-part set (Rajagopal et al., 2021), then correct answers with new objects. Hurt and where: 100% once or 90% twice on each table step (Fitzpatrick et al., 2022), then use in real situations, reported separately. Never test this with real pain.",
+      "targets": [
+        "Sensation words (soft, prickly, cold, tickly, rough, wet)",
+        "Sensation + body part (\"That feels cold on my hand\")",
+        "Hurt and where (\"My knee hurts\")",
+        "How much it hurts, by pointing to a faces scale",
+        "What would help (\"I need a rest\", \"Call my mom\")"
+      ],
+      "sources": [
+        {
+          "authors": "Rajagopal, S., Nicholson, K., Putri, T. R., Addington, J., & Felde, A.",
+          "year": "2021",
+          "title": "Teaching children with autism to tact private events based on public accompaniments",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "54",
+          "issue": "1",
+          "pages": "270–286",
+          "doi": "10.1002/jaba.785",
+          "pmid": "33047309",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33047309/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 3,
+          "ages": "not confirmed from the full text",
+          "population": "autism",
+          "evidenceNote": "Multiple-baseline design (from the published abstract).",
+          "summary": "Children with autism learned to say how a touch felt and where (\"That feels prickly on my tummy\") when objects such as a feather or pinecone touched a body part out of their view, with no question asked. Teaching started with an immediate spoken model for 2 sessions, then a 5-s wait. All children learned the 9 taught sensation-plus-body-part phrases. They used them with new objects, less often with new body parts, and not with new sensations. Two children needed small changes (a spoken rule, or extra discrimination practice before sessions)."
+        },
+        {
+          "authors": "Fitzpatrick, R., McGuire, B. E., & Lydon, H. K.",
+          "year": "2022",
+          "title": "Improving pain-related communication in children with autism spectrum disorder and intellectual disability",
+          "journal": "Paediatric and Neonatal Pain",
+          "volume": "4",
+          "issue": "1",
+          "pages": "22–32",
+          "doi": "10.1002/pne2.12076",
+          "pmid": "35546916",
+          "pmcid": "PMC8975218",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35546916/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 3,
+          "ages": "11 to 12 years",
+          "population": "autism and intellectual disability, with frequent pain",
+          "evidenceNote": "A series of case studies with staggered baselines, so experimental control is limited.",
+          "summary": "Three boys with autism and intellectual disability who often had pain learned, step by step, to name body parts, show where it hurts, rate pain on a faces scale and choose something that helps. Table lessons alone changed almost nothing in daily life. When staff then kept the faces scale and choices on the desk and asked \"How do you feel?\" at signs of pain, all three began to report pain and ask for relief on their own, though not every time."
+        },
+        {
+          "authors": "Rajagopal, S., Nicholson, K., Hernandez, M., & Odume, B.",
+          "year": "2025",
+          "title": "Using concealed public accompaniments to teach individuals to tact intensity",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "41",
+          "issue": "2",
+          "pages": "235–261",
+          "doi": "10.1007/s40616-025-00222-0",
+          "pmid": "41427075",
+          "pmcid": "PMC12712250",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41427075/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 2,
+          "ages": "21 and 23 years",
+          "population": "adults without disabilities",
+          "evidenceNote": "Multiple-baseline design across stimulus sets. Indirect evidence: no autistic learners and no pain.",
+          "summary": "Two adults without disabilities learned to rate how rough, heavy or warm something felt on a 0–10 scale without seeing it, using a model and feedback. Both learned quickly and could rate the same feelings on a new body part, and partly at new levels. Cited only as early evidence that rating how strong a feeling is can be taught."
+        },
+        {
+          "authors": "Johnson, E., van Zijl, K., & Kuyler, A.",
+          "year": "2023",
+          "title": "Pain communication in children with autism spectrum disorder: A scoping review",
+          "journal": "Paediatric & Neonatal Pain",
+          "volume": "5",
+          "issue": "4",
+          "pages": "127–141",
+          "doi": "10.1002/pne2.12115",
+          "pmid": "38149220",
+          "pmcid": "PMC10749405",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38149220/",
+          "role": "Review",
+          "design": "systematic review or meta-analysis",
+          "participants": "not applicable",
+          "ages": "not applicable",
+          "population": "10 studies of pain communication in children with autism",
+          "evidenceNote": "Scoping review.",
+          "summary": "A review of 10 studies on how autistic children show pain. Children used both words and nonverbal signs (behavior changes, sounds, facial expression), and these often differed from other children's. The authors recommend combining the child's own report with reports from parents and caregivers, and using picture supports."
+        },
+        {
+          "authors": "National Joint Committee for the Communication Needs of Persons With Severe Disabilities",
+          "year": "2016",
+          "title": "Communication Bill of Rights",
+          "journal": "American Speech-Language-Hearing Association (web page; first published in Brady et al., 2016, American Journal on Intellectual and Developmental Disabilities)",
+          "url": "https://www.asha.org/NJC/Communication-Bill-of-Rights/",
+          "role": "Guideline",
+          "design": "other",
+          "participants": "not applicable",
+          "ages": "not applicable",
+          "population": "people with severe disabilities",
+          "evidenceNote": "Rights statement, not a study.",
+          "summary": "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
+        },
+        {
+          "authors": "Bak, M. S., Dueñas, A. D., Avendaño, S. M., Graham, A. C., & Stanley, T.",
+          "year": "2021",
+          "title": "Tact instruction for children with autism spectrum disorder: A review",
+          "journal": "Autism & Developmental Language Impairments",
+          "volume": "6",
+          "pages": "2396941521999010",
+          "doi": "10.1177/2396941521999010",
+          "pmid": "36381533",
+          "pmcid": "PMC9620673",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36381533/",
+          "role": "Review",
+          "design": "systematic review or meta-analysis",
+          "participants": "not applicable",
+          "ages": "not applicable",
+          "population": "51 tact-teaching studies (2000–2019) with 215 children with autism",
+          "summary": "A review of 51 studies (2000–2019, 215 children with autism) that taught children to name things they see, hear or feel. Of the studies whose data allowed an effect size, 87% showed a high or excellent effect. Few studies planned for generalization; the authors recommend teaching with many examples and everyday objects, and mixing structured and natural teaching. Cited for the overall body of naming research, not as a test of this exact protocol."
+        }
+      ],
+      "contributors": [],
+      "release": "launch",
+      "status": "reviewed",
+      "reviewedBy": "Juan Prado, BCBA",
+      "reviewedDate": "2026-12-22",
+      "version": "0.1",
+      "goal": "The learner will tell others what they feel in their body and where (texture, temperature, hurt), by speech, sign, pointing, pictures or a device, in teaching and everyday settings.\n\n**How this fits the research.** Teaching learners to talk about what they feel is common practice in ABA language programs, usually by starting with feelings an adult can also check, such as a soft or prickly touch. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 2 small studies with 6 participants in total (children with autism): 1 on naming touch sensations and 1 on telling others about pain. The pain study was a set of case studies, so its results are promising, not firm. A third study, with 2 adults without disabilities, supports only the idea of rating how strong a feeling is. A review of 10 studies (Johnson et al., 2023) shows that autistic children often show pain in ways others may miss.",
+      "whenNotToUse": "- The learner may be in pain or ill now. Stop, get help, and follow the medical plan. This program does not find the cause of pain and does not replace a doctor, nurse or dentist.\n- There is a sudden change in behavior, sleep, eating or movement that has not been checked medically. Ask for that check first.\n- The learner dislikes being touched. Skip the touch lessons and use pictures, a doll and real situations instead.\n- The goal is naming emotions (\"happy\", \"sad\", \"worried\"). That needs its own program.",
+      "teachingProcedure": "Steps 1–5 teach how a touch feels and where (Part A). Steps 6–10 teach hurt, where, and what helps (Part B, adapted from Fitzpatrick et al., 2022).\n\n1. **Choose 3 sensations and 3 body parts,** for example soft, prickly and cold on the arm, hand and tummy. Keep other objects, body parts and sensations for later tests (Rajagopal et al., 2021).\n2. **Ask permission first**. Show the objects and ask the learner, and check with caregivers, whether each touch is OK and where. The learner may hold the object, choose a different spot, or say no. Use only comfortable items: nothing icy, sharp or scratchy enough to hurt, and only on body parts the family agrees to. A learner who says no can practice with pictures or a doll.\n3. **Touch the agreed spot with the object out of view,** so the answer depends on what the learner feels. Do not ask a question. In Rajagopal et al. (2021) the touch was the cue, and the learner commented (\"That feels prickly on my tummy\").\n4. **Model right away at first,** then wait (see Prompting strategy).\n5. **Add objects, body parts and sensations** once the first set is learned. If the learner mixes up sensations, a short spoken rule or a brief sorting practice before the session helped in the study.\n6. **Name body parts** on a picture, then on the learner's own body, by saying or pointing.\n7. **Use picture stories of someone getting hurt.** Ask \"Where does it hurt?\", \"How do they feel?\" (pointing to a faces scale) and \"What do they need to feel better?\". Pretend bumps on a doll also work. Never cause pain to teach this.\n8. **Agree on the choices for help.** With the family, and the nurse or doctor where needed, pick what the learner can ask for: a cold pack, a bandage, a rest, a hug, \"call my mom\". Therapists don't give medicine. Tell the caregiver right away, and they decide what to do under the family's or setting's medicine rules.\n9. **Practice in real life.** Keep the body picture, faces scale and help choices within reach all day. When the learner shows signs of pain, ask once \"How do you feel?\" and point to the pictures. In the study, table lessons alone changed almost nothing; reports began when staff did this.\n10. **Act on every report of pain, right away**. When the learner says, signs, points or shows in any way that something hurts, stop teaching. Comfort them, look, and get the caregiver, nurse or doctor as the plan says. Help never depends on the right word, the exact place or a visible injury. Never ask the learner to say it \"properly\" first. Write down what happened, and tell the caregiver and BCBA the same day.",
+      "promptingStrategy": "- **Part A:** give the full spoken phrase as the touch starts for 2 sessions, then wait 5 s before the model (Rajagopal et al., 2021).\n- **Part B:** in real situations, point to the pictures first, then give a spoken prompt (Fitzpatrick et al., 2022). If the learner still does not answer, stop asking and check on them anyway.",
+      "errorCorrection": "- **Part A** (Rajagopal et al., 2021): stop the touch for about 1 s and start it again. Model the phrase, repeating it every 2 s until the learner says it. End the trial at any sign of discomfort.\n- **Part B, picture practice only:** show or say the answer and go on to the next picture.\n- **Never correct a real report of pain**. If the word or place seems wrong, respond first and sort it out later.",
+      "assentAndStopping": "- Watch for signs the learner does not want to go on: saying or signing \"no\" or \"stop\", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness.\n- When you see one, pause. Acknowledge it (\"OK, you want a break\"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach.\n- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response.\n- If the learner declines to return after a break, end this teaching activity without requiring another response. Acknowledge their communication, support the transition, and document what happened. If the learner independently chooses to return, offer an easy or preferred activity.\n- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness.\n- Ask again before each session whether touch is OK. A yes last time does not count for today. If the learner says no or pulls away, do not ask again in that session.\n- Say what will happen before each touch. If hiding the object worries the learner, let them see it and practice that way.",
+      "reinforcement": "- Unprompted phrases in practice: praise and a preferred item. Prompted phrases: praise only.\n- Real reports of pain: respond with comfort and help, every time. The BCBA decides whether to add anything else.",
+      "generalization": "- New objects (went well in Rajagopal et al., 2021) and new body parts (went partly; teach directly if needed)\n- New sensations: teach each word directly, since they did not appear on their own in the study\n- Everyday moments: a cold drink, a scratchy tag, wet socks\n- Every adult who spends time with the learner knows how the learner shows pain, in words and without words, and what to do (Johnson et al., 2023, recommend combining the child's own report with what caregivers see)\n- Keep the pain pictures within reach after teaching ends. The right to be heard and answered does not depend on mastery (National Joint Committee, 2016)\n- Maintenance probes after mastery, at intervals the BCBA sets for each learner (for example, 2, 4 and 8 weeks; for longer routines, 1, 3 and 6 months)\n- Later checks use picture practice and agreed touches only",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner tells you what they feel and where (\"That feels cold on my hand\", \"My knee hurts\"). Words, signs, pointing, pictures and devices all count.\n\n### Get ready\n\n- Safe, comfortable objects with different feels (feather, soft brush, cool cloth, smooth stone)\n- A small screen or cloth to hide the object\n- Body picture, faces scale and pictures of things that help\n- Your BCBA's set: 3 feelings and 3 body parts\n- The plan for who to call when something hurts\n- Preferred items, data sheet\n\n### Steps\n\n1. Show the objects. Ask if it's OK to touch them with each one, and where. If they say no, use pictures or a doll.\n2. Touch the agreed spot with the object out of their view. Don't ask a question. The touch is the signal.\n3. First 2 sessions: say the full phrase as the touch starts (\"That feels prickly on my tummy\"). They copy it.\n4. After that, wait 5 seconds before saying it.\n5. For \"hurts\", use picture stories or a doll. Ask \"Where does it hurt?\", \"How do they feel?\" and \"What do they need to feel better?\"\n6. Keep the body picture, faces scale and help pictures within reach all day.\n7. If you see signs of pain, ask once \"How do you feel?\" and point to the pictures.\n8. If they tell or show you something really hurts, stop teaching and help right away: comfort, check, and get the family or nurse. Never wait for the right word, the exact spot, or a mark you can see.\n\n### If they get it wrong or don't respond\n\n1. In touch practice: stop the touch for about 1 second, then start again. Say the phrase every 2 seconds until they say it. Stop if they seem uncomfortable.\n2. In picture practice: show or say the answer and go on.\n3. If the pain might be real: don't correct them. Help first.\n\n### When to stop and tell your BCBA\n\n- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.\n- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their AAC to get them to answer.\n- If they say no to coming back after a break, stop this activity. Don't ask for one more try. Tell them you heard them, help them move to the next thing, and write down what happened. If they choose to come back on their own, start with something easy or something they like.\n- Any real sign of pain or illness: stop teaching, follow the plan, and tell the family and your BCBA the same day.\n- If they say no to touch, don't ask again that session.\n\n### Rewards\n\n- Practice: praise plus a preferred item on their own, praise only with help\n- Real pain: comfort and help, every time. Your BCBA tells you if anything else is added.\n\n### When it's learned\n\nYour BCBA sets the exact rule. Tell your BCBA when the learner is about 80% right on their own for 2 days with touch practice, when picture practice is right, and each time they tell someone about real pain.",
+      "reviewer": {
+        "name": "Juan Prado",
+        "credential": "BCBA",
+        "certifyingBody": "BACB",
+        "certificationNumber": "1-20-42600",
+        "maintainer": true
+      },
+      "evidenceSummary": "3 single-case studies (8 participants) · 2 systematic reviews · 1 guidance source"
     },
     {
       "id": "prog-yes-and-no-001",
