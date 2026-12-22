@@ -89,5 +89,15 @@ test("the real repository settings: public, with the library's contact address",
   const text = readFileSync(join(REPO, "library.yml"), "utf8");
   assert.match(text, /public: true/);
   const app = readFileSync(join(REPO, "ios/ABAProgramLibrary/App/AppConfig.swift"), "utf8");
-  assert.match(app, /static let remoteIndexURL: URL\? = nil/);
+  // On since the site publishes programs.json: the app checks it for newer reviewed programs.
+  assert.match(app, /static let remoteIndexURL: URL\? = LibrarySettings\.page\("programs\.json"\)/);
+});
+
+test("the app and the site use the same website address, and the app never bundles a draft", () => {
+  const swift = readFileSync(join(REPO, "ios/ProgramKit/Sources/ProgramKit/Library.swift"), "utf8");
+  const siteUrl = readFileSync(join(REPO, "library.yml"), "utf8").match(/^siteUrl: (\S+)/m)[1];
+  assert.ok(swift.includes(`URL(string: "${siteUrl}")`));
+  const bundled = JSON.parse(readFileSync(join(REPO, "ios/ABAProgramLibrary/Resources/programs.json"), "utf8"));
+  assert.deepEqual(bundled.programs.filter((p) => p.status !== "reviewed").map((p) => p.slug), []);
+  assert.ok(bundled.searchTerms.length > 0);
 });

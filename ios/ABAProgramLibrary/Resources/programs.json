@@ -27,6 +27,476 @@
       }
     ]
   },
+  "searchTerms": [
+    {
+      "terms": [
+        "toothbrushing",
+        "tooth brushing",
+        "brushing teeth",
+        "brush teeth",
+        "teeth brushing",
+        "brushing your teeth"
+      ],
+      "programs": [
+        "toothbrushing"
+      ],
+      "related": [],
+      "note": "",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "handwashing",
+        "hand washing",
+        "washing hands",
+        "wash hands"
+      ],
+      "programs": [
+        "handwashing"
+      ],
+      "related": [],
+      "note": "",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "receptive ID",
+        "receptive identification",
+        "receptive labeling",
+        "receptive labelling",
+        "receptive objects"
+      ],
+      "programs": [
+        "finding-items"
+      ],
+      "related": [],
+      "note": "",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "matching",
+        "match to sample",
+        "matching to sample",
+        "identical matching",
+        "nonidentical matching",
+        "MTS"
+      ],
+      "programs": [
+        "matching"
+      ],
+      "related": [],
+      "note": "",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "mand",
+        "manding",
+        "early mands",
+        "mand training",
+        "requesting"
+      ],
+      "programs": [
+        "requesting-favorite-items"
+      ],
+      "related": [
+        "requesting-actions",
+        "requesting-with-sentences-and-describing-words",
+        "asking-for-help",
+        "asking-for-missing-items",
+        "asking-for-attention",
+        "asking-for-a-break-or-saying-no",
+        "asking-questions",
+        "asking-for-clarification"
+      ],
+      "note": "These programs each teach one kind of request (mand).",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "FCT",
+        "functional communication training",
+        "functional communication"
+      ],
+      "programs": [],
+      "related": [
+        "asking-for-a-break-or-saying-no",
+        "asking-for-help",
+        "asking-for-attention",
+        "requesting-favorite-items",
+        "requesting-actions"
+      ],
+      "note": "These programs teach communication responses that are often taught in FCT. None of them is a complete FCT plan, which needs a functional assessment and a behavior plan written by the BCBA.",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "AAC",
+        "augmentative and alternative communication",
+        "speech generating device",
+        "SGD",
+        "communication device",
+        "PECS",
+        "picture exchange"
+      ],
+      "programs": [],
+      "related": [
+        "requesting-favorite-items",
+        "asking-for-a-break-or-saying-no",
+        "asking-for-help",
+        "yes-and-no",
+        "requesting-actions"
+      ],
+      "note": "These programs accept AAC (a device, picture card or sign) as the learner's response. None of them teaches how to choose or set up an AAC system.",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "LR",
+        "listener responding",
+        "listener response",
+        "listener skills",
+        "receptive language"
+      ],
+      "programs": [],
+      "related": [
+        "finding-items",
+        "following-one-step-directions",
+        "naming-actions",
+        "naming-body-parts"
+      ],
+      "note": "“LR” here means listener responding. These programs teach responding to what someone says.",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "tact",
+        "tacting",
+        "tacts",
+        "labeling",
+        "labelling",
+        "expressive labeling",
+        "expressive ID",
+        "naming"
+      ],
+      "programs": [
+        "naming-objects-and-pictures"
+      ],
+      "related": [
+        "naming-actions",
+        "naming-body-parts",
+        "naming-colors-and-shapes",
+        "naming-parts-and-features",
+        "describing-words-adjectives"
+      ],
+      "note": "These programs each teach naming (tacting) one kind of thing.",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "intraverbal",
+        "intraverbals",
+        "WH questions",
+        "wh-questions"
+      ],
+      "programs": [
+        "answering-wh-questions"
+      ],
+      "related": [
+        "back-and-forth-conversation",
+        "yes-and-no",
+        "asking-for-clarification"
+      ],
+      "note": "",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "echoic",
+        "echoics",
+        "vocal imitation",
+        "verbal imitation"
+      ],
+      "programs": [
+        "repeating-words-and-phrases"
+      ],
+      "related": [],
+      "note": "",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "motor imitation",
+        "imitation",
+        "gross motor imitation",
+        "object imitation"
+      ],
+      "programs": [
+        "imitating-actions"
+      ],
+      "related": [],
+      "note": "",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "ADL",
+        "ADLs",
+        "activities of daily living",
+        "self-care",
+        "self care",
+        "daily living skills"
+      ],
+      "programs": [],
+      "related": [
+        "handwashing",
+        "toothbrushing",
+        "getting-dressed",
+        "cleaning-up",
+        "following-a-schedule"
+      ],
+      "note": "Daily living programs in this library.",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "NET",
+        "natural environment teaching",
+        "incidental teaching"
+      ],
+      "programs": [],
+      "related": [
+        "requesting-favorite-items",
+        "requesting-actions",
+        "asking-for-missing-items",
+        "asking-for-attention"
+      ],
+      "note": "These programs include teaching during everyday activities. None of them is a guide to NET as a whole.",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "dressing",
+        "getting dressed",
+        "putting on clothes"
+      ],
+      "programs": [
+        "getting-dressed"
+      ],
+      "related": [],
+      "note": "",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "elopement",
+        "getting lost",
+        "lost",
+        "separated",
+        "wandering",
+        "safety skills"
+      ],
+      "programs": [],
+      "related": [
+        "getting-lost"
+      ],
+      "note": "This program teaches asking for help when separated from a caregiver. It is not a plan for elopement or wandering, which needs the BCBA's own safety assessment.",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "activity schedule",
+        "activity schedules",
+        "independent play"
+      ],
+      "programs": [
+        "playing-independently-with-activity-schedules"
+      ],
+      "related": [
+        "following-a-schedule"
+      ],
+      "note": "",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "visual schedule",
+        "picture schedule",
+        "schedule following"
+      ],
+      "programs": [
+        "following-a-schedule"
+      ],
+      "related": [],
+      "note": "",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "pretend play",
+        "symbolic play",
+        "play skills"
+      ],
+      "programs": [],
+      "related": [
+        "simple-pretend-play",
+        "using-toys-the-right-way",
+        "playing-independently-with-activity-schedules"
+      ],
+      "note": "",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "toy play",
+        "functional play",
+        "appropriate toy play"
+      ],
+      "programs": [
+        "using-toys-the-right-way"
+      ],
+      "related": [],
+      "note": "",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "turn taking",
+        "turn-taking",
+        "waiting"
+      ],
+      "programs": [
+        "taking-turns-and-waiting"
+      ],
+      "related": [],
+      "note": "",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "conversation",
+        "conversation skills",
+        "reciprocal conversation"
+      ],
+      "programs": [
+        "back-and-forth-conversation"
+      ],
+      "related": [],
+      "note": "",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "joint attention",
+        "bids for attention"
+      ],
+      "programs": [],
+      "related": [
+        "asking-for-attention"
+      ],
+      "note": "",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "break",
+        "break request",
+        "requesting a break",
+        "refusal",
+        "saying no",
+        "rejecting",
+        "protesting"
+      ],
+      "programs": [
+        "asking-for-a-break-or-saying-no"
+      ],
+      "related": [],
+      "note": "",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "help",
+        "requesting help",
+        "help request"
+      ],
+      "programs": [
+        "asking-for-help"
+      ],
+      "related": [],
+      "note": "",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "yes no",
+        "yes/no",
+        "yes and no"
+      ],
+      "programs": [
+        "yes-and-no"
+      ],
+      "related": [],
+      "note": "",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "toileting",
+        "toilet training",
+        "potty training",
+        "using the toilet"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "Toileting"
+    },
+    {
+      "terms": [
+        "mealtime",
+        "feeding",
+        "eating"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "Mealtime"
+    },
+    {
+      "terms": [
+        "reading",
+        "sight words"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "Reading"
+    },
+    {
+      "terms": [
+        "writing",
+        "handwriting",
+        "fine motor"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "Writing & fine motor"
+    },
+    {
+      "terms": [
+        "math",
+        "counting",
+        "numbers"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "Math"
+    }
+  ],
   "programs": [
     {
       "id": "prog-answering-wh-questions-001",

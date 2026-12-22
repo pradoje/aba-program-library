@@ -27,8 +27,9 @@ struct ProgramDetailView: View {
                 switch tab {
                 case .protocolSteps: ProtocolView(program: program)
                 case .simplified: SimplifiedProtocolView(program: program)
-                case .sources: SourcesView(sources: program.sources)
+                case .sources: SourcesView(program: program)
                 }
+                ProgramActionsCard(program: program)
             }
             .padding(16)
             .frame(maxWidth: 760)   // readable line length on iPad; no effect on iPhone widths
@@ -66,17 +67,23 @@ struct ProgramHeader: View {
                 .accessibilityAddTraits(.isHeader)
             Text(program.metaLine)
                 .font(.subheadline)
-                .foregroundStyle(Color.accentColor)
+                .foregroundStyle(Theme.accent)
 
             if showTags && !program.assessmentTags.isEmpty {
                 AssessmentTagsCard(tags: program.assessmentTags)
             }
 
-            HStack(spacing: 10) {
-                ReviewBadge(status: program.status)
+            FlowLayout(spacing: 10) {
+                ReviewBadge(program: program)
                 Text("v\(program.version)").font(.caption).foregroundStyle(.secondary)
                 StudiesLabel(program: program)
             }
+
+            VStack(alignment: .leading, spacing: 4) {
+                Text(program.reviewExplanation).foregroundStyle(.secondary)
+                Link("How review works", destination: LibrarySettings.page("how-programs-are-made.html"))
+            }
+            .font(.footnote)
 
             MarkdownText(program.summary)
                 .font(.body)
@@ -94,6 +101,30 @@ struct ProgramHeader: View {
                     .foregroundStyle(.secondary)
             }
         }
+    }
+}
+
+/// Credit and corrections for one program, as on its website page.
+struct ProgramActionsCard: View {
+    @Environment(ProgramStore.self) private var store
+    let program: Program
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            CopyButton(title: "Copy attribution", text: program.attribution)
+                .accessibilityHint("Copies a credit line with the program's title, version and licence")
+            if let email = AppConfig.contactEmail, let url = program.correctionEmail(to: email) {
+                Link(destination: url) { Label("Report a problem by email", systemImage: "envelope") }
+            }
+            if let url = store.library.correctionURL(for: program) {
+                Link(destination: url) { Label("Report a problem on GitHub (public)", systemImage: "arrow.up.right.square") }
+            }
+            Text("Describe the protocol problem only. Never include client details.")
+                .font(.footnote)
+                .foregroundStyle(.secondary)
+        }
+        .font(.subheadline.weight(.medium))
+        .card()
     }
 }
 

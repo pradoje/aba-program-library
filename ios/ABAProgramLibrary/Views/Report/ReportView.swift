@@ -82,7 +82,7 @@ struct ReportContentsCard: View {
                 Button { onSelect(program) } label: {
                     HStack(alignment: .firstTextBaseline, spacing: 8) {
                         Text("\(index + 1).").monospacedDigit().foregroundStyle(.secondary)
-                        Text(program.title).foregroundStyle(Color.accentColor)
+                        Text(program.title).foregroundStyle(Theme.accent)
                         Spacer(minLength: 0)
                     }
                     .contentShape(Rectangle())
@@ -92,7 +92,7 @@ struct ReportContentsCard: View {
             }
             Label(Program.supervisionDisclaimer, systemImage: "exclamationmark.shield.fill")
                 .font(.footnote.weight(.semibold))
-                .foregroundStyle(Theme.reviewedForeground)
+                .foregroundStyle(Theme.accent)
                 .padding(.top, 4)
         }
         .card()
@@ -140,7 +140,7 @@ struct ReportProgramSection: View {
             ProtocolView(program: program)
 
             DisclosureGroup(isExpanded: $showSources) {
-                SourcesView(sources: program.sources).padding(.top, 8)
+                SourcesView(program: program).padding(.top, 8)
             } label: {
                 Text("Sources (\(program.sources.count))").font(.headline)
             }
@@ -149,13 +149,14 @@ struct ReportProgramSection: View {
         .padding(.top, number == 1 ? 0 : 8)
         .overlay(alignment: .top) {
             if number > 1 {
-                Rectangle().fill(Color.accentColor.opacity(0.35)).frame(height: 2).offset(y: -14)
+                Rectangle().fill(Theme.accent.opacity(0.35)).frame(height: 2).offset(y: -14)
             }
         }
     }
 }
 
 struct ReportEmptyView: View {
+    @Environment(ProgramStore.self) private var store
     @Environment(ReportSheets.self) private var sheets
 
     var body: some View {
@@ -166,7 +167,11 @@ struct ReportEmptyView: View {
         } actions: {
             Button("Add programs") { sheets.showingPicker = true }
                 .buttonStyle(.borderedProminent)
+                .foregroundStyle(Theme.onAccent)
             Button("Paste a list of program names") { sheets.showingPaste = true }
+            if !store.savedPrograms.isEmpty {
+                Button("Add saved programs") { store.addToReport(store.savedPrograms) }
+            }
         }
     }
 }
@@ -213,6 +218,8 @@ struct ReportActions: ViewModifier {
                 ToolbarItemGroup(placement: .topBarTrailing) {
                     Menu {
                         Button("Paste a list of program names", systemImage: "doc.on.clipboard") { sheets.showingPaste = true }
+                        Button("Add saved programs", systemImage: "bookmark") { store.addToReport(store.savedPrograms) }
+                            .disabled(store.savedPrograms.isEmpty)
                         Button("Preview PDF", systemImage: "doc.richtext") { sheets.showingPDF = true }
                             .disabled(store.reportPrograms.isEmpty)
                         Button("Clear report", systemImage: "trash", role: .destructive) { sheets.confirmingClear = true }

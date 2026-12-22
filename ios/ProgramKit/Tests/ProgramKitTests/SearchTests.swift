@@ -16,46 +16,90 @@ final class SearchTests: XCTestCase {
     func ids(_ r: [Program]) -> [String] { r.map(\.id) }
 
     func testEmptyQueryReturnsAllSortedByTitle() {
-        XCTAssertEqual(ids(ProgramSearch.results(in: programs, query: "  ")), ["hand", "pecs", "prep", "pron"])
+        XCTAssertEqual(ids(ProgramSearch(programs: programs).search("  ").matches), ["hand", "pecs", "prep", "pron"])
     }
 
     func testDomainFilter() {
-        XCTAssertEqual(ids(ProgramSearch.results(in: programs, query: "", domain: .dailyLiving)), ["hand"])
-        XCTAssertEqual(ids(ProgramSearch.results(in: programs, query: "", domain: .play)), [])
+        XCTAssertEqual(ids(ProgramSearch(programs: programs).search("", domain: .dailyLiving).matches), ["hand"])
+        XCTAssertEqual(ids(ProgramSearch(programs: programs).search("", domain: .play).matches), [])
     }
 
     func testMatchesTitleCaseAndAccentInsensitive() {
-        XCTAssertEqual(ids(ProgramSearch.results(in: programs, query: "PRÉPOSITIONS")), ["prep"])
+        XCTAssertEqual(ids(ProgramSearch(programs: programs).search("PRÉPOSITIONS").matches), ["prep"])
     }
 
     func testMatchesTargetsSkillsAndSubsection() {
-        XCTAssertEqual(ids(ProgramSearch.results(in: programs, query: "your")), ["pron"])
-        XCTAssertEqual(ids(ProgramSearch.results(in: programs, query: "mand")), ["pecs"])
-        XCTAssertEqual(ids(ProgramSearch.results(in: programs, query: "hygiene")), ["hand"])
-        XCTAssertEqual(ids(ProgramSearch.results(in: programs, query: "next to")), ["prep"])
+        XCTAssertEqual(ids(ProgramSearch(programs: programs).search("your").matches), ["pron"])
+        XCTAssertEqual(ids(ProgramSearch(programs: programs).search("mand").matches), ["pecs"])
+        XCTAssertEqual(ids(ProgramSearch(programs: programs).search("hygiene").matches), ["hand"])
+        XCTAssertEqual(ids(ProgramSearch(programs: programs).search("next to").matches), ["prep"])
     }
 
     func testAllWordsMustMatch() {
-        XCTAssertEqual(ids(ProgramSearch.results(in: programs, query: "listener tact")), ["prep", "pron"])
-        XCTAssertEqual(ids(ProgramSearch.results(in: programs, query: "listener soap")), [])
+        XCTAssertEqual(ids(ProgramSearch(programs: programs).search("listener tact").matches), ["prep", "pron"])
+        XCTAssertEqual(ids(ProgramSearch(programs: programs).search("listener soap").matches), [])
     }
 
     func testTitleMatchesRankFirst() {
         // "picture" is in the PECS title and only in the subsection/summary of nothing else,
         // but "request" appears in the PECS summary only; check ranking with a word in a title and a summary.
         let extra = TestData.program(id: "zz", title: "Aaa requesting", summary: "Uses a picture board.", targets: ["x"])
-        XCTAssertEqual(ids(ProgramSearch.results(in: programs + [extra], query: "picture")), ["pecs", "zz"])
+        XCTAssertEqual(ids(ProgramSearch(programs: programs + [extra]).search("picture").matches), ["pecs", "zz"])
     }
 
     func testDomainAndQueryTogether() {
-        XCTAssertEqual(ids(ProgramSearch.results(in: programs, query: "hands", domain: .language)), ["pecs"])
-        XCTAssertEqual(ids(ProgramSearch.results(in: programs, query: "hands", domain: .dailyLiving)), ["hand"])
+        XCTAssertEqual(ids(ProgramSearch(programs: programs).search("hands", domain: .language).matches), ["pecs"])
+        XCTAssertEqual(ids(ProgramSearch(programs: programs).search("hands", domain: .dailyLiving).matches), ["hand"])
     }
 
     func testSearchesBundledPrograms() throws {
         let all = try ProgramIndexDecoder.decode(TestData.bundledData()).programs
-        XCTAssertEqual(ids(ProgramSearch.results(in: all, query: "requesting favorite")).first, "prog-requesting-favorite-items-001")
-        XCTAssertTrue(ids(ProgramSearch.results(in: all, query: "mand")).contains("prog-requesting-favorite-items-001"))
+        XCTAssertEqual(ids(ProgramSearch(programs: all).search("requesting favorite").matches).first, "prog-requesting-favorite-items-001")
+        XCTAssertTrue(ids(ProgramSearch(programs: all).search("mand").matches).contains("prog-requesting-favorite-items-001"))
+    }
+
+    // The cases of tests/search.test.js, so the app and the website find the same programs.
+    func testCuratedTermsMatchTheWebsite() throws {
+        let index = try ProgramIndexDecoder.decode(TestData.bundledData())
+        let search = ProgramSearch(programs: index.programs, terms: index.searchTerms)
+        let top = { (q: String) in search.search(q).matches.first?.slug }
+        for q in ["brushing teeth", "tooth brushing", "toothbrushing", "toothbr"] { XCTAssertEqual(top(q), "toothbrushing", q) }
+        for q in ["receptive ID", "receptive identification"] { XCTAssertEqual(top(q), "finding-items", q) }
+        let fct = search.search("FCT")
+        XCTAssertFalse(fct.related.isEmpty)
+        XCTAssertTrue(fct.note.contains("None of them is a complete FCT plan"))
+        let aac = search.search("AAC")
+        XCTAssertTrue(aac.matches.isEmpty)
+        XCTAssertFalse(aac.related.isEmpty)
+        XCTAssertTrue(search.search("AAC", domain: .play).related.isEmpty, "filters apply to related programs")
+        let toileting = search.search("toileting")
+        XCTAssertEqual(toileting.planned, "Toileting")
+        XCTAssertTrue(toileting.matches.isEmpty && toileting.related.isEmpty)
+    }
+
+    func testWholeWordsOnly() {
+        let search = ProgramSearch(programs: [
+            TestData.program(id: "a", title: "Following commands", summary: "on demand"),
+            TestData.program(id: "b", title: "Requesting", skillType: ["Mand"]),
+        ])
+        XCTAssertEqual(ids(search.search("mand").matches), ["b"])
+        XCTAssertEqual(ids(search.search("follow").matches), ["a"])
+    }
+
+    func testPastedLines() throws {
+        let index = try ProgramIndexDecoder.decode(TestData.bundledData())
+        let search = ProgramSearch(programs: index.programs, terms: index.searchTerms)
+        for (line, slug) in ["  1. Matching": "matching", "• Handwashing": "handwashing", "- brushing-teeth.": "toothbrushing",
+                             "a) Greetings": "greetings", "Receptive ID": "finding-items",
+                             "Using Toys the Right Way": "using-toys-the-right-way"] {
+            guard case .exact(let p) = search.matchLine(line) else { XCTFail(line); continue }
+            XCTAssertEqual(p.slug, slug, line)
+        }
+        guard case .suggest(let options, _) = search.matchLine("FCT") else { return XCTFail("FCT") }
+        XCTAssertFalse(options.isEmpty)
+        XCTAssertEqual(search.matchLine("   "), .empty)
+        XCTAssertEqual(search.matchLine("Toileting"), .planned("Toileting"))
+        XCTAssertEqual(search.matchLine("Client JD goal 3 baseline 20%"), .none)
     }
 }
 

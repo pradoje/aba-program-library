@@ -56,10 +56,31 @@ struct ReviewedLine: View {
 
     var body: some View {
         // A pending review shows its status, never "Reviewed by pending".
-        Text("Review status: " + program.reviewStatusLine)
-            .font(.footnote)
-            .foregroundStyle(.secondary)
-            .padding(.horizontal, 4)
+        VStack(alignment: .leading, spacing: 8) {
+            Text("Review status: " + program.reviewStatusLine)
+            if !program.reviewHistory.isEmpty {
+                DisclosureGroup("Review history (\(program.reviewHistory.count) earlier)") {
+                    VStack(alignment: .leading, spacing: 8) {
+                        Text("Earlier reviews covered earlier versions only.")
+                        ForEach(program.reviewHistory, id: \.self) { review in
+                            Text(historyLine(review))
+                        }
+                    }
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .padding(.top, 6)
+                }
+            }
+        }
+        .font(.footnote)
+        .foregroundStyle(.secondary)
+        .padding(.horizontal, 4)
+    }
+
+    private func historyLine(_ review: EarlierReview) -> String {
+        var line = "Version \(review.version), reviewed by \(review.reviewedBy) on \(review.reviewedDate)."
+        if let note = review.note { line += " Note recorded with that review: “\(note)”" }
+        if let after = program.followUp(to: review) { line += " \(after)" }
+        return line
     }
 }
 

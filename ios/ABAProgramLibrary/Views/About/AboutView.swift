@@ -11,18 +11,27 @@ struct AboutView: View {
 struct AboutScreen: View {
     @Environment(ProgramStore.self) private var store
     @AppStorage(SettingsKey.showAssessmentTags) private var showTags = false
+    @AppStorage(SettingsKey.compactList) private var compact = false
 
     var body: some View {
         List {
             Section {
                 Label("Run under the supervision of a BCBA.", systemImage: "exclamationmark.shield.fill")
                     .font(.headline)
-                    .foregroundStyle(Color.accentColor)
+                    .foregroundStyle(Theme.accent)
+            }
+
+            Section("Why this library exists") {
+                Text("I'm Juan Prado, a Board Certified Behavior Analyst. I started ABA Program Library because clinicians often spend hours rebuilding programs that colleagues have already developed. My goal is to make those ideas easier to share, check against the research, and improve together.")
+            }
+
+            Section("Who this library is for") {
+                Text("Behavior analysts (BCBAs and BCaBAs), the behavior technicians they supervise, and caregivers working with a BCBA. Each program has a regular protocol for supervisors and a plain-language simplified protocol for technicians. It is not a self-guided treatment plan.")
             }
 
             Section("Disclaimer") {
-                // Wording awaiting the reviewing BCBA's approval (flagged in the mockup).
                 Text("Protocols summarize published research for trained practitioners. They are a starting point, not a substitute for individualized assessment and clinical judgment.")
+                Text("This app is an educational reference, not medical advice. It does not diagnose, assess or treat any condition.")
             }
 
             Section("How content is written") {
@@ -30,8 +39,11 @@ struct AboutScreen: View {
                     "Every protocol is an original, plain-language summary. No journal articles or passages are included in the app.",
                     "Every source links to its DOI, PubMed or publisher page.",
                     "Each study lists its design, number of participants, their ages and who took part. Most ABA studies are small single-case experiments; the library shows those details rather than giving a strength grade.",
-                    "A BCBA reviews each protocol before it is published; the reviewer and date appear on the protocol.",
+                    "A BCBA review covers one version of a program: its regular protocol, its simplified protocol and its sources. It is not a review of any individual learner's plan.",
+                    "Right now one BCBA, who also runs the library, reviews every program. There has been no independent or peer review yet.",
+                    "AI-assisted tools were used while drafting the programs and during the literature review. The maintaining BCBA personally reviews every program before it is published.",
                 ])
+                Link("How programs are made, and known limits", destination: LibrarySettings.page("how-programs-are-made.html"))
             }
 
             Section {
@@ -55,10 +67,18 @@ struct AboutScreen: View {
                             .foregroundStyle(.secondary)
                     }
                 }
+                Toggle(isOn: $compact) {
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text("Compact program list")
+                        Text("Shows each search result as its title and area only")
+                            .font(.footnote)
+                            .foregroundStyle(.secondary)
+                    }
+                }
             } header: {
-                Text("For BCBAs")
+                Text("Display settings")
             } footer: {
-                Text("VB-MAPP and Vineland are trademarks of their respective owners. This app is not affiliated with or endorsed by them.")
+                Text("Assessment tags are approximate matches made by hand, for orientation only; no assessment items or wording are used. VB-MAPP and Vineland are trademarks of their respective owners. This app is not affiliated with or endorsed by them.")
             }
 
             Section("How to credit this library") {
@@ -74,6 +94,14 @@ struct AboutScreen: View {
                         NavigationLink(license.title) { LicenseView(license: license) }
                     }
                 }
+            }
+
+            // No donation link here: App Review allows tips to a developer only through in-app purchase.
+            Section("Contribute and privacy") {
+                Link("Request a program", destination: LibrarySettings.page("request.html"))
+                Link("Ways to contribute", destination: LibrarySettings.page("contribute.html"))
+                Link("Privacy and terms", destination: LibrarySettings.page("privacy.html"))
+                Link("App support", destination: LibrarySettings.page("support.html"))
             }
 
             Section {

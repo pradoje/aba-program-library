@@ -1,12 +1,12 @@
 import Foundation
+import ProgramKit
 
 enum AppConfig {
-    /// Where the app looks for newer programs on launch (Phase D of the open-source plan).
-    /// Nil until programs.json is published (for example on GitHub Pages once the repo is public),
-    /// so for now the app only shows the bundled copy and makes no network requests.
-    static let remoteIndexURL: URL? = nil
+    /// Where the app looks for newer programs on launch: the website's copy, which holds reviewed
+    /// programs only. This plain download is the app's only network request. Nil turns it off.
+    static let remoteIndexURL: URL? = LibrarySettings.page("programs.json")
 
-    /// Working name, shown in About and the PDF header. The App Store name is still to be decided.
+    /// The App Store name, shown in About and the PDF header. The icon label is "ABA Programs".
     static let appName = "ABA Program Library"
 
     /// Address for questions, corrections and program requests, shown in About. Set to nil to hide
@@ -25,4 +25,5 @@ enum AppConfig {
 /// Keys for settings stored with @AppStorage.
 enum SettingsKey {
     static let showAssessmentTags = "showAssessmentTags"
+    static let compactList = "compactList"
 }

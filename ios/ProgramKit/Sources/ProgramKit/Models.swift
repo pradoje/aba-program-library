@@ -13,18 +13,22 @@ public struct ProgramIndex: Codable, Equatable, Sendable {
     /// Public/private repository setting, credit line and licence texts (library.yml).
     /// `.unknown` (private, nothing bundled) in files written before it existed.
     public var library: LibrarySettings
+    /// Everyday names and abbreviations for search (search-terms.yml). Empty in older files.
+    public var searchTerms: [SearchTerm]
     public var programs: [Program]
 
     public init(formatVersion: Int = ProgramIndex.supportedFormatVersion, contentVersion: String,
-                reviewers: [Reviewer] = [], library: LibrarySettings = .unknown, programs: [Program]) {
+                reviewers: [Reviewer] = [], library: LibrarySettings = .unknown, searchTerms: [SearchTerm] = [],
+                programs: [Program]) {
         self.formatVersion = formatVersion
         self.contentVersion = contentVersion
         self.reviewers = reviewers
         self.library = library
+        self.searchTerms = searchTerms
         self.programs = programs
     }
 
-    private enum CodingKeys: String, CodingKey { case formatVersion, contentVersion, reviewers, library, programs }
+    private enum CodingKeys: String, CodingKey { case formatVersion, contentVersion, reviewers, library, searchTerms, programs }
 
     public init(from decoder: Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
@@ -32,6 +36,7 @@ public struct ProgramIndex: Codable, Equatable, Sendable {
         contentVersion = try c.decode(String.self, forKey: .contentVersion)
         reviewers = (try? c.decodeIfPresent([Lossy<Reviewer>].self, forKey: .reviewers))?.compactMap(\.value) ?? []
         library = (try? c.decodeIfPresent(LibrarySettings.self, forKey: .library)) ?? .unknown
+        searchTerms = (try? c.decodeIfPresent([Lossy<SearchTerm>].self, forKey: .searchTerms))?.compactMap(\.value) ?? []
         // One program the app can't read (for example a new domain added after this release)
         // is skipped instead of failing the whole file.
         programs = try c.decode([Lossy<Program>].self, forKey: .programs).compactMap(\.value)
@@ -61,12 +66,16 @@ public struct Reviewer: Codable, Hashable, Sendable {
     public var credential: String
     public var certifyingBody: String?
     public var certificationNumber: String?
+    /// True for a reviewer who also maintains the library, so their review is not an independent one.
+    public var maintainer: Bool?
 
-    public init(name: String, credential: String, certifyingBody: String? = "BACB", certificationNumber: String? = nil) {
+    public init(name: String, credential: String, certifyingBody: String? = "BACB", certificationNumber: String? = nil,
+                maintainer: Bool? = nil) {
         self.name = name
         self.credential = credential
         self.certifyingBody = certifyingBody
         self.certificationNumber = certificationNumber
+        self.maintainer = maintainer
     }
 
     /// "Jane Doe, BCBA (BACB certification 1-00-00000)"
@@ -74,6 +83,43 @@ public struct Reviewer: Codable, Hashable, Sendable {
         let base = "\(name), \(credential)"
         guard let number = certificationNumber, !number.isEmpty else { return base }
         return "\(base) (\(certifyingBody ?? "BACB") certification \(number))"
+    }
+}
+
+/// An earlier approval, for an earlier version of the program.
+public struct EarlierReview: Codable, Hashable, Sendable {
+    public var version: String
+    public var reviewedBy: String
+    public var reviewedDate: String
+    /// Written at the time of that review.
+    public var note: String?
+}
+
+/// A second review of the current version, by a BCBA who doesn't maintain the library.
+public struct IndependentReview: Codable, Hashable, Sendable {
+    public var name: String
+    public var credential: String
+    public var reviewedDate: String
+}
+
+/// How a source is counted, as sourceKind() in scripts/lib/evidence.js.
+public enum SourceKind: CaseIterable, Sendable {
+    case primary, review, guidance
+
+    public var heading: String {
+        switch self {
+        case .primary: "Primary studies"
+        case .review: "Reviews"
+        case .guidance: "Professional guidance"
+        }
+    }
+
+    public var note: String {
+        switch self {
+        case .primary: "Investigations with their own participants. The participant total adds up these studies only; we have not checked whether any of them share participants."
+        case .review: "Reviews summarize other studies. Their study and participant counts are given in their own entries and are not added to the total."
+        case .guidance: "Guidance from professional or public-health organizations. Not research studies."
+        }
     }
 }
 
@@ -226,6 +272,11 @@ public struct Source: Codable, Hashable, Sendable {
     public var hasDOI: Bool { doi?.hasPrefix("10.") == true }
 
     public var isReview: Bool { role == "Review" }
+
+    public var kind: SourceKind {
+        if isGuideline { return .guidance }
+        return isReview || design == "systematic review or meta-analysis" || design == "narrative review" ? .review : .primary
+    }
 }
 
 public struct Program: Codable, Identifiable, Hashable, Sendable {
@@ -256,6 +307,11 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
     /// Ids of shared clinical defaults (clinical-defaults.yml) this program uses that are not
     /// approved yet. Empty once approved and in older files.
     public var pendingDefaults: [String]
+    /// Earlier titles, so a renamed program is still found by its old name.
+    public var formerTitles: [String]
+    /// Earlier approvals, each for the version it covered.
+    public var reviewHistory: [EarlierReview]
+    public var independentReviews: [IndependentReview]
 
     // Body sections, as Markdown. See MarkdownBlocks for how they are split up.
     public var goal: String
@@ -282,7 +338,9 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
                 teachingProcedure: String, promptingStrategy: String, errorCorrection: String,
                 reinforcement: String, generalization: String, simplifiedProtocol: String? = nil,
                 reviewer: Reviewer? = nil, evidenceSummary: String? = nil,
-                whenNotToUse: String? = nil, assentAndStopping: String? = nil, pendingDefaults: [String] = []) {
+                whenNotToUse: String? = nil, assentAndStopping: String? = nil, pendingDefaults: [String] = [],
+                formerTitles: [String] = [], reviewHistory: [EarlierReview] = [],
+                independentReviews: [IndependentReview] = []) {
         self.id = id
         self.title = title
         self.slug = slug
@@ -314,13 +372,17 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
         self.simplifiedProtocol = simplifiedProtocol
         self.reviewer = reviewer
         self.evidenceSummary = evidenceSummary
+        self.formerTitles = formerTitles
+        self.reviewHistory = reviewHistory
+        self.independentReviews = independentReviews
     }
 
     private enum CodingKeys: String, CodingKey {
         case id, title, slug, domain, subsection, skillType, assessmentTags, summary, disclaimer, prerequisites,
              materials, masteryCriteria, targets, sources, contributors, status, reviewedBy, reviewedDate, version,
              goal, teachingProcedure, promptingStrategy, errorCorrection, reinforcement, generalization,
-             simplifiedProtocol, reviewer, evidenceSummary, whenNotToUse, assentAndStopping, pendingDefaults
+             simplifiedProtocol, reviewer, evidenceSummary, whenNotToUse, assentAndStopping, pendingDefaults,
+             formerTitles, reviewHistory, independentReviews
     }
 
     public init(from decoder: Decoder) throws {
@@ -359,6 +421,9 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
         simplifiedProtocol = simplified?.isEmpty == false ? simplified : nil
         reviewer = try? c.decodeIfPresent(Reviewer.self, forKey: .reviewer)
         evidenceSummary = try? c.decodeIfPresent(String.self, forKey: .evidenceSummary)
+        formerTitles = (try? c.decodeIfPresent([String].self, forKey: .formerTitles)) ?? []
+        reviewHistory = (try? c.decodeIfPresent([Lossy<EarlierReview>].self, forKey: .reviewHistory))?.compactMap(\.value) ?? []
+        independentReviews = (try? c.decodeIfPresent([Lossy<IndependentReview>].self, forKey: .independentReviews))?.compactMap(\.value) ?? []
     }
 
     /// An optional Markdown section: nil when missing, not a string, or blank.
@@ -386,6 +451,31 @@ public extension Program {
         isReviewed
             ? "Reviewed by \(reviewedByDisplay) on \(reviewedDate). Covers version \(version)."
             : "BCBA review pending. Version \(version)."
+    }
+
+    /// Who reviewed this version and how independent that review was, in the website's words.
+    var reviewExplanation: String {
+        guard isReviewed else { return "Version \(version) has not been approved by a BCBA yet." }
+        let who = reviewer.map { "\($0.name), \($0.credential)" } ?? reviewedBy
+        var text = "Reviewed by \(who) on \(reviewedDate) · version \(version)."
+        if reviewer?.maintainer == true {
+            text += " The reviewer also maintains this library and helped develop this program."
+        }
+        if independentReviews.isEmpty {
+            text += " No independent second review yet."
+        } else {
+            let names = independentReviews.map { "\($0.name), \($0.credential) (\($0.reviewedDate))" }.joined(separator: "; ")
+            text += " Independently reviewed by \(names), who did not develop this edition."
+        }
+        return text + " This is a clinical review, not journal peer review."
+    }
+
+    /// The program's page on the website.
+    var webURL: URL { LibrarySettings.websiteURL.appendingPathComponent("programs/\(slug).html") }
+
+    /// Credit line for "Copy attribution", the same text as the website's.
+    var attribution: String {
+        "\"\(title)\" (version \(version)), ABA Program Library contributors, \(webURL.absoluteString). Licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: [describe what you changed, or write \"none\"]. Run under the supervision of a BCBA."
     }
 
     /// "Listener, Tact"
