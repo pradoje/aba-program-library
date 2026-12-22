@@ -6,7 +6,7 @@ enum AppConfig {
     /// programs only. This plain download is the app's only network request. Nil turns it off.
     static let remoteIndexURL: URL? = LibrarySettings.page("programs.json")
 
-    /// The App Store name, shown in About and the PDF header. The icon label is "ABA Library".
+    /// The App Store name, shown in About and the PDF header. The icon label is "ABA Programs".
     static let appName = "ABA Program Library"
 
     /// Address for questions, corrections and program requests, shown in About. Set to nil to hide
