@@ -63,7 +63,7 @@ This plain download is the app's only network request. The website's privacy pag
 
 App Store Connect answers:
 
-- **Name:** ABA Program Library. The label under the icon is "ABA Library", because iOS cuts longer names off.
+- **Name:** ABA Program Library. The label under the icon is "ABA Library".
 - **Age rating:** medical or treatment information is **frequent**, which gives 16+.
 - **Privacy policy URL:** `https://www.abaprogramlibrary.com/privacy.html`. **Support URL:** `https://www.abaprogramlibrary.com/support.html`.
 - **App Privacy:** data not collected. `PrivacyInfo.xcprivacy` says the same; its one required-reason API is UserDefaults (CA92.1), for saved programs, the report list and display settings.
