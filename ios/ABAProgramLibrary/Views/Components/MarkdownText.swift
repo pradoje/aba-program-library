@@ -86,9 +86,9 @@ struct NumberedRow: View {
         HStack(alignment: .firstTextBaseline, spacing: 10) {
             Text("\(number)")
                 .font(.footnote.weight(.semibold))
-                .foregroundStyle(Color.accentColor)
+                .foregroundStyle(Theme.accent)
                 .frame(width: badge, height: badge)
-                .background(Color.accentColor.opacity(0.12), in: Circle())
+                .background(Theme.accent.opacity(0.12), in: Circle())
                 .accessibilityLabel("Step \(number)")
             MarkdownText(text)
         }

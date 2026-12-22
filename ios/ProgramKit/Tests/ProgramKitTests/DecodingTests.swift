@@ -29,7 +29,7 @@ final class DecodingTests: XCTestCase {
 
     func testKnownProgramFields() throws {
         let index = try ProgramIndexDecoder.decode(TestData.bundledData())
-        // A launch program, so it is in the development bundle (backlog programs never are).
+        // A launch program, so it is in the bundle (backlog programs never are).
         let p = try XCTUnwrap(index.programs.first { $0.id == "prog-requesting-favorite-items-001" })
         XCTAssertEqual(p.domain, .language)
         XCTAssertEqual(p.subsection, "Asking for things")
@@ -37,6 +37,19 @@ final class DecodingTests: XCTestCase {
         XCTAssertEqual(p.assessmentTags.first?.label, "VB-MAPP · Mand · Level 1")
         XCTAssertFalse(p.targets.isEmpty)
         XCTAssertEqual(p.sources.first?.year, "2004")
+    }
+
+    func testReviewDetails() throws {
+        let index = try ProgramIndexDecoder.decode(TestData.bundledData())
+        XCTAssertTrue(index.programs.allSatisfy(\.isReviewed), "drafts must not ship in the app")
+        let p = try XCTUnwrap(index.programs.first { !$0.reviewHistory.isEmpty })
+        XCTAssertTrue(p.reviewExplanation.contains("also maintains this library"))
+        XCTAssertTrue(p.reviewExplanation.contains("No independent second review yet."))
+        let last = try XCTUnwrap(p.reviewHistory.last)
+        XCTAssertEqual(p.followUp(to: last), "Addressed: version \(p.version) was reviewed on \(p.reviewedDate).")
+        XCTAssertEqual(p.webURL.absoluteString, "https://www.abaprogramlibrary.com/programs/\(p.slug).html")
+        XCTAssertTrue(try XCTUnwrap(p.correctionEmail(to: "a@example.org")).absoluteString.hasPrefix("mailto:a@example.org?subject=Correction"))
+        XCTAssertTrue(try XCTUnwrap(index.library.correctionURL(for: p)).absoluteString.contains("/issues/new?template=correction.md&title="))
     }
 
     func testOptionalFieldsAndOldShapes() throws {
@@ -117,7 +130,7 @@ final class DecodingTests: XCTestCase {
         XCTAssertEqual(s.evidenceLine, "Single-case experimental design · 3 participants · 4–8 years · autism")
         XCTAssertEqual(p.studiesCitedLabel, "1 study: 1 single-case, 3 participants")
         XCTAssertEqual(p.studyDesigns, ["single-case"])
-        XCTAssertEqual(ProgramSearch.results(in: [p, old], query: "", design: "single-case").map(\.id), [p.id])
+        XCTAssertEqual(ProgramSearch(programs: [p, old]).search("", design: "single-case").matches.map(\.id), [p.id])
         XCTAssertTrue(ProtocolDocument.html(for: p, exportDate: Date()).contains("Evidence: Single-case experimental design · 3 participants"))
 
         // Round trip keeps participants a number.

@@ -10,6 +10,8 @@ import ProgramKit
 @Observable
 final class ProgramStore {
     private(set) var programs: [Program] = []
+    /// Search over `programs`, with the everyday names from search-terms.yml.
+    private(set) var search = ProgramSearch(programs: [])
     private(set) var contentVersion = ""
     /// BCBA reviewers (from reviewers.yml), for the About screen.
     private(set) var reviewers: [Reviewer] = []
@@ -54,6 +56,7 @@ final class ProgramStore {
 
     private func apply(_ index: ProgramIndex, origin: ProgramIndexOrigin) {
         programs = index.programs
+        search = ProgramSearch(programs: index.programs, terms: index.searchTerms)
         contentVersion = index.contentVersion
         reviewers = index.reviewers
         library = index.library

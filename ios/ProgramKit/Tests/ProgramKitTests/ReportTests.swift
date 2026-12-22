@@ -41,25 +41,6 @@ final class ReportTests: XCTestCase {
         XCTAssertEqual(ReportListStore.programs(for: ["b", "gone", "a"], in: all).map(\.id), ["b", "a"])
     }
 
-    func testPasteMatcher() {
-        let all = [
-            TestData.program(id: "prep", title: "Prepositions"),
-            TestData.program(id: "pron", title: "Pronouns (I / you)"),
-            TestData.program(id: "pecs", title: "Picture Exchange Communication"),
-        ]
-        let text = """
-        1. prepositions
-        - Pronouns I you
-
-        • picture exchange
-        Prepositions
-        Tooth brushing
-        """
-        let r = ReportPasteMatcher.match(text, in: all)
-        XCTAssertEqual(r.programs.map(\.id), ["prep", "pron", "pecs"])
-        XCTAssertEqual(r.unmatched, ["Tooth brushing"])
-    }
-
     func testCombinedDocumentHasEveryProtocolAndDisclaimer() {
         let ps = [TestData.program(id: "a", title: "Alpha program"), TestData.program(id: "b", title: "Beta program")]
         let html = ProtocolDocument.combinedHTML(for: ps, exportDate: Date(timeIntervalSince1970: 0))

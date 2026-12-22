@@ -78,3 +78,10 @@ test("pages load the stylesheet and scripts by content fingerprint, so an old ca
     }
   }
 });
+
+test("App support page and the app's privacy section are published for the App Store listing", () => {
+  const read = built();
+  assert.match(read("support.html"), /href="mailto:abaprogramlibrary@gmail\.com/);
+  assert.match(read("support.html"), /not medical advice/);
+  assert.match(read("privacy.html"), /The app collects no personal information/);
+});

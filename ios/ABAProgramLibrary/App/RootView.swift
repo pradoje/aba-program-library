@@ -53,23 +53,23 @@ struct TabRootView: View {
     var body: some View {
         TabView(selection: $section) {
             SearchView()
-                .tint(Color.accentColor)
+                .tint(Theme.accent)
                 .tabItem { Label(AppSection.search.title, systemImage: AppSection.search.systemImage) }
                 .tag(AppSection.search)
             BrowseView()
-                .tint(Color.accentColor)
+                .tint(Theme.accent)
                 .tabItem { Label(AppSection.browse.title, systemImage: AppSection.browse.systemImage) }
                 .tag(AppSection.browse)
             SavedView()
-                .tint(Color.accentColor)
+                .tint(Theme.accent)
                 .tabItem { Label(AppSection.saved.title, systemImage: AppSection.saved.systemImage) }
                 .tag(AppSection.saved)
             ReportView()
-                .tint(Color.accentColor)
+                .tint(Theme.accent)
                 .tabItem { Label(AppSection.report.title, systemImage: AppSection.report.systemImage) }
                 .tag(AppSection.report)
             AboutView()
-                .tint(Color.accentColor)
+                .tint(Theme.accent)
                 .tabItem { Label(AppSection.about.title, systemImage: AppSection.about.systemImage) }
                 .tag(AppSection.about)
         }

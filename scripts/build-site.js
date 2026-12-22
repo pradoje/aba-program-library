@@ -1086,6 +1086,15 @@ function privacyPage() {
     "**Links to studies** go to publishers and PubMed, which have their own privacy policies.",
   ])}</div>
 
+<h2 class="group-header">The iPhone and iPad app</h2>
+<div class="grouped-card">${bulletList([
+    "**The app collects no personal information.** It has no accounts, no ads, no analytics and no tracking.",
+    "**What stays on your device.** Your saved programs, your report list and your display settings are stored by the app on your device only and are never sent to us. If you back up your device, they are part of that backup. Deleting the app removes them from the device. Text you paste into \"Paste a list\" is not stored.",
+    "**Program updates.** When it opens, the app downloads the current program list from this website. The request says nothing about you or how you use the app; Vercel handles it like any visit to this site (see Hosting above).",
+    "**PDFs and sharing.** Protocols are turned into PDFs on your device and go only where you send them.",
+    "**Email and links.** If you email us or open a link from the app, the points above about email, GitHub and links to studies apply.",
+  ])}</div>
+
 <h2 class="group-header">Terms of use</h2>
 <div class="grouped-card">${bulletList([
     "**An educational resource for professionals.** The programs are general teaching protocols drawn from published research. They are not an individual treatment plan, a diagnosis or medical advice.",
@@ -1100,6 +1109,37 @@ ${contact ? `<p class="fine">${contact}</p>` : ""}</div>`;
     description: "How the ABA Program Library handles your data, and the terms for using it.",
     path: "privacy.html",
     largeTitle: "Privacy and terms",
+    kind: "license",
+    body,
+  });
+}
+
+/// Help for the iPhone and iPad app. The App Store listing and the app's About screen link here;
+/// it isn't in the site's own navigation or sitemap while the app isn't on the App Store.
+function supportPage() {
+  const email = CONTACT_EMAIL ? `[${CONTACT_EMAIL}](${mailto(CONTACT_EMAIL, "App support")})` : "";
+  const body = `
+<h2 class="group-header">Get help</h2>
+<div class="grouped-card">${bulletList([
+    ...(email ? [`**Questions or problems with the app:** write to ${email}. Say whether you use an iPhone or iPad, and which iOS or iPadOS version.`] : []),
+    "**A mistake in a protocol or a source:** open the program and use **Report a problem**. A BCBA reviews every correction.",
+    "**A program that isn't in the library:** [request it](request.html).",
+    "Please never include anything that could identify a client.",
+  ])}</div>
+
+<h2 class="group-header">Common questions</h2>
+<div class="grouped-card">${bulletList([
+    "**Does the app need an internet connection?** No. The programs are stored on your device. When you're online, the app checks for new and updated programs.",
+    "**Where are my saved programs and report list?** On your device only. We never receive them.",
+    "**Can I print a protocol?** Yes. Open a program or your report, tap the share button, then print or save the PDF.",
+    "**Who writes the programs?** Each protocol is an original summary of published research, reviewed by a BCBA before it is published. See [How programs are made](how-programs-are-made.html).",
+  ])}</div>
+<p class="group-footer">Run every program under the supervision of a BCBA. The app is an educational reference, not medical advice. See <a href="privacy.html">Privacy and terms</a>.</p>`;
+  return page({
+    title: `${SITE_NAME} · App support`,
+    description: "Help with the ABA Program Library app for iPhone and iPad.",
+    path: "support.html",
+    largeTitle: "App support",
     kind: "license",
     body,
   });
@@ -1308,6 +1348,7 @@ writeFileSync(join(OUT, "report.html"), reportPage(programs, contentVersion));
 writeFileSync(join(OUT, "about.html"), aboutPage(programs, contentVersion));
 writeFileSync(join(OUT, "request.html"), requestPage());
 writeFileSync(join(OUT, "privacy.html"), privacyPage());
+writeFileSync(join(OUT, "support.html"), supportPage());
 writeFileSync(join(OUT, "how-programs-are-made.html"), methodsPage(programs));
 writeFileSync(join(OUT, "contribute.html"), contributePage());
 writeFileSync(join(OUT, "license-content.html"), licensePage("LICENSE-CONTENT", "Content licence (CC BY 4.0)", "license-content.html", attributionHelper()));
@@ -1315,7 +1356,7 @@ writeFileSync(join(OUT, "license-code.html"), licensePage("LICENSE", "Code licen
 for (const p of programs) writeFileSync(join(OUT, "programs", `${p.slug}.html`), programPage(p));
 writeFileSync(
   join(OUT, "programs.json"),
-  JSON.stringify({ formatVersion: 1, contentVersion, reviewers: REVIEWERS, library: libraryIndexBlock(ROOT, LIBRARY), programs: indexPrograms }, null, 2) + "\n"
+  JSON.stringify({ formatVersion: 1, contentVersion, reviewers: REVIEWERS, library: libraryIndexBlock(ROOT, LIBRARY), searchTerms: searchData(programs, SEARCH_TERMS).terms, programs: indexPrograms }, null, 2) + "\n"
 );
 writeFileSync(
   join(OUT, "404.html"),
