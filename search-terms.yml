@@ -39,8 +39,12 @@ terms:
     note: “LR” here means listener responding. These programs teach responding to what someone says.
   - terms: [tact, tacting, tacts, labeling, labelling, expressive labeling, expressive ID, naming]
     programs: [naming-objects-and-pictures]
-    related: [naming-actions, naming-body-parts, naming-colors-and-shapes, naming-parts-and-features, describing-words-adjectives]
+    related: [naming-actions, naming-body-parts, naming-colors-and-shapes, naming-parts-and-features, describing-words-adjectives, naming-categories, naming-sounds, telling-how-they-feel, describing-pictures, prepositions]
     note: These programs each teach naming (tacting) one kind of thing.
+  - terms: [preposition, prepositions, place words, spatial relations, spatial concepts]
+    programs: [prepositions]
+  - terms: [pain, hurt, pain reporting, private events, body sensations]
+    programs: [telling-how-they-feel]
   - terms: [intraverbal, intraverbals, WH questions, wh-questions]
     programs: [answering-wh-questions]
     related: [back-and-forth-conversation, yes-and-no, asking-for-clarification]
