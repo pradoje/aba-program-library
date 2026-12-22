@@ -137,16 +137,19 @@ sources:
   evidenceNote: "Practice counts are from Table 2 of the full text on PMC. A correction was published in 2023 (J Autism Dev Disord 53(1):514)."
   summary: "A systematic review of autism intervention research published from 1990 to 2017 (972 articles in total, most of them single-case studies with preschool and elementary-aged children). It names 28 teaching practices with enough evidence to count as evidence-based, among them prompting (140 articles), reinforcement (106), video modeling (97), naturalistic intervention (75), social skills training (74), visual supports (65), parent-implemented intervention (55), peer-based instruction (44), discrete trial training (38), time delay (31), modeling (28) and task analysis (13). Cited for the teaching methods this program is built from, not as a test of this exact protocol."
 release: launch
-status: reviewed
-reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-19
-reviewedContentHash: "e966d01047e6b770"
+status: draft
+reviewedBy: pending
+reviewedDate: pending
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-17"
   note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
-version: "0.2"
+- version: "0.2"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-19"
+  note: "Covers version 0.2 only. Version 0.3 adds what happens after teaching stops (essential-care follow-up to the new assent wording)."
+version: "0.3"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -201,6 +204,7 @@ Fade physical help from the hands to the wrist, elbow and shoulder. Fade the pho
 {{default:assent-core}}
 - Practice stays private, and help with any step the learner asks for is always given (see Teaching procedure step 2).
 - If the learner cries, runs off or is hurt, stop practice and help them get dressed the quickest comfortable way (see Error correction).
+- If the learner declines to return but needs to be dressed (for example, to leave the house), an adult helps them dress the quickest comfortable way, with no teaching or prompts. Practice picks up another time.
 
 ## Reinforcement
 
@@ -254,6 +258,7 @@ The learner puts on their pants, shirt, socks, shoes and jacket on their own, th
 
 {{default:stop-core-simplified}}
 - Asking for help with a step is always OK. Give the help.
+- If they say no but need to get dressed, help them dress the quickest comfortable way, with no teaching.
 - Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards

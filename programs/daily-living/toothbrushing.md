@@ -120,10 +120,9 @@ sources:
   population: "not applicable (guidance page, not a study)"
   summary: "Public-health advice: brush twice a day for about 2 minutes with fluoride toothpaste (a smear under 3, a pea-sized amount from 3 to 6), and from age 3 spit out after brushing without rinsing so the fluoride keeps working. Cited for those points; a learner's dentist may advise differently."
 release: launch
-status: reviewed
-reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-19
-reviewedContentHash: "2f80eee887de7259"
+status: draft
+reviewedBy: pending
+reviewedDate: pending
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
@@ -133,7 +132,11 @@ reviewHistory:
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-19"
   note: "Covers version 0.2 only. Version 0.3 applies accepted proposals from the December 19, 2026 review packet (toothbrushing-criteria-alternatives)."
-version: "0.3"
+- version: "0.3"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-19"
+  note: "Covers version 0.3 only. Version 0.4 adds what happens after teaching stops (essential-care follow-up to the new assent wording)."
+version: "0.4"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -185,6 +188,7 @@ Start each new step at "no help". As the learner learns, fewer prompt levels are
 
 {{default:assent-core}}
 - Stop any step that causes gagging, crying or pushing the brush away, give a short break, and tell the BCBA (see Error correction).
+- Ending the teaching activity does not end tooth care. If the learner declines, a caregiver brushes for them later in the day only if the learner accepts it (for example, at a calmer time or with a preferred toothpaste), with no teaching or prompts. The family and BCBA agree in advance on what happens if brushing is refused for more than a day.
 
 ## Reinforcement
 
@@ -242,6 +246,7 @@ The steps: water on, wet brush, cap off, toothpaste on, cap on, brush outsides, 
 
 {{default:stop-core-simplified}}
 - If they gag, cry or push the brush away, stop that step and give a short break.
+- If they say no, stop teaching. Teeth still need brushing: a parent can brush for them later, if they allow it, with no teaching.
 - Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards

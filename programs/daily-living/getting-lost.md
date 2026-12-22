@@ -86,10 +86,9 @@ sources:
   evidenceNote: "Summary from the published abstract; full text not read."
   summary: "A review of research on teaching safety skills (such as crossing the street, fire safety and responding to strangers) to people with developmental disabilities. Across many skills, people and settings, prompting, reinforcement and role-play were generally effective teaching methods, but how well skills carried over to real situations varied from study to study. Cited for the overall body of safety-skills research, not as a test of this exact protocol."
 release: launch
-status: reviewed
-reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-19
-reviewedContentHash: "ed5a5b5dba75eb27"
+status: draft
+reviewedBy: pending
+reviewedDate: pending
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
@@ -99,7 +98,11 @@ reviewHistory:
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-19"
   note: "Covers version 0.2 only. Version 0.3 applies accepted proposals from the December 19, 2026 review packet (getting-lost-scoring-consistency, getting-lost-summary-planned-role-play)."
-version: "0.3"
+- version: "0.3"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-19"
+  note: "Covers version 0.3 only. Version 0.4 adds what happens after teaching stops (essential-care follow-up to the new assent wording)."
+version: "0.4"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -149,6 +152,7 @@ If the learner gets separated from their caregiver in a store or other public pl
 
 {{default:assent-core}}
 - If the learner seems upset at any point, the caregiver comes back right away and practice ends for the day (see Error correction).
+- Ending a role-play always means the caregiver reunites with the learner right away and the outing goes on as normal. Never leave the learner waiting in order to finish a trial.
 
 ## Reinforcement
 
@@ -200,6 +204,7 @@ If the learner can't find their parent in a store, they call out "Mom!" or "Dad!
 
 {{default:stop-core-simplified}}
 - If they seem upset or head for an exit or the parking lot, the parent comes back right away and practice stops.
+- When practice stops, the parent comes back right away. Never leave them waiting.
 - Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards
