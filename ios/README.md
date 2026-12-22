@@ -6,7 +6,7 @@ SwiftUI iPhone and iPad app for the ABA Program Library. iOS and iPadOS 17+, bui
 
 1. Open `ios/ABAProgramLibrary.xcodeproj` in Xcode.
 2. Pick an iPhone or iPad simulator and press Run (⌘R). The simulator needs no signing.
-3. To run on your own iPhone: select the **ABAProgramLibrary** target, then **Signing & Capabilities**, choose your Team, and change the bundle identifier (`org.abaprogramlibrary.app` is a placeholder) to one you own.
+3. To run on your own iPhone: select the **ABAProgramLibrary** target, then **Signing & Capabilities**, choose your Team, and change the bundle identifier to one you own (`com.abaprogramlibrary.app` belongs to the App Store app).
 
 Run the logic tests with `swift test` in `ios/ProgramKit`, or open the ProgramKit scheme in Xcode and press ⌘U. GitHub Actions runs them on every pull request that touches `ios/` or `programs/`.
 
@@ -54,7 +54,7 @@ This plain download is the app's only network request. The website's privacy pag
 
 ## App Store release
 
-1. Set the permanent bundle identifier and your Team in **Signing & Capabilities** (never commit the Team ID). The identifier can't change after the first upload.
+1. Choose your Team in **Signing & Capabilities** (never commit the Team ID). The bundle identifier, `com.abaprogramlibrary.app`, can't change after the first upload.
 2. Raise `MARKETING_VERSION` for a new version, and `CURRENT_PROJECT_VERSION` for every upload.
 3. Run `npm run check:index:ios`, `npm test` and `swift test` (in `ios/ProgramKit`).
 4. Check the largest Dynamic Type size, VoiceOver and dark mode on Search, a program, Sources, Report, About and the PDF sheet, on iPhone and iPad.
@@ -63,6 +63,8 @@ This plain download is the app's only network request. The website's privacy pag
 
 App Store Connect answers:
 
+- **Name:** ABA Program Library. The label under the icon is "ABA Library", because iOS cuts longer names off.
+- **Age rating:** medical or treatment information is **frequent**, which gives 16+.
 - **Privacy policy URL:** `https://www.abaprogramlibrary.com/privacy.html`. **Support URL:** `https://www.abaprogramlibrary.com/support.html`.
 - **App Privacy:** data not collected. `PrivacyInfo.xcprivacy` says the same; its one required-reason API is UserDefaults (CA92.1), for saved programs, the report list and display settings.
 - **Encryption:** none beyond the system's (`ITSAppUsesNonExemptEncryption` is `NO`).

@@ -15,7 +15,7 @@ struct SplitRootView: View {
                 Label(item.title, systemImage: item.systemImage)
                     .tag(item)
             }
-            .navigationTitle("ABA Programs")
+            .navigationTitle("ABA Library")
         } content: {
             Group {
                 switch section {
