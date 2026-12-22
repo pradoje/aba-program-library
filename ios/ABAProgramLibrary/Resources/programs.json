@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": "41ff4e4696c1",
+  "contentVersion": "6ec5c9a53fca",
   "reviewers": [
     {
       "name": "Juan Prado",
@@ -163,6 +163,8 @@
       "related": [
         "finding-items",
         "following-one-step-directions",
+        "finding-by-color-size-and-description",
+        "finding-by-function-parts-or-group",
         "naming-actions",
         "naming-body-parts"
       ],
@@ -188,9 +190,41 @@
         "naming-body-parts",
         "naming-colors-and-shapes",
         "naming-parts-and-features",
-        "describing-words-adjectives"
+        "describing-words-adjectives",
+        "naming-categories",
+        "naming-sounds",
+        "describing-pictures"
       ],
       "note": "These programs each teach naming (tacting) one kind of thing.",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "LRFFC",
+        "listener responding by feature function and class",
+        "RFFC",
+        "feature function class",
+        "receptive by function feature class"
+      ],
+      "programs": [
+        "finding-by-function-parts-or-group"
+      ],
+      "related": [],
+      "note": "",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "receptive colors",
+        "receptive shapes",
+        "receptive adjectives",
+        "receptive attributes"
+      ],
+      "programs": [
+        "finding-by-color-size-and-description"
+      ],
+      "related": [],
+      "note": "",
       "planned": ""
     },
     {
@@ -1497,6 +1531,187 @@
       "evidenceSummary": "2 single-case studies (6 participants) · 1 systematic review"
     },
     {
+      "id": "prog-describing-pictures-001",
+      "title": "Describing Pictures and Scenes",
+      "slug": "describing-pictures",
+      "domain": "Language",
+      "subsection": "Naming things",
+      "skillType": [
+        "Tact"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Tact",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to describe what is happening in a picture or scene with a short phrase (\"dog eating\", \"girl jumping\"), building toward longer descriptions.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Names common objects, people and animals (see Naming Objects and Pictures)",
+        "Names some actions (see Naming Actions)",
+        "Copies 2–3 word phrases"
+      ],
+      "materials": [
+        "Pictures, photos or short videos showing one person or animal doing one action",
+        "Toy figures that can act out actions",
+        "A 3 × 3 grid of who and action, planned by the BCBA",
+        "Later, busier scenes and picture books",
+        "Preferred items for reinforcement",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "Set by the supervising BCBA for each learner, on content (the right who and action, in any words). Taught descriptions: 100% unprompted in 2 consecutive blocks of 10 (Matos et al., 2022) or at least 8 of 9 in 2 consecutive 9-trial sessions (Frampton et al., 2016). Then a count the BCBA sets on untaught combinations and on new pictures.",
+      "targets": [
+        "Who + action (\"boy running\")",
+        "Who + action + object (\"girl eating apple\")",
+        "Two or more things happening in one scene"
+      ],
+      "sources": [
+        {
+          "authors": "Matos, D. C. de, Costa, J. R. R., Aroucha, J. C. C., & Matos, P. G. S. de",
+          "year": "2022",
+          "title": "Ensino de sentenças com função de tato em crianças com Transtorno do Espectro Autista [Teaching sentences with tact function to children with autism spectrum disorder]",
+          "journal": "Acta Comportamentalia",
+          "volume": "30",
+          "issue": "3",
+          "pages": "401–422",
+          "url": "https://www.redalyc.org/articulo.oa?id=274572812002",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 4,
+          "ages": "5 to 10 years",
+          "population": "autism",
+          "evidenceNote": "Multiple-baseline design across sets of pictures. Published in Portuguese; no DOI was found.",
+          "summary": "Four boys with autism learned to describe pictures in a full sentence when asked to tell something about them. They first read or repeated a whole sentence, which was then shortened word by word from the end until they said it alone. Three learned all 15 pictures and still had them a month later; one finished only the first set. Their sentences never varied from the script, and new pictures were not tested, so the authors suggest teaching several sentences per picture."
+        },
+        {
+          "authors": "Frampton, S. E., Wymer, S. C., Hansen, B., & Shillingsburg, M. A.",
+          "year": "2016",
+          "title": "The use of matrix training to promote generative language with children with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "49",
+          "issue": "4",
+          "pages": "869–883",
+          "doi": "10.1002/jaba.340",
+          "pmid": "27469337",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27469337/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 5,
+          "ages": "not confirmed from the full text",
+          "population": "autism",
+          "evidenceNote": "Multiple-probe design across participants (from the published abstract).",
+          "summary": "Five children with autism who already named some animals and actions separately learned to describe what an animal figure was doing (\"bear drinking\") when the adult acted it out and asked \"What's happening?\". Only the 3 combinations on the diagonal of a 3 × 3 grid were taught, with a 2-s wait, a spoken model, a check trial and a later re-check after errors. Four children then described the untaught combinations, including in a second grid; one child needed more grids."
+        },
+        {
+          "authors": "Jimenez-Gomez, C., Rajagopal, S., Nastri, R., & Chong, I. M.",
+          "year": "2019",
+          "title": "Matrix training for expanding the communication of toddlers and preschoolers with autism spectrum disorder",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "12",
+          "issue": "2",
+          "pages": "375–386",
+          "doi": "10.1007/s40617-019-00346-5",
+          "pmid": "31976242",
+          "pmcid": "PMC6745588",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31976242/",
+          "role": "Replication",
+          "design": "single-case experimental design",
+          "participants": 3,
+          "ages": "toddlers and preschoolers (exact ages not confirmed from the full text)",
+          "population": "autism",
+          "evidenceNote": "Single-case design; the specific design was not confirmed from the full text.",
+          "summary": "Three young boys with autism learned new play actions with toys they could already name, both to say them (\"baby walking\" when asked \"What is it doing?\") and to act them out on request (\"Show me baby walking\"). A 6 × 6 grid of toys and actions was used, teaching only the diagonal. Prompts were faded from 0 s to 2, 3 and 5 s. All three learned the taught pairs and used some untaught pairs, and later grids needed less teaching."
+        },
+        {
+          "authors": "Kohler, K. T., & Malott, R. W.",
+          "year": "2014",
+          "title": "Matrix training and verbal generativity in children with autism",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "30",
+          "issue": "2",
+          "pages": "170–177",
+          "doi": "10.1007/s40616-014-0016-9",
+          "pmid": "27429896",
+          "pmcid": "PMC4883525",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27429896/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 2,
+          "ages": "5 years",
+          "population": "autism",
+          "evidenceNote": "Multiple-probe design across responses; the authors describe the experimental control as weak. A 2015 correction only added the missing abstract.",
+          "summary": "Two five-year-olds with autism learned to describe short videos of familiar people with who + action + object sentences (\"Hunter kicks ball\"). Only some sentences in each grid were taught first. After direct teaching of 14 sentences for one child and 78 for the other, both could say all 162, and most were kept 3 and 8 months later. Neither child was seen using the sentences on their own outside sessions."
+        },
+        {
+          "authors": "Simeone, P. J., Schlosser, R. W., Frampton, S. E., Shane, H. C., & Wendt, O.",
+          "year": "2023",
+          "title": "Miniature linguistic systems for individuals with autism spectrum disorder: A systematic review and meta-analysis",
+          "journal": "Journal of Speech, Language, and Hearing Research",
+          "volume": "66",
+          "issue": "5",
+          "pages": "1802–1825",
+          "doi": "10.1044/2023_JSLHR-22-00353",
+          "pmid": "37040739",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37040739/",
+          "role": "Review",
+          "design": "systematic review or meta-analysis",
+          "participants": "not applicable",
+          "ages": "not applicable",
+          "population": "26 studies with 65 participants with autism",
+          "evidenceNote": "Summary and evidence details from the published abstract; the full text was not read.",
+          "summary": "A review of 26 studies (65 participants with autism) that taught some word combinations and tested the rest, the approach often called matrix training. Effects were high for learning the taught combinations, for using untaught ones and for keeping them over time, and 18 studies met quality standards with or without reservations. Summary from the published abstract. Cited for the overall body of research, not as a test of this exact protocol."
+        },
+        {
+          "authors": "Bak, M. S., Dueñas, A. D., Avendaño, S. M., Graham, A. C., & Stanley, T.",
+          "year": "2021",
+          "title": "Tact instruction for children with autism spectrum disorder: A review",
+          "journal": "Autism & Developmental Language Impairments",
+          "volume": "6",
+          "pages": "2396941521999010",
+          "doi": "10.1177/2396941521999010",
+          "pmid": "36381533",
+          "pmcid": "PMC9620673",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36381533/",
+          "role": "Review",
+          "design": "systematic review or meta-analysis",
+          "participants": "not applicable",
+          "ages": "not applicable",
+          "population": "51 tact-teaching studies (2000–2019) with 215 children with autism",
+          "summary": "A review of 51 studies (2000–2019, 215 children with autism) that taught children to name things they see, hear or feel. Of the studies whose data allowed an effect size, 87% showed a high or excellent effect. Few studies planned for generalization; the authors recommend teaching with many examples and everyday objects, and mixing structured and natural teaching. Cited for the overall body of naming research, not as a test of this exact protocol."
+        }
+      ],
+      "contributors": [],
+      "release": "launch",
+      "status": "reviewed",
+      "reviewedBy": "Juan Prado, BCBA",
+      "reviewedDate": "2026-12-22",
+      "version": "0.1",
+      "goal": "The learner will describe pictures, scenes and live events with phrases that name who is there and what they are doing, including scenes they were never taught.\n\n**How this fits the research.** Teaching learners to describe pictures, starting with short who + action phrases and building to sentences, is common practice in ABA language programs, and teaching only some combinations in a grid (matrix training) is a common way to get untaught ones. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 4 small single-case studies with 14 participants in total (children with autism). Only one of them taught describing still pictures; the others used toys or short videos. None taught busy scenes. A review of 26 matrix-training studies with 65 participants with autism (Simeone et al., 2023) found high effects for taught and untaught combinations, and a review of 51 tact-teaching studies with 215 children with autism (Bak et al., 2021) found high or excellent effects for most naming procedures.",
+      "whenNotToUse": "- The learner does not yet name the people, animals and actions used (start with Naming Objects and Pictures and Naming Actions).\n- The learner does not yet copy 2–3 word phrases (start with Repeating Words and Phrases).\n- The picture shows something that upsets the learner, or a private moment of someone who has not agreed to its use.",
+      "teachingProcedure": "1. **Start with who + action.** Choose 3 people or animals and 3 actions the learner already names separately.\n2. **Set up a 3 × 3 grid** (who × action). Teach only the diagonal; the other cells are tests (Frampton et al., 2016; Jimenez-Gomez et al., 2019).\n3. **Ask \"What's happening?\"** while showing the picture, a short video, or a toy acting it out.\n4. **Score meaning, not the modeled words**. The description is correct when it names the right who and the right action in any accurate words, by speech, sign or device. \"Puppy having water\" is as right as \"dog drinking\". Record two things: content (who, action, and object when taught) and form (the word order or grammar the BCBA is targeting).\n5. **Test the untaught cells** without prompts. If they are not yet correct, teach another diagonal; later grids usually need less teaching (Jimenez-Gomez et al., 2019).\n6. **Add the object** (\"girl eating apple\") once 2-word descriptions are steady. Plan a who × action × object grid, teach a few sentences and test the rest (Kohler & Malott, 2014). Learners differ a lot: one child in that study needed 14 taught sentences and the other 78.\n7. **Teach more than one way to describe each picture.** With only one script per picture, the children in Matos et al. (2022) never varied their sentences. Model a different accurate sentence on different days.\n8. **Move to busier pictures and books**. Go from one clear action to scenes with several. Let the learner pick what to describe, then ask \"What else?\" once. Count each accurate description.",
+      "promptingStrategy": "Pick one and stay with it for a set of pictures:\n- **Wait, then model:** wait 2 s, then say the full phrase (Frampton et al., 2016).\n- **Growing delay:** model at 0 s, then after 2, 3 and 5 s (Jimenez-Gomez et al., 2019).\n- **Fading script, for sentences:** the learner reads or repeats the whole sentence. Then drop words from the end, a step at a time, until the picture alone is enough (Matos et al., 2022). Allow 5 s to answer.",
+      "errorCorrection": "Use this only when the content is wrong or missing (step 4). Frampton et al. (2016):\n- Model the phrase and have the learner repeat it.\n- Ask again without the model.\n- Ask again later in the session.\n\nWith a fading script, show or say the missing words again (Matos et al., 2022).",
+      "assentAndStopping": "- Watch for signs the learner does not want to go on: saying or signing \"no\" or \"stop\", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness.\n- When you see one, pause. Acknowledge it (\"OK, you want a break\"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach.\n- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response.\n- If the learner declines to return after a break, end this teaching activity without requiring another response. Acknowledge their communication, support the transition, and document what happened. If the learner independently chooses to return, offer an easy or preferred activity.\n- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness.\n- Let the learner choose between pictures when possible, and skip any picture they push away or turn from.",
+      "reinforcement": "- Unprompted descriptions: praise and a preferred item. Prompted descriptions: praise only.\n- Answer what the learner said as in a conversation (\"Yes, she is jumping so high!\"), so describing leads to talking together.",
+      "generalization": "- Untaught combinations, new grids and new pictures of the same actions\n- Books, photos of the learner's own day and live play. Plan for these: the children in Kohler and Malott (2014) did not use their sentences outside sessions on their own\n- Commenting without a question, for example pausing over a page and waiting\n- Maintenance probes after mastery, at intervals the BCBA sets for each learner (for example, 2, 4 and 8 weeks; for longer routines, 1, 3 and 6 months)",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner describes what's happening in pictures and scenes: who is there and what they are doing (\"boy running\").\n\n### Get ready\n\n- Pictures, photos, short videos or toys showing one person or animal doing one thing\n- Your BCBA's grid of 3 people or animals and 3 actions (which ones to teach, which ones to test)\n- Preferred items, data sheet\n\n### Steps\n\n1. Show the picture. Ask \"What's happening?\"\n2. Wait 2 seconds, or the time your BCBA set.\n3. If they name the right who and the right action in any words (\"dog sleeping\" or \"puppy taking a nap\"), praise and reward.\n4. If not, say the phrase for them to copy.\n5. Teach only the combinations your BCBA marked. Test the others without help.\n6. When 2-word phrases are steady, add the object (\"girl eating apple\").\n7. Say it in different ways on different days, so they learn more than one sentence for a picture.\n8. Later, use books and busier pictures. Let them pick what to talk about, then ask \"What else?\" once.\n9. For each answer, write two things: was the meaning right, and was the grammar the way your BCBA asked.\n\n### If they get it wrong or don't respond\n\n1. Only if the meaning is wrong or missing: say the phrase and have them repeat it.\n2. Ask again with no help.\n3. Ask that picture again later in the session.\n\n### When to stop and tell your BCBA\n\n- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.\n- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their AAC to get them to answer.\n- If they say no to coming back after a break, stop this activity. Don't ask for one more try. Tell them you heard them, help them move to the next thing, and write down what happened. If they choose to come back on their own, start with something easy or something they like.\n- Skip any picture that upsets them, and tell your BCBA which one.\n- Tell your BCBA if they say the same sentence for every picture.\n\n### Rewards\n\n- On their own: praise plus a preferred item, and talk about what they said\n- With help: praise only\n\n### When it's learned\n\nYour BCBA sets the exact rule and tells you which count to use. Tell your BCBA when the taught pictures are right without help for 2 blocks in a row, and how many untaught and new pictures are right.",
+      "reviewer": {
+        "name": "Juan Prado",
+        "credential": "BCBA",
+        "certifyingBody": "BACB",
+        "certificationNumber": "1-20-42600",
+        "maintainer": true
+      },
+      "evidenceSummary": "4 single-case studies (14 participants) · 2 systematic reviews"
+    },
+    {
       "id": "prog-describing-words-adjectives-001",
       "title": "Describing Words (Adjectives)",
       "slug": "describing-words-adjectives",
@@ -1655,6 +1870,353 @@
         "maintainer": true
       },
       "evidenceSummary": "3 single-case studies (9 participants) · 2 systematic reviews"
+    },
+    {
+      "id": "prog-finding-by-color-size-and-description-001",
+      "title": "Finding by Color, Size and Description",
+      "slug": "finding-by-color-size-and-description",
+      "domain": "Language",
+      "subsection": "Understanding & following directions",
+      "skillType": [
+        "Listener"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Listener Responding",
+          "level": "2-3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Receptive"
+        }
+      ],
+      "summary": "Teaches the learner to find an item by its color, shape, size or a describing word (\"the red one\", \"the big ball\", \"the wet sock\", \"the empty cup\").",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Finds many items by name (see Finding Items)",
+        "Matches by color and shape (see Matching)"
+      ],
+      "materials": [
+        "Sets of items that are the same except for one feature (same cup in 3 colors; big and little ball; full and empty cup)",
+        "Pre-planned layouts that move the target's position",
+        "New items with the same features, for testing",
+        "Preferred items chosen by a recent preference assessment",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "Set by the supervising BCBA for each learner. At least 13 of 15 correct without help for 3 blocks in a row on a set of 3 (the rule Bao et al., 2017, used for other features), then correct with new items that share the feature.",
+      "targets": [
+        "Colors and shapes",
+        "Size (big, little, long, short)",
+        "Describing words (wet, dry, full, empty, broken, clean, dirty, open, closed)"
+      ],
+      "sources": [
+        {
+          "authors": "Bao, S., Sweatt, K. T., Lechago, S. A., & Antal, S.",
+          "year": "2017",
+          "title": "The effects of receptive and expressive instructional sequences on varied conditional discriminations",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "50",
+          "issue": "4",
+          "pages": "775–788",
+          "doi": "10.1002/jaba.404",
+          "pmid": "28833111",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28833111/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 3,
+          "ages": "not confirmed from the full text",
+          "population": "autism",
+          "evidenceNote": "Alternating-treatments design. Taught features, functions and groups, not color, size or describing words.",
+          "summary": "Three children with autism learned features (\"Point to the one that has wings\"), functions (\"Point to the one that you read\") or groups (\"Point to the one that is transportation\") of pictures they could already name, in 15-trial blocks with 3 pictures. Teaching the child to say the answer first, and then checking whether they could point to it, was fastest for all three. Pointing usually came without extra teaching (11 of 12 sets). Teaching pointing first rarely produced saying it without extra teaching."
+        },
+        {
+          "authors": "Frampton, S. E., Thompson, T. M., Bartlett, B. L., Hansen, B., & Shillingsburg, M. A.",
+          "year": "2019",
+          "title": "The use of matrix training to teach color-shape tacts to children with autism",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "12",
+          "issue": "2",
+          "pages": "320–330",
+          "doi": "10.1007/s40617-018-00288-4",
+          "pmid": "31976237",
+          "pmcid": "PMC6745564",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31976237/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 6,
+          "ages": "4 to 5 years",
+          "population": "autism",
+          "evidenceNote": "Nonconcurrent multiple-baseline design across participants.",
+          "summary": "Six children with autism who knew colors and shapes separately were taught only 3 color-shape combinations (the diagonal of a 3 × 3 grid), shown on cards with \"What is it?\". Training took about 4 sessions. Three children then named all untaught combinations in that grid and in two new grids; the other three needed a few booster sessions on the same 3 cards before they did."
+        },
+        {
+          "authors": "Bergmann, S., Turner, M., Kodak, T., Grow, L. L., Meyerhofer, C., Niland, H. S., & Edmonds, K.",
+          "year": "2021",
+          "title": "Replicating stimulus-presentation orders in discrimination training",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "54",
+          "issue": "2",
+          "pages": "793–812",
+          "doi": "10.1002/jaba.797",
+          "pmid": "33205475",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33205475/",
+          "role": "Replication",
+          "design": "single-case experimental design",
+          "participants": 7,
+          "ages": "2 to 15 years",
+          "population": "autism (one child was not yet formally diagnosed)",
+          "evidenceNote": "Adapted alternating-treatments design. Two of the 7 children took part in both experiments. Taught picture names, not color, size or describing words.",
+          "summary": "Compared saying the instruction before showing 3 pictures with showing the pictures first. Both orders worked in 7 of 8 comparisons in the first experiment and all 6 in the second. In the second, saying the instruction only once, before the pictures, took more sessions every time than showing the pictures first or repeating the instruction while they were in view."
+        },
+        {
+          "authors": "Hume, K., Steinbrenner, J. R., Odom, S. L., Morin, K. L., Nowell, S. W., Tomaszewski, B., Szendrey, S., McIntyre, N. S., Yücesoy-Özkan, S., & Savage, M. N.",
+          "year": "2021",
+          "title": "Evidence-based practices for children, youth, and young adults with autism: Third generation review",
+          "journal": "Journal of Autism and Developmental Disorders",
+          "volume": "51",
+          "issue": "11",
+          "pages": "4013–4032",
+          "doi": "10.1007/s10803-020-04844-2",
+          "pmid": "33449225",
+          "pmcid": "PMC8510990",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33449225/",
+          "role": "Review",
+          "design": "systematic review or meta-analysis",
+          "participants": "not applicable",
+          "ages": "not applicable",
+          "population": "972 intervention articles (1990–2017) with autistic participants from birth to 22 years",
+          "evidenceNote": "Practice counts are from Table 2 of the full text on PMC. A correction was published in 2023 (J Autism Dev Disord 53(1):514).",
+          "summary": "A systematic review of autism intervention research published from 1990 to 2017 (972 articles in total, most of them single-case studies with preschool and elementary-aged children). It names 28 teaching practices with enough evidence to count as evidence-based, among them prompting (140 articles), reinforcement (106), video modeling (97), naturalistic intervention (75), social skills training (74), visual supports (65), parent-implemented intervention (55), peer-based instruction (44), discrete trial training (38), time delay (31), modeling (28) and task analysis (13). Cited for the teaching methods this program is built from, not as a test of this exact protocol."
+        },
+        {
+          "authors": "Grow, L., & LeBlanc, L.",
+          "year": "2013",
+          "title": "Teaching receptive language skills: Recommendations for instructors",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "6",
+          "issue": "1",
+          "pages": "56–75",
+          "doi": "10.1007/BF03391791",
+          "pmid": "25729507",
+          "pmcid": "PMC3680153",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25729507/",
+          "role": "Review",
+          "design": "narrative review",
+          "participants": "not applicable",
+          "ages": "not applicable",
+          "population": "practice recommendations for teaching listener skills",
+          "summary": "A practice paper that draws on the research to give five recommendations for teaching listener skills. Make sure the learner is attending to the instruction and the materials. Remove accidental cues such as glances, hand position and voice tone. Teach several targets mixed together from the start (not one at a time), use short instructions, rotate positions evenly, and pick wrong choices that differ in the key feature. Choose a prompt that can be faded, and give better rewards for unprompted answers. Finally, check for and fix faulty stimulus control (such as position bias or answering before the instruction ends)."
+        }
+      ],
+      "contributors": [],
+      "release": "launch",
+      "status": "reviewed",
+      "reviewedBy": "Juan Prado, BCBA",
+      "reviewedDate": "2026-12-22",
+      "version": "0.1",
+      "goal": "The learner will pick the item that matches a spoken color, shape, size or describing word from a group of at least 3, with many different items.\n\n**How this fits the research.** Teaching a learner to find items by color, size and other describing words with short, mixed trials is common practice in ABA language programs. The studies cited are examples of the teaching methods, not proof that this exact protocol works for every learner. Strength of evidence: limited for this exact skill. We found no study that directly taught finding items by size or by describing words. The closest small single-case studies taught 3 children with autism to find pictures by a feature, function or group (Bao et al., 2017), and 6 children with autism to say color and shape together (Frampton et al., 2019). A review of 972 autism intervention articles supports the methods used here, such as prompting, reinforcement and discrete trial training (Hume et al., 2021).",
+      "whenNotToUse": "- The learner does not yet find many items by name (start with Finding Items).\n- The learner does not yet match by color or shape (start with Matching).\n- The learner keeps mixing up certain colors, such as red and green. Pause those colors and ask the family about a color vision check.",
+      "teachingProcedure": "1. **Pick items that differ only in the feature you are teaching.** For colors, use the same cup in 3 colors. Make sure the wrong choices do not share the feature. Do not teach \"black\" with toys that all have black eyes (Grow & LeBlanc, 2013).\n2. **Teach 3 targets together,** such as red, blue and yellow, mixed across trials (Grow & LeBlanc, 2013).\n3. **Check what the learner knows.** Test each target with no help. For learners who talk, sign or use a device, test saying it too.\n4. **Give a short instruction:** \"Red\" or \"Find big\". Show the items first, or say it before and repeat it while they are in view. Saying it only once, before the items, also worked but often took more sessions (Bergmann et al., 2021).\n5. **Run 15-trial blocks,** each target 5 times. Move the right item to a different place each time (Bao et al., 2017; Grow & LeBlanc, 2013).\n6. **Consider teaching the learner to say it first.** In Bao et al. (2017), saying first was fastest for all three children, and finding usually came without extra teaching. Always test finding; do not assume it. See Naming Colors and Shapes and Describing Words.\n7. **Teach size and describing words as contrasts**. For size, use items that differ only in size, then change the set so that \"big\" means bigger than the others, not one certain ball. For words like *wet*, *full* or *broken*, use the same item both ways, such as a full cup and an empty cup. This is common practice; no cited study tested it.\n8. **Check that your words control the choice.** Keep the same items out and change only the instruction. With a small red ball, a big blue ball and a small yellow car, the blue ball is right for \"Blue\" and for \"Find big\", and wrong for \"Red\". If the learner picks the same item or place whatever you say, stop and tell the BCBA.\n9. **Test new items** that share the feature before you add more targets.",
+      "promptingStrategy": "- Point to the right item just after the instruction. Guide the learner's hand only if needed and if they accept touch (Bao et al., 2017).\n- For learners who match well, hold up a matching item (Grow & LeBlanc, 2013).\n- Fade by waiting a little longer before helping. Do not put the right item closer to the learner (Grow & LeBlanc, 2013).\n- Watch your eyes, hands and voice so they do not give the answer away (Grow & LeBlanc, 2013).",
+      "errorCorrection": "1. Give no reward. Ask the learner to get ready.\n2. Give the instruction again and point to the right item. Guide only if needed and accepted (Bao et al., 2017).\n3. Go on to another target, then come back to this one.\n4. If the learner keeps choosing one side, change the layout and tell the BCBA (Grow & LeBlanc, 2013).",
+      "assentAndStopping": "- Watch for signs the learner does not want to go on: saying or signing \"no\" or \"stop\", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness.\n- When you see one, pause. Acknowledge it (\"OK, you want a break\"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach.\n- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response.\n- If the learner declines to return after a break, end this teaching activity without requiring another response. Acknowledge their communication, support the transition, and document what happened. If the learner independently chooses to return, offer an easy or preferred activity.\n- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness.\n- Skip wet, sticky or dirty items if the learner does not like touching them. Use pictures, or let the learner point.",
+      "reinforcement": "- Warm praise and a preferred item for right choices without help\n- Calmer praise only for right choices with help (Bao et al., 2017; Grow & LeBlanc, 2013)",
+      "generalization": "- New items with the same feature, real objects and pictures\n- Everyday directions (\"Get the blue cup\", \"Bring me the wet towel\")\n- Different people and places\n- Two features together (\"the big red ball\"), which is taught in Finding from Several Clues\n- Maintenance probes after mastery, at intervals the BCBA sets for each learner (for example, 2, 4 and 8 weeks; for longer routines, 1, 3 and 6 months)",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner picks the item you describe by color, shape, size or a describing word (\"Red\", \"Find big\", \"Find the wet one\") from 3 or more.\n\n### Get ready\n\n- Sets of items that are the same except for one thing (the same cup in 3 colors, a big and a little ball, a full and an empty cup)\n- Wrong choices that don't share the feature\n- Your BCBA's layout plan, preferred items, data sheet\n\n### Steps\n\n1. Teach 3 targets together, mixed. Don't teach one alone.\n2. Lay out the items. Move the right one to a different place each time.\n3. Say it short once the items are out: \"Red\" or \"Find big.\" Don't look at the answer.\n4. Right without help: big praise and a favorite item.\n5. If they need help, point to the right one or hold up a matching one. Guide their hand only if they are OK with touch.\n6. Over time, wait a little longer before you help.\n7. Do blocks of 15 tries, each target 5 times.\n8. For size, change the set so \"big\" always means bigger than the others.\n9. Sometimes keep the same items out and change only what you say.\n10. Try new items with the same color, size or word.\n\n### If they get it wrong or don't respond\n\n1. No reward. Help them get ready.\n2. Say it again and point to the right one.\n3. Do a different one, then come back to it.\n4. Never put the right item closer as a hint.\n\n### When to stop and tell your BCBA\n\n- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.\n- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their AAC to get them to answer.\n- If they say no to coming back after a break, stop this activity. Don't ask for one more try. Tell them you heard them, help them move to the next thing, and write down what happened. If they choose to come back on their own, start with something easy or something they like.\n- Tell your BCBA if they pick the same item or the same side no matter what you say.\n- Tell your BCBA if they keep mixing up the same two colors.\n\n### Rewards\n\n- Big praise and a favorite item for right choices without help\n- Calm praise for right choices with help\n\n### When it's learned\n\nYour BCBA sets the exact rule. Tell your BCBA when they get at least 13 of 15 right without help, 3 blocks in a row, and whether it works with new items.",
+      "reviewer": {
+        "name": "Juan Prado",
+        "credential": "BCBA",
+        "certifyingBody": "BACB",
+        "certificationNumber": "1-20-42600",
+        "maintainer": true
+      },
+      "evidenceSummary": "3 single-case studies (16 participants) · 1 narrative review · 1 systematic review"
+    },
+    {
+      "id": "prog-finding-by-function-parts-or-group-001",
+      "title": "Finding by What It Does, Its Parts, or Its Group",
+      "slug": "finding-by-function-parts-or-group",
+      "domain": "Language",
+      "subsection": "Understanding & following directions",
+      "skillType": [
+        "Listener",
+        "Intraverbal"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "LRFFC",
+          "level": "2-3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Receptive"
+        }
+      ],
+      "summary": "Teaches the learner to find an item from a clue about what it does (\"what you drink with\"), what it has (\"has wheels\") or what group it belongs to (\"an animal\").",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Finds many items by name (see Finding Items)",
+        "Finds each picture used when it is named"
+      ],
+      "materials": [
+        "Pictures of items the learner already knows, in sets of 3",
+        "Sets planned so only one picture fits each clue",
+        "New pictures for the same clues, for testing",
+        "Preferred items chosen by a recent preference assessment",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "Set by the supervising BCBA for each learner. At least 13 of 15 correct choices without help for 3 blocks in a row (Bao et al., 2017), then correct with new pictures. Saying the answer, if the team has chosen it as a goal, has its own rule.",
+      "targets": [
+        "What it does or what you do with it (\"the one that flies\", \"the one you read\")",
+        "What it has (\"the one that has wings\", \"has wheels\")",
+        "What group it belongs to (\"the one that is an animal\", \"a food\")"
+      ],
+      "sources": [
+        {
+          "authors": "Bao, S., Sweatt, K. T., Lechago, S. A., & Antal, S.",
+          "year": "2017",
+          "title": "The effects of receptive and expressive instructional sequences on varied conditional discriminations",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "50",
+          "issue": "4",
+          "pages": "775–788",
+          "doi": "10.1002/jaba.404",
+          "pmid": "28833111",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28833111/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 3,
+          "ages": "not confirmed from the full text",
+          "population": "autism",
+          "evidenceNote": "Alternating-treatments design. Each child was taught one kind of clue.",
+          "summary": "Three children with autism learned features (\"Point to the one that has wings\"), functions (\"Point to the one that you read\") or groups (\"Point to the one that is transportation\") of pictures they could already name, in 15-trial blocks with 3 pictures. Teaching the child to say the answer first, and then checking whether they could point to it, was fastest for all three. Pointing usually came without extra teaching (11 of 12 sets). Teaching pointing first rarely produced saying it without extra teaching."
+        },
+        {
+          "authors": "Kodak, T., & Paden, A. R.",
+          "year": "2015",
+          "title": "A comparison of intraverbal and listener training for children with autism spectrum disorder",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "31",
+          "issue": "1",
+          "pages": "137–144",
+          "doi": "10.1007/s40616-015-0033-3",
+          "pmid": "27606207",
+          "pmcid": "PMC4883550",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27606207/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 2,
+          "ages": "3 to 4 years",
+          "population": "autism",
+          "evidenceNote": "Adapted alternating-treatments design within a concurrent multiple-baseline design across participants.",
+          "summary": "Two children with autism were taught to find a picture from a clue (\"You wash with…\") or to say the answer with no picture. Saying took the same number of sessions or fewer. After learning to say the answers, both children could also find the pictures. After learning to find the pictures, only one of them could say the answers."
+        },
+        {
+          "authors": "Smith, D. P., Eikeseth, S., Fletcher, S. E., Montebelli, L., Smith, H. R., & Taylor, J. C.",
+          "year": "2016",
+          "title": "Emergent intraverbal forms may occur as a result of listener training for children with autism",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "32",
+          "issue": "1",
+          "pages": "27–37",
+          "doi": "10.1007/s40616-016-0057-3",
+          "pmid": "27606219",
+          "pmcid": "PMC4883559",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27606219/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 5,
+          "ages": "5 to 15 years",
+          "population": "autism",
+          "evidenceNote": "Nonconcurrent multiple-baseline design across participants.",
+          "summary": "Five children and teenagers with autism were taught to touch the picture that answered a question (\"What has gills?\", \"What do you wear around your waist?\"). Targets were added one at a time and then mixed. All five learned to choose the pictures. Four could then answer most of the questions aloud without being taught; the fifth could after he also named each picture as he touched it."
+        },
+        {
+          "authors": "Frampton, S. E., & Shillingsburg, M. A.",
+          "year": "2020",
+          "title": "Promoting the development of verbal responses using instructive feedback",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "53",
+          "issue": "2",
+          "pages": "1029–1041",
+          "doi": "10.1002/jaba.659",
+          "pmid": "31691297",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31691297/",
+          "role": "Replication",
+          "design": "single-case experimental design",
+          "participants": 2,
+          "ages": "7 and 8 years",
+          "population": "autism",
+          "evidenceNote": "Concurrent multiple-probe design across sets. Both children already tended to learn finding from saying, and saying from finding.",
+          "summary": "Two boys with autism practiced finding pictures they already knew by name. After each one, the adult added a fact about it (\"He helps when you're lost\"). After 3 sessions per set, one boy answered questions about the facts in every way tested. The other could find by the fact and answer questions without the picture, but rarely said the fact when shown the picture."
+        },
+        {
+          "authors": "Shillingsburg, M. A., & Frampton, S. E.",
+          "year": "2019",
+          "title": "The effects of the interspersal of related responses on the emergence of intraverbals for children with autism spectrum disorder",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "35",
+          "issue": "2",
+          "pages": "172–195",
+          "doi": "10.1007/s40616-019-00110-4",
+          "pmid": "31976229",
+          "pmcid": "PMC6877681",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31976229/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 2,
+          "ages": "4 to 5 years",
+          "population": "autism",
+          "evidenceNote": "Nonconcurrent multiple-baseline design across participants (Experiment 1).",
+          "summary": "Two boys with autism could name items, say what they were for, and find them by name and by use, but could not answer \"What do you do with a book?\" with no picture there. Practicing the related skills just before the question led to correct answers. Later, being taught to find items by use and to say their use was enough for new items."
+        },
+        {
+          "authors": "Grow, L., & LeBlanc, L.",
+          "year": "2013",
+          "title": "Teaching receptive language skills: Recommendations for instructors",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "6",
+          "issue": "1",
+          "pages": "56–75",
+          "doi": "10.1007/BF03391791",
+          "pmid": "25729507",
+          "pmcid": "PMC3680153",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25729507/",
+          "role": "Review",
+          "design": "narrative review",
+          "participants": "not applicable",
+          "ages": "not applicable",
+          "population": "practice recommendations for teaching listener skills",
+          "summary": "A practice paper that draws on the research to give five recommendations for teaching listener skills. Make sure the learner is attending to the instruction and the materials. Remove accidental cues such as glances, hand position and voice tone. Teach several targets mixed together from the start (not one at a time), use short instructions, rotate positions evenly, and pick wrong choices that differ in the key feature. Choose a prompt that can be faded, and give better rewards for unprompted answers. Finally, check for and fix faulty stimulus control (such as position bias or answering before the instruction ends)."
+        }
+      ],
+      "contributors": [],
+      "release": "launch",
+      "status": "reviewed",
+      "reviewedBy": "Juan Prado, BCBA",
+      "reviewedDate": "2026-12-22",
+      "version": "0.1",
+      "goal": "The learner will pick the item that fits a clue about what it does, what it has or what group it belongs to, from a set of at least 3. Saying, signing or typing the answer is a separate goal the team may add.\n\n**How this fits the research.** Teaching a learner to find items by function, feature and group is common practice in ABA language programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 5 small single-case studies with 14 participants in total, all with autism (ages were 3 to 15 years where we could confirm them). The studies agree that finding by clue can be taught. They do not agree on whether to teach finding or saying first: saying first was as fast or faster in two studies, while in a third, finding led to saying for 4 of 5 learners. We found no review of this skill.",
+      "whenNotToUse": "- The learner does not yet find the items when you name them (start with Finding Items).",
+      "teachingProcedure": "1. **Check that the learner knows every picture by name.** In these studies the learners could already name or find the pictures used.\n2. **Test each clue with no help.** Show 3 pictures and say \"Point to the one that ___.\" Teach the clues the learner misses.\n3. **Build sets of 3** where only one picture fits each clue. Do not put a bird and a butterfly together for \"has wings\" (Bao et al., 2017).\n4. **Pick clues the learner will use.** Choose everyday things, such as what you eat with, wear or ride. Teach one kind of clue at a time (function, part or group), then mix them.\n5. **Choose the starting point with the BCBA.** For learners who do not answer with words, signs or a device yet, teach finding. For learners who do, teaching the answer first can be faster, and finding often follows (Bao et al., 2017; Kodak & Paden, 2015). Test the other skill either way.\n6. **Run 15-trial blocks,** each picture 5 times. Make sure the learner looks at all the pictures, then give the clue once. Pointing, touching, handing over the picture and a clear eye gaze all count.\n7. **If three at once is too hard,** start with one clue and one picture, add a second picture, then a second clue, and mix them before you add more (Smith et al., 2016).\n8. **Move the pictures.** The same picture should not be in the same place more than twice in a row (Bao et al., 2017).\n9. **Add a fact to easy trials.** When the learner finds a known picture by name, you can add a short fact: \"Yes, a fish. It has gills.\" Then test that clue later, both finding and saying if saying is a goal. In Frampton and Shillingsburg (2020), one of the two boys rarely said the fact when shown the picture.\n10. **Test new pictures** for the same clue before you add more sets.\n11. **Saying the answer is its own goal**. Add it only if the team chose it, in the way the learner communicates (speech, sign, pictures or a device). Record it separately. A learner who does not say the answers is not held back on finding.",
+      "promptingStrategy": "- **Finding:** repeat the clue and point to the right picture. Guide the learner's hand only if they accept touch (Bao et al., 2017). Do not name the picture as you point (Kodak & Paden, 2015).\n- **Fading:** start with help right away for 2 sessions, then wait 1 s, and longer after that, up to 10 s (Kodak & Paden, 2015).\n- **Saying, if it is a goal:** ask, then show the answer in the learner's own way of communicating (\"What does a bird do? Fly.\").\n- **To help saying follow from finding:** have the learner name the picture as they touch it. This helped the one learner in Smith et al. (2016) who needed more.",
+      "errorCorrection": "1. Give no reward for the error.\n2. Repeat the clue and point to the right picture. Wait up to 5 s for the learner to choose it.\n3. Give calm praise for a correct choice with help.\n4. Go on to another clue, then come back to this one.\n5. If the learner's choice also fits the clue, count it as right and fix the set.",
+      "assentAndStopping": "- Watch for signs the learner does not want to go on: saying or signing \"no\" or \"stop\", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness.\n- When you see one, pause. Acknowledge it (\"OK, you want a break\"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach.\n- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response.\n- If the learner declines to return after a break, end this teaching activity without requiring another response. Acknowledge their communication, support the transition, and document what happened. If the learner independently chooses to return, offer an easy or preferred activity.\n- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness.",
+      "reinforcement": "- Right without help: warm praise that repeats the answer (\"Yes, a bird flies!\") and a preferred item\n- Right with help: give the item at first. Once at least half of the trials in a session are right without help, give praise only (Kodak & Paden, 2015)",
+      "generalization": "- New pictures and real objects with the same use, part or group\n- Everyday clues (\"Get the thing we eat soup with\")\n- New ways to say the clue (\"What can fly?\", \"Which one flies?\")\n- Answering with no picture there, which is taught in What Things Do and Have\n- Maintenance probes after mastery, at intervals the BCBA sets for each learner (for example, 2, 4 and 8 weeks; for longer routines, 1, 3 and 6 months)",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner picks the item that fits a clue: what it does (\"the one that flies\"), what it has (\"the one with wheels\") or its group (\"the one that's an animal\").\n\n### Get ready\n\n- Pictures of things the learner already knows, in sets of 3\n- Only one picture in each set fits each clue\n- Your BCBA's list of clues, preferred items, data sheet\n\n### Steps\n\n1. Put out 3 pictures. Make sure they look at all of them.\n2. Say the clue once: \"Point to the one that flies.\" Pointing, touching, handing it to you or looking right at it all count.\n3. First 2 sessions: help right away. After that, wait 1 second, then a little longer each time, as your BCBA tells you.\n4. To help, say the clue again and point. Don't name the picture. Guide their hand only if they are OK with touch.\n5. Do blocks of 15 tries, each picture 5 times.\n6. Move the pictures around. Don't leave one in the same place more than twice in a row.\n7. When they find a picture by name, you can add a fact: \"Yes, a fish. It has gills.\"\n8. Try new pictures with the same clue.\n9. Only if your BCBA added a talking goal: ask \"What does a bird do?\" They can talk, sign, or use pictures or a device. Write it down separately.\n\n### If they get it wrong or don't respond\n\n1. No reward for the mistake.\n2. Say the clue again and point to the right one. Wait up to 5 seconds.\n3. Give calm praise, do a different clue, then come back to it.\n4. If their pick also fits the clue, count it as right and tell your BCBA.\n\n### When to stop and tell your BCBA\n\n- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.\n- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their AAC to get them to answer.\n- If they say no to coming back after a break, stop this activity. Don't ask for one more try. Tell them you heard them, help them move to the next thing, and write down what happened. If they choose to come back on their own, start with something easy or something they like.\n- Tell your BCBA if they pick the same picture or side no matter what you say.\n\n### Rewards\n\n- Without help: big praise that repeats the answer, plus a favorite item\n- With help: an item at first, then praise only when your BCBA says so\n\n### When it's learned\n\nYour BCBA sets the exact rule. Tell your BCBA when they get at least 13 of 15 right without help, 3 blocks in a row, and whether it works with new pictures. A talking goal is checked separately.",
+      "reviewer": {
+        "name": "Juan Prado",
+        "credential": "BCBA",
+        "certifyingBody": "BACB",
+        "certificationNumber": "1-20-42600",
+        "maintainer": true
+      },
+      "evidenceSummary": "5 single-case studies (14 participants) · 1 narrative review"
     },
     {
       "id": "prog-finding-items-001",
@@ -2232,6 +2794,168 @@
       "evidenceSummary": "3 single-case studies (9 participants) · 1 systematic review · 1 guidance source"
     },
     {
+      "id": "prog-naming-categories-001",
+      "title": "Naming Categories",
+      "slug": "naming-categories",
+      "domain": "Language",
+      "subsection": "Naming things",
+      "skillType": [
+        "Tact",
+        "Listener"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Tact",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to say what group something belongs to (\"animal\", \"food\", \"clothes\"), which often also lets them find and sort items by group without separate teaching.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Names many common objects (see Naming Objects and Pictures)",
+        "Matches identical pictures (see Matching)",
+        "Copies 1–2 word phrases"
+      ],
+      "materials": [
+        "3 pictures each from 3 categories for the first set (9 pictures)",
+        "More pictures from the same categories for tests",
+        "Preferred items and play activities for reinforcement",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "Set by the supervising BCBA for each learner. At least 8 of 9 unprompted correct in each of 2 consecutive 9-trial blocks (Miguel & Kobari-Wright, 2013, reported this as 89% or higher). Then a count the BCBA sets on untaught pictures from the same categories. Any group name on the BCBA's list counts as correct (see step 7).",
+      "targets": [
+        "Animals, food, vehicles",
+        "Clothes, toys, furniture",
+        "Body parts, drinks, tools",
+        "Places, jobs (later)"
+      ],
+      "sources": [
+        {
+          "authors": "Miguel, C. F., & Kobari-Wright, V. V.",
+          "year": "2013",
+          "title": "The effects of tact training on the emergence of categorization and listener behavior in children with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "46",
+          "issue": "3",
+          "pages": "669–673",
+          "doi": "10.1002/jaba.62",
+          "pmid": "24114230",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24114230/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 2,
+          "ages": "not confirmed from the full text",
+          "population": "autism",
+          "evidenceNote": "Nonconcurrent multiple-baseline design across participants. The paper describes two young boys; exact ages were not recorded in our reading notes.",
+          "summary": "Two young boys with autism were taught to say the category name (\"animal\", \"food\", \"vehicle\") for 9 pictures from 3 categories, using a prompt delay that grew from 0 to 4 s. After training, both could pick pictures by category name and sort pictures into categories without being taught; one boy sorted correctly only after being asked to name the pictures first."
+        },
+        {
+          "authors": "Kobari-Wright, V. V., & Miguel, C. F.",
+          "year": "2014",
+          "title": "The effects of listener training on the emergence of categorization and speaker behavior in children with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "47",
+          "issue": "2",
+          "pages": "431–436",
+          "doi": "10.1002/jaba.115",
+          "pmid": "24740431",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24740431/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 4,
+          "ages": "4 and 5 years",
+          "population": "autism",
+          "evidenceNote": "Nonconcurrent multiple-baseline design across participants.",
+          "summary": "Four children with autism were taught to pick pictures of three kinds of dogs by category name, without being taught to say the names. Three of them could then say the names and sort the pictures. The fourth, who had the lowest language scores, could sort only after being taught to say the names."
+        },
+        {
+          "authors": "Ribeiro, D. M., & Miguel, C. F.",
+          "year": "2020",
+          "title": "Using multiple-tact training to produce emergent visual categorization in children with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "53",
+          "issue": "3",
+          "pages": "1768–1779",
+          "doi": "10.1002/jaba.687",
+          "pmid": "32056206",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32056206/",
+          "role": "Replication",
+          "design": "single-case experimental design",
+          "participants": 2,
+          "ages": "9 and 10 years",
+          "population": "autism",
+          "evidenceNote": "Nonconcurrent multiple-baseline design across participants. Both boys already named many things.",
+          "summary": "Two boys with autism learned to name state maps, then to say the state and its region together. Afterward both could sort the maps by region and pick them out by name without being taught to. One needed the second part taught again before he could sort."
+        },
+        {
+          "authors": "Loughrey, T. O., Betz, A. M., Majdalany, L. M., & Nicholson, K.",
+          "year": "2014",
+          "title": "Using instructive feedback to teach category names to children with autism",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "47",
+          "issue": "2",
+          "pages": "425–430",
+          "doi": "10.1002/jaba.123",
+          "pmid": "24740544",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24740544/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 2,
+          "ages": "4 years",
+          "population": "autism",
+          "evidenceNote": "Multiple-probe design across categories.",
+          "summary": "While two boys with autism practiced finding pictures of nuts, fruits and vegetables, the teacher added the category name after each trial (\"Cashew is a nut\") and asked for nothing back. Both learned to say the category names. One first used the item's name, and then called vegetables \"nut\", until the question was changed and all three categories were being taught."
+        },
+        {
+          "authors": "Bak, M. S., Dueñas, A. D., Avendaño, S. M., Graham, A. C., & Stanley, T.",
+          "year": "2021",
+          "title": "Tact instruction for children with autism spectrum disorder: A review",
+          "journal": "Autism & Developmental Language Impairments",
+          "volume": "6",
+          "pages": "2396941521999010",
+          "doi": "10.1177/2396941521999010",
+          "pmid": "36381533",
+          "pmcid": "PMC9620673",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36381533/",
+          "role": "Review",
+          "design": "systematic review or meta-analysis",
+          "participants": "not applicable",
+          "ages": "not applicable",
+          "population": "51 tact-teaching studies (2000–2019) with 215 children with autism",
+          "summary": "A review of 51 studies (2000–2019, 215 children with autism) that taught children to name things they see, hear or feel. Of the studies whose data allowed an effect size, 87% showed a high or excellent effect. Few studies planned for generalization; the authors recommend teaching with many examples and everyday objects, and mixing structured and natural teaching. Cited for the overall body of naming research, not as a test of this exact protocol."
+        }
+      ],
+      "contributors": [],
+      "release": "launch",
+      "status": "reviewed",
+      "reviewedBy": "Juan Prado, BCBA",
+      "reviewedDate": "2026-12-22",
+      "version": "0.1",
+      "goal": "The learner will say the category name for pictures and objects (\"animal\"), and will find and sort items by category, across materials and settings.\n\n**How this fits the research.** Teaching learners to name what group a thing belongs to, then checking whether finding and sorting appear without teaching, is common practice in ABA language programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 4 small single-case studies with 10 participants in total (children with autism). They used small sets of pictures; everyday objects and routines were not the focus. A review of 51 tact-teaching studies with 215 children with autism (Bak et al., 2021) found high or excellent effects for most naming procedures, though few studies planned for generalization.",
+      "whenNotToUse": "- The learner does not yet name most of the pictures used (start with Naming Objects and Pictures).\n- The learner does not yet match identical pictures (start with Matching).\n- The goal is listing members of a group with nothing in view (\"Tell me some animals\"). That is an answering skill and needs its own program.",
+      "teachingProcedure": "1. **Pick 3 categories with 3 pictures each** (9 pictures). Choose pictures the learner can already name.\n2. **Test first, with no feedback.** Check naming the category, finding by category (\"Show me an animal\" from 3 pictures, one per category) and sorting (matching a picture to its group).\n3. **Teach category names.** Show one picture, ask \"What kind of thing is it?\" and teach the category answer in 9-trial blocks, each picture once, in mixed order. If the learner says the item's own name, agree and try \"And a dog is a type of…\" (adapted from Loughrey et al., 2014).\n4. **Re-test finding and sorting** without teaching them. In Miguel and Kobari-Wright (2013), both children could then find and sort by category.\n5. **If sorting does not appear,** ask the learner to say the picture's category name before sorting it. This helped one child in Miguel and Kobari-Wright (2013).\n6. **Add categories and new examples.** Test untaught pictures to check that the learner is naming the group, not just the trained cards.\n7. **Score overlapping groups fairly**. Many things belong to more than one group: an apple is a fruit and a food; a dog is an animal and a pet. Before teaching, list every group name that is correct for each picture and mark the one being taught. Count any listed group as correct, and record the word the learner used. To teach a narrower group, ask a narrower question (\"What kind of food is it?\") instead of marking the broader answer wrong.\n\n**Other ways to start.** The BCBA can choose one of these instead of step 3:\n- **Finding first.** Teach \"Show me an animal\", then test saying and sorting. This worked for 3 of 4 children in Kobari-Wright and Miguel (2014); the fourth, who had the lowest language scores, also needed to be taught to say the names.\n- **Both names.** Teach the item's own name first, then both names together (\"dog, animal\") (Ribeiro & Miguel, 2020).\n- **Add the category name after a right answer.** While the learner practices finding pictures, say the category name after each correct answer and ask for nothing back. Test later whether the learner says it. Work on all the categories in the same period: one child overused the first category's name until the others were added (Loughrey et al., 2014).",
+      "promptingStrategy": "Progressive prompt delay (Miguel & Kobari-Wright, 2013):\n- Start with an immediate spoken model (0 s).\n- After 2 blocks with at least 8 of 9 correct, lengthen the delay, stepping up toward 4 s, then remove the prompt.\n- After 3 errors in a row at a step, go back one step.",
+      "errorCorrection": "- Present the same picture again with an immediate model (0-s prompt) (Miguel & Kobari-Wright, 2013).\n- Use this only when the answer is not on the list from step 7.",
+      "assentAndStopping": "- Watch for signs the learner does not want to go on: saying or signing \"no\" or \"stop\", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness.\n- When you see one, pause. Acknowledge it (\"OK, you want a break\"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach.\n- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response.\n- If the learner declines to return after a break, end this teaching activity without requiring another response. Acknowledge their communication, support the transition, and document what happened. If the learner independently chooses to return, offer an easy or preferred activity.\n- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness.\n- Sorting can be done by pointing, looking or telling an adult where a picture goes. Do not guide the learner's hands to sort.",
+      "reinforcement": "- Unprompted correct: praise plus a brief play activity or preferred item (Miguel & Kobari-Wright, 2013).\n- Prompted correct: praise only (Miguel & Kobari-Wright, 2013).\n- If play involves touch, such as tickles or being lifted, use it only when the learner asks for it or clearly enjoys it.",
+      "generalization": "- Untaught pictures and real objects from the same categories\n- Finding and sorting tasks (check these; they may not need teaching)\n- Everyday use, such as putting groceries or toys away by group\n- Maintenance probes after mastery, at intervals the BCBA sets for each learner (for example, 2, 4 and 8 weeks; for longer routines, 1, 3 and 6 months)",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner says what group a thing belongs to (\"animal\") and can find and sort things by group.\n\n### Get ready\n\n- 3 pictures from each of 3 groups (9 pictures), plus extra pictures for testing\n- Your BCBA's list of which group names count for each picture\n- Preferred items and play activities, data sheet\n\n### Steps\n\n1. Show one picture. Ask \"What kind of thing is it?\"\n2. At first, say the answer right away for them to copy (\"Animal\").\n3. Teach in blocks of 9 tries: each picture once, mixed.\n4. After 2 blocks with at least 8 of 9 right, wait a little longer before helping, up to about 4 seconds. Then stop helping.\n5. After 3 mistakes in a row, go back to helping a little sooner.\n6. Check finding (\"Show me an animal\") and sorting without teaching them. They often come on their own.\n7. If sorting doesn't come, have them say the group name before they sort.\n8. Add new groups, and test with pictures they haven't seen.\n9. Any group on your BCBA's list counts as right (an apple is a fruit and a food). Write down the word they used.\n\n### If they get it wrong or don't respond\n\n1. If their answer isn't on the list, show the same picture again and say the answer right away.\n2. They repeat it.\n\n### When to stop and tell your BCBA\n\n- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.\n- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their AAC to get them to answer.\n- If they say no to coming back after a break, stop this activity. Don't ask for one more try. Tell them you heard them, help them move to the next thing, and write down what happened. If they choose to come back on their own, start with something easy or something they like.\n- They can point or tell you where a picture goes. Don't move their hands to sort.\n- Tell your BCBA if they keep using a group name that isn't on the list.\n\n### Rewards\n\n- On their own: praise plus a quick game they like or a preferred item\n- With help: praise only\n\n### When it's learned\n\nYour BCBA sets the exact rule. Tell your BCBA when the learner gets at least 8 of 9 right on their own in 2 blocks in a row, and how many new pictures they get right.",
+      "reviewer": {
+        "name": "Juan Prado",
+        "credential": "BCBA",
+        "certifyingBody": "BACB",
+        "certificationNumber": "1-20-42600",
+        "maintainer": true
+      },
+      "evidenceSummary": "4 single-case studies (10 participants) · 1 systematic review"
+    },
+    {
       "id": "prog-naming-colors-and-shapes-001",
       "title": "Naming Colors and Shapes",
       "slug": "naming-colors-and-shapes",
@@ -2651,6 +3375,150 @@
         "maintainer": true
       },
       "evidenceSummary": "2 single-case studies (6 participants) · 1 systematic review"
+    },
+    {
+      "id": "prog-naming-sounds-001",
+      "title": "Naming Sounds",
+      "slug": "naming-sounds",
+      "domain": "Language",
+      "subsection": "Naming things",
+      "skillType": [
+        "Tact"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Tact",
+          "level": "2"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Communication",
+          "subdomain": "Expressive"
+        }
+      ],
+      "summary": "Teaches the learner to name everyday sounds they hear, such as a dog barking, a phone ringing or a car horn, first with the object in view and then from the sound alone.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Names the objects or animals that make the target sounds (see Naming Objects and Pictures)",
+        "Copies 1–2 word phrases",
+        "Sits and attends for short sound clips"
+      ],
+      "materials": [
+        "Several different recordings of each sound (animal sounds, vehicles, household sounds, instruments), played at a comfortable volume",
+        "Toys or pictures that match each sound (sound-making toys work well)",
+        "Preferred items for reinforcement",
+        "Data sheet (trial-by-trial and probe), pen or app"
+      ],
+      "masteryCriteria": "Set by the supervising BCBA for each learner. 100% unprompted correct across 3 consecutive sessions with the sound alone (the acquisition criterion in Hanney et al., 2019), while the names of the matching objects stay correct.",
+      "targets": [
+        "Animal sounds (dog, cat, cow, bird)",
+        "Vehicles (car horn, siren, train)",
+        "Household sounds (doorbell, phone, water running, vacuum)",
+        "Instruments (drum, piano, bell)",
+        "People sounds (laughing, clapping, coughing)",
+        "Safety and community sounds (smoke alarm, crosswalk signal, truck reversing)"
+      ],
+      "sources": [
+        {
+          "authors": "Hanney, N. M., Carr, J. E., & LeBlanc, L. A.",
+          "year": "2019",
+          "title": "Teaching children with autism spectrum disorder to tact auditory stimuli",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "52",
+          "issue": "3",
+          "pages": "733–738",
+          "doi": "10.1002/jaba.605",
+          "pmid": "31294844",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31294844/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 2,
+          "ages": "not confirmed from the full text",
+          "population": "autism",
+          "evidenceNote": "Compared two ways of presenting sounds within each child; exact ages were not recorded in our reading notes.",
+          "summary": "Two young children with autism learned to name sounds (\"What sound do you hear?\"). Sounds played from a laptop with nothing to look at (isolated) were compared with sounds coming from a toy they could see (compound). The compound arrangement taught faster, but it disrupted names the children already knew for those objects. Mixing object-name trials in with the sound trials fixed that problem."
+        },
+        {
+          "authors": "Bergmann, S., Niland, H., Otero, M., Gavidia, V. L., & Kodak, T.",
+          "year": "2023",
+          "title": "Teaching children with autism spectrum disorder to tact auditory stimuli: A replication",
+          "journal": "Behavioral Interventions",
+          "volume": "38",
+          "issue": "3",
+          "pages": "636–652",
+          "doi": "10.1002/bin.1936",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/bin.1936",
+          "role": "Replication",
+          "design": "single-case experimental design",
+          "participants": 2,
+          "ages": "5 and 6 years",
+          "population": "autism",
+          "evidenceNote": "Concurrent multiple-probe design across sets with an adapted alternating-treatments design. Both boys could already name over 1,000 things.",
+          "summary": "Repeated the Hanney et al. (2019) comparison with two boys with autism: the sound alone, the sound with a picture they could already name, and the sound with a picture they could not name. Sound alone was the fastest in one of four comparisons and slowest or not learned in two; one set was learned only after pictures were added. Learned sounds were kept a week later. One boy, taught with the sound alone, named the object instead of the sound once a picture was shown."
+        },
+        {
+          "authors": "Alban, E., Schnell-Peskin, L. K., Kisamore, A. N., Nottingham, C. L., & Sideras, Z.",
+          "year": "2024",
+          "title": "Teaching the function of auditory stimuli using secondary target instruction",
+          "journal": "The Analysis of Verbal Behavior",
+          "volume": "40",
+          "issue": "2",
+          "pages": "306–325",
+          "doi": "10.1007/s40616-023-00189-w",
+          "pmid": "40124239",
+          "pmcid": "PMC11925817",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40124239/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 2,
+          "ages": "14 and 15 years",
+          "population": "autism",
+          "evidenceNote": "Adapted alternating treatments design.",
+          "summary": "Two teenagers with autism learned to name community and safety sounds, such as a smoke alarm and a truck reversing, from a 2–3 s clip with nothing to look at. After each answer the teacher added what the sound means (\"That sound means there is smoke\") and asked for nothing back. Both learned the names, and learned to say the meanings without direct teaching. Whether they would act safely when hearing the sound was not tested."
+        },
+        {
+          "authors": "Bak, M. S., Dueñas, A. D., Avendaño, S. M., Graham, A. C., & Stanley, T.",
+          "year": "2021",
+          "title": "Tact instruction for children with autism spectrum disorder: A review",
+          "journal": "Autism & Developmental Language Impairments",
+          "volume": "6",
+          "pages": "2396941521999010",
+          "doi": "10.1177/2396941521999010",
+          "pmid": "36381533",
+          "pmcid": "PMC9620673",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36381533/",
+          "role": "Review",
+          "design": "systematic review or meta-analysis",
+          "participants": "not applicable",
+          "ages": "not applicable",
+          "population": "51 tact-teaching studies (2000–2019) with 215 children with autism",
+          "summary": "A review of 51 studies (2000–2019, 215 children with autism) that taught children to name things they see, hear or feel. Of the studies whose data allowed an effect size, 87% showed a high or excellent effect. Few studies planned for generalization; the authors recommend teaching with many examples and everyday objects, and mixing structured and natural teaching. Cited for the overall body of naming research, not as a test of this exact protocol."
+        }
+      ],
+      "contributors": [],
+      "release": "launch",
+      "status": "reviewed",
+      "reviewedBy": "Juan Prado, BCBA",
+      "reviewedDate": "2026-12-22",
+      "version": "0.1",
+      "goal": "The learner will name everyday sounds (\"dog\", \"doorbell\") when hearing them, with or without the object in view, across settings and people.\n\n**How this fits the research.** Teaching learners to name what they hear, as well as what they see, is common practice in ABA language programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 3 small single-case studies with 6 participants in total (children and teenagers with autism). They used recorded clips and sound-making toys; naming live sounds in daily life was not the focus. A review of 51 tact-teaching studies with 215 children with autism (Bak et al., 2021) found high or excellent effects for most naming procedures, though few studies planned for generalization.",
+      "whenNotToUse": "- The learner is distressed by sounds in general, or by a sound on the list. Leave that sound out and tell the BCBA.\n- The learner may have trouble hearing and this has not been checked. Ask the family about a hearing check first.\n- The learner does not yet name the matching objects (start with Naming Objects and Pictures).\n- The goal is getting to safety when an alarm sounds. Naming an alarm does not teach leaving the building; that needs its own program.",
+      "teachingProcedure": "1. **Pick 3–4 sounds per set** whose objects the learner can already name. Use clips of about 2–3 s (Alban et al., 2024).\n2. **Keep the volume comfortable**. Start quiet, and stop or turn the sound down if the learner covers their ears, flinches or asks you to stop. Record it. Never use surprise sounds.\n3. **Vary the recordings**. Use 2–3 different recordings of each sound (two different dogs, a big and a small bell), so the learner names the kind of sound and not one clip. Have another adult listen first to check that each clip is easy to recognize.\n4. **Decide which answers count**. Many sounds have more than one possible source: a beep could be a microwave or a truck backing up. Before teaching, write down the answers that count for each clip, and accept any of them.\n5. **Baseline.** Play each sound with nothing to look at, ask \"What sound do you hear?\", wait 3 s, and record. Give no feedback.\n6. **Start with the object in view.** Play the sound from the toy, or with the picture showing, and ask the question. This was faster than sound alone in Hanney et al. (2019) and in 3 of 4 comparisons in Bergmann et al. (2023).\n7. **Keep object names strong.** Mix in trials where you show the object with no sound and ask \"What is it?\". In Hanney et al. (2019), learning the sounds disrupted object names the children already knew until these trials were added.\n8. **Move to the sound alone**. Once sounds are named with the object in view, play them from a speaker, behind a screen or from another room. For learners who do well without pictures, start here, as Alban et al. (2024) did.\n9. **Test with the sound alone** before calling a set mastered, then add the next set. If you taught with the sound alone, also test with the picture showing. One boy in Bergmann et al. (2023) then named the object instead of the sound.\n10. **Add what the sound means** for safety and community sounds. After a correct answer, say one short sentence (\"That sound means there is smoke\") and ask for nothing back (Alban et al., 2024). Later, check it: \"It's a smoke alarm. What does it mean?\"",
+      "promptingStrategy": "- Wait 3 s after the question. If there is no answer or an error, give a spoken model (\"Dog\") and let the learner copy it (Hanney et al., 2019).\n- For a learner who needs more help at first, give the model right away for 2 sessions, then wait 5 s (Alban et al., 2024).",
+      "errorCorrection": "- Model the correct name and let the learner copy it, as in the prompting step, then present the next trial.\n- If two similar sounds get mixed up, teach them in the same session with the objects in view, then take the objects away again.",
+      "assentAndStopping": "- Watch for signs the learner does not want to go on: saying or signing \"no\" or \"stop\", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness.\n- When you see one, pause. Acknowledge it (\"OK, you want a break\"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach.\n- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response.\n- If the learner declines to return after a break, end this teaching activity without requiring another response. Acknowledge their communication, support the transition, and document what happened. If the learner independently chooses to return, offer an easy or preferred activity.\n- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness.\n- Covering ears, flinching or asking for quiet means the sound stops right away. Do not play that sound again in the session, and do not repeat it to get the learner used to it.",
+      "reinforcement": "- Correct unprompted answers: praise plus about 30 s with a preferred item (Hanney et al., 2019).\n- Prompted answers: give the item at first. Once the learner names at least 5 of 9 without help for 2 sessions in a row, give praise only (Bergmann et al., 2023).",
+      "generalization": "- Real sounds as they happen: the actual doorbell, a dog outside, a siren on a walk\n- New recordings of the same sound\n- Commenting without a question (\"I hear a plane!\")\n- Maintenance probes after mastery, at intervals the BCBA sets for each learner (for example, 2, 4 and 8 weeks; for longer routines, 1, 3 and 6 months)",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner names what makes a sound (\"dog\", \"doorbell\") when they hear it, even when they can't see it.\n\n### Get ready\n\n- 3–4 short sound clips, or toys that make sounds, for things the learner can already name\n- A few different recordings of each sound\n- Toys or pictures that match each sound\n- Your BCBA's list of answers that count for each sound\n- Preferred items, data sheet\n\n### Steps\n\n1. Keep the volume low and comfortable. Turn it down or stop if they cover their ears, flinch or say stop, and write it down.\n2. Play the sound with the toy or picture in view. Ask \"What sound do you hear?\"\n3. Wait 3 seconds. Any answer on your BCBA's list counts.\n4. No answer or wrong: say the name (\"Dog\") for them to copy.\n5. Mix in tries where you show an object with no sound and ask \"What is it?\" This keeps their object names strong.\n6. Once they name the sounds with the toy in view, play the sound alone, from a speaker or another room.\n7. Test with the sound alone before moving to the next set.\n8. For safety sounds, add what it means after a right answer: \"That sound means there is smoke.\" They don't have to say anything back.\n\n### If they get it wrong or don't respond\n\n1. Say the right name. They repeat it.\n2. Go to the next try.\n3. If they mix up two similar sounds, tell your BCBA.\n\n### When to stop and tell your BCBA\n\n- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.\n- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their AAC to get them to answer.\n- If they say no to coming back after a break, stop this activity. Don't ask for one more try. Tell them you heard them, help them move to the next thing, and write down what happened. If they choose to come back on their own, start with something easy or something they like.\n- If a sound bothers them, turn it off right away. Don't play it again that session. Tell your BCBA which sound it was.\n- Tell your BCBA if they often don't seem to hear sounds.\n\n### Rewards\n\n- On their own: praise plus about 30 seconds with a preferred item\n- With help: an item at first, then praise only when your BCBA says so\n\n### When it's learned\n\nYour BCBA sets the exact rule. Tell your BCBA when the learner names every sound alone, with no help, for 3 sessions in a row, and still names the objects.",
+      "reviewer": {
+        "name": "Juan Prado",
+        "credential": "BCBA",
+        "certifyingBody": "BACB",
+        "certificationNumber": "1-20-42600",
+        "maintainer": true
+      },
+      "evidenceSummary": "3 single-case studies (6 participants) · 1 systematic review"
     },
     {
       "id": "prog-repeating-words-and-phrases-001",
