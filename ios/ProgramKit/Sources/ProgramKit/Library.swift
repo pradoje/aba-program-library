@@ -44,10 +44,61 @@ public struct LibrarySettings: Codable, Equatable, Sendable {
     /// Settings for files written before `library` existed: private, no licences bundled.
     public static let unknown = LibrarySettings()
 
+    /// The library's website, as siteUrl in library.yml (tests/library.test.js checks they match).
+    public static let websiteURL = URL(string: "https://www.abaprogramlibrary.com")!
+
     /// GitHub page for new issues, or nil while the repository is private.
     public var issuesURL: URL? { repositoryURL?.appendingPathComponent("issues") }
 
     /// How to credit the library. Same text as CREDIT_TEXT in scripts/lib/library.js
     /// (tests/library.test.js checks they match).
     public static let creditText = "Adapted from the ABA Program Library, licensed under CC BY 4.0. Name the program and its version, say what you changed, and keep the line \"Run under the supervision of a BCBA.\""
+}
+
+public extension LibrarySettings {
+    /// A page of the website, for example "privacy.html".
+    static func page(_ path: String) -> URL { websiteURL.appendingPathComponent(path) }
+
+    /// A new GitHub issue about this program, or nil while the repository is private.
+    func correctionURL(for p: Program) -> URL? {
+        guard let issuesURL else { return nil }
+        return issuesURL.appendingPathComponent("new").appending(queryItems: [
+            URLQueryItem(name: "template", value: "correction.md"),
+            URLQueryItem(name: "title", value: p.correctionSubject),
+        ])
+    }
+}
+
+public extension Program {
+    var correctionSubject: String { "Correction: \(title) (version \(version))" }
+
+    /// The same report as a pre-filled email, with the website's wording (correctionMailto in build-site.js).
+    func correctionEmail(to address: String) -> URL? {
+        URL(string: "mailto:\(address)")?.appending(queryItems: [
+            URLQueryItem(name: "subject", value: correctionSubject),
+            URLQueryItem(name: "body", value: """
+            Program: \(title)
+            Program ID: \(id)
+            Version: \(version)
+            Page: \(webURL.absoluteString)
+
+            What is wrong, and where (Protocol, Simplified or Sources)?
+
+
+
+            A correction and a summary of it may be published with the program's history. Please don't include anything that could identify a client.
+
+            """),
+        ])
+    }
+
+    /// What happened after an earlier review, so an old note never reads like an open task.
+    func followUp(to review: EarlierReview) -> String? {
+        let newer: (String) -> Bool = { $0.compare(review.version, options: .numeric) == .orderedDescending }
+        let next = reviewHistory.filter { newer($0.version) }
+            .min { $0.version.compare($1.version, options: .numeric) == .orderedAscending }
+        if let next { return "Version \(next.version) was reviewed on \(next.reviewedDate)." }
+        guard newer(version) else { return nil }
+        return isReviewed ? "Addressed: version \(version) was reviewed on \(reviewedDate)." : "Version \(version) is awaiting review."
+    }
 }

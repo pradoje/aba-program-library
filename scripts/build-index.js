@@ -2,8 +2,8 @@
 // Builds programs.json, the single file the iOS app (and later the website) reads.
 //
 //   (default output: dist/programs.json)
-//   node scripts/build-index.js                      launch programs a BCBA has reviewed (App Store build)
-//   node scripts/build-index.js --include-drafts     launch programs in any review status (development)
+//   node scripts/build-index.js                      launch programs a BCBA has reviewed (bundled in the app)
+//   node scripts/build-index.js --include-drafts     launch programs in any review status (previews)
 //   node scripts/build-index.js --include-backlog    every program, backlog too (local checks only;
 //                                                    never used by CI, deploys or the app)
 //   node scripts/build-index.js --out <file>         write somewhere else
@@ -11,15 +11,17 @@
 //
 // Which programs are included is decided in one place, loadPrograms() in scripts/lib/programs.js.
 // npm run build:index:ios writes the copy bundled in the app
-// (ios/ABAProgramLibrary/Resources/programs.json). It includes launch drafts for now, so the
-// development app can show them, marked "BCBA review pending". For an App Store release, build it
-// with npm run build:index:ios:release (launch + reviewed only).
+// (ios/ABAProgramLibrary/Resources/programs.json): reviewed launch programs only, so a draft can
+// never ship in an App Store build.
 //
 // Output:
 //   {
 //     "formatVersion": 1,              bump only when the app must change to read the file
 //     "contentVersion": "3f2a9c...",   hash of the programs; changes whenever any content changes
 //     "reviewers": [ {name, credential, certifyingBody, certificationNumber} ]   from reviewers.yml
+//     "searchTerms": [ {terms, programs, related, note, planned} ]   from search-terms.yml
+//                                      (not part of contentVersion: an installed app gets new
+//                                      terms with the next program change or app update)
 //     "programs": [ ...front matter fields..., reviewer (reviewed programs only: the
 //                   reviewers.yml entry matching reviewedBy), goal, teachingProcedure, promptingStrategy,
 //                   errorCorrection, reinforcement, generalization,
@@ -32,6 +34,7 @@ import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { join, dirname, relative } from "node:path";
 import { createHash } from "node:crypto";
 import { ROOT, loadPrograms, loadPublicReviewers } from "./lib/programs.js";
+import { loadSearchTerms, searchData } from "./lib/search.js";
 import { loadLibrarySettings, libraryIndexBlock } from "./lib/library.js";
 
 const FORMAT_VERSION = 1;
@@ -52,7 +55,8 @@ if (errors.length) {
   process.exit(1);
 }
 const library = libraryIndexBlock(ROOT, settings);
-const json = JSON.stringify({ formatVersion: FORMAT_VERSION, contentVersion, reviewers: loadPublicReviewers(), library, programs }, null, 2) + "\n";
+const searchTerms = searchData(programs, loadSearchTerms(ROOT, null).terms).terms;
+const json = JSON.stringify({ formatVersion: FORMAT_VERSION, contentVersion, reviewers: loadPublicReviewers(), library, searchTerms, programs }, null, 2) + "\n";
 
 if (CHECK) {
   let current = "";

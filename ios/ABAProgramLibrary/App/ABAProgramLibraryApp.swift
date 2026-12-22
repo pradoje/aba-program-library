@@ -17,6 +17,7 @@ struct ABAProgramLibraryApp: App {
         WindowGroup {
             RootView()
                 .environment(store)
+                .tint(Theme.accent)
                 .task { await store.checkForUpdates() }
         }
     }

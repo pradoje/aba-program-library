@@ -1,7 +1,7 @@
 import SwiftUI
 import ProgramKit
 
-/// Programs grouped by domain, then subsection, with planned subsections listed as "Coming: …".
+/// Programs grouped by domain, then subsection, with planned subsections listed as "Not in the library yet: …".
 struct BrowseView: View {
     var body: some View {
         NavigationStack {
@@ -25,6 +25,7 @@ struct BrowseScreen: View {
                     ForEach(BrowseGroups.groups(for: store.programs)) { group in
                         DomainSection(group: group)
                     }
+                    RequestProgramLink()
                 }
             }
             .padding(16)
@@ -68,7 +69,7 @@ struct DomainSection: View {
                     .card()
             }
             if !group.comingSoon.isEmpty {
-                Text("Coming: " + group.comingSoon.joined(separator: ", "))
+                Text("Not in the library yet: " + group.comingSoon.joined(separator: ", "))
                     .font(.footnote)
                     .foregroundStyle(.secondary)
                     .padding(.horizontal, 4)

@@ -7,9 +7,10 @@ struct ReportPickerSheet: View {
     @Environment(\.dismiss) private var dismiss
     @State private var query = ""
 
-    private var results: [Program] { ProgramSearch.results(in: store.programs, query: query) }
 
     var body: some View {
+        let result = store.search.search(query)
+        let results = result.matches
         NavigationStack {
             List {
                 if query.isEmpty {
@@ -34,11 +35,26 @@ struct ReportPickerSheet: View {
                             }
                         }
                     }
-                } else if results.isEmpty {
-                    ContentUnavailableView.search(text: query)
+                } else if results.isEmpty && result.related.isEmpty {
+                    if result.planned.isEmpty {
+                        ContentUnavailableView.search(text: query)
+                    } else {
+                        PlannedTopicNote(topic: result.planned)
+                    }
                 } else {
-                    Section("Results") {
-                        ForEach(results) { ReportPickerRow(program: $0) }
+                    if !results.isEmpty {
+                        Section("Results") {
+                            ForEach(results) { ReportPickerRow(program: $0) }
+                        }
+                    }
+                    if !result.related.isEmpty {
+                        Section {
+                            ForEach(result.related) { ReportPickerRow(program: $0) }
+                        } header: {
+                            Text("Related programs")
+                        } footer: {
+                            Text(result.note)
+                        }
                     }
                 }
             }
@@ -68,7 +84,7 @@ struct ReportPickerRow: View {
             HStack(spacing: 12) {
                 Image(systemName: checked ? "checkmark.circle.fill" : "circle")
                     .imageScale(.large)
-                    .foregroundStyle(checked ? Color.accentColor : Color.secondary)
+                    .foregroundStyle(checked ? Theme.accent : Color.secondary)
                 VStack(alignment: .leading, spacing: 2) {
                     Text(program.title).foregroundStyle(.primary)
                     Text(program.metaLine).font(.caption).foregroundStyle(.secondary)
@@ -84,50 +100,76 @@ struct ReportPickerRow: View {
     }
 }
 
-/// Paste program names (one per line, e.g. from the progress report) and add every match at once.
+/// Paste program names (one per line, e.g. from the progress report) and add the matches at once.
+/// A line that names one program exactly is ready to add; anything else asks for a choice.
+/// The text itself is never stored.
 struct ReportPasteSheet: View {
+    private struct Line: Identifiable {
+        let id: Int
+        let text: String
+        let match: ProgramSearch.LineMatch
+    }
+
     @Environment(ProgramStore.self) private var store
     @Environment(\.dismiss) private var dismiss
     @State private var text = ""
+    /// The program chosen for a line that wasn't an exact match, by the line's text.
+    @State private var choices: [String: Program] = [:]
     @FocusState private var focused: Bool
 
-    private var match: ReportPasteMatcher.Result { ReportPasteMatcher.match(text, in: store.programs) }
+    private var lines: [Line] {
+        text.split(omittingEmptySubsequences: false, whereSeparator: \.isNewline).enumerated().compactMap { index, raw in
+            let match = store.search.matchLine(String(raw))
+            return match == .empty ? nil : Line(id: index + 1, text: String(raw), match: match)
+        }
+    }
+
+    /// Programs to add, once each, in the pasted order.
+    private func selected(_ lines: [Line]) -> [Program] {
+        var seen = Set(store.reportIDs)
+        return lines.compactMap { line in
+            switch line.match {
+            case .exact(let program): program
+            case .suggest: choices[line.text]
+            default: nil
+            }
+        }
+        .filter { seen.insert($0.id).inserted }
+    }
 
     var body: some View {
+        let lines = lines
+        let programs = selected(lines)
         NavigationStack {
             Form {
                 Section {
                     TextEditor(text: $text)
                         .frame(minHeight: 140)
                         .focused($focused)
+                        .accessibilityLabel("Program names, one per line")
                         .overlay(alignment: .topLeading) {
                             if text.isEmpty {
-                                Text("One program per line, for example:\nPrepositions\nPronouns")
+                                Text("One program per line, for example:\nHandwashing\nReceptive ID")
                                     .foregroundStyle(.tertiary)
                                     .padding(.top, 8).padding(.leading, 5)
                                     .allowsHitTesting(false)
+                                    .accessibilityHidden(true)
                             }
                         }
                 } header: {
                     Text("Program names")
                 } footer: {
-                    Text("Only program names are used. Don't paste client details.")
+                    Text("Program names only. Don't paste a whole report or anything that identifies a client. Your text isn't saved or sent anywhere; only the programs you add are kept.")
                 }
 
-                if !match.programs.isEmpty {
-                    Section("Found (\(match.programs.count))") {
-                        ForEach(match.programs) { program in
-                            Label(program.title, systemImage: store.isInReport(program) ? "checkmark.circle.fill" : "plus.circle")
+                if !lines.isEmpty {
+                    Section("What was found") {
+                        ForEach(lines) { line in
+                            VStack(alignment: .leading, spacing: 4) {
+                                Text("Line \(line.id)").font(.caption).foregroundStyle(.secondary)
+                                row(for: line)
+                            }
                         }
-                    }
-                }
-                if !match.unmatched.isEmpty {
-                    Section {
-                        ForEach(match.unmatched, id: \.self) { Text($0).foregroundStyle(.secondary) }
-                    } header: {
-                        Text("Not found (\(match.unmatched.count))")
-                    } footer: {
-                        Text("These aren't in the library yet, or are spelled differently. You can add programs one by one with Add programs.")
                     }
                 }
             }
@@ -136,14 +178,35 @@ struct ReportPasteSheet: View {
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) { Button("Cancel") { dismiss() } }
                 ToolbarItem(placement: .confirmationAction) {
-                    Button("Add \(match.programs.count)") {
-                        store.addToReport(match.programs)
+                    Button("Add \(programs.count)") {
+                        store.addToReport(programs)
                         dismiss()
                     }
-                    .disabled(match.programs.isEmpty)
+                    .disabled(programs.isEmpty)
                 }
             }
             .onAppear { focused = true }
+        }
+    }
+
+    @ViewBuilder private func row(for line: Line) -> some View {
+        switch line.match {
+        case .exact(let program):
+            if store.isInReport(program) {
+                Text("\(program.title) · already in the report").foregroundStyle(.secondary)
+            } else {
+                Label(program.title, systemImage: "checkmark.circle.fill")
+            }
+        case .suggest(let options, let note):
+            Picker("No exact match", selection: $choices[line.text]) {
+                Text("Leave out").tag(Program?.none)
+                ForEach(options) { Text($0.title).tag(Program?.some($0)) }
+            }
+            if !note.isEmpty { Text(note).font(.footnote).foregroundStyle(.secondary) }
+        case .planned(let topic):
+            PlannedTopicNote(topic: topic)
+        case .none, .empty:
+            Text("No program found. Left out.").foregroundStyle(.secondary)
         }
     }
 }

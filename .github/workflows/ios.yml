@@ -2,10 +2,10 @@ name: iOS logic tests
 
 on:
   pull_request:
-    paths: ["ios/**", "programs/**", ".github/workflows/ios.yml"]
+    paths: ["ios/**", "programs/**", "search-terms.yml", ".github/workflows/ios.yml"]
   push:
     branches: [main]
-    paths: ["ios/**", "programs/**", ".github/workflows/ios.yml"]
+    paths: ["ios/**", "programs/**", "search-terms.yml", ".github/workflows/ios.yml"]
   workflow_dispatch:
 
 permissions:

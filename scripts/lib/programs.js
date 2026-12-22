@@ -104,8 +104,8 @@ const withEvidence = (p) => ({ ...p, evidenceSummary: evidenceSummary(p) });
 /// Which programs a build publishes. This is the only place that decides it, so the website,
 /// programs.json and the app's bundled copy always agree.
 ///
-///   default            release: launch AND status: reviewed   (live site, App Store programs.json)
-///   includeDrafts      release: launch, any status             (previews, development app bundle)
+///   default            release: launch AND status: reviewed   (live site, the app's programs.json)
+///   includeDrafts      release: launch, any status             (previews)
 ///   includeBacklog     every program                           (local checks only; never in CI or deploys)
 ///
 /// Backlog programs are still validated by validate.js; they just never get a page, card,

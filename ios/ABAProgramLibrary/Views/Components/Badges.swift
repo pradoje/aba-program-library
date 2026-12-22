@@ -1,13 +1,14 @@
 import SwiftUI
 import ProgramKit
 
-/// "BCBA review pending" for drafts, "BCBA reviewed" once approved.
+/// "BCBA review pending" for drafts, "BCBA reviewed" once approved, "Independently reviewed" only
+/// after a second review by someone who doesn't maintain the library.
 struct ReviewBadge: View {
-    let status: ReviewStatus
+    let program: Program
 
     var body: some View {
-        let reviewed = status == .reviewed
-        Label(reviewed ? "BCBA reviewed" : "BCBA review pending",
+        let reviewed = program.isReviewed
+        Label(!reviewed ? "BCBA review pending" : program.independentReviews.isEmpty ? "BCBA reviewed" : "Independently reviewed",
               systemImage: reviewed ? "checkmark.seal.fill" : "clock")
             .font(.caption.weight(.semibold))
             .padding(.horizontal, 8)
@@ -67,11 +68,17 @@ struct FlowLayout: Layout {
         for row in arrange(width: bounds.width, subviews: subviews) {
             var x = bounds.minX
             for index in row.indices {
-                let size = subviews[index].sizeThatFits(.unspecified)
+                let size = size(of: subviews[index], width: bounds.width)
                 subviews[index].place(at: CGPoint(x: x, y: bounds.minY + row.y), proposal: ProposedViewSize(size))
                 x += size.width + spacing
             }
         }
+    }
+
+    /// The natural size, or wrapped to the full width when that is too wide.
+    private func size(of subview: LayoutSubview, width: CGFloat) -> CGSize {
+        let ideal = subview.sizeThatFits(.unspecified)
+        return ideal.width <= width ? ideal : subview.sizeThatFits(ProposedViewSize(width: width, height: nil))
     }
 
     private struct Row { var indices: [Int] = []; var y: CGFloat = 0; var width: CGFloat = 0; var height: CGFloat = 0 }
@@ -80,7 +87,7 @@ struct FlowLayout: Layout {
         var rows: [Row] = []
         var row = Row()
         for index in subviews.indices {
-            let size = subviews[index].sizeThatFits(.unspecified)
+            let size = size(of: subviews[index], width: width)
             if !row.indices.isEmpty, row.width + spacing + size.width > width {
                 rows.append(row)
                 row = Row(y: row.y + row.height + spacing)
@@ -108,8 +115,7 @@ struct Chip: View {
 
 #Preview {
     VStack(alignment: .leading, spacing: 12) {
-        ReviewBadge(status: .draft)
-        ReviewBadge(status: .reviewed)
+        ReviewBadge(program: ProgramStore.previewProgram)
         StudiesLabel(program: ProgramStore.previewProgram)
         FlowLayout { ForEach(ProgramStore.previewProgram.targets, id: \.self) { Chip(text: $0) } }
     }

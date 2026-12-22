@@ -160,6 +160,7 @@ public enum ProtocolDocument {
     private static func footer(_ p: Program, date: String, note: String? = nil) -> String {
         var body = ""
         body += "<p class=\"footer\">Review status: \(e(p.reviewStatusLine)) Exported \(e(date)).<br>"
+        if p.isReviewed { body += "\(e(p.reviewExplanation))<br>" }
         if let note { body += "\(e(note)) " }
         body += "Original summary of published research. No article text is reproduced. \(e(Program.supervisionDisclaimer))<br>"
         body += "How to credit: \(e(LibrarySettings.creditText))</p>"

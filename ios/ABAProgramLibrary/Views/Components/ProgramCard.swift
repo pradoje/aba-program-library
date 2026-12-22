@@ -4,6 +4,7 @@ import ProgramKit
 /// Result card used on Search and Saved: title, domain line, summary, studies cited, review status, bookmark.
 struct ProgramCard: View {
     @Environment(\.openProgram) private var openProgram
+    @AppStorage(SettingsKey.compactList) private var compact = false
     let program: Program
 
     var body: some View {
@@ -15,16 +16,18 @@ struct ProgramCard: View {
                         .foregroundStyle(.primary)
                     Text(program.metaLine)
                         .font(.subheadline)
-                        .foregroundStyle(Color.accentColor)
-                    Text(program.summary)
-                        .font(.subheadline)
-                        .foregroundStyle(.secondary)
-                        .lineLimit(3)
-                    HStack(spacing: 10) {
-                        StudiesLabel(program: program)
-                        ReviewBadge(status: program.status)
+                        .foregroundStyle(Theme.accent)
+                    if !compact {
+                        Text(program.summary)
+                            .font(.subheadline)
+                            .foregroundStyle(.secondary)
+                            .lineLimit(3)
+                        FlowLayout(spacing: 10) {
+                            StudiesLabel(program: program)
+                            ReviewBadge(program: program)
+                        }
+                        .padding(.top, 2)
                     }
-                    .padding(.top, 2)
                 }
                 .multilineTextAlignment(.leading)
                 .frame(maxWidth: .infinity, alignment: .leading)

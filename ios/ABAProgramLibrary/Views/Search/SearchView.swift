@@ -17,10 +17,6 @@ struct SearchScreen: View {
     @State private var domain: Domain?
     @State private var design: String?
 
-    private var results: [Program] {
-        ProgramSearch.results(in: store.programs, query: query, domain: domain, design: design)
-    }
-
     /// Designs used by at least one program's studies, in the fixed list's order.
     private var availableDesigns: [String] {
         let used = Set(store.programs.flatMap(\.studyDesigns))
@@ -28,6 +24,7 @@ struct SearchScreen: View {
     }
 
     var body: some View {
+        let result = store.search.search(query, domain: domain, design: design)
         ScrollView {
             LazyVStack(alignment: .leading, spacing: 12) {
                 if let error = store.loadError {
@@ -49,19 +46,37 @@ struct SearchScreen: View {
                     .pickerStyle(.menu)
                     .accessibilityHint("Shows only programs with a study of this design")
                 }
-                Text(resultLabel)
+                Text(resultLabel(result))
                     .font(.footnote)
                     .foregroundStyle(.secondary)
-                ForEach(results) { program in
+                if !result.planned.isEmpty {
+                    PlannedTopicNote(topic: result.planned).font(.subheadline).card()
+                }
+                ForEach(result.matches) { program in
                     ProgramCard(program: program)
                 }
-                if results.isEmpty {
+                if !result.related.isEmpty {
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text("Related programs")
+                            .font(.title3.weight(.semibold))
+                            .accessibilityAddTraits(.isHeader)
+                        Text(result.note.isEmpty ? "Check each one fits what you need." : result.note)
+                            .font(.footnote)
+                            .foregroundStyle(.secondary)
+                    }
+                    .padding(.top, 12)
+                    ForEach(result.related) { program in
+                        ProgramCard(program: program)
+                    }
+                }
+                if result.matches.isEmpty && result.related.isEmpty && result.planned.isEmpty {
                     Text(emptyText)
                         .font(.subheadline)
                         .foregroundStyle(.secondary)
                         .frame(maxWidth: .infinity)
                         .padding(.vertical, 32)
                 }
+                RequestProgramLink()
                 }
             }
             .padding(.horizontal, 16)
@@ -73,16 +88,37 @@ struct SearchScreen: View {
                     prompt: "Search programs, targets, skills")
     }
 
-    private var resultLabel: String {
-        let n = results.count
+    private func resultLabel(_ result: ProgramSearch.Result) -> String {
+        let n = result.matches.count
         return (n == 1 ? "1 program" : "\(n) programs") + (domain.map { " in \($0.name)" } ?? "")
             + (design.map { " with a \($0) study" } ?? "")
+            + (result.related.isEmpty ? "" : " · \(result.related.count) related")
     }
 
     private var emptyText: String {
         let q = query.trimmingCharacters(in: .whitespaces)
         if !q.isEmpty { return "No programs match “\(q)” yet." }
         return "No programs in \(domain?.name ?? "this domain") yet. More are being drafted."
+    }
+}
+
+/// Shown when a search or pasted line names a topic the library doesn't have yet.
+struct PlannedTopicNote: View {
+    let topic: String
+
+    var body: some View {
+        Text("“\(topic)” isn't in the library yet.").foregroundStyle(.secondary)
+    }
+}
+
+/// Opens the website's request form.
+struct RequestProgramLink: View {
+    var body: some View {
+        Link("Don't see what you need? Request a program", destination: LibrarySettings.page("request.html"))
+            .font(.subheadline)
+            .frame(maxWidth: .infinity)
+            .padding(.vertical, 12)
+            .accessibilityHint("Opens the request page on the website")
     }
 }
 
@@ -108,8 +144,8 @@ struct DomainChips: View {
                 .font(.subheadline.weight(.medium))
                 .padding(.horizontal, 14)
                 .padding(.vertical, 7)
-                .foregroundStyle(selected ? Color.white : Color.primary)
-                .background(selected ? Color.accentColor : Color(.secondarySystemGroupedBackground), in: Capsule())
+                .foregroundStyle(selected ? Theme.onAccent : Color.primary)
+                .background(selected ? Theme.accent : Color(.secondarySystemGroupedBackground), in: Capsule())
         }
         .buttonStyle(.plain)
         .accessibilityAddTraits(selected ? .isSelected : [])

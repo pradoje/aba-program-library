@@ -2,13 +2,30 @@ import SwiftUI
 import UIKit
 import ProgramKit
 
-/// The Sources tab: one card per cited study, with links and "Copy citation" (APA).
+/// The Sources tab: one card per cited source, grouped by kind so primary evidence, reviews and
+/// guidance are never mixed up, with links and "Copy citation" (APA).
 struct SourcesView: View {
-    let sources: [Source]
+    let program: Program
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
-            ForEach(sources, id: \.self) { SourceCard(source: $0) }
+            (Text("Evidence at a glance: ").bold() + Text(program.studiesCitedLabel))
+                .font(.subheadline)
+                .padding(.horizontal, 4)
+            ForEach(SourceKind.allCases, id: \.self) { kind in
+                let sources = program.sources.filter { $0.kind == kind }
+                if !sources.isEmpty {
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text("\(kind.heading) · \(sources.count)")
+                            .font(.headline)
+                            .accessibilityAddTraits(.isHeader)
+                        Text(kind.note).font(.footnote).foregroundStyle(.secondary)
+                    }
+                    .padding(.horizontal, 4)
+                    .padding(.top, 8)
+                    ForEach(sources, id: \.self) { SourceCard(source: $0) }
+                }
+            }
             Text("Summaries are original. Read the full articles on the publisher's site.")
                 .font(.footnote)
                 .foregroundStyle(.secondary)
@@ -19,7 +36,6 @@ struct SourcesView: View {
 
 struct SourceCard: View {
     let source: Source
-    @State private var copied = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
@@ -72,25 +88,36 @@ struct SourceCard: View {
                 Label("View on publisher site", systemImage: "arrow.up.right.square")
             }
         }
+        CopyButton(title: "Copy citation", text: source.apaCitation)
+            .accessibilityHint("Copies the APA citation")
+    }
+}
+
+/// Copies text and says "Copied" for a moment.
+struct CopyButton: View {
+    let title: String
+    let text: String
+    @State private var copied = false
+
+    var body: some View {
         Button {
-            UIPasteboard.general.string = source.apaCitation
+            UIPasteboard.general.string = text
             copied = true
             Task {
                 try? await Task.sleep(for: .seconds(1.8))
                 copied = false
             }
         } label: {
-            Label(copied ? "Copied" : "Copy citation", systemImage: copied ? "checkmark" : "doc.on.doc")
+            Label(copied ? "Copied" : title, systemImage: copied ? "checkmark" : "doc.on.doc")
         }
         .buttonStyle(.borderless)
         .sensoryFeedback(.success, trigger: copied) { _, new in new }
-        .accessibilityHint("Copies the APA citation")
     }
 }
 
 #Preview {
     ScrollView {
-        SourcesView(sources: ProgramStore.previewProgram.sources).padding()
+        SourcesView(program: ProgramStore.previewProgram).padding()
     }
     .background(Color(.systemGroupedBackground))
 }

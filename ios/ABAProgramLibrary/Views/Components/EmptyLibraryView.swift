@@ -11,7 +11,7 @@ struct EmptyLibraryView: View {
         } actions: {
             Label("Run under the supervision of a BCBA.", systemImage: "exclamationmark.shield.fill")
                 .font(.footnote.weight(.semibold))
-                .foregroundStyle(Theme.reviewedForeground)
+                .foregroundStyle(Theme.accent)
         }
         .frame(maxWidth: .infinity)
         .accessibilityElement(children: .combine)
