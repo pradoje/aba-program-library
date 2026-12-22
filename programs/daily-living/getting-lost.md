@@ -86,9 +86,10 @@ sources:
   evidenceNote: "Summary from the published abstract; full text not read."
   summary: "A review of research on teaching safety skills (such as crossing the street, fire safety and responding to strangers) to people with developmental disabilities. Across many skills, people and settings, prompting, reinforcement and role-play were generally effective teaching methods, but how well skills carried over to real situations varied from study to study. Cited for the overall body of safety-skills research, not as a test of this exact protocol."
 release: launch
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-22
+reviewedContentHash: "2bbbe6fa49510a4e"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"

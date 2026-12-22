@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": "619adbfbafad",
+  "contentVersion": "fd811f0a2ce4",
   "reviewers": [
     {
       "name": "Juan Prado",
@@ -28,6 +28,36 @@
     ]
   },
   "searchTerms": [
+    {
+      "terms": [
+        "toothbrushing",
+        "tooth brushing",
+        "brushing teeth",
+        "brush teeth",
+        "teeth brushing",
+        "brushing your teeth"
+      ],
+      "programs": [
+        "toothbrushing"
+      ],
+      "related": [],
+      "note": "",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "handwashing",
+        "hand washing",
+        "washing hands",
+        "wash hands"
+      ],
+      "programs": [
+        "handwashing"
+      ],
+      "related": [],
+      "note": "",
+      "planned": ""
+    },
     {
       "terms": [
         "receptive ID",
@@ -220,7 +250,11 @@
       ],
       "programs": [],
       "related": [
-        "cleaning-up"
+        "handwashing",
+        "toothbrushing",
+        "getting-dressed",
+        "cleaning-up",
+        "following-a-schedule"
       ],
       "note": "Daily living programs in this library.",
       "planned": ""
@@ -243,12 +277,56 @@
     },
     {
       "terms": [
+        "dressing",
+        "getting dressed",
+        "putting on clothes"
+      ],
+      "programs": [
+        "getting-dressed"
+      ],
+      "related": [],
+      "note": "",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "elopement",
+        "getting lost",
+        "lost",
+        "separated",
+        "wandering",
+        "safety skills"
+      ],
+      "programs": [],
+      "related": [
+        "getting-lost"
+      ],
+      "note": "This program teaches asking for help when separated from a caregiver. It is not a plan for elopement or wandering, which needs the BCBA's own safety assessment.",
+      "planned": ""
+    },
+    {
+      "terms": [
         "activity schedule",
         "activity schedules",
         "independent play"
       ],
       "programs": [
         "playing-independently-with-activity-schedules"
+      ],
+      "related": [
+        "following-a-schedule"
+      ],
+      "note": "",
+      "planned": ""
+    },
+    {
+      "terms": [
+        "visual schedule",
+        "picture schedule",
+        "schedule following"
+      ],
+      "programs": [
+        "following-a-schedule"
       ],
       "related": [],
       "note": "",
@@ -4032,6 +4110,900 @@
         "maintainer": true
       },
       "evidenceSummary": "3 single-case studies (12 participants) · 1 systematic review"
+    },
+    {
+      "id": "prog-following-a-schedule-001",
+      "title": "Following a schedule",
+      "slug": "following-a-schedule",
+      "domain": "Daily Living",
+      "subsection": "Chores & routines",
+      "skillType": [
+        "Self-management",
+        "Chaining"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Domestic"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Personal"
+        }
+      ],
+      "summary": "Teaches the learner to use a picture, photo or device schedule to move through a daily routine (such as getting ready in the morning or after-school chores and play) on their own, starting with the least help that works (pointing or modeling), using light hand guidance only if it is accepted and needed, with no spoken prompts, then fading the adult away.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Matches a photo or picture to the real object or place",
+        "Can do each activity on the schedule alone, or is learning it in another program (for example, Toothbrushing, Getting dressed, Simple chores)",
+        "Turns pages or taps a screen"
+      ],
+      "materials": [
+        "Schedule: a binder with one photo or picture per page, a strip on the wall, a tablet app or a watch that shows a picture for each activity",
+        "Materials for each activity, kept where the learner can find them",
+        "Optional: a picture of a preferred activity or reward at the end of the schedule",
+        "Timer, if activities have a set length",
+        "Data sheet (on-schedule and on-task, steps done without help), pen or app",
+        "Reinforcers identified by a recent preference assessment"
+      ],
+      "masteryCriteria": "Set by the supervising BCBA for each learner: the learner moves through the whole schedule with no prompts, on task and on schedule for at least 80% of the time, for 5 consecutive sessions (MacDuff et al., 1993 used 80% across 5 sessions), and keeps doing so when the order is changed or a new picture is added.",
+      "targets": [
+        "Follow a 2–3 picture schedule for a short routine with an adult nearby",
+        "Follow a morning routine schedule (toilet, wash, dress, breakfast, brush teeth, backpack)",
+        "Follow an after-school schedule that mixes chores, homework and play",
+        "Keep following the schedule when the order changes or a new picture is added",
+        "Follow the schedule with no adult in the room",
+        "Check a schedule on a watch or phone instead of a binder"
+      ],
+      "sources": [
+        {
+          "authors": "MacDuff, G. S., Krantz, P. J., & McClannahan, L. E.",
+          "year": "1993",
+          "title": "Teaching children with autism to use photographic activity schedules: Maintenance and generalization of complex response chains",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "26",
+          "issue": "1",
+          "pages": "89–97",
+          "doi": "10.1901/jaba.1993.26-89",
+          "pmid": "8473261",
+          "pmcid": "PMC1297722",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8473261/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 4,
+          "ages": "9–14 years",
+          "population": "autism (boys)",
+          "summary": "Four boys with autism (9–14 years) in a group home learned to follow a six-photo binder of leisure and homework activities during an hour of free time. Staff gave no spoken prompts; they guided from behind, then faded to following nearby and finally left. All four stayed on task and on schedule over 90% of the time, and kept doing so with photos reordered and new activities swapped in."
+        },
+        {
+          "authors": "Jimenez-Gomez, C., Haggerty, K., & Topçuoğlu, B.",
+          "year": "2021",
+          "title": "Wearable activity schedules to promote independence in young children",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "54",
+          "issue": "1",
+          "pages": "197–216",
+          "doi": "10.1002/jaba.756",
+          "pmid": "32767406",
+          "url": "https://doi.org/10.1002/jaba.756",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 5,
+          "ages": "not confirmed from the full text",
+          "population": "3 with autism, 2 typically developing",
+          "evidenceNote": "Single-case design; the specific design was not confirmed from the full text.",
+          "summary": "A child's watch showed a picture for each activity at set times and vibrated every minute. Two typically developing children used it to complete a morning routine on their own, and three autistic boys used it to move through three 5-minute play activities and clean-up. With the watch, independent engagement was as high as or higher than with adult spoken prompts, and the children asked the adult for attention less often. Praise at the end was the only reward."
+        },
+        {
+          "authors": "Shipley-Benamou, R., Lutzker, J. R., & Taubman, M.",
+          "year": "2002",
+          "title": "Teaching daily living skills to children with autism through instructional video modeling",
+          "journal": "Journal of Positive Behavior Interventions",
+          "volume": "4",
+          "issue": "3",
+          "pages": "166–177",
+          "doi": "10.1177/10983007020040030501",
+          "url": "https://doi.org/10.1177/10983007020040030501",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 3,
+          "ages": "5 years",
+          "population": "autism",
+          "evidenceNote": "Single-case design; the specific design was not confirmed from the full text.",
+          "summary": "Three 5-year-olds with autism learned household tasks such as setting the table and feeding a pet from a short over-the-shoulder video watched before each try, and kept doing them without the video. Cited here as one way to teach a single activity before it goes on the schedule."
+        },
+        {
+          "authors": "Koyama, T., & Wang, H.-T.",
+          "year": "2011",
+          "title": "Use of activity schedule to promote independent performance of individuals with autism and other intellectual disabilities: A review",
+          "journal": "Research in Developmental Disabilities",
+          "volume": "32",
+          "issue": "6",
+          "pages": "2235–2242",
+          "doi": "10.1016/j.ridd.2011.05.003",
+          "pmid": "21645988",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21645988/",
+          "role": "Review",
+          "design": "systematic review or meta-analysis",
+          "participants": "not applicable",
+          "ages": "not applicable",
+          "population": "23 experimental activity-schedule studies with people with autism or intellectual disabilities",
+          "evidenceNote": "Summary from the published abstract.",
+          "summary": "A review of 23 experimental studies in which learners with autism or other intellectual disabilities were taught to use their own activity schedule for several activities. Schedules increased engagement and on-task behavior most often, and also helped learners start and move between activities on their own and, in some studies, arrange their own schedule. Few studies measured social validity or had caregivers run the schedules. Cited for the overall body of activity-schedule research, not as a test of this exact protocol."
+        },
+        {
+          "authors": "National Joint Committee for the Communication Needs of Persons With Severe Disabilities",
+          "year": "2016",
+          "title": "Communication Bill of Rights",
+          "journal": "American Speech-Language-Hearing Association (web page; first published in Brady et al., 2016, American Journal on Intellectual and Developmental Disabilities)",
+          "url": "https://www.asha.org/NJC/Communication-Bill-of-Rights/",
+          "role": "Guideline",
+          "design": "other",
+          "participants": "not applicable",
+          "ages": "not applicable",
+          "population": "not applicable (guidance page, not a study)",
+          "summary": "A statement of the communication rights of people with severe disabilities, including the right to request, to refuse or reject, to choose, to have their communication acknowledged and responded to even when the request cannot be granted, and to have working AAC available at all times. Cited here for those rights, not as a test of this protocol."
+        },
+        {
+          "authors": "Behavior Analyst Certification Board",
+          "year": "2020",
+          "title": "Ethics Code for Behavior Analysts",
+          "journal": "Behavior Analyst Certification Board (effective January 1, 2022)",
+          "url": "https://www.bacb.com/ethics-information/ethics-codes/",
+          "role": "Guideline",
+          "design": "other",
+          "participants": "not applicable",
+          "ages": "not applicable",
+          "population": "not applicable (guidance page, not a study)",
+          "summary": "The professional ethics code for BCBAs and BCaBAs. Cited for the general duties it sets out, such as protecting client dignity, privacy and welfare, obtaining consent, and supervising the people who carry out services. It does not prescribe the specific steps in this protocol."
+        }
+      ],
+      "contributors": [],
+      "release": "launch",
+      "status": "reviewed",
+      "reviewedBy": "Juan Prado, BCBA",
+      "reviewedDate": "2026-12-22",
+      "version": "0.4",
+      "reviewHistory": [
+        {
+          "version": "0.1",
+          "reviewedBy": "Juan Prado, BCBA",
+          "reviewedDate": "2026-12-15",
+          "note": "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
+        },
+        {
+          "version": "0.2",
+          "reviewedBy": "Juan Prado, BCBA",
+          "reviewedDate": "2026-12-19",
+          "note": "Covers version 0.2 only. Version 0.3 applies accepted proposals from the December 19, 2026 review packet (following-a-schedule-summary)."
+        },
+        {
+          "version": "0.3",
+          "reviewedBy": "Juan Prado, BCBA",
+          "reviewedDate": "2026-12-19",
+          "note": "Covers version 0.3 only. Version 0.4 adds what happens after teaching stops (essential-care follow-up to the new assent wording)."
+        }
+      ],
+      "goal": "The learner will use a picture or device schedule to complete a daily routine of several activities in order, and to move from one activity to the next, without adult reminders.\n\n**How this fits the research.** Teaching learners to follow a picture or device schedule, with adult prompts given from behind and faded, is common practice in ABA programs for independence. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 3 small single-case studies with 12 participants in total (10 autistic learners, aged 5–14 where reported, and 2 typically developing children). A review of 23 experimental activity-schedule studies (Koyama & Wang, 2011) found that schedules helped learners with autism or intellectual disabilities stay engaged, start and move between activities on their own and, in some studies, arrange their own schedules.",
+      "whenNotToUse": "- The learner cannot yet do the activities on the schedule, and is not learning them elsewhere.\n- The schedule is used to push through activities the learner is upset by; ask the BCBA to change the activity first.",
+      "teachingProcedure": "1. **Choose the routine with the family**, such as getting ready in the morning or after-school time. Make sure the learner can already do each activity, or teach it first in its own program.\n2. **Make the schedule**. One photo or picture per page (binder) or per slot (strip, tablet or watch), in the order of the routine. Start with 2–3 activities and add more over time. A preferred activity can be the last picture.\n3. **Baseline.** Give one instruction (\"Check your schedule\" or \"Time for your morning routine\") and record, without prompting, whether the learner opens the schedule, looks at the picture, gets the materials, does the activity, puts it away and goes to the next picture.\n4. **Start with orientation and an agreed cue.** Before teaching, sit or stand where the learner can see you and the schedule. Show the schedule, go through the pictures together, and say what each one means. Agree on the cue that starts the routine (\"Check your schedule\", a tap on the book, or a timer) and on how the learner can ask for help or a break (a word, sign, help card or device message). Honor those requests whenever they are made.\n5. **Teach with the least help that works, starting with modeling or pointing**. After the cue, wait; if the learner does not start, point to the picture, then model the step on your own (open the schedule, point to the picture, get the materials). Use hand guidance only if the learner accepts it and less help has not worked, and stop at once if they pull away. Keep spoken prompts few, so the schedule, not your words, becomes the cue. MacDuff et al. (1993) instead used silent graduated guidance from behind the learner from the start; that is the study procedure, described in Sources, not the default here.\n6. **Fade your help** (adapted from MacDuff et al., 1993): from modeling or pointing (or, where used, hand guidance) to a light gesture, then standing close, then farther away, then out of the room. Move to the next level once the learner stays on schedule at the current one.\n7. **Record which steps the schedule alone supports.** For each step (open schedule, look at picture, get materials, do activity, put away, go to next), record whether the learner did it with the schedule only, or which help they needed. This shows which steps the pictures carry and which still depend on an adult.\n8. **Keep spoken reminders to one**. If the learner wanders off or stops, restate the first instruction once (\"Check your schedule\") or guide silently back to the schedule (Jimenez-Gomez et al., 2021).\n9. **Test flexibility.** Once the learner follows the schedule alone, change the order of the pictures and swap in new activities; if they follow the new order, the pictures are guiding them (MacDuff et al., 1993).\n10. **Move to a more portable or typical format when ready**: a smaller book, a phone or tablet app, or a watch that shows the next activity and vibrates (Jimenez-Gomez et al., 2021).\n11. **Use the schedule every day** in the real routine and coach caregivers to use the same steps.\n12. **Review data weekly** and add activities, change the format or fade the adult further.",
+      "promptingStrategy": "- **Least help first:** pointing to the picture or modeling the step, then (only if accepted and needed) light hand guidance, faded to standing close and then distance. MacDuff et al. (1993) used silent guidance from behind, faded to shadowing and then distance.\n- **Visual prompts from the schedule itself**, not adult reminders; repeated spoken reminders may become the learner's cue to move and add chances for adult attention (Jimenez-Gomez et al., 2021).\n- If a single activity is not yet learned, teach it separately, for example with a short video (Shipley-Benamou et al., 2002).",
+      "errorCorrection": "1. **Skips a picture or goes out of order:** point to the schedule and the missed picture.\n2. **Stops or wanders off:** restate the opening instruction once, or point back to the schedule (Jimenez-Gomez et al., 2021). If the learner asks for help or a break, give it; that is not an error.\n3. **Can't do an activity:** take that activity off the schedule for now and teach it in its own program.\n4. **Problem behavior at a certain activity:** tell the BCBA; consider moving a preferred activity right after it.",
+      "assentAndStopping": "- Watch for signs the learner does not want to go on: saying or signing \"no\" or \"stop\", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness.\n- When you see one, pause. Acknowledge it (\"OK, you want a break\"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach.\n- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response.\n- If the learner declines to return after a break, end this teaching activity without requiring another response. Acknowledge their communication, support the transition, and document what happened. If the learner independently chooses to return, offer an easy or preferred activity.\n- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness.\n- Asking for help or a break is always allowed and is not an error (see Error correction).\n- Ending the teaching activity does not take the schedule away. The learner keeps their schedule, and an adult helps them move to the next activity with whatever support they accept.",
+      "reinforcement": "- Praise at the end of the schedule (\"You did your whole morning routine!\") (Jimenez-Gomez et al., 2021 used praise at the end only)\n- A preferred activity as the last picture on the schedule\n- Tokens or praise during the routine at first, faded as the learner gets independent\n- Avoid praising during guidance so that the schedule, not your attention, guides the learner",
+      "generalization": "- New orders of the same pictures and new activities (MacDuff et al., 1993)\n- Different routines (morning, after school, bedtime, weekend chores)\n- Home, school and clinic\n- Different schedule formats (binder, strip, tablet, watch)\n- No adult in the room\n- Maintenance probes after mastery, at intervals the BCBA sets for each learner (for example, 2, 4 and 8 weeks; for longer routines, 1, 3 and 6 months)",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner uses a picture schedule (or a tablet or watch) to do a routine, like getting ready in the morning, one activity after another without reminders.\n\n### Get ready\n\n- The schedule your BCBA made, with one picture for each activity\n- Materials for each activity where the learner can find them\n- Something they like at the end of the schedule, if your BCBA added one\n- Data sheet\n\n### Steps\n\n1. Before you start, sit where they can see you and the schedule. Go through the pictures together and say what each one means. Remind them how to ask for help or a break (word, sign, card or device).\n2. Give the cue your BCBA chose: \"Check your schedule.\"\n3. Wait. If they don't start, point to the picture. Still not: show them the step yourself (open the book, point, get the materials). Use your hands on theirs only if your BCBA says so and they are OK with it. Stop if they pull away. Keep talking to a minimum.\n4. When the activity is done, point them to put things away and go back to the schedule for the next picture.\n5. Use less help as your BCBA says: pointing, then standing close, then farther away.\n6. At the end, praise them for finishing the whole schedule.\n7. For each step, write down whether the schedule alone was enough or what help you gave.\n8. If they ask for help or a break, give it. That is not a mistake.\n\n### If they get it wrong or don't respond\n\n1. Skips a picture: point to the right picture.\n2. Stops or walks away: say \"Check your schedule\" once, or point to the schedule.\n3. Can't do one of the activities, or gets upset at one: tell your BCBA.\n\n### When to stop and tell your BCBA\n\n- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.\n- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their AAC to get them to answer.\n- If they say no to coming back after a break, stop this activity. Don't ask for one more try. Tell them you heard them, help them move to the next thing, and write down what happened. If they choose to come back on their own, start with something easy or something they like.\n- Asking for help or a break is always OK.\n- Stopping teaching doesn't mean taking the schedule away. Help them get to the next thing.\n- Tell your BCBA the same day if they often say no to this program or get upset.\n\n### Rewards\n\n- Praise when the whole schedule is done\n- The favorite activity at the end of the schedule\n- Keep praise for the end; let the pictures do the work\n\n### When it's learned\n\nYour BCBA sets the exact rule. Tell your BCBA when the learner follows the whole schedule without any help for 5 sessions in a row, and still does it when the pictures are in a new order.",
+      "reviewer": {
+        "name": "Juan Prado",
+        "credential": "BCBA",
+        "certifyingBody": "BACB",
+        "certificationNumber": "1-20-42600",
+        "maintainer": true
+      },
+      "evidenceSummary": "3 single-case studies (12 participants) · 1 systematic review · 2 guidance sources"
+    },
+    {
+      "id": "prog-getting-dressed-001",
+      "title": "Getting dressed",
+      "slug": "getting-dressed",
+      "domain": "Daily Living",
+      "subsection": "Dressing",
+      "skillType": [
+        "Self-care",
+        "Chaining"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Personal"
+        }
+      ],
+      "summary": "Teaches the learner to put on their own pants, shirt, socks, shoes and jacket, the right way round and in a sensible order, using a task analysis, chaining, a picture schedule, prompts that fade and praise, with caregivers taught to run the same steps at home.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Takes off simple clothing with little help (see Undressing)",
+        "Follows a simple one-step instruction or a picture cue",
+        "Accepts help with dressing, either the adult doing a step or guiding their hands (helpful, not required)",
+        "Can sit on a chair or bench and stand with support for a few minutes"
+      ],
+      "materials": [
+        "Easy clothing to start (elastic-waist pants or shorts, a loose T-shirt with a clear front picture or tag, short socks, slip-on or hook-and-loop shoes)",
+        "Written task analysis for this learner",
+        "Optional: picture schedule with photos of the learner doing each step (Lim et al., 2021)",
+        "Clothes laid out the same way each time (for example, front side down, tag toward the learner)",
+        "Data sheet (step-by-step task analysis), pen or app",
+        "Reinforcers identified by a recent preference assessment"
+      ],
+      "masteryCriteria": "Set by the supervising BCBA for each learner: each new step independent on 2–3 consecutive trials before the next step is added (Preas & Mathews, 2021 used 2), and the whole routine independent on 3 consecutive opportunities, then confirmed at home on a school or work morning.",
+      "targets": [
+        "Put on pants, shorts or a skirt (pick up by the waist, tag at the back, one leg, the other leg, stand and pull up)",
+        "Put on a pullover shirt (pick up by the bottom, thumbs inside, over the head, one arm, the other arm, pull down)",
+        "Put on socks (hold open, toes in, pull over the heel, pull up)",
+        "Put on slip-on or hook-and-loop shoes (right shoe on right foot, push in, fasten the strap)",
+        "Put on a jacket or coat (see Fasteners for zipping and buttoning)",
+        "Underwear and pajamas once the main items are learned",
+        "Full dressing routine from clothes laid out, then from choosing clothes in a drawer"
+      ],
+      "sources": [
+        {
+          "authors": "Lim, N., O'Reilly, M. F., Londono, F. V., & Russell-George, A.",
+          "year": "2021",
+          "title": "Overcoming language barriers between interventionists and immigrant parents of children with autism spectrum disorder",
+          "journal": "Journal of Autism and Developmental Disorders",
+          "volume": "51",
+          "issue": "8",
+          "pages": "2876–2890",
+          "doi": "10.1007/s10803-020-04754-3",
+          "pmid": "33068219",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33068219/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 4,
+          "ages": "children 4–8 years",
+          "population": "Spanish-speaking mothers of 5 autistic children",
+          "summary": "Four Spanish-speaking mothers of five autistic children aged 4–8 learned, from short Spanish video clips and role-play, to teach a 13-step undress-and-dress routine at home. The steps included picking up pants laid out with the tag facing the child, one leg then the other, pulling up, and picking up the shirt by the bottom corners, thumbs inside the neck, head through, one arm then the other, pulling down. Mothers used a photo schedule of the child and least-to-most prompts (gesture, words, physical help). Three of four mothers used the steps correctly with their child and four of five children did more steps alone, about half to two thirds of steps at follow-up."
+        },
+        {
+          "authors": "Preas, E. J., & Mathews, T. L.",
+          "year": "2021",
+          "title": "Evaluation of caregiver training procedures to teach activities of daily living skills",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "14",
+          "issue": "4",
+          "pages": "958–973",
+          "doi": "10.1007/s40617-020-00513-z",
+          "pmid": "34868809",
+          "pmcid": "PMC8586411",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34868809/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 8,
+          "ages": "children 3–5 years",
+          "population": "caregivers of autistic children",
+          "summary": "Eight parents of autistic 3–5-year-olds learned to teach handwashing with forward chaining, most-to-least prompts with a 2-s wait, hand-over-hand guidance through the untaught steps, praise for a help-free taught step and a toy only after the chain if that step was done alone. Live feedback alone and full behavioral skills training both brought parents to over 90% correct within a few sessions. Putting on a jacket (10 steps) was the untrained test skill; parents only partly carried the method over to it, and the children gained few new steps in the short study."
+        },
+        {
+          "authors": "Slocum, S. K., & Tiger, J. H.",
+          "year": "2011",
+          "title": "An assessment of the efficiency of and child preference for forward and backward chaining",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "44",
+          "issue": "4",
+          "pages": "793–805",
+          "doi": "10.1901/jaba.2011.44-793",
+          "pmid": "22219530",
+          "pmcid": "PMC3251282",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22219530/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 4,
+          "ages": "10–12 years",
+          "population": "learning or attention difficulties",
+          "evidenceNote": "Single-case design; the specific design was not confirmed from the full text.",
+          "summary": "Four 10–12-year-olds with learning or attention difficulties learned 3- to 18-step movement sequences by forward and by backward chaining. Both methods worked, differences were small and not consistent within a child, and children chose both about equally over no teaching. The tasks were arbitrary movement sequences, not self-care."
+        },
+        {
+          "authors": "Bryson, A. M., & Zea, M. D.",
+          "year": "2024",
+          "title": "The effects of motor fluency on dressing tasks and decreasing escape behaviors",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "17",
+          "issue": "1",
+          "pages": "316–322",
+          "doi": "10.1007/s40617-023-00839-4",
+          "pmid": "38405294",
+          "pmcid": "PMC10891001",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38405294/",
+          "role": "Primary study",
+          "design": "case study without experimental control",
+          "participants": 2,
+          "ages": "4 years",
+          "population": "autism",
+          "summary": "Two autistic 4-year-olds who could already dress with most steps done alone took a long time and showed escape behavior (crying, asking for help right away, throwing clothes). Therapists picked out the arm and hand movements behind their slow steps (reaching, pulling a resistance band, pushing and pulling a cart, stretching a rubber band over a shoe like a sock, pulling a headband over the head like a shirt collar) and practiced them in short timed bursts. Total dressing time for shirt, pants, socks and shoes fell from about 15 and 8 minutes to under 4 and 3, and escape behavior dropped. A simple before-and-after design, so cause is not proven."
+        },
+        {
+          "authors": "Vascelli, L., & Iacomini, S.",
+          "year": "2025",
+          "title": "Enhancing living skills in Dravet syndrome through precision teaching: A component-composite approach with an environmental modification",
+          "journal": "Tizard Learning Disability Review",
+          "volume": "30",
+          "issue": "1",
+          "pages": "63–70",
+          "doi": "10.1108/TLDR-12-2023-0033",
+          "url": "https://doi.org/10.1108/TLDR-12-2023-0033",
+          "role": "Primary study",
+          "design": "case study without experimental control",
+          "participants": 1,
+          "ages": "14 years",
+          "population": "Dravet syndrome with autistic traits",
+          "summary": "A 14-year-old with Dravet syndrome, autistic traits and motor difficulties could not put on a zip jacket hanging on a hook. The jacket was laid on a table instead, giving a 7-step routine he could start, and the step he could not do (reaching back for the second sleeve) was practiced on its own as a timed game of reaching behind his shoulder for a toy block. Correct steps per minute rose sharply and held up at home, though less a month later. Single case, no experimental control."
+        },
+        {
+          "authors": "Hume, K., Steinbrenner, J. R., Odom, S. L., Morin, K. L., Nowell, S. W., Tomaszewski, B., Szendrey, S., McIntyre, N. S., Yücesoy-Özkan, S., & Savage, M. N.",
+          "year": "2021",
+          "title": "Evidence-based practices for children, youth, and young adults with autism: Third generation review",
+          "journal": "Journal of Autism and Developmental Disorders",
+          "volume": "51",
+          "issue": "11",
+          "pages": "4013–4032",
+          "doi": "10.1007/s10803-020-04844-2",
+          "pmid": "33449225",
+          "pmcid": "PMC8510990",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33449225/",
+          "role": "Review",
+          "design": "systematic review or meta-analysis",
+          "participants": "not applicable",
+          "ages": "not applicable",
+          "population": "972 intervention articles (1990–2017) with autistic participants from birth to 22 years",
+          "evidenceNote": "Practice counts are from Table 2 of the full text on PMC. A correction was published in 2023 (J Autism Dev Disord 53(1):514).",
+          "summary": "A systematic review of autism intervention research published from 1990 to 2017 (972 articles in total, most of them single-case studies with preschool and elementary-aged children). It names 28 teaching practices with enough evidence to count as evidence-based, among them prompting (140 articles), reinforcement (106), video modeling (97), naturalistic intervention (75), social skills training (74), visual supports (65), parent-implemented intervention (55), peer-based instruction (44), discrete trial training (38), time delay (31), modeling (28) and task analysis (13). Cited for the teaching methods this program is built from, not as a test of this exact protocol."
+        }
+      ],
+      "contributors": [],
+      "release": "launch",
+      "status": "reviewed",
+      "reviewedBy": "Juan Prado, BCBA",
+      "reviewedDate": "2026-12-22",
+      "version": "0.3",
+      "reviewHistory": [
+        {
+          "version": "0.1",
+          "reviewedBy": "Juan Prado, BCBA",
+          "reviewedDate": "2026-12-17",
+          "note": "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
+        },
+        {
+          "version": "0.2",
+          "reviewedBy": "Juan Prado, BCBA",
+          "reviewedDate": "2026-12-19",
+          "note": "Covers version 0.2 only. Version 0.3 adds what happens after teaching stops (essential-care follow-up to the new assent wording)."
+        }
+      ],
+      "goal": "The learner will put on their pants, shirt, socks, shoes and jacket on their own, the right way round and in a sensible order, at natural dressing times at home and in other places.\n\n**How this fits the research.** Breaking dressing into small steps (a task analysis), teaching them with chaining and prompts that fade, and coaching caregivers to teach at real dressing times is common practice in ABA daily-living programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 3 small single-case studies and 2 case reports without experimental control, with 19 participants in total (in 2 of the studies the participants were parents and caregivers of autistic children aged 3–8 learning to teach dressing; the others were 4 children aged 10–12 with learning or attention difficulties and 3 learners aged 4–14 with autism or autistic traits). A large systematic review of 972 autism intervention articles (Hume et al., 2021) lists the methods this program is built from, such as task analysis (13 articles), parent-implemented intervention (55) and prompting (140), among its 28 evidence-based practices.",
+      "whenNotToUse": "- The learner cannot yet take off simple clothes; teach Undressing first.\n- Dressing causes pain, or a motor or sensory difficulty has not been checked; ask an occupational or physical therapist first.\n- The family has not yet agreed who may help with dressing and where; agree on that first (see Teaching procedure step 2).",
+      "teachingProcedure": "1. **Write a task analysis** for each item (see Targets) and link them into one routine. Lim et al. (2021) used 13 steps for pants and shirt (with undressing); Preas & Mathews (2021) used 10 steps for a jacket.\n2. **Practice in private, and let the learner choose**. Dressing practice happens in a private place (bedroom or bathroom with the door closed, or behind a screen), with only the adults the family has agreed to. Offer a choice of garments (two shirts suitable for the weather, for example) and let the learner pick. The learner can ask for help with any particular step (a word, sign, gesture or device message); give that help, and record the step as \"help requested\", which is not an error.\n3. **Start with easy clothes** that are loose and stretchy, with a clear front (a picture) or a tag that shows the back. Lay them out the same way every time, for example pants with the tag facing the learner, as in Lim et al. (2021).\n4. **Baseline.** At a natural time say \"Get dressed\" (or \"Put on your shirt\") and record which steps the learner does with no help. Do not prompt during baseline.\n5. **Choose a chaining method**. Forward and backward chaining were about equally fast in Slocum & Tiger (2011). Backward chaining fits many clothing items: you do the early steps, the learner does the last one (pull the shirt down, pull the pants up) and gets the reward right away. Preas & Mathews (2021) used forward chaining. Teaching the whole routine with prompts on every step is an option for learners who already do several steps.\n6. **Help with untaught steps the way the learner prefers.** Clothes have to end up on, so the adult helps with the steps not yet being taught: by doing that step for the learner, or by guiding their hands if the learner accepts that. Preas & Mathews (2021) guided hand-over-hand through untaught steps.\n7. **Record participation on every step.** For each step, record: did it alone, did part of it, asked for help, or adult did it. This shows independent participation even before whole garments are independent.\n8. **Use a picture schedule if useful.** Lim et al. (2021) made a photo schedule of the child doing each step, sized and arranged the way the child was used to at school (one child needed larger photos in a vertical strip). Point to the next photo as a cue, then fade it.\n9. **Teach at natural times** (morning, after a bath, after swimming) and add short extra practice with one item, for example a jacket before going outside.\n10. **Train caregivers** to run the same steps. Model each step and each level of help, let them practice with you playing the child, then coach them live with the learner. Preas & Mathews (2021) found live feedback alone or full behavioral skills training both worked within a few sessions; Lim et al. (2021) used short video clips of each step. Practise each new item with the caregiver, because the method did not carry over well to an untrained item.\n11. **Choose the setting carefully.** In Lim et al. (2021), one child did better once sessions moved from his \"break room\" to the bathroom. Use a calm place linked with dressing.\n12. **Practice a stuck movement on its own**. If the learner knows the steps but is very slow or upset on one, find the movement behind it (pulling up, reaching back for a sleeve, stretching a sock open) and practice it as a short timed game several times a day, then try the dressing step again. Bryson & Zea (2024) used games such as stretching a rubber band over a shoe and pulling a headband over the head; Vascelli & Iacomini (2025) had the learner reach behind the shoulder for a block. Check with an occupational therapist where one is involved.\n13. **Change the setup if a step cannot be started**. For example, lay the jacket open on a table or the bed instead of on a hook (Vascelli & Iacomini, 2025), or sit down for pants and socks.\n14. **Move to harder clothes** (tighter items, long sleeves, underwear, socks with heels, clothes taken from a drawer) only after the easy versions are learned.\n15. **Review data every few sessions** and adjust the step size, prompt or reinforcer for any step that is not improving.",
+      "promptingStrategy": "Two options:\n- **Least-to-most** (Lim et al., 2021): wait about 3–5 s, then a gesture (point to the item or the next photo), then a short instruction (\"Thumbs inside\"), then physical help.\n- **Most-to-least with a 2-s delay** (Preas & Mathews, 2021): on the step being taught, wait 2 s, then help hand-over-hand; once that step is learned, help on it with a gesture first, then physical help if needed.\n\nFade physical help from the hands to the wrist, elbow and shoulder. Fade the photo schedule once the routine is independent.",
+      "errorCorrection": "1. If the learner starts the wrong step or does a step the wrong way (head into an arm hole, both legs in one leg hole), stop them gently, undo the step and give the next level of help. Lim et al. (2021) modeled clips of exactly these errors for parents.\n2. If the same step is wrong twice in a row, use more help on that step for the next few tries.\n3. If clothing ends up backward or inside out, help fix it right away rather than leaving it, and add a cue (tag, picture on the front) if it keeps happening.\n4. If the learner cries, runs off or hurts themselves during dressing, stay calm and stop the practice. Keep them safe (follow their safety plan if they are hurting themselves), help them get dressed the quickest comfortable way (doing it for them if they accept), and tell the BCBA; Lim et al. (2021) saw this often at the start. Slow, effortful steps can drive this; Bryson & Zea (2024) saw escape behavior drop once the hard movements got easier.",
+      "assentAndStopping": "- Watch for signs the learner does not want to go on: saying or signing \"no\" or \"stop\", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness.\n- When you see one, pause. Acknowledge it (\"OK, you want a break\"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach.\n- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response.\n- If the learner declines to return after a break, end this teaching activity without requiring another response. Acknowledge their communication, support the transition, and document what happened. If the learner independently chooses to return, offer an easy or preferred activity.\n- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness.\n- Practice stays private, and help with any step the learner asks for is always given (see Teaching procedure step 2).\n- If the learner cries, runs off or is hurt, stop practice and help them get dressed the quickest comfortable way (see Error correction).\n- If the learner declines to return but needs to be dressed (for example, to leave the house), an adult helps them dress the quickest comfortable way, with no teaching or prompts. Practice picks up another time.",
+      "reinforcement": "- Short, specific praise right after the step being taught when it is done with no help (\"You pulled your shirt down!\"). Preas & Mathews (2021) gave no praise for a prompted taught step.\n- A preferred item or activity after the whole routine, mainly when the taught step was done with no help (Preas & Mathews, 2021)\n- Over time, the next activity (breakfast, going outside, a favorite show) takes over as the reward",
+      "generalization": "- Home (mornings, after the bath) as well as clinic or school (gym, swimming, coat before recess)\n- Different caregivers using the same steps and prompts; train each caregiver on more than one item\n- Different clothes (shorts and pants, short and long sleeves, different shoes), then choosing clothes from a drawer for the weather\n- Standing and sitting; different rooms\n- Maintenance probes after mastery, at intervals the BCBA sets for each learner (for example, 2, 4 and 8 weeks; for longer routines, 1, 3 and 6 months)",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner puts on their pants, shirt, socks, shoes and jacket on their own, the right way round.\n\n### Get ready\n\n- Easy clothes to start: stretchy pants, a loose T-shirt with a picture on the front, short socks, slip-on or hook-and-loop shoes\n- Lay the clothes out the same way every time (for example, tag facing the learner)\n- A private place to practice (door closed or behind a screen)\n- Two outfits to choose from, right for the weather\n- Your BCBA's written step list for this learner\n- Picture steps, if used\n- Data sheet (one line per step), praise and a reward for the end\n\n### Steps\n\n1. At a natural time (morning, after a bath), in a private place, let them pick between two outfits. Then say \"Get dressed\" or \"Put on your shirt.\"\n2. Your BCBA will tell you which step you are teaching. Help with the other steps so the clothes end up on: do them for them, or guide their hands if they are OK with that. Often you teach the last step first (for example, pulling the shirt down) and add earlier steps later.\n3. On the step you are teaching, give the help your BCBA chose. One way: wait about 3–5 seconds, then point to the item or picture, then tell them the step (\"Thumbs inside\"), then guide their hands.\n4. Praise right away when they do the step with no help.\n5. When they are dressed, give the reward (biggest when the step was done alone).\n6. If one step is slow or upsetting, your BCBA may add a short practice game for that movement (like stretching a rubber band over a shoe) or change the setup (jacket laid on the bed).\n7. If they ask for help with a step, give it. Write \"asked for help\" (not wrong).\n8. Write down each step: did it alone, did part, asked for help, or you did it.\n\n### If they get it wrong or don't respond\n\n1. Wrong way (head in an arm hole, two legs in one leg hole): stop gently, undo it, and help them do it right.\n2. Wrong twice in a row on the same step: give more help on that step next time.\n3. Backward or inside out: fix it together right away.\n4. Crying, running off or hurting themselves: stay calm and stop practice. Keep them safe, help them get dressed the easiest way, and tell your BCBA.\n\n### When to stop and tell your BCBA\n\n- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.\n- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their AAC to get them to answer.\n- If they say no to coming back after a break, stop this activity. Don't ask for one more try. Tell them you heard them, help them move to the next thing, and write down what happened. If they choose to come back on their own, start with something easy or something they like.\n- Asking for help with a step is always OK. Give the help.\n- If they say no but need to get dressed, help them dress the quickest comfortable way, with no teaching.\n- Tell your BCBA the same day if they often say no to this program or get upset.\n\n### Rewards\n\n- Quick praise right after the step you are teaching, when they do it alone\n- A favorite thing when they finish\n- Over time, breakfast, going outside or the next fun thing is the reward\n\n### When it's learned\n\nYour BCBA sets the exact rule. Tell your BCBA when the learner gets dressed with no help 3 times in a row, then at home with a caregiver.",
+      "reviewer": {
+        "name": "Juan Prado",
+        "credential": "BCBA",
+        "certifyingBody": "BACB",
+        "certificationNumber": "1-20-42600",
+        "maintainer": true
+      },
+      "evidenceSummary": "5 primary studies (3 single-case, 2 case study; 19 participants) · 1 systematic review"
+    },
+    {
+      "id": "prog-getting-lost-001",
+      "title": "Getting lost",
+      "slug": "getting-lost",
+      "domain": "Daily Living",
+      "subsection": "Safety",
+      "skillType": [
+        "Safety",
+        "Help seeking"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Community"
+        }
+      ],
+      "summary": "Teaches the learner what to do if they get separated from their caregiver in a store or other public place (call out for the caregiver, then find a worker and say \"I'm lost\"), using rules, planned role-play in real stores with an adult keeping the learner in sight the whole time, and praise. Unannounced checks are used only if the BCBA and the family decide on them in writing.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Calls out or says short phrases, or has a card or device to show \"I'm lost\"",
+        "Can tell store workers from shoppers (uniform, name tag, behind the counter)",
+        "Follows simple rules (\"When I clap, stand up\")",
+        "Has learned through role-play before"
+      ],
+      "materials": [
+        "Stores the family visits often (Bergstrom et al., 2012)",
+        "One or two helpers to watch the learner from a distance for safety during practice and checks",
+        "Optional: a card that says \"I'm lost. Please call my caregiver\" plus a phone number that the family fills in (never on shared worksheets), for learners who do not speak",
+        "Data sheet (called out for caregiver, found a worker, said \"I'm lost\"; 0–3), pen or app",
+        "Reinforcers identified by a recent preference assessment"
+      ],
+      "masteryCriteria": "Set by the supervising BCBA for each learner: score of 3 (called out or signaled for the caregiver, found a worker, and told the worker \"I'm lost\" by speech, card or device; going straight to a worker and telling them also scores 3, as in baseline) on 2 training trials in a row, then on a trial with no trainer present, and then on checks in at least 2 untrained stores (unannounced checks only if the BCBA and family agree in writing; Bergstrom et al., 2012).",
+      "targets": [
+        "Call out \"Mom!\" or \"Dad!\" (or the caregiver's name) loudly when they can't find the caregiver",
+        "If that doesn't work, find a store worker (walk up, face them, stand close)",
+        "Tell the worker \"I'm lost\" (or show the card)",
+        "Stay with the worker until the caregiver comes",
+        "Give their name and caregiver's name when the worker asks (see Personal safety information)",
+        "Do the same in a new store"
+      ],
+      "sources": [
+        {
+          "authors": "Bergstrom, R., Najdowski, A. C., & Tarbox, J.",
+          "year": "2012",
+          "title": "Teaching children with autism to seek help when lost in public",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "45",
+          "issue": "1",
+          "pages": "191–195",
+          "doi": "10.1901/jaba.2012.45-191",
+          "pmid": "22403465",
+          "pmcid": "PMC3297342",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22403465/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 3,
+          "ages": "10–11 years",
+          "population": "autism (boys)",
+          "evidenceNote": "Nonconcurrent multiple baseline design across participants; three boys aged 10–11 (confirmed from the full text).",
+          "summary": "Three boys with autism (10–11 years) were taught in real stores what to do when separated from a parent. Before each trial the therapist reviewed three rules (call out for Mom or Dad; if that doesn't work, find a worker; tell the worker you are lost). The parent quietly walked away, the therapist started a role-play (\"Oh no! Where's Mom? What should you do?\"), and prompted with questions and then directions if needed, praising after the child told a worker. The last training trial was done without the therapist. All three then did the full response in untrained stores, with hidden helpers watching for safety."
+        },
+        {
+          "authors": "Baruni, R. R., & Miltenberger, R. G.",
+          "year": "2022",
+          "title": "Teaching safety skills to children: A discussion of critical features and practice recommendations",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "15",
+          "issue": "3",
+          "pages": "938–950",
+          "doi": "10.1007/s40617-021-00667-4",
+          "pmid": "36465597",
+          "pmcid": "PMC9582057",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36465597/",
+          "role": "Review",
+          "design": "narrative review",
+          "participants": "not applicable",
+          "ages": "not applicable",
+          "population": "safety-skills research with children",
+          "summary": "A review of safety-skills research. Skills should be tested in realistic situations where the child does not know it is a test; generalization needs planning (fading the trainer, many places and people); maintenance checks should continue past 3 months; parents can deliver training; and learners with developmental disabilities may need extra prompting, tangible rewards or video models."
+        },
+        {
+          "authors": "Dixon, D. R., Bergstrom, R., Smith, M. N., & Tarbox, J.",
+          "year": "2010",
+          "title": "A review of research on procedures for teaching safety skills to persons with developmental disabilities",
+          "journal": "Research in Developmental Disabilities",
+          "volume": "31",
+          "issue": "5",
+          "pages": "985–994",
+          "doi": "10.1016/j.ridd.2010.03.007",
+          "pmid": "20427149",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20427149/",
+          "role": "Review",
+          "design": "narrative review",
+          "participants": "not applicable",
+          "ages": "not applicable",
+          "population": "research on teaching safety skills to people with developmental disabilities (number of studies not stated in the abstract)",
+          "evidenceNote": "Summary from the published abstract; full text not read.",
+          "summary": "A review of research on teaching safety skills (such as crossing the street, fire safety and responding to strangers) to people with developmental disabilities. Across many skills, people and settings, prompting, reinforcement and role-play were generally effective teaching methods, but how well skills carried over to real situations varied from study to study. Cited for the overall body of safety-skills research, not as a test of this exact protocol."
+        }
+      ],
+      "contributors": [],
+      "release": "launch",
+      "status": "reviewed",
+      "reviewedBy": "Juan Prado, BCBA",
+      "reviewedDate": "2026-12-22",
+      "version": "0.4",
+      "reviewHistory": [
+        {
+          "version": "0.1",
+          "reviewedBy": "Juan Prado, BCBA",
+          "reviewedDate": "2026-12-13",
+          "note": "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
+        },
+        {
+          "version": "0.2",
+          "reviewedBy": "Juan Prado, BCBA",
+          "reviewedDate": "2026-12-19",
+          "note": "Covers version 0.2 only. Version 0.3 applies accepted proposals from the December 19, 2026 review packet (getting-lost-scoring-consistency, getting-lost-summary-planned-role-play)."
+        },
+        {
+          "version": "0.3",
+          "reviewedBy": "Juan Prado, BCBA",
+          "reviewedDate": "2026-12-19",
+          "note": "Covers version 0.3 only. Version 0.4 adds what happens after teaching stops (essential-care follow-up to the new assent wording)."
+        }
+      ],
+      "goal": "If the learner gets separated from their caregiver in a store or other public place, they will call out for the caregiver and, if that doesn't work, find a worker and tell them \"I'm lost\" (or show a card).\n\n**How this fits the research.** Teaching safety responses with instructions, modeling, rehearsal and feedback, then practicing in realistic situations, is common practice in ABA safety-skills programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 1 small single-case study with 3 participants (autistic boys aged 10–11). Two reviews of safety-skills research (Dixon et al., 2010; Baruni & Miltenberger, 2022) found that prompting, reinforcement and role-play generally work, but that skills learned in practice do not always carry over to real situations without planning.",
+      "whenNotToUse": "- No adult can keep the learner in sight at every moment of practice.\n- The learner runs off or heads for exits or roads; the BCBA writes a safety plan first.\n- Practicing being \"lost\" upsets the learner; stop and tell the BCBA.",
+      "teachingProcedure": "1. **Plan safety**. During every practice, a named adult keeps the learner in sight at all times and close enough to reach them quickly; write down who that is before each session. The caregiver comes back immediately if the learner is upset, heads for an exit, a parking lot or a street, or if anything unsafe happens. Agree a way for the learner to signal for help that works for them (calling out, an \"I'm lost\" card, a device message, or a wristband or card with the caregiver's number that the family fills in) and keep it on the learner in every practice. Avoid areas with things the learner loves (toys, video games), which compete with the skill (Bergstrom et al., 2012).\n   **Planned role-play is the default.** The learner is told it is practice (\"Let's practice what to do if you get lost\"). Bergstrom et al. (2012) used hidden safety observers and checks the child did not know were tests; that is the study procedure, described in Sources. An unannounced check is used only if the BCBA and the family decide on it in writing for this learner, with the same continuous supervision and immediate reunion.\n2. **Pick the rules with the family** (Bergstrom et al., 2012): (a) \"If you get lost, yell 'Mom!' or 'Dad!'\" (b) \"If that doesn't work, find a worker.\" (c) \"Tell the worker 'I'm lost.'\" Teach the learner how to spot a worker in each store (uniform, vest, name tag, at the register).\n3. **Baseline with a planned role-play.** Tell the learner you are going to practice. In a store, the parent steps a short way off (still watched by the named adult), and the adult asks \"Pretend you can't find Mom. What do you do?\" Score: called out (1), went to a worker (1), told them \"I'm lost\" or showed the card (1). Finding a worker and saying \"I'm lost\" counts as 3 even without calling out. The parent returns as soon as the trial ends, or at once if the learner is upset. Bergstrom et al. (2012) instead had the parent quietly move out of sight for up to 5 minutes without the child knowing.\n4. **Review the rules before each training trial** (Bergstrom et al., 2012). Have the learner say them back if they can.\n5. **Role-play in the real store** (Bergstrom et al., 2012). While the learner looks at something, the parent quietly walks away. The therapist says, \"Oh no! Where's Mom? Uh-oh, we're lost. What should you do?\"\n6. **Prompt from least to most** (Bergstrom et al., 2012): first ask \"What are you supposed to do first (next)?\"; if that doesn't work, ask about a wrong choice (\"Should you leave the store?\" \"Should you just stand here?\"); if that doesn't work, tell them (\"Yell 'Mom!'\" \"Go find a worker\").\n7. **Praise after the learner tells the worker** they are lost (Bergstrom et al., 2012). Tell store staff about practice trials ahead of time, if possible.\n8. **Fade the trainer** (Bergstrom et al., 2012). After 1–2 trials without help, run a trial where the learner knows they will \"get lost\" but the therapist is not right beside them; the named adult still keeps them in sight, and the therapist praises afterward.\n9. **Check in new stores** with a planned role-play. If the learner misses a step, run one more training trial in that store, then check again. Bergstrom et al. (2012) checked new stores without warning.\n10. **Add the next steps**: stay with the worker, answer \"What's your name?\" and \"What's your mom's name?\" (see Personal safety information), and practice in other places (park, mall, library).\n11. **Check again later** (Baruni & Miltenberger, 2022) at 1 and 3 months and beyond; parents can run the checks with the BCBA's plan.",
+      "promptingStrategy": "- **Rule review** before each trial (Bergstrom et al., 2012).\n- **Least-to-most spoken prompts:** \"What do you do first?\" → a question about a wrong choice → a direct instruction (Bergstrom et al., 2012).\n- No prompts during checks. If the learner does nothing for about a minute, or sooner if they seem worried, an adult approaches and asks \"What are you supposed to do?\" (Bergstrom et al., 2012, waited up to 5 minutes).\n- For learners who do not speak: guide them to hand the \"I'm lost\" card to a worker and fade the guidance.",
+      "errorCorrection": "1. **Stands still or keeps shopping:** in training, use the next prompt level; in a check, prompt after about a minute and schedule another training trial.\n2. **Leaves the store or goes to a shopper instead of a worker:** stop them safely, go back to the rules, and practice spotting workers.\n3. **Gets distracted by something they like:** move practice away from favorite items, then add them back gradually (Bergstrom et al., 2012 needed one extra session when a child played a video game instead).\n4. **Seems upset when \"lost\":** the caregiver returns right away and the trial ends; tell the BCBA (Bergstrom et al., 2012 saw no distress in their three children, which does not mean a given learner will not be upset).",
+      "assentAndStopping": "- Watch for signs the learner does not want to go on: saying or signing \"no\" or \"stop\", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness.\n- When you see one, pause. Acknowledge it (\"OK, you want a break\"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach.\n- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response.\n- If the learner declines to return after a break, end this teaching activity without requiring another response. Acknowledge their communication, support the transition, and document what happened. If the learner independently chooses to return, offer an easy or preferred activity.\n- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness.\n- If the learner seems upset at any point, the caregiver comes back right away and practice ends for the day (see Error correction).\n- Ending a role-play always means the caregiver reunites with the learner right away and the outing goes on as normal. Never leave the learner waiting in order to finish a trial.",
+      "reinforcement": "- Praise after the learner tells a worker they are lost (Bergstrom et al., 2012)\n- The caregiver comes back right away after a correct response (Bergstrom et al., 2012)\n- A preferred item afterward, if praise is not enough (Baruni & Miltenberger, 2022)",
+      "generalization": "- Several stores, including stores never used in training (Bergstrom et al., 2012)\n- Other public places (mall, park, library, airport)\n- Different caregivers\n- No trainer present (Bergstrom et al., 2012)\n- Planned role-play checks at 1 and 3 months and later intervals the BCBA sets; unannounced checks only by written BCBA and family decision",
+      "simplifiedProtocol": "### What you're teaching\n\nIf the learner can't find their parent in a store, they call out \"Mom!\" or \"Dad!\" If that doesn't work, they find a worker and say \"I'm lost.\"\n\n### Get ready\n\n- A store the family uses\n- A named adult who keeps the learner in sight and close enough to reach them the whole time\n- Their way to ask for help: the \"I'm lost\" card, their device, or a card or wristband with the number the family fills in\n- Data sheet\n\n### Steps\n\n1. Tell them it is practice. Before each practice, go over the rules: \"Yell 'Mom!' If that doesn't work, find a worker. Tell the worker 'I'm lost.'\"\n2. Show them how to spot a worker (vest, name tag, at the register).\n3. The parent steps a short way off. The named adult always keeps the learner in sight. If the learner gets upset or heads for an exit or the parking lot, the parent comes back right away and practice stops.\n4. Say, \"Oh no! Where's Mom? What should you do?\"\n5. If they don't know, ask \"What do you do first?\" Then ask \"Should you leave the store?\" If they still don't know, tell them what to do.\n6. When they tell a worker \"I'm lost,\" praise them. The parent comes back.\n7. Later, practice without you right next to them. Someone still keeps them in sight the whole time.\n8. Write down which steps they did.\n\n### If they get it wrong or don't respond\n\n1. Doesn't do anything: use the next hint (\"What do you do first?\").\n2. Goes toward the exit or to a shopper: stop them safely and go over the rules again.\n3. Gets distracted by toys or games: practice in a different part of the store.\n4. Seems upset: the parent comes back right away and practice stops. Tell your BCBA.\n5. Never run a surprise \"lost\" test unless your BCBA gives you the family's written plan for it.\n\n### When to stop and tell your BCBA\n\n- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.\n- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their AAC to get them to answer.\n- If they say no to coming back after a break, stop this activity. Don't ask for one more try. Tell them you heard them, help them move to the next thing, and write down what happened. If they choose to come back on their own, start with something easy or something they like.\n- If they seem upset or head for an exit or the parking lot, the parent comes back right away and practice stops.\n- When practice stops, the parent comes back right away. Never leave them waiting.\n- Tell your BCBA the same day if they often say no to this program or get upset.\n\n### Rewards\n\n- Big praise after they tell a worker\n- The parent comes back right away\n\n### When it's learned\n\nYour BCBA sets the exact rule. Tell your BCBA when the learner does all the steps with no help, without you nearby, in stores where you never practiced.",
+      "reviewer": {
+        "name": "Juan Prado",
+        "credential": "BCBA",
+        "certifyingBody": "BACB",
+        "certificationNumber": "1-20-42600",
+        "maintainer": true
+      },
+      "evidenceSummary": "1 single-case study (3 participants) · 2 narrative reviews"
+    },
+    {
+      "id": "prog-handwashing-001",
+      "title": "Handwashing",
+      "slug": "handwashing",
+      "domain": "Daily Living",
+      "subsection": "Hygiene",
+      "skillType": [
+        "Self-care"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Personal"
+        }
+      ],
+      "summary": "Teaches the learner to wash and dry their hands on their own, using a step-by-step task analysis, prompts that fade, and optional video or picture models.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Can stand at a sink (with a step stool if needed) for a minute or two",
+        "Tolerates water and soap on hands",
+        "Basic hand use (grasp, pump soap, rub hands together); imitates simple actions (Griffen et al., 2024 thought missing imitation and fine motor skills may explain why some children made little progress)"
+      ],
+      "materials": [
+        "Sink reachable by the learner (step stool if needed)",
+        "Soap (pump or bar) and towel or paper towels",
+        "Written task analysis for this learner",
+        "Optional: picture sequence of the steps or a short video model on a tablet",
+        "Data sheet (step-by-step task analysis), pen or app",
+        "Reinforcers identified by a recent preference assessment"
+      ],
+      "masteryCriteria": "Set by the supervising BCBA for each learner: each step counts as mastered after 2 consecutive independent trials (Preas & Mathews, 2021, forward chaining); the whole routine is mastered at 100% of steps independent on 3 consecutive opportunities (the child criterion in Griffen et al., 2024), then confirmed at a second sink and with a second adult.",
+      "targets": [
+        "Turn on the water",
+        "Wet hands",
+        "Get soap (pump or press dispenser)",
+        "Rub hands together (palms, backs, between fingers, under the nails) for about 20 s",
+        "Rinse hands",
+        "Turn off the water",
+        "Dry hands with a towel",
+        "Throw paper towel away or hang up towel"
+      ],
+      "sources": [
+        {
+          "authors": "Campbell, J. E., Morgan, M., Barnett, V., & Spreat, S.",
+          "year": "2015",
+          "title": "Handheld devices and video modeling to enhance the learning of self-help skills in adolescents with autism spectrum disorder",
+          "journal": "OTJR: Occupation, Participation and Health",
+          "volume": "35",
+          "issue": "2",
+          "pages": "95–100",
+          "doi": "10.1177/1539449215570040",
+          "pmid": "26460472",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26460472/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 3,
+          "ages": "adolescents (exact ages not confirmed from the full text)",
+          "population": "autism",
+          "summary": "Three adolescents with autism watched a handwashing video model on a handheld player; the results suggested video modeling improved their learning of the handwashing routine."
+        },
+        {
+          "authors": "Griffen, B., Lorah, E. R., Caldwell, N., Hantula, D. A., Nosek, J., Tincani, M., & Lemley, S.",
+          "year": "2024",
+          "title": "The effects of artificial intelligence on implementors' fidelity of instructional strategies during handwashing acquisition in children with autism",
+          "journal": "Journal of Developmental and Physical Disabilities",
+          "volume": "36",
+          "issue": "5",
+          "pages": "793–819",
+          "doi": "10.1007/s10882-023-09937-1",
+          "pmid": "39280780",
+          "pmcid": "PMC11399164",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39280780/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 4,
+          "ages": "children 5–6 years",
+          "population": "autistic children and their behavior technicians",
+          "summary": "Four RBTs taught an 11-step handwashing routine to 5–6-year-olds with autism at natural times (1–4 times a day) using total task chaining, a 3-s wait and least-to-most prompts. A tablet job aid raised staff accuracy to over 90%, but only one child mastered the routine; the authors point to missing prerequisite skills, too few practice opportunities, unplanned reinforcement and not switching prompts when progress stalled."
+        },
+        {
+          "authors": "Preas, E. J., & Mathews, T. L.",
+          "year": "2021",
+          "title": "Evaluation of caregiver training procedures to teach activities of daily living skills",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "14",
+          "issue": "4",
+          "pages": "958–973",
+          "doi": "10.1007/s40617-020-00513-z",
+          "pmid": "34868809",
+          "pmcid": "PMC8586411",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34868809/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 8,
+          "ages": "children 3–5 years",
+          "population": "caregivers of autistic children",
+          "summary": "Eight parents of 3–5-year-olds with autism learned to teach a 10-step handwashing routine with forward chaining, a 2-s prompt delay, most-to-least prompting on the step being taught, guided completion of the remaining steps and a preferred toy only when the taught step was independent. Both live feedback and behavioral skills training got parents to accurate teaching that held up at home and over time; the paper reports caregiver accuracy rather than child progress."
+        },
+        {
+          "authors": "Hume, K., Steinbrenner, J. R., Odom, S. L., Morin, K. L., Nowell, S. W., Tomaszewski, B., Szendrey, S., McIntyre, N. S., Yücesoy-Özkan, S., & Savage, M. N.",
+          "year": "2021",
+          "title": "Evidence-based practices for children, youth, and young adults with autism: Third generation review",
+          "journal": "Journal of Autism and Developmental Disorders",
+          "volume": "51",
+          "issue": "11",
+          "pages": "4013–4032",
+          "doi": "10.1007/s10803-020-04844-2",
+          "pmid": "33449225",
+          "pmcid": "PMC8510990",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33449225/",
+          "role": "Review",
+          "design": "systematic review or meta-analysis",
+          "participants": "not applicable",
+          "ages": "not applicable",
+          "population": "972 intervention articles (1990–2017) with autistic participants from birth to 22 years",
+          "evidenceNote": "Practice counts are from Table 2 of the full text on PMC. A correction was published in 2023 (J Autism Dev Disord 53(1):514).",
+          "summary": "A systematic review of autism intervention research published from 1990 to 2017 (972 articles in total, most of them single-case studies with preschool and elementary-aged children). It names 28 teaching practices with enough evidence to count as evidence-based, among them prompting (140 articles), reinforcement (106), video modeling (97), naturalistic intervention (75), social skills training (74), visual supports (65), parent-implemented intervention (55), peer-based instruction (44), discrete trial training (38), time delay (31), modeling (28) and task analysis (13). Cited for the teaching methods this program is built from, not as a test of this exact protocol."
+        },
+        {
+          "authors": "Centers for Disease Control and Prevention",
+          "year": "2026",
+          "title": "About Handwashing / Hand Hygiene Frequently Asked Questions",
+          "journal": "CDC Clean Hands (web page, accessed December 2026)",
+          "url": "https://www.cdc.gov/clean-hands/faq/",
+          "role": "Guideline",
+          "design": "other",
+          "participants": "not applicable",
+          "ages": "not applicable",
+          "population": "not applicable (guidance page, not a study)",
+          "summary": "Public-health guidance: scrub for 20 seconds, and scrub all areas of the hands, including the palms, backs, between the fingers and under the fingernails. Cited for the scrub areas and duration, not as a test of this protocol."
+        }
+      ],
+      "contributors": [],
+      "release": "launch",
+      "status": "reviewed",
+      "reviewedBy": "Juan Prado, BCBA",
+      "reviewedDate": "2026-12-22",
+      "version": "0.4",
+      "reviewHistory": [
+        {
+          "version": "0.1",
+          "reviewedBy": "Juan Prado, BCBA",
+          "reviewedDate": "2026-12-17",
+          "note": "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
+        },
+        {
+          "version": "0.2",
+          "reviewedBy": "Juan Prado, BCBA",
+          "reviewedDate": "2026-12-19",
+          "note": "Covers version 0.2 only. Version 0.3 applies accepted proposals from the December 19, 2026 review packet (handwashing-task-analysis-mapping)."
+        },
+        {
+          "version": "0.3",
+          "reviewedBy": "Juan Prado, BCBA",
+          "reviewedDate": "2026-12-19",
+          "note": "Covers version 0.3 only. Version 0.4 adds what happens after teaching stops (essential-care follow-up to the new assent wording)."
+        }
+      ],
+      "goal": "The learner will wash and dry their hands on their own at natural times (after toileting, before meals, when hands are dirty), across different sinks, people and settings.\n\n**How this fits the research.** Breaking handwashing into small steps (a task analysis) and teaching it at natural times with prompts that fade is common practice in ABA daily-living programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 3 small single-case studies with 15 participants in total (3 autistic adolescents, 4 behavior technicians teaching autistic children aged 5–6, and 8 caregivers of autistic children aged 3–5). In the technician study only one child mastered the routine. A large systematic review of 972 autism intervention articles (Hume et al., 2021) lists the methods this program is built from, such as task analysis (13 articles), prompting (140) and parent-implemented intervention (55), among its 28 evidence-based practices.",
+      "whenNotToUse": "- The learner has cuts, a rash or sore skin, or soap or water hurts; ask the family's health professional first.\n- The learner does not yet accept water or soap on their hands; start with tolerance work planned by the BCBA.",
+      "teachingProcedure": "1. **Write a task analysis** of about 10–11 steps for this learner (see Targets), adjusted to the sinks they use most. The 8 example targets group some steps together (for example, \"Rub hands together\" covers palms, backs, between fingers and under the nails); split them into the steps you will score, and score step and whole-routine mastery on your written task analysis. Both studies built theirs from published handwashing steps (Griffen et al., 2024 used CDC guidance).\n2. **Baseline.** At a natural time, give the instruction (\"Wash your hands\") and let the learner do as much as they can with no prompts or rewards. End the probe after about 30 s of no response or off-task behavior (Preas & Mathews, 2021). Record each step as independent or not. Run at least 3 baseline probes.\n3. **Find preferred items** with a short preference assessment and keep the top choices nearby for the end of the routine.\n4. **Choose a chaining method**:\n   - **Total task chaining** (prompt every step each time), as in Griffen et al. (2024).\n   - **Forward chaining** (Preas & Mathews, 2021): steps the learner already does on their own are \"mastered\" steps; the first step they cannot do is the **training step**; the adult guides the learner through every later step. When the training step is independent on 2 consecutive trials, the next step becomes the training step.\n5. **Optional model.** Show a short video or picture sequence of the steps right before washing (Campbell et al., 2015). A picture guide posted at the sink can also stay as a long-term support the learner uses on their own.\n   **Rub step: what and how long.** CDC guidance is to scrub the backs of the hands, between the fingers and under the nails for at least 20 seconds. Teach the learner to rub palms, backs, between the fingers and under the nails (scratching the soapy fingertips on the other palm). Pick a duration cue the learner finds comfortable: counting to 20 together, a short song or rhyme the learner likes, a quiet visual sand timer, or a picture count strip. Avoid loud alarms. The cue is a support, not a rule about which song to sing.\n6. **Run the routine at natural times**, several times a day. Each run is one trial. Make sure everyone who helps the learner wash (home and school) uses the same steps and prompts, because Griffen et al. (2024) suspected inconsistent help between sessions slowed learning.\n7. **Get attention, then give the instruction** (\"Wash your hands\") once the learner is looking at you or oriented to the sink.\n8. **Prompt each step** as needed (see Prompting strategy) and record the prompt level for each step. Record \"independent with picture guide\" as its own level, separate from both \"fully independent\" and any adult prompt: a learner who follows the posted pictures with no adult help is doing the step on their own with a support, which is a real outcome, but it is different from an adult pointing to the picture (a gestural prompt).\n9. **Reinforce** as described below.\n10. **Review data every few sessions.** If there is no progress after 3–4 sessions, change something (for example switch prompt order, add model prompts, check prerequisites or strengthen reinforcement) instead of continuing as is (Griffen et al., 2024).\n11. **Fade supports.** Remove the picture sequence or video once steps are independent.",
+      "promptingStrategy": "Pick one prompt plan and write it down so every adult runs it the same way:\n- **Least-to-most with a 3-s wait** (Griffen et al., 2024): wait 3 s; if the learner has not started the step, give a gestural prompt (point to the faucet, soap), then partial physical, then full physical, until the step is done. Physical prompts are used only if the learner accepts touch; otherwise use a model on your own hands.\n- **Most-to-least with a 2-s delay** (Preas & Mathews, 2021): on the training step, wait 2 s, then guide the learner hand-over-hand. Once the step is mastered, fade the prompt to a gesture. On steps the learner already knows, wait 2 s, then gesture, then physical if needed. Guide the learner hand-over-hand through the steps not yet taught.\nGriffen et al. (2024) found least-to-most worked for only one of four children and suggest trying most-to-least or model prompts when a learner is not progressing.",
+      "errorCorrection": "1. If the learner skips a step, does it wrong, or does not start within the wait time, prompt right away at the next level for that step, before they move on.\n2. Continue the routine from that step.\n3. For a prompted training step, finish the routine with guidance but hold back praise and the preferred item (see Reinforcement).\n4. If the same step is missed often, teach it separately or use a more intrusive prompt first for that step.",
+      "assentAndStopping": "- Watch for signs the learner does not want to go on: saying or signing \"no\" or \"stop\", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness.\n- When you see one, pause. Acknowledge it (\"OK, you want a break\"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach.\n- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response.\n- If the learner declines to return after a break, end this teaching activity without requiring another response. Acknowledge their communication, support the transition, and document what happened. If the learner independently chooses to return, offer an easy or preferred activity.\n- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness.\n- Check the water temperature before each run. If the water is too hot or cold, or the soap stings, stop and fix it before going on.\n- Physical guidance only if the learner accepts touch; otherwise model on your own hands (see Prompting strategy).\n- Ending the teaching activity does not end hygiene. When hands must be cleaned (before eating, after the toilet), an adult helps the quickest comfortable way, such as washing the learner's hands if they accept it or using a wipe, with no teaching or prompts.",
+      "reinforcement": "- **Right after an independent training step:** short, specific praise (\"Nice rubbing with soap!\") (Preas & Mathews, 2021).\n- **At the end of the routine:** praise plus a preferred toy or activity, but only if the training step was done independently; give neither for a prompted training step.\n- In total task chaining, praise each independent step briefly and give a preferred item at the end.\n- Check that praise actually works as a reinforcer for this learner; Griffen et al. (2024) note that unplanned praise may have been too weak for some children.\n- Thin reinforcement to natural consequences (eating, going to play) as the skill becomes fluent.",
+      "generalization": "- Different sinks (home, school, public restrooms, kitchen sink); Preas & Mathews (2021) checked at home or in a community bathroom\n- Different faucets (handles, levers, motion-sensor), soap types and dryers (towel, paper, air dryer)\n- Different adults giving the instruction, then no instruction (washing at natural times)\n- Caregivers trained to run the same steps (live feedback or behavioral skills training both worked in Preas & Mathews, 2021)\n- Maintenance probes after mastery, at intervals the BCBA sets for each learner (for example, 2, 4 and 8 weeks; for longer routines, 1, 3 and 6 months)",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner washes and dries their hands on their own at the right times (after the toilet, before meals, when dirty).\n\n### Get ready\n\n- A sink they can reach (step stool if needed), soap, towel or paper towels\n- Your BCBA's written step list for this learner\n- Picture sequence or short video, if used\n- Preferred items, data sheet (one line per step)\n- Your BCBA's choice of method and help plan. Everyone (home and school) uses the same one.\n\n### Steps\n\nThe steps: turn on water, wet hands, get soap, rub hands (front, back, between fingers and under the nails) for about 20 seconds, rinse, turn off water, dry hands, throw away or hang up the towel.\n\nFor the 20 seconds, use the cue your BCBA picked that the learner likes: counting to 20 together, a short song they like, or a quiet sand timer. No loud alarms.\n\n1. At a natural time, wait until they look at you or the sink. Say \"Wash your hands.\"\n2. If used, show the picture sequence or video first.\n3. Go through each step. Write down for each one: on their own, on their own using the picture guide, or what help you gave. If you point to the picture, that counts as your help, not \"on their own\".\n4. Help the way your BCBA picked:\n   - **Little to more help:** wait 3 seconds. Point, then show on your own hands, then guide a little, then guide fully. Guide only if they are OK with touch.\n   - **Or the \"training step\" way:** steps they know, they do alone. On the first step they can't do, wait 2 seconds, then guide hand over hand. Guide them through all later steps. When they do the training step alone 2 times in a row, the next step becomes the training step.\n5. Practice several times a day at natural times.\n6. Remove the pictures or video once steps are learned.\n\n### If they get it wrong or don't respond\n\n1. Skips a step, does it wrong or doesn't start: help right away at the next level, before they move on.\n2. Keep going from that step.\n3. If the training step needed help, finish with guidance but no praise or preferred item.\n4. Same step missed a lot, or no progress after 3–4 sessions: tell your BCBA.\n\n### When to stop and tell your BCBA\n\n- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.\n- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their AAC to get them to answer.\n- If they say no to coming back after a break, stop this activity. Don't ask for one more try. Tell them you heard them, help them move to the next thing, and write down what happened. If they choose to come back on their own, start with something easy or something they like.\n- Check the water temperature first. Stop if the water or soap bothers them.\n- If they say no and hands must be clean (before eating, after the toilet), help them wash or use a wipe, with no teaching.\n- Tell your BCBA the same day if they often say no to this program or get upset.\n\n### Rewards\n\n- Short, specific praise right after doing the training step alone (\"Nice rubbing with soap!\")\n- At the end: praise plus a favorite toy or activity, only if the training step was done alone\n- Over time, the natural next thing (eating, playing) is the reward\n\n### When it's learned\n\nYour BCBA sets the exact rule. Tell your BCBA when the learner does every step alone 3 times in a row, then at another sink and with another adult.",
+      "reviewer": {
+        "name": "Juan Prado",
+        "credential": "BCBA",
+        "certifyingBody": "BACB",
+        "certificationNumber": "1-20-42600",
+        "maintainer": true
+      },
+      "evidenceSummary": "3 single-case studies (15 participants) · 1 systematic review · 1 guidance source"
+    },
+    {
+      "id": "prog-toothbrushing-001",
+      "title": "Toothbrushing",
+      "slug": "toothbrushing",
+      "domain": "Daily Living",
+      "subsection": "Hygiene",
+      "skillType": [
+        "Self-care",
+        "Chaining"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "Vineland-3",
+          "domain": "Daily Living Skills",
+          "subdomain": "Personal"
+        }
+      ],
+      "summary": "Teaches the learner to brush their teeth on their own, from getting the toothbrush ready to spitting out the extra toothpaste, rinsing the brush and putting things away, using a task analysis, prompts that fade step by step, picture or video models and praise or tokens.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Accepts a toothbrush and toothpaste in the mouth for a few seconds (if not, start with Haircuts, nails and doctor visits style tolerance steps or pairing first)",
+        "Stands at a sink (step stool if needed) for a couple of minutes",
+        "Basic hand use (grasp, twist a cap, squeeze); imitates simple actions or matches an action to a picture"
+      ],
+      "materials": [
+        "Toothbrush (manual or electric) and fluoride toothpaste in the amount the family's dentist advises (NHS advice, a smear under age 3, a pea-sized amount from 3 to 6); towel or tissue; a cup only if the learner's dentist advises a mouth rinse",
+        "Written task analysis for this learner",
+        "Optional: picture sequence by the sink, or a short point-of-view video model on a phone or tablet",
+        "Optional: timer or a song for brushing time; a toy or model of teeth for practice",
+        "Data sheet (step-by-step task analysis), pen or app",
+        "Reinforcers identified by a recent preference assessment; tokens if used"
+      ],
+      "masteryCriteria": "Set by the supervising BCBA for each learner: all steps independent in 2 of 3 consecutive sessions (Horner & Keilitz, 1975) or 100% for 3 consecutive sessions, then confirmed at home with a caregiver. Spitting out extra paste is scored only for learners who are able to spit.",
+      "targets": [
+        "Turn on water, pick up and wet the toothbrush",
+        "Take the cap off, put toothpaste on the brush, put the cap back on",
+        "Brush the outside surfaces (top and bottom, both sides and front)",
+        "Brush the biting surfaces",
+        "Brush the inside surfaces",
+        "Spit out the extra toothpaste, when able",
+        "No mouth rinse after routine fluoride brushing, unless the learner's dentist advises one",
+        "Wipe mouth",
+        "Rinse the toothbrush and the sink, turn off the water",
+        "Put things away and throw away disposables"
+      ],
+      "sources": [
+        {
+          "authors": "Horner, R. D., & Keilitz, I.",
+          "year": "1975",
+          "title": "Training mentally retarded adolescents to brush their teeth",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "8",
+          "issue": "3",
+          "pages": "301–309",
+          "doi": "10.1901/jaba.1975.8-301",
+          "pmid": "1184494",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1184494/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 8,
+          "ages": "9–17 years",
+          "population": "intellectual disability",
+          "evidenceNote": "Single-case design; the specific design was not confirmed from the full text.",
+          "summary": "Eight 9–17-year-olds with intellectual disability were taught a 15-step brushing routine once a day by new, briefly trained staff. On each step the trainer waited about 5 s, then gave a general cue, then a short instruction, then a demonstration, then physical help to start the step. Six of eight met the goal (all steps correct in 2 of 3 sessions) within 18–30 sessions, whether they earned tokens plus praise or praise alone. Making learners follow one fixed order at first undid some steps they already did in their own order."
+        },
+        {
+          "authors": "Esposito, M., Piersanti, C., Fadda, R., Boitani, M., Mazza, M., & Marrocco, G.",
+          "year": "2024",
+          "title": "Oral hygiene in children with autism: Teaching self-toothbrushing via behavioural intervention including parents",
+          "journal": "Children",
+          "volume": "12",
+          "issue": "1",
+          "pages": "5",
+          "doi": "10.3390/children12010005",
+          "pmid": "39857839",
+          "pmcid": "PMC11763761",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39857839/",
+          "role": "Primary study",
+          "design": "other",
+          "participants": 8,
+          "ages": "5–10 years",
+          "population": "autism",
+          "evidenceNote": "Pre-post design with no control group (from the abstract).",
+          "summary": "Eight 5–10-year-olds with autism had eight brushing sessions at an ABA summer program, taught as a whole 12-step routine with picture sequences or point-of-view phone videos, prompts that faded, differential reinforcement and weekly parent training. Independent steps rose from about a third to over three quarters, and four children reached 100%. Brushing left and right sides and spitting were hardest; children with more sensory sensitivity or lower cognitive scores gained less. There was no reliability check and no control condition."
+        },
+        {
+          "authors": "Popple, B., Wall, C., Flink, L., Powell, K., Discepolo, K., Keck, D., Mademtzi, M., Volkmar, F., & Shic, F.",
+          "year": "2016",
+          "title": "Brief report: Remotely delivered video modeling for improving oral hygiene in children with ASD: A pilot study",
+          "journal": "Journal of Autism and Developmental Disorders",
+          "volume": "46",
+          "issue": "8",
+          "pages": "2791–2796",
+          "doi": "10.1007/s10803-016-2795-4",
+          "pmid": "27106570",
+          "pmcid": "PMC4939106",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27106570/",
+          "role": "Primary study",
+          "design": "randomized controlled trial",
+          "participants": 18,
+          "ages": "5–14 years",
+          "population": "autism",
+          "evidenceNote": "Pilot randomized trial; outcome was plaque, not brushing skill (from the abstract).",
+          "summary": "Families of 18 children with autism received a one-minute video twice a day for 3 weeks, either a child modeling brushing each part of the mouth for 30 s or a control video. Plaque fell in both groups, more in the modeling group, but the difference was not significant and many families dropped out. The authors suggest the daily reminders themselves may have helped make brushing part of the routine."
+        },
+        {
+          "authors": "Floríndez, L. I., Como, D. H., Law, E., Tran, C. F., Johnson, R., Polido, J. C., Cermak, S. A., & Stein Duker, L. I.",
+          "year": "2025",
+          "title": "Oral care interventions for autistic individuals: A systematic review",
+          "journal": "Autism",
+          "volume": "29",
+          "issue": "1",
+          "pages": "41–52",
+          "doi": "10.1177/13623613241260171",
+          "pmid": "39056277",
+          "pmcid": "PMC11659067",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39056277/",
+          "role": "Review",
+          "design": "systematic review or meta-analysis",
+          "participants": "not applicable",
+          "ages": "not applicable",
+          "population": "36 oral-care intervention studies with autistic children and adults",
+          "evidenceNote": "Summary from the published abstract.",
+          "summary": "A systematic review of 36 studies of oral-care interventions for autistic people, covering both toothbrushing at home and dental visits. Most home-care studies used visual supports (pictures, schedules or video) to prepare for or guide brushing. The authors found support for these home-based visual interventions, but rated most studies as only adequate or weak in how they reported their evidence, and found almost no research with autistic adults. Cited for the overall body of oral-care research, not as a test of this exact protocol."
+        },
+        {
+          "authors": "National Health Service (England)",
+          "year": "2026",
+          "title": "Looking after children's teeth",
+          "journal": "NHS website (web page, accessed December 2026)",
+          "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/taking-care-of-childrens-teeth/",
+          "role": "Guideline",
+          "design": "other",
+          "participants": "not applicable",
+          "ages": "not applicable",
+          "population": "not applicable (guidance page, not a study)",
+          "summary": "Public-health advice: brush twice a day for about 2 minutes with fluoride toothpaste (a smear under 3, a pea-sized amount from 3 to 6), and from age 3 spit out after brushing without rinsing so the fluoride keeps working. Cited for those points; a learner's dentist may advise differently."
+        }
+      ],
+      "contributors": [],
+      "release": "launch",
+      "status": "reviewed",
+      "reviewedBy": "Juan Prado, BCBA",
+      "reviewedDate": "2026-12-22",
+      "version": "0.4",
+      "reviewHistory": [
+        {
+          "version": "0.1",
+          "reviewedBy": "Juan Prado, BCBA",
+          "reviewedDate": "2026-12-13",
+          "note": "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
+        },
+        {
+          "version": "0.2",
+          "reviewedBy": "Juan Prado, BCBA",
+          "reviewedDate": "2026-12-19",
+          "note": "Covers version 0.2 only. Version 0.3 applies accepted proposals from the December 19, 2026 review packet (toothbrushing-criteria-alternatives)."
+        },
+        {
+          "version": "0.3",
+          "reviewedBy": "Juan Prado, BCBA",
+          "reviewedDate": "2026-12-19",
+          "note": "Covers version 0.3 only. Version 0.4 adds what happens after teaching stops (essential-care follow-up to the new assent wording)."
+        }
+      ],
+      "goal": "The learner will brush their teeth on their own, including getting ready, brushing every part of the mouth for about 2 minutes, spitting out the extra toothpaste when able, and cleaning up, at natural times (morning and bedtime) at home and other places.\n\n**How this fits the research.** Breaking toothbrushing into small steps (a task analysis) and teaching them with pictures or video, prompts that fade and rewards is common practice in ABA daily-living programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 3 small studies with 34 participants in total: 1 single-case study from 1975 (8 learners aged 9–17 with intellectual disability), 1 before-and-after study with no control group (8 autistic children aged 5–10) and 1 small pilot randomized trial that measured plaque rather than brushing skill (18 autistic children aged 5–14). A systematic review of 36 oral-care studies with autistic people (Floríndez et al., 2025) found support for visual supports used at home, but rated most studies as only adequate or weak in how they reported their evidence.",
+      "whenNotToUse": "- The learner does not yet accept a toothbrush or toothpaste in the mouth; start with tolerance work planned by the BCBA.\n- The learner has mouth pain, bleeding gums or a dental problem; ask the family to see a dentist first.\n- Swallowing or gagging difficulties; ask the BCBA and the family's health professional about a safe paste and amount first.",
+      "teachingProcedure": "1. **Write a task analysis** of about 12–15 steps (see Targets). Horner & Keilitz (1975) used 15 steps; Esposito et al. (2024) used 12. Adjust it for the learner's toothbrush (manual or electric), sink and family routine.\n2. **Check readiness.** If the learner refuses the brush or paste in the mouth, first pair the materials with preferred items and build tolerance in small steps before teaching the routine (Esposito et al., 2024 used short pairing sessions). Ask the family about the learner's dental advice and follow it, such as toothpaste amount, brushing time and whether to rinse. For routine brushing with fluoride toothpaste, public-health advice (NHS) is about 2 minutes, then spit out the extra paste and don't rinse the mouth, because rinsing washes the fluoride away. Older protocols, including the source studies, had a mouth-rinse step; it is left out here unless a dentist advises it. A learner who cannot spit yet is not marked wrong: wipe away extra paste and tell the BCBA.\n3. **Baseline.** Put the materials out and say \"Brush your teeth by yourself.\" Record which steps the learner does with no help. Note the order they use; Horner & Keilitz (1975) found that forcing a new order undid steps learners already did, so keep the learner's own order where the task allows.\n4. **Find preferred items** with a short preference assessment, and decide on praise only, or praise plus tokens (both worked in Horner & Keilitz, 1975).\n5. **Teach the whole routine** (total task chaining) once or twice a day at natural brushing times. Start each step with no help, then prompt only as needed (see Prompting strategy).\n6. **Add a model if useful.** Post a picture sequence by the sink, or show a short point-of-view video (hands doing each step) that the learner can pause and rewatch (Esposito et al., 2024). A daily video of someone brushing each part of the mouth for 30 s was tried in Popple et al. (2016); hygiene improved slightly in both the video group and the control group, so treat video as optional.\n7. **Time the brushing.** Aim for about 2 minutes of brushing in total (NHS advice), split across the mouth areas, unless the learner's dentist advises otherwise. Use a timer, song or counting that the learner finds comfortable. (Horner & Keilitz, 1975 set at least 30 s each for outside, biting and inside surfaces, about 90 s in all; that was the study's rule, not current dental advice.)\n8. **Teach hard steps on their own if needed.** Esposito et al. (2024) found brushing left and right sides and spitting the hardest. Practice spitting into a cup or bowl at the table, or brushing a toy's or model's teeth, then put the step back into the routine.\n9. **Train caregivers** to run the same steps and prompts at home (Esposito et al. ran weekly parent training).\n10. **Review data every few sessions** and change the prompt, reinforcer or step size for any step that is not improving.",
+      "promptingStrategy": "Use a least-to-most order on each step, adapted from Horner & Keilitz (1975):\n1. **No help** for about 5 s.\n2. **General cue** (\"What's next?\") or point to the next picture.\n3. **Short instruction** for the step (\"Put the cap on\").\n4. **Show and tell**: point or model the action while saying it.\n5. **Physical help** to start the step, then let the learner finish it on their own.\n\nStart each new step at \"no help\". As the learner learns, fewer prompt levels are needed. Fade pictures or video once steps are independent.",
+      "errorCorrection": "1. If the learner starts the wrong step, does something off-task, or does not start within about 5 s, move to the next prompt level for that step right away.\n2. If physical help is needed twice and the step still is not done, finish it with them and move on (Horner & Keilitz, 1975 ended training on that step for the session).\n3. If they brush too briefly or miss an area, point to the missed area and prompt more brushing there.\n4. If they gag, cry or push the brush away, stop that step, give a short break, and tell the BCBA; the learner may need tolerance work first.",
+      "assentAndStopping": "- Watch for signs the learner does not want to go on: saying or signing \"no\" or \"stop\", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness.\n- When you see one, pause. Acknowledge it (\"OK, you want a break\"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach.\n- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response.\n- If the learner declines to return after a break, end this teaching activity without requiring another response. Acknowledge their communication, support the transition, and document what happened. If the learner independently chooses to return, offer an easy or preferred activity.\n- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness.\n- Stop any step that causes gagging, crying or pushing the brush away, give a short break, and tell the BCBA (see Error correction).\n- Ending the teaching activity does not end tooth care. If the learner declines, a caregiver brushes for them later in the day only if the learner accepts it (for example, at a calmer time or with a preferred toothpaste), with no teaching or prompts. The family and BCBA agree in advance on what happens if brushing is refused for more than a day.",
+      "reinforcement": "- Short, specific praise after each step done correctly (\"Nice brushing the top!\")\n- Optional tokens after each correct step, traded for a preferred item at the end (Horner & Keilitz, 1975 traded 5 tokens for sugarless gum). Avoid sugary food rewards around brushing.\n- Esposito et al. (2024) varied reinforcers and moved to a token system and a thinner schedule once steps were independent.\n- Over time, a clean mouth and moving on to the next activity take over",
+      "generalization": "- Home (morning and bedtime) as well as school or clinic\n- Different caregivers using the same steps and prompts\n- Different toothbrushes (manual, electric), toothpastes, cups and sinks\n- Travel or overnight settings\n- Maintenance probes after mastery, at intervals the BCBA sets for each learner (for example, 2, 4 and 8 weeks; for longer routines, 1, 3 and 6 months)\n- Share progress with the learner's dentist if the family wishes",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner brushes their teeth on their own: gets the brush ready, brushes every part of the mouth, spits, rinses and cleans up.\n\n### Get ready\n\n- Toothbrush, toothpaste, cup, towel or tissue (step stool if needed)\n- Your BCBA's written step list for this learner\n- Picture steps by the sink, or a short video, if used\n- A timer or song for brushing time\n- Data sheet (one line per step), praise, tokens or a reward (not sugary food)\n\n### Steps\n\nThe steps: water on, wet brush, cap off, toothpaste on, cap on, brush outsides, brush tops (biting parts), brush insides, spit out the extra toothpaste (if they can), wipe mouth, rinse the brush and the sink, water off, put things away. **No mouth rinse** (no sip-and-swish) after brushing with fluoride toothpaste, unless your BCBA says the learner's dentist wants one.\n\n1. At brushing time, say \"Brush your teeth.\"\n2. For each step, wait about 5 seconds. If they don't start, give the next bit of help:\n   - Say \"What's next?\" or point to the picture.\n   - Tell them the step (\"Put the cap on\").\n   - Show them while you say it.\n   - Guide their hands to start, then let them finish.\n3. Use the timer or song so they brush for about 2 minutes in all, covering every part of the mouth. Follow the learner's own dental advice if it is different.\n4. If they already do some steps in their own order, and it works, let them.\n5. Write down each step: on their own, or what help you gave.\n6. If a step is stuck (often spitting or brushing the sides), your BCBA may have you practice it on its own.\n\n### If they get it wrong or don't respond\n\n1. Wrong step, playing, or no start: give the next level of help right away.\n2. Missed part of the mouth: point to it and help them brush there.\n3. Still not done after guiding twice: finish it with them and move on.\n4. Gagging, crying or pushing the brush away: stop that step, give a short break, tell your BCBA.\n\n### When to stop and tell your BCBA\n\n- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.\n- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their AAC to get them to answer.\n- If they say no to coming back after a break, stop this activity. Don't ask for one more try. Tell them you heard them, help them move to the next thing, and write down what happened. If they choose to come back on their own, start with something easy or something they like.\n- If they gag, cry or push the brush away, stop that step and give a short break.\n- If they say no, stop teaching. Teeth still need brushing: a parent can brush for them later, if they allow it, with no teaching.\n- Tell your BCBA the same day if they often say no to this program or get upset.\n\n### Rewards\n\n- Short praise after each step (\"Nice brushing the top!\")\n- Tokens for steps, traded for something they like at the end, if used\n- No sugary treats as rewards\n- Over time, a clean mouth and the next fun thing are the reward\n\n### When it's learned\n\nYour BCBA sets the exact rule. Tell your BCBA when the learner does every step alone in 2 of 3 sessions in a row, or in 3 sessions in a row if that is the rule your BCBA picked, then at home with a caregiver.",
+      "reviewer": {
+        "name": "Juan Prado",
+        "credential": "BCBA",
+        "certifyingBody": "BACB",
+        "certificationNumber": "1-20-42600",
+        "maintainer": true
+      },
+      "evidenceSummary": "3 primary studies (1 other, 1 randomized trial, 1 single-case; 34 participants) · 1 systematic review · 1 guidance source"
     },
     {
       "id": "prog-using-toys-the-right-way-001",
