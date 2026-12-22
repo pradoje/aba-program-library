@@ -97,10 +97,10 @@ sources:
   role: Replication
   design: single-case experimental design
   participants: 2
-  ages: "not confirmed from the full text"
+  ages: "7 and 8 years"
   population: "autism"
-  evidenceNote: "The specific design was not confirmed. Summary and evidence details from the published abstract; the full text was not read."
-  summary: "Two children with autism practiced finding pictures they already knew by name. After each one, the adult added a fact about it. After 3 sessions, the children gave more correct answers about those facts, both finding and saying, without direct teaching. Summary from the published abstract."
+  evidenceNote: "Concurrent multiple-probe design across sets. Both children already tended to learn finding from saying, and saying from finding."
+  summary: "Two boys with autism practiced finding pictures they already knew by name. After each one, the adult added a fact about it (\"He helps when you're lost\"). After 3 sessions per set, one boy answered questions about the facts in every way tested. The other could find by the fact and answer questions without the picture, but rarely said the fact when shown the picture."
 - authors: "Shillingsburg, M. A., & Frampton, S. E."
   year: 2019
   title: "The effects of the interspersal of related responses on the emergence of intraverbals for children with autism spectrum disorder"
@@ -165,7 +165,7 @@ The learner will pick the item that fits a clue about what it does, what it has 
 6. **Run 15-trial blocks,** each picture 5 times. Make sure the learner looks at all the pictures, then give the clue once. Pointing, touching, handing over the picture and a clear eye gaze all count.
 7. **If three at once is too hard,** start with one clue and one picture, add a second picture, then a second clue, and mix them before you add more (Smith et al., 2016).
 8. **Move the pictures.** The same picture should not be in the same place more than twice in a row (Bao et al., 2017).
-9. **Add a fact to easy trials.** When the learner finds a known picture by name, you can add a short fact: "Yes, a fish. It has gills." Then test that clue later (Frampton & Shillingsburg, 2020).
+9. **Add a fact to easy trials.** When the learner finds a known picture by name, you can add a short fact: "Yes, a fish. It has gills." Then test that clue later, both finding and saying if saying is a goal. In Frampton and Shillingsburg (2020), one of the two boys rarely said the fact when shown the picture.
 10. **Test new pictures** for the same clue before you add more sets.
 11. **Saying the answer is its own goal** ⚑. Add it only if the team chose it, in the way the learner communicates (speech, sign, pictures or a device). Record it separately. A learner who does not say the answers is not held back on finding.
 
@@ -251,6 +251,6 @@ Your BCBA sets the exact rule. Tell your BCBA when they get at least 13 of 15 ri
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
-- **Verification:** citation details checked against PubMed and Crossref (2026-12-09 and 2026-12-22). **Full text read:** Bao et al. (2017) via the publisher; Kodak & Paden (2015), Smith et al. (2016) and Grow & LeBlanc (2013) open access on PMC. **Read in part on PMC:** Shillingsburg & Frampton (2019), abstract and method. **Published abstract only:** Frampton & Shillingsburg (2020).
+- **Verification:** citation details checked against PubMed and Crossref (2026-12-09 and 2026-12-22). **Full text read:** Bao et al. (2017) and Frampton & Shillingsburg (2020) via the publisher; Kodak & Paden (2015), Smith et al. (2016) and Grow & LeBlanc (2013) open access on PMC. **Read in part on PMC:** Shillingsburg & Frampton (2019), abstract and method.
 - The number of participants adds up the five studies. Whether anyone took part in more than one was not checked.
 - Grow and LeBlanc (2013) suggest mixing several targets from the start; Smith et al. (2016) added them one at a time. Step 7 is offered only when mixing is too hard.

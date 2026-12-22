@@ -77,11 +77,11 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/33205475/"
   role: Replication
   design: single-case experimental design
-  participants: "unconfirmed"
-  ages: "not confirmed from the full text"
-  population: "autism"
-  evidenceNote: "Experiment 1 had 4 participants and Experiment 2 had 5; whether anyone took part in both was not confirmed. Summary and evidence details from the published abstract; the full text was not read."
-  summary: "Compared saying the instruction before showing the choices with showing the choices first, when teaching children with autism to pick what was named. Both orders worked for most children. For one child, saying the instruction first was more likely to work. Saying it before and again after also worked. Summary from the published abstract."
+  participants: 7
+  ages: "2 to 15 years"
+  population: "autism (one child was not yet formally diagnosed)"
+  evidenceNote: "Adapted alternating-treatments design. Two of the 7 children took part in both experiments. Taught picture names, not color, size or describing words."
+  summary: "Compared saying the instruction before showing 3 pictures with showing the pictures first. Both orders worked in 7 of 8 comparisons in the first experiment and all 6 in the second. In the second, saying the instruction only once, before the pictures, took more sessions every time than showing the pictures first or repeating the instruction while they were in view."
 - authors: Hume, K., Steinbrenner, J. R., Odom, S. L., Morin, K. L., Nowell, S. W., Tomaszewski, B., Szendrey, S., McIntyre, N. S., Yücesoy-Özkan, S., & Savage, M. N.
   year: 2021
   title: "Evidence-based practices for children, youth, and young adults with autism: Third generation review"
@@ -143,7 +143,7 @@ The learner will pick the item that matches a spoken color, shape, size or descr
 1. **Pick items that differ only in the feature you are teaching.** For colors, use the same cup in 3 colors. Make sure the wrong choices do not share the feature. Do not teach "black" with toys that all have black eyes (Grow & LeBlanc, 2013).
 2. **Teach 3 targets together,** such as red, blue and yellow, mixed across trials (Grow & LeBlanc, 2013).
 3. **Check what the learner knows.** Test each target with no help. For learners who talk, sign or use a device, test saying it too.
-4. **Give a short instruction:** "Red" or "Find big". Saying it before or after you show the items can both work. If one order is not working, try the other (Bergmann et al., 2021).
+4. **Give a short instruction:** "Red" or "Find big". Show the items first, or say it before and repeat it while they are in view. Saying it only once, before the items, also worked but often took more sessions (Bergmann et al., 2021).
 5. **Run 15-trial blocks,** each target 5 times. Move the right item to a different place each time (Bao et al., 2017; Grow & LeBlanc, 2013).
 6. **Consider teaching the learner to say it first.** In Bao et al. (2017), saying first was fastest for all three children, and finding usually came without extra teaching. Always test finding; do not assume it. See Naming Colors and Shapes and Describing Words.
 7. **Teach size and describing words as contrasts** ⚑. For size, use items that differ only in size, then change the set so that "big" means bigger than the others, not one certain ball. For words like *wet*, *full* or *broken*, use the same item both ways, such as a full cup and an empty cup. This is common practice; no cited study tested it.
@@ -198,7 +198,7 @@ The learner picks the item you describe by color, shape, size or a describing wo
 
 1. Teach 3 targets together, mixed. Don't teach one alone.
 2. Lay out the items. Move the right one to a different place each time.
-3. Say it short: "Red" or "Find big." Don't look at the answer.
+3. Say it short once the items are out: "Red" or "Find big." Don't look at the answer.
 4. Right without help: big praise and a favorite item.
 5. If they need help, point to the right one or hold up a matching one. Guide their hand only if they are OK with touch.
 6. Over time, wait a little longer before you help.
@@ -234,5 +234,5 @@ Your BCBA sets the exact rule. Tell your BCBA when they get at least 13 of 15 ri
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
-- **Verification:** citation details checked against PubMed and Crossref (2026-12-09 and 2026-12-22). **Full text read:** Bao et al. (2017) via the publisher; Grow & LeBlanc (2013) and Frampton et al. (2019, method and first results) open access on PMC. **Published abstract only:** Bergmann et al. (2021). Hume et al. (2021) as already used in Finding Items.
+- **Verification:** citation details checked against PubMed and Crossref (2026-12-09 and 2026-12-22). **Full text read:** Bao et al. (2017) via the publisher; Grow & LeBlanc (2013) and Frampton et al. (2019, method and first results) open access on PMC. **Read except for the end of the discussion:** Bergmann et al. (2021), via the publisher. Hume et al. (2021) as already used in Finding Items.
 - **Evidence gap:** searches on 2026-12-22 found no study that taught finding by size or describing words directly. The mastery rule is borrowed from Bao et al. (2017), who taught other features.

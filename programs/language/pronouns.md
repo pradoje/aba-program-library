@@ -92,10 +92,10 @@ sources:
   role: Primary study
   design: single-case experimental design
   participants: 3
-  ages: "not confirmed from the full text"
+  ages: "12 to 18 years"
   population: "autism"
-  evidenceNote: "The specific design was not confirmed. Summary and evidence details from the published abstract; the full text was not read."
-  summary: "Three children with autism were taught basic perspective-taking questions with \"I\" and \"you\". All three learned them and used them with new materials. After being taught the switched \"you\" questions, two of the three could also answer the switched \"I\" questions without teaching. Summary from the published abstract."
+  evidenceNote: "Multiple-baseline design across participants with multiple probes. One author receives royalties from the curriculum used."
+  summary: "Three boys with autism who could already answer simple \"I\" and \"you\" questions were taught a switched one: \"If I were you and you were me, what would you see?\" All three learned it and answered it with new cards. Two could then also answer \"What would I see?\" without teaching. The third needed both questions taught together."
 - authors: "Chastain, A. N., & Dixon, M. R."
   year: 2025
   title: "Development of a generalized deictic framing repertoire in an autistic child"
@@ -180,7 +180,7 @@ The learner will follow directions with pronouns that switch with the speaker ("
 8. **Start with help right away.** For the first 2 sessions of each pair, prompt every trial at once. After that, give the direction and wait 3 s (Morgenstern et al., 2019).
 9. **Keep pronouns out of your feedback.** Say "Nice!" or "That's right", not "Yes, that's yours", so you do not model the wrong side (Morgenstern et al., 2019).
 10. **Check, then extend.** When a pair is learned, test it with new things, another adult and another room, keep checking it, and start the next pair. Then teach *he, she* and *they*, using the pronouns each person uses for themselves, with a third person present ⚑. None of the cited studies is known to have taught these.
-11. **Later step: perspective questions.** Show a card with a different picture on each side and ask "What do you see?" and "What do I see?" (Chastain & Dixon, 2025).
+11. **Later step: perspective questions.** Show a card with a different picture on each side and ask "What do you see?" and "What do I see?" (Chastain & Dixon, 2025). Leave switched questions ("If I were you…") until these are easy; the boys in Belisle et al. (2016) were 12 to 18 and already answered the simple ones.
 
 ## Prompting strategy
 
@@ -273,6 +273,6 @@ Your BCBA sets the exact rule. Tell your BCBA when all 12 tries are right withou
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
-- **Verification:** citation details checked against PubMed and Crossref (2026-12-08 and 2026-12-22). **Full text read:** Morgenstern et al. (2019) via the publisher; Chastain & Dixon (2025) and Grow & LeBlanc (2013) open access on PMC. **Published abstract only:** Hegde & Gierut (1979), Belisle et al. (2016), Finnegan et al. (2021).
+- **Verification:** citation details checked against PubMed and Crossref (2026-12-08 and 2026-12-22). **Full text read:** Morgenstern et al. (2019) and Belisle et al. (2016) via the publisher; Chastain & Dixon (2025) and Grow & LeBlanc (2013) open access on PMC. **Published abstract only:** Hegde & Gierut (1979), Finnegan et al. (2021).
 - Mixing following and saying in one session comes from Morgenstern et al. (2019). The authors think it helps but did not test it against teaching them apart.
 - Which three pronouns Hegde and Gierut (1979) taught is not confirmed.

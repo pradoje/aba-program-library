@@ -64,8 +64,8 @@ sources:
   participants: 2
   ages: "5 and 6 years"
   population: "autism"
-  evidenceNote: "Multiple-probe design across sets with an adapted alternating treatments design. Details from the published abstract and the authors' conference poster (ages); the full text was not read."
-  summary: "Repeated the Hanney et al. (2019) comparison with two boys with autism: the sound alone, the sound with a picture they could already name, and the sound with a picture they could not name. Both boys mastered at least one set each way. Having a picture in view more often led to mastery in fewer sessions, but some mastered sounds slipped afterward. Summary from the published abstract."
+  evidenceNote: "Concurrent multiple-probe design across sets with an adapted alternating-treatments design. Both boys could already name over 1,000 things."
+  summary: "Repeated the Hanney et al. (2019) comparison with two boys with autism: the sound alone, the sound with a picture they could already name, and the sound with a picture they could not name. Sound alone was the fastest in one of four comparisons and slowest or not learned in two; one set was learned only after pictures were added. Learned sounds were kept a week later. One boy, taught with the sound alone, named the object instead of the sound once a picture was shown."
 - authors: "Alban, E., Schnell-Peskin, L. K., Kisamore, A. N., Nottingham, C. L., & Sideras, Z."
   year: 2024
   title: "Teaching the function of auditory stimuli using secondary target instruction"
@@ -129,10 +129,10 @@ The learner will name everyday sounds ("dog", "doorbell") when hearing them, wit
 3. **Vary the recordings** ⚑. Use 2–3 different recordings of each sound (two different dogs, a big and a small bell), so the learner names the kind of sound and not one clip. Have another adult listen first to check that each clip is easy to recognize.
 4. **Decide which answers count** ⚑. Many sounds have more than one possible source: a beep could be a microwave or a truck backing up. Before teaching, write down the answers that count for each clip, and accept any of them.
 5. **Baseline.** Play each sound with nothing to look at, ask "What sound do you hear?", wait 3 s, and record. Give no feedback.
-6. **Start with the object in view.** Play the sound from the toy, or with the picture showing, and ask the question. This was often faster than sound alone (Hanney et al., 2019; Bergmann et al., 2023).
+6. **Start with the object in view.** Play the sound from the toy, or with the picture showing, and ask the question. This was faster than sound alone in Hanney et al. (2019) and in 3 of 4 comparisons in Bergmann et al. (2023).
 7. **Keep object names strong.** Mix in trials where you show the object with no sound and ask "What is it?". In Hanney et al. (2019), learning the sounds disrupted object names the children already knew until these trials were added.
 8. **Move to the sound alone** ⚑. Once sounds are named with the object in view, play them from a speaker, behind a screen or from another room. For learners who do well without pictures, start here, as Alban et al. (2024) did.
-9. **Test with the sound alone** before calling a set mastered, then add the next set.
+9. **Test with the sound alone** before calling a set mastered, then add the next set. If you taught with the sound alone, also test with the picture showing. One boy in Bergmann et al. (2023) then named the object instead of the sound.
 10. **Add what the sound means** for safety and community sounds. After a correct answer, say one short sentence ("That sound means there is smoke") and ask for nothing back (Alban et al., 2024). Later, check it: "It's a smoke alarm. What does it mean?"
 
 ## Prompting strategy
@@ -153,7 +153,7 @@ The learner will name everyday sounds ("dog", "doorbell") when hearing them, wit
 ## Reinforcement
 
 - Correct unprompted answers: praise plus about 30 s with a preferred item (Hanney et al., 2019).
-- Prompted answers: praise only ⚑.
+- Prompted answers: give the item at first. Once the learner names at least 5 of 9 without help for 2 sessions in a row, give praise only (Bergmann et al., 2023).
 
 ## Generalization
 
@@ -202,7 +202,7 @@ The learner names what makes a sound ("dog", "doorbell") when they hear it, even
 ### Rewards
 
 - On their own: praise plus about 30 seconds with a preferred item
-- With help: praise only
+- With help: an item at first, then praise only when your BCBA says so
 
 ### When it's learned
 
@@ -213,7 +213,7 @@ Your BCBA sets the exact rule. Tell your BCBA when the learner names every sound
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
-- **Verification:** citation details checked against PubMed (2026-12-09 and 2026-12-22) and Crossref (2026-12-22). **Full text read:** Hanney et al. (2019) via the publisher; Alban et al. (2024) and Bak et al. (2021) open access on PMC. **Abstract and conference poster only:** Bergmann et al. (2023).
+- **Verification:** citation details checked against PubMed (2026-12-09 and 2026-12-22) and Crossref (2026-12-22). **Full text read:** Hanney et al. (2019) and Bergmann et al. (2023, except the last part of the discussion) via the publisher; Alban et al. (2024) and Bak et al. (2021) open access on PMC.
 - The studies compared sound alone with object in view. None of them faded from one to the other, so step 8 is proposed practice.
 - Alban et al. (2024) played clips at roughly 60–80 dB. The protocol gives no number, because comfort differs by learner and by device.
 - The hearing-check and safety lines under "When not to use this" are cautions, not findings from the studies.

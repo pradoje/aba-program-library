@@ -95,8 +95,8 @@ sources:
   participants: 4
   ages: "4 to 7 years"
   population: "autism"
-  evidenceNote: "Multiple-probe design across participants. Summary and evidence details from the published abstract; the full text was not read."
-  summary: "Four boys on the autism spectrum were taught to say some object + place word combinations from a grid. Untaught combinations then appeared, and the boys could also follow directions with them. Four to eight weeks later two boys had kept both skills; the other two had lost some of the naming but still followed the directions. Summary from the published abstract."
+  evidenceNote: "Concurrent multiple-probe design across participants. The study was not designed to compare the two ways of grouping targets."
+  summary: "Four boys on the autism spectrum who could name the objects were taught to say 3 or 4 object + place word combinations from a grid. Three then said all 12 untaught combinations and one said 10 of 12, and all four could follow directions with them. The two boys taught two combinations at a time needed fewer trials and kept the skill for 4 to 8 weeks. The two taught all of them at once lost some of the naming but still followed the directions."
 - authors: "Frisch, S. A., & Schumaker, J. B."
   year: 1974
   title: "Training generalized receptive prepositions in retarded children"
@@ -208,7 +208,7 @@ The learner will follow directions that name a place ("Put the ball under the bo
 
 ## Teaching procedure
 
-1. **Pick targets and build the grid.** List objects down one side and place words across the top. Start with 2–3 clearly different words, such as *in*, *on* and *under*, and one box or cup the learner already names. Mark a diagonal set to teach, so each object and each place word appears in one taught cell. The rest are tests (Pauwels et al., 2015).
+1. **Pick targets and build the grid.** List objects down one side and place words across the top. Start with 2–3 clearly different words, such as *in*, *on* and *under*, and one box or cup the learner already names. Mark a diagonal set to teach, so each object and each place word appears in one taught cell. The rest are tests (Pauwels et al., 2015). Consider teaching two pairs at a time, then mixing them all. In Lee et al. (2025), the two boys taught this way needed fewer trials and kept the skill better, though the study did not set out to compare.
 2. **Baseline every cell** with no prompts or feedback, for placing ("Put the ball on the box") and for saying ("Where is the ball?").
 3. **Show what the word means.** Show clear examples and near misses: "This is on. This is not on." (Hicks et al., 2011).
 4. **Placing trial.** Say "Put the [object] [place word] the [box]" once. Wait for the learner to place it. Frisch and Schumaker (1974) allowed 10 s and laid containers on their side, so the container did not give the answer away.
@@ -314,6 +314,6 @@ Your BCBA sets the exact rule. Tell your BCBA when taught pairs are at least 8 o
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
-- **Verification:** citation details checked against PubMed (2026-12-08 and 2026-12-22) and Crossref (2026-12-22). **Full text read:** McGee et al. (1985), Pauwels et al. (2015) and Hicks et al. (2011) open access on PMC; Kodak et al. (2016) via the publisher. **Read in part:** Frisch & Schumaker (1974), method and most results from the scanned pages. **Published abstract only:** Lee et al. (2025), Sailor & Taman (1972), Simeone et al. (2023).
+- **Verification:** citation details checked against PubMed (2026-12-08 and 2026-12-22) and Crossref (2026-12-22). **Full text read:** McGee et al. (1985), Pauwels et al. (2015) and Hicks et al. (2011) open access on PMC; Kodak et al. (2016) and Lee et al. (2025) via the publisher. **Read in part:** Frisch & Schumaker (1974), method and most results from the scanned pages. **Published abstract only:** Sailor & Taman (1972), Simeone et al. (2023).
 - The new sources fill a gap in the earlier draft, which had no study of following directions with place words.
 - Older studies used food as the reinforcer and one used it for every correct answer. The protocol leaves the choice to the learner's preferences.

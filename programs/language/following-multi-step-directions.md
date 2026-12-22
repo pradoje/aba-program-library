@@ -97,10 +97,10 @@ sources:
   role: Replication
   design: single-case experimental design
   participants: 6
-  ages: "not confirmed from the full text"
+  ages: "5 to 9 years"
   population: "autism"
-  evidenceNote: "Adapted alternating-treatments design. Summary and evidence details from the published abstract; the full text was not read."
-  summary: "Six Chinese-speaking students with autism were taught to choose what was named in two ways. Teaching them to repeat the words to themselves while looking (joint control) worked better than the usual prompt-and-reward teaching. Summary from the published abstract."
+  evidenceNote: "Adapted alternating-treatments design. The repeating method also gave far more prompts and praise per trial, so the two methods were not evenly matched."
+  summary: "Six Chinese-speaking boys with autism were taught to find a named flower among three pictures in two ways. All six met the goal when they were taught to say the name, keep saying it, and then choose. None met it with the usual prompt-and-reward teaching in about the same number of sessions. All of them could already repeat three-syllable words."
 - authors: "Ampuero, M. E., & Miklos, M."
   year: 2019
   title: "The effect of joint control training on the performance of multiply controlled behavior: A systematic literature review relevant to children with autism spectrum disorder and other developmental disabilities"
@@ -253,5 +253,5 @@ Your BCBA sets the exact rule. Tell your BCBA when about 80% of new 2-step direc
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
-- **Verification:** citation details checked against PubMed and Crossref (2026-12-09 and 2026-12-22); Zhou et al. (2025) is in Crossref only. **Full text read:** Vosters & Luczynski (2020) via the publisher; Grow & LeBlanc (2013) open access on PMC. **Read in part on PMC:** Axe & Sainato (2010), method and results summary; Tu (2006), Experiment 1 results, tables and abstract; Ampuero & Miklos (2019), search, study table and participant sections. **Published abstract only:** Zhou et al. (2025).
+- **Verification:** citation details checked against PubMed and Crossref (2026-12-09 and 2026-12-22); Zhou et al. (2025) is in Crossref only. **Full text read:** Vosters & Luczynski (2020) and Zhou et al. (2025) via the publisher; Grow & LeBlanc (2013) open access on PMC. **Read in part on PMC:** Axe & Sainato (2010), method and results summary; Tu (2006), Experiment 1 results, tables and abstract; Ampuero & Miklos (2019), search, study table and participant sections.
 - One of the three children in Vosters and Luczynski (2020) needed a separate program on repeating words before the two-action steps (60 sessions).

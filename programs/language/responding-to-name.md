@@ -25,7 +25,7 @@ materials:
 - "A preferred item to give for responding, if needed"
 - "A list of other names that do not sound like the learner's name"
 - "Data sheet (trial-by-trial and probe), pen or app"
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Suggested: the learner acknowledges their own name without help within 5 s on at least 8 of 10 trials for 3 sessions in a row, then with a second person and in a second place. Responses to other names are recorded separately."
+masteryCriteria: "Set by the supervising BCBA for each learner. In Conine et al. (2025): responds to their own name without help on at least 4 of 6 trials for 3 sessions in a row, with no drop, while rarely responding to other names (own-name percentage ÷ own-name plus other-name percentages is at least 0.8), across at least 2 people and 2 days. Then check a second place."
 targets:
 - "Acknowledges their name within 5 s while playing"
 - "Responds from a distance and from behind"
@@ -62,10 +62,10 @@ sources:
   role: Replication
   design: single-case experimental design
   participants: 13
-  ages: "not confirmed from the full text"
+  ages: "3 to 11 years"
   population: "autism"
-  evidenceNote: "The specific design was not confirmed. Summary and evidence details from the published abstract; the full text was not read."
-  summary: "Thirteen children with autism were first called by name with only natural, friendly replies. Four met the goal that way. The other nine were given a series of added supports. A preferred item for responding often raised responding quickly, sometimes with no prompts, and learning took fewer trials than in earlier research. Summary from the published abstract."
+  evidenceNote: "Multielement design with a nonconcurrent multiple baseline across participants. Two of the 13 children had also taken part in Conine, Vollmer & Bolívar (2020)."
+  summary: "Thirteen children with autism were first called by name with only natural, friendly replies. Four already met the goal, so they were not taught. Of the other nine, two learned with preferred items and no prompts, six learned once prompts were added, and one left the study early. Sessions had 6 own-name and 3 other-name trials. Two children responded to every name at first and learned the difference only with more practice. Items were thinned to about every 6th response. Two children needed the full teaching again in a new place."
 - authors: "Conine, D. E., Dumas, L. A., Collum, S. A., Wilson, L. N., Gayman, C. M., Keller, C. E., & Marya, V."
   year: 2025
   title: "Evaluating a screening-to-intervention model with caregiver training for response to name among children with autism"
@@ -78,11 +78,11 @@ sources:
   url: "https://pubmed.ncbi.nlm.nih.gov/39688147/"
   role: Replication
   design: single-case experimental design
-  participants: "unconfirmed"
-  ages: "not confirmed from the full text"
+  participants: 6
+  ages: "3 to 13 years"
   population: "autism"
-  evidenceNote: "The number of participants and the specific design were not confirmed. Summary and evidence details from the published abstract; the full text was not read."
-  summary: "Two linked studies. The first tried the screen-first, then-teach approach again, and learning took fewer trials than in earlier research. In the second, caregivers were taught to run the program with their own child. Gains with caregivers sometimes appeared by themselves but did not last without planned rewards. After the caregivers were trained, both their accuracy and the children's responding went up. Summary from the published abstract."
+  evidenceNote: "Multielement design with a nonconcurrent multiple baseline across participants. The same 6 children, with 7 caregivers, took part in both studies in the paper."
+  summary: "Two linked studies with six children with autism. First, a short check of how each child responded to their name was used to choose where teaching started. All six met the goal, two of them with no prompts, and the average was fewer trials than in earlier research. Then seven caregivers were taught to run the program. Children began responding to caregivers on their own, but this did not last for four of the six until the caregivers were trained. For the two whose responding did last, it dropped when caregivers started by giving an item only now and then."
 - authors: "Hale, M. N., Stewart, S., Gutierrez, A., Jacobs, J., Palacios, V., & Espanola, E."
   year: 2026
   title: "Stimulus-stimulus pairing followed by differential reinforcement to increase responding to name in children with autism"
@@ -95,10 +95,10 @@ sources:
   role: Primary study
   design: single-case experimental design
   participants: 3
-  ages: "not confirmed from the full text"
+  ages: "3 to 7 years"
   population: "autism"
-  evidenceNote: "The specific design was not confirmed. Summary and evidence details from the published abstract; the full text was not read."
-  summary: "Three children with autism who rarely responded to their names first had their name paired with preferred things. All three began to turn toward the caller, but they did not reliably tell their own name from other names until responding to their own name was rewarded. Summary from the published abstract."
+  evidenceNote: "Nonconcurrent multiple-baseline design across participants. Every child had pairing before rewards, so the study cannot show whether pairing was needed."
+  summary: "Three boys with autism who did not respond to their names first heard their name followed right away by a favorite snack, whether or not they responded. After 3 to 12 sets of 5 pairings, all three began to turn toward the caller, but they often turned for other names too. They told the names apart only after responding to their own name was rewarded, first for any turn and then for a full turn with a look toward the adult. No prompts were used."
 - authors: Grow, L., & LeBlanc, L.
   year: 2013
   title: "Teaching receptive language skills: Recommendations for instructors"
@@ -129,25 +129,25 @@ version: "0.1"
 
 The learner will acknowledge the person who says their name within 5 s, while playing or busy, with different people and in different places, and will tell their own name from other names.
 
-**How this fits the research.** Teaching a learner to respond to their name with friendly replies, prompts and preferred items is common practice in ABA early-learner programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 4 small single-case reports. Three of them had 20 participants with autism in total; the number in the fourth is not confirmed. We found no review of ways to teach this skill.
+**How this fits the research.** Teaching a learner to respond to their name with friendly replies, prompts and preferred items is common practice in ABA early-learner programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 4 small single-case reports with 24 children with autism in total (2 of them took part in two of the studies). We found no review of ways to teach this skill.
 
 ## When not to use this
 
 - Hearing has not been checked. Ask the family about a hearing test first ⚑.
-- The learner already responds to their name most of the time. In Conine, Vollmer, Barlow et al. (2020), 4 of 13 children met the goal with friendly replies alone.
+- The learner already responds to their name most of the time. In Conine, Vollmer, Barlow et al. (2020), 4 of 13 children already met the goal at the first check and were not taught.
 
 ## Teaching procedure
 
-1. **Decide what counts.** Any clear acknowledgement within 5 s counts: looking or turning toward the caller, pausing, answering ("What?"), a sign, a wave or a device message. Eye contact is not required ⚑. In Conine, Vollmer and Bolívar (2020), only a look toward the adult's eyes, of any length, counted. Record which form the learner used.
+1. **Decide what counts.** Any clear acknowledgement within 5 s counts: looking or turning toward the caller, pausing, answering ("What?"), a sign, a wave or a device message. Eye contact is not required ⚑. In the Conine studies, only a look toward the adult's eyes, of any length, counted. Hale et al. (2026) counted a turn with a look toward the adult. Record which form the learner used.
 2. **Set up play.** Give the learner 4–5 toys. Sit nearby and leave about 20 s between trials without talking, so the learner is busy when you call (Conine, Vollmer & Bolívar, 2020).
-3. **Mix in other names.** Say the learner's name on about two thirds of trials and another name on the rest, in random order. Do not use names that sound like the learner's (Conine, Vollmer & Bolívar, 2020).
-4. **Start with a friendly reply only.** When the learner acknowledges their name, smile and say something short ("Hi! Cool tower!"). Run a few sessions this way first, because some children need nothing more (Conine, Vollmer, Barlow et al., 2020).
-5. **If that is not enough, add a preferred item** right after the learner responds, along with the friendly reply. All four children in Conine, Vollmer and Bolívar (2020) needed this.
-6. **Add a prompt only if needed.** If there is no response within 5 s, say the name again with the least help that works (see Prompting strategy). Some children in the 2020 studies learned without prompts.
+3. **Mix in other names.** Run 9 trials a session: 6 with the learner's name and 3 with other names, in random order (Conine, Vollmer, Barlow et al., 2020). Do not use names that sound like the learner's.
+4. **Start with a friendly reply only.** When the learner acknowledges their name, smile and say something short ("Hi! Cool tower!"). Run at least 3 sessions this way first. They show whether teaching is needed and where to start (Conine, Vollmer, Barlow et al., 2020; Conine et al., 2025).
+5. **If that is not enough, add a preferred item** right after the learner responds, along with the friendly reply. If one item is not enough, give more at once or a longer turn (Conine, Vollmer, Barlow et al., 2020).
+6. **Add a prompt only if needed.** If there is no response within 5 s, say the name again with the least help that works (see Prompting strategy). Start here if the learner almost never responded in step 4. Two of 6 children in Conine et al. (2025) learned without prompts. Another way to start, without prompts, is pairing: say the name and give a favorite snack right away, 5 times, whether or not the learner responds. Then test, and reward responses to their own name (Hale et al., 2026).
 7. **After another name,** carry on. Give no reply or item. A glance toward a voice is natural, so record it and do not correct it.
-8. **Thin the item, keep the reply.** Once the skill is learned, give the item after every 2nd response, then about every 3rd, 5th and 10th. Keep the friendly reply every time (Conine, Vollmer & Bolívar, 2020).
-9. **Teach in new places and with new people.** Use the same steps with another adult, from behind, across the room and in a busy playroom.
-10. **Teach caregivers to run it.** Explain, show, practice and give feedback. Gains with caregivers did not last without planned rewards (Conine et al., 2025).
+8. **Thin the item, keep the reply.** Once the skill is learned, give the item after about every 2nd response, then every 3rd, then every 6th. Go back a step if responding drops. Keep the friendly reply every time (Conine et al., 2025).
+9. **Teach in new places and with new people.** Use the same steps with another adult, from behind, across the room and in a busy playroom. Some children need the full teaching again in the new place (Conine, Vollmer, Barlow et al., 2020).
+10. **Teach caregivers to run it.** Explain, show, practice and give feedback. Have caregivers start by giving the item every time, then thin it. In Conine et al. (2025), responding to caregivers did not last for 4 of 6 children until the caregivers were trained.
 11. **Make the name worth answering.** Outside lessons, do not say the learner's name mostly to give a demand or end something fun ⚑.
 
 ## Prompting strategy
@@ -158,12 +158,13 @@ Try a few prompts briefly and pick the least help that works. From least to most
 - Moving your fingers from in front of the learner toward your face
 - Moving the toy they are using toward you
 - Moving a preferred item toward you
+- Gently pausing the toy before you call, only if nothing above works and the learner accepts it (Conine, Vollmer, Barlow et al., 2020)
 
 Do not hold or turn the learner's head. Change your voice and position so the name is the signal, not the setup (Grow & LeBlanc, 2013).
 
 ## Error correction
 
-- No response within 5 s: say the name once more with the chosen prompt. Then go back to play and wait for the next trial.
+- No response within 5 s: say the name again with the chosen prompt. The studies allowed up to 5 tries, though that many were rarely needed (Conine, Vollmer, Barlow et al., 2020). Then go back to play and wait for the next trial.
 - Responds to another name: carry on, record it and give no item. If this happens often, tell the BCBA. In Hale et al. (2026), children told their name apart from others only after responding to their own name was rewarded.
 
 ## Assent and stopping
@@ -174,7 +175,7 @@ Do not hold or turn the learner's head. Change your voice and position so the na
 ## Reinforcement
 
 - A friendly reply after every response to their own name
-- A preferred item, if replies alone do not work. Give more for responses without help
+- A preferred item, if replies alone do not work. Give more for responses without help than with help (Conine et al., 2025)
 - Plan for an item now and then, even after the skill is learned. In Conine, Vollmer and Bolívar (2020), responding dropped below the goal when items stopped completely
 
 ## Generalization
@@ -200,18 +201,18 @@ The learner lets you know they heard their name within 5 seconds, even when busy
 ### Steps
 
 1. Let them play. Sit nearby and don't talk between tries (about 20 seconds).
-2. Say their name on about 2 out of 3 tries. Say another name on the rest, in a mixed order.
+2. Do 9 tries: 6 with their name and 3 with other names, in a mixed order.
 3. Change your voice and where you are.
 4. They respond within 5 seconds in any way (look, turn, pause, "What?", sign, wave or device): smile and say something short ("Hi! Cool tower!").
 5. If your BCBA has added it, give the favorite item too.
-6. No response in 5 seconds: say the name once more with the help your BCBA picked.
+6. No response in 5 seconds: say the name again with the help your BCBA picked.
 7. After another name, just go on. Write down if they looked.
-8. When it's learned, give the item less often (every 2nd, 3rd, 5th, then 10th time). Keep the friendly reply every time.
+8. When it's learned, give the item less often (about every 2nd, then 3rd, then 6th time). Keep the friendly reply every time.
 9. Practice with other people, from behind, across the room and in busy places.
 
 ### If they get it wrong or don't respond
 
-1. No response: one more try with help, then back to play.
+1. No response: try again with help, then back to play. Your BCBA tells you how many times.
 2. They look when you say another name: that's natural. Write it down and go on.
 
 ### When to stop and tell your BCBA
@@ -228,13 +229,14 @@ The learner lets you know they heard their name within 5 seconds, even when busy
 
 ### When it's learned
 
-Your BCBA sets the exact rule. Tell your BCBA when they respond without help about 8 of 10 times for 3 sessions in a row, and whether it works with another person and place.
+Your BCBA sets the exact rule. Tell your BCBA when they respond to their own name without help at least 4 of 6 times, 3 sessions in a row, and rarely respond to other names. Also say whether it works with another person, on another day and in another place.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
-- **Verification:** citation details checked against PubMed and Crossref (2026-12-09 and 2026-12-22); Hale et al. (2026) is in Crossref only. **Full text read:** Conine, Vollmer & Bolívar (2020) via the publisher; Grow & LeBlanc (2013) open access on PMC. **Published abstract only:** Conine, Vollmer, Barlow et al. (2020), Conine et al. (2025), Hale et al. (2026).
-- The mastery numbers in the two newer Conine studies were not in the abstracts, so the suggested rule is flagged.
+- **Verification:** citation details checked against PubMed and Crossref (2026-12-09 and 2026-12-22); Hale et al. (2026) is in Crossref only. **Full text read:** Conine, Vollmer & Bolívar (2020) and Hale et al. (2026) via the publisher; Grow & LeBlanc (2013) open access on PMC. **Read except for parts of the results and discussion:** Conine, Vollmer, Barlow et al. (2020) and Conine et al. (2025), via the publisher.
+- The mastery rule now comes from Conine et al. (2025). It is lower than the 8 of 10 in the earlier draft. The authors chose 67% because earlier studies used 70% and little is known about how often people normally respond to their names.
+- The studies also moved the child's hand toward the adult's eyes as a prompt. This draft leaves that out because it is physical and aims at eye contact.
 - Studies used "looks at the adult" as the goal. This draft accepts any acknowledgement so that eye contact is not the target.

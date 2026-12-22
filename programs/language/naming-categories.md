@@ -62,10 +62,10 @@ sources:
   role: Primary study
   design: single-case experimental design
   participants: 4
-  ages: "not confirmed from the full text"
+  ages: "4 and 5 years"
   population: "autism"
-  evidenceNote: "Nonconcurrent multiple-baseline design. Summary and evidence details from the published abstract; the full text was not read."
-  summary: "Four children with autism were taught to pick pictures by category name, without being taught to say the names. Three of them could then say the category names and sort the pictures. The fourth did so only after being taught to say the names. Summary from the published abstract."
+  evidenceNote: "Nonconcurrent multiple-baseline design across participants."
+  summary: "Four children with autism were taught to pick pictures of three kinds of dogs by category name, without being taught to say the names. Three of them could then say the names and sort the pictures. The fourth, who had the lowest language scores, could sort only after being taught to say the names."
 - authors: "Ribeiro, D. M., & Miguel, C. F."
   year: 2020
   title: "Using multiple-tact training to produce emergent visual categorization in children with autism"
@@ -79,10 +79,10 @@ sources:
   role: Replication
   design: single-case experimental design
   participants: 2
-  ages: "not confirmed from the full text"
+  ages: "9 and 10 years"
   population: "autism"
-  evidenceNote: "Nonconcurrent multiple-baseline design. Summary and evidence details from the published abstract; the full text was not read."
-  summary: "Two children with autism learned to say both the item's own name and its category name for the same pictures. Afterward both could sort the pictures by category and pick them out by name without being taught to. Summary from the published abstract."
+  evidenceNote: "Nonconcurrent multiple-baseline design across participants. Both boys already named many things."
+  summary: "Two boys with autism learned to name state maps, then to say the state and its region together. Afterward both could sort the maps by region and pick them out by name without being taught to. One needed the second part taught again before he could sort."
 - authors: "Loughrey, T. O., Betz, A. M., Majdalany, L. M., & Nicholson, K."
   year: 2014
   title: "Using instructive feedback to teach category names to children with autism"
@@ -96,10 +96,10 @@ sources:
   role: Primary study
   design: single-case experimental design
   participants: 2
-  ages: "not confirmed from the full text"
+  ages: "4 years"
   population: "autism"
-  evidenceNote: "The specific single-case design was not confirmed. Summary and evidence details from the published abstract; the full text was not read."
-  summary: "While two children with autism practiced finding pictures, the teacher simply added the category name after the answer and asked for nothing back. Both children learned to say the category names without prompts or rewards for them. Summary from the published abstract."
+  evidenceNote: "Multiple-probe design across categories."
+  summary: "While two boys with autism practiced finding pictures of nuts, fruits and vegetables, the teacher added the category name after each trial (\"Cashew is a nut\") and asked for nothing back. Both learned to say the category names. One first used the item's name, and then called vegetables \"nut\", until the question was changed and all three categories were being taught."
 - authors: Bak, M. S., Dueñas, A. D., Avendaño, S. M., Graham, A. C., & Stanley, T.
   year: 2021
   title: "Tact instruction for children with autism spectrum disorder: A review"
@@ -141,16 +141,16 @@ The learner will say the category name for pictures and objects ("animal"), and 
 
 1. **Pick 3 categories with 3 pictures each** (9 pictures). Choose pictures the learner can already name.
 2. **Test first, with no feedback.** Check naming the category, finding by category ("Show me an animal" from 3 pictures, one per category) and sorting (matching a picture to its group).
-3. **Teach category names.** Show one picture, ask "What kind of thing is it?" ⚑ and teach the category answer in 9-trial blocks, each picture once, in mixed order.
+3. **Teach category names.** Show one picture, ask "What kind of thing is it?" ⚑ and teach the category answer in 9-trial blocks, each picture once, in mixed order. If the learner says the item's own name, agree and try "And a dog is a type of…" (adapted from Loughrey et al., 2014).
 4. **Re-test finding and sorting** without teaching them. In Miguel and Kobari-Wright (2013), both children could then find and sort by category.
 5. **If sorting does not appear,** ask the learner to say the picture's category name before sorting it. This helped one child in Miguel and Kobari-Wright (2013).
 6. **Add categories and new examples.** Test untaught pictures to check that the learner is naming the group, not just the trained cards.
 7. **Score overlapping groups fairly** ⚑. Many things belong to more than one group: an apple is a fruit and a food; a dog is an animal and a pet. Before teaching, list every group name that is correct for each picture and mark the one being taught. Count any listed group as correct, and record the word the learner used. To teach a narrower group, ask a narrower question ("What kind of food is it?") instead of marking the broader answer wrong.
 
 **Other ways to start.** The BCBA can choose one of these instead of step 3:
-- **Finding first.** Teach "Show me an animal", then test saying and sorting. This worked for 3 of 4 children in Kobari-Wright and Miguel (2014); the fourth also needed to be taught to say the names.
-- **Both names.** Teach the item's own name and its category name for the same picture (Ribeiro & Miguel, 2020).
-- **Add the category name after a right answer.** While the learner practices finding pictures, say the category name after each correct answer and ask for nothing back. Test later whether the learner says it (Loughrey et al., 2014).
+- **Finding first.** Teach "Show me an animal", then test saying and sorting. This worked for 3 of 4 children in Kobari-Wright and Miguel (2014); the fourth, who had the lowest language scores, also needed to be taught to say the names.
+- **Both names.** Teach the item's own name first, then both names together ("dog, animal") (Ribeiro & Miguel, 2020).
+- **Add the category name after a right answer.** While the learner practices finding pictures, say the category name after each correct answer and ask for nothing back. Test later whether the learner says it. Work on all the categories in the same period: one child overused the first category's name until the others were added (Loughrey et al., 2014).
 
 ## Prompting strategy
 
@@ -231,6 +231,6 @@ Your BCBA sets the exact rule. Tell your BCBA when the learner gets at least 8 o
 _Not published. Remove or resolve these before the program is marked reviewed._
 
 - DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
-- **Verification:** citation details checked against PubMed (2026-12-09) and Crossref (2026-12-22). **Full text read:** Miguel & Kobari-Wright (2013) via the publisher; Bak et al. (2021) open access on PMC. **Published abstract only:** Kobari-Wright & Miguel (2014), Ribeiro & Miguel (2020), Loughrey et al. (2014). The "Other ways to start" list rests on those abstracts.
+- **Verification:** citation details checked against PubMed (2026-12-09) and Crossref (2026-12-22). **Full text read:** Miguel & Kobari-Wright (2013), Kobari-Wright & Miguel (2014), Ribeiro & Miguel (2020) and Loughrey et al. (2014) via the publisher; Bak et al. (2021) open access on PMC.
 - "What kind of thing is it?" is suggested wording; the study's exact question is not reproduced.
 - Seen and not cited: studies of subcategories, class inclusion and naming by smell, and two studies with typically developing preschoolers.
