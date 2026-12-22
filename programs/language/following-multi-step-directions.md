@@ -14,7 +14,7 @@ assessmentTags:
 - tool: Vineland-3
   domain: Communication
   subdomain: Receptive
-summary: "Teaches the learner to follow two-step directions in order, including new ones and ones for another room, using a memory support they choose, such as repeating the direction, pictures or a short list."
+summary: "Teaches the learner to follow two-step directions in order, including new ones and ones for another room, using a memory support: repeating the direction first, or another one, such as signs or pictures, if that does not fit."
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - "Follows many one-step directions (see Following One-Step Directions)"
@@ -23,7 +23,7 @@ prerequisites:
 materials:
 - "Known objects placed around a room, plus extra objects"
 - "A table with a cover (cloth or cardboard) for repeating practice"
-- "Pictures or a short written list, if the learner prefers them"
+- "Pictures or a short written list, if the BCBA picks them"
 - "Preferred items chosen by a recent preference assessment"
 - "Data sheet with columns for each action, the order and the support used, pen or app"
 masteryCriteria: "Set by the supervising BCBA for each learner. Suggested: at least 80% of new two-step directions done correctly and in order on the first try (children in Vosters & Luczynski, 2020, reached 85–97%). Each rehearsal step moves on after 6 of 6 directions correct for 2 sessions in a row. Repeating the direction aloud is a support, not a scored requirement."
@@ -159,9 +159,9 @@ The learner will complete two-step directions in the order given, including new 
 
 1. **Build the directions from known parts.** List actions and objects the learner already knows. Mark some combinations to teach and keep others for testing, so you can see whether new ones come without teaching (Axe & Sainato, 2010).
 2. **Decide what is scored.** Record whether the first action was right, whether the second was right, and whether they were in order. Repeating the direction aloud is not scored.
-3. **Offer a memory support and let the learner choose** ⚑. It can be repeating the direction, signing it, a picture for each step, a short written list, or asking "Say it again?" Always repeat the direction when asked, and do not count it as an error. Record the support used.
+3. **Teach repeating the direction as the memory support.** If the learner does not like it or does not speak, the BCBA picks another, such as signs or pictures. If the learner asks to hear the direction again, say it again. The BCBA decides how to score that. Record the support used.
 4. **Test first.** Give 6 new two-step directions with objects in another room ("Pick up the crayon and put the grapes in the bag"). Give no help. If the learner does well, skip to step 10.
-5. **Teach repeating, if the learner chose it.** Steps 6 to 9 follow Vosters and Luczynski (2020). Use 6 directions per session, and different objects for teaching and testing.
+5. **Teach repeating,** unless the BCBA has picked another support. Steps 6 to 9 follow Vosters and Luczynski (2020). Use 6 directions per session, and different objects for teaching and testing.
 6. **One action, three objects.** Cover the objects on a table. Say "Hand me the ___, ___ and ___." The learner keeps repeating it for 10 s. Uncover the objects.
 7. **One action, two objects.** "Put the doll under the bridge", with the same 10-s wait.
 8. **Two actions together.** Wait 15 s while the learner repeats, and have them keep repeating after the cover comes off.
@@ -182,13 +182,13 @@ The learner will complete two-step directions in the order given, including new 
 
 - **During repeating practice:** if the learner stops for more than 3 s or says it wrong, start the same direction again. The study allowed up to 8 restarts. Stop sooner if the learner is frustrated.
 - **Wrong action or wrong order:** give no reward and go on to the next direction. Come back to it later.
-- **Asks to hear it again:** say it again. This is not an error.
+- **Asks to hear it again:** say it again. Score it the way the BCBA has set.
 - **The same step is missed again and again:** check that part as a one-step direction, and reteach it alone if needed.
 
 ## Assent and stopping
 
 {{default:assent-core}}
-- Repeating aloud is a choice. If the learner does not like it, offer pictures or a list.
+- If the learner does not like repeating aloud, stop and tell the BCBA, who picks another support, such as signs or pictures.
 - "I forgot" and "Say it again" are good self-advocacy. Praise them.
 
 ## Reinforcement
@@ -214,16 +214,16 @@ The learner follows 2-step directions in order ("Get your cup and put it in the 
 
 - Things the learner can name, placed around the room, plus a few extras
 - A table and a cover (cloth or cardboard) for repeating practice
-- The memory help the learner likes: repeating, signs, pictures or a short list
+- The memory help: repeating the direction, or another one your BCBA picked, such as signs or pictures
 - Your BCBA tells you which step the learner is on
 - Preferred items (the learner picks one first), data sheet
 
 ### Steps
 
 1. Give the direction once, in a normal voice. Don't look at or point to the things.
-2. Let them use their memory help. If they ask "Say it again?", say it again. That is not a mistake.
+2. Let them use their memory help. If they ask "Say it again?", say it again and write it down. Your BCBA tells you how to score it.
 3. Write down: first action right? Second action right? In order? Which help did they use?
-4. **Repeating practice, only if your BCBA is using it.** Do 6 directions each session. Point to the learner to keep them repeating. The steps are: (a) 3 covered things, "Hand me the ___, ___ and ___", wait 10 seconds, uncover; (b) one action with 2 things, wait 10 seconds; (c) two actions together, wait 15 seconds; (d) two actions one at a time, repeating for 15 seconds before each.
+4. **Repeating practice,** unless your BCBA picked another memory help. Do 6 directions each session. Point to the learner to keep them repeating. The steps are: (a) 3 covered things, "Hand me the ___, ___ and ___", wait 10 seconds, uncover; (b) one action with 2 things, wait 10 seconds; (c) two actions together, wait 15 seconds; (d) two actions one at a time, repeating for 15 seconds before each.
 5. Test new 2-step directions in another room, then at home or school.
 6. Add a third step only when your BCBA tells you to.
 
@@ -236,7 +236,7 @@ The learner follows 2-step directions in order ("Get your cup and put it in the 
 ### When to stop and tell your BCBA
 
 {{default:stop-core-simplified}}
-- If they don't like repeating out loud, offer pictures or a list and tell your BCBA.
+- If they don't like repeating out loud, stop and tell your BCBA, who can pick another memory help.
 - Tell your BCBA if they always miss the same step.
 
 ### Rewards
@@ -255,4 +255,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed and Crossref (2026-12-09 and 2026-12-22); Zhou et al. (2025) is in Crossref only. **Full text read:** Vosters & Luczynski (2020) and Zhou et al. (2025) via the publisher; Grow & LeBlanc (2013) open access on PMC. **Read in part on PMC:** Axe & Sainato (2010), method and results summary; Tu (2006), Experiment 1 results, tables and abstract; Ampuero & Miklos (2019), search, study table and participant sections.
 - One of the three children in Vosters and Luczynski (2020) needed a separate program on repeating words before the two-action steps (60 sessions).
-- **2026-12-22:** the reviewing BCBA accepted the other flagged lines as written; the lines still marked are open.
+- **2026-12-22:** the reviewing BCBA accepted the flagged lines as written, except one that was changed at their decision: repeating the direction is now the first memory support, with others picked by the BCBA, who also sets how a request to hear the direction again is scored.

@@ -193,7 +193,7 @@ If you say "your shoe" for the learner to copy, the learner says the wrong word.
 ## Error correction
 
 For a wrong or incomplete answer, or no answer within 3 s:
-1. Give no reward. Cover or slide back the materials and pause quietly for about 3 s ⚑. The study also moved the learner's hands away and turned the adult's head away. This protocol leaves those out.
+1. Give no reward.
 2. Give the same direction again with help right away.
 3. Give it a third time and wait 3 s. Praise a correct answer.
 4. If it is still wrong, go back to an easy task and tell the BCBA if this keeps happening.
@@ -248,7 +248,7 @@ The learner follows and says words that switch with the speaker: "my / your", "m
 
 ### If they get it wrong or don't respond
 
-1. No reward. Cover the things and pause quietly for about 3 seconds.
+1. No reward.
 2. Ask again and help right away.
 3. Ask a third time and wait 3 seconds. Praise if it's right.
 4. Still wrong? Do something easy, then go on.
@@ -276,4 +276,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - **Verification:** citation details checked against PubMed and Crossref (2026-12-08 and 2026-12-22). **Full text read:** Morgenstern et al. (2019) and Belisle et al. (2016) via the publisher; Chastain & Dixon (2025) and Grow & LeBlanc (2013) open access on PMC. **Published abstract only:** Hegde & Gierut (1979), Finnegan et al. (2021).
 - Mixing following and saying in one session comes from Morgenstern et al. (2019). The authors think it helps but did not test it against teaching them apart.
 - Which three pronouns Hegde and Gierut (1979) taught is not confirmed.
-- **2026-12-22:** the reviewing BCBA accepted the other flagged lines as written; the lines still marked are open.
+- **2026-12-22:** the reviewing BCBA accepted the flagged lines as written, except one that was changed at their decision: the pause after an error was removed. In Morgenstern et al. (2019) the adult also covered the materials, moved the learner's hands away and turned away for about 3 s; this protocol leaves all of that out.

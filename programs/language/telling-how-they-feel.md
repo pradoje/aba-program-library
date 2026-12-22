@@ -167,7 +167,7 @@ Steps 1–5 teach how a touch feels and where (Part A). Steps 6–10 teach hurt,
 5. **Add objects, body parts and sensations** once the first set is learned. If the learner mixes up sensations, a short spoken rule or a brief sorting practice before the session helped in the study.
 6. **Name body parts** on a picture, then on the learner's own body, by saying or pointing.
 7. **Use picture stories of someone getting hurt.** Ask "Where does it hurt?", "How do they feel?" (pointing to a faces scale) and "What do they need to feel better?". Pretend bumps on a doll also work. Never cause pain to teach this.
-8. **Agree on the choices for help** ⚑. With the family, and the nurse or doctor where needed, pick what the learner can ask for: a cold pack, a bandage, a rest, a hug, "call my mom". Asking for medicine means telling the person allowed to give it. Teaching staff do not give medicine on their own.
+8. **Agree on the choices for help.** With the family, and the nurse or doctor where needed, pick what the learner can ask for: a cold pack, a bandage, a rest, a hug, "call my mom". Therapists don't give medicine. Tell the caregiver right away, and they decide what to do under the family's or setting's medicine rules.
 9. **Practice in real life.** Keep the body picture, faces scale and help choices within reach all day. When the learner shows signs of pain, ask once "How do you feel?" and point to the pictures. In the study, table lessons alone changed almost nothing; reports began when staff did this.
 10. **Act on every report of pain, right away**. When the learner says, signs, points or shows in any way that something hurts, stop teaching. Comfort them, look, and get the caregiver, nurse or doctor as the plan says. Help never depends on the right word, the exact place or a visible injury. Never ask the learner to say it "properly" first. Write down what happened, and tell the caregiver and BCBA the same day.
 
@@ -191,7 +191,7 @@ Steps 1–5 teach how a touch feels and where (Part A). Steps 6–10 teach hurt,
 ## Reinforcement
 
 - Unprompted phrases in practice: praise and a preferred item. Prompted phrases: praise only.
-- Real reports of pain or discomfort: the response is comfort and help, every time. Do not use tokens or treats for reporting pain ⚑, so the learner has no reason to report pain that is not there.
+- Real reports of pain: respond with comfort and help, every time. The BCBA decides whether to add anything else.
 
 ## Generalization
 
@@ -244,7 +244,7 @@ The learner tells you what they feel and where ("That feels cold on my hand", "M
 ### Rewards
 
 - Practice: praise plus a preferred item on their own, praise only with help
-- Real pain: comfort and help, every time. No tokens or treats for saying it hurts.
+- Real pain: comfort and help, every time. Your BCBA tells you if anything else is added.
 
 ### When it's learned
 
@@ -259,4 +259,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - **Corrected on 2026-12-22:** an earlier draft said no study had taught pain reporting directly. Fitzpatrick et al. (2022) did, and Part B now follows it. Its table steps were done on a tablet with a clinical faces scale; this protocol says "a faces scale" and names no product.
 - In Fitzpatrick et al. (2022) staff asked about pain after a caregiver-rated pain checklist passed a cut-off. The protocol says "signs of pain" and leaves the checklist to the clinical team.
 - Medical concerns go to the learner's doctor. Emotions are left to a separate program.
-- **2026-12-22:** the reviewing BCBA accepted the other flagged lines as written; the lines still marked are open.
+- **2026-12-22:** the reviewing BCBA accepted the flagged lines as written, except two that were changed at their decision: the medicine wording in step 8 and the rule on rewards for reporting pain.

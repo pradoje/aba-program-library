@@ -14,7 +14,7 @@ assessmentTags:
 - tool: Vineland-3
   domain: Communication
   subdomain: Receptive
-summary: "Teaches the learner to acknowledge the person who calls their name, even while busy playing, and to tell their own name from other names. Eye contact is not required."
+summary: "Teaches the learner to look toward the person who calls their name, even while busy playing, and to tell their own name from other names. Held eye contact is not asked for."
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
 - "Hearing checked (see When not to use this)"
@@ -27,7 +27,7 @@ materials:
 - "Data sheet (trial-by-trial and probe), pen or app"
 masteryCriteria: "Set by the supervising BCBA for each learner. In Conine et al. (2025): responds to their own name without help on at least 4 of 6 trials for 3 sessions in a row, with no drop, while rarely responding to other names (own-name percentage ÷ own-name plus other-name percentages is at least 0.8), across at least 2 people and 2 days. Then check a second place."
 targets:
-- "Acknowledges their name within 5 s while playing"
+- "Looks toward the caller within 5 s of their name while playing"
 - "Responds from a distance and from behind"
 - "Responds to different people and in busy places"
 - "Tells their own name from other names"
@@ -127,7 +127,7 @@ version: "0.1"
 
 ## Goal
 
-The learner will acknowledge the person who says their name within 5 s, while playing or busy, with different people and in different places, and will tell their own name from other names.
+The learner will look toward the person who says their name, or respond in another way the BCBA has chosen, within 5 s, while playing or busy, with different people and in different places, and will tell their own name from other names.
 
 **How this fits the research.** Teaching a learner to respond to their name with friendly replies, prompts and preferred items is common practice in ABA early-learner programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 4 small single-case reports with 24 children with autism in total (2 of them took part in two of the studies). We found no review of ways to teach this skill.
 
@@ -138,10 +138,10 @@ The learner will acknowledge the person who says their name within 5 s, while pl
 
 ## Teaching procedure
 
-1. **Decide what counts.** Any clear acknowledgement within 5 s counts: looking or turning toward the caller, pausing, answering ("What?"), a sign, a wave or a device message. Eye contact is not required ⚑. In the Conine studies, only a look toward the adult's eyes, of any length, counted. Hale et al. (2026) counted a turn with a look toward the adult. Record which form the learner used.
+1. **Decide what counts.** Count a look toward the caller within 5 s, of any length. Do not ask for held eye contact. The BCBA can also count pausing or answering, in the way the learner communicates. In the Conine studies, only a look toward the adult's eyes, of any length, counted. Hale et al. (2026) counted a turn with a look toward the adult. Record which form the learner used.
 2. **Set up play.** Give the learner 4–5 toys. Sit nearby and leave about 20 s between trials without talking, so the learner is busy when you call (Conine, Vollmer & Bolívar, 2020).
 3. **Mix in other names.** Run 9 trials a session: 6 with the learner's name and 3 with other names, in random order (Conine, Vollmer, Barlow et al., 2020). Do not use names that sound like the learner's.
-4. **Start with a friendly reply only.** When the learner acknowledges their name, smile and say something short ("Hi! Cool tower!"). Run at least 3 sessions this way first. They show whether teaching is needed and where to start (Conine, Vollmer, Barlow et al., 2020; Conine et al., 2025).
+4. **Start with a friendly reply only.** When the learner responds to their name, smile and say something short ("Hi! Cool tower!"). Run at least 3 sessions this way first. They show whether teaching is needed and where to start (Conine, Vollmer, Barlow et al., 2020; Conine et al., 2025).
 5. **If that is not enough, add a preferred item** right after the learner responds, along with the friendly reply. If one item is not enough, give more at once or a longer turn (Conine, Vollmer, Barlow et al., 2020).
 6. **Add a prompt only if needed.** If there is no response within 5 s, say the name again with the least help that works (see Prompting strategy). Start here if the learner almost never responded in step 4. Two of 6 children in Conine et al. (2025) learned without prompts. Another way to start, without prompts, is pairing: say the name and give a favorite snack right away, 5 times, whether or not the learner responds. Then test, and reward responses to their own name (Hale et al., 2026).
 7. **After another name,** carry on. Give no reply or item. A glance toward a voice is natural, so record it and do not correct it.
@@ -189,7 +189,7 @@ Do not hold or turn the learner's head. Change your voice and position so the na
 
 ### What you're teaching
 
-The learner lets you know they heard their name within 5 seconds, even when busy. They don't have to look at your eyes.
+The learner looks toward you within 5 seconds of hearing their name, even when busy. A quick look is enough. Don't ask them to hold eye contact.
 
 ### Get ready
 
@@ -203,7 +203,7 @@ The learner lets you know they heard their name within 5 seconds, even when busy
 1. Let them play. Sit nearby and don't talk between tries (about 20 seconds).
 2. Do 9 tries: 6 with their name and 3 with other names, in a mixed order.
 3. Change your voice and where you are.
-4. They respond within 5 seconds in any way (look, turn, pause, "What?", sign, wave or device): smile and say something short ("Hi! Cool tower!").
+4. They look toward you within 5 seconds, or respond in another way your BCBA counts (such as pausing or answering): smile and say something short ("Hi! Cool tower!").
 5. If your BCBA has added it, give the favorite item too.
 6. No response in 5 seconds: say the name again with the help your BCBA picked.
 7. After another name, just go on. Write down if they looked.
@@ -238,6 +238,5 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed and Crossref (2026-12-09 and 2026-12-22); Hale et al. (2026) is in Crossref only. **Full text read:** Conine, Vollmer & Bolívar (2020) and Hale et al. (2026) via the publisher; Grow & LeBlanc (2013) open access on PMC. **Read except for parts of the results and discussion:** Conine, Vollmer, Barlow et al. (2020) and Conine et al. (2025), via the publisher.
 - The mastery rule now comes from Conine et al. (2025). It is lower than the 8 of 10 in the earlier draft. The authors chose 67% because earlier studies used 70% and little is known about how often people normally respond to their names.
-- The studies also moved the child's hand toward the adult's eyes as a prompt. This draft leaves that out because it is physical and aims at eye contact.
-- Studies used "looks at the adult" as the goal. This draft accepts any acknowledgement so that eye contact is not the target.
-- **2026-12-22:** the reviewing BCBA accepted the other flagged lines as written; the lines still marked are open.
+- The studies also moved the child's hand toward the adult's eyes as a prompt. This protocol leaves that out because it is physical and aims at eye contact.
+- **2026-12-22:** the reviewing BCBA accepted the flagged lines as written, except one that was changed at their decision: a look toward the caller, of any length, is now what counts, as in the studies, and the BCBA can add pausing or answering.

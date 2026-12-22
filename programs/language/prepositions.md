@@ -217,7 +217,7 @@ The learner will follow directions that name a place ("Put the ball under the bo
 7. **If the learner mixes up two place words,** teach one by itself until it works with new objects, then the other by itself, and only then mix them (Frisch & Schumaker, 1974). Using different objects for each word at first can also help (Sailor & Taman, 1972).
 8. **Test untaught cells** once the taught set is mastered. If they are not correct, teach more cells that share objects or words with the taught ones, and test again. One learner in Pauwels et al. (2015) needed about 130 sessions.
 9. **Add place words** one at a time, such as *next to*, *behind*, *in front of* and *between*.
-10. **Teach during play** (adapted from McGee et al., 1985). Put favorite toys in clear containers in different places around a box. When the learner asks for one, ask once, playfully, "Where is the car?" **Give the toy whether or not they answer** ⚑. If they say the place, praise it; if not, say it as you hand it over ("It was under the box!"). In the study the item was given only after a correct or prompted answer; this protocol changes that so a clear request is always honored. Play teaching carried over to new people and places better than desk teaching.
+10. **Teach during play** (adapted from McGee et al., 1985). Put favorite toys in clear containers in different places around a box. When the learner asks for one, ask once, playfully, "Where is the car?" If they do not answer, say it for them to copy ("Under the box"). **Give the toy once they say it, alone or with help,** and praise the answer. Play teaching carried over to new people and places better than desk teaching.
 
 ## Prompting strategy
 
@@ -244,13 +244,12 @@ Do not simply move on without feedback; in Kodak et al. (2016) that never led to
 ## Assent and stopping
 
 {{default:assent-core}}
-- In play, asking for a toy is communication. Never hold the toy back to get a place word.
 
 ## Reinforcement
 
 - Correct answers: specific praise ("You said the car is under the box!") plus a brief turn with a preferred item. McGee et al. (1985) gave about 5 s with a toy or a bite of food in desk teaching.
 - Prompted answers: give the item at first. Change to praise only once unprompted answers reach 40% for 2 sessions in a row (Kodak et al., 2016).
-- In play, the reinforcer is the toy the learner asked for.
+- In play, the reinforcer is the toy the learner asked for, given after the answer, alone or with help (McGee et al., 1985).
 
 ## Generalization
 
@@ -284,7 +283,7 @@ The learner follows directions with place words ("Put the ball **on** the box") 
 5. Help with saying. Move up a step after 8 of 9 right, and back a step after 2 mistakes in a row or 3 in a block. The steps are: (a) say the whole answer right away; (b) say the whole answer after 2 seconds; (c) say "Ball under…" after 2 seconds; (d) say "Ball…" after 2 seconds; (e) no help.
 6. Mix place words, objects, and placing and saying. Write placing and saying on separate lines.
 7. When the taught pairs are learned, test the others without help.
-8. In play, put favorite toys in clear containers in, on, under or next to a box. When they ask for one, you can ask "Where is the car?" once. Give it either way. If they didn't say it, say "It was under the box!" as you hand it over.
+8. In play, put favorite toys in clear containers in, on, under or next to a box. When they ask for one, ask "Where is the car?" once. If they don't answer, say "Under the box" for them to copy. Give the toy once they say it, alone or with help.
 
 ### If they get it wrong or don't respond
 
@@ -296,14 +295,13 @@ The learner follows directions with place words ("Put the ball **on** the box") 
 ### When to stop and tell your BCBA
 
 {{default:stop-core-simplified}}
-- Never hold a toy back to get a place word.
 - Tell your BCBA if they keep mixing up the same two place words.
 
 ### Rewards
 
 - Praise that says what they did ("You said the car is under the box!") plus a short turn with a toy or another favorite
 - Your BCBA tells you when to change to praise only for answers with help
-- In play, the reward is the toy they asked for
+- In play, the reward is the toy they asked for, once they say where it is
 
 ### When it's learned
 
@@ -317,4 +315,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - **Verification:** citation details checked against PubMed (2026-12-08 and 2026-12-22) and Crossref (2026-12-22). **Full text read:** McGee et al. (1985), Pauwels et al. (2015) and Hicks et al. (2011) open access on PMC; Kodak et al. (2016) and Lee et al. (2025) via the publisher. **Read in part:** Frisch & Schumaker (1974), method and most results from the scanned pages. **Published abstract only:** Sailor & Taman (1972), Simeone et al. (2023).
 - The new sources fill a gap in the earlier draft, which had no study of following directions with place words.
 - Older studies used food as the reinforcer and one used it for every correct answer. The protocol leaves the choice to the learner's preferences.
-- **2026-12-22:** the reviewing BCBA accepted the other flagged lines as written; the lines still marked are open.
+- **2026-12-22:** the reviewing BCBA accepted the flagged lines as written, except one that was changed at their decision: in play, the toy now comes after the answer, alone or with help, as in McGee et al. (1985).
