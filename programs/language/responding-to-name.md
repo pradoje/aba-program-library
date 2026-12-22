@@ -133,7 +133,7 @@ The learner will acknowledge the person who says their name within 5 s, while pl
 
 ## When not to use this
 
-- Hearing has not been checked. Ask the family about a hearing test first ⚑.
+- Hearing has not been checked. Ask the family about a hearing test first.
 - The learner already responds to their name most of the time. In Conine, Vollmer, Barlow et al. (2020), 4 of 13 children already met the goal at the first check and were not taught.
 
 ## Teaching procedure
@@ -148,7 +148,7 @@ The learner will acknowledge the person who says their name within 5 s, while pl
 8. **Thin the item, keep the reply.** Once the skill is learned, give the item after about every 2nd response, then every 3rd, then every 6th. Go back a step if responding drops. Keep the friendly reply every time (Conine et al., 2025).
 9. **Teach in new places and with new people.** Use the same steps with another adult, from behind, across the room and in a busy playroom. Some children need the full teaching again in the new place (Conine, Vollmer, Barlow et al., 2020).
 10. **Teach caregivers to run it.** Explain, show, practice and give feedback. Have caregivers start by giving the item every time, then thin it. In Conine et al. (2025), responding to caregivers did not last for 4 of 6 children until the caregivers were trained.
-11. **Make the name worth answering.** Outside lessons, do not say the learner's name mostly to give a demand or end something fun ⚑.
+11. **Make the name worth answering.** Outside lessons, do not say the learner's name mostly to give a demand or end something fun.
 
 ## Prompting strategy
 
@@ -240,3 +240,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - The mastery rule now comes from Conine et al. (2025). It is lower than the 8 of 10 in the earlier draft. The authors chose 67% because earlier studies used 70% and little is known about how often people normally respond to their names.
 - The studies also moved the child's hand toward the adult's eyes as a prompt. This draft leaves that out because it is physical and aims at eye contact.
 - Studies used "looks at the adult" as the goal. This draft accepts any acknowledgement so that eye contact is not the target.
+- **2026-12-22:** the reviewing BCBA accepted the other flagged lines as written; the lines still marked are open.

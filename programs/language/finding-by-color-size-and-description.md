@@ -136,7 +136,7 @@ The learner will pick the item that matches a spoken color, shape, size or descr
 
 - The learner does not yet find many items by name (start with Finding Items).
 - The learner does not yet match by color or shape (start with Matching).
-- The learner keeps mixing up certain colors, such as red and green. Pause those colors and ask the family about a color vision check ⚑.
+- The learner keeps mixing up certain colors, such as red and green. Pause those colors and ask the family about a color vision check.
 
 ## Teaching procedure
 
@@ -146,7 +146,7 @@ The learner will pick the item that matches a spoken color, shape, size or descr
 4. **Give a short instruction:** "Red" or "Find big". Show the items first, or say it before and repeat it while they are in view. Saying it only once, before the items, also worked but often took more sessions (Bergmann et al., 2021).
 5. **Run 15-trial blocks,** each target 5 times. Move the right item to a different place each time (Bao et al., 2017; Grow & LeBlanc, 2013).
 6. **Consider teaching the learner to say it first.** In Bao et al. (2017), saying first was fastest for all three children, and finding usually came without extra teaching. Always test finding; do not assume it. See Naming Colors and Shapes and Describing Words.
-7. **Teach size and describing words as contrasts** ⚑. For size, use items that differ only in size, then change the set so that "big" means bigger than the others, not one certain ball. For words like *wet*, *full* or *broken*, use the same item both ways, such as a full cup and an empty cup. This is common practice; no cited study tested it.
+7. **Teach size and describing words as contrasts**. For size, use items that differ only in size, then change the set so that "big" means bigger than the others, not one certain ball. For words like *wet*, *full* or *broken*, use the same item both ways, such as a full cup and an empty cup. This is common practice; no cited study tested it.
 8. **Check that your words control the choice.** Keep the same items out and change only the instruction. With a small red ball, a big blue ball and a small yellow car, the blue ball is right for "Blue" and for "Find big", and wrong for "Red". If the learner picks the same item or place whatever you say, stop and tell the BCBA.
 9. **Test new items** that share the feature before you add more targets.
 
@@ -236,3 +236,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed and Crossref (2026-12-09 and 2026-12-22). **Full text read:** Bao et al. (2017) via the publisher; Grow & LeBlanc (2013) and Frampton et al. (2019, method and first results) open access on PMC. **Read except for the end of the discussion:** Bergmann et al. (2021), via the publisher. Hume et al. (2021) as already used in Finding Items.
 - **Evidence gap:** searches on 2026-12-22 found no study that taught finding by size or describing words directly. The mastery rule is borrowed from Bao et al. (2017), who taught other features.
+- **2026-12-22:** the reviewing BCBA accepted every flagged line as written.

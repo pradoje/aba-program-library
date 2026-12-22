@@ -221,7 +221,7 @@ The learner will follow directions that name a place ("Put the ball under the bo
 
 ## Prompting strategy
 
-- **Placing:** guide only as much as needed and reduce the help over trials until the learner places the object alone. Frisch and Schumaker (1974) used hand guidance, faded gradually, until 5 correct in a row without help. Offer pointing and showing first, and use hand guidance only if the learner accepts touch ⚑.
+- **Placing:** guide only as much as needed and reduce the help over trials until the learner places the object alone. Frisch and Schumaker (1974) used hand guidance, faded gradually, until 5 correct in a row without help. Offer pointing and showing first, and use hand guidance only if the learner accepts touch.
 - **Saying** (Pauwels et al., 2015), in 9-trial blocks:
    - full model right away ("Ball under box")
    - full model after 2 s
@@ -317,3 +317,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - **Verification:** citation details checked against PubMed (2026-12-08 and 2026-12-22) and Crossref (2026-12-22). **Full text read:** McGee et al. (1985), Pauwels et al. (2015) and Hicks et al. (2011) open access on PMC; Kodak et al. (2016) and Lee et al. (2025) via the publisher. **Read in part:** Frisch & Schumaker (1974), method and most results from the scanned pages. **Published abstract only:** Sailor & Taman (1972), Simeone et al. (2023).
 - The new sources fill a gap in the earlier draft, which had no study of following directions with place words.
 - Older studies used food as the reinforcer and one used it for every correct answer. The protocol leaves the choice to the learner's preferences.
+- **2026-12-22:** the reviewing BCBA accepted the other flagged lines as written; the lines still marked are open.

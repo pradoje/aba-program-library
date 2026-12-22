@@ -161,7 +161,7 @@ The learner will tell others what they feel in their body and where (texture, te
 Steps 1–5 teach how a touch feels and where (Part A). Steps 6–10 teach hurt, where, and what helps (Part B, adapted from Fitzpatrick et al., 2022).
 
 1. **Choose 3 sensations and 3 body parts,** for example soft, prickly and cold on the arm, hand and tummy. Keep other objects, body parts and sensations for later tests (Rajagopal et al., 2021).
-2. **Ask permission first** ⚑. Show the objects and ask the learner, and check with caregivers, whether each touch is OK and where. The learner may hold the object, choose a different spot, or say no. Use only comfortable items: nothing icy, sharp or scratchy enough to hurt, and only on body parts the family agrees to. A learner who says no can practice with pictures or a doll.
+2. **Ask permission first**. Show the objects and ask the learner, and check with caregivers, whether each touch is OK and where. The learner may hold the object, choose a different spot, or say no. Use only comfortable items: nothing icy, sharp or scratchy enough to hurt, and only on body parts the family agrees to. A learner who says no can practice with pictures or a doll.
 3. **Touch the agreed spot with the object out of view,** so the answer depends on what the learner feels. Do not ask a question. In Rajagopal et al. (2021) the touch was the cue, and the learner commented ("That feels prickly on my tummy").
 4. **Model right away at first,** then wait (see Prompting strategy).
 5. **Add objects, body parts and sensations** once the first set is learned. If the learner mixes up sensations, a short spoken rule or a brief sorting practice before the session helped in the study.
@@ -169,7 +169,7 @@ Steps 1–5 teach how a touch feels and where (Part A). Steps 6–10 teach hurt,
 7. **Use picture stories of someone getting hurt.** Ask "Where does it hurt?", "How do they feel?" (pointing to a faces scale) and "What do they need to feel better?". Pretend bumps on a doll also work. Never cause pain to teach this.
 8. **Agree on the choices for help** ⚑. With the family, and the nurse or doctor where needed, pick what the learner can ask for: a cold pack, a bandage, a rest, a hug, "call my mom". Asking for medicine means telling the person allowed to give it. Teaching staff do not give medicine on their own.
 9. **Practice in real life.** Keep the body picture, faces scale and help choices within reach all day. When the learner shows signs of pain, ask once "How do you feel?" and point to the pictures. In the study, table lessons alone changed almost nothing; reports began when staff did this.
-10. **Act on every report of pain, right away** ⚑. When the learner says, signs, points or shows in any way that something hurts, stop teaching. Comfort them, look, and get the caregiver, nurse or doctor as the plan says. Help never depends on the right word, the exact place or a visible injury. Never ask the learner to say it "properly" first. Write down what happened, and tell the caregiver and BCBA the same day.
+10. **Act on every report of pain, right away**. When the learner says, signs, points or shows in any way that something hurts, stop teaching. Comfort them, look, and get the caregiver, nurse or doctor as the plan says. Help never depends on the right word, the exact place or a visible injury. Never ask the learner to say it "properly" first. Write down what happened, and tell the caregiver and BCBA the same day.
 
 ## Prompting strategy
 
@@ -180,7 +180,7 @@ Steps 1–5 teach how a touch feels and where (Part A). Steps 6–10 teach hurt,
 
 - **Part A** (Rajagopal et al., 2021): stop the touch for about 1 s and start it again. Model the phrase, repeating it every 2 s until the learner says it. End the trial at any sign of discomfort.
 - **Part B, picture practice only:** show or say the answer and go on to the next picture.
-- **Never correct a real report of pain** ⚑. If the word or place seems wrong, respond first and sort it out later.
+- **Never correct a real report of pain**. If the word or place seems wrong, respond first and sort it out later.
 
 ## Assent and stopping
 
@@ -190,7 +190,7 @@ Steps 1–5 teach how a touch feels and where (Part A). Steps 6–10 teach hurt,
 
 ## Reinforcement
 
-- Unprompted phrases in practice: praise and a preferred item. Prompted phrases: praise only ⚑.
+- Unprompted phrases in practice: praise and a preferred item. Prompted phrases: praise only.
 - Real reports of pain or discomfort: the response is comfort and help, every time. Do not use tokens or treats for reporting pain ⚑, so the learner has no reason to report pain that is not there.
 
 ## Generalization
@@ -259,3 +259,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - **Corrected on 2026-12-22:** an earlier draft said no study had taught pain reporting directly. Fitzpatrick et al. (2022) did, and Part B now follows it. Its table steps were done on a tablet with a clinical faces scale; this protocol says "a faces scale" and names no product.
 - In Fitzpatrick et al. (2022) staff asked about pain after a caregiver-rated pain checklist passed a cut-off. The protocol says "signs of pain" and leaves the checklist to the clinical team.
 - Medical concerns go to the learner's doctor. Emotions are left to a separate program.
+- **2026-12-22:** the reviewing BCBA accepted the other flagged lines as written; the lines still marked are open.

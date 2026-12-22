@@ -167,7 +167,7 @@ The learner will pick the item that fits a clue about what it does, what it has 
 8. **Move the pictures.** The same picture should not be in the same place more than twice in a row (Bao et al., 2017).
 9. **Add a fact to easy trials.** When the learner finds a known picture by name, you can add a short fact: "Yes, a fish. It has gills." Then test that clue later, both finding and saying if saying is a goal. In Frampton and Shillingsburg (2020), one of the two boys rarely said the fact when shown the picture.
 10. **Test new pictures** for the same clue before you add more sets.
-11. **Saying the answer is its own goal** ⚑. Add it only if the team chose it, in the way the learner communicates (speech, sign, pictures or a device). Record it separately. A learner who does not say the answers is not held back on finding.
+11. **Saying the answer is its own goal**. Add it only if the team chose it, in the way the learner communicates (speech, sign, pictures or a device). Record it separately. A learner who does not say the answers is not held back on finding.
 
 ## Prompting strategy
 
@@ -254,3 +254,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - **Verification:** citation details checked against PubMed and Crossref (2026-12-09 and 2026-12-22). **Full text read:** Bao et al. (2017) and Frampton & Shillingsburg (2020) via the publisher; Kodak & Paden (2015), Smith et al. (2016) and Grow & LeBlanc (2013) open access on PMC. **Read in part on PMC:** Shillingsburg & Frampton (2019), abstract and method.
 - The number of participants adds up the five studies. Whether anyone took part in more than one was not checked.
 - Grow and LeBlanc (2013) suggest mixing several targets from the start; Smith et al. (2016) added them one at a time. Step 7 is offered only when mixing is too hard.
+- **2026-12-22:** the reviewing BCBA accepted every flagged line as written.

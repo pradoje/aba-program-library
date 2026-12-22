@@ -26,7 +26,7 @@ materials:
 - "Pictures or a short written list, if the learner prefers them"
 - "Preferred items chosen by a recent preference assessment"
 - "Data sheet with columns for each action, the order and the support used, pen or app"
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Suggested: at least 80% of new two-step directions done correctly and in order on the first try (children in Vosters & Luczynski, 2020, reached 85–97%). Each rehearsal step moves on after 6 of 6 directions correct for 2 sessions in a row. Repeating the direction aloud is a support, not a scored requirement."
+masteryCriteria: "Set by the supervising BCBA for each learner. Suggested: at least 80% of new two-step directions done correctly and in order on the first try (children in Vosters & Luczynski, 2020, reached 85–97%). Each rehearsal step moves on after 6 of 6 directions correct for 2 sessions in a row. Repeating the direction aloud is a support, not a scored requirement."
 targets:
 - "Two related steps (\"Get your cup and put it in the sink\")"
 - "Two unrelated steps (\"Bring me the book and put the spoon in the bag\")"
@@ -167,7 +167,7 @@ The learner will complete two-step directions in the order given, including new 
 8. **Two actions together.** Wait 15 s while the learner repeats, and have them keep repeating after the cover comes off.
 9. **Two actions, one at a time.** The learner repeats for 15 s, does the first action, keeps repeating for another 15 s, then does the second.
 10. **Test new two-step directions** in the other room, then at home or school. In the study, children completed 85–97% of new directions.
-11. **Add a third step** only when two-step directions are steady, and test it the same way ⚑. The study did not test three steps.
+11. **Add a third step** only when two-step directions are steady, and test it the same way. The study did not test three steps.
 
 ## Prompting strategy
 
@@ -255,3 +255,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed and Crossref (2026-12-09 and 2026-12-22); Zhou et al. (2025) is in Crossref only. **Full text read:** Vosters & Luczynski (2020) and Zhou et al. (2025) via the publisher; Grow & LeBlanc (2013) open access on PMC. **Read in part on PMC:** Axe & Sainato (2010), method and results summary; Tu (2006), Experiment 1 results, tables and abstract; Ampuero & Miklos (2019), search, study table and participant sections.
 - One of the three children in Vosters and Luczynski (2020) needed a separate program on repeating words before the two-action steps (60 sessions).
+- **2026-12-22:** the reviewing BCBA accepted the other flagged lines as written; the lines still marked are open.

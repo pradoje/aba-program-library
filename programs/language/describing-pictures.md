@@ -159,11 +159,11 @@ The learner will describe pictures, scenes and live events with phrases that nam
 1. **Start with who + action.** Choose 3 people or animals and 3 actions the learner already names separately.
 2. **Set up a 3 × 3 grid** (who × action). Teach only the diagonal; the other cells are tests (Frampton et al., 2016; Jimenez-Gomez et al., 2019).
 3. **Ask "What's happening?"** while showing the picture, a short video, or a toy acting it out.
-4. **Score meaning, not the modeled words** ⚑. The description is correct when it names the right who and the right action in any accurate words, by speech, sign or device. "Puppy having water" is as right as "dog drinking". Record two things: content (who, action, and object when taught) and form (the word order or grammar the BCBA is targeting).
+4. **Score meaning, not the modeled words**. The description is correct when it names the right who and the right action in any accurate words, by speech, sign or device. "Puppy having water" is as right as "dog drinking". Record two things: content (who, action, and object when taught) and form (the word order or grammar the BCBA is targeting).
 5. **Test the untaught cells** without prompts. If they are not yet correct, teach another diagonal; later grids usually need less teaching (Jimenez-Gomez et al., 2019).
 6. **Add the object** ("girl eating apple") once 2-word descriptions are steady. Plan a who × action × object grid, teach a few sentences and test the rest (Kohler & Malott, 2014). Learners differ a lot: one child in that study needed 14 taught sentences and the other 78.
 7. **Teach more than one way to describe each picture.** With only one script per picture, the children in Matos et al. (2022) never varied their sentences. Model a different accurate sentence on different days.
-8. **Move to busier pictures and books** ⚑. Go from one clear action to scenes with several. Let the learner pick what to describe, then ask "What else?" once. Count each accurate description.
+8. **Move to busier pictures and books**. Go from one clear action to scenes with several. Let the learner pick what to describe, then ask "What else?" once. Count each accurate description.
 
 ## Prompting strategy
 
@@ -188,7 +188,7 @@ With a fading script, show or say the missing words again (Matos et al., 2022).
 
 ## Reinforcement
 
-- Unprompted descriptions: praise and a preferred item. Prompted descriptions: praise only ⚑.
+- Unprompted descriptions: praise and a preferred item. Prompted descriptions: praise only.
 - Answer what the learner said as in a conversation ("Yes, she is jumping so high!"), so describing leads to talking together.
 
 ## Generalization
@@ -252,3 +252,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - **Matos et al. (2022)** is in Portuguese, with no DOI found, so its link goes to the Redalyc page. It was read through an automatic English account of the full text; a reviewer who reads Portuguese may want to check the numbers.
 - **Evidence gap:** no study found taught describing busy scenes. Step 8 is proposed practice.
 - Overlap: this program builds on Naming Actions, which uses the same first grid.
+- **2026-12-22:** the reviewing BCBA accepted every flagged line as written.

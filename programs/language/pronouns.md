@@ -179,14 +179,14 @@ The learner will follow directions with pronouns that switch with the speaker ("
 7. **Score from the speaker's side.** On each data row write who is talking and who owns the item. With the learner's own backpack, "yours" is right when you are talking and "mine" is right when they are. Keep following and saying in separate columns.
 8. **Start with help right away.** For the first 2 sessions of each pair, prompt every trial at once. After that, give the direction and wait 3 s (Morgenstern et al., 2019).
 9. **Keep pronouns out of your feedback.** Say "Nice!" or "That's right", not "Yes, that's yours", so you do not model the wrong side (Morgenstern et al., 2019).
-10. **Check, then extend.** When a pair is learned, test it with new things, another adult and another room, keep checking it, and start the next pair. Then teach *he, she* and *they*, using the pronouns each person uses for themselves, with a third person present ⚑. None of the cited studies is known to have taught these.
+10. **Check, then extend.** When a pair is learned, test it with new things, another adult and another room, keep checking it, and start the next pair. Then teach *he, she* and *they*, using the pronouns each person uses for themselves, with a third person present. None of the cited studies is known to have taught these.
 11. **Later step: perspective questions.** Show a card with a different picture on each side and ask "What do you see?" and "What do I see?" (Chastain & Dixon, 2025). Leave switched questions ("If I were you…") until these are easy; the boys in Belisle et al. (2016) were 12 to 18 and already answered the simple ones.
 
 ## Prompting strategy
 
 If you say "your shoe" for the learner to copy, the learner says the wrong word. Prompts must come from the learner's side.
 - **Saying, for learners who read:** show a card with the learner's full correct sentence right after the question (Morgenstern et al., 2019).
-- **Saying, for learners who do not read:** a second adult sits beside or behind the learner and says the answer as the learner would ("The backpack is mine"), then says less of it over time ⚑. This is common practice; the cited study used only written prompts.
+- **Saying, for learners who do not read:** a second adult sits beside or behind the learner and says the answer as the learner would ("The backpack is mine"), then says less of it over time. This is common practice; the cited study used only written prompts.
 - **Following:** point to the right item. Guide the learner's hand only if they accept touch.
 - **Fading:** go from help right away to a 3-s wait. Record the help used on each trial.
 
@@ -276,3 +276,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - **Verification:** citation details checked against PubMed and Crossref (2026-12-08 and 2026-12-22). **Full text read:** Morgenstern et al. (2019) and Belisle et al. (2016) via the publisher; Chastain & Dixon (2025) and Grow & LeBlanc (2013) open access on PMC. **Published abstract only:** Hegde & Gierut (1979), Finnegan et al. (2021).
 - Mixing following and saying in one session comes from Morgenstern et al. (2019). The authors think it helps but did not test it against teaching them apart.
 - Which three pronouns Hegde and Gierut (1979) taught is not confirmed.
+- **2026-12-22:** the reviewing BCBA accepted the other flagged lines as written; the lines still marked are open.

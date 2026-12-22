@@ -141,11 +141,11 @@ The learner will say the category name for pictures and objects ("animal"), and 
 
 1. **Pick 3 categories with 3 pictures each** (9 pictures). Choose pictures the learner can already name.
 2. **Test first, with no feedback.** Check naming the category, finding by category ("Show me an animal" from 3 pictures, one per category) and sorting (matching a picture to its group).
-3. **Teach category names.** Show one picture, ask "What kind of thing is it?" ⚑ and teach the category answer in 9-trial blocks, each picture once, in mixed order. If the learner says the item's own name, agree and try "And a dog is a type of…" (adapted from Loughrey et al., 2014).
+3. **Teach category names.** Show one picture, ask "What kind of thing is it?" and teach the category answer in 9-trial blocks, each picture once, in mixed order. If the learner says the item's own name, agree and try "And a dog is a type of…" (adapted from Loughrey et al., 2014).
 4. **Re-test finding and sorting** without teaching them. In Miguel and Kobari-Wright (2013), both children could then find and sort by category.
 5. **If sorting does not appear,** ask the learner to say the picture's category name before sorting it. This helped one child in Miguel and Kobari-Wright (2013).
 6. **Add categories and new examples.** Test untaught pictures to check that the learner is naming the group, not just the trained cards.
-7. **Score overlapping groups fairly** ⚑. Many things belong to more than one group: an apple is a fruit and a food; a dog is an animal and a pet. Before teaching, list every group name that is correct for each picture and mark the one being taught. Count any listed group as correct, and record the word the learner used. To teach a narrower group, ask a narrower question ("What kind of food is it?") instead of marking the broader answer wrong.
+7. **Score overlapping groups fairly**. Many things belong to more than one group: an apple is a fruit and a food; a dog is an animal and a pet. Before teaching, list every group name that is correct for each picture and mark the one being taught. Count any listed group as correct, and record the word the learner used. To teach a narrower group, ask a narrower question ("What kind of food is it?") instead of marking the broader answer wrong.
 
 **Other ways to start.** The BCBA can choose one of these instead of step 3:
 - **Finding first.** Teach "Show me an animal", then test saying and sorting. This worked for 3 of 4 children in Kobari-Wright and Miguel (2014); the fourth, who had the lowest language scores, also needed to be taught to say the names.
@@ -234,3 +234,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - **Verification:** citation details checked against PubMed (2026-12-09) and Crossref (2026-12-22). **Full text read:** Miguel & Kobari-Wright (2013), Kobari-Wright & Miguel (2014), Ribeiro & Miguel (2020) and Loughrey et al. (2014) via the publisher; Bak et al. (2021) open access on PMC.
 - "What kind of thing is it?" is suggested wording; the study's exact question is not reproduced.
 - Seen and not cited: studies of subcategories, class inclusion and naming by smell, and two studies with typically developing preschoolers.
+- **2026-12-22:** the reviewing BCBA accepted every flagged line as written.

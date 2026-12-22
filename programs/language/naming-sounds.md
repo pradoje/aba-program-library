@@ -125,13 +125,13 @@ The learner will name everyday sounds ("dog", "doorbell") when hearing them, wit
 ## Teaching procedure
 
 1. **Pick 3–4 sounds per set** whose objects the learner can already name. Use clips of about 2–3 s (Alban et al., 2024).
-2. **Keep the volume comfortable** ⚑. Start quiet, and stop or turn the sound down if the learner covers their ears, flinches or asks you to stop. Record it. Never use surprise sounds.
-3. **Vary the recordings** ⚑. Use 2–3 different recordings of each sound (two different dogs, a big and a small bell), so the learner names the kind of sound and not one clip. Have another adult listen first to check that each clip is easy to recognize.
-4. **Decide which answers count** ⚑. Many sounds have more than one possible source: a beep could be a microwave or a truck backing up. Before teaching, write down the answers that count for each clip, and accept any of them.
+2. **Keep the volume comfortable**. Start quiet, and stop or turn the sound down if the learner covers their ears, flinches or asks you to stop. Record it. Never use surprise sounds.
+3. **Vary the recordings**. Use 2–3 different recordings of each sound (two different dogs, a big and a small bell), so the learner names the kind of sound and not one clip. Have another adult listen first to check that each clip is easy to recognize.
+4. **Decide which answers count**. Many sounds have more than one possible source: a beep could be a microwave or a truck backing up. Before teaching, write down the answers that count for each clip, and accept any of them.
 5. **Baseline.** Play each sound with nothing to look at, ask "What sound do you hear?", wait 3 s, and record. Give no feedback.
 6. **Start with the object in view.** Play the sound from the toy, or with the picture showing, and ask the question. This was faster than sound alone in Hanney et al. (2019) and in 3 of 4 comparisons in Bergmann et al. (2023).
 7. **Keep object names strong.** Mix in trials where you show the object with no sound and ask "What is it?". In Hanney et al. (2019), learning the sounds disrupted object names the children already knew until these trials were added.
-8. **Move to the sound alone** ⚑. Once sounds are named with the object in view, play them from a speaker, behind a screen or from another room. For learners who do well without pictures, start here, as Alban et al. (2024) did.
+8. **Move to the sound alone**. Once sounds are named with the object in view, play them from a speaker, behind a screen or from another room. For learners who do well without pictures, start here, as Alban et al. (2024) did.
 9. **Test with the sound alone** before calling a set mastered, then add the next set. If you taught with the sound alone, also test with the picture showing. One boy in Bergmann et al. (2023) then named the object instead of the sound.
 10. **Add what the sound means** for safety and community sounds. After a correct answer, say one short sentence ("That sound means there is smoke") and ask for nothing back (Alban et al., 2024). Later, check it: "It's a smoke alarm. What does it mean?"
 
@@ -143,7 +143,7 @@ The learner will name everyday sounds ("dog", "doorbell") when hearing them, wit
 ## Error correction
 
 - Model the correct name and let the learner copy it, as in the prompting step, then present the next trial.
-- If two similar sounds get mixed up, teach them in the same session with the objects in view, then take the objects away again ⚑.
+- If two similar sounds get mixed up, teach them in the same session with the objects in view, then take the objects away again.
 
 ## Assent and stopping
 
@@ -217,3 +217,4 @@ _Not published. Remove or resolve these before the program is marked reviewed._
 - The studies compared sound alone with object in view. None of them faded from one to the other, so step 8 is proposed practice.
 - Alban et al. (2024) played clips at roughly 60–80 dB. The protocol gives no number, because comfort differs by learner and by device.
 - The hearing-check and safety lines under "When not to use this" are cautions, not findings from the studies.
+- **2026-12-22:** the reviewing BCBA accepted every flagged line as written.
