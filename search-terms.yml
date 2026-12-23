@@ -10,10 +10,12 @@
 #             shows them under "Related programs", and Paste a list asks before adding any.
 #   note      shown above related programs, in plain words. Say what the programs are not.
 #   planned   a topic the library does not have yet: Search and Paste a list say so and link to
-#             Request, and never suggest it is live.
+#             Request, and never suggest it is live. Ignored once a listed program is published.
 #
 # Only list a program under `programs` when the term really means that program. When in doubt,
-# use `related`. Slugs that the build does not publish are ignored.
+# use `related`. Programs that are not published yet may be listed: the build turns them into
+# "in development" messages with the title only, and they become normal results once published.
+# Every unpublished program is also found by its own title without an entry here.
 
 terms:
   - terms: [toothbrushing, tooth brushing, brushing teeth, brush teeth, teeth brushing, brushing your teeth]
@@ -32,7 +34,7 @@ terms:
     related: [asking-for-a-break-or-saying-no, asking-for-help, asking-for-attention, requesting-favorite-items, requesting-actions]
     note: These programs teach communication responses that are often taught in FCT. None of them is a complete FCT plan, which needs a functional assessment and a behavior plan written by the BCBA.
   - terms: [AAC, augmentative and alternative communication, speech generating device, SGD, communication device, PECS, picture exchange]
-    related: [requesting-favorite-items, asking-for-a-break-or-saying-no, asking-for-help, yes-and-no, requesting-actions]
+    related: [requesting-favorite-items, asking-for-a-break-or-saying-no, asking-for-help, yes-and-no, requesting-actions, speech-generating-device, picture-exchange-communication]
     note: These programs accept AAC (a device, picture card or sign) as the learner's response. None of them teaches how to choose or set up an AAC system.
   - terms: [LR, listener responding, listener response, listener skills, receptive language]
     related: [finding-items, following-one-step-directions, following-multi-step-directions, responding-to-name, finding-by-color-size-and-description, finding-by-function-parts-or-group, naming-actions, naming-body-parts]
@@ -71,7 +73,7 @@ terms:
   - terms: [dressing, getting dressed, putting on clothes]
     programs: [getting-dressed]
   - terms: [elopement, getting lost, lost, separated, wandering, safety skills]
-    related: [getting-lost]
+    related: [getting-lost, staying-close, stop-and-wait, parking-lots-and-streets]
     note: This program teaches asking for help when separated from a caregiver. It is not a plan for elopement or wandering, which needs the BCBA's own safety assessment.
   - terms: [activity schedule, activity schedules, independent play]
     programs: [playing-independently-with-activity-schedules]
@@ -87,7 +89,7 @@ terms:
   - terms: [conversation, conversation skills, reciprocal conversation]
     programs: [back-and-forth-conversation]
   - terms: [joint attention, bids for attention]
-    related: [asking-for-attention]
+    related: [asking-for-attention, following-a-point-or-look, showing-and-sharing-interest]
   - terms: [break, break request, requesting a break, refusal, saying no, rejecting, protesting]
     programs: [asking-for-a-break-or-saying-no]
   - terms: [help, requesting help, help request]
@@ -95,8 +97,10 @@ terms:
   - terms: [yes no, yes/no, yes and no]
     programs: [yes-and-no]
   - terms: [toileting, toilet training, potty training, using the toilet]
+    programs: [toilet-training, asking-for-the-bathroom, full-bathroom-routine]
     planned: Toileting
   - terms: [mealtime, feeding, eating]
+    programs: [trying-new-foods, cups-and-utensils, staying-at-the-table]
     planned: Mealtime
   - terms: [reading, sight words]
     planned: Reading
@@ -104,3 +108,24 @@ terms:
     planned: Writing & fine motor
   - terms: [math, counting, numbers]
     planned: Math
+  - terms: [MFI, MFIs, mand for information, mands for information, manding for information, requesting information]
+    programs: [asking-questions]
+  - terms: [DTT, DTI, discrete trial training, discrete trial teaching, discrete trial instruction, discrete trials]
+    related: [matching, finding-items, following-one-step-directions, yes-and-no]
+    note: DTT is a way of teaching, not a skill, so there is no single DTT program. These programs name discrete trial training as one of the methods they are built from.
+  - terms: [feelings, emotion, naming feelings, naming emotions, identifying emotions, labeling emotions]
+    programs: [emotions]
+    related: [telling-how-they-feel]
+    note: This program teaches telling others about body sensations and pain. It does not teach naming emotions.
+  - terms: [transitions, transitioning, transition, changes in routine, change in routine, flexibility]
+    programs: [transitions-and-changes]
+  - terms: [accepting no, accept no, denied access, denial tolerance, delay tolerance, delay and denial, being told no]
+    programs: [accepting-no-and-waiting]
+  - terms: [tolerance, tolerating]
+    programs: [accepting-no-and-waiting, transitions-and-changes, haircuts-nails-and-doctor-visits, trying-new-foods, seatbelts-masks-and-medical-items]
+  - terms: [shoe tying, tying shoes, tie shoes, shoelaces, buttoning, buttons, zippers, zipping, snaps]
+    programs: [fasteners]
+  - terms: [haircut, haircuts, nail trimming, nail cutting, cutting nails, doctor visits, dentist visits, dental visits]
+    programs: [haircuts-nails-and-doctor-visits]
+  - terms: [picky eating, picky eater, food selectivity, trying foods, new foods]
+    programs: [trying-new-foods]

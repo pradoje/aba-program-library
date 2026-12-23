@@ -6,17 +6,28 @@ public enum ProtocolVersion: String, CaseIterable, Identifiable, Sendable {
     case regular
     /// The plain-language version for behavior technicians (RBTs).
     case simplified
+    /// The simplified protocol on one or two pages: no full source list, but with "When not to use
+    /// this", every stopping rule, the version, the review status, the credit and a link to the sources.
+    case handout
 
     public var id: String { rawValue }
 
-    /// "Regular protocol" / "Simplified protocol"
-    public var label: String { self == .regular ? "Regular protocol" : "Simplified protocol" }
+    /// "Regular protocol" / "Simplified protocol" / "Short handout"
+    public var label: String {
+        switch self {
+        case .regular: "Regular protocol"
+        case .simplified: "Simplified protocol"
+        case .handout: "Short handout"
+        }
+    }
 
     /// One line under the choice in the export sheet.
     public var detail: String {
-        self == .regular
-            ? "Every section of the protocol, for the supervising BCBA."
-            : "Short, plain-language steps for behavior technicians."
+        switch self {
+        case .regular: "Every section of the protocol, for the supervising BCBA."
+        case .simplified: "Short, plain-language steps for behavior technicians."
+        case .handout: "The simplified steps on one or two pages, with a link in place of the source list."
+        }
     }
 }
 

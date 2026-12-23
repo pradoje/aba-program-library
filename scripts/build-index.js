@@ -19,7 +19,8 @@
 //     "formatVersion": 1,              bump only when the app must change to read the file
 //     "contentVersion": "3f2a9c...",   hash of the programs; changes whenever any content changes
 //     "reviewers": [ {name, credential, certifyingBody, certificationNumber} ]   from reviewers.yml
-//     "searchTerms": [ {terms, programs, related, note, planned} ]   from search-terms.yml
+//     "searchTerms": [ {terms, programs, related, note, planned, development} ]   from search-terms.yml
+//                                      (`development`: titles of programs that are not published)
 //                                      (not part of contentVersion: an installed app gets new
 //                                      terms with the next program change or app update)
 //     "programs": [ ...front matter fields..., reviewer (reviewed programs only: the
@@ -33,7 +34,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { join, dirname, relative } from "node:path";
 import { createHash } from "node:crypto";
-import { ROOT, loadPrograms, loadPublicReviewers } from "./lib/programs.js";
+import { ROOT, loadPrograms, loadInDevelopment, loadPublicReviewers } from "./lib/programs.js";
 import { loadSearchTerms, searchData } from "./lib/search.js";
 import { loadLibrarySettings, libraryIndexBlock } from "./lib/library.js";
 
@@ -55,7 +56,7 @@ if (errors.length) {
   process.exit(1);
 }
 const library = libraryIndexBlock(ROOT, settings);
-const searchTerms = searchData(programs, loadSearchTerms(ROOT, null).terms).terms;
+const searchTerms = searchData(programs, loadSearchTerms(ROOT, null).terms, loadInDevelopment({ includeDrafts: INCLUDE_DRAFTS, includeBacklog: INCLUDE_BACKLOG })).terms;
 const json = JSON.stringify({ formatVersion: FORMAT_VERSION, contentVersion, reviewers: loadPublicReviewers(), library, searchTerms, programs }, null, 2) + "\n";
 
 if (CHECK) {

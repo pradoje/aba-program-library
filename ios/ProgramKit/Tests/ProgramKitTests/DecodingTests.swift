@@ -137,7 +137,6 @@ final class DecodingTests: XCTestCase {
         XCTAssertNil(old.sources.first?.design)
         XCTAssertNil(old.sources.first?.evidenceLine)
         XCTAssertEqual(old.studiesCitedLabel, "1 study cited")
-        XCTAssertEqual(old.studyDesigns, [])
 
         let json = TestData.programJSON(extra: #", "evidenceSummary": "1 study: 1 single-case, 3 participants""#)
             .replacingOccurrences(of: #""role": "Primary study","#,
@@ -147,8 +146,6 @@ final class DecodingTests: XCTestCase {
         XCTAssertEqual(s.participants, "3")
         XCTAssertEqual(s.evidenceLine, "Single-case experimental design · 3 participants · 4–8 years · autism")
         XCTAssertEqual(p.studiesCitedLabel, "1 study: 1 single-case, 3 participants")
-        XCTAssertEqual(p.studyDesigns, ["single-case"])
-        XCTAssertEqual(ProgramSearch(programs: [p, old]).search("", design: "single-case").matches.map(\.id), [p.id])
         XCTAssertTrue(ProtocolDocument.html(for: p, exportDate: Date()).contains("Evidence: Single-case experimental design · 3 participants"))
 
         // Round trip keeps participants a number.

@@ -1,6 +1,6 @@
 ---
 id: prog-full-bathroom-routine-001
-title: Full bathroom routine
+title: Full Bathroom Routine
 slug: full-bathroom-routine
 domain: Daily Living
 subsection: Toileting

@@ -166,7 +166,7 @@ public struct Source: Codable, Hashable, Sendable {
     public var role: String
     public var summary: String
     /// Evidence details (all optional, so older files still load). `design` is one of
-    /// `StudyDesign.all`; `participants` is a number, or text such as "not applicable".
+    /// the fixed list in schema/program.schema.json; `participants` is a number, or text such as "not applicable".
     public var design: String?
     public var participants: String?
     public var ages: String?
@@ -498,13 +498,12 @@ public extension Program {
         return sources.count == 1 ? "1 study cited" : "\(sources.count) studies cited"
     }
 
-    /// Short design labels of this program's studies (guidance pages excluded), for the design filter.
-    var studyDesigns: [String] {
-        var seen: [String] = []
-        for s in sources where !s.isGuideline {
-            if let d = s.design.flatMap(StudyDesign.short), !seen.contains(d) { seen.append(d) }
-        }
-        return seen
+    /// The Goal section split before its "How this fits the research" note, which screens show
+    /// collapsed (same words). PDFs print `goal` whole.
+    var goalParts: (goal: String, researchNote: String?) {
+        guard let lead = goal.range(of: "**How this fits the research.**") else { return (goal, nil) }
+        return (goal[..<lead.lowerBound].trimmingCharacters(in: .whitespacesAndNewlines),
+                goal[lead.upperBound...].trimmingCharacters(in: .whitespacesAndNewlines))
     }
 
     /// The name used for the exported file.
@@ -518,24 +517,52 @@ public extension Program {
 
     /// The name used for the exported file in the chosen version.
     func pdfFileName(_ version: ProtocolVersion) -> String {
-        version == .simplified ? "\(slug)-simplified-protocol.pdf" : pdfFileName
+        switch version {
+        case .regular: pdfFileName
+        case .simplified: "\(slug)-simplified-protocol.pdf"
+        case .handout: "\(slug)-handout.pdf"
+        }
     }
 }
 
-/// The fixed list of study designs (schema/program.schema.json) and their short labels, as in
-/// scripts/lib/evidence.js. There is no grade or score: these describe what was studied.
-public enum StudyDesign {
-    public static let all: [(design: String, short: String)] = [
-        ("randomized controlled trial", "randomized trial"),
-        ("group comparison", "group comparison"),
-        ("single-case experimental design", "single-case"),
-        ("case study without experimental control", "case study"),
-        ("systematic review or meta-analysis", "systematic review"),
-        ("narrative review", "narrative review"),
-        ("other", "other"),
+/// Skill types for the Search filter: the programs' own `skillType` tags with a plain word after the
+/// behavior-analytic one. Keep in sync with scripts/lib/skills.js.
+public enum SkillFilter {
+    public struct Skill: Hashable, Sendable {
+        /// The value in a program's `skillType`.
+        public let tag: String
+        public let label: String
+    }
+
+    public struct Group: Hashable, Sendable {
+        public let title: String
+        public let skills: [Skill]
+    }
+
+    public static let groups: [Group] = [
+        Group(title: "Verbal behavior", skills: [
+            Skill(tag: "Mand", label: "Mand (requesting)"),
+            Skill(tag: "Tact", label: "Tact (naming)"),
+            Skill(tag: "Listener", label: "Listener responding"),
+            Skill(tag: "Echoic", label: "Echoic (repeating)"),
+            Skill(tag: "Intraverbal", label: "Intraverbal (answering)"),
+        ]),
+        Group(title: "Other skill types", skills: [
+            Skill(tag: "Chaining", label: "Chaining (multi-step routines)"),
+            Skill(tag: "Help seeking", label: "Help seeking"),
+            Skill(tag: "Imitation", label: "Imitation"),
+            Skill(tag: "Matching", label: "Matching"),
+            Skill(tag: "Play", label: "Play"),
+            Skill(tag: "Safety", label: "Safety"),
+            Skill(tag: "Self-care", label: "Self-care"),
+            Skill(tag: "Self-management", label: "Self-management"),
+            Skill(tag: "Social", label: "Social"),
+        ]),
     ]
 
-    public static func short(_ design: String) -> String? { all.first { $0.design == design }?.short }
+    public static func label(_ tag: String) -> String {
+        groups.flatMap(\.skills).first { $0.tag == tag }?.label ?? tag
+    }
 }
 
 /// Decodes a value, or nil if it fails, so one bad element doesn't fail an array.

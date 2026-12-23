@@ -42,7 +42,8 @@
       ],
       "related": [],
       "note": "",
-      "planned": ""
+      "planned": "",
+      "development": []
     },
     {
       "terms": [
@@ -56,7 +57,8 @@
       ],
       "related": [],
       "note": "",
-      "planned": ""
+      "planned": "",
+      "development": []
     },
     {
       "terms": [
@@ -71,7 +73,8 @@
       ],
       "related": [],
       "note": "",
-      "planned": ""
+      "planned": "",
+      "development": []
     },
     {
       "terms": [
@@ -87,7 +90,8 @@
       ],
       "related": [],
       "note": "",
-      "planned": ""
+      "planned": "",
+      "development": []
     },
     {
       "terms": [
@@ -111,7 +115,8 @@
         "asking-for-clarification"
       ],
       "note": "These programs each teach one kind of request (mand).",
-      "planned": ""
+      "planned": "",
+      "development": []
     },
     {
       "terms": [
@@ -128,7 +133,8 @@
         "requesting-actions"
       ],
       "note": "These programs teach communication responses that are often taught in FCT. None of them is a complete FCT plan, which needs a functional assessment and a behavior plan written by the BCBA.",
-      "planned": ""
+      "planned": "",
+      "development": []
     },
     {
       "terms": [
@@ -149,7 +155,11 @@
         "requesting-actions"
       ],
       "note": "These programs accept AAC (a device, picture card or sign) as the learner's response. None of them teaches how to choose or set up an AAC system.",
-      "planned": ""
+      "planned": "",
+      "development": [
+        "Speech-Generating Device",
+        "Picture Exchange Communication (PECS-based mand training)"
+      ]
     },
     {
       "terms": [
@@ -171,7 +181,8 @@
         "naming-body-parts"
       ],
       "note": "“LR” here means listener responding. These programs teach responding to what someone says.",
-      "planned": ""
+      "planned": "",
+      "development": []
     },
     {
       "terms": [
@@ -200,7 +211,8 @@
         "prepositions"
       ],
       "note": "These programs each teach naming (tacting) one kind of thing.",
-      "planned": ""
+      "planned": "",
+      "development": []
     },
     {
       "terms": [
@@ -215,7 +227,8 @@
       ],
       "related": [],
       "note": "",
-      "planned": ""
+      "planned": "",
+      "development": []
     },
     {
       "terms": [
@@ -231,7 +244,8 @@
       ],
       "related": [],
       "note": "",
-      "planned": ""
+      "planned": "",
+      "development": []
     },
     {
       "terms": [
@@ -246,7 +260,8 @@
       ],
       "related": [],
       "note": "",
-      "planned": ""
+      "planned": "",
+      "development": []
     },
     {
       "terms": [
@@ -262,7 +277,8 @@
       ],
       "related": [],
       "note": "",
-      "planned": ""
+      "planned": "",
+      "development": []
     },
     {
       "terms": [
@@ -277,7 +293,8 @@
       ],
       "related": [],
       "note": "",
-      "planned": ""
+      "planned": "",
+      "development": []
     },
     {
       "terms": [
@@ -291,7 +308,8 @@
       ],
       "related": [],
       "note": "",
-      "planned": ""
+      "planned": "",
+      "development": []
     },
     {
       "terms": [
@@ -306,7 +324,8 @@
       ],
       "related": [],
       "note": "",
-      "planned": ""
+      "planned": "",
+      "development": []
     },
     {
       "terms": [
@@ -324,7 +343,8 @@
         "asking-for-clarification"
       ],
       "note": "",
-      "planned": ""
+      "planned": "",
+      "development": []
     },
     {
       "terms": [
@@ -338,7 +358,8 @@
       ],
       "related": [],
       "note": "",
-      "planned": ""
+      "planned": "",
+      "development": []
     },
     {
       "terms": [
@@ -352,7 +373,8 @@
       ],
       "related": [],
       "note": "",
-      "planned": ""
+      "planned": "",
+      "development": []
     },
     {
       "terms": [
@@ -372,7 +394,8 @@
         "following-a-schedule"
       ],
       "note": "Daily living programs in this library.",
-      "planned": ""
+      "planned": "",
+      "development": []
     },
     {
       "terms": [
@@ -388,7 +411,8 @@
         "asking-for-attention"
       ],
       "note": "These programs include teaching during everyday activities. None of them is a guide to NET as a whole.",
-      "planned": ""
+      "planned": "",
+      "development": []
     },
     {
       "terms": [
@@ -401,7 +425,8 @@
       ],
       "related": [],
       "note": "",
-      "planned": ""
+      "planned": "",
+      "development": []
     },
     {
       "terms": [
@@ -417,7 +442,12 @@
         "getting-lost"
       ],
       "note": "This program teaches asking for help when separated from a caregiver. It is not a plan for elopement or wandering, which needs the BCBA's own safety assessment.",
-      "planned": ""
+      "planned": "",
+      "development": [
+        "Staying Close",
+        "Stop and Wait",
+        "Parking Lots and Streets"
+      ]
     },
     {
       "terms": [
@@ -432,7 +462,8 @@
         "following-a-schedule"
       ],
       "note": "",
-      "planned": ""
+      "planned": "",
+      "development": []
     },
     {
       "terms": [
@@ -445,7 +476,8 @@
       ],
       "related": [],
       "note": "",
-      "planned": ""
+      "planned": "",
+      "development": []
     },
     {
       "terms": [
@@ -460,7 +492,8 @@
         "playing-independently-with-activity-schedules"
       ],
       "note": "",
-      "planned": ""
+      "planned": "",
+      "development": []
     },
     {
       "terms": [
@@ -473,7 +506,8 @@
       ],
       "related": [],
       "note": "",
-      "planned": ""
+      "planned": "",
+      "development": []
     },
     {
       "terms": [
@@ -486,7 +520,8 @@
       ],
       "related": [],
       "note": "",
-      "planned": ""
+      "planned": "",
+      "development": []
     },
     {
       "terms": [
@@ -499,7 +534,8 @@
       ],
       "related": [],
       "note": "",
-      "planned": ""
+      "planned": "",
+      "development": []
     },
     {
       "terms": [
@@ -511,7 +547,11 @@
         "asking-for-attention"
       ],
       "note": "",
-      "planned": ""
+      "planned": "",
+      "development": [
+        "Following a Point or Look (Responding to Joint Attention)",
+        "Showing and Sharing Interest (Starting Joint Attention)"
+      ]
     },
     {
       "terms": [
@@ -528,7 +568,8 @@
       ],
       "related": [],
       "note": "",
-      "planned": ""
+      "planned": "",
+      "development": []
     },
     {
       "terms": [
@@ -541,7 +582,8 @@
       ],
       "related": [],
       "note": "",
-      "planned": ""
+      "planned": "",
+      "development": []
     },
     {
       "terms": [
@@ -554,7 +596,8 @@
       ],
       "related": [],
       "note": "",
-      "planned": ""
+      "planned": "",
+      "development": []
     },
     {
       "terms": [
@@ -566,7 +609,12 @@
       "programs": [],
       "related": [],
       "note": "",
-      "planned": "Toileting"
+      "planned": "Toileting",
+      "development": [
+        "Toilet Training (Urination, Daytime)",
+        "Asking for the Bathroom",
+        "Full Bathroom Routine"
+      ]
     },
     {
       "terms": [
@@ -577,7 +625,12 @@
       "programs": [],
       "related": [],
       "note": "",
-      "planned": "Mealtime"
+      "planned": "Mealtime",
+      "development": [
+        "Trying New Foods",
+        "Cups and Utensils",
+        "Staying at the Table"
+      ]
     },
     {
       "terms": [
@@ -587,7 +640,8 @@
       "programs": [],
       "related": [],
       "note": "",
-      "planned": "Reading"
+      "planned": "Reading",
+      "development": []
     },
     {
       "terms": [
@@ -598,7 +652,8 @@
       "programs": [],
       "related": [],
       "note": "",
-      "planned": "Writing & fine motor"
+      "planned": "Writing & fine motor",
+      "development": []
     },
     {
       "terms": [
@@ -609,7 +664,1009 @@
       "programs": [],
       "related": [],
       "note": "",
-      "planned": "Math"
+      "planned": "Math",
+      "development": []
+    },
+    {
+      "terms": [
+        "MFI",
+        "MFIs",
+        "mand for information",
+        "mands for information",
+        "manding for information",
+        "requesting information"
+      ],
+      "programs": [
+        "asking-questions"
+      ],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": []
+    },
+    {
+      "terms": [
+        "DTT",
+        "DTI",
+        "discrete trial training",
+        "discrete trial teaching",
+        "discrete trial instruction",
+        "discrete trials"
+      ],
+      "programs": [],
+      "related": [
+        "matching",
+        "finding-items",
+        "following-one-step-directions",
+        "yes-and-no"
+      ],
+      "note": "DTT is a way of teaching, not a skill, so there is no single DTT program. These programs name discrete trial training as one of the methods they are built from.",
+      "planned": "",
+      "development": []
+    },
+    {
+      "terms": [
+        "feelings",
+        "emotion",
+        "naming feelings",
+        "naming emotions",
+        "identifying emotions",
+        "labeling emotions"
+      ],
+      "programs": [],
+      "related": [
+        "telling-how-they-feel"
+      ],
+      "note": "This program teaches telling others about body sensations and pain. It does not teach naming emotions.",
+      "planned": "",
+      "development": [
+        "Emotions"
+      ]
+    },
+    {
+      "terms": [
+        "transitions",
+        "transitioning",
+        "transition",
+        "changes in routine",
+        "change in routine",
+        "flexibility"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Transitions and Changes"
+      ]
+    },
+    {
+      "terms": [
+        "accepting no",
+        "accept no",
+        "denied access",
+        "denial tolerance",
+        "delay tolerance",
+        "delay and denial",
+        "being told no"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Accepting \"No\" and Waiting (Delay and Denial Tolerance)"
+      ]
+    },
+    {
+      "terms": [
+        "tolerance",
+        "tolerating"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Accepting \"No\" and Waiting (Delay and Denial Tolerance)",
+        "Transitions and Changes",
+        "Haircuts, Nails and Doctor Visits",
+        "Trying New Foods",
+        "Seatbelts, Masks and Medical Items"
+      ]
+    },
+    {
+      "terms": [
+        "shoe tying",
+        "tying shoes",
+        "tie shoes",
+        "shoelaces",
+        "buttoning",
+        "buttons",
+        "zippers",
+        "zipping",
+        "snaps"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Fasteners"
+      ]
+    },
+    {
+      "terms": [
+        "haircut",
+        "haircuts",
+        "nail trimming",
+        "nail cutting",
+        "cutting nails",
+        "doctor visits",
+        "dentist visits",
+        "dental visits"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Haircuts, Nails and Doctor Visits"
+      ]
+    },
+    {
+      "terms": [
+        "picky eating",
+        "picky eater",
+        "food selectivity",
+        "trying foods",
+        "new foods"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Trying New Foods"
+      ]
+    },
+    {
+      "terms": [
+        "Accepting \"No\" and Waiting (Delay and Denial Tolerance)",
+        "Accepting \"No\" and Waiting",
+        "Delay and Denial Tolerance"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Accepting \"No\" and Waiting (Delay and Denial Tolerance)"
+      ]
+    },
+    {
+      "terms": [
+        "Active Play"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Active Play"
+      ]
+    },
+    {
+      "terms": [
+        "Asking About Others"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Asking About Others"
+      ]
+    },
+    {
+      "terms": [
+        "Asking for the Bathroom"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Asking for the Bathroom"
+      ]
+    },
+    {
+      "terms": [
+        "Asking Peers for Things"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Asking Peers for Things"
+      ]
+    },
+    {
+      "terms": [
+        "Bathing"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Bathing"
+      ]
+    },
+    {
+      "terms": [
+        "Board and Group Games"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Board and Group Games"
+      ]
+    },
+    {
+      "terms": [
+        "Calming Strategies"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Calming Strategies"
+      ]
+    },
+    {
+      "terms": [
+        "Categories Without Pictures"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Categories Without Pictures"
+      ]
+    },
+    {
+      "terms": [
+        "Choosing Activities"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Choosing Activities"
+      ]
+    },
+    {
+      "terms": [
+        "Classroom Routines"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Classroom Routines"
+      ]
+    },
+    {
+      "terms": [
+        "Community Helpers and Places"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Community Helpers and Places"
+      ]
+    },
+    {
+      "terms": [
+        "Comparisons"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Comparisons"
+      ]
+    },
+    {
+      "terms": [
+        "Cooperative Play"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Cooperative Play"
+      ]
+    },
+    {
+      "terms": [
+        "Copying Peers"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Copying Peers"
+      ]
+    },
+    {
+      "terms": [
+        "Cups and Utensils"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Cups and Utensils"
+      ]
+    },
+    {
+      "terms": [
+        "Early Sounds and Babbling"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Early Sounds and Babbling"
+      ]
+    },
+    {
+      "terms": [
+        "Emotions"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Emotions"
+      ]
+    },
+    {
+      "terms": [
+        "Exploring Toys"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Exploring Toys"
+      ]
+    },
+    {
+      "terms": [
+        "Fasteners"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Fasteners"
+      ]
+    },
+    {
+      "terms": [
+        "Fill-ins"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Fill-ins"
+      ]
+    },
+    {
+      "terms": [
+        "Finding from Several Clues"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Finding from Several Clues"
+      ]
+    },
+    {
+      "terms": [
+        "Following a Point or Look (Responding to Joint Attention)",
+        "Following a Point or Look",
+        "Responding to Joint Attention"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Following a Point or Look (Responding to Joint Attention)"
+      ]
+    },
+    {
+      "terms": [
+        "Full Bathroom Routine"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Full Bathroom Routine"
+      ]
+    },
+    {
+      "terms": [
+        "Group Participation"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Group Participation"
+      ]
+    },
+    {
+      "terms": [
+        "Haircuts, Nails and Doctor Visits"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Haircuts, Nails and Doctor Visits"
+      ]
+    },
+    {
+      "terms": [
+        "Home Dangers"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Home Dangers"
+      ]
+    },
+    {
+      "terms": [
+        "Joining and Inviting Play"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Joining and Inviting Play"
+      ]
+    },
+    {
+      "terms": [
+        "Learning by Watching"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Learning by Watching"
+      ]
+    },
+    {
+      "terms": [
+        "Longer Sentences"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Longer Sentences"
+      ]
+    },
+    {
+      "terms": [
+        "Looking at the Speaker"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Looking at the Speaker"
+      ]
+    },
+    {
+      "terms": [
+        "Losing a Game"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Losing a Game"
+      ]
+    },
+    {
+      "terms": [
+        "Manners"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Manners"
+      ]
+    },
+    {
+      "terms": [
+        "Money and Time"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Money and Time"
+      ]
+    },
+    {
+      "terms": [
+        "Negatives"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Negatives"
+      ]
+    },
+    {
+      "terms": [
+        "Nose, Coughs and Sneezes"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Nose, Coughs and Sneezes"
+      ]
+    },
+    {
+      "terms": [
+        "Parallel Play"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Parallel Play"
+      ]
+    },
+    {
+      "terms": [
+        "Parking Lots and Streets"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Parking Lots and Streets"
+      ]
+    },
+    {
+      "terms": [
+        "Personal Information"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Personal Information"
+      ]
+    },
+    {
+      "terms": [
+        "Personal Safety Information"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Personal Safety Information"
+      ]
+    },
+    {
+      "terms": [
+        "Perspective-taking"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Perspective-taking"
+      ]
+    },
+    {
+      "terms": [
+        "Picture Exchange Communication (PECS-based mand training)",
+        "Picture Exchange Communication",
+        "PECS-based mand training"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Picture Exchange Communication (PECS-based mand training)"
+      ]
+    },
+    {
+      "terms": [
+        "Plurals"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Plurals"
+      ]
+    },
+    {
+      "terms": [
+        "Possessives"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Possessives"
+      ]
+    },
+    {
+      "terms": [
+        "Pretend Sequences and Substitutes"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Pretend Sequences and Substitutes"
+      ]
+    },
+    {
+      "terms": [
+        "Puzzles and Building"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Puzzles and Building"
+      ]
+    },
+    {
+      "terms": [
+        "Repeating with the Right Tone"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Repeating with the Right Tone"
+      ]
+    },
+    {
+      "terms": [
+        "Role Play"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Role Play"
+      ]
+    },
+    {
+      "terms": [
+        "Same and Different"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Same and Different"
+      ]
+    },
+    {
+      "terms": [
+        "Seatbelts, Masks and Medical Items"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Seatbelts, Masks and Medical Items"
+      ]
+    },
+    {
+      "terms": [
+        "Showing and Sharing Interest (Starting Joint Attention)",
+        "Showing and Sharing Interest",
+        "Starting Joint Attention"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Showing and Sharing Interest (Starting Joint Attention)"
+      ]
+    },
+    {
+      "terms": [
+        "Simple Chores"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Simple Chores"
+      ]
+    },
+    {
+      "terms": [
+        "Speech-Generating Device"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Speech-Generating Device"
+      ]
+    },
+    {
+      "terms": [
+        "Staying at the Table"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Staying at the Table"
+      ]
+    },
+    {
+      "terms": [
+        "Staying Close"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Staying Close"
+      ]
+    },
+    {
+      "terms": [
+        "Staying on Topic"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Staying on Topic"
+      ]
+    },
+    {
+      "terms": [
+        "Stop and Wait"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Stop and Wait"
+      ]
+    },
+    {
+      "terms": [
+        "Stores and Restaurants"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Stores and Restaurants"
+      ]
+    },
+    {
+      "terms": [
+        "Strangers"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Strangers"
+      ]
+    },
+    {
+      "terms": [
+        "Telling About the Past"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Telling About the Past"
+      ]
+    },
+    {
+      "terms": [
+        "Toilet Training (Urination, Daytime)",
+        "Toilet Training",
+        "Urination, Daytime"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Toilet Training (Urination, Daytime)"
+      ]
+    },
+    {
+      "terms": [
+        "Transitions and Changes"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Transitions and Changes"
+      ]
+    },
+    {
+      "terms": [
+        "Trying New Foods"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Trying New Foods"
+      ]
+    },
+    {
+      "terms": [
+        "Understanding a Story"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Understanding a Story"
+      ]
+    },
+    {
+      "terms": [
+        "Undressing"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Undressing"
+      ]
+    },
+    {
+      "terms": [
+        "Verb Tense"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Verb Tense"
+      ]
+    },
+    {
+      "terms": [
+        "Waiting in Public"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Waiting in Public"
+      ]
+    },
+    {
+      "terms": [
+        "What Things Do and Have"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "What Things Do and Have"
+      ]
+    },
+    {
+      "terms": [
+        "Working on Their Own"
+      ],
+      "programs": [],
+      "related": [],
+      "note": "",
+      "planned": "",
+      "development": [
+        "Working on Their Own"
+      ]
     }
   ],
   "programs": [

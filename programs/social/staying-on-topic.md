@@ -1,6 +1,6 @@
 ---
 id: prog-staying-on-topic-001
-title: Staying on topic
+title: Staying on Topic
 slug: staying-on-topic
 domain: Social
 subsection: Conversation

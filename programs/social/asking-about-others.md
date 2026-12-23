@@ -1,6 +1,6 @@
 ---
 id: prog-asking-about-others-001
-title: Asking about others
+title: Asking About Others
 slug: asking-about-others
 domain: Social
 subsection: Conversation

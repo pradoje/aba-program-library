@@ -1,6 +1,6 @@
 ---
 id: prog-haircuts-nails-and-doctor-visits-001
-title: Haircuts, nails and doctor visits
+title: Haircuts, Nails and Doctor Visits
 slug: haircuts-nails-and-doctor-visits
 domain: Daily Living
 subsection: Hygiene

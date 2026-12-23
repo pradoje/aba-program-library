@@ -103,7 +103,7 @@ test("the public build has SEO files, canonical links and a root-relative 404 pa
   assert.doesNotMatch(sitemap, /using-toys-the-right-way|saved\.html|404\.html/);
   const page = b.read("programs/toothbrushing.html");
   assert.match(page, new RegExp(`<link rel="canonical" href="${site}/programs/toothbrushing.html">`));
-  assert.match(page, /<meta property="og:image" content="https:\/\/www\.abaprogramlibrary\.com\/assets\/social-icon\.png">/);
+  assert.match(page, /<meta property="og:image" content="https:\/\/www\.abaprogramlibrary\.com\/assets\/social-card\.png">/);
   assert.doesNotMatch(page, /name="robots"/);
   assert.match(b.read("index.html"), new RegExp(`<link rel="canonical" href="${site}/">`));
   const notFound = b.read("404.html");

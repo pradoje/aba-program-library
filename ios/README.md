@@ -57,7 +57,7 @@ This plain download is the app's only network request. The website's privacy pag
 1. Choose your Team in **Signing & Capabilities** (never commit the Team ID). The bundle identifier, `com.abaprogramlibrary.app`, can't change after the first upload.
 2. Raise `MARKETING_VERSION` for a new version, and `CURRENT_PROJECT_VERSION` for every upload.
 3. Run `npm run check:index:ios`, `npm test` and `swift test` (in `ios/ProgramKit`).
-4. Check the largest Dynamic Type size, VoiceOver and dark mode on Search, a program, Sources, Report, About and the PDF sheet, on iPhone and iPad.
+4. Check the largest Dynamic Type size, VoiceOver and dark mode on Search, a program, Sources, Program Sets, About and the PDF sheet, on iPhone and iPad.
 5. Check that the supervision disclaimer is on every protocol, in About and on every PDF page.
 6. Archive in Xcode and upload to App Store Connect.
 
@@ -66,16 +66,16 @@ App Store Connect answers:
 - **Name:** ABA Program Library. The label under the icon is "ABA Programs".
 - **Age rating:** medical or treatment information is **frequent**, which gives 16+.
 - **Privacy policy URL:** `https://www.abaprogramlibrary.com/privacy.html`. **Support URL:** `https://www.abaprogramlibrary.com/support.html`.
-- **App Privacy:** data not collected. `PrivacyInfo.xcprivacy` says the same; its one required-reason API is UserDefaults (CA92.1), for saved programs, the report list and display settings.
+- **App Privacy:** data not collected. `PrivacyInfo.xcprivacy` says the same; its one required-reason API is UserDefaults (CA92.1), for saved programs, the program set and display settings.
 - **Encryption:** none beyond the system's (`ITSAppUsesNonExemptEncryption` is `NO`).
 - **Donations:** don't add the website's donation link to the app. App Review allows tips to a developer only through in-app purchase.
 
 ## What the app does
 
-- **Search:** the website's ranking, with related programs for a topic the library covers only in part, domain and study-design filters, result cards with studies cited and review status, bookmark.
+- **Search:** the website's ranking, with related programs for a topic the library covers only in part, "in development" notes, small-typo correction, domain and skill-type filters, result cards with studies cited and review status, bookmark.
 - **Browse:** grouped by domain, then subsection; planned subsections listed as "Not in the library yet: ...".
 - **Saved:** bookmarked programs, kept on the device.
-- **Report:** a list of programs shown on one page or exported as one PDF; add them by search, from Saved, or by pasting program names, with a choice for any line that isn't an exact match.
+- **Program Sets** (first called Report; the code keeps that name): a list of programs shown on one page or exported as one PDF (regular, simplified or short handouts); add them by search, from Saved, or by pasting program names, with a choice for any line that isn't an exact match.
 - **About:** supervision disclaimer, disclaimer text, how content is written, reviewers, "Show assessment tags" switch for BCBAs, VB-MAPP/Vineland non-affiliation line, how to credit the library, both licence texts, contact (`AppConfig.contactEmail`; GitHub issues only while the repository is public).
 - **Program detail:** Protocol, Simplified and Sources tabs (no data sheet), what the review covered, review history, copy attribution, report a problem.
 - **Sources:** APA citation, "View on publisher site" (DOI), "Also on PubMed", "Copy citation".

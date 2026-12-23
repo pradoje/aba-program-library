@@ -1,6 +1,6 @@
 ---
 id: prog-verb-tense-001
-title: Verb tense
+title: Verb Tense
 slug: verb-tense
 domain: Language
 subsection: Grammar & sentences

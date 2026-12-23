@@ -213,6 +213,15 @@ export function independentReviews(file, reviewers) {
     .map(({ r, reviewer }) => ({ ...publicReviewer(reviewer), reviewedDate: String(r.reviewedDate), version: String(data.version) }));
 }
 
+/// Programs that exist as drafts but are not published by a build with these options: slug and
+/// title only. Search uses them to say "in development" (scripts/lib/search.js).
+export function loadInDevelopment({ includeDrafts = false, includeBacklog = false } = {}) {
+  const shown = new Set(loadPrograms({ includeDrafts, includeBacklog, onWarning: () => {} }).map((p) => p.slug));
+  return walk(join(ROOT, "programs")).map(parseProgram).filter((p) => !shown.has(p.slug))
+    .map((p) => ({ slug: p.slug, title: p.title }))
+    .sort((a, b) => a.title.localeCompare(b.title, "en"));
+}
+
 export function loadPrograms({ includeDrafts = false, includeBacklog = false, withFile = false, markPendingDefaults = false, onWarning = null } = {}) {
   const { reviewers } = loadReviewers(ROOT);
   const defaults = loadDefaults(ROOT);

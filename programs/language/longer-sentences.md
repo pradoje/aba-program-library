@@ -1,6 +1,6 @@
 ---
 id: prog-longer-sentences-001
-title: Longer sentences
+title: Longer Sentences
 slug: longer-sentences
 domain: Language
 subsection: Grammar & sentences

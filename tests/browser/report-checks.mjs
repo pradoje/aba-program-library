@@ -6,14 +6,16 @@ import { createRequire } from "node:module";
 import { createServer } from "node:http";
 import { readFileSync, existsSync, mkdirSync } from "node:fs";
 import { join, extname } from "node:path";
-import { makeFixture, markSyntheticReviewed, run } from "../fixture.js";
+import { makeFixture, markSyntheticReviewed, setRelease, run } from "../fixture.js";
 
 const require = createRequire(import.meta.url);
 let chromium;
 try { ({ chromium } = require("playwright")); } catch { console.log("SKIP: Playwright is not installed."); process.exit(0); }
 
 const SHOTS = process.env.SHOTS_DIR || null;
-const root = makeFixture(["handwashing", "using-toys-the-right-way", "accepting-no-and-waiting", "toothbrushing", "matching", "finding-items", "asking-for-help"]);
+const root = makeFixture(["handwashing", "using-toys-the-right-way", "accepting-no-and-waiting", "toothbrushing", "matching", "finding-items", "asking-for-help", "emotions", "fasteners"]);
+// Not published in this build: search and Paste a list may only say they are in development.
+for (const slug of ["emotions", "fasteners"]) setRelease(root, slug, "backlog");
 markSyntheticReviewed(root, "handwashing");
 const b = run(root, "build-site.js", ["--include-drafts", "--out", "out"]);
 if (b.code) { console.error(b.out); process.exit(1); }
@@ -105,12 +107,21 @@ try {
   await page.keyboard.press("Escape");
   const fiveList = await page.evaluate(() => JSON.parse(localStorage.getItem("aba.report")));
   check("five-line paste adds the 4 confirmed programs only", JSON.stringify(fiveList) === '["handwashing","matching","finding-items","toothbrushing"]', JSON.stringify(fiveList));
+  // A weaker match and a typo need a choice; a program in development is only named.
+  await page.click('[data-open="paste"]');
+  await page.fill("#paste-text", "Mand for help\nToothbrsh\nShoe tying");
+  await page.click("#paste-add");
+  const weak = await page.textContent("#paste-preview");
+  check("weaker matches are offered, not added", /0 ready to add · 2 to choose · 1 left out/.test(weak) && /Asking for Help/.test(weak) && /In development, not available yet: Fasteners/.test(weak), weak.slice(0, 90));
+  await page.click("#paste-confirm");
+  check("confirming without choosing adds nothing", (await page.evaluate(() => JSON.parse(localStorage.getItem("aba.report")).length)) === 4);
+  await page.keyboard.press("Escape");
   // Duplicates are flagged, not added twice.
   await page.click('[data-open="paste"]');
   await page.fill("#paste-text", "Matching\n- matching\n2) Handwashing");
   await page.click("#paste-add");
   const dup = await page.textContent("#paste-preview");
-  check("duplicates are shown as already listed", /already in the report/.test(dup) && /0 ready to add/.test(dup), dup.slice(0, 90));
+  check("duplicates are shown as already listed", /already in this set/.test(dup) && /0 ready to add/.test(dup), dup.slice(0, 90));
   await page.keyboard.press("Escape");
   // Clear, then undo.
   await page.click("#report-clear");
@@ -183,6 +194,45 @@ try {
   await k.goto(BASE + "index.html?q=toileting");
   const planned = await k.evaluate(() => [document.getElementById("planned-note").hidden, document.getElementById("planned-note").textContent, document.getElementById("empty").hidden]);
   check("toileting says planned, with a request link, and nothing live", planned[0] === false && /planned topic/.test(planned[1]) && planned[2] === true, planned[1]);
+  for (const [q, want, dev] of [["emotions", "", "Emotions"], ["shoe tying", "", "Fasteners"], ["toothbrsh", "toothbrushing", ""]]) {
+    await k.goto(BASE + "index.html?q=" + encodeURIComponent(q));
+    const [first, note, fixed, noResults] = await k.evaluate(() => [
+      [...document.querySelectorAll("#results .program-card")].find((c) => !c.hidden)?.dataset.slug || "",
+      document.getElementById("planned-note").textContent, document.getElementById("corrected-note").textContent, !document.getElementById("empty").hidden]);
+    check(`search "${q}": ${dev ? "says in development, lists nothing" : "corrects the typo and says so"}`,
+      first === want && (dev ? note.startsWith("In development, not available yet: ") && note.includes(dev) : /Showing results for “toothbrushing”/.test(fixed)) && !noResults, `${first} ${note}${fixed}`);
+  }
+  await k.goto(BASE + "index.html");
+  await k.selectOption("#skill", "Self-care");
+  const bySkill = await k.$$eval("#results .program-card", (cs) => cs.filter((c) => !c.hidden).map((c) => c.dataset.slug).sort().join(","));
+  check("skill filter shows only programs with that tag", bySkill === "handwashing,toothbrushing", bySkill);
+  await k.goto(BASE + "index.html?design=single-case");
+  check("an old study-design link shows every program", /^7 programs/.test(await k.textContent("#result-label")));
+  // The program page: collapsed details, jump links, remembered version, handout.
+  await k.setViewportSize({ width: 390, height: 844 });
+  await k.goto(BASE + "programs/toothbrushing.html");
+  const fold = await k.evaluate(() => { const top = (s) => document.querySelector(s).getBoundingClientRect().top; return [top(".program-header .disclaimer"), top("#protocol .jump-links a")]; });
+  check("supervision notice and jump links are on the first phone screen", fold.every((y) => y > 0 && y < 800), fold.map(Math.round).join(", "));
+  await k.click('#protocol .jump-links a[href="#s-teaching-procedure"]');
+  await k.waitForFunction(() => Math.abs(document.getElementById("s-teaching-procedure").getBoundingClientRect().top - 64) < 8, null, { timeout: 3000 }).catch(() => {});
+  const stepsTop = await k.evaluate(() => document.getElementById("s-teaching-procedure").getBoundingClientRect().top);
+  check("one tap reaches the teaching steps, clear of the top bar", stepsTop >= 48 && stepsTop < 120, String(Math.round(stepsTop)));
+  await k.evaluate(() => scrollTo(0, 0));
+  await k.click("#tab-simplified");
+  await k.goto(BASE + "programs/matching.html");
+  check("the next program opens on Simplified after choosing it", (await k.getAttribute("#tab-simplified", "aria-selected")) === "true");
+  await k.goto(BASE + "programs/handwashing.html#sources");
+  check("a link to Sources wins over the remembered version", (await k.getAttribute("#tab-sources", "aria-selected")) === "true");
+  await k.goto(BASE + "programs/handwashing.html#s-teaching-procedure");
+  check("a link to a protocol section opens Protocol", (await k.getAttribute("#tab-protocol", "aria-selected")) === "true");
+  await k.goto(BASE + "programs/toothbrushing.html");
+  await k.evaluate(() => { window.print = () => {}; document.querySelector('.aside-actions [data-print="handout"]').click(); });
+  await k.emulateMedia({ media: "print" });
+  const handout = await k.evaluate(() => document.body.innerText);
+  check("handout keeps the safety and stopping rules, version and sources link, without the source list",
+    /When not to use this/.test(handout) && /When to stop and tell your BCBA/.test(handout) && /version 0\.4/.test(handout) && /toothbrushing\.html#sources/.test(handout) && !/Horner, R\. D\./.test(handout));
+  await k.emulateMedia({ media: "screen" });
+  await k.setViewportSize({ width: 1280, height: 720 });
   await k.goto(BASE + "index.html?q=handwash&domain=Language");
   await k.click("#reset-filters");
   const resetCount = await k.textContent("#result-label");

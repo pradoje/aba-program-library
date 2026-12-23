@@ -1,6 +1,6 @@
 ---
 id: prog-home-dangers-001
-title: Home dangers
+title: Home Dangers
 slug: home-dangers
 domain: Daily Living
 subsection: Safety

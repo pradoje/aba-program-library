@@ -35,6 +35,19 @@ final class SearchTests: XCTestCase {
         XCTAssertEqual(ids(ProgramSearch(programs: programs).search("next to").matches), ["prep"])
     }
 
+    func testSkillFilter() {
+        let search = ProgramSearch(programs: programs)
+        XCTAssertEqual(ids(search.search("", skill: "Tact").matches), ["prep", "pron"])
+        XCTAssertEqual(ids(search.search("", domain: .dailyLiving, skill: "Mand").matches), [])
+    }
+
+    func testEveryBundledSkillTagHasALabel() throws {
+        let tags = Set(SkillFilter.groups.flatMap(\.skills).map(\.tag))
+        for p in try ProgramIndexDecoder.decode(TestData.bundledData()).programs {
+            for tag in p.skillType { XCTAssertTrue(tags.contains(tag), "\(p.slug): \(tag)") }
+        }
+    }
+
     func testAllWordsMustMatch() {
         XCTAssertEqual(ids(ProgramSearch(programs: programs).search("listener tact").matches), ["prep", "pron"])
         XCTAssertEqual(ids(ProgramSearch(programs: programs).search("listener soap").matches), [])
@@ -75,6 +88,26 @@ final class SearchTests: XCTestCase {
         let toileting = search.search("toileting")
         XCTAssertEqual(toileting.planned, "Toileting")
         XCTAssertTrue(toileting.matches.isEmpty && toileting.related.isEmpty)
+        // In development: named by title, never listed as available.
+        for (q, title) in ["emotions": "Emotions", "feelings": "Emotions", "transitions": "Transitions and Changes",
+                           "accepting no": "Accepting \"No\" and Waiting (Delay and Denial Tolerance)",
+                           "tolerance": "Accepting \"No\" and Waiting (Delay and Denial Tolerance)",
+                           "denied access": "Accepting \"No\" and Waiting (Delay and Denial Tolerance)",
+                           "shoe tying": "Fasteners", "haircut": "Haircuts, Nails and Doctor Visits",
+                           "picky eating": "Trying New Foods", "emot": "Emotions", "emotoins": "Emotions"] {
+            let result = search.search(q)
+            XCTAssertTrue(result.development.contains(title), q)
+            XCTAssertTrue(result.matches.isEmpty, q)
+        }
+        XCTAssertTrue(search.search("DTT").note.contains("way of teaching"))
+        XCTAssertEqual(top("MFI"), "asking-questions")
+        // Small typos, only when nothing else was found.
+        for (q, slug) in ["toothbrsh": "toothbrushing", "handwahsing": "handwashing", "macthing": "matching"] {
+            XCTAssertEqual(top(q), slug, q)
+            XCTAssertEqual(search.search(q).corrected, slug, q)
+        }
+        XCTAssertEqual(search.search("toothbrushing").corrected, "")
+        XCTAssertTrue(search.search("xylophone quartet").isEmpty)
     }
 
     func testWholeWordsOnly() {
@@ -95,10 +128,19 @@ final class SearchTests: XCTestCase {
             guard case .exact(let p) = search.matchLine(line) else { XCTFail(line); continue }
             XCTAssertEqual(p.slug, slug, line)
         }
-        guard case .suggest(let options, _) = search.matchLine("FCT") else { return XCTFail("FCT") }
+        guard case .suggest(let options, _, _) = search.matchLine("FCT") else { return XCTFail("FCT") }
         XCTAssertFalse(options.isEmpty)
         XCTAssertEqual(search.matchLine("   "), .empty)
-        XCTAssertEqual(search.matchLine("Toileting"), .planned("Toileting"))
+        XCTAssertEqual(search.matchLine("Math"), .planned("Math"))
+        XCTAssertEqual(search.matchLine("Shoe tying"), .development(["Fasteners"]))
+        XCTAssertEqual(search.matchLine("biting"), .none)
+        guard case .suggest(let help, _, _) = search.matchLine("Mand for help") else { return XCTFail("Mand for help") }
+        XCTAssertEqual(help.first?.slug, "asking-for-help")
+        guard case .suggest(let typo, _, _) = search.matchLine("Toothbrsh") else { return XCTFail("a typo is never added by itself") }
+        XCTAssertEqual(typo.map(\.slug), ["toothbrushing"])
+        guard case .suggest(let mixed, _, let waiting) = search.matchLine("Feelings") else { return XCTFail("Feelings") }
+        XCTAssertEqual(mixed.map(\.slug), ["telling-how-they-feel"])
+        XCTAssertEqual(waiting, ["Emotions"])
         XCTAssertEqual(search.matchLine("Client JD goal 3 baseline 20%"), .none)
     }
 }

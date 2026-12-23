@@ -9,6 +9,12 @@
 // Ranking: an exact title, former title or curated exact term first; then programs whose title or
 // curated terms contain every word; then programs whose summary, targets or skill tags contain
 // every word. Curated "related" programs are returned separately, never mixed with matches.
+//
+// Programs that are written but not published are known here by title only (`development`). They
+// are named as "in development" and are never a match, a related program or something to add.
+//
+// Small typos ("toothbrsh") are corrected only when nothing else was found, and `corrected` says
+// what was searched instead. A corrected pasted line is always a suggestion, never added by itself.
 (function (root, factory) {
   root.ABASearch = factory();
 })(globalThis, function () {
@@ -47,7 +53,8 @@
     return String(line || "").replace(/^\s*(?:\(?\d+[.)]|\(?[a-z][.)]|[-*\u2022\u2023\u25e6\u2043\u2219>]+)\s*/i, "").trim();
   }
 
-  /// data: { programs: [{ slug, title, formerTitles, text }], terms: [{ terms, programs, related, note, planned }] }
+  /// data: { programs: [{ slug, title, formerTitles, text }], terms: [{ terms, programs, related, note, planned, development }] }
+  /// `development` holds titles of programs that are not published.
   function buildIndex(data) {
     var programs = (data.programs || []).map(function (p) {
       var names = [p.title, p.title.replace(/\([^)]*\)/g, "")].concat(p.formerTitles || []);
@@ -78,10 +85,79 @@
         related: related,
         note: t.note || "",
         planned: t.planned || "",
+        development: t.development || [],
         label: list[0] || "",
       };
     });
-    return { programs: programs, bySlug: bySlug, terms: terms };
+    // Words that lead to each program in development, and every word a typo can be corrected to
+    // (titles and curated terms): folded word -> the word as written.
+    var development = {}, vocabulary = {};
+    var learn = function (text) {
+      normalize(text).split(/[^a-z0-9]+/).forEach(function (w) {
+        if (w.length >= MIN_TYPO_LENGTH && !vocabulary[stem(w)]) vocabulary[stem(w)] = w;
+      });
+    };
+    programs.forEach(function (p) { learn(p.title); });
+    (data.terms || []).forEach(function (t) {
+      var list = t.terms || [];
+      list.forEach(learn);
+      (t.development || []).forEach(function (title) {
+        development[title] = (development[title] || tokens(title)).concat(tokens(list.join(" ")));
+      });
+    });
+    var known = {};
+    programs.forEach(function (p) { p.titleWords.concat(p.words).forEach(function (w) { known[w] = true; }); });
+    terms.forEach(function (t) { t.keys.join(" ").split(" ").forEach(function (w) { known[w] = true; }); });
+    return { programs: programs, bySlug: bySlug, terms: terms, development: development, vocabulary: vocabulary, known: known };
+  }
+
+  // Words shorter than this are never corrected: "mads" could be "mand", "mats" or "mad".
+  var MIN_TYPO_LENGTH = 5;
+
+  /// Edits between two words (missing, extra, wrong or swapped letters), or `max + 1` when more.
+  function distance(a, b, max) {
+    if (Math.abs(a.length - b.length) > max) return max + 1;
+    var before = null, prev = [], row, i, j;
+    for (j = 0; j <= b.length; j++) prev.push(j);
+    for (i = 1; i <= a.length; i++) {
+      row = [i];
+      for (j = 1; j <= b.length; j++) {
+        row[j] = Math.min(prev[j] + 1, row[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+        if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) row[j] = Math.min(row[j], before[j - 2] + 1);
+      }
+      before = prev;
+      prev = row;
+    }
+    return prev[b.length];
+  }
+
+  /// The closest known word: one edit for 5 to 7 letters, two for longer words, same first letter.
+  /// The start of a longer word counts too, so "toothbrsh" reaches "toothbrushing".
+  function closest(index, w) {
+    if (w.length < MIN_TYPO_LENGTH) return null;
+    var max = w.length >= 8 ? 2 : 1, best = null;
+    Object.keys(index.vocabulary).sort().forEach(function (v) {
+      if (v[0] !== w[0]) return;
+      var whole = distance(w, v, max), cost = whole * 2;
+      for (var n = Math.max(MIN_TYPO_LENGTH, w.length - max); n < Math.min(v.length, w.length + max + 1); n++) {
+        cost = Math.min(cost, distance(w, v.slice(0, n), max) * 2 + 1);   // a whole word wins a tie
+      }
+      if (cost <= max * 2 + 1 && (!best || cost < best.cost)) best = { word: index.vocabulary[v], cost: cost };
+    });
+    return best && best.word;
+  }
+
+  /// The query with its misspelled words replaced, or "" when nothing needs or allows a change.
+  function correct(index, query) {
+    var changed = false, possible = true;
+    var out = normalize(query).split(/[^a-z0-9]+/).filter(Boolean).map(function (raw) {
+      if (index.known[stem(raw)]) return raw;
+      var w = closest(index, stem(raw));
+      if (!w) { possible = false; return raw; }
+      changed = true;
+      return w;
+    });
+    return possible && changed ? out.join(" ") : "";
   }
 
   function hasAll(haystack, words, prefixLast) {
@@ -106,11 +182,22 @@
     return null;
   }
 
-  /// Search box. Returns { matches: [{slug, score}], related: [slug], note, planned, term }.
+  /// Search box. Returns { matches: [{slug, score}], related: [slug], note, planned, development: [title], corrected, term }.
   /// `matches` is ranked; `related` holds curated related programs not already in `matches`.
   function search(index, query) {
+    var out = searchWords(index, query);
+    if (out.matches.length || out.related.length || out.planned || out.development.length) return out;
+    var fixed = correct(index, query);
+    if (!fixed) return out;
+    var second = searchWords(index, fixed);
+    if (!(second.matches.length || second.related.length || second.planned || second.development.length)) return out;
+    second.corrected = fixed;
+    return second;
+  }
+
+  function searchWords(index, query) {
     var words = tokens(query);
-    var out = { matches: [], related: [], note: "", planned: "", term: "" };
+    var out = { matches: [], related: [], note: "", planned: "", development: [], corrected: "", term: "" };
     if (!words.length) {
       out.matches = index.programs.map(function (p) { return { slug: p.slug, score: 0 }; });
       return out;
@@ -123,7 +210,10 @@
       else if (term && term.exact.indexOf(p.slug) >= 0) score = 90;
       else if (hasAll(p.titleWords, words, true)) score = 60;
       else if (hasAll(p.aliasWords, words, true)) score = 50;
-      else if (hasAll(p.titleWords.concat(p.aliasWords, p.words), words, false)) score = 20;
+      else if (hasAll(p.titleWords.concat(p.aliasWords, p.words), words, false)) {
+        // Weaker match; more of the words in the title or curated terms ranks higher (20 to 29).
+        score = 20 + Math.floor(9 * words.filter(function (w) { return p.titleWords.indexOf(w) >= 0 || p.aliasWords.indexOf(w) >= 0; }).length / words.length);
+      }
       if (score) out.matches.push({ slug: p.slug, score: score });
     });
     out.matches.sort(function (a, b) {
@@ -135,14 +225,19 @@
       out.related = term.related.filter(function (s) { return !shown[s]; });
       out.note = term.note;
       out.planned = term.planned;
+      out.development = term.development.slice();
       out.term = term.label;
+    }
+    if (!out.matches.length && !out.related.length && !out.development.length) {
+      out.development = Object.keys(index.development).filter(function (title) { return hasAll(index.development[title], words, true); }).sort();
     }
     return out;
   }
 
   /// One pasted line. Returns
   ///   { status: "exact", slug }                     one program named exactly: added without asking
-  ///   { status: "suggest", slugs, note }            possible programs: the user must confirm one
+  ///   { status: "suggest", slugs, note, development }  possible programs: the user must confirm one
+  ///   { status: "development", development }        only programs that are not published yet
   ///   { status: "planned", planned }                a topic the library does not have yet
   ///   { status: "none" }                            nothing found
   ///   { status: "empty" }                           blank line
@@ -153,16 +248,18 @@
     var exact = index.programs.filter(function (p) { return p.names.indexOf(k) >= 0 || p.compactNames.indexOf(c) >= 0; });
     if (exact.length === 1) return { status: "exact", slug: exact[0].slug };
     var term = findTerm(index, text);
-    if (term && term.exact.length === 1 && !term.related.length) return { status: "exact", slug: term.exact[0] };
-    if (term && term.planned && !term.exact.length && !term.related.length) return { status: "planned", planned: term.planned };
-    var slugs = [];
-    if (term) slugs = term.exact.concat(term.related);
+    if (term && term.exact.length === 1 && !term.related.length && !term.development.length) return { status: "exact", slug: term.exact[0] };
+    var slugs = term ? term.exact.concat(term.related) : [];
+    var r = search(index, text);
     if (!slugs.length) {
-      var r = search(index, text);
-      slugs = r.matches.filter(function (m) { return m.score >= 50; }).map(function (m) { return m.slug; });
+      var strong = r.matches.filter(function (m) { return m.score >= 50; });
+      // Weaker matches need a word in the title or curated terms (score over 20), not just anywhere.
+      slugs = (strong.length ? strong : r.matches.filter(function (m) { return m.score > 20; })).map(function (m) { return m.slug; }).concat(r.related);
     }
     slugs = slugs.slice(0, 6);
-    if (slugs.length) return { status: "suggest", slugs: slugs, note: term ? term.note : "" };
+    if (slugs.length) return { status: "suggest", slugs: slugs, note: r.note, development: r.development };
+    if (r.development.length) return { status: "development", development: r.development };
+    if (r.planned) return { status: "planned", planned: r.planned };
     return { status: "none" };
   }
 

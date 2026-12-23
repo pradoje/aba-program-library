@@ -22,10 +22,11 @@
 import { writeFileSync, mkdirSync, rmSync, cpSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { createHash } from "node:crypto";
-import { ROOT, DOMAIN_ORDER, loadPrograms, loadPublicReviewers, mapProgramText } from "./lib/programs.js";
+import { ROOT, DOMAIN_ORDER, loadPrograms, loadInDevelopment, loadPublicReviewers, mapProgramText } from "./lib/programs.js";
 import { mentionIndex, linkPublished, withoutLabels, IN_DEVELOPMENT } from "./lib/mentions.js";
 import { reviewerWithCertification } from "./lib/reviewers.js";
-import { sourceEvidenceLine, studyDesigns, DESIGN_SHORT, sourceKind } from "./lib/evidence.js";
+import { sourceEvidenceLine, sourceKind } from "./lib/evidence.js";
+import { SKILL_GROUPS } from "./lib/skills.js";
 import { PLACEHOLDER_RE } from "./lib/review.js";
 import { loadSearchTerms, searchData } from "./lib/search.js";
 import { PENDING_OPEN, PENDING_CLOSE, stripPending, DEFAULT_TOKEN } from "./lib/defaults.js";
@@ -58,8 +59,8 @@ if (ANALYTICS_SRC && !/^\/[\w./-]+\.js$/.test(ANALYTICS_SRC)) {
   console.error(`SITE_ANALYTICS_SCRIPT must be a site path ending in .js, like /_vercel/insights/script.js (got "${ANALYTICS_SRC}")`);
   process.exit(1);
 }
-// Shown in link previews (square, so the "summary" card). A wide 1200x630 image can replace it later.
-const SOCIAL_IMAGE = "assets/social-icon.png";
+// Shown in link previews: 1200x630, the logo as supplied plus the site's one-line description.
+const SOCIAL_IMAGE = "assets/social-card.png";
 /// An asset's address with a short fingerprint of its content. Browsers keep assets for an hour or
 /// more (vercel.json), so without it a new page could be shown with the previous stylesheet or script.
 const assetVersions = new Map();
@@ -70,7 +71,7 @@ function asset(name) {
   return `assets/${name}?v=${assetVersions.get(name)}`;
 }
 
-const PRIVACY_UPDATED = "2026-12-21";
+const PRIVACY_UPDATED = "2026-12-23";
 
 // Planned subsections per domain, shown as "Coming: …" on Browse.
 // Keep in sync with ios/ProgramKit/Sources/ProgramKit/BrowseGroups.swift (from content-drafts/goal-list.md).
@@ -233,6 +234,7 @@ const shareMenu = () => `<span class="share-wrap">
     <span class="menu-label" aria-hidden="true">Print or save as PDF</span>
     <button type="button" role="menuitem" data-print="regular">${ICON.book}<span>Regular protocol</span></button>
     <button type="button" role="menuitem" data-print="simplified">${ICON.list}<span>Simplified protocol</span></button>
+    <button type="button" role="menuitem" data-print="handout">${ICON.list}<span>Short handout (no source list)</span></button>
   </span>
 </span>`;
 
@@ -319,7 +321,7 @@ function searchText(p) {
 
 /// Result card used on Search and Saved (ProgramCard in the app).
 function card(p, base) {
-  return `<article class="card program-card" data-slug="${esc(p.slug)}" data-domain="${esc(p.domain)}" data-designs="${esc(studyDesigns(p).join("|"))}" data-title="${esc(p.title)}" data-search="${esc(searchText(p))}">
+  return `<article class="card program-card" data-slug="${esc(p.slug)}" data-domain="${esc(p.domain)}" data-skills="${esc(p.skillType.join("|"))}" data-title="${esc(p.title)}" data-search="${esc(searchText(p))}">
   <a class="card-link" href="${programHref(p, base)}">
     <h3>${esc(p.title)}</h3>
     <p class="meta">${esc(metaLine(p))}</p>
@@ -330,10 +332,11 @@ function card(p, base) {
 </article>`;
 }
 
+// `short` is the end of the label, shown alone in the phone tab bar where the whole label doesn't fit.
 const TABS = [
   { id: "search", href: "index.html", label: "Search", icon: ICON.search },
   { id: "browse", href: "browse.html", label: "Browse", icon: ICON.grid },
-  { id: "report", href: "report.html", label: "Report", icon: ICON.clipboard },
+  { id: "report", href: "report.html", label: "Program Sets", short: "Sets", icon: ICON.clipboard },
   { id: "saved", href: "saved.html", label: "Saved", icon: ICON.bookmark },
   { id: "request", href: "request.html", label: "Request", icon: ICON.plus },
   { id: "about", href: "about.html", label: "About", icon: ICON.info },
@@ -354,8 +357,10 @@ function page({ title, description, base = "", tab, body, navBar = "", largeTitl
           `<meta property="og:description" content="${esc(description)}">`,
           `<meta property="og:url" content="${esc(url)}">`,
           `<meta property="og:image" content="${esc(`${SITE_URL}/${SOCIAL_IMAGE}`)}">`,
-          `<meta property="og:image:alt" content="${esc(`${SITE_NAME} logo`)}">`,
-          `<meta name="twitter:card" content="summary">`,
+          `<meta property="og:image:width" content="1200">`,
+          `<meta property="og:image:height" content="630">`,
+          `<meta property="og:image:alt" content="${esc(`${SITE_NAME}: free ABA programs and protocols for BCBAs`)}">`,
+          `<meta name="twitter:card" content="summary_large_image">`,
         ].join("\n")
       : "",
     ANALYTICS_SRC
@@ -364,7 +369,7 @@ function page({ title, description, base = "", tab, body, navBar = "", largeTitl
   ].filter(Boolean).join("\n");
   const tabs = TABS.map(
     (t) =>
-      `<a href="${base}${t.href}" class="tab${t.id === tab ? " selected" : ""}"${t.id === tab ? ' aria-current="page"' : ""}>${t.icon}<span>${t.label}</span></a>`
+      `<a href="${base}${t.href}" class="tab${t.id === tab ? " selected" : ""}"${t.id === tab ? ' aria-current="page"' : ""}>${t.icon}<span>${t.short ? `<span class="wide-label">${t.label.slice(0, -t.short.length)}</span>${t.short}` : t.label}</span></a>`
   ).join("");
   return `<!DOCTYPE html>
 <html lang="en">
@@ -418,7 +423,7 @@ const emptyLibrary = () => `<div class="unavailable empty-library" role="status"
 
 /// The data for website/assets/search.js, embedded as JSON so search works without a request.
 function searchDataScript(programs) {
-  const json = JSON.stringify(searchData(programs, SEARCH_TERMS)).replace(/</g, "\\u003c");
+  const json = JSON.stringify(searchData(programs, SEARCH_TERMS, IN_DEVELOPMENT_PROGRAMS)).replace(/</g, "\\u003c");
   return `<script type="application/json" id="search-data">${json}</script>`;
 }
 
@@ -442,16 +447,20 @@ function searchPage(programs) {
   </label>
 </form>
 <div class="chips" role="group" aria-label="Filter by domain">${chips}</div>
-${programs.length ? `<label class="design-filter"><span>Study design</span>
-  <select id="design" name="design">
-    <option value="">Any design</option>
-    ${Object.values(DESIGN_SHORT).filter((d) => programs.some((p) => studyDesigns(p).includes(d))).map((d) => `<option value="${esc(d)}">${esc(d.charAt(0).toUpperCase() + d.slice(1))}</option>`).join("")}
+${programs.length ? `<label class="skill-filter"><span>Skill type</span>
+  <select id="skill" name="skill">
+    <option value="">Any skill type</option>
+    ${SKILL_GROUPS.map(([group, skills]) => {
+      const used = skills.filter(([tag]) => programs.some((p) => p.skillType.includes(tag)));
+      return used.length ? `<optgroup label="${esc(group)}">${used.map(([tag, label]) => `<option value="${esc(tag)}">${esc(label)}</option>`).join("")}</optgroup>` : "";
+    }).join("")}
   </select>
 </label>` : ""}
 <div class="result-bar"><p class="result-label" id="result-label" aria-live="polite">${programs.length === 1 ? "1 program" : `${programs.length} programs`}</p>
 ${programs.length ? `<button type="button" class="link-button" id="reset-filters" hidden>Reset search and filters</button>
 <button type="button" class="link-button" id="compact-toggle" aria-pressed="false">Compact list</button>` : ""}</div>
 ${programs.length ? "" : emptyLibrary()}
+<p class="corrected-note" id="corrected-note" role="status" hidden></p>
 <p class="planned-note" id="planned-note" role="status" hidden></p>
 <div class="card-list" id="results">
 ${sorted.map((p) => card(p, "")).join("\n")}
@@ -465,8 +474,8 @@ ${sorted.map((p) => card(p, "")).join("\n")}
 ${searchDataScript(programs)}
 <p class="request-cta">Don't see what you need? <a href="request.html">Request a program ›</a></p>`;
   return page({
-    title: `${SITE_NAME} · Programs`,
-    description: "Free, open ABA skill-acquisition programs with step-by-step protocols and real citations.",
+    title: "Free ABA Programs and Protocols for BCBAs",
+    description: `Free, open-source ABA skill-acquisition programs${programs.length > 1 ? `: ${programs.length} step-by-step protocols` : ""} reviewed by a BCBA, with plain-language versions for technicians and the research behind each one.`,
     tab: "search",
     path: "index.html",
     largeTitle: "Programs",
@@ -748,6 +757,40 @@ function protocolSection(title, html, prefix = "") {
   return `<section class="card section" id="${prefix}${sectionId(title)}"><h3>${esc(title)}</h3>${html}</section>`;
 }
 
+/// The Goal section. Its "How this fits the research" note (same words, shown in full once opened)
+/// is collapsed so the teaching steps are closer to the top. Printing opens it (site.js).
+function goalHTML(markdown) {
+  const lead = "**How this fits the research.**";
+  const at = markdown.indexOf(lead);
+  if (at < 0) return blocksHTML(markdown);
+  return `${blocksHTML(markdown.slice(0, at).trim())}<details class="research-note"><summary>How this fits the research</summary>${blocksHTML(markdown.slice(at + lead.length).trim())}</details>`;
+}
+
+/// A row of links to the parts people look for most, under the tabs on phones. Wide screens have
+/// the "On this page" sidebar instead. `labels`: [section title, short label].
+const JUMP_PROTOCOL = [["Teaching procedure", "Teaching steps"], ["Prompting strategy", "Prompting"], ["Error correction", "Errors"],
+  ["Assent and stopping", "When to stop"], ["Reinforcement", "Rewards"], ["Mastery criteria", "Mastery"], ["Example targets", "Targets"]];
+const JUMP_SIMPLIFIED = [["Steps", "Steps"], ["If they get it wrong or don't respond", "Errors"], ["When to stop and tell your BCBA", "When to stop"],
+  ["Rewards", "Rewards"], ["When it's learned", "Mastery"]];
+function jumpLinks(tab, labels, titles) {
+  const prefix = tab === "simplified" ? "simple-" : "";
+  const links = labels.filter(([title]) => titles.includes(title));
+  return links.length
+    ? `<nav class="jump-links" aria-label="Jump to a section">${links.map(([title, label]) => `<a href="#${prefix}${sectionId(title)}" data-tab="${tab}">${esc(label)}</a>`).join("")}</nav>`
+    : "";
+}
+
+/// Extra pieces of the short handout (Print > Short handout): when not to use the program, which the
+/// simplified protocol leaves to the supervisor, and one line with version, review status, sources
+/// link and credit in place of the full source list. Hidden everywhere else.
+const handoutTop = (p) => (p.whenNotToUse
+  ? `<section class="card section handout-only"><h3>When not to use this</h3>${blocksHTML(p.whenNotToUse)}</section>` : "");
+function handoutFoot(p) {
+  const url = `${SITE_URL ? `${SITE_URL}/` : ""}programs/${p.slug}.html#sources`;
+  const review = isReviewed(p) ? `${reviewedLabel(p)}, ${p.reviewedDate}` : "Draft, BCBA review pending";
+  return `<div class="handout-only handout-foot"><p><strong>${esc(p.title)}</strong>, version ${esc(p.version)} (${esc(review)}). ${esc(p.disclaimer)} Ask your BCBA before changing any step.</p><p>Sources and full protocol: ${esc(url)}</p><p>${esc(CREDIT_TEXT)}</p></div>`;
+}
+
 /// Splits the simplified protocol on "### " headings (same rule as the app's SimplifiedProtocol.parts).
 function simplifiedParts(markdown) {
   const parts = [];
@@ -777,7 +820,7 @@ function simplifiedHTML(p, prefix = "") {
     .join("\n");
 }
 
-/// Pieces of a program page, shared by the program page and the Report page.
+/// Pieces of a program page, shared by the program page and the Program Sets page.
 /// `prefix` keeps section ids unique when several programs share one page.
 function programParts(program, prefix = "") {
   // Names of other published programs become links to them (relative to the page this goes on).
@@ -797,7 +840,7 @@ function programParts(program, prefix = "") {
   const sectionTitles = ["Goal", ...(p.whenNotToUse ? ["When not to use this"] : []), "Prerequisites", "Materials",
     "Teaching procedure", "Prompting strategy", "Error correction", ...(p.assentAndStopping ? ["Assent and stopping"] : []), "Reinforcement", "Mastery criteria", "Generalization", "Example targets"];
   const protocol = [
-    protocolSection("Goal", blocksHTML(p.goal), prefix),
+    protocolSection("Goal", goalHTML(p.goal), prefix),
     p.whenNotToUse ? protocolSection("When not to use this", blocksHTML(p.whenNotToUse), prefix) : "",
     protocolSection("Prerequisites", bulletList(p.prerequisites), prefix),
     protocolSection("Materials", bulletList(p.materials), prefix),
@@ -854,7 +897,7 @@ function reportPage(programs, contentVersion) {
     if (!inDomain.length) return "";
     return `<h3 class="group-header">${esc(domain)}</h3><ul class="grouped">${inDomain
       .map(
-        (p) => `<li class="pick" data-search="${esc(searchText(p))}"><label class="check-row">
+        (p) => `<li class="pick" data-slug="${esc(p.slug)}"><label class="check-row">
   <input type="checkbox" value="${esc(p.slug)}" data-title="${esc(p.title)}" data-former="${esc((p.formerTitles || []).join("\n"))}" data-status="${isReviewed(p) ? "reviewed" : "pending"}" data-meta="${esc([p.subsection, skillsLabel(p)].filter(Boolean).join(" · "))}">
   <span class="row-text"><span class="row-title">${esc(p.title)}</span><span class="row-sub">${esc(metaLine(p))}</span></span>
 </label></li>`
@@ -889,8 +932,10 @@ ${reviewRecord(p)}
 </div>
 ${p.simplifiedProtocol ? `<div class="panel version-simplified">
 <h3 class="print-only">Simplified protocol</h3>
+${handoutTop(p)}
 ${simplified}
 ${reviewRecord(p)}
+${handoutFoot(p)}
 </div>` : ""}
 <details class="report-sources"><summary>Sources · ${esc(studiesLabel(p))}</summary><div class="panel">${sources}</div></details>
 <p class="report-open"><a href="${programHref(p, "")}">Open the program page ›</a></p>
@@ -899,7 +944,7 @@ ${reviewRecord(p)}
     .join("\n");
 
   const body = `
-<p class="lead">Add every program in a client's progress report to see all their protocols on one page.</p>
+<p class="lead">Put several programs together, such as every program in a progress report, to read, share or print all their protocols from one page.</p>
 <div class="report-toolbar">
   <button type="button" class="pill-button" data-open="picker">${ICON.plus}<span>Add programs</span></button>
   <button type="button" class="pill-button" data-open="paste">${ICON.copy}<span>Paste a list</span></button>
@@ -918,12 +963,12 @@ ${reviewRecord(p)}
 <div class="unavailable" id="report-empty">
   ${ICON.clipboard}
   <h2>No programs yet</h2>
-  <p>Tap <strong>Add programs</strong> or <strong>Paste a list</strong> to build a report.</p>
+  <p>Tap <strong>Add programs</strong> or <strong>Paste a list</strong> to build a set.</p>
 </div>
 
 <p class="report-undo" id="report-undo" role="status" hidden>List cleared. <button type="button" class="link-button" id="report-undo-button">Undo</button></p>
 <section id="report-contents" hidden>
-  <h2 class="group-header">In this report · <span id="report-count"></span></h2>
+  <h2 class="group-header">In this set · <span id="report-count"></span></h2>
   <p class="fine">Shows the latest content on this site (content ${esc(contentVersion)}). Each program shows the version and review status you are seeing.</p>
   <ol class="grouped report-list" id="report-list"></ol>
   <p class="report-clear"><button type="button" class="link-button danger" id="report-clear">Clear list</button></p>
@@ -938,7 +983,7 @@ ${searchDataScript(programs)}
 <div class="sheet" id="picker" role="dialog" aria-modal="true" aria-labelledby="picker-title" hidden>
   <div class="sheet-head"><h2 id="picker-title">Add programs</h2><button type="button" class="link-button strong" data-close>Done</button></div>
   <label class="search-field">${ICON.search}<span class="sr-only">Search</span><input type="search" id="picker-q" placeholder="Search programs" autocomplete="off"></label>
-  <div class="sheet-body">${picker}<p class="empty" id="picker-empty" hidden>No programs match.</p></div>
+  <div class="sheet-body">${picker}<p class="empty" id="picker-empty" role="status" hidden>No programs match.</p></div>
 </div>
 <div class="sheet" id="paste" role="dialog" aria-modal="true" aria-labelledby="paste-title" hidden>
   <div class="sheet-head"><h2 id="paste-title">Paste a list</h2><button type="button" class="link-button strong" data-close>Done</button></div>
@@ -950,11 +995,11 @@ ${searchDataScript(programs)}
   <p id="paste-result" aria-live="polite"></p>
 </div>`;
   return page({
-    title: `${SITE_NAME} · Report`,
-    description: "See the protocols for every program in a progress report on one page.",
+    title: `${SITE_NAME} · Program Sets`,
+    description: "Put several ABA programs together and read, share or print all their protocols from one page.",
     tab: "report",
     path: "report.html",
-    largeTitle: "Report",
+    largeTitle: "Program Sets",
     body,
   });
 }
@@ -1005,6 +1050,7 @@ function programPage(p) {
   <div class="card aside-card aside-actions">
     <button type="button" class="link-button" data-print="regular">${ICON.share}<span>Print regular protocol</span></button>
     <button type="button" class="link-button" data-print="simplified">${ICON.list}<span>Print simplified protocol</span></button>
+    <button type="button" class="link-button" data-print="handout">${ICON.list}<span>Print short handout</span></button>
     <button type="button" class="link-button" data-copy="${esc(attributionText(p))}" data-copy-label="Copy attribution">${ICON.copy}<span>Copy attribution</span></button>
     <a href="${base}about.html#display-settings">${ICON.info}Display settings</a>
     ${editLink}
@@ -1018,11 +1064,14 @@ function programPage(p) {
   <h1>${esc(p.title)}</h1>
   <p class="meta">${esc(metaLine(p))}</p>
   ${tags}
-  <p class="badges">${reviewBadge(p)}<span class="version">v${esc(p.version)}</span>${studies(p)}</p>
-  ${reviewExplanation(p, base)}
+  <p class="badges">${reviewBadge(p)}<span class="version">v${esc(p.version)}</span></p>
+  <p class="disclaimer">${ICON.shield}<span>${esc(p.disclaimer)}</span></p>
   ${draftBanner}
   <p class="summary">${inline(p.summary)}</p>
-  <p class="disclaimer">${ICON.shield}<span>${esc(p.disclaimer)}</span></p>
+  <details class="review-details"><summary>Review and research details</summary>
+  ${reviewExplanation(p, base)}
+  <p>${studies(p)}</p>
+  </details>
 </header>
 
 <div class="segmented" role="tablist" aria-label="Section">
@@ -1032,6 +1081,7 @@ function programPage(p) {
 </div>
 
 <div id="protocol" role="tabpanel" aria-labelledby="tab-protocol" class="panel${p.simplifiedProtocol ? " version-regular" : ""}">
+${jumpLinks("protocol", JUMP_PROTOCOL, sectionTitles)}
 ${protocol}
 ${reviewed}
 </div>
@@ -1039,8 +1089,10 @@ ${reviewed}
 <div id="simplified" role="tabpanel" aria-labelledby="tab-simplified" class="panel${p.simplifiedProtocol ? "" : " no-simplified"}">
 <h2 class="print-only">Simplified protocol</h2>
 ${p.simplifiedProtocol ? "" : `<p class="draft-banner print-simplified-only">No simplified version of this program yet. The regular protocol is shown.</p>`}
+${jumpLinks("simplified", JUMP_SIMPLIFIED, simplifiedTitles)}
+${p.simplifiedProtocol ? handoutTop(p) : ""}
 ${simplified}
-${p.simplifiedProtocol ? reviewed : ""}
+${p.simplifiedProtocol ? reviewed + handoutFoot(p) : ""}
 </div>
 
 <div id="sources" role="tabpanel" aria-labelledby="tab-sources" class="panel">
@@ -1085,8 +1137,8 @@ function privacyPage() {
 <h2 class="group-header">Privacy</h2>
 <div class="grouped-card">${bulletList([
     "**No accounts and no cookies.** This site never asks for your name or email address, and it sets no cookies.",
-    "**Your saved programs stay on your device.** Saved programs, your report list and the display settings (\"Show assessment tags\", \"Compact program list\") are kept in this browser's local storage. They are never sent to us. Clearing this site's data in your browser removes them. Anyone else who uses this browser can see them.",
-    "**Pasted lists.** Text you paste into Report's \"Paste a list\" is read in your browser and discarded; only the program names you confirm are kept, in this browser. A shared Report link contains program names only, and it always opens the current version of each program, not a fixed copy.",
+    "**Your saved programs stay on your device.** Saved programs, your program set and the display settings (\"Show assessment tags\", \"Compact program list\", and whether you last opened Protocol or Simplified) are kept in this browser's local storage. They are never sent to us. Clearing this site's data in your browser removes them. Anyone else who uses this browser can see them.",
+    "**Pasted lists.** Text you paste into \"Paste a list\" on the Program Sets page is read in your browser and discarded; only the program names you confirm are kept, in this browser. A shared Program Sets link contains program names only, and it always opens the current version of each program, not a fixed copy.",
     ...(ANALYTICS_SRC
       ? ["**Visit counts.** We count visits with Vercel Web Analytics, which uses no cookies. It records the page, the site you came from, your country or region, and your browser, operating system and device type, and only as totals. It does not identify you or follow you to other websites."]
       : []),
@@ -1099,7 +1151,7 @@ function privacyPage() {
 <h2 class="group-header">The iPhone and iPad app</h2>
 <div class="grouped-card">${bulletList([
     "**The app collects no personal information.** It has no accounts, no ads, no analytics and no tracking.",
-    "**What stays on your device.** Your saved programs, your report list and your display settings are stored by the app on your device only and are never sent to us. If you back up your device, they are part of that backup. Deleting the app removes them from the device. Text you paste into \"Paste a list\" is not stored.",
+    "**What stays on your device.** Your saved programs, your program set and your display settings are stored by the app on your device only and are never sent to us. If you back up your device, they are part of that backup. Deleting the app removes them from the device. Text you paste into \"Paste a list\" is not stored.",
     "**Program updates.** When it opens, the app downloads the current program list from this website. The request says nothing about you or how you use the app; Vercel handles it like any visit to this site (see Hosting above).",
     "**PDFs and sharing.** Protocols are turned into PDFs on your device and go only where you send them.",
     "**Email and links.** If you email us or open a link from the app, the points above about email, GitHub and links to studies apply.",
@@ -1140,8 +1192,8 @@ function supportPage() {
 <h2 class="group-header">Common questions</h2>
 <div class="grouped-card">${bulletList([
     "**Does the app need an internet connection?** No. The programs are stored on your device. When you're online, the app checks for new and updated programs.",
-    "**Where are my saved programs and report list?** On your device only. We never receive them.",
-    "**Can I print a protocol?** Yes. Open a program or your report, tap the share button, then print or save the PDF.",
+    "**Where are my saved programs and program set?** On your device only. We never receive them.",
+    "**Can I print a protocol?** Yes. Open a program or your program set, tap the share button, then print or save the PDF.",
     "**Who writes the programs?** Each protocol is an original summary of published research, reviewed by a BCBA before it is published. See [How programs are made](how-programs-are-made.html).",
   ])}</div>
 <p class="group-footer">Run every program under the supervision of a BCBA. The app is an educational reference, not medical advice. See <a href="privacy.html">Privacy and terms</a>.</p>`;
@@ -1378,6 +1430,7 @@ function contributePage() {
 
 const REVIEWERS = loadPublicReviewers();
 const SEARCH_TERMS = loadSearchTerms(ROOT, null).terms;
+const IN_DEVELOPMENT_PROGRAMS = loadInDevelopment({ includeDrafts: INCLUDE_DRAFTS, includeBacklog: INCLUDE_BACKLOG });
 const programs = loadPrograms({ includeDrafts: INCLUDE_DRAFTS, includeBacklog: INCLUDE_BACKLOG, withFile: true, markPendingDefaults: true });
 // Published programs only, so a name is linked only when its page exists.
 const MENTIONS = mentionIndex(programs);
@@ -1406,7 +1459,7 @@ writeFileSync(join(OUT, "license-code.html"), licensePage("LICENSE", "Code licen
 for (const p of programs) writeFileSync(join(OUT, "programs", `${p.slug}.html`), programPage(p));
 writeFileSync(
   join(OUT, "programs.json"),
-  JSON.stringify({ formatVersion: 1, contentVersion, reviewers: REVIEWERS, library: libraryIndexBlock(ROOT, LIBRARY), searchTerms: searchData(programs, SEARCH_TERMS).terms, programs: indexPrograms }, null, 2) + "\n"
+  JSON.stringify({ formatVersion: 1, contentVersion, reviewers: REVIEWERS, library: libraryIndexBlock(ROOT, LIBRARY), searchTerms: searchData(programs, SEARCH_TERMS, IN_DEVELOPMENT_PROGRAMS).terms, programs: indexPrograms }, null, 2) + "\n"
 );
 writeFileSync(
   join(OUT, "404.html"),

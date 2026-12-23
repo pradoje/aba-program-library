@@ -111,6 +111,29 @@ final class SimplifiedProtocolTests: XCTestCase {
         XCTAssertEqual(p.pdfFileName(.regular), "p1-protocol.pdf")
     }
 
+    func testHandoutKeepsSafetyVersionAndSourcesLinkWithoutTheSourceList() {
+        var p = TestData.program()
+        p.simplifiedProtocol = Self.sample + "\n\n### When to stop and tell your BCBA\n- Stop if they say no."
+        p.whenNotToUse = "- The learner is unwell."
+        let html = ProtocolDocument.html(for: p, exportDate: Date(), version: .handout)
+        for needle in ["When not to use this", "The learner is unwell.", "<h2>Steps</h2>", "When to stop and tell your BCBA", "Stop if they say no.",
+                       "Run under the supervision of a BCBA.", "Version 0.1", "BCBA review pending", "programs/p1.html#sources", "CC BY 4.0"] {
+            XCTAssertTrue(html.contains(needle), "missing \(needle)")
+        }
+        XCTAssertFalse(html.contains("McGee"), "no source list")
+        XCTAssertEqual(p.pdfFileName(.handout), "p1-handout.pdf")
+        let none = ProtocolDocument.html(for: TestData.program(), exportDate: Date(), version: .handout)
+        XCTAssertTrue(none.contains("No simplified version of this program yet"))
+    }
+
+    func testResearchNoteIsSplitFromTheGoal() {
+        var p = TestData.program()
+        XCTAssertNil(p.goalParts.researchNote)
+        p.goal = "Goal.\n\n**How this fits the research.** Examples, not proof."
+        XCTAssertEqual(p.goalParts.goal, "Goal.")
+        XCTAssertEqual(p.goalParts.researchNote, "Examples, not proof.")
+    }
+
     func testSimplifiedFallsBackToRegular() {
         let p = TestData.program()
         let html = ProtocolDocument.html(for: p, exportDate: Date(), version: .simplified)

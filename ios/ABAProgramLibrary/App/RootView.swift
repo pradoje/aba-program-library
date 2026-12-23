@@ -11,7 +11,7 @@ enum AppSection: String, CaseIterable, Identifiable {
         case .search: "Search"
         case .browse: "Browse"
         case .saved: "Saved"
-        case .report: "Report"
+        case .report: "Program Sets"
         case .about: "About"
         }
     }

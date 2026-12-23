@@ -1,6 +1,6 @@
 ---
 id: prog-parking-lots-and-streets-001
-title: Parking lots and streets
+title: Parking Lots and Streets
 slug: parking-lots-and-streets
 domain: Daily Living
 subsection: Safety

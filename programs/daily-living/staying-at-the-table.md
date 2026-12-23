@@ -1,6 +1,6 @@
 ---
 id: prog-staying-at-the-table-001
-title: Staying at the table
+title: Staying at the Table
 slug: staying-at-the-table
 domain: Daily Living
 subsection: Mealtime

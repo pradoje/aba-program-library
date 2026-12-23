@@ -1,6 +1,6 @@
 ---
 id: prog-stores-and-restaurants-001
-title: Stores and restaurants
+title: Stores and Restaurants
 slug: stores-and-restaurants
 domain: Daily Living
 subsection: Out in the community

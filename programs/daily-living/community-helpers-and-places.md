@@ -1,6 +1,6 @@
 ---
 id: prog-community-helpers-and-places-001
-title: Community helpers and places
+title: Community Helpers and Places
 slug: community-helpers-and-places
 domain: Daily Living
 subsection: Out in the community

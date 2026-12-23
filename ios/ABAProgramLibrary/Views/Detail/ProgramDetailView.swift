@@ -11,8 +11,14 @@ struct ProgramDetailView: View {
         var id: String { rawValue }
     }
 
-    @State private var tab: Tab = .protocolSteps
+    @State private var tab: Tab
     @State private var showingPDF = false
+
+    /// Opens on the version last chosen, Protocol or Simplified.
+    init(program: Program) {
+        self.program = program
+        _tab = State(initialValue: UserDefaults.standard.bool(forKey: SettingsKey.opensSimplified) ? .simplified : .protocolSteps)
+    }
 
     var body: some View {
         ScrollView {
@@ -23,6 +29,9 @@ struct ProgramDetailView: View {
                     ForEach(Tab.allCases) { Text($0.rawValue).tag($0) }
                 }
                 .pickerStyle(.segmented)
+                .onChange(of: tab) { _, new in
+                    if new != .sources { UserDefaults.standard.set(new == .simplified, forKey: SettingsKey.opensSimplified) }
+                }
 
                 switch tab {
                 case .protocolSteps: ProtocolView(program: program)
@@ -45,7 +54,7 @@ struct ProgramDetailView: View {
                     Image(systemName: "square.and.arrow.up")
                 }
                 .accessibilityLabel("Export protocol as PDF")
-                .accessibilityHint("Choose the regular or simplified protocol")
+                .accessibilityHint("Choose the regular protocol, the simplified protocol or a short handout")
                 ReportToggleButton(program: program)
                 BookmarkButton(program: program)
             }
@@ -76,17 +85,7 @@ struct ProgramHeader: View {
             FlowLayout(spacing: 10) {
                 ReviewBadge(program: program)
                 Text("v\(program.version)").font(.caption).foregroundStyle(.secondary)
-                StudiesLabel(program: program)
             }
-
-            VStack(alignment: .leading, spacing: 4) {
-                Text(program.reviewExplanation).foregroundStyle(.secondary)
-                Link("How review works", destination: LibrarySettings.page("how-programs-are-made.html"))
-            }
-            .font(.footnote)
-
-            MarkdownText(program.summary)
-                .font(.body)
 
             Label(program.disclaimer, systemImage: "exclamationmark.shield.fill")
                 .font(.subheadline.weight(.semibold))
@@ -100,6 +99,20 @@ struct ProgramHeader: View {
                     .font(.footnote)
                     .foregroundStyle(.secondary)
             }
+
+            MarkdownText(program.summary)
+                .font(.body)
+
+            DisclosureGroup("Review and research details") {
+                VStack(alignment: .leading, spacing: 6) {
+                    Text(program.reviewExplanation).foregroundStyle(.secondary)
+                    Link("How review works", destination: LibrarySettings.page("how-programs-are-made.html"))
+                    StudiesLabel(program: program)
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .padding(.top, 6)
+            }
+            .font(.footnote)
         }
     }
 }

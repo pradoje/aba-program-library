@@ -34,7 +34,13 @@ test("--include-drafts: launch programs in any status, never backlog", () => {
   assert.equal(run(root, "build-site.js", ["--include-drafts", "--out", "site"]).code, 0);
   assert.deepEqual(slugsIn(root, "site"), ["greetings", "sharing"]);
   const index = readFileSync(join(root, "site/index.html"), "utf8");
-  assert.doesNotMatch(index, /handwashing|data-slug="matching"/);
+  // Search knows unpublished programs by title only (to say "in development"): no card, link or slug.
+  const [, data] = index.match(/<script type="application\/json" id="search-data">([\s\S]*?)<\/script>/);
+  assert.doesNotMatch(index.replace(data, ""), /handwashing|data-slug="matching"/);
+  const search = JSON.parse(data);
+  assert.deepEqual(search.programs.map((p) => p.slug).sort(), ["greetings", "sharing"]);
+  for (const t of search.terms) assert.ok(![...t.programs, ...t.related].some((s) => s === "handwashing" || s === "matching"));
+  assert.ok(search.terms.some((t) => t.development.includes("Matching (Identical, then Similar Items)")));
   assert.match(index, /2 programs/);
   const browse = readFileSync(join(root, "site/browse.html"), "utf8");
   assert.doesNotMatch(browse, /programs\/handwashing\.html|programs\/matching\.html/);

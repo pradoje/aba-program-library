@@ -26,4 +26,6 @@ enum AppConfig {
 enum SettingsKey {
     static let showAssessmentTags = "showAssessmentTags"
     static let compactList = "compactList"
+    /// True when the user last chose Simplified on a program page.
+    static let opensSimplified = "opensSimplified"
 }

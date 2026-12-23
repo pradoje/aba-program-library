@@ -1,6 +1,6 @@
 ---
 id: prog-speech-generating-device-001
-title: Speech-generating device
+title: Speech-Generating Device
 slug: speech-generating-device
 domain: Language
 subsection: Picture & device communication

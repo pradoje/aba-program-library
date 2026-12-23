@@ -1,5 +1,5 @@
 // Evidence details per source: required for launch programs, shown on the site and summed on
-// the card line, with a study-design filter. No grade or score anywhere.
+// the card line. No grade or score anywhere.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
@@ -53,16 +53,14 @@ test("approve refuses while evidence details are unconfirmed", () => {
   assert.match(r.out, /unconfirmed/);
 });
 
-test("the site shows evidence per source, the card line and a design filter", () => {
+test("the site shows evidence per source, and the summary line", () => {
   const root = makeFixture(["greetings", "toothbrushing"]);
   assert.equal(run(root, "build-site.js", ["--include-drafts", "--out", "site"]).code, 0);
   const page = readFileSync(join(root, "site/programs/greetings.html"), "utf8");
   assert.match(page, /<strong>Evidence:<\/strong> Single-case experimental design · 4 participants · 10–13 years · severe intellectual disability/);
   assert.match(page, /2 single-case studies \(7 participants\) · 1 systematic review/);
   const index = readFileSync(join(root, "site/index.html"), "utf8");
-  assert.match(index, /<select id="design"/);
-  assert.match(index, /<option value="randomized trial">Randomized trial<\/option>/);
-  assert.match(index, /data-slug="toothbrushing"[^>]*data-designs="[^"]*randomized trial/);
+  assert.match(index, /randomized trial/);
   for (const f of ["index.html", "programs/greetings.html", "programs/toothbrushing.html"]) {
     assert.doesNotMatch(readFileSync(join(root, "site", f), "utf8"), /evidence grade|strength (score|rating)|★|☆/i, f);
   }

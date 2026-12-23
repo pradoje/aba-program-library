@@ -3,7 +3,7 @@
 // December 19, 2026 public review. Pasted lines here are synthetic.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { loadPrograms, ROOT } from "../scripts/lib/programs.js";
+import { loadPrograms, loadInDevelopment, ROOT } from "../scripts/lib/programs.js";
 import { loadSearchLib, loadSearchTerms, searchData } from "../scripts/lib/search.js";
 
 // The library runs in its own context, so plain copies are compared, not its arrays.
@@ -13,7 +13,7 @@ const S = { ...lib, tokens: (s) => plain(lib.tokens(s)) };
 const programs = loadPrograms({ includeDrafts: true });
 const slugs = new Set(programs.map((p) => p.slug));
 const { terms, errors } = loadSearchTerms(ROOT, null);
-const index = S.buildIndex(searchData(programs, terms));
+const index = S.buildIndex(searchData(programs, terms, loadInDevelopment()));
 const top = (q) => S.search(index, q).matches[0]?.slug;
 const all = (q) => { const r = S.search(index, q); return [...r.matches.map((m) => m.slug), ...r.related]; };
 
@@ -80,8 +80,97 @@ test("paste a list: bullets, numbers, blanks, planned topics and unknown lines",
   assert.equal(S.matchLine(index, "- brushing-teeth.").slug, "toothbrushing");
   assert.equal(S.matchLine(index, "a) Greetings").slug, "greetings");
   assert.equal(S.matchLine(index, "   ").status, "empty");
-  assert.equal(S.matchLine(index, "Toileting").status, "planned");
+  assert.equal(S.matchLine(index, "Toileting").status, "development");
+  assert.equal(S.matchLine(index, "Math").status, "planned");
   assert.equal(S.matchLine(index, "Client JD goal 3 baseline 20%").status, "none");
   // A former title still finds a renamed program.
   assert.equal(S.matchLine(index, "Using Toys the Right Way").slug, "using-toys-the-right-way");
+});
+
+// ---------- Outside review, December 23, 2026 (Phase 2) ----------
+
+const inDevelopment = loadInDevelopment();
+const titles = (r) => plain(r.development);
+
+test("everyday names of programs in development say so, and never list them as available", () => {
+  const shown = new Set(index.programs.map((p) => p.slug));
+  for (const [q, title] of [
+    ["emotions", "Emotions"], ["feelings", "Emotions"], ["transitions", "Transitions and Changes"],
+    ["accepting no", 'Accepting "No" and Waiting (Delay and Denial Tolerance)'],
+    ["tolerance", 'Accepting "No" and Waiting (Delay and Denial Tolerance)'],
+    ["denied access", 'Accepting "No" and Waiting (Delay and Denial Tolerance)'],
+    ["shoe tying", "Fasteners"], ["haircut", "Haircuts, Nails and Doctor Visits"], ["picky eating", "Trying New Foods"],
+  ]) {
+    const r = S.search(index, q);
+    assert.ok(titles(r).includes(title), `${q}: ${titles(r)}`);
+    for (const m of [...r.matches.map((x) => x.slug), ...r.related]) assert.ok(shown.has(m), `${q} lists unpublished ${m}`);
+  }
+});
+
+test("every program in development is found by its own title, as in development only", () => {
+  assert.ok(inDevelopment.length > 0);
+  for (const p of inDevelopment) {
+    const r = S.search(index, p.title);
+    assert.ok(titles(r).includes(p.title), p.title);
+    assert.ok(!r.matches.some((m) => m.slug === p.slug), p.title);
+    assert.notEqual(S.matchLine(index, p.title).slug, p.slug, p.title);
+  }
+});
+
+test("an unfinished word finds a program in development when nothing published matches", () => {
+  assert.deepEqual(titles(S.search(index, "emot")), ["Emotions"]);
+});
+
+test("method abbreviations: DTT explains itself, MFI finds asking questions", () => {
+  const dtt = S.search(index, "DTT");
+  assert.ok(dtt.related.length > 0);
+  assert.match(dtt.note, /way of teaching/);
+  assert.equal(top("MFI"), "asking-questions");
+  assert.equal(top("mands for information"), "asking-questions");
+});
+
+test("small typos are corrected, and the search says what it looked for", () => {
+  for (const [q, slug, corrected] of [["toothbrsh", "toothbrushing", "toothbrushing"], ["handwahsing", "handwashing", "handwashing"], ["macthing", "matching", "matching"], ["asking for hlep", "asking-for-help", null]]) {
+    const r = S.search(index, q);
+    if (corrected === null) { assert.equal(r.corrected, "", "words under 5 letters are not guessed"); continue; }
+    assert.equal(r.matches[0]?.slug, slug, q);
+    assert.equal(r.corrected, corrected, q);
+  }
+  assert.deepEqual(titles(S.search(index, "emotoins")), ["Emotions"]);
+  assert.equal(S.search(index, "toothbrushing").corrected, "", "a real match is never replaced");
+  const nothing = S.search(index, "xylophone quartet");
+  assert.equal(nothing.matches.length + nothing.related.length + nothing.development.length, 0);
+  assert.equal(nothing.corrected, "");
+});
+
+test("paste a list: weaker matches and typos are suggested, never added", () => {
+  const help = S.matchLine(index, "Mand for help");
+  assert.equal(help.status, "suggest");
+  assert.equal(help.slugs[0], "asking-for-help");
+  assert.equal(S.matchLine(index, "biting").status, "none", "a word that is only somewhere in a program's text is no suggestion");
+  const typo = S.matchLine(index, "Toothbrsh");
+  assert.equal(typo.status, "suggest");
+  assert.deepEqual(plain(typo.slugs), ["toothbrushing"]);
+});
+
+test("paste a list: a program in development is named, not offered", () => {
+  const r = S.matchLine(index, "Shoe tying");
+  assert.equal(r.status, "development");
+  assert.deepEqual(plain(r.development), ["Fasteners"]);
+  const mixed = S.matchLine(index, "Feelings");
+  assert.equal(mixed.status, "suggest");
+  assert.deepEqual(plain(mixed.slugs), ["telling-how-they-feel"]);
+  assert.deepEqual(plain(mixed.development), ["Emotions"]);
+});
+
+test("a term flips from in development to available when its program is published", () => {
+  const terms = [{ terms: ["feelings"], programs: ["emotions"], related: [], note: "", planned: "Feelings" }];
+  const p = { slug: "emotions", title: "Emotions", summary: "", domain: "", subsection: "", skillType: [], targets: [] };
+  const before = S.buildIndex(searchData([], terms, [p]));
+  assert.deepEqual(plain(S.search(before, "feelings").development), ["Emotions"]);
+  assert.equal(S.search(before, "feelings").planned, "Feelings");
+  const after = S.buildIndex(searchData([p], terms, []));
+  assert.equal(S.search(after, "feelings").matches[0].slug, "emotions");
+  assert.equal(S.search(after, "feelings").planned, "");
+  assert.deepEqual(plain(S.search(after, "feelings").development), []);
 });

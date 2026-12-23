@@ -1,6 +1,6 @@
 ---
 id: prog-copying-peers-001
-title: Copying peers
+title: Copying Peers
 slug: copying-peers
 domain: Social
 subsection: Playing with others
