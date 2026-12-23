@@ -128,8 +128,8 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-19
-reviewedContentHash: "0af7aa1128626256"
+reviewedDate: 2026-12-22
+reviewedContentHash: "dbbc764c6a6e69ea"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
@@ -139,7 +139,11 @@ reviewHistory:
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-19"
   note: "Covers version 0.2 only. Version 0.3 applies accepted proposals from the December 19, 2026 review packet (following-a-schedule-summary)."
-version: "0.3"
+- version: "0.3"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-19"
+  note: "Covers version 0.3 only. Version 0.4 adds what happens after teaching stops (essential-care follow-up to the new assent wording)."
+version: "0.4"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -187,6 +191,7 @@ The learner will use a picture or device schedule to complete a daily routine of
 
 {{default:assent-core}}
 - Asking for help or a break is always allowed and is not an error (see Error correction).
+- Ending the teaching activity does not take the schedule away. The learner keeps their schedule, and an adult helps them move to the next activity with whatever support they accept.
 
 ## Reinforcement
 
@@ -238,6 +243,7 @@ The learner uses a picture schedule (or a tablet or watch) to do a routine, like
 
 {{default:stop-core-simplified}}
 - Asking for help or a break is always OK.
+- Stopping teaching doesn't mean taking the schedule away. Help them get to the next thing.
 - Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards

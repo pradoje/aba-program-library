@@ -116,8 +116,8 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-19
-reviewedContentHash: "d47560871d5fd1a0"
+reviewedDate: 2026-12-22
+reviewedContentHash: "03550fb89d44a8fc"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
@@ -127,7 +127,11 @@ reviewHistory:
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-19"
   note: "Covers version 0.2 only. Version 0.3 applies accepted proposals from the December 19, 2026 review packet (handwashing-task-analysis-mapping)."
-version: "0.3"
+- version: "0.3"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-19"
+  note: "Covers version 0.3 only. Version 0.4 adds what happens after teaching stops (essential-care follow-up to the new assent wording)."
+version: "0.4"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -179,6 +183,7 @@ Griffen et al. (2024) found least-to-most worked for only one of four children a
 {{default:assent-core}}
 - Check the water temperature before each run. If the water is too hot or cold, or the soap stings, stop and fix it before going on.
 - Physical guidance only if the learner accepts touch; otherwise model on your own hands (see Prompting strategy).
+- Ending the teaching activity does not end hygiene. When hands must be cleaned (before eating, after the toilet), an adult helps the quickest comfortable way, such as washing the learner's hands if they accept it or using a wipe, with no teaching or prompts.
 
 ## Reinforcement
 
@@ -236,6 +241,7 @@ For the 20 seconds, use the cue your BCBA picked that the learner likes: countin
 
 {{default:stop-core-simplified}}
 - Check the water temperature first. Stop if the water or soap bothers them.
+- If they say no and hands must be clean (before eating, after the toilet), help them wash or use a wipe, with no teaching.
 - Tell your BCBA the same day if they often say no to this program or get upset.
 
 ### Rewards
