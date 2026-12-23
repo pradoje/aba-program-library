@@ -21,36 +21,30 @@ assessmentTags:
 - tool: Vineland-3
   domain: Communication
   subdomain: Receptive
-summary: Teaches the learner to understand and use pronoun pairs that switch depending on who is talking (my/your, mine/yours, I/you, me/you), first as a listener and then as a speaker, one pair at a time.
+summary: "Teaches the learner to follow and say pronouns that switch depending on who is talking (my/your, mine/yours, I/you, me/you), one pair at a time."
 disclaimer: Run under the supervision of a BCBA.
 prerequisites:
-- Attends to the instructor and materials for short teaching trials
-- Follows one-step directions involving body parts and objects ("Touch nose," "Give me the cup")
-- Listener identification and tacts of the body parts, objects and actions used as carriers
-- Imitates two- to three-word phrases (echoic) ⚑
-- Speaks in sentences of about four words or more and has a large tact repertoire (the learner in Morgenstern et al., 2019 also followed multistep directions and had mastered at least one hard discrimination, such as b vs. d) ⚑
-- Reads short phrases, if written (textual) prompts will be used for speaker trials, as in Morgenstern et al. (2019) ⚑
-- "For I/you with actions: tacts common actions (jumping, clapping, eating) ⚑"
-- Tolerates the instructor sitting close and touching shared materials
+- "Attends to the instructor and materials for short teaching trials"
+- "Follows one-step directions with body parts and objects"
+- "Names the body parts and objects used"
+- "Speaks in sentences of about four words or more (as the learner in Morgenstern et al., 2019, did)"
+- "Reads short phrases, if written prompts will be used"
+- "Is comfortable with the instructor sitting close and touching shared materials"
 materials:
-- Objects that clearly belong to the learner and others that belong to the instructor (e.g., the learner's backpack and tablet, the instructor's coat and watch), with a second set for generalization
-- Pairs of matching picture cards (two of each), for I/you
-- Picture cards and removable tape to stick one card on each person's shirt, for me/you
-- Cards with the learner's correct answers written out (e.g., "The ___ is mine"), if textual prompts are used ⚑
-- Body parts (no materials needed) for early my/your trials
-- Photos or short videos of the learner and others doing actions (for later I/you and he/she extensions)
-- Data sheet (trial-by-trial and probe), pen or app
-- Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner. Draft suggestion pending review, from Morgenstern et al. (2019): 100% independent correct across 3 consecutive 12-trial sessions (6 listener and 6 speaker trials mixed) for a pair, then a generalization probe with new materials, a different adult and a different room before moving on."
+- "Objects that clearly belong to the learner and to the instructor, with a second set for checking new items"
+- "Pairs of matching picture cards, for I/you"
+- "Removable tape and picture cards for shirts, for me/you"
+- "Cards with the learner's correct answers written out, or a second adult to prompt"
+- "Preferred items chosen by a recent preference assessment"
+- "Data sheet with columns for who is talking and who owns the item, pen or app"
+masteryCriteria: "Set by the supervising BCBA for each learner. All 12 trials independent and correct (6 listener and 6 speaker, mixed) for 3 sessions in a row for a pair, then a check with new materials, a different adult and a different room (Morgenstern et al., 2019)."
 targets:
-- my / your
-- mine / yours
-- I / you
-- me / you
-- he / she (extension) ⚑
-- his / her (extension) ⚑
-- we / they (extension) ⚑
-- myself / yourself (extension) ⚑
+- "mine / yours"
+- "I / you"
+- "me / you"
+- "my / your"
+- "he / she / they (later, see step 10)"
+- "What do I see? / What do you see? (later, see step 11)"
 sources:
 - authors: Morgenstern, B. D., Causin, K. G., & Weinlein, J. L.
   year: 2019
@@ -62,6 +56,11 @@ sources:
   doi: 10.1002/bin.1685
   url: "https://doi.org/10.1002/bin.1685"
   role: Primary study
+  design: single-case experimental design
+  participants: 1
+  ages: "16 years"
+  population: "autism"
+  evidenceNote: "Multiple-probe design across four pronoun pairs."
   summary: "A 16-year-old with autism learned four pronoun pairs (mine/yours, I/you, me/you, my/your). Listener and speaker trials were mixed in each 12-trial session. She started with two fully prompted sessions, then moved to a 3-s prompt delay. Speaker prompts were written answers, so she never heard the wrong pronoun. Each pair reached 100% over 3 sessions and carried over to new materials, a new adult and a new room. The authors note it is one step toward everyday use, not a full curriculum."
 - authors: Hegde, M. N., & Gierut, J.
   year: 1979
@@ -74,7 +73,47 @@ sources:
   pmid: "422745"
   url: "https://pubmed.ncbi.nlm.nih.gov/422745/"
   role: Primary study
+  design: single-case experimental design
+  participants: 1
+  ages: "preschool age (exact age not confirmed)"
+  population: "language delay"
+  evidenceNote: "Multiple-baseline design across three pronouns and one verb form. Summary and evidence details from the published abstract; the full text was not read."
   summary: "A child with a language delay was taught three pronouns and the verb \"are\" one at a time with modeling and reinforcement; trained responses generalized to untrained stimuli. The abstract does not list which pronouns were taught."
+- authors: "Belisle, J., Dixon, M. R., Stanley, C. R., Munoz, B., & Daar, J. H."
+  year: 2016
+  title: "Teaching foundational perspective-taking skills to children with autism using the PEAK-T curriculum: Single-reversal \"I-You\" deictic frames"
+  journal: "Journal of Applied Behavior Analysis"
+  volume: "49"
+  issue: "4"
+  pages: 965–969
+  doi: 10.1002/jaba.324
+  pmid: "27279459"
+  url: "https://pubmed.ncbi.nlm.nih.gov/27279459/"
+  role: Primary study
+  design: single-case experimental design
+  participants: 3
+  ages: "12 to 18 years"
+  population: "autism"
+  evidenceNote: "Multiple-baseline design across participants with multiple probes. One author receives royalties from the curriculum used."
+  summary: "Three boys with autism who could already answer simple \"I\" and \"you\" questions were taught a switched one: \"If I were you and you were me, what would you see?\" All three learned it and answered it with new cards. Two could then also answer \"What would I see?\" without teaching. The third needed both questions taught together."
+- authors: "Chastain, A. N., & Dixon, M. R."
+  year: 2025
+  title: "Development of a generalized deictic framing repertoire in an autistic child"
+  journal: "Behavior Analysis in Practice"
+  volume: "18"
+  issue: "1"
+  pages: 253–259
+  doi: 10.1007/s40617-024-01017-w
+  pmid: "40092336"
+  pmcid: PMC11904039
+  url: "https://pubmed.ncbi.nlm.nih.gov/40092336/"
+  role: Primary study
+  design: single-case experimental design
+  participants: 1
+  ages: "8 years"
+  population: "autism"
+  evidenceNote: "Multiple-baseline design across three skills. The authors report small royalties from the curriculum used (second author)."
+  summary: "An 8-year-old autistic boy could already answer \"What do I see?\" and \"What do you see?\" with a two-sided card. He was then taught switched questions (\"If I were you and you were me, who would I be?\"), along with here/there and now/then. He learned what was taught, but the switched \"I\" and \"you\" answers did not carry over to new tasks by themselves."
 - authors: Finnegan, E. G., Asaro-Saddler, K., & Zajic, M. C.
   year: 2021
   title: "Production and comprehension of pronouns in individuals with autism: A meta-analysis and systematic review"
@@ -86,11 +125,34 @@ sources:
   pmid: "32838535"
   url: "https://pubmed.ncbi.nlm.nih.gov/32838535/"
   role: Review
+  design: systematic review or meta-analysis
+  participants: not applicable
+  ages: "not applicable"
+  population: "20 studies of how people with autism understand and use pronouns"
+  evidenceNote: "Summary and evidence details from the published abstract; the full text was not read."
   summary: Across 20 studies, autistic and typically developing groups differed in overall pronoun use but not significantly in personal or possessive pronouns; skills varied widely, so assessment should consider each person's language level and first language.
-release: backlog
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+- authors: Grow, L., & LeBlanc, L.
+  year: 2013
+  title: "Teaching receptive language skills: Recommendations for instructors"
+  journal: Behavior Analysis in Practice
+  volume: "6"
+  issue: "1"
+  pages: 56–75
+  doi: 10.1007/BF03391791
+  pmid: "25729507"
+  pmcid: PMC3680153
+  url: "https://pubmed.ncbi.nlm.nih.gov/25729507/"
+  role: Review
+  design: narrative review
+  participants: "not applicable"
+  ages: "not applicable"
+  population: "practice recommendations for teaching listener skills"
+  summary: A practice paper that draws on the research to give five recommendations for teaching listener skills. Make sure the learner is attending to the instruction and the materials. Remove accidental cues such as glances, hand position and voice tone. Teach several targets mixed together from the start (not one at a time), use short instructions, rotate positions evenly, and pick wrong choices that differ in the key feature. Choose a prompt that can be faded, and give better rewards for unprompted answers. Finally, check for and fix faulty stimulus control (such as position bias or answering before the instruction ends).
+release: launch
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-22
+reviewedContentHash: "b6c21df0781d715a"
 version: "0.1"
 ---
 
@@ -98,118 +160,121 @@ version: "0.1"
 
 ## Goal
 
-The learner will (a) respond correctly as a listener to instructions with first- and second-person pronouns (e.g., "Touch **your** ear" vs. "Touch **my** ear") and (b) use the correct pronoun as a speaker to say who owns or has something (e.g., "The backpack is **mine**", "**You** get the fish"). This should hold across new people, materials and settings. ⚑ The supervising BCBA sets which pairs to include and the response form (word, phrase or sentence).
+The learner will follow directions with pronouns that switch with the speaker ("Touch **your** ear", "Touch **my** ear") and use the right pronoun to say who has or owns something ("The backpack is **mine**", "**You** get the fish"), with new people, materials and places. The supervising BCBA chooses the pairs and the answer form (a word, a phrase or a sentence).
+
+**How this fits the research.** Teaching pronouns in pairs, both by following and by saying, is common practice in ABA language programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 4 small single-case studies with 6 participants in total (5 with autism, 1 with a language delay). Only one of them, with a single 16-year-old, taught these pairs the way this protocol does (Morgenstern et al., 2019). Two others taught "I" and "you" through perspective questions. A review of 20 studies describes how people with autism understand and use pronouns (Finnegan et al., 2021), but we found no review of ways to teach them.
+
+## When not to use this
+
+- The learner does not yet follow one-step directions or name the objects and body parts used (start with Following One-Step Directions, Naming Objects and Pictures, or Naming Body Parts).
+- The learner communicates in single words. The learner in the main study already spoke in sentences of about four words or more.
 
 ## Teaching procedure
 
-1. **Pick the first pair.** Teach one pair at a time. Morgenstern et al. (2019) taught *mine/yours*, *I/you*, *me/you* and *my/your*, starting each new pair while the others stayed in baseline. They taught them in that order, from the pair their learner knew best before teaching (*mine/yours*) to the one she knew least (*my/your*). Read from the study's graph, each pair reached mastery within about 4 to 12 sessions after the 2 errorless sessions, and the later pairs went faster. Scores on the later pairs crept up while earlier pairs were taught, which suggests some carry-over. A quick baseline helps choose where to start, and starting with the strongest pair is a reasonable default ⚑.
-2. **Set up each pair so ownership is obvious** (based on Morgenstern et al., 2019):
-   - **mine/yours:** sit side by side with one of the learner's own things and one of yours on the table, in random left/right positions.
-   - **I/you:** sit side by side with two pictures in the middle. Each of you holds a picture that matches one of them, so "the one I get" and "the one you get" differ.
-   - **me/you:** sit knee to knee with a picture card taped to each person's shirt.
-   - **my/your:** sit knee to knee and use body parts. For speaker trials, touch a body part of yours or the learner's and ask where your hand is.
-3. **Baseline probe.** Run the same session format with no prompts, no feedback and no praise for pronoun trials. Mix in 2 to 4 easy mastered tasks (with praise) to keep the learner engaged.
-4. **Run 12-trial sessions: 6 listener and 6 speaker, mixed.** Randomize the order so the same trial never comes up more than twice in a row, and switch item positions at least twice per session (Morgenstern et al., 2019). Mixing listener and speaker trials is the main difference from common practice. The authors think it helps the learner tell the two apart, but they did not test this directly ⚑.
-   - **Listener trial:** an instruction with the target pronoun, such as asking the learner to touch or match the one that is *mine* or *yours*, or the one *I* or *you* get. The learner touches or matches the right item.
-   - **Speaker trial:** ask the learner to tell which one is yours, the learner's, on you, or on them. The learner answers in a full sentence from their own point of view (e.g., "The watch is **yours**", "The backpack is **mine**", "**I** get the cup", "The car is on **me**").
-5. **Label every data row with speaker, addressee and owner** ⚑. Mixed sessions are only readable if each row says who is talking, who they are talking to, and who owns the item. A scored example, with the learner's own backpack on the table:
-   - Row 1, listener trial. Speaker: adult. Addressee: learner. Owner: learner. Adult says "Touch the backpack that is yours." Correct: learner touches their own backpack.
-   - Row 2, speaker trial. Speaker: learner. Addressee: adult. Owner: learner. Adult asks "Tell me whose backpack this is." Correct answer: "The backpack is mine." Same backpack, but now the learner is talking, so it is "mine".
-   - Row 3, speaker trial. Speaker: learner. Addressee: adult. Owner: adult (the adult's watch). Correct answer: "The watch is yours."
-   Score each row correct or incorrect from that row's speaker, addressee and owner, and report listener rows and speaker rows separately as well as the session total.
-6. **Start errorless.** For the first 2 sessions of each pair, prompt every trial right away (0-s delay) and praise the prompted answer (see Prompting strategy).
-7. **Then use a 3-s delay.** Give the instruction and wait 3 s. Praise correct answers and correct errors as described below.
-8. **Avoid pronouns in your feedback.** Say "Nice!" or "That's right", not "Yes, that's yours", so the feedback doesn't model the wrong perspective (Morgenstern et al., 2019) ⚑.
-9. **Move to the next pair** when the current pair meets mastery. Keep probing mastered pairs to check maintenance.
-10. **Probe generalization** with new materials, a different adult and a different room (the learner in Morgenstern et al. moved from the kitchen table to the couch). Then build in chances during play, snack and routines.
-11. **Plan the next steps.** The authors warn that this teaching may not carry over to sentences with two pronouns (e.g., "Can you give me my ___?"). It is one step in a longer pronoun curriculum. They taught pronouns as tacts and expected use in requests to follow with little extra teaching. Check for that and teach it directly if needed ⚑.
+1. **Baseline the pairs.** Test *mine/yours*, *I/you*, *me/you* and *my/your*, following and saying, with no prompts and no feedback. Mix in 2–4 easy tasks the learner knows, with praise.
+2. **Teach one pair at a time, starting with the one the learner knows best.** That was the order in Morgenstern et al. (2019): *mine/yours*, *I/you*, *me/you*, then *my/your*. Each pair took about 4 to 12 sessions after the two starter sessions.
+3. **Make it obvious who has what** (Morgenstern et al., 2019). For *mine/yours*, sit side by side with one of the learner's things and one of yours. For *I/you*, each of you holds a picture that matches one on the table. For *me/you*, tape a picture card to each person's shirt. For *my/your*, sit facing each other and use body parts.
+4. **Run 12-trial sessions, 6 following and 6 saying, mixed.** Do not give the same trial more than twice in a row, and switch item positions at least twice (Morgenstern et al., 2019).
+5. **Following trial.** Use the pronoun in a short direction: "Touch the one that is yours."
+6. **Saying trial.** Ask whose it is or where it is: "Tell me whose backpack this is." The learner answers from their own side: "The backpack is mine."
+7. **Score from the speaker's side.** On each data row write who is talking and who owns the item. With the learner's own backpack, "yours" is right when you are talking and "mine" is right when they are. Keep following and saying in separate columns.
+8. **Start with help right away.** For the first 2 sessions of each pair, prompt every trial at once. After that, give the direction and wait 3 s (Morgenstern et al., 2019).
+9. **Keep pronouns out of your feedback.** Say "Nice!" or "That's right", not "Yes, that's yours", so you do not model the wrong side (Morgenstern et al., 2019).
+10. **Check, then extend.** When a pair is learned, test it with new things, another adult and another room, keep checking it, and start the next pair. Then teach *he, she* and *they*, using the pronouns each person uses for themselves, with a third person present. None of the cited studies is known to have taught these.
+11. **Later step: perspective questions.** Show a card with a different picture on each side and ask "What do you see?" and "What do I see?" (Chastain & Dixon, 2025). Leave switched questions ("If I were you…") until these are easy; the boys in Belisle et al. (2016) were 12 to 18 and already answered the simple ones.
 
 ## Prompting strategy
 
-Pronoun teaching has a known trap: a spoken (echoic) prompt repeats the instructor's pronoun, which is the wrong one for the learner. If you say "your shoe", the learner should say "my shoe".
-- **Speaker (Morgenstern et al., 2019):** a **written (textual) prompt** of the learner's full correct sentence, given right after the question. The learner reads the right pronoun and never hears the wrong one. This needs a learner who reads ⚑.
-- **Speaker, for non-readers ⚑ (common practice, not tested in the source):** a second adult behind the learner says the answer as if they were the learner ("The backpack is mine"), faded to a partial model and then to a delay.
-- **Listener:** a gesture (point) or physical prompt to the right item or body part.
-- **Fading:** go from a 0-s delay (2 errorless sessions) to a 3-s delay, with the prompt given only after an error (see Error correction). Record the prompt level on every trial.
+If you say "your shoe" for the learner to copy, the learner says the wrong word. Prompts must come from the learner's side.
+- **Saying, for learners who read:** show a card with the learner's full correct sentence right after the question (Morgenstern et al., 2019).
+- **Saying, for learners who do not read:** a second adult sits beside or behind the learner and says the answer as the learner would ("The backpack is mine"), then says less of it over time. This is common practice; the cited study used only written prompts.
+- **Following:** point to the right item. Guide the learner's hand only if they accept touch.
+- **Fading:** go from help right away to a 3-s wait. Record the help used on each trial.
 
 ## Error correction
 
-From Morgenstern et al. (2019). An error is a wrong, incomplete, prompted or self-corrected answer, or no answer within 3 s.
-1. Gently move the learner's hands away from the materials. Turn your head away and pause for 3 s with no interaction.
-2. Give the same instruction again with an immediate prompt (0-s delay).
-3. Give the instruction a third time and wait 3 s. Praise a correct answer.
-4. If the answer is still wrong, repeat steps 1 to 3 until the learner answers correctly.
+For a wrong or incomplete answer, or no answer within 3 s:
+1. Give no reward.
+2. Give the same direction again with help right away.
+3. Give it a third time and wait 3 s. Praise a correct answer.
+4. If it is still wrong, go back to an easy task and tell the BCBA if this keeps happening.
 
-Hegde and Gierut (1979) included a punishment procedure for incorrect responses. This draft does **not** include one. It relies on prompting, reinforcement and error correction instead. ⚑
+Hegde and Gierut (1979) also used a punishment procedure for errors. This protocol does not.
+
+## Assent and stopping
+
+{{default:assent-core}}
+- If the learner is upset about someone touching or holding their things, use other items.
+- Outside teaching, respond to what the learner means even if the pronoun is switched. "You want juice" can still be a request for juice.
 
 ## Reinforcement
 
-- In Morgenstern et al. (2019), correct pronoun answers earned **praise** during sessions (with no pronouns in it). Outside the study, the learner also earned a preferred activity (her tablet or videos) and a break from work on a variable schedule ⚑.
-- For younger or less experienced learners, add a preferred item after correct answers, and give more for independent answers than for prompted ones ⚑.
-- In daily routines, ownership can be the reinforcer (e.g., saying "My cookie" gets the cookie).
+- Praise right answers without using a pronoun.
+- Add a preferred item or activity, and give more for answers without help than for answers with help (Grow & LeBlanc, 2013).
+- In Morgenstern et al. (2019) praise was enough during sessions, with a preferred activity and breaks outside them.
 
 ## Generalization
 
-- New materials for each pair (Morgenstern et al., 2019: different owned items, pictures and body parts)
-- A different adult and a different room (Morgenstern et al., 2019)
-- Third person: include a third person so *your* refers to more than one adult. Later extend to *his/her, he/she, they* ⚑
-- Sentences with two pronouns (e.g., "Give me my ___") need direct teaching (Morgenstern et al., 2019) ⚑
-- Pronouns in requests (mands) as well as comments
-- Photos and videos of the learner and others
-- Everyday chances during play, snack, dressing and peer play
-- Maintenance probes at intervals the BCBA sets (Morgenstern et al. (2019) probed mastered pairs throughout the study) ⚑
+- New items, a different adult and a different room (Morgenstern et al., 2019)
+- Play, snack, dressing and turn-taking, where "my turn" and "your turn" come up naturally
+- Sentences with two pronouns ("Give me my cup"). The study's authors warn these may need their own teaching
+- Requests as well as comments
+- {{default:maintenance-probes}}
 
 ## Simplified protocol
 
 ### What you're teaching
 
-The learner uses pronouns from their own point of view: "my / your", "mine / yours", "I / you", "me / you". They follow them ("Touch **your** ear") and say them ("The backpack is **mine**").
+The learner follows and says words that switch with the speaker: "my / your", "mine / yours", "I / you" and "me / you".
 
 ### Get ready
 
-- Things that clearly belong to the learner and to you (their backpack, your coat)
-- Matching picture cards; tape to stick cards on shirts
-- Written answer cards, if the learner reads ⚑
-- Your BCBA tells you which pair to teach first. One pair at a time.
+- Things that clearly belong to the learner and things that belong to you
+- Matching picture cards, and tape to stick cards on shirts
+- Answer cards, if the learner reads, or a second adult to help
+- The pair your BCBA picked. Teach one pair at a time.
 - Preferred items, data sheet
 
 ### Steps
 
-1. Set up so it's obvious who owns what. For mine/yours, put one of their things and one of yours on the table. Switch sides often.
-2. Each session has 12 tries: 6 listening and 6 talking, mixed.
-   - Listening: "Touch the one that is mine." They touch it.
-   - Talking: "Tell me which one is yours." They answer from their side: "The watch is yours."
-3. On the data sheet, each row says who is talking, who they are talking to, and whose item it is. Example: their backpack. When you ask "Touch the one that is yours," they touch their backpack. When they tell you about it, the right answer is "The backpack is mine." Same backpack, different word, because the speaker changed.
-4. First 2 sessions: help right away on every try.
-5. Then wait 3 seconds before helping.
-6. **Never just say the answer for them to copy.** If you say "your shoe", they should say "my shoe". Use the written card. For learners who don't read, a second adult behind them says it as if they were the learner. ⚑
-7. For listening, point to the right item (guide only if they are OK with touch).
-8. Praise without pronouns: say "Nice!" not "Yes, that's yours." ⚑
-9. When a pair is learned, test with new things, another adult and another room. Then move to the next pair.
+1. Set up so it is clear who owns what. Switch sides often.
+2. Do 12 tries: 6 following and 6 saying, mixed.
+3. **Following:** "Touch the one that is yours." They touch their own thing.
+4. **Saying:** "Tell me whose backpack this is." They answer from their side: "The backpack is mine."
+5. Write down who was talking and whose thing it was. The same backpack is "yours" when you talk and "mine" when they talk.
+6. First 2 sessions: help right away on every try. After that, wait 3 seconds first.
+7. **Don't say the answer from your side for them to copy.** Show the answer card, or have the second adult say it as the learner would.
+8. For following, point to the right thing. Guide their hand only if they are OK with touch.
+9. Praise without pronouns: "Nice!", not "Yes, that's yours."
 
 ### If they get it wrong or don't respond
 
-1. Gently move their hands from the materials. Look away and pause for 3 seconds.
-2. Give the same instruction again and help right away.
-3. Give it a third time and wait 3 seconds. Praise if right.
-4. Still wrong: repeat steps 1–3.
+1. No reward.
+2. Ask again and help right away.
+3. Ask a third time and wait 3 seconds. Praise if it's right.
+4. Still wrong? Do something easy, then go on.
+
+### When to stop and tell your BCBA
+
+{{default:stop-core-simplified}}
+- Tell your BCBA if they start copying your pronoun ("yours" for their own thing) more often than before.
+- Outside of lessons, answer what they mean, even if the word is switched.
 
 ### Rewards
 
-- Praise (with no pronouns) for right answers
-- A preferred item for younger learners, more for answers on their own ⚑
-- In routines, ownership is a reward: "My cookie" gets the cookie
+- Praise with no pronouns, plus a favorite item or activity
+- More for answers without help
 
 ### When it's learned
 
-Your BCBA sets the exact rule. ⚑ Tell your BCBA when the learner is right on every try for 3 sessions in a row, then with new things, a new adult and a new room.
+Your BCBA sets the exact rule. Tell your BCBA when all 12 tries are right without help for 3 sessions in a row, and whether it works with new things, another adult and another room.
 
 ## Notes for reviewers
 
 _Not published. Remove or resolve these before the program is marked reviewed._
 
-- DRAFT for BCBA review. Items marked ⚑ read like clinical recommendations and need the reviewing BCBA's approval. Decisions the supervising BCBA must individualize are written in plain words.
-- **Verification note:** Morgenstern et al. (2019) full text read 2026-12-08 via the publisher (Behavioral Interventions). Teaching order and sessions to mastery confirmed from the graph in the copy the reviewing BCBA uploaded 2026-12-08 (not added to the repo). The setups, session structure, errorless start, 3-s delay, textual speaker prompts, error correction, mastery and generalization steps come from it, in original wording. The instructions are paraphrased, not copied from the paper's table.
-- **Evidence base:** still thin. The study had one 16-year-old participant with strong language (sentences of 4+ words, reading). The authors call for replication, and for testing whether mixing listener and speaker trials actually helps. Hegde and Gierut (1979) and Finnegan et al. (2021) are still from abstracts only: no publisher full text found, and ProQuest (checked 2026-12-08) lists both but has no full text.
-- Hegde and Gierut (1979) taught three pronouns. Which ones is not confirmed (abstract only).
-- Targets marked "(extension)" are not covered by the cited intervention study. ⚑
+- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- **Verification:** citation details checked against PubMed and Crossref (2026-12-08 and 2026-12-22). **Full text read:** Morgenstern et al. (2019) and Belisle et al. (2016) via the publisher; Chastain & Dixon (2025) and Grow & LeBlanc (2013) open access on PMC. **Published abstract only:** Hegde & Gierut (1979), Finnegan et al. (2021).
+- Mixing following and saying in one session comes from Morgenstern et al. (2019). The authors think it helps but did not test it against teaching them apart.
+- Which three pronouns Hegde and Gierut (1979) taught is not confirmed.
+- **2026-12-22:** the reviewing BCBA accepted the flagged lines as written, except one that was changed at their decision: the pause after an error was removed. In Morgenstern et al. (2019) the adult also covered the materials, moved the learner's hands away and turned away for about 3 s; this protocol leaves all of that out.
