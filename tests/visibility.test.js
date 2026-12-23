@@ -69,15 +69,15 @@ test("release is required and must be launch or backlog", () => {
   assert.match(run(root, "validate.js", ["--offline"]).out, /release/);
 });
 
-test("a link to an unpublished program renders as plain text", () => {
+test("a link to an unpublished program renders as plain text, labeled in development", () => {
   const root = setup();
   const { data, body } = readProgram(root, "sharing");
   writeProgram(root, "sharing", data, body.replace("## Goal\n\n", "## Goal\n\nSee [Handwashing](handwashing.html) and [Greetings](greetings.html). "));
   assert.equal(run(root, "build-site.js", ["--include-drafts", "--out", "site"]).code, 0);
   const page = readFileSync(join(root, "site/programs/sharing.html"), "utf8");
-  assert.match(page, /See Handwashing and <a href="greetings\.html">Greetings<\/a>/);
+  assert.match(page, /See Handwashing <span class="in-development">\[in development\]<\/span> and <a href="greetings\.html">Greetings<\/a>/);
   const json = JSON.parse(readFileSync(join(root, "site/programs.json"), "utf8"));
-  assert.match(json.programs.find((p) => p.slug === "sharing").goal, /See Handwashing and \[Greetings\]\(greetings\.html\)/);
+  assert.match(json.programs.find((p) => p.slug === "sharing").goal, /See Handwashing \[in development\] and \[Greetings\]\(greetings\.html\)/);
 });
 
 test("the default build with nothing reviewed shows the empty state", () => {

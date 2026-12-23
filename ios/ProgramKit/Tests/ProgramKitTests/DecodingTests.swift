@@ -39,6 +39,24 @@ final class DecodingTests: XCTestCase {
         XCTAssertEqual(p.sources.first?.year, "2004")
     }
 
+    func testReviewBadgeLabel() throws {
+        let index = try ProgramIndexDecoder.decode(TestData.bundledData())
+        var p = try XCTUnwrap(index.programs.first)
+        XCTAssertEqual(p.reviewBadgeLabel, "BCBA reviewed · 1 reviewer")
+        XCTAssertEqual(TestData.program().reviewBadgeLabel, "BCBA review pending")
+        p.independentReviews = [IndependentReview(name: "Second Reviewer", credential: "BCBA", reviewedDate: "2000-02-01")]
+        XCTAssertEqual(p.reviewBadgeLabel, "Independently reviewed")
+    }
+
+    func testProgramsNotPublishedYetAreLabeled() throws {
+        let index = try ProgramIndexDecoder.decode(TestData.bundledData())
+        let p = try XCTUnwrap(index.programs.first { $0.slug == "getting-dressed" })
+        let titles = Set(index.programs.map(\.title))
+        if !titles.contains("Undressing") {
+            XCTAssertTrue(p.prerequisites.contains { $0.contains("see Undressing [in development]") })
+        }
+    }
+
     func testReviewDetails() throws {
         let index = try ProgramIndexDecoder.decode(TestData.bundledData())
         XCTAssertTrue(index.programs.allSatisfy(\.isReviewed), "drafts must not ship in the app")

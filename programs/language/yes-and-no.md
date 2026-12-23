@@ -205,9 +205,9 @@ Your BCBA sets the exact rule. Tell your BCBA when the learner answers at least 
 
 ## Notes for reviewers
 
-_Not published. Remove or resolve these before the program is marked reviewed._
+_Not shown on the website or in the app. These drafting notes are kept as a record._
 
-- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- **Review status:** see `status`, `version` and `reviewedDate` at the top of this file for whether the current version is approved, and `reviewHistory` for earlier reviews. These notes were written while the program was being drafted, so some lines still read as open questions. An approved program has no flagged lines left: the approval script refuses them. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read on PMC (open access) on 2026-12-09.**
 - One study (3 boys). "No" to offers could not be taught for 2 of 3 because the "non-preferred" foods were not disliked enough, so use items the learner truly refuses. Generalization to everyday questions was not tested.
 - Holding a non-preferred food near the learner's mouth after a wrong "yes" (study procedure) may not be acceptable; the reviewing BCBA to decide whether to keep it.

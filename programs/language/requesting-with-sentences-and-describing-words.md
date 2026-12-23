@@ -205,9 +205,9 @@ Your BCBA sets the exact rule. Tell your BCBA when about 80% of requests are ful
 
 ## Notes for reviewers
 
-_Not published. Remove or resolve these before the program is marked reviewed._
+_Not shown on the website or in the app. These drafting notes are kept as a record._
 
-- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- **Review status:** see `status`, `version` and `reviewedDate` at the top of this file for whether the current version is approved, and `reviewHistory` for earlier reviews. These notes were written while the program was being drafted, so some lines still read as open questions. An approved program has no flagged lines left: the approval script refuses them. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text of both sources read on PMC (open access) on 2026-12-09.**
 - Describing words in requests (adjectives) are not directly tested in these sources. Owen et al. (2024, JABA, doi 10.1002/jaba.1026, qualifying autoclitics) and Sellers et al. (2016, AVB, PMC4883552) are candidates to add after reading.
 - **Added 2026-12-19:** McCammon et al. (2024), a systematic review, for the strength-of-evidence note. Its summary is from the published abstract; the PMC full text was not available to the tools used. Hernandez's designs are from the abstract; Betz's design and Hernandez's exact ages could not be re-checked, so they use the "not confirmed from the full text" wording.

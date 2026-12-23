@@ -211,9 +211,9 @@ Your BCBA sets the exact rule. Tell your BCBA when the learner names every sound
 
 ## Notes for reviewers
 
-_Not published. Remove or resolve these before the program is marked reviewed._
+_Not shown on the website or in the app. These drafting notes are kept as a record._
 
-- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- **Review status:** see `status`, `version` and `reviewedDate` at the top of this file for whether the current version is approved, and `reviewHistory` for earlier reviews. These notes were written while the program was being drafted, so some lines still read as open questions. An approved program has no flagged lines left: the approval script refuses them. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed (2026-12-09 and 2026-12-22) and Crossref (2026-12-22). **Full text read:** Hanney et al. (2019) and Bergmann et al. (2023, except the last part of the discussion) via the publisher; Alban et al. (2024) and Bak et al. (2021) open access on PMC.
 - The studies compared sound alone with object in view. None of them faded from one to the other, so step 8 is proposed practice.
 - Alban et al. (2024) played clips at roughly 60–80 dB. The protocol gives no number, because comfort differs by learner and by device.

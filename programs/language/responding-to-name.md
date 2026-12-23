@@ -234,9 +234,9 @@ Your BCBA sets the exact rule. Tell your BCBA when they respond to their own nam
 
 ## Notes for reviewers
 
-_Not published. Remove or resolve these before the program is marked reviewed._
+_Not shown on the website or in the app. These drafting notes are kept as a record._
 
-- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- **Review status:** see `status`, `version` and `reviewedDate` at the top of this file for whether the current version is approved, and `reviewHistory` for earlier reviews. These notes were written while the program was being drafted, so some lines still read as open questions. An approved program has no flagged lines left: the approval script refuses them. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed and Crossref (2026-12-09 and 2026-12-22); Hale et al. (2026) is in Crossref only. **Full text read:** Conine, Vollmer & Bolívar (2020) and Hale et al. (2026) via the publisher; Grow & LeBlanc (2013) open access on PMC. **Read except for parts of the results and discussion:** Conine, Vollmer, Barlow et al. (2020) and Conine et al. (2025), via the publisher.
 - The mastery rule now comes from Conine et al. (2025). It is lower than the 8 of 10 in the earlier draft. The authors chose 67% because earlier studies used 70% and little is known about how often people normally respond to their names.
 - The studies also moved the child's hand toward the adult's eyes as a prompt. This protocol leaves that out because it is physical and aims at eye contact.

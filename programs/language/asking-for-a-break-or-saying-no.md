@@ -249,9 +249,9 @@ Your BCBA sets the exact rule. Tell your BCBA when the learner asks for breaks o
 
 ## Notes for reviewers
 
-_Not published. Remove or resolve these before the program is marked reviewed._
+_Not shown on the website or in the app. These drafting notes are kept as a record._
 
-- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- **Review status:** see `status`, `version` and `reviewedDate` at the top of this file for whether the current version is approved, and `reviewHistory` for earlier reviews. These notes were written while the program was being drafted, so some lines still read as open questions. An approved program has no flagged lines left: the approval script refuses them. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read:** Gerow et al. (2020) open access on PMC on 2026-12-09. Hanley et al. (2014) was read in full for the Accepting "No" and Waiting program (2026-12-08); its summary here is reused from that program.
 - This is functional communication training (FCT), which is a treatment for problem behavior. It should only be run under a BCBA's behavior plan, and extinction steps need a safety review.
 - The "No thanks" / "Stop" variation has no direct source here; a study of teaching rejecting (e.g., Sigafoos et al., 2004 tutorial; Choi et al., 2010) was not accessible. Consider whether to keep "saying no" in this program or move it to its own.

@@ -126,7 +126,7 @@ try {
   // Report contents: each program shows title, version and status in text.
   const articles = await page.$$eval(".report-program:not([hidden])", (as) => as.map((a) => a.innerText));
   check("two programs shown", articles.length === 2, String(articles.length));
-  check("reviewed fixture shows reviewed status in words", /Status: BCBA reviewed \(version/.test(articles[0]));
+  check("reviewed fixture shows reviewed status in words", /Status: BCBA reviewed · 1 reviewer \(version/.test(articles[0]));
   check("pending program shows pending status in words", /Status: Draft, BCBA review pending/.test(articles[1]));
   check("each program shows the supervision line and safety note", articles.every((a) => /Run under the supervision of a BCBA\./.test(a) && /Safety and stopping:/.test(a)));
   check("renamed program shows its new title", /Exploring new ways to play/.test(articles[1]));
@@ -134,7 +134,7 @@ try {
   // Print preview (print media): status survives in black text.
   await page.emulateMedia({ media: "print" });
   const printText = await page.evaluate(() => document.body.innerText);
-  check("print keeps both review statuses", /BCBA reviewed \(version/.test(printText) && /Draft, BCBA review pending/.test(printText));
+  check("print keeps both review statuses", /BCBA reviewed · 1 reviewer \(version/.test(printText) && /Draft, BCBA review pending/.test(printText));
   if (SHOTS) { mkdirSync(SHOTS, { recursive: true }); await page.pdf({ path: join(SHOTS, "report-print.pdf") }); }
   await page.emulateMedia({ media: "screen" });
 

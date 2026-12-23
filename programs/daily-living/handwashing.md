@@ -256,9 +256,9 @@ Your BCBA sets the exact rule. Tell your BCBA when the learner does every step a
 
 ## Notes for reviewers
 
-_Not published. Remove or resolve these before the program is marked reviewed._
+_Not shown on the website or in the app. These drafting notes are kept as a record._
 
-- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- **Review status:** see `status`, `version` and `reviewedDate` at the top of this file for whether the current version is approved, and `reviewHistory` for earlier reviews. These notes were written while the program was being drafted, so some lines still read as open questions. An approved program has no flagged lines left: the approval script refuses them. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Full text read 2026-12-08 (open access on PMC):** Griffen et al. (2024, PMC11399164) and the newly added Preas & Mathews (2021, PMC8586411). Campbell et al. (2015) is paywalled with no open copy found; its summary is still from the abstract.
 - **New source added:** Preas & Mathews (2021) was added because the original two sources were weak (flagged earlier). It gives a clear forward-chaining procedure for handwashing, but it measured how accurately parents taught, not how much children learned. Please confirm you want it in.
 - **Evidence note:** Child outcomes are still thin. Griffen et al. had 1 of 4 children master the routine; Preas & Mathews did not report child progress. Consider adding a stronger handwashing or self-care chaining source if you know one.

@@ -253,9 +253,9 @@ Your BCBA sets the exact rule. Tell your BCBA when the learner is about 80% righ
 
 ## Notes for reviewers
 
-_Not published. Remove or resolve these before the program is marked reviewed._
+_Not shown on the website or in the app. These drafting notes are kept as a record._
 
-- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- **Review status:** see `status`, `version` and `reviewedDate` at the top of this file for whether the current version is approved, and `reviewHistory` for earlier reviews. These notes were written while the program was being drafted, so some lines still read as open questions. An approved program has no flagged lines left: the approval script refuses them. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed (2026-12-09 and 2026-12-22) and Crossref (2026-12-22). **Full text read:** Rajagopal et al. (2021) via the publisher; Fitzpatrick et al. (2022), Rajagopal et al. (2025), Johnson et al. (2023) and Bak et al. (2021) open access on PMC.
 - **Corrected on 2026-12-22:** an earlier draft said no study had taught pain reporting directly. Fitzpatrick et al. (2022) did, and Part B now follows it. Its table steps were done on a tablet with a clinical faces scale; this protocol says "a faces scale" and names no product.
 - In Fitzpatrick et al. (2022) staff asked about pain after a caregiver-rated pain checklist passed a cut-off. The protocol says "signs of pain" and leaves the checklist to the clinical team.

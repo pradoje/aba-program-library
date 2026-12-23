@@ -258,9 +258,9 @@ Your BCBA sets the exact rule. Tell your BCBA when the learner follows the whole
 
 ## Notes for reviewers
 
-_Not published. Remove or resolve these before the program is marked reviewed._
+_Not shown on the website or in the app. These drafting notes are kept as a record._
 
-- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- **Review status:** see `status`, `version` and `reviewedDate` at the top of this file for whether the current version is approved, and `reviewHistory` for earlier reviews. These notes were written while the program was being drafted, so some lines still read as open questions. An approved program has no flagged lines left: the approval script refuses them. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification note:** Citations checked against PubMed (MacDuff et al., Jimenez-Gomez et al.) and Crossref (Shipley-Benamou et al.) on 2026-12-10. Full text read: MacDuff et al. (1993) on PMC 2026-12-08 (for Playing independently with activity schedules); Jimenez-Gomez et al. (2021) via Wiley 2026-12-09 (for Working on their own); Shipley-Benamou et al. (2002) via ProQuest 2026-12-10.
 - **Overlap:** this program uses the same method as Play › Playing independently with activity schedules, applied to daily routines and chores. Consider cross-linking the two.
 - **Population:** MacDuff et al. worked with boys aged 9–14 in a group home with leisure and homework activities, not self-care routines. Jimenez-Gomez et al. tested the morning routine only with typically developing children. Use for self-care routines with autistic learners extrapolates.

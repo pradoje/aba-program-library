@@ -55,7 +55,7 @@ const table = (cols, n) => `<table><thead><tr>${cols.map((c) => `<th>${esc(c)}</
 
 function sheet({ title, program, purpose, measurement, body, draft }) {
   const p = program ? programs[program] : null;
-  const edition = p ? `${p.title} · version ${p.version} · ${p.status === "reviewed" ? `BCBA reviewed ${p.reviewedDate}` : "BCBA review pending"}` : "General template, not tied to one program";
+  const edition = p ? `${p.title} · version ${p.version} · ${p.status === "reviewed" ? `BCBA reviewed · 1 reviewer, ${p.reviewedDate}` : "BCBA review pending"}` : "General template, not tied to one program";
   return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
 <title>${esc(title)}</title><style>${CSS}</style></head><body>
 <p class="screen-only"><a href="index.html">‹ All materials</a> · Print with your browser (US Letter or A4 both fit).</p>
