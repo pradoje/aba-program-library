@@ -1,6 +1,6 @@
 ---
 id: prog-personal-safety-information-001
-title: Personal safety information
+title: Personal Safety Information
 slug: personal-safety-information
 domain: Daily Living
 subsection: Safety

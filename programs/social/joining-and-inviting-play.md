@@ -1,6 +1,6 @@
 ---
 id: prog-joining-and-inviting-play-001
-title: Joining and inviting play
+title: Joining and Inviting Play
 slug: joining-and-inviting-play
 domain: Social
 subsection: Playing with others

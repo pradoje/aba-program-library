@@ -1,6 +1,6 @@
 ---
 id: prog-staying-close-001
-title: Staying close
+title: Staying Close
 slug: staying-close
 domain: Daily Living
 subsection: Safety

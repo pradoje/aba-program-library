@@ -1,6 +1,6 @@
 ---
 id: prog-asking-peers-for-things-001
-title: Asking peers for things
+title: Asking Peers for Things
 slug: asking-peers-for-things
 domain: Social
 subsection: Playing with others

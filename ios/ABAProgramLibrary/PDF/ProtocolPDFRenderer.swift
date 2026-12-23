@@ -9,7 +9,7 @@ enum ProtocolPDFRenderer {
         try render([program], version: version, exportDate: exportDate)
     }
 
-    /// One program -> `<slug>-protocol.pdf`; several -> one combined `progress-report-programs.pdf`.
+    /// One program -> `<slug>-protocol.pdf`; several -> one combined `program-set.pdf`.
     /// `version` picks the regular protocol or the simplified one for behavior technicians.
     static func render(_ programs: [Program], version: ProtocolVersion = .regular, exportDate: Date = .now) throws -> URL {
         let html = programs.count == 1
@@ -37,7 +37,11 @@ enum ProtocolPDFRenderer {
 
     static func fileName(for programs: [Program], version: ProtocolVersion = .regular) -> String {
         if programs.count == 1 { return programs[0].pdfFileName(version) }
-        return version == .simplified ? "progress-report-simplified-protocols.pdf" : "progress-report-programs.pdf"
+        switch version {
+        case .regular: return "program-set.pdf"
+        case .simplified: return "program-set-simplified.pdf"
+        case .handout: return "program-set-handouts.pdf"
+        }
     }
 
     /// US Letter, 0.75 in margins, with a footer on every page.

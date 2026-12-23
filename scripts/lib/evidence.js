@@ -14,7 +14,7 @@ export const DESIGNS = [
   "narrative review",
   "other",
 ];
-/// Short labels for the card line and the design filter ("2 single-case, 1 randomized trial").
+/// Short labels for the card line ("2 single-case, 1 randomized trial").
 export const DESIGN_SHORT = {
   "randomized controlled trial": "randomized trial",
   "group comparison": "group comparison",
@@ -78,9 +78,6 @@ export function evidenceSummary(p) {
   if (guidance.length) parts.push(plural(guidance.length, "guidance source", "guidance sources"));
   return parts.join(" · ");
 }
-
-/// Short design labels a program's studies use, for the design filter.
-export const studyDesigns = (p) => [...new Set(studiesOf(p).map((s) => DESIGN_SHORT[s.design]).filter(Boolean))];
 
 /// "Single-case experimental design · 3 participants · 6–18 years · developmental disabilities"
 export function sourceEvidenceLine(s) {

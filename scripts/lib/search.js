@@ -28,7 +28,6 @@ export function loadSearchTerms(root, knownSlugs) {
     for (const s of [...(t.programs || []), ...(t.related || [])]) {
       if (knownSlugs && !knownSlugs.has(s)) errors.push(`${where}: unknown program "${s}"`);
     }
-    if (t.planned && (t.programs?.length || t.related?.length)) errors.push(`${where}: a planned topic cannot also list programs`);
     return { terms: (t.terms || []).map(String), programs: t.programs || [], related: t.related || [], note: t.note || "", planned: t.planned || "" };
   });
   return { terms, errors };
@@ -37,15 +36,26 @@ export function loadSearchTerms(root, knownSlugs) {
 /// Searchable text of a program: summary, domain, subsection, skill tags and example targets.
 export const searchText = (p) => [p.summary, p.domain, p.subsection, ...p.skillType, ...p.targets].map(withoutLabels).join(" \n ");
 
-/// The JSON the pages embed for ABASearch.buildIndex. Only published programs are included, and
-/// curated terms are limited to them.
-export function searchData(programs, terms) {
+/// The JSON the pages embed for ABASearch.buildIndex. Only published programs are included.
+/// `inDevelopment` (loadInDevelopment in programs.js) lists the others: a term that names one gets
+/// its title under `development`, without a slug, so nothing can link to it or offer to add it.
+/// Each of them is also found by its own title. `planned` is dropped once a program is published.
+export function searchData(programs, terms, inDevelopment = []) {
   const shown = new Set(programs.map((p) => p.slug));
+  const waiting = new Map(inDevelopment.filter((p) => !shown.has(p.slug)).map((p) => [p.slug, p.title]));
+  const curated = terms
+    .map((t) => {
+      const published = t.programs.filter((s) => shown.has(s)), related = t.related.filter((s) => shown.has(s));
+      const development = [...t.programs, ...t.related].filter((s) => waiting.has(s)).map((s) => waiting.get(s));
+      return { ...t, programs: published, related, note: related.length ? t.note : "", planned: published.length || related.length ? "" : t.planned, development };
+    })
+    .filter((t) => t.programs.length || t.related.length || t.planned || t.development.length);
+  const byTitle = [...waiting.values()].map((title) => ({
+    terms: [...new Set([title, title.replace(/\s*\([^)]*\)/g, ""), ...[...title.matchAll(/\(([^)]*)\)/g)].map((m) => m[1])])],
+    programs: [], related: [], note: "", planned: "", development: [title],
+  }));
   return {
     programs: programs.map((p) => ({ slug: p.slug, title: p.title, formerTitles: p.formerTitles || [], text: searchText(p) })),
-    terms: terms
-      .map((t) => ({ ...t, programs: t.programs.filter((s) => shown.has(s)), related: t.related.filter((s) => shown.has(s)) }))
-      // A term whose programs are all unpublished is left out entirely, so nothing hints at them.
-      .filter((t) => t.programs.length || t.related.length || t.planned),
+    terms: [...curated, ...byTitle],
   };
 }

@@ -1,6 +1,6 @@
 ---
 id: prog-trying-new-foods-001
-title: Trying new foods
+title: Trying New Foods
 slug: trying-new-foods
 domain: Daily Living
 subsection: Mealtime

@@ -1,6 +1,6 @@
 ---
 id: prog-nose-coughs-and-sneezes-001
-title: Nose, coughs and sneezes
+title: Nose, Coughs and Sneezes
 slug: nose-coughs-and-sneezes
 domain: Daily Living
 subsection: Hygiene

@@ -1,6 +1,6 @@
 ---
 id: prog-simple-chores-001
-title: Simple chores
+title: Simple Chores
 slug: simple-chores
 domain: Daily Living
 subsection: Chores & routines

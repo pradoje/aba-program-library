@@ -11,13 +11,28 @@ public struct SearchTerm: Codable, Hashable, Sendable {
     public var note: String
     /// A topic the library doesn't have yet; empty otherwise.
     public var planned: String
+    /// Titles of programs that are written but not published. Named as "in development", never
+    /// listed as available. Missing in older files.
+    public var development: [String]
 
-    public init(terms: [String], programs: [String] = [], related: [String] = [], note: String = "", planned: String = "") {
+    public init(terms: [String], programs: [String] = [], related: [String] = [], note: String = "", planned: String = "",
+                development: [String] = []) {
         self.terms = terms
         self.programs = programs
         self.related = related
         self.note = note
         self.planned = planned
+        self.development = development
+    }
+
+    public init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        terms = try c.decode([String].self, forKey: .terms)
+        programs = try c.decodeIfPresent([String].self, forKey: .programs) ?? []
+        related = try c.decodeIfPresent([String].self, forKey: .related) ?? []
+        note = try c.decodeIfPresent(String.self, forKey: .note) ?? ""
+        planned = try c.decodeIfPresent(String.self, forKey: .planned) ?? ""
+        development = try c.decodeIfPresent([String].self, forKey: .development) ?? []
     }
 }
 
@@ -26,6 +41,9 @@ public struct SearchTerm: Codable, Hashable, Sendable {
 ///
 /// Matching is by whole words, so "mand" never finds "command". Case, accents, punctuation,
 /// spacing and common plurals are ignored. While typing, an unfinished last word still finds titles.
+///
+/// Small typos ("toothbrsh") are corrected only when nothing else was found; `Result.corrected` says
+/// what was searched instead, and a corrected pasted line is always a suggestion.
 public struct ProgramSearch: Sendable {
     public struct Result: Sendable {
         /// Ranked matches.
@@ -36,13 +54,21 @@ public struct ProgramSearch: Sendable {
         public var note = ""
         /// Set when the query is a topic the library doesn't have yet.
         public var planned = ""
+        /// Titles of matching programs that are not published yet.
+        public var development: [String] = []
+        /// What was searched instead of a misspelled query; empty when nothing was corrected.
+        public var corrected = ""
+
+        var isEmpty: Bool { matches.isEmpty && related.isEmpty && planned.isEmpty && development.isEmpty }
     }
 
     /// What one pasted line means.
     public enum LineMatch: Equatable, Sendable {
         case exact(Program)
         /// Possible programs: the user must choose one.
-        case suggest([Program], note: String)
+        case suggest([Program], note: String, development: [String] = [])
+        /// Only programs that are not published yet, by title.
+        case development([String])
         case planned(String)
         case none
         case empty
@@ -64,10 +90,16 @@ public struct ProgramSearch: Sendable {
         var related: [Program]
         var note: String
         var planned: String
+        var development: [String]
     }
 
     private var entries: [Entry]
     private let terms: [Term]
+    /// Words that lead to each program in development, by title.
+    private var development: [String: Set<String>] = [:]
+    /// Words a typo can be corrected to (titles and curated terms): folded word to the word as written.
+    private var vocabulary: [String: String] = [:]
+    private var known: Set<String> = []
 
     public init(programs: [Program], terms: [SearchTerm] = []) {
         entries = programs.map { p in
@@ -89,28 +121,60 @@ public struct ProgramSearch: Sendable {
             Term(keys: Set(t.terms.map(Self.key)), compactKeys: Set(t.terms.map(Self.compact)),
                  exact: t.programs.compactMap { bySlug[$0] },
                  related: t.related.filter { !t.programs.contains($0) }.compactMap { bySlug[$0] },
-                 note: t.note, planned: t.planned)
+                 note: t.note, planned: t.planned, development: t.development)
         }
         for t in terms {
             let words = Self.tokens(t.terms.joined(separator: " "))
             for i in entries.indices where t.programs.contains(entries[i].program.slug) {
                 entries[i].aliasWords.formUnion(words)
             }
+            for title in t.development { development[title, default: Set(Self.tokens(title))].formUnion(words) }
         }
+        for text in programs.map(\.title) + terms.flatMap(\.terms) {
+            for word in Self.rawWords(text) where word.count >= Self.minTypoLength {
+                let folded = Self.stem(word)
+                if vocabulary[folded] == nil { vocabulary[folded] = word }
+            }
+        }
+        for e in entries { known.formUnion(e.titleWords.union(e.words)) }
+        for t in terms { known.formUnion(t.terms.flatMap(Self.tokens)) }
     }
 
-    /// `design` is a short study-design label (see `StudyDesign`): only programs with at least one
-    /// study of that design are kept. The filters apply to related programs too.
-    public func search(_ query: String, domain: Domain? = nil, design: String? = nil) -> Result {
+    /// `skill` is one of the programs' own skill tags (see `SkillFilter`): only programs with that
+    /// tag are kept. The filters apply to related programs too.
+    public func search(_ query: String, domain: Domain? = nil, skill: String? = nil) -> Result {
+        var result = found(query)
         let passes: (Program) -> Bool = {
-            (domain == nil || $0.domain == domain) && (design == nil || $0.studyDesigns.contains(design!))
+            (domain == nil || $0.domain == domain) && (skill == nil || $0.skillType.contains(skill!))
         }
+        result.matches = result.matches.filter(passes)
+        result.related = result.related.filter(passes)
+        return result
+    }
+
+    /// The search without filters: the query as typed, then with its typos corrected.
+    private func found(_ query: String) -> Result {
+        let first = lookUp(query)
+        guard first.isEmpty, let fixed = corrected(query) else { return first }
+        var second = lookUp(fixed)
+        if second.isEmpty { return first }
+        second.corrected = fixed
+        return second
+    }
+
+    private func lookUp(_ query: String) -> Result {
         let scored = scores(query)
         let term = term(for: query)
         let matched = Set(scored.map(\.program.id))
-        return Result(matches: scored.map(\.program).filter(passes),
-                      related: (term?.related ?? []).filter { !matched.contains($0.id) && passes($0) },
-                      note: term?.note ?? "", planned: term?.planned ?? "")
+        var result = Result(matches: scored.map(\.program),
+                            related: (term?.related ?? []).filter { !matched.contains($0.id) },
+                            note: term?.note ?? "", planned: term?.planned ?? "",
+                            development: term?.development ?? [])
+        let words = Self.tokens(query)
+        if !words.isEmpty, result.matches.isEmpty, result.related.isEmpty, result.development.isEmpty {
+            result.development = development.filter { Self.hasAll($0.value, words, prefixLast: true) }.keys.sorted()
+        }
+        return result
     }
 
     /// Reads one line of a pasted list. List markers ("1.", "-", "•") are ignored.
@@ -122,12 +186,81 @@ public struct ProgramSearch: Sendable {
         if named.count == 1 { return .exact(named[0].program) }
         let term = term(for: text)
         if let term {
-            if term.exact.count == 1, term.related.isEmpty { return .exact(term.exact[0]) }
-            if term.exact.isEmpty, term.related.isEmpty, !term.planned.isEmpty { return .planned(term.planned) }
+            if term.exact.count == 1, term.related.isEmpty, term.development.isEmpty { return .exact(term.exact[0]) }
         }
+        let result = found(text)
         var options = (term?.exact ?? []) + (term?.related ?? [])
-        if options.isEmpty { options = scores(text).filter { $0.score >= 50 }.map(\.program) }
-        return options.isEmpty ? .none : .suggest(Array(options.prefix(6)), note: term?.note ?? "")
+        if options.isEmpty {
+            // Weaker matches need a word in the title or curated terms (score over 20), not just anywhere.
+            let scored = scores(result.corrected.isEmpty ? text : result.corrected)
+            let strong = scored.filter { $0.score >= 50 }
+            options = (strong.isEmpty ? scored.filter { $0.score > 20 } : strong).map(\.program) + result.related
+        }
+        if !options.isEmpty {
+            return .suggest(Array(options.prefix(6)), note: result.note, development: result.development)
+        }
+        if !result.development.isEmpty { return .development(result.development) }
+        return result.planned.isEmpty ? .none : .planned(result.planned)
+    }
+
+    // MARK: Typos
+
+    /// Words shorter than this are never corrected: "mads" could be "mand", "mats" or "mad".
+    private static let minTypoLength = 5
+
+    /// The query with its misspelled words replaced, or nil when nothing needs or allows a change.
+    private func corrected(_ query: String) -> String? {
+        var changed = false
+        var words: [String] = []
+        for raw in Self.rawWords(query) {
+            if known.contains(Self.stem(raw)) { words.append(raw); continue }
+            guard let word = closest(to: Self.stem(raw)) else { return nil }
+            changed = true
+            words.append(word)
+        }
+        return changed ? words.joined(separator: " ") : nil
+    }
+
+    /// The closest known word: one edit for 5 to 7 letters, two for longer words, same first letter.
+    /// The start of a longer word counts too, so "toothbrsh" reaches "toothbrushing".
+    private func closest(to word: String) -> String? {
+        let w = Array(word)
+        guard w.count >= Self.minTypoLength else { return nil }
+        let most = w.count >= 8 ? 2 : 1
+        var best: (word: String, cost: Int)?
+        for candidate in vocabulary.keys.sorted() {
+            let v = Array(candidate)
+            guard v.first == w.first else { continue }
+            var cost = Self.distance(w, v, most: most) * 2
+            let shortest = max(Self.minTypoLength, w.count - most), longest = min(v.count - 1, w.count + most)
+            if shortest <= longest {
+                for n in shortest...longest {
+                    // A whole word wins a tie with the start of a longer one.
+                    cost = min(cost, Self.distance(w, Array(v.prefix(n)), most: most) * 2 + 1)
+                }
+            }
+            if cost <= most * 2 + 1, cost < (best?.cost ?? .max) { best = (vocabulary[candidate] ?? candidate, cost) }
+        }
+        return best?.word
+    }
+
+    /// Edits between two words (missing, extra, wrong or swapped letters), or `most + 1` when the
+    /// lengths alone are too different.
+    private static func distance(_ a: [Character], _ b: [Character], most: Int) -> Int {
+        if abs(a.count - b.count) > most { return most + 1 }
+        var before: [Int] = []
+        var previous = Array(0...b.count)
+        for i in 1...a.count {
+            var row = [i]
+            for j in 1...b.count {
+                var cost = min(previous[j] + 1, row[j - 1] + 1, previous[j - 1] + (a[i - 1] == b[j - 1] ? 0 : 1))
+                if i > 1, j > 1, a[i - 1] == b[j - 2], a[i - 2] == b[j - 1] { cost = min(cost, before[j - 2] + 1) }
+                row.append(cost)
+            }
+            before = previous
+            previous = row
+        }
+        return previous[b.count]
     }
 
     private func scores(_ query: String) -> [(program: Program, score: Int)] {
@@ -141,7 +274,10 @@ public struct ProgramSearch: Sendable {
             if Self.hasAll(e.titleWords, words, prefixLast: true) { return (e.program, 60) }
             if Self.hasAll(e.aliasWords, words, prefixLast: true) { return (e.program, 50) }
             let all = e.titleWords.union(e.aliasWords).union(e.words)
-            return Self.hasAll(all, words, prefixLast: false) ? (e.program, 20) : nil
+            guard Self.hasAll(all, words, prefixLast: false) else { return nil }
+            // Weaker match; more of the words in the title or curated terms ranks higher (20 to 29).
+            let strong = words.filter { e.titleWords.contains($0) || e.aliasWords.contains($0) }.count
+            return (e.program, 20 + 9 * strong / words.count)
         }
         .sorted { $0.score != $1.score ? $0.score > $1.score : Self.byTitle($0.program, $1.program) }
     }
@@ -163,6 +299,11 @@ public struct ProgramSearch: Sendable {
     /// Lowercased, accents removed, so "Préposition" finds "preposition".
     static func normalize(_ s: String) -> String {
         s.folding(options: [.caseInsensitive, .diacriticInsensitive], locale: Locale(identifier: "en_US_POSIX"))
+    }
+
+    /// Words as written, without case and accents, before plurals are folded.
+    private static func rawWords(_ s: String) -> [String] {
+        normalize(s).split { !($0.isASCII && ($0.isLetter || $0.isNumber)) }.map(String.init)
     }
 
     static func tokens(_ s: String) -> [String] {

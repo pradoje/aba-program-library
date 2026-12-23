@@ -1,6 +1,6 @@
 ---
 id: prog-money-and-time-001
-title: Money and time
+title: Money and Time
 slug: money-and-time
 domain: Daily Living
 subsection: Out in the community

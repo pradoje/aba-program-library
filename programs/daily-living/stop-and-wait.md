@@ -1,6 +1,6 @@
 ---
 id: prog-stop-and-wait-001
-title: Stop and wait
+title: Stop and Wait
 slug: stop-and-wait
 domain: Daily Living
 subsection: Safety

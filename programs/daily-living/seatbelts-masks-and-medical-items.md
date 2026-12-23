@@ -1,6 +1,6 @@
 ---
 id: prog-seatbelts-masks-and-medical-items-001
-title: Seatbelts, masks and medical items
+title: Seatbelts, Masks and Medical Items
 slug: seatbelts-masks-and-medical-items
 domain: Daily Living
 subsection: Out in the community

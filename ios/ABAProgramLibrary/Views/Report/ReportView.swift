@@ -1,7 +1,9 @@
 import SwiftUI
 import ProgramKit
 
-/// The Report tab: pick every program in a client's progress report and read all their protocols on one page.
+/// The Program Sets tab: put several programs together, such as every program in a progress report,
+/// and read all their protocols on one page. (Named "Report" at first; the code and the stored list
+/// keep that name so saved lists still work.)
 /// Only program ids are kept on the device; nothing about the client is stored.
 struct ReportView: View {
     var body: some View {
@@ -27,7 +29,7 @@ struct ReportScreen: View {
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Color(.systemGroupedBackground))
-        .navigationTitle("Report")
+        .navigationTitle("Program Sets")
         .reportActions()
     }
 }
@@ -75,7 +77,7 @@ struct ReportContentsCard: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
-            Text(programs.count == 1 ? "1 program in this report" : "\(programs.count) programs in this report")
+            Text(programs.count == 1 ? "1 program in this set" : "\(programs.count) programs in this set")
                 .font(.headline)
                 .accessibilityAddTraits(.isHeader)
             ForEach(Array(programs.enumerated()), id: \.element.id) { index, program in
@@ -125,7 +127,7 @@ struct ReportProgramSection: View {
                 }
                 Menu {
                     Button(role: .destructive) { store.toggleInReport(program) } label: {
-                        Label("Remove from report", systemImage: "minus.circle")
+                        Label("Remove from set", systemImage: "minus.circle")
                     }
                 } label: {
                     Image(systemName: "ellipsis.circle")
@@ -163,7 +165,7 @@ struct ReportEmptyView: View {
         ContentUnavailableView {
             Label("No programs yet", systemImage: "list.bullet.clipboard")
         } description: {
-            Text("Add every program in a client's progress report to see all of their protocols on one page.")
+            Text("Put several programs together, such as every program in a progress report, to see all their protocols on one page.")
         } actions: {
             Button("Add programs") { sheets.showingPicker = true }
                 .buttonStyle(.borderedProminent)
@@ -222,23 +224,24 @@ struct ReportActions: ViewModifier {
                             .disabled(store.savedPrograms.isEmpty)
                         Button("Preview PDF", systemImage: "doc.richtext") { sheets.showingPDF = true }
                             .disabled(store.reportPrograms.isEmpty)
-                        Button("Clear report", systemImage: "trash", role: .destructive) { sheets.confirmingClear = true }
+                        Button("Clear set", systemImage: "trash", role: .destructive) { sheets.confirmingClear = true }
                             .disabled(store.reportPrograms.isEmpty)
                     } label: {
                         Image(systemName: "ellipsis.circle")
                     }
-                    .accessibilityLabel("More report options")
+                    .accessibilityLabel("More program set options")
                     Menu {
                         Section("Share as one PDF") {
                             Button("Regular protocols", systemImage: "doc.text") { share(.regular) }
                             Button("Simplified protocols", systemImage: "list.number") { share(.simplified) }
+                            Button("Short handouts", systemImage: "doc.plaintext") { share(.handout) }
                         }
                     } label: {
                         Image(systemName: "square.and.arrow.up")
                     }
                     .disabled(store.reportPrograms.isEmpty)
-                    .accessibilityLabel("Share report")
-                    .accessibilityHint("Shares every protocol in the report as one PDF, regular or simplified")
+                    .accessibilityLabel("Share program set")
+                    .accessibilityHint("Shares every protocol in the set as one PDF: regular, simplified or short handouts")
                     Button { sheets.showingPicker = true } label: { Image(systemName: "plus") }
                         .accessibilityLabel("Add programs")
                 }
@@ -256,9 +259,9 @@ struct ReportActions: ViewModifier {
             } message: {
                 Text("Please try again.")
             }
-            .confirmationDialog("Remove every program from this report?", isPresented: $bound.confirmingClear,
+            .confirmationDialog("Remove every program from this set?", isPresented: $bound.confirmingClear,
                                 titleVisibility: .visible) {
-                Button("Clear report", role: .destructive) { store.clearReport() }
+                Button("Clear set", role: .destructive) { store.clearReport() }
             }
     }
 }
@@ -295,7 +298,7 @@ struct ReportToggleButton: View {
         Button { store.toggleInReport(program) } label: {
             Image(systemName: inReport ? "list.bullet.clipboard.fill" : "list.bullet.clipboard")
         }
-        .accessibilityLabel(inReport ? "Remove from report" : "Add to report")
+        .accessibilityLabel(inReport ? "Remove from program set" : "Add to program set")
         .sensoryFeedback(.selection, trigger: inReport)
     }
 }
@@ -338,7 +341,7 @@ struct ReportListPane: View {
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Color(.systemGroupedBackground))
-        .navigationTitle("Report")
+        .navigationTitle("Program Sets")
         .reportActions()
     }
 }
@@ -351,8 +354,8 @@ struct ReportDetailPane: View {
     var body: some View {
         Group {
             if store.reportPrograms.isEmpty {
-                ContentUnavailableView("No programs in the report", systemImage: "list.bullet.clipboard",
-                                       description: Text("Tap + to add every program in the progress report."))
+                ContentUnavailableView("No programs in the set", systemImage: "list.bullet.clipboard",
+                                       description: Text("Tap + to add programs."))
             } else {
                 ReportProtocolsScroll(programs: store.reportPrograms, showContents: false, jumpTo: $jumpTo)
             }

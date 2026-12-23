@@ -15,16 +15,18 @@ struct SearchScreen: View {
     @Environment(ProgramStore.self) private var store
     @State private var query = ""
     @State private var domain: Domain?
-    @State private var design: String?
+    @State private var skill: String?
 
-    /// Designs used by at least one program's studies, in the fixed list's order.
-    private var availableDesigns: [String] {
-        let used = Set(store.programs.flatMap(\.studyDesigns))
-        return StudyDesign.all.map(\.short).filter(used.contains)
+    /// Skill types at least one program has, grouped as on the website.
+    private var availableSkills: [SkillFilter.Group] {
+        let used = Set(store.programs.flatMap(\.skillType))
+        return SkillFilter.groups
+            .map { group in SkillFilter.Group(title: group.title, skills: group.skills.filter { used.contains($0.tag) }) }
+            .filter { !$0.skills.isEmpty }
     }
 
     var body: some View {
-        let result = store.search.search(query, domain: domain, design: design)
+        let result = store.search.search(query, domain: domain, skill: skill)
         ScrollView {
             LazyVStack(alignment: .leading, spacing: 12) {
                 if let error = store.loadError {
@@ -34,22 +36,28 @@ struct SearchScreen: View {
                 }
                 if !store.programs.isEmpty {
                 DomainChips(selection: $domain)
-                if !availableDesigns.isEmpty {
-                    Picker(selection: $design) {
-                        Text("Any design").tag(String?.none)
-                        ForEach(availableDesigns, id: \.self) { d in
-                            Text(d.prefix(1).uppercased() + d.dropFirst()).tag(String?.some(d))
+                Picker(selection: $skill) {
+                    Text("Any skill type").tag(String?.none)
+                    ForEach(availableSkills, id: \.title) { group in
+                        Section(group.title) {
+                            ForEach(group.skills, id: \.tag) { Text($0.label).tag(String?.some($0.tag)) }
                         }
-                    } label: {
-                        Text("Study design")
                     }
-                    .pickerStyle(.menu)
-                    .accessibilityHint("Shows only programs with a study of this design")
+                } label: {
+                    Text("Skill type")
                 }
+                .pickerStyle(.menu)
+                .accessibilityHint("Shows only programs that teach this type of skill")
                 Text(resultLabel(result))
                     .font(.footnote)
                     .foregroundStyle(.secondary)
-                if !result.planned.isEmpty {
+                if !result.corrected.isEmpty {
+                    Text("Nothing found for “\(query.trimmingCharacters(in: .whitespaces))”. Showing results for “\(result.corrected)”.")
+                        .font(.subheadline)
+                }
+                if !result.development.isEmpty {
+                    InDevelopmentNote(titles: result.development).font(.subheadline).card()
+                } else if !result.planned.isEmpty {
                     PlannedTopicNote(topic: result.planned).font(.subheadline).card()
                 }
                 ForEach(result.matches) { program in
@@ -69,7 +77,7 @@ struct SearchScreen: View {
                         ProgramCard(program: program)
                     }
                 }
-                if result.matches.isEmpty && result.related.isEmpty && result.planned.isEmpty {
+                if result.matches.isEmpty && result.related.isEmpty && result.planned.isEmpty && result.development.isEmpty {
                     Text(emptyText)
                         .font(.subheadline)
                         .foregroundStyle(.secondary)
@@ -91,7 +99,7 @@ struct SearchScreen: View {
     private func resultLabel(_ result: ProgramSearch.Result) -> String {
         let n = result.matches.count
         return (n == 1 ? "1 program" : "\(n) programs") + (domain.map { " in \($0.name)" } ?? "")
-            + (design.map { " with a \($0) study" } ?? "")
+            + (skill.map { " tagged \(SkillFilter.label($0))" } ?? "")
             + (result.related.isEmpty ? "" : " · \(result.related.count) related")
     }
 
@@ -108,6 +116,17 @@ struct PlannedTopicNote: View {
 
     var body: some View {
         Text("“\(topic)” isn't in the library yet.").foregroundStyle(.secondary)
+    }
+}
+
+/// Names programs that are written but not published. They can't be opened or added.
+struct InDevelopmentNote: View {
+    let titles: [String]
+
+    var body: some View {
+        let more = titles.count > 6 ? " and \(titles.count - 6) more" : ""
+        Text("In development, not available yet: \(titles.prefix(6).joined(separator: ", "))\(more). Programs appear here after a BCBA reviews them.")
+            .foregroundStyle(.secondary)
     }
 }
 

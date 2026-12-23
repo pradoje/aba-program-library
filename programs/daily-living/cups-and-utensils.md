@@ -1,6 +1,6 @@
 ---
 id: prog-cups-and-utensils-001
-title: Cups and utensils
+title: Cups and Utensils
 slug: cups-and-utensils
 domain: Daily Living
 subsection: Mealtime

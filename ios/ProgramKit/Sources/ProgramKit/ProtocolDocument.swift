@@ -63,17 +63,17 @@ public enum ProtocolDocument {
         page(body(for: p, exportDate: exportDate, appName: appName, version: version))
     }
 
-    /// Several protocols in one document (the Report tab): a contents list, then each protocol
+    /// Several protocols in one document (the Program Sets tab): a contents list, then each protocol
     /// in full on its own pages, each with its own supervision disclaimer and reviewed line.
     public static func combinedHTML(for programs: [Program], exportDate: Date,
                                     appName: String = "ABA Program Library",
-                                    title: String = "Programs for progress report",
+                                    title: String = "Program set",
                                     version: ProtocolVersion = .regular) -> String {
         let date = exportDateString(exportDate)
         var out = "<p class=\"top\">\(e(appName)) · Exported \(e(date))</p>"
         out += "<h1>\(e(title))</h1>"
         let count = programs.count == 1 ? "1 program" : "\(programs.count) programs"
-        out += "<p class=\"meta\">\(count)\(version == .simplified ? " · Simplified protocols" : "")</p>"
+        out += "<p class=\"meta\">\(count)\(version == .simplified ? " · Simplified protocols" : version == .handout ? " · Short handouts" : "")</p>"
         out += "<p class=\"disclaimer\">\(e(Program.supervisionDisclaimer))</p>"
         out += "<ol class=\"contents\">" + programs.map {
             "<li>\(InlineMarkdown.html($0.title))<span class=\"meta\"> · \(e($0.metaLine))</span></li>"
@@ -91,6 +91,7 @@ public enum ProtocolDocument {
     }
 
     private static func body(for p: Program, exportDate: Date, appName: String, version: ProtocolVersion) -> String {
+        if version == .handout, p.hasSimplifiedProtocol { return handoutBody(for: p, appName: appName) }
         if version == .simplified, p.hasSimplifiedProtocol {
             return simplifiedBody(for: p, exportDate: exportDate, appName: appName)
         }
@@ -99,7 +100,7 @@ public enum ProtocolDocument {
         body += "<p class=\"top\">\(e(appName)) · Version \(e(p.version))</p>"
         body += "<h1>\(InlineMarkdown.html(p.title))</h1>"
         body += "<p class=\"meta\">\(e(p.metaLine))</p>"
-        if version == .simplified {
+        if version != .regular {
             body += "<p class=\"pending\">No simplified version of this program yet. The regular protocol is shown.</p>"
         }
         if !p.isReviewed {
@@ -145,6 +146,28 @@ public enum ProtocolDocument {
         }
         body += section("Sources", references(p))
         body += footer(p, date: date, note: "Plain-language version of the full protocol, for behavior technicians.")
+        return body
+    }
+
+    /// The short handout: the simplified parts in small type, with "When not to use this" first and one
+    /// closing block (version, review status, sources link, credit) in place of the source list.
+    private static func handoutBody(for p: Program, appName: String) -> String {
+        var body = "<div class=\"handout\">"
+        body += "<p class=\"top\">\(e(appName)) · Version \(e(p.version)) · \(e(p.reviewBadgeLabel))</p>"
+        body += "<h1>\(InlineMarkdown.html(p.title))</h1>"
+        if !p.isReviewed {
+            body += "<p class=\"pending\">BCBA review pending. This protocol is a draft and has not been approved for clinical use.</p>"
+            if let note = p.pendingDefaultsNote { body += "<p class=\"pending\">\(e(note))</p>" }
+        }
+        body += "<p class=\"disclaimer\">\(e(p.disclaimer)) Ask your BCBA before changing any step.</p>"
+        if let text = p.whenNotToUse { body += section("When not to use this", blocks(text)) }
+        for part in p.simplifiedParts {
+            let content = blocks(part.markdown)
+            body += part.title.isEmpty ? content : section(part.title, content)
+        }
+        body += "<p class=\"footer\"><strong>\(e(p.title))</strong>, version \(e(p.version)). \(e(p.reviewStatusLine))<br>"
+        body += "Sources and full protocol: \(e(p.webURL.absoluteString))#sources<br>"
+        body += "How to credit: \(e(LibrarySettings.creditText))</p></div>"
         return body
     }
 
@@ -217,6 +240,12 @@ public enum ProtocolDocument {
     .evidence { padding-left: 18pt; font-size: 9pt; color: #555; }
     .program { page-break-before: always; }
     .contents li { margin-bottom: 4pt; }
+    .handout { font-size: 9pt; line-height: 1.25; }
+    .handout h1 { font-size: 14pt; margin: 4pt 0 2pt; }
+    .handout h2 { font-size: 10.5pt; margin: 6pt 0 2pt; }
+    .handout p, .handout ul, .handout ol { margin-bottom: 2pt; }
+    .handout li { margin-bottom: 1pt; }
+    .handout .footer { margin-top: 6pt; padding-top: 3pt; font-size: 8pt; }
     .footer { margin-top: 14pt; padding-top: 6pt; border-top: 1px solid #ccc; font-size: 8.5pt; color: #555; }
     """
 }

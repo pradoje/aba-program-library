@@ -666,7 +666,7 @@ html { scroll-padding-top: 64px; }
   .page-request .content, .page-request .site-header, .page-request .site-footer { max-width: 860px; }
 }
 
-/* ---------- Report ---------- */
+/* ---------- Program Sets (report.html) ---------- */
 .report-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
 .toolbar-spacer { display: none; }
 .report-toolbar .share-wrap { margin-left: auto; }
@@ -786,9 +786,10 @@ body.sheet-open { overflow: hidden; }
 }
 @media (min-width: 1000px) { .brand { font-size: 23px; } .logo-mark { width: 36px; height: 36px; } }
 
-/* Study-design filter (Search) and evidence details (Sources) */
-.design-filter { display: flex; align-items: center; gap: 8px; margin: 4px 0 8px; font-size: 15px; color: var(--secondary); }
-.design-filter select { font: inherit; color: var(--label); background: var(--card); border: 1px solid var(--separator, #c6c6c8); border-radius: 8px; padding: 6px 10px; min-height: 36px; }
+/* Skill-type filter (Search) and evidence details (Sources) */
+.skill-filter { display: flex; align-items: center; gap: 8px; margin: 4px 0 8px; font-size: 15px; color: var(--secondary); }
+.skill-filter span { flex: none; }
+.skill-filter select { min-width: 0; max-width: 100%; font: inherit; color: var(--label); background: var(--card); border: 1px solid var(--separator, #c6c6c8); border-radius: 8px; padding: 6px 10px; min-height: 36px; }
 .source .evidence { font-size: 15px; }
 .source .evidence-note { font-size: 14px; color: var(--secondary); }
 
@@ -843,3 +844,45 @@ main p a, main .bullets a { text-decoration: underline; text-decoration-thicknes
 .copy-fallback { width: 100%; min-height: 6rem; margin-top: 0.5rem; font: inherit; }
 .steps-list { margin: 0; padding-left: 1.4rem; }
 .steps-list li { margin: 0.4rem 0; }
+
+/* Phone tab bar: "Sets" where "Program Sets" doesn't fit. */
+.wide-label { display: none; }
+@media (min-width: 760px) { .tab { white-space: nowrap; } }
+@media (min-width: 1000px) { .wide-label { display: inline; } }
+
+.corrected-note { font-size: 15px; margin: 0 4px 12px; }
+
+/* Collapsed review and research details, and jump links (program page) */
+.review-details, .research-note { font-size: 15px; }
+.review-details summary, .research-note summary { cursor: pointer; font-weight: 600; color: var(--accent); padding: 6px 0; }
+.review-details .review-note { margin: 0.25rem 0 0.5rem; }
+.review-details .studies { font-size: 13px; }
+.research-note { margin-top: 10px; }
+.jump-links { display: flex; gap: 8px; overflow-x: auto; margin: -4px -16px 0; padding: 0 16px 2px; scrollbar-width: none; }
+.jump-links::-webkit-scrollbar { display: none; }
+.jump-links a { flex: none; font-size: 14px; font-weight: 600; padding: 8px 12px; border-radius: 999px; background: var(--card); }
+@media (min-width: 1000px) { .jump-links { display: none; } }
+
+/* Short handout: the simplified protocol on one or two pages, without the source list. */
+.handout-only { display: none; }
+@media print {
+  .jump-links, .review-details summary, .research-note summary { display: none !important; }
+  html.print-handout .handout-only { display: block; }
+  html.print-handout body { font-size: 9.5pt; line-height: 1.28; }
+  html.print-handout #sources, html.print-handout .report-sources, html.print-handout .reviewed-line,
+  html.print-handout .program-header .meta, html.print-handout .program-header .summary, html.print-handout .review-details,
+  html.print-handout .review-note, html.print-handout .status-text, html.print-handout .safety-note, html.print-handout .studies,
+  html.print-handout .assessment-tags, html.print-handout .credit, html.print-handout #simplified > h2,
+  html.print-handout .version-simplified > h3.print-only, html.print-handout .report-num { display: none !important; }
+  html.print-handout .program-header { gap: 4pt; margin: 0 0 4pt; }
+  html.print-handout .program-header h1, html.print-handout .program-header h2 { font-size: 15pt; }
+  html.print-handout .disclaimer { padding: 4pt 6pt; font-size: 9.5pt; }
+  html.print-handout .panel { gap: 2pt; }
+  html.print-handout .card { padding: 2pt 0; }
+  html.print-handout .section h3 { font-size: 11pt; margin-bottom: 2pt; }
+  html.print-handout .bullets, html.print-handout .steps { gap: 1.5pt; }
+  html.print-handout .section p + p, html.print-handout .section p + ul, html.print-handout .section ul + p,
+  html.print-handout .section ol + p, html.print-handout .section p + ol { margin-top: 3pt; }
+  html.print-handout .step-num { width: 12pt; height: 12pt; font-size: 8pt; }
+  .handout-foot { border-top: 0.5pt solid #999; padding-top: 4pt; margin-top: 4pt; font-size: 8.5pt; break-inside: avoid; }
+}

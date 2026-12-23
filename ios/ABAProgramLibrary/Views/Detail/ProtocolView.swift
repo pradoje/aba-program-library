@@ -7,7 +7,7 @@ struct ProtocolView: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
-            ProtocolSection("Goal") { MarkdownBlocksView(program.goal) }
+            ProtocolSection("Goal") { GoalText(program: program) }
             if let text = program.whenNotToUse {
                 ProtocolSection("When not to use this") { MarkdownBlocksView(text) }
             }
@@ -26,6 +26,23 @@ struct ProtocolView: View {
                 FlowLayout { ForEach(program.targets, id: \.self) { Chip(text: $0) } }
             }
             ReviewedLine(program: program)
+        }
+    }
+}
+
+/// The goal, with its "How this fits the research" note collapsed (same words) so the teaching steps
+/// are closer to the top.
+struct GoalText: View {
+    let program: Program
+
+    var body: some View {
+        let parts = program.goalParts
+        MarkdownBlocksView(parts.goal)
+        if let note = parts.researchNote {
+            DisclosureGroup("How this fits the research") {
+                MarkdownBlocksView(note).padding(.top, 6)
+            }
+            .font(.subheadline)
         }
     }
 }

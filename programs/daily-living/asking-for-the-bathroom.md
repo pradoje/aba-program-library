@@ -1,6 +1,6 @@
 ---
 id: prog-asking-for-the-bathroom-001
-title: Asking for the bathroom
+title: Asking for the Bathroom
 slug: asking-for-the-bathroom
 domain: Daily Living
 subsection: Toileting

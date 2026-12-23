@@ -1,7 +1,7 @@
 import SwiftUI
 import ProgramKit
 
-/// Search the library and check off every program in the report. Checked programs show first and can be reordered.
+/// Search the library and check off every program in the set. Checked programs show first and can be reordered.
 struct ReportPickerSheet: View {
     @Environment(ProgramStore.self) private var store
     @Environment(\.dismiss) private var dismiss
@@ -22,7 +22,7 @@ struct ReportPickerSheet: View {
                             .onMove { store.moveInReport(fromOffsets: $0, toOffset: $1) }
                             .onDelete { store.removeFromReport(atOffsets: $0) }
                         } header: {
-                            Text("In this report (\(store.reportPrograms.count))")
+                            Text("In this set (\(store.reportPrograms.count))")
                         } footer: {
                             Text("Tap Edit to change the order. The protocols appear in this order.")
                         }
@@ -36,7 +36,9 @@ struct ReportPickerSheet: View {
                         }
                     }
                 } else if results.isEmpty && result.related.isEmpty {
-                    if result.planned.isEmpty {
+                    if !result.development.isEmpty {
+                        InDevelopmentNote(titles: result.development)
+                    } else if result.planned.isEmpty {
                         ContentUnavailableView.search(text: query)
                     } else {
                         PlannedTopicNote(topic: result.planned)
@@ -56,6 +58,7 @@ struct ReportPickerSheet: View {
                             Text(result.note)
                         }
                     }
+                    if !result.development.isEmpty { InDevelopmentNote(titles: result.development) }
                 }
             }
             .listStyle(.insetGrouped)
@@ -95,7 +98,7 @@ struct ReportPickerRow: View {
         }
         .buttonStyle(.plain)
         .accessibilityAddTraits(checked ? .isSelected : [])
-        .accessibilityHint(checked ? "Removes it from the report" : "Adds it to the report")
+        .accessibilityHint(checked ? "Removes it from the set" : "Adds it to the set")
         .sensoryFeedback(.selection, trigger: checked)
     }
 }
@@ -193,16 +196,19 @@ struct ReportPasteSheet: View {
         switch line.match {
         case .exact(let program):
             if store.isInReport(program) {
-                Text("\(program.title) · already in the report").foregroundStyle(.secondary)
+                Text("\(program.title) · already in this set").foregroundStyle(.secondary)
             } else {
                 Label(program.title, systemImage: "checkmark.circle.fill")
             }
-        case .suggest(let options, let note):
+        case .suggest(let options, let note, let development):
             Picker("No exact match", selection: $choices[line.text]) {
                 Text("Leave out").tag(Program?.none)
                 ForEach(options) { Text($0.title).tag(Program?.some($0)) }
             }
             if !note.isEmpty { Text(note).font(.footnote).foregroundStyle(.secondary) }
+            if !development.isEmpty { InDevelopmentNote(titles: development).font(.footnote) }
+        case .development(let titles):
+            InDevelopmentNote(titles: titles)
         case .planned(let topic):
             PlannedTopicNote(topic: topic)
         case .none, .empty:

@@ -1,6 +1,6 @@
 ---
 id: prog-waiting-in-public-001
-title: Waiting in public
+title: Waiting in Public
 slug: waiting-in-public
 domain: Daily Living
 subsection: Out in the community
