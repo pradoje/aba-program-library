@@ -1,14 +1,14 @@
 import SwiftUI
 import ProgramKit
 
-/// "BCBA review pending" for drafts, "BCBA reviewed" once approved, "Independently reviewed" only
+/// "BCBA review pending" for drafts, "BCBA reviewed · 1 reviewer" once approved, "Independently reviewed" only
 /// after a second review by someone who doesn't maintain the library.
 struct ReviewBadge: View {
     let program: Program
 
     var body: some View {
         let reviewed = program.isReviewed
-        Label(!reviewed ? "BCBA review pending" : program.independentReviews.isEmpty ? "BCBA reviewed" : "Independently reviewed",
+        Label(program.reviewBadgeLabel,
               systemImage: reviewed ? "checkmark.seal.fill" : "clock")
             .font(.caption.weight(.semibold))
             .padding(.horizontal, 8)

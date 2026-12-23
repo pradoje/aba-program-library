@@ -1,8 +1,10 @@
 // A substantive revision must lose its approval; placeholders must never be published.
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { readFileSync, readdirSync } from "node:fs";
+import { join } from "node:path";
 import { contentHash } from "../scripts/lib/review.js";
-import { makeFixture, markSyntheticReviewed, readProgram, writeProgram, run } from "./fixture.js";
+import { makeFixture, markSyntheticReviewed, readProgram, writeProgram, run, REPO } from "./fixture.js";
 
 test("content hash ignores review fields and reviewer notes, but not content", () => {
   const data = { title: "T", summary: "S", status: "draft", reviewedBy: "pending", reviewedDate: "pending", version: "1.0" };
@@ -44,4 +46,14 @@ test("a placeholder in the unpublished reviewer notes is allowed", () => {
   writeProgram(root, "toothbrushing", data, withNotes);
   const r = run(root, "validate.js", ["--offline"]);
   assert.equal(r.code, 0, r.out);
+});
+
+test("reviewed programs' notes don't call themselves a draft (View source file opens them on GitHub)", () => {
+  for (const domain of readdirSync(join(REPO, "programs"))) {
+    for (const f of readdirSync(join(REPO, "programs", domain)).filter((n) => n.endsWith(".md"))) {
+      const text = readFileSync(join(REPO, "programs", domain, f), "utf8");
+      if (!/^status: reviewed$/m.test(text)) continue;
+      assert.doesNotMatch(text, /DRAFT for BCBA review/, `${f}: update the first line of Notes for reviewers (not part of the approval fingerprint)`);
+    }
+  }
 });

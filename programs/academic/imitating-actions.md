@@ -231,9 +231,9 @@ Your BCBA sets the exact rule. Tell your BCBA when the learner copies about 80â€
 
 ## Notes for reviewers
 
-_Not published. Remove or resolve these before the program is marked reviewed._
+_Not shown on the website or in the app. These drafting notes are kept as a record._
 
-- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- **Review status:** see `status`, `version` and `reviewedDate` at the top of this file for whether the current version is approved, and `reviewHistory` for earlier reviews. These notes were written while the program was being drafted, so some lines still read as open questions. An approved program has no flagged lines left: the approval script refuses them. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **Young et al. (1994) full text read 2026-12-08 (open access on PMC, PMC1297853, scanned PDF):** attending routine, 6-s wait, match scoring, session structure, unreinforced probes and the no-prompt approach now come from it. Ingersoll & Schreibman (2006) full text read 2026-12-08 via ProQuest. The reciprocal imitation phases, model rate, three-model rule and physical prompt now come from it. **Added for the reviewing BCBA's OK:** Miller et al. (2015, JABA), read in full 2026-12-08 via the publisher. It supplies the prompt-delay steps and the mirror option. It is a single-child study. The prompt hierarchy and object-before-motor ordering are from common practice.
 - Vineland tag: dropped at review (Gross Motor was only approximate; imitation is not a Vineland subdomain).
 - Domain fit: imitation sits in Academic > Copying actions per the goal list, though it is often thought of as an early learning skill.

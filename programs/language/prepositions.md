@@ -310,9 +310,9 @@ Your BCBA sets the exact rule. Tell your BCBA when taught pairs are at least 8 o
 
 ## Notes for reviewers
 
-_Not published. Remove or resolve these before the program is marked reviewed._
+_Not shown on the website or in the app. These drafting notes are kept as a record._
 
-- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- **Review status:** see `status`, `version` and `reviewedDate` at the top of this file for whether the current version is approved, and `reviewHistory` for earlier reviews. These notes were written while the program was being drafted, so some lines still read as open questions. An approved program has no flagged lines left: the approval script refuses them. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed (2026-12-08 and 2026-12-22) and Crossref (2026-12-22). **Full text read:** McGee et al. (1985), Pauwels et al. (2015) and Hicks et al. (2011) open access on PMC; Kodak et al. (2016) and Lee et al. (2025) via the publisher. **Read in part:** Frisch & Schumaker (1974), method and most results from the scanned pages. **Published abstract only:** Sailor & Taman (1972), Simeone et al. (2023).
 - The new sources fill a gap in the earlier draft, which had no study of following directions with place words.
 - Older studies used food as the reinforcer and one used it for every correct answer. The protocol leaves the choice to the learner's preferences.

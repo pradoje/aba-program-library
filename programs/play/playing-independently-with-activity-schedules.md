@@ -231,9 +231,9 @@ Your BCBA sets the exact rule. Tell your BCBA when the learner stays on task and
 
 ## Notes for reviewers
 
-_Not published. Remove or resolve these before the program is marked reviewed._
+_Not shown on the website or in the app. These drafting notes are kept as a record._
 
-- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- **Review status:** see `status`, `version` and `reviewedDate` at the top of this file for whether the current version is approved, and `reviewHistory` for earlier reviews. These notes were written while the program was being drafted, so some lines still read as open questions. An approved program has no flagged lines left: the approval script refuses them. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification note:** Authors, titles, volumes, pages and DOIs were checked against PubMed records on 2026-12-08. **MacDuff et al. (1993) full text read 2026-12-08 (open access on PMC, PMC1297722, scanned PDF):** binder set-up, the single instruction and 10-s wait, guidance from behind with no spoken prompts, the fading steps, the 80% / 5-session criterion and the reorder and new-photo tests now come from it. **Source swap for the reviewing BCBA's OK:** Bryan & Gast (2000, J Autism Dev Disord) was replaced by Brodhead et al. (2018, JABA), read in full 2026-12-08 via the publisher. Bryan & Gast was paywalled and not read. It was a classroom replication of the same graduated-guidance method already covered by MacDuff et al. Brodhead et al. adds a tablet version and an error-correction detail.
 - MacDuff et al. worked with boys aged 9–14 in a group home, in 60-minute sessions; adjust schedule length for younger learners.
 - Overlap: "Following a schedule" in Daily Living could reuse this procedure for chores and routines.

@@ -9,6 +9,7 @@ import { loadReviewers, findReviewer } from "./reviewers.js";
 import { evidenceSummary } from "./evidence.js";
 import { loadDefaults, substitute, tokensIn } from "./defaults.js";
 import { contentHash } from "./review.js";
+import { mentionIndex, labelUnpublished, IN_DEVELOPMENT } from "./mentions.js";
 
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), "../..");
 
@@ -119,16 +120,27 @@ const BODY_KEYS = [...Object.values(SECTIONS), ...Object.values(SAFETY_SECTIONS)
 // A Markdown link to another program's page: [text](slug.html), (programs/slug.html) or (../programs/slug.html).
 const PROGRAM_LINK = /\[([^\]]+)\]\((?:\.\.\/)?(?:programs\/)?([a-z0-9]+(?:-[a-z0-9]+)*)\.html\)/g;
 
-/// Turns links to programs that this build does not publish into plain text, so no page or app
-/// screen points at a program that isn't there.
-export function unlinkUnpublished(p, publishedSlugs, allSlugs) {
-  const fix = (text) =>
-    typeof text === "string"
-      ? text.replace(PROGRAM_LINK, (m, label, slug) => (allSlugs.has(slug) && !publishedSlugs.has(slug) ? label : m))
-      : text;
-  const out = { ...p, summary: fix(p.summary) };
-  for (const k of BODY_KEYS) if (out[k] != null) out[k] = fix(out[k]);
+/// The text fields where a program names other programs.
+const MENTION_KEYS = [...BODY_KEYS, "summary", "masteryCriteria"];
+const MENTION_LISTS = ["prerequisites", "materials", "targets"];
+
+/// Applies `fn` to every text field that can name another program.
+export function mapProgramText(p, fn) {
+  const out = { ...p };
+  for (const k of MENTION_KEYS) if (out[k] != null) out[k] = fn(out[k]);
+  for (const k of MENTION_LISTS) if (out[k]) out[k] = out[k].map(fn);
   return out;
+}
+
+/// Marks every program this build does not publish as "[in development]" where another program
+/// names it, and turns links to it into plain text, so no page or app screen points at a program
+/// that isn't there. Only the build output changes, never the approved files.
+export function markUnpublished(p, publishedSlugs, allSlugs, index) {
+  return mapProgramText(p, (text) =>
+    typeof text === "string"
+      ? labelUnpublished(text, index, publishedSlugs)
+          .replace(PROGRAM_LINK, (m, label, slug) => (allSlugs.has(slug) && !publishedSlugs.has(slug) ? `${label} ${IN_DEVELOPMENT}` : m))
+      : text);
 }
 
 /// A reviewed program gets its reviewer's public details from reviewers.yml (the only place the
@@ -223,8 +235,9 @@ export function loadPrograms({ includeDrafts = false, includeBacklog = false, wi
     .map((p) => withEvidence(withReviewer(p, reviewers)));
   const allSlugs = new Set(all.map((p) => p.slug));
   const publishedSlugs = new Set(shown.map((p) => p.slug));
+  const index = mentionIndex(all);
   return shown
-    .map((p) => unlinkUnpublished(p, publishedSlugs, allSlugs))
+    .map((p) => markUnpublished(p, publishedSlugs, allSlugs, index))
     .sort(
       (a, b) =>
         DOMAIN_ORDER.indexOf(a.domain) - DOMAIN_ORDER.indexOf(b.domain) ||

@@ -246,9 +246,9 @@ Your BCBA sets the exact rule and tells you which count to use. Tell your BCBA w
 
 ## Notes for reviewers
 
-_Not published. Remove or resolve these before the program is marked reviewed._
+_Not shown on the website or in the app. These drafting notes are kept as a record._
 
-- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- **Review status:** see `status`, `version` and `reviewedDate` at the top of this file for whether the current version is approved, and `reviewHistory` for earlier reviews. These notes were written while the program was being drafted, so some lines still read as open questions. An approved program has no flagged lines left: the approval script refuses them. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed (2026-12-09 and 2026-12-22) and Crossref (2026-12-22). **Full text read:** Frampton et al. (2016) via the publisher; Jimenez-Gomez et al. (2019), Kohler & Malott (2014) and Bak et al. (2021) open access on PMC. **Published abstract only:** Simeone et al. (2023).
 - **Matos et al. (2022)** is in Portuguese, with no DOI found, so its link goes to the Redalyc page. It was read through an automatic English account of the full text; a reviewer who reads Portuguese may want to check the numbers.
 - **Evidence gap:** no study found taught describing busy scenes. Step 8 is proposed practice.

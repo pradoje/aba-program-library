@@ -5,6 +5,7 @@ import { readFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
 import { runInNewContext } from "node:vm";
 import { load as yamlLoad } from "js-yaml";
+import { withoutLabels } from "./mentions.js";
 
 /// The browser search library (website/assets/search.js), for tests and build checks.
 export function loadSearchLib(root) {
@@ -34,7 +35,7 @@ export function loadSearchTerms(root, knownSlugs) {
 }
 
 /// Searchable text of a program: summary, domain, subsection, skill tags and example targets.
-export const searchText = (p) => [p.summary, p.domain, p.subsection, ...p.skillType, ...p.targets].join(" \n ");
+export const searchText = (p) => [p.summary, p.domain, p.subsection, ...p.skillType, ...p.targets].map(withoutLabels).join(" \n ");
 
 /// The JSON the pages embed for ABASearch.buildIndex. Only published programs are included, and
 /// curated terms are limited to them.

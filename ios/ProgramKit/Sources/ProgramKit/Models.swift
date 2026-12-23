@@ -443,6 +443,13 @@ public extension Program {
 
     var isReviewed: Bool { status == .reviewed }
 
+    /// Badge text, the same words as the website: "Independently reviewed" only after a second
+    /// review by someone who doesn't maintain the library.
+    var reviewBadgeLabel: String {
+        guard isReviewed else { return "BCBA review pending" }
+        return independentReviews.isEmpty ? "BCBA reviewed · 1 reviewer" : "Independently reviewed"
+    }
+
     /// "Jane Doe, BCBA (BACB certification 1-00-00000)", or reviewedBy when the file has no reviewer details.
     var reviewedByDisplay: String { reviewer?.displayName ?? reviewedBy }
 

@@ -28,7 +28,7 @@ You don't need to be a BCBA to contribute. Every program is reviewed by a BCBA b
    - Folders: `language`, `social`, `daily-living`, `play`, `academic`.
    - `slug` must match the file name, and `domain` must match the folder.
 2. Fill in the data header at the top. Keep `release: backlog` and `status: draft`, and leave `reviewedBy` and `reviewedDate` as `pending`. Only a maintainer moves a program to `release: launch`, and only the approve command (below) records a review.
-3. Write the body sections in this order: **Goal, When not to use this, Teaching procedure, Prompting strategy, Error correction, Assent and stopping, Reinforcement, Generalization.** The two safety sections (When not to use this, Assent and stopping) are required for launch programs and optional for backlog programs. Put open questions in an optional **Notes for reviewers** section at the end; it is never published. After Generalization add a **Simplified protocol**: the same protocol in plain language for behavior technicians, with the `###` parts shown in the template (What you're teaching, Get ready, Steps, If they get it wrong or don't respond, When to stop and tell your BCBA, Rewards, When it's learned). Launch programs must have it, including the "When to stop and tell your BCBA" part. The app and website show it in a Simplified tab and can export it as a PDF.
+3. Write the body sections in this order: **Goal, When not to use this, Teaching procedure, Prompting strategy, Error correction, Assent and stopping, Reinforcement, Generalization.** The two safety sections (When not to use this, Assent and stopping) are required for launch programs and optional for backlog programs. Put open questions in an optional **Notes for reviewers** section at the end; the website and app don't show it, but the file is public on GitHub. After Generalization add a **Simplified protocol**: the same protocol in plain language for behavior technicians, with the `###` parts shown in the template (What you're teaching, Get ready, Steps, If they get it wrong or don't respond, When to stop and tell your BCBA, Rewards, When it's learned). Launch programs must have it, including the "When to stop and tell your BCBA" part. The app and website show it in a Simplified tab and can export it as a PDF.
 4. For each source, write a one- or two-sentence summary of what the study found, in your own words, and set its `role`: Primary study, Replication, Review or Guideline. Also give its `design` (single-case, randomized trial, group comparison, case study, review, other), `participants` (a number, `"not applicable"` or `"unconfirmed"`), `ages` and `population`. These are required for launch programs. If the paper doesn't confirm a detail, write `"unconfirmed"`; never guess.
 
 ### Check your file before you open a pull request (optional)
@@ -56,7 +56,7 @@ The same checks run automatically on every pull request, so you can skip this st
 A BCBA reviewer checks that:
 
 - the procedure is clinically accurate and safe, and fits the skill;
-- each source summary and its evidence details match the cited paper, and each citation is correct;
+- each source summary and its evidence details agree with the cited paper as far as it could be read, details that couldn't be checked say "not confirmed from the full text", and each citation is correct;
 - the text is original, not copied;
 - ⚑ items are either supported by a source or acceptable as written;
 - the safety sections ("When not to use this", "Assent and stopping", "When to stop and tell your BCBA") fit the skill;
@@ -75,7 +75,11 @@ npm run approve -- <slug>                       # one reviewer listed
 npm run approve -- <slug> --reviewer <id>       # several reviewers listed
 ```
 
-It refuses while the file still has a ⚑, `[PLACEHOLDER]` or `[REVIEW]` marker, a source with `"unconfirmed"` evidence, a clinical default (`{{default:…}}`) that hasn't been approved yet, or any other validation error. When it succeeds it writes `status: reviewed`, `reviewedBy: "Name, Credential"`, today's date and the content hash, and changes nothing else. Committing is a separate step.
+It refuses while the file still has a ⚑, `[PLACEHOLDER]` or `[REVIEW]` marker, a source whose design, participants, ages or population is exactly `"unconfirmed"`, a clinical default (`{{default:…}}`) that hasn't been approved yet, or any other validation error. When it succeeds it writes `status: reviewed`, `reviewedBy: "Name, Credential"`, today's date and the content hash, and changes nothing else. Committing is a separate step. It does not refuse a detail written out as "not confirmed from the full text"; the source's entry shows that wording, and the site counts those sources on its [How programs are made](https://www.abaprogramlibrary.com/how-programs-are-made.html) page.
+
+Before approval, replace any "DRAFT for BCBA review" line in **Notes for reviewers** (`npm test` checks this). Those notes are not part of the content hash, so editing them never affects an approval.
+
+**What the badge says.** "BCBA reviewed · 1 reviewer" until a reviewer who does not maintain the library has also approved the same version, recorded in `additionalReviews`. Then it says "Independently reviewed".
 
 **Shared clinical defaults.** Wording used by many programs (mastery, maintenance probes, assent core and so on) lives once in [`clinical-defaults.yml`](clinical-defaults.yml), and programs include it with a token such as `{{default:assent-core}}`. The reviewer approves those defaults once; the maintainer records it with `npm run approve:defaults`. Until then, previews highlight default text as pending, and no program that uses a default can be approved. See the notes at the top of that file for the tokens and the flag-once rule.
 

@@ -249,9 +249,9 @@ Your BCBA sets the exact rule. Tell your BCBA when they get at least 13 of 15 ri
 
 ## Notes for reviewers
 
-_Not published. Remove or resolve these before the program is marked reviewed._
+_Not shown on the website or in the app. These drafting notes are kept as a record._
 
-- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- **Review status:** see `status`, `version` and `reviewedDate` at the top of this file for whether the current version is approved, and `reviewHistory` for earlier reviews. These notes were written while the program was being drafted, so some lines still read as open questions. An approved program has no flagged lines left: the approval script refuses them. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed and Crossref (2026-12-09 and 2026-12-22). **Full text read:** Bao et al. (2017) and Frampton & Shillingsburg (2020) via the publisher; Kodak & Paden (2015), Smith et al. (2016) and Grow & LeBlanc (2013) open access on PMC. **Read in part on PMC:** Shillingsburg & Frampton (2019), abstract and method.
 - The number of participants adds up the five studies. Whether anyone took part in more than one was not checked.
 - Grow and LeBlanc (2013) suggest mixing several targets from the start; Smith et al. (2016) added them one at a time. Step 7 is offered only when mixing is too hard.

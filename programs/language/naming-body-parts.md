@@ -214,9 +214,9 @@ Your BCBA sets the exact rule. Tell your BCBA when each part is named right on t
 
 ## Notes for reviewers
 
-_Not published. Remove or resolve these before the program is marked reviewed._
+_Not shown on the website or in the app. These drafting notes are kept as a record._
 
-- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- **Review status:** see `status`, `version` and `reviewedDate` at the top of this file for whether the current version is approved, and `reviewHistory` for earlier reviews. These notes were written while the program was being drafted, so some lines still read as open questions. An approved program has no flagged lines left: the approval script refuses them. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed on 2026-12-09. **Full text read for all three sources:** LaLonde 2020 on PMC (open access); Leaf 2016 and Rajagopal 2021 via Wiley.
 - **Evidence gap:** no study found that taught body-part names as the main skill. Leaf 2016 and LaLonde 2020 support the general naming procedure; Rajagopal 2021 used body parts inside sensation phrases. Body-part-specific steps are proposed practice.
 - **Added 2026-12-19:** evidence details for each source; the "How this fits the research" note; a review, Bak et al. (2021, tact teaching, full text read on PMC). Rajagopal et al. (2021): 3 participants and a multiple baseline design, from the abstract and a copy of the method section; ages use the "not confirmed from the full text" wording. The reviewing BCBA accepted every flagged line as written on 2026-12-19.

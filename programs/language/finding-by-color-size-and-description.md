@@ -232,9 +232,9 @@ Your BCBA sets the exact rule. Tell your BCBA when they get at least 13 of 15 ri
 
 ## Notes for reviewers
 
-_Not published. Remove or resolve these before the program is marked reviewed._
+_Not shown on the website or in the app. These drafting notes are kept as a record._
 
-- DRAFT for BCBA review. Lines marked with the flag symbol in the protocol are clinical wording not taken from a cited source, and each one needs the reviewing BCBA's approval. Each decision is flagged once, in the regular protocol; the simplified protocol restates it without a second flag. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
+- **Review status:** see `status`, `version` and `reviewedDate` at the top of this file for whether the current version is approved, and `reviewHistory` for earlier reviews. These notes were written while the program was being drafted, so some lines still read as open questions. An approved program has no flagged lines left: the approval script refuses them. Wording shared by many programs comes from clinical-defaults.yml and is approved there once.
 - **Verification:** citation details checked against PubMed and Crossref (2026-12-09 and 2026-12-22). **Full text read:** Bao et al. (2017) via the publisher; Grow & LeBlanc (2013) and Frampton et al. (2019, method and first results) open access on PMC. **Read except for the end of the discussion:** Bergmann et al. (2021), via the publisher. Hume et al. (2021) as already used in Finding Items.
 - **Evidence gap:** searches on 2026-12-22 found no study that taught finding by size or describing words directly. The mastery rule is borrowed from Bao et al. (2017), who taught other features.
 - **2026-12-22:** the reviewing BCBA accepted every flagged line as written.

@@ -229,6 +229,8 @@ body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
 .bookmark[aria-pressed="true"] .icon { fill: var(--coral); }
 .program-card .bookmark { position: absolute; top: 6px; right: 6px; }
 
+/* "[in development]" after the name of a program that is not published yet. */
+.in-development { color: var(--secondary); font-size: 0.9em; white-space: nowrap; }
 mark.placeholder { background: var(--placeholder); color: #000; border-radius: 3px; padding: 0 2px; }
 
 /* ---------- search ---------- */

@@ -22,7 +22,8 @@
 import { writeFileSync, mkdirSync, rmSync, cpSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { createHash } from "node:crypto";
-import { ROOT, DOMAIN_ORDER, loadPrograms, loadPublicReviewers } from "./lib/programs.js";
+import { ROOT, DOMAIN_ORDER, loadPrograms, loadPublicReviewers, mapProgramText } from "./lib/programs.js";
+import { mentionIndex, linkPublished, withoutLabels, IN_DEVELOPMENT } from "./lib/mentions.js";
 import { reviewerWithCertification } from "./lib/reviewers.js";
 import { sourceEvidenceLine, studyDesigns, DESIGN_SHORT, sourceKind } from "./lib/evidence.js";
 import { PLACEHOLDER_RE } from "./lib/review.js";
@@ -94,11 +95,13 @@ function inline(md) {
   let s = esc(md).split(PENDING_OPEN).join("\u0001").split(PENDING_CLOSE).join("\u0002");
   const codes = [];
   s = s.replace(/`([^`]+)`/g, (_, c) => `\u0000${codes.push(c) - 1}\u0000`);
-  s = s.replace(/\[([^\]]+)\]\(((?:https?:\/\/|mailto:|[\w-]+\.html)[^\s)]*)\)/g, '<a href="$2">$1</a>');
+  s = s.replace(/\[([^\]]+)\]\(((?:https?:\/\/|mailto:|(?:programs\/)?[\w-]+\.html)[^\s)]*)\)/g, '<a href="$2">$1</a>');
   s = s.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
   s = s.replace(/(^|[^*\w])\*(?!\s)(.+?)\*(?!\w)/g, "$1<em>$2</em>");
   s = s.replace(/\u0000(\d+)\u0000/g, (_, i) => `<code>${codes[i]}</code>`);
   s = s.replace(/\[(?:PLACEHOLDER|REVIEW)[^\]]*\]?/g, (m) => `<mark class="placeholder">${m}</mark>`);
+  // Programs named in the text that this build does not publish (scripts/lib/mentions.js).
+  s = s.split(IN_DEVELOPMENT).join(`<span class="in-development">${IN_DEVELOPMENT}</span>`);
   // Shared clinical defaults that are not approved yet (clinical-defaults.yml), previews only.
   s = s.replace(/\u0001/g, '<mark class="default-pending" title="Shared clinical default, awaiting BCBA approval">').replace(/\u0002/g, "</mark>");
   return s;
@@ -233,11 +236,14 @@ const shareMenu = () => `<span class="share-wrap">
   </span>
 </span>`;
 
+// "Independently reviewed" needs a second review by someone who does not maintain the library
+// (independentReviews in scripts/lib/programs.js). Until then the badge says one person reviewed it.
+// Keep in step with Program.reviewBadgeLabel in the app (ProgramKit).
+const ONE_REVIEWER = "BCBA reviewed · 1 reviewer";
+const reviewedLabel = (p) => (p.independentReviews?.length ? "Independently reviewed" : ONE_REVIEWER);
 const reviewBadge = (p) =>
   isReviewed(p)
-    ? p.independentReviews?.length
-      ? `<span class="badge badge-reviewed">${ICON.seal}Independently reviewed</span>`
-      : `<span class="badge badge-reviewed">${ICON.seal}BCBA reviewed</span>`
+    ? `<span class="badge badge-reviewed">${ICON.seal}${reviewedLabel(p)}</span>`
     : `<span class="badge badge-pending">${ICON.clock}BCBA review pending</span>`;
 
 /// "Jane Doe, BCBA (BACB certification 1-00-00000)", from reviewers.yml via loadPrograms.
@@ -308,7 +314,7 @@ const bookmarkButton = (p) =>
 const programHref = (p, base) => `${base}programs/${p.slug}.html`;
 
 function searchText(p) {
-  return [p.title, ...(p.formerTitles || []), p.summary, p.domain, p.subsection, ...p.skillType, ...p.targets].join(" \n ");
+  return [p.title, ...(p.formerTitles || []), p.summary, p.domain, p.subsection, ...p.skillType, ...p.targets].map(withoutLabels).join(" \n ");
 }
 
 /// Result card used on Search and Saved (ProgramCard in the app).
@@ -559,8 +565,9 @@ function aboutPage(programs, contentVersion) {
     "Every protocol is an original, plain-language summary. No journal articles or passages are included on this site.",
     "Every source links to its DOI, PubMed or publisher page.",
     "Each study lists its design, number of participants, their ages and who took part. Most ABA studies are small single-case experiments; the library shows those details rather than giving a strength grade.",
-    "A BCBA review covers one version of a program: its regular protocol, its simplified protocol and its sources. It checks that the steps are safe, match the cited research, and mark the decisions a supervising BCBA must make for each learner. It is not a review of any individual learner's plan.",
+    "A BCBA review covers one version of a program: its regular protocol, its simplified protocol and its sources. It checks that the steps are safe, fit the cited research as far as we could read it, and mark the decisions a supervising BCBA must make for each learner. It is not a review of any individual learner's plan.",
     "If a reviewed program's content changes, its review no longer applies and it is marked **BCBA review pending** again until a BCBA reviews the new version. Earlier reviews stay listed with the version they covered.",
+    `**${ONE_REVIEWER}** means one BCBA, who also runs the library, approved that version. **Independently reviewed** would mean a second, outside reviewer did too.`,
     "Programs marked **BCBA review pending** are drafts. Their wording can still change. Items marked ⚑ are clinical decisions waiting for BCBA approval.",
     `Reviewed programs on this site right now: ${programs.filter(isReviewed).length} of ${programs.length}.`,
   ])}</div>
@@ -772,7 +779,11 @@ function simplifiedHTML(p, prefix = "") {
 
 /// Pieces of a program page, shared by the program page and the Report page.
 /// `prefix` keeps section ids unique when several programs share one page.
-function programParts(p, prefix = "") {
+function programParts(program, prefix = "") {
+  // Names of other published programs become links to them (relative to the page this goes on).
+  const folder = prefix ? "programs/" : "";
+  const p = mapProgramText(program, (t) =>
+    linkPublished(t, MENTIONS, (slug) => (slug === program.slug ? null : `${folder}${slug}.html`)));
   const tags = p.assessmentTags.length
     ? `<div class="card tags-card assessment-tags"><p class="small-heading">Assessment tags</p><div class="chip-flow">${p.assessmentTags
         .map((t) => `<span class="pill">${esc(tagLabel(t))}</span>`)
@@ -797,7 +808,7 @@ function programParts(p, prefix = "") {
     protocolSection("Reinforcement", blocksHTML(p.reinforcement), prefix),
     protocolSection("Mastery criteria", `<p>${inline(p.masteryCriteria)}</p>`, prefix),
     protocolSection("Generalization", blocksHTML(p.generalization), prefix),
-    protocolSection("Example targets", `<div class="chip-flow">${p.targets.map((t) => `<span class="pill">${esc(t)}</span>`).join("")}</div>`, prefix),
+    protocolSection("Example targets", `<div class="chip-flow">${p.targets.map((t) => `<span class="pill">${inline(t)}</span>`).join("")}</div>`, prefix),
   ].filter(Boolean).join("\n");
 
   const sourceCard = (s) => {
@@ -864,7 +875,7 @@ function reportPage(programs, contentVersion) {
   <p class="meta">${esc(metaLine(p))}</p>
   ${tags}
   <p class="badges">${reviewBadge(p)}<span class="version">Version ${esc(p.version)}</span>${studies(p)}</p>
-  <p class="status-text"><strong>Status:</strong> ${isReviewed(p) ? `BCBA reviewed (version ${esc(p.version)}, ${esc(p.reviewedDate)}). Reviewed by ${esc(reviewedByText(p))}.` : `Draft, BCBA review pending (version ${esc(p.version)})`}</p>
+  <p class="status-text"><strong>Status:</strong> ${isReviewed(p) ? `${reviewedLabel(p)} (version ${esc(p.version)}, ${esc(p.reviewedDate)}). Reviewed by ${esc(reviewedByText(p))}.` : `Draft, BCBA review pending (version ${esc(p.version)})`}</p>
   ${reviewExplanation(p, "")}
   ${draftBanner}
   <p class="summary">${inline(p.summary)}</p>
@@ -974,7 +985,6 @@ function programPage(p) {
   <span class="nav-title">${esc(p.title)}</span>
   <span class="nav-actions">
     ${shareMenu()}
-    </span>
     ${bookmarkButton(p)}
   </span>
 </div>`;
@@ -1152,9 +1162,9 @@ function methodStats(programs) {
   for (const p of programs) for (const s of p.sources || []) unique.set(s.doi || s.url || s.title, s);
   const sources = [...unique.values()];
   const has = (re) => (s) => re.test(String(s.design || ""));
-  const notConfirmed = sources.filter((s) =>
-    [s.design, s.participants, s.ages, s.population, s.evidenceNote].some((v) => /not confirmed/i.test(String(v ?? "")))
-  ).length;
+  const notConfirmedSource = (s) =>
+    [s.design, s.participants, s.ages, s.population, s.evidenceNote].some((v) => /not confirmed/i.test(String(v ?? "")));
+  const notConfirmed = sources.filter(notConfirmedSource).length;
   return {
     programs: programs.length,
     reviewed: programs.filter(isReviewed).length,
@@ -1163,6 +1173,7 @@ function methodStats(programs) {
     systematic: sources.filter(has(/systematic review|meta-analysis/i)).length,
     groupTrials: sources.filter(has(/randomized|group comparison/i)).length,
     notConfirmed,
+    notConfirmedPrograms: programs.filter((p) => (p.sources || []).some(notConfirmedSource)).length,
     withReview: programs.filter((p) => (p.sources || []).some((s) => /systematic review|meta-analysis/i.test(String(s.design || "")))).length,
   };
 }
@@ -1170,6 +1181,42 @@ function methodStats(programs) {
 /// "How programs are made": the review process, the reviewer, where the program list and the
 /// research came from, how evidence is described and known limits.
 /// Written in answer to a BCBA's public questions; the wording needs the maintainer's approval.
+const longDate = (iso) =>
+  new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-US", { timeZone: "UTC", year: "numeric", month: "long", day: "numeric" });
+
+/// Which current approvals are first reviews and which are re-reviews, from each program's
+/// reviewedDate and reviewHistory only. It says nothing about how long a review took, because
+/// that is not recorded.
+function reviewDatesSection(programs) {
+  const reviewed = programs.filter(isReviewed);
+  if (!reviewed.length) return "";
+  const again = reviewed.filter((p) => p.reviewHistory?.length);
+  const first = reviewed.filter((p) => !p.reviewHistory?.length);
+  const count = (k) => `${k} ${k === 1 ? "program" : "programs"}`;
+  const byDate = [...new Set(reviewed.map((p) => p.reviewedDate))].sort().map((d) => {
+    const on = (list) => list.filter((p) => p.reviewedDate === d).length;
+    return `**${longDate(d)}:** ${count(on(reviewed))} (${on(first)} reviewed for the first time, ${on(again)} reviewed again after a change).`;
+  });
+  const byTitle = (a, b) => a.title.localeCompare(b.title, "en");
+  const link = (p) => `<a href="programs/${p.slug}.html">${esc(p.title)}</a>`;
+  const historyRow = (p) => {
+    const past = [...p.reviewHistory].sort((a, b) => compareVersions(a.version, b.version))
+      .map((h) => `${esc(h.version)} on ${esc(h.reviewedDate)}`).join(", ");
+    return `<li>${link(p)}: version ${past}; now ${esc(p.version)} on ${esc(p.reviewedDate)}</li>`;
+  };
+  return `<h2 class="group-header">When programs were reviewed</h2>
+<div class="grouped-card">${bulletList([
+    "The date on a program is the date its **current version** was approved.",
+    ...byDate,
+    ...(again.length ? [`**${count(again.length)}** had an earlier version reviewed before the current one. When a program changes, it needs a new approval, and that replaces the date shown. The earlier dates stay in its review history.`] : []),
+    "These dates show when an approval was recorded. How long each review took is not recorded, so we don't state it.",
+  ])}
+${again.length ? `<details class="review-history"><summary>Reviewed again after a change (${again.length})</summary><ul class="history">${again.sort(byTitle).map(historyRow).join("")}</ul></details>` : ""}
+${first.length ? `<details class="review-history"><summary>Reviewed once so far (${first.length})</summary><ul class="history">${first.sort(byTitle).map((p) => `<li>${link(p)}: version ${esc(p.version)} on ${esc(p.reviewedDate)}</li>`).join("")}</ul></details>` : ""}</div>
+
+`;
+}
+
 function methodsPage(programs) {
   const n = methodStats(programs);
   const reviewers = REVIEWERS.length
@@ -1179,16 +1226,17 @@ function methodsPage(programs) {
   const body = `
 <div class="grouped-card"><p>This page explains how the programs in this library are written, checked and sourced, including what is not done yet. It is meant to help you decide how much to rely on a program. In short: each program is a summary of common ABA teaching practice with published studies as examples. <strong>One BCBA</strong> reviews every program before it is published. There has been <strong>no independent or peer review</strong> yet.</p></div>
 
-<h2 class="group-header">What "BCBA reviewed" means here</h2>
+<h2 class="group-header">What "${ONE_REVIEWER}" means here</h2>
 <div class="grouped-card">${bulletList([
-    `**One reviewer.** Every published program has been read and approved by the BCBA listed below. Right now that is the only reviewer, and it is also the person who runs the library. No second BCBA, outside expert or peer-review process has checked the programs yet.`,
-    "**What the review checks:** that the steps are clinically sound and safe for the skill; that each study summary and its details (design, number of participants, ages) match the cited paper; that citations and links are correct; that the text is original; that the safety sections fit the skill; and that every clinical choice not taken directly from a study (a prompt delay, a mastery criterion, a stopping rule) is acceptable as written.",
+    `**One reviewer.** Every published program has been read and approved by the BCBA listed below. Right now that is the only reviewer, and it is also the person who runs the library. No second BCBA, outside expert or peer-review process has checked the programs yet. The badge changes to **Independently reviewed** only when a qualified reviewer who did not develop the program has also reviewed that version.`,
+    "**What the review checks:** that the steps are clinically sound and safe for the skill; that each study summary and its details (design, number of participants, ages) agree with what we could read of the cited paper; that citations and links are correct; that the text is original; that the safety sections fit the skill; and that every clinical choice not taken directly from a study (a prompt delay, a mastery criterion, a stopping rule) is acceptable as written.",
+    "**What it could not always check:** when only an abstract could be read, some study details could not be compared with the paper itself. Those details are marked **not confirmed from the full text**. A program can be approved and published with details marked that way.",
     "**What it does not do:** it is not a formal rating of each study's methodological quality, it is not a systematic review, and it is not a review of any learner's individual plan.",
     "**A review covers one version.** If a program changes after it is approved, the site marks it **BCBA review pending** again until it is reviewed again. Earlier reviews stay listed on the program with the version they covered.",
-    "**How it is enforced.** Approvals are recorded by a script, not typed by hand. It refuses to approve a program that still has an open flag, a placeholder, or a study detail marked unconfirmed, and it stores a fingerprint of the approved text so any later change is detected.",
+    `**How it is enforced.** Approvals are recorded by a script, not typed by hand. It refuses to approve a program that still has an open flag, a placeholder, or a study detail filled in only as "unconfirmed". It does **not** refuse a detail written out as "not confirmed from the full text"; that wording stays visible in the source's entry. Right now ${n.notConfirmed} of the ${n.sources} sources have at least one such detail, and ${n.notConfirmedPrograms} of the ${n.programs} published programs cite at least one of them. The script also stores a fingerprint of the approved text, so any later change is detected.`,
   ])}</div>
 
-<h2 class="group-header">Who reviews</h2>
+${reviewDatesSection(programs)}<h2 class="group-header">Who reviews</h2>
 <div class="grouped-card">${reviewers}
 <p>The reviewer is a BCBA with clinical experience with children and adults across skill acquisition, functional communication, adaptive living skills and behavior reduction.</p>
 <p>A BCBA certification shows training and supervised experience in behavior analysis in general. It does not by itself show expertise in every skill area in this library, and you should weigh the review with that in mind.</p>
@@ -1219,8 +1267,8 @@ function methodsPage(programs) {
 
 <h2 class="group-header">Full text and abstracts</h2>
 <div class="grouped-card">${bulletList([
-    "Most sources were read in full. Some could not be, usually because the paper is behind a paywall we could not get through.",
-    `For those, the summary was written from the abstract and the publisher's details, and any detail the abstract does not give (for example the exact single-case design or the participants' ages) is written as **not confirmed from the full text**. Right now that applies to at least one detail of ${n.notConfirmed} of the ${n.sources} sources.`,
+    "Many sources were read in full, but not all. When one could not be, it was usually because the paper is behind a paywall we could not get through.",
+    `For those, the summary was written from the abstract and the publisher's details, and the source's entry says so. A detail the abstract does not give (for example the exact single-case design or the participants' ages) is written as **not confirmed from the full text**: at least one detail of ${n.notConfirmed} of the ${n.sources} sources.`,
     "The protocol steps are not copied from any single paper. They describe common practice, and are checked against the papers that were read in full and against the reviews cited.",
   ])}</div>
 
@@ -1242,7 +1290,7 @@ function methodsPage(programs) {
     "One reviewer, who also runs the library. No independent review yet.",
     "No formal appraisal of each study's quality, and no systematic search.",
     "Most cited studies are single-case experiments with a few participants each, often young autistic children, so results may not carry over to other learners.",
-    "Some study details come from abstracts only, as marked.",
+    "Some study details come from abstracts only or could not be confirmed from the full text, as marked.",
     "AI-assisted tools were used in drafting and the literature review, so errors of accuracy or interpretation are possible even after review.",
     "Programs are general teaching guides. They are a starting point for a BCBA's own assessment and clinical judgment, not an individual treatment plan.",
     `Published so far: ${n.reviewed} reviewed programs. More are in review.`,
@@ -1303,7 +1351,7 @@ function contributePage() {
     "Reviewers are listed publicly with their credential and certification number, which a maintainer checks in the certifying body's registry before adding them.",
     "Each reviewer discloses conflicts of interest (for example, selling a related curriculum or product) when they join. A reviewer does not give the independent review of a program they helped write.",
     "Independent reviews are wanted first for programs about safety, intimate care, physical assistance and behavior reduction.",
-    "The site shows \"Independently reviewed\" only after a documented review by a qualified reviewer who did not develop that version. None has happened yet.",
+    "The site shows \"Independently reviewed\" only after a documented review by a qualified reviewer who did not develop that version. None has happened yet, so every reviewed program shows \"BCBA reviewed · 1 reviewer\".",
   ])}</div>
 
 <h2 class="group-header">Not built yet</h2>
@@ -1331,6 +1379,8 @@ function contributePage() {
 const REVIEWERS = loadPublicReviewers();
 const SEARCH_TERMS = loadSearchTerms(ROOT, null).terms;
 const programs = loadPrograms({ includeDrafts: INCLUDE_DRAFTS, includeBacklog: INCLUDE_BACKLOG, withFile: true, markPendingDefaults: true });
+// Published programs only, so a name is linked only when its page exists.
+const MENTIONS = mentionIndex(programs);
 // programs.json (read by the app) carries the plain wording, without preview markers.
 const unmark = (v) => (typeof v === "string" ? stripPending(v) : Array.isArray(v) ? v.map(unmark) : v);
 const indexPrograms = programs.map(({ file, ...p }) => Object.fromEntries(Object.entries(p).map(([k, v]) => [k, k === "sources" ? v : unmark(v)])));

@@ -17,7 +17,7 @@ test("current approval is published with who, when and which version", () => {
   assert.equal(run(root, "build-site.js", ["--out", "site"]).code, 0);
   assert.deepEqual(built(root), ["greetings"]);
   const html = page(root, "greetings");
-  assert.match(html, /BCBA reviewed/);
+  assert.match(html, /<\/svg>BCBA reviewed · 1 reviewer<\/span>/);
   assert.match(html, /class="review-note">Reviewed by Test Reviewer, BCBA on 2000-01-01 · version/);
   assert.match(html, /No independent second review yet/);
   assert.doesNotMatch(html, /Independently reviewed/);
@@ -99,7 +99,8 @@ test("an independent second review counts only for a non-maintainer reviewer on 
   writeProgram(root, "greetings", data, body);
   assert.equal(run(root, "validate.js", ["--offline"]).code, 0);
   assert.equal(run(root, "build-site.js", ["--out", "site"]).code, 0);
-  assert.match(page(root, "greetings"), /Independently reviewed/);
+  assert.match(page(root, "greetings"), /<\/svg>Independently reviewed<\/span>/);
+  assert.doesNotMatch(page(root, "greetings"), /1 reviewer/);
   assert.match(page(root, "greetings"), /Independently reviewed by Second Reviewer, BCBA \(2000-02-01\), who did not develop this edition/);
 
   // A second review of different content does not count, and validation refuses it.

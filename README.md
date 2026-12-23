@@ -4,7 +4,9 @@ A free, open library of ABA skill-acquisition programs. Each program is a plain-
 
 > **Every program here must be run under the supervision of a BCBA.** These protocols are general teaching guides, not individualized treatment plans or clinical advice.
 
-**Status:** preparing the first release. Twenty programs are marked `release: launch`; the rest are `release: backlog` and are never published. Every program is still a **draft awaiting BCBA review** (`status: draft`), so the live website and the App Store build show no programs yet.
+**Status (December 23, 2026):** the website is live at [www.abaprogramlibrary.com](https://www.abaprogramlibrary.com) with **45 published programs**. The other 69 programs in this repository are drafts still in development (`release: backlog`, `status: draft`) and are not published. The iOS app in `ios/` is built from the same files. For the current count, run `npm run review:status`.
+
+**Who reviews:** one BCBA, who also maintains the library, has approved every published program. No independent review has happened yet, so programs carry the badge "BCBA reviewed · 1 reviewer". [How programs are made](https://www.abaprogramlibrary.com/how-programs-are-made.html) explains the review, the research search and the known limits.
 
 ## How it works
 
@@ -24,7 +26,7 @@ Contributor --pull request--> GitHub repo --auto-check--> BCBA review --merge-->
 
 ```
 programs/
-  language/        pronouns.md, prepositions.md, picture-exchange-communication.md
+  language/        one Markdown file per program, for example asking-for-help.md
   social/
   daily-living/
   play/
@@ -33,7 +35,10 @@ schema/
   program.schema.json     rules every program's data header must follow
 reviewers.yml             BCBA reviewers who can approve programs (name, credential, BACB number)
 clinical-defaults.yml     shared clinical wording used by many programs, approved once
-library.yml               public/private repository setting and the website's contact address
+library.yml               public/private repository setting, website address, contact address and donation link
+search-terms.yml          everyday names and abbreviations that search understands
+proposals/                proposed clinical wording changes, never published until approved (see proposals/README.md)
+docs/                     working notes, audits and the roadmap
 templates/
   program-template.md     blank program to copy
 scripts/
@@ -42,6 +47,9 @@ scripts/
   review-status.js        launch programs' status and open ⚑/[PLACEHOLDER] counts (npm run review:status)
   build-index.js          builds programs.json for the app (npm run build:index)
   build-site.js           builds the website into dist/site (npm run build:site)
+  proposals.js            checks proposals and builds a side-by-side review packet (npm run proposals:check, proposals:packet)
+  build-materials.js      builds draft data sheets for preview only (npm run build:materials)
+tests/                    regression tests (npm test)
 ios/                      SwiftUI iPhone app (see ios/README.md)
 website/                  website styles and script (see website/README.md)
 ```
@@ -51,7 +59,7 @@ website/                  website styles and script (see website/README.md)
 Each file has two parts:
 
 - **Data header (YAML front matter):** `id`, `title`, `slug`, `domain`, `subsection`, `skillType` (always a list), optional `assessmentTags`, `summary`, `disclaimer`, `prerequisites`, `materials`, `masteryCriteria`, `targets`, `sources` (each with its design, participants, ages and population), `release` (`launch` or `backlog`), `status`, `reviewedBy`, `reviewedDate`, `reviewedContentHash` (reviewed programs), `version`.
-- **Body (Markdown):** these sections, in this order: Goal, When not to use this, Teaching procedure, Prompting strategy, Error correction, Assent and stopping, Reinforcement, Generalization (the two safety sections are required for launch programs), then a Simplified protocol. An optional "Notes for reviewers" section at the end is never published.
+- **Body (Markdown):** these sections, in this order: Goal, When not to use this, Teaching procedure, Prompting strategy, Error correction, Assent and stopping, Reinforcement, Generalization (the two safety sections are required for launch programs), then a Simplified protocol. An optional "Notes for reviewers" section at the end is not shown on the website or in the app, but anyone can read it here on GitHub.
 
 Start from [`templates/program-template.md`](templates/program-template.md).
 
@@ -61,6 +69,7 @@ Start from [`templates/program-template.md`](templates/program-template.md).
 - **No article PDFs.** Add citations, DOIs and links only. Open-access articles are linked, not copied.
 - **Real citations.** Every source needs a DOI or a PubMed/publisher link that resolves. If a detail isn't confirmed, write `[PLACEHOLDER]`; never invent one.
 - **BCBA review before publishing.** Only launch programs with `status: reviewed`, a reviewer from `reviewers.yml` and a review date are published to the website and the app. Approvals are recorded with `npm run approve`, never by editing those fields by hand.
+- **Programs in development are labeled.** When a published program names one that isn't published yet, the build adds "[in development]" after the name (`scripts/lib/mentions.js`). The program file itself doesn't change.
 - **Assessment tags are names only.** Optional VB-MAPP and Vineland-3 tags store public area and subdomain names only, never milestone, task or item text. Levels are approximate.
 
 ## Contributing

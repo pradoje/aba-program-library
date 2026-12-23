@@ -20,7 +20,7 @@ test("report and program pages keep each program's own review status", () => {
   const art = (slug) => report.slice(report.indexOf(`id="r-${slug}"`), report.indexOf("</article>", report.indexOf(`id="r-${slug}"`)));
   const reviewed = art("toothbrushing");
   const pending = art("using-toys-the-right-way");
-  assert.match(reviewed, /Status:<\/strong> BCBA reviewed \(version [^,]+, 2000-01-01\)/);
+  assert.match(reviewed, /Status:<\/strong> BCBA reviewed · 1 reviewer \(version [^,]+, 2000-01-01\)/);
   assert.doesNotMatch(reviewed, /review pending/);
   assert.match(pending, /Status:<\/strong> Draft, BCBA review pending/);
   for (const a of [reviewed, pending]) {
@@ -131,4 +131,32 @@ test("preview builds are never indexed", () => {
   assert.equal(b.read("robots.txt"), "User-agent: *\nDisallow: /\n");
   assert.ok(!existsSync(join(root, "out/sitemap.xml")));
   assert.match(b.read("index.html"), /<meta name="robots" content="noindex">/);
+});
+
+test("the program header keeps Share and Save together (no stray closing tag)", () => {
+  const root = makeFixture(["toothbrushing"]);
+  const html = build(root).read("programs/toothbrushing.html");
+  const bar = html.slice(html.indexOf('<div class="nav-bar">'), html.indexOf("<main"));
+  assert.equal((bar.match(/<span\b/g) || []).length, (bar.match(/<\/span>/g) || []).length);
+  assert.match(bar, /<\/span>\s*<button class="bookmark"[^]*<\/button>\s*<\/span>\s*<\/div>/);
+});
+
+test("the methods page is accurate about unconfirmed study details and re-reviews", () => {
+  const root = makeFixture(["toothbrushing", "greetings"]);
+  markSyntheticReviewed(root, "toothbrushing");
+  markSyntheticReviewed(root, "greetings");
+  for (const [slug, reviewHistory] of [["toothbrushing", [{ version: "0.0.1", reviewedBy: "Test Reviewer, BCBA", reviewedDate: "1999-12-01" }]], ["greetings", undefined]]) {
+    const { data, body } = readProgram(root, slug);
+    delete data.reviewHistory; // review fields are not part of the fingerprint
+    writeProgram(root, slug, { ...data, ...(reviewHistory ? { reviewHistory } : {}) }, body);
+  }
+  const b = build(root, false);
+  assert.equal(b.code, 0, b.out);
+  const html = b.read("how-programs-are-made.html");
+  assert.doesNotMatch(html, /or a study detail marked unconfirmed/);
+  assert.match(html, /does <strong>not<\/strong> refuse a detail written out as &quot;not confirmed from the full text&quot;/);
+  assert.match(html, /January 1, 2000:<\/strong> 2 programs \(1 reviewed for the first time, 1 reviewed again after a change\)/);
+  assert.match(html, /Reviewed again after a change \(1\)<\/summary>[^]*version 0\.0\.1 on 1999-12-01; now/);
+  assert.match(html, /Reviewed once so far \(1\)/);
+  assert.match(html, /How long each review took is not recorded/);
 });

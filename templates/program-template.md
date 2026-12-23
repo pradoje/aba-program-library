@@ -127,4 +127,4 @@ _Required for launch programs._
 
 ## Notes for reviewers
 
-_Optional. Not published. Use this for open questions, anything you could not verify, and wording that reads like a clinical recommendation (mark those lines with ⚑)._
+_Optional. Not shown on the website or in the app, but public on GitHub. Use this for open questions, anything you could not verify, and wording that reads like a clinical recommendation (mark those lines with ⚑)._
