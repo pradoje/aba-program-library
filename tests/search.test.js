@@ -183,3 +183,30 @@ test("a term flips from in development to available when its program is publishe
   assert.equal(S.search(after, "feelings").planned, "");
   assert.deepEqual(plain(S.search(after, "feelings").development), []);
 });
+
+test("teaching procedures and behavior plans say what the library covers, and are never corrected", () => {
+  for (const [q, says] of [["shaping", /not guides to general teaching procedures/], ["token economy", /not guides/], ["prompting", /not guides/], ["behavior reduction", /no behavior reduction programs/], ["tantrums", /no behavior reduction programs/]]) {
+    const r = S.search(index, q);
+    assert.match(r.message, says, q);
+    assert.equal(r.matches.length + r.related.length, 0, q);
+    assert.equal(r.corrected, "", q);
+    assert.equal(S.matchLine(index, q).status, "message", q);
+  }
+  for (const q of ["sharring", "shaing"]) assert.equal(S.search(index, q).corrected, "sharing", q);
+});
+
+test("private parts is not answered with the body sensations program", () => {
+  const r = S.search(index, "private parts");
+  assert.equal(r.matches.length + r.related.length + r.development.length, 0);
+  assert.match(r.message, /no program about private parts/);
+  assert.equal(top("private events"), "telling-how-they-feel");
+});
+
+test("stranger danger names the Strangers draft, and tacting emotions suggests Emotions", () => {
+  const r = S.search(index, "stranger danger");
+  assert.deepEqual(titles(r), ["Strangers"]);
+  assert.equal(r.matches.length, 0);
+  const m = S.matchLine(index, "Tacting emotions");
+  assert.equal(m.status, "suggest");
+  assert.equal(m.slugs[0], "emotions");
+});

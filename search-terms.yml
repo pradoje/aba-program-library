@@ -12,6 +12,10 @@
 #   planned   a topic the library does not have yet: Search and Paste a list say so and link to
 #             Request, and never suggest it is live. Ignored once a listed program is published.
 #
+#   message   for something the library has no program for by design, such as a teaching procedure.
+#             Search and Paste a list show this line instead of programs that only mention the
+#             word, and the word is never "corrected" to a program's name. Not with programs.
+#
 # Only list a program under `programs` when the term really means that program. When in doubt,
 # use `related`. Programs that are not published yet may be listed: the build turns them into
 # "in development" messages with the title only, and they become normal results once published.
@@ -113,7 +117,7 @@ terms:
   - terms: [DTT, DTI, discrete trial training, discrete trial teaching, discrete trial instruction, discrete trials]
     related: [matching, finding-items, following-one-step-directions, yes-and-no]
     note: DTT is a way of teaching, not a skill, so there is no single DTT program. These programs name discrete trial training as one of the methods they are built from.
-  - terms: [feelings, emotion, naming feelings, naming emotions, identifying emotions, labeling emotions]
+  - terms: [feelings, emotion, naming feelings, naming emotions, identifying emotions, labeling emotions, tacting emotions, tacting feelings, tact emotions, emotion identification, emotion recognition]
     programs: [emotions]
     related: [telling-how-they-feel]
     note: Emotions teaches naming how someone else might feel. Telling How They Feel teaches telling others about body sensations and pain.
@@ -129,3 +133,11 @@ terms:
     programs: [haircuts-nails-and-doctor-visits]
   - terms: [picky eating, picky eater, food selectivity, trying foods, new foods]
     programs: [trying-new-foods]
+  - terms: [stranger danger, stranger safety, strangers, stranger awareness]
+    programs: [strangers]
+  - terms: [private parts, private body parts, body safety]
+    message: There is no program about private parts or body safety yet. You can request one below.
+  - terms: [token economy, token economies, token board, token boards, prompting, prompt fading, shaping, fading, reinforcement, differential reinforcement, extinction, punishment, preference assessment, reinforcer assessment, error correction]
+    message: This library has programs for teaching skills, not guides to general teaching procedures. How to prompt, reward and correct errors is described inside each program.
+  - terms: [behavior reduction, behavior plan, behavior plans, behavior intervention plan, BIP, tantrum, tantrums, aggression, self injury, self-injurious behavior, SIB, functional behavior assessment, FBA, functional analysis]
+    message: This library has programs for teaching skills. It has no behavior reduction programs or behavior plans, which need the BCBA's own assessment.

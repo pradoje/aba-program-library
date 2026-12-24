@@ -13,6 +13,10 @@
 // Programs that are written but not published are known here by title only (`development`). They
 // are named as "in development" and are never a match, a related program or something to add.
 //
+// A term with a `message` names something the library has no program for by design (a teaching
+// procedure, a behavior plan, a topic not covered). The search says so, and shows only programs
+// with the words in their title or curated terms, never ones that merely mention them.
+//
 // Small typos ("toothbrsh") are corrected only when nothing else was found, and `corrected` says
 // what was searched instead. A corrected pasted line is always a suggestion, never added by itself.
 (function (root, factory) {
@@ -53,7 +57,7 @@
     return String(line || "").replace(/^\s*(?:\(?\d+[.)]|\(?[a-z][.)]|[-*\u2022\u2023\u25e6\u2043\u2219>]+)\s*/i, "").trim();
   }
 
-  /// data: { programs: [{ slug, title, formerTitles, text }], terms: [{ terms, programs, related, note, planned, development }] }
+  /// data: { programs: [{ slug, title, formerTitles, text }], terms: [{ terms, programs, related, note, planned, message, development }] }
   /// `development` holds titles of programs that are not published.
   function buildIndex(data) {
     var programs = (data.programs || []).map(function (p) {
@@ -85,6 +89,7 @@
         related: related,
         note: t.note || "",
         planned: t.planned || "",
+        message: t.message || "",
         development: t.development || [],
         label: list[0] || "",
       };
@@ -100,7 +105,8 @@
     programs.forEach(function (p) { learn(p.title); });
     (data.terms || []).forEach(function (t) {
       var list = t.terms || [];
-      list.forEach(learn);
+      // Procedure names are recognized but never offered as a correction: "shaing" is "sharing".
+      if (!t.message) list.forEach(learn);
       (t.development || []).forEach(function (title) {
         development[title] = (development[title] || tokens(title)).concat(tokens(list.join(" ")));
       });
@@ -182,11 +188,11 @@
     return null;
   }
 
-  /// Search box. Returns { matches: [{slug, score}], related: [slug], note, planned, development: [title], corrected, term }.
+  /// Search box. Returns { matches: [{slug, score}], related: [slug], note, planned, message, development: [title], corrected, term }.
   /// `matches` is ranked; `related` holds curated related programs not already in `matches`.
   function search(index, query) {
     var out = searchWords(index, query);
-    if (out.matches.length || out.related.length || out.planned || out.development.length) return out;
+    if (out.matches.length || out.related.length || out.planned || out.message || out.development.length) return out;
     var fixed = correct(index, query);
     if (!fixed) return out;
     var second = searchWords(index, fixed);
@@ -197,7 +203,7 @@
 
   function searchWords(index, query) {
     var words = tokens(query);
-    var out = { matches: [], related: [], note: "", planned: "", development: [], corrected: "", term: "" };
+    var out = { matches: [], related: [], note: "", planned: "", message: "", development: [], corrected: "", term: "" };
     if (!words.length) {
       out.matches = index.programs.map(function (p) { return { slug: p.slug, score: 0 }; });
       return out;
@@ -214,7 +220,7 @@
         // Weaker match; more of the words in the title or curated terms ranks higher (20 to 29).
         score = 20 + Math.floor(9 * words.filter(function (w) { return p.titleWords.indexOf(w) >= 0 || p.aliasWords.indexOf(w) >= 0; }).length / words.length);
       }
-      if (score) out.matches.push({ slug: p.slug, score: score });
+      if (score && !(term && term.message && score < 50)) out.matches.push({ slug: p.slug, score: score });
     });
     out.matches.sort(function (a, b) {
       return b.score - a.score || index.bySlug[a.slug].title.localeCompare(index.bySlug[b.slug].title, "en");
@@ -225,10 +231,11 @@
       out.related = term.related.filter(function (s) { return !shown[s]; });
       out.note = term.note;
       out.planned = term.planned;
+      out.message = term.message;
       out.development = term.development.slice();
       out.term = term.label;
     }
-    if (!out.matches.length && !out.related.length && !out.development.length) {
+    if (!out.matches.length && !out.related.length && !out.development.length && !out.message) {
       out.development = Object.keys(index.development).filter(function (title) { return hasAll(index.development[title], words, true); }).sort();
     }
     return out;
@@ -239,6 +246,7 @@
   ///   { status: "suggest", slugs, note, development }  possible programs: the user must confirm one
   ///   { status: "development", development }        only programs that are not published yet
   ///   { status: "planned", planned }                a topic the library does not have yet
+  ///   { status: "message", message }                something the library doesn't cover, and why
   ///   { status: "none" }                            nothing found
   ///   { status: "empty" }                           blank line
   function matchLine(index, line) {
@@ -260,6 +268,7 @@
     if (slugs.length) return { status: "suggest", slugs: slugs, note: r.note, development: r.development };
     if (r.development.length) return { status: "development", development: r.development };
     if (r.planned) return { status: "planned", planned: r.planned };
+    if (r.message) return { status: "message", message: r.message };
     return { status: "none" };
   }
 

@@ -61,11 +61,13 @@ try {
   const ta = await page.inputValue("#paste-text");
   const result = await page.textContent("#paste-result");
   const html = await page.content();
+  // "tantrum" itself is a search term in the page's index, so look for it in what is shown.
+  const shownText = await page.evaluate(() => document.body.innerText);
   const list = await page.evaluate(() => JSON.parse(localStorage.getItem("aba.report")));
   check("paste keeps only matched programs (old title matched)", JSON.stringify(list) === '["handwashing","using-toys-the-right-way"]', JSON.stringify(list));
   check("pasted client text not in browser storage", !stored.includes("Fakeperson") && !stored.includes("tantrum"));
   check("paste box emptied", ta === "");
-  check("unmatched text not echoed on the page", !html.includes("Fakeperson") && !html.includes("tantrum"), result);
+  check("unmatched text not echoed on the page", !html.includes("Fakeperson") && !html.includes(NOTE) && !shownText.includes("tantrum"), result);
   check("result tells how many programs were added", /Added 2 programs/.test(result), result);
   check("paste sent no network requests", requests.length === reqBefore && outbound.length === 0, outbound.join(", "));
 

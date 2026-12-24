@@ -11,17 +11,21 @@ public struct SearchTerm: Codable, Hashable, Sendable {
     public var note: String
     /// A topic the library doesn't have yet; empty otherwise.
     public var planned: String
+    /// Shown for something the library has no program for by design, such as a teaching procedure;
+    /// empty otherwise. Missing in older files.
+    public var message: String
     /// Titles of programs that are written but not published. Named as "in development", never
     /// listed as available. Missing in older files.
     public var development: [String]
 
     public init(terms: [String], programs: [String] = [], related: [String] = [], note: String = "", planned: String = "",
-                development: [String] = []) {
+                message: String = "", development: [String] = []) {
         self.terms = terms
         self.programs = programs
         self.related = related
         self.note = note
         self.planned = planned
+        self.message = message
         self.development = development
     }
 
@@ -32,6 +36,7 @@ public struct SearchTerm: Codable, Hashable, Sendable {
         related = try c.decodeIfPresent([String].self, forKey: .related) ?? []
         note = try c.decodeIfPresent(String.self, forKey: .note) ?? ""
         planned = try c.decodeIfPresent(String.self, forKey: .planned) ?? ""
+        message = try c.decodeIfPresent(String.self, forKey: .message) ?? ""
         development = try c.decodeIfPresent([String].self, forKey: .development) ?? []
     }
 }
@@ -54,12 +59,14 @@ public struct ProgramSearch: Sendable {
         public var note = ""
         /// Set when the query is a topic the library doesn't have yet.
         public var planned = ""
+        /// Why there is no program, for something the library doesn't cover by design.
+        public var message = ""
         /// Titles of matching programs that are not published yet.
         public var development: [String] = []
         /// What was searched instead of a misspelled query; empty when nothing was corrected.
         public var corrected = ""
 
-        var isEmpty: Bool { matches.isEmpty && related.isEmpty && planned.isEmpty && development.isEmpty }
+        var isEmpty: Bool { matches.isEmpty && related.isEmpty && planned.isEmpty && message.isEmpty && development.isEmpty }
     }
 
     /// What one pasted line means.
@@ -70,6 +77,8 @@ public struct ProgramSearch: Sendable {
         /// Only programs that are not published yet, by title.
         case development([String])
         case planned(String)
+        /// Something the library doesn't cover, and why.
+        case message(String)
         case none
         case empty
     }
@@ -90,6 +99,7 @@ public struct ProgramSearch: Sendable {
         var related: [Program]
         var note: String
         var planned: String
+        var message: String
         var development: [String]
     }
 
@@ -121,7 +131,7 @@ public struct ProgramSearch: Sendable {
             Term(keys: Set(t.terms.map(Self.key)), compactKeys: Set(t.terms.map(Self.compact)),
                  exact: t.programs.compactMap { bySlug[$0] },
                  related: t.related.filter { !t.programs.contains($0) }.compactMap { bySlug[$0] },
-                 note: t.note, planned: t.planned, development: t.development)
+                 note: t.note, planned: t.planned, message: t.message, development: t.development)
         }
         for t in terms {
             let words = Self.tokens(t.terms.joined(separator: " "))
@@ -130,7 +140,8 @@ public struct ProgramSearch: Sendable {
             }
             for title in t.development { development[title, default: Set(Self.tokens(title))].formUnion(words) }
         }
-        for text in programs.map(\.title) + terms.flatMap(\.terms) {
+        // Procedure names are recognized but never offered as a correction: "shaing" is "sharing".
+        for text in programs.map(\.title) + terms.filter({ $0.message.isEmpty }).flatMap(\.terms) {
             for word in Self.rawWords(text) where word.count >= Self.minTypoLength {
                 let folded = Self.stem(word)
                 if vocabulary[folded] == nil { vocabulary[folded] = word }
@@ -163,15 +174,18 @@ public struct ProgramSearch: Sendable {
     }
 
     private func lookUp(_ query: String) -> Result {
-        let scored = scores(query)
         let term = term(for: query)
+        // For a term with a message, a program that merely mentions the words is not a match.
+        let least = (term?.message.isEmpty ?? true) ? 0 : 50
+        let scored = scores(query).filter { $0.score >= least }
         let matched = Set(scored.map(\.program.id))
         var result = Result(matches: scored.map(\.program),
                             related: (term?.related ?? []).filter { !matched.contains($0.id) },
                             note: term?.note ?? "", planned: term?.planned ?? "",
+                            message: term?.message ?? "",
                             development: term?.development ?? [])
         let words = Self.tokens(query)
-        if !words.isEmpty, result.matches.isEmpty, result.related.isEmpty, result.development.isEmpty {
+        if !words.isEmpty, result.matches.isEmpty, result.related.isEmpty, result.development.isEmpty, result.message.isEmpty {
             result.development = development.filter { Self.hasAll($0.value, words, prefixLast: true) }.keys.sorted()
         }
         return result
@@ -194,13 +208,14 @@ public struct ProgramSearch: Sendable {
             // Weaker matches need a word in the title or curated terms (score over 20), not just anywhere.
             let scored = scores(result.corrected.isEmpty ? text : result.corrected)
             let strong = scored.filter { $0.score >= 50 }
-            options = (strong.isEmpty ? scored.filter { $0.score > 20 } : strong).map(\.program) + result.related
+            options = (strong.isEmpty && result.message.isEmpty ? scored.filter { $0.score > 20 } : strong).map(\.program) + result.related
         }
         if !options.isEmpty {
             return .suggest(Array(options.prefix(6)), note: result.note, development: result.development)
         }
         if !result.development.isEmpty { return .development(result.development) }
-        return result.planned.isEmpty ? .none : .planned(result.planned)
+        if !result.planned.isEmpty { return .planned(result.planned) }
+        return result.message.isEmpty ? .none : .message(result.message)
     }
 
     // MARK: Typos

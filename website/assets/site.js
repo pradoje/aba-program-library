@@ -90,7 +90,7 @@
       correctedNote.hidden = !result.corrected;
       correctedNote.textContent = result.corrected ? "Nothing found for “" + q + "”. Showing results for “" + result.corrected + "”." : "";
 
-      plannedNote.hidden = !result.planned && !result.development.length;
+      plannedNote.hidden = !result.planned && !result.message && !result.development.length;
       plannedNote.textContent = result.development.length ? developmentText(result.development) : "";
       if (result.planned && !result.development.length) {
         plannedNote.appendChild(document.createTextNode("“" + result.planned + "” is a planned topic. There is no program for it yet. "));
@@ -98,6 +98,8 @@
         a.href = "request.html?topic=" + encodeURIComponent(result.planned);
         a.textContent = "Request it ›";
         plannedNote.appendChild(a);
+      } else if (result.message && !result.development.length) {
+        plannedNote.textContent = result.message;
       }
 
       var n = shown.length;
@@ -692,6 +694,10 @@
           counts.skipped++;
         } else if (r.status === "planned") {
           info.textContent = "“" + r.planned + "” is a planned topic, not a program yet. Left out.";
+          li.classList.add("is-skip");
+          counts.skipped++;
+        } else if (r.status === "message") {
+          info.textContent = r.message + " Left out.";
           li.classList.add("is-skip");
           counts.skipped++;
         } else {
