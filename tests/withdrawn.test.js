@@ -43,6 +43,8 @@ test("the methods page shows the note and the withdrawn versions", () => {
   const r = run(root, "build-site.js", ["--out", "site"]);
   assert.equal(r.code, 0, r.out);
   const html = readFileSync(join(root, "site/how-programs-are-made.html"), "utf8");
+  assert.match(html, /id="early-approvals"/);
+  assert.match(html, /first approvals, in December 2026, were done in large groups/);
   assert.match(html, /Test note: published, then withdrawn\./);
   assert.match(html, /Withdrawn on January 2, 2000 \(1\)/);
   assert.match(html, /version 9\.7, approved 2000-01-01/);

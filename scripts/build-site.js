@@ -281,7 +281,7 @@ const compareVersions = (a, b) => {
 /// review") are shown as what they were, a dated note from that time, followed by what happened
 /// later, so a past request never reads like a task that is still open. The records themselves
 /// are never edited.
-function reviewRecord(p) {
+function reviewRecord(p, base = "") {
   const now = isReviewed(p)
     ? `Reviewed by ${esc(reviewedByText(p))} on ${esc(p.reviewedDate)}. Covers version ${esc(p.version)}.`
     : `Version ${esc(p.version)}. BCBA review pending.`;
@@ -305,7 +305,7 @@ function reviewRecord(p) {
     .join("");
   return `<div class="reviewed-line"><p><strong>Review status:</strong> ${now}</p>${
     items
-      ? `<details class="review-history"><summary>Review history (${earlier.length} earlier ${earlier.length === 1 ? "version" : "versions"})</summary><p class="fine">Earlier reviews covered earlier versions only. Shown oldest first.</p><ol class="history">${items}</ol></details>`
+      ? `<details class="review-history"><summary>Review history (${earlier.length} earlier ${earlier.length === 1 ? "version" : "versions"})</summary><p class="fine">Earlier reviews covered earlier versions only. Shown oldest first. <a href="${base}how-programs-are-made.html#early-approvals">About the December 2026 approvals</a></p><ol class="history">${items}</ol></details>`
       : ""
   }</div>`;
 }
@@ -1046,7 +1046,7 @@ function programPage(p) {
 
   const { tags, draftBanner, sectionTitles, protocol, simplified, simplifiedTitles, sources } = programParts(p);
 
-  const reviewed = reviewRecord(p);
+  const reviewed = reviewRecord(p, base);
   const protocolTitles = hasTeachingOrder(p) ? [...sectionTitles, TEACHING_ORDER_TITLE] : sectionTitles;
 
   const navBar = `<div class="nav-bar">
@@ -1275,6 +1275,10 @@ function withdrawnNotes(programs) {
   }).join("\n");
 }
 
+/// Said plainly next to the dates, because the first approvals were recorded many at a time.
+const EARLY_APPROVALS =
+  "Our first approvals, in December 2026, were done in large groups. We are now re-reading every program one at a time. A program gets a new review date only when that reading is finished. Earlier dates stay listed so the record is complete.";
+
 /// Which current approvals are first reviews and which are re-reviews, from each program's
 /// reviewedDate and reviewHistory only. It says nothing about how long a review took, because
 /// that is not recorded.
@@ -1295,8 +1299,9 @@ function reviewDatesSection(programs) {
       .map((h) => `${esc(h.version)} on ${esc(h.reviewedDate)}`).join(", ");
     return `<li>${link(p)}: version ${past}; now ${esc(p.version)} on ${esc(p.reviewedDate)}</li>`;
   };
-  return `<h2 class="group-header">When programs were reviewed</h2>
-<div class="grouped-card">${bulletList([
+  return `<h2 class="group-header" id="early-approvals">When programs were reviewed</h2>
+<div class="grouped-card"><p>${EARLY_APPROVALS}</p>
+${bulletList([
     "The date on a program is the date its **current version** was approved.",
     ...byDate,
     ...(again.length ? [`**${count(again.length)}** had an earlier version reviewed before the current one. When a program changes, it needs a new approval, and that replaces the date shown. The earlier dates stay in its review history.`] : []),

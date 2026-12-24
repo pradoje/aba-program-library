@@ -52,6 +52,7 @@ test("earlier approvals are shown with the version they covered, never as curren
   const page = b.read("programs/accepting-no-and-waiting.html");
   assert.match(page, /BCBA review pending/);
   assert.match(page, /Earlier reviews covered earlier versions only/);
+  assert.match(page, /href="\.\.\/how-programs-are-made\.html#early-approvals"/);
   assert.match(page, /<strong>Version 1\.0<\/strong>, reviewed by BCBA on 2026-12-10/);
   // The later version is still waiting, so the history says so instead of "addressed".
   assert.match(page, /Version 1\.1 is awaiting review\./);

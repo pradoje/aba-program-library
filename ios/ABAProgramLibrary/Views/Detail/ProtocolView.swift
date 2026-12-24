@@ -146,6 +146,7 @@ struct ReviewedLine: View {
                 DisclosureGroup("Review history (\(program.reviewHistory.count) earlier)") {
                     VStack(alignment: .leading, spacing: 8) {
                         Text("Earlier reviews covered earlier versions only.")
+                        Link("About the December 2026 approvals", destination: LibrarySettings.page("how-programs-are-made.html"))
                         ForEach(program.reviewHistory, id: \.self) { review in
                             Text(historyLine(review))
                         }
