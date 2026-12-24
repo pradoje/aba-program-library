@@ -9,8 +9,8 @@
 #              contentHash: the fingerprint recorded with that approval
 
 withdrawals:
-  - date: "2026-12-23"
-    note: "On December 23, 2026 we published scoring definitions for 44 programs, then withdrew them for a more careful review. They return program by program as each one is reviewed. Until then, each of those programs shows the version approved before that change."
+  - date: "2026-12-24"
+    note: "On December 23, 2026 we published scoring definitions for 44 programs. On December 24 we withdrew them for a more careful review. They return program by program as each one is reviewed. Until then, each of those programs shows the version approved before that change."
     commit: 3566204acd2cd2b1e7dbd7880334f2f14e435388
     programs:
       - { slug: answering-wh-questions, version: "0.4", approved: "2026-12-23", contentHash: "66d051ca82e22f12" }
