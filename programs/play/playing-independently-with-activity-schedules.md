@@ -102,14 +102,18 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-19
-reviewedContentHash: "561b2200f8c5bb16"
+reviewedDate: 2026-12-23
+reviewedContentHash: "5765095330b2336d"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-17"
   note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
-version: "0.2"
+- version: "0.2"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-19"
+  note: "Covers version 0.2 only. Version 0.3 adds what a correct and an incorrect response look like."
+version: "0.3"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -228,6 +232,15 @@ The learner follows a photo schedule on their own: opens the book, does each act
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when the learner stays on task and on the right page for almost the whole session, across several sessions, with no adult nearby.
+
+## For the BCBA
+
+### Response definitions
+
+- **Correct:** Is on the right page and doing that activity, with no adult help. *Looks like:* turns the page, gets the puzzle and starts it.
+- **Incorrect:** Stops, skips a page, picks the wrong materials, or needs guidance. *Looks like:* flips two pages at once.
+
+Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

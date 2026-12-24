@@ -119,9 +119,14 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-22
-reviewedContentHash: "3fa895b9d676a156"
-version: "0.1"
+reviewedDate: 2026-12-23
+reviewedContentHash: "e03d7c30fe74ad40"
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-22"
+  note: "Covers version 0.1 only. Version 0.2 adds what a correct and an incorrect response look like."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -231,6 +236,15 @@ The learner looks toward you within 5 seconds of hearing their name, even when b
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when they respond to their own name without help at least 4 of 6 times, 3 sessions in a row, and rarely respond to other names. Also say whether it works with another person, on another day and in another place.
+
+## For the BCBA
+
+### Response definitions
+
+- **Correct:** Looks toward the caller within 5 seconds, or gives the response the BCBA chose. *Looks like:* stops playing and looks over.
+- **Incorrect:** Doesn't respond in 5 seconds, or needs a prompt. *Looks like:* keeps playing.
+
+Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

@@ -88,8 +88,8 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-22
-reviewedContentHash: "2bbbe6fa49510a4e"
+reviewedDate: 2026-12-23
+reviewedContentHash: "9c117c88370390e4"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
@@ -103,7 +103,11 @@ reviewHistory:
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-19"
   note: "Covers version 0.3 only. Version 0.4 adds what happens after teaching stops (essential-care follow-up to the new assent wording)."
-version: "0.4"
+- version: "0.4"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-22"
+  note: "Covers version 0.4 only. Version 0.5 adds what a correct and an incorrect response look like."
+version: "0.5"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -216,6 +220,15 @@ If the learner can't find their parent in a store, they call out "Mom!" or "Dad!
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when the learner does all the steps with no help, without you nearby, in stores where you never practiced.
+
+## For the BCBA
+
+### Response definitions
+
+- **Correct:** Does each part without help: calls out, finds a worker, and tells them. *Looks like:* calls "Mom!", goes to a cashier and says "I'm lost."
+- **Incorrect:** Misses a part or needs a prompt. *Looks like:* stands still, keeps shopping, or goes to another shopper.
+
+Score each part. Going straight to a worker and telling them earns full credit. Any accepted form counts. Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

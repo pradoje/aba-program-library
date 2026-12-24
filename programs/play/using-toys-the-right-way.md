@@ -108,14 +108,18 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-19
-reviewedContentHash: "e89b912e9793f1bd"
+reviewedDate: 2026-12-23
+reviewedContentHash: "9df4d74b3a566478"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-13"
   note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
-version: "0.2"
+- version: "0.2"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-19"
+  note: "Covers version 0.2 only. Version 0.3 adds what a correct and an incorrect response look like."
+version: "0.3"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -225,6 +229,15 @@ The learner adds new ways to play with toys, like rolling a car or stacking bloc
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when the learner does several different taught play actions with no help while you stay across the room, including with untaught toys. Their own safe play still counts as play.
+
+## For the BCBA
+
+### Response definitions
+
+- **Correct:** Does a taught play action without a prompt. *Looks like:* rolls the car down the ramp.
+- **Incorrect:** Does the taught action only after a prompt. Lining up, spinning or sorting toys is not incorrect. *Looks like:* rolls the car only after the adult shows how.
+
+Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

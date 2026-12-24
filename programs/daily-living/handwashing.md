@@ -116,8 +116,8 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-22
-reviewedContentHash: "03550fb89d44a8fc"
+reviewedDate: 2026-12-23
+reviewedContentHash: "cef33b22a5e074ef"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
@@ -131,7 +131,11 @@ reviewHistory:
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-19"
   note: "Covers version 0.3 only. Version 0.4 adds what happens after teaching stops (essential-care follow-up to the new assent wording)."
-version: "0.4"
+- version: "0.4"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-22"
+  note: "Covers version 0.4 only. Version 0.5 adds what a correct and an incorrect response look like."
+version: "0.5"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -253,6 +257,15 @@ For the 20 seconds, use the cue your BCBA picked that the learner likes: countin
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when the learner does every step alone 3 times in a row, then at another sink and with another adult.
+
+## For the BCBA
+
+### Response definitions
+
+- **Correct:** Does the step on their own. *Looks like:* turns on the water, then gets soap.
+- **Incorrect:** Skips it, does it wrong, doesn't start, or needs help. *Looks like:* rinses without using soap.
+
+Score each step. Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

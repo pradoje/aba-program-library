@@ -151,9 +151,14 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-22
-reviewedContentHash: "b6c21df0781d715a"
-version: "0.1"
+reviewedDate: 2026-12-23
+reviewedContentHash: "5844ff1b81237c8e"
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-22"
+  note: "Covers version 0.1 only. Version 0.2 adds what a correct and an incorrect response look like."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -268,6 +273,22 @@ The learner follows and says words that switch with the speaker: "my / your", "m
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when all 12 tries are right without help for 3 sessions in a row, and whether it works with new things, another adult and another room.
+
+## For the BCBA
+
+### Response definitions
+
+**Following directions**
+
+- **Correct:** Follows the pronoun from the speaker's side. *Looks like:* hears "Touch my ear" and points to the adult's ear.
+- **Incorrect:** Mixes up the person, doesn't respond in 3 seconds, or needs help. *Looks like:* touches their own ear.
+
+**Saying**
+
+- **Correct:** Uses the right pronoun for who is talking. *Looks like:* holds their own bag and says "mine".
+- **Incorrect:** Wrong pronoun, no answer in 3 seconds, or needs help. *Looks like:* says "yours" about their own bag.
+
+Any accepted form counts. Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

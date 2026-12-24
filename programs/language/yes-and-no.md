@@ -84,8 +84,8 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-19
-reviewedContentHash: "a3a8a1cfdae9ed53"
+reviewedDate: 2026-12-23
+reviewedContentHash: "b05ca5e5c962ebc0"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
@@ -95,7 +95,11 @@ reviewHistory:
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-19"
   note: "Covers version 0.2 only. Version 0.3 applies accepted proposals from the December 19, 2026 review packet (yes-and-no-simplified-numbers)."
-version: "0.3"
+- version: "0.3"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-19"
+  note: "Covers version 0.3 only. Version 0.4 adds what a correct and an incorrect response look like."
+version: "0.4"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -202,6 +206,21 @@ Yes and no for three different things, taught and checked separately:
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when the learner answers at least 8 of 10 offers on their own across 2 sessions (any answer counts, and every answer is honored), and when picture and fact items are right on the first daily check for 3 days in a row, including untaught items. Report each kind separately.
+
+## For the BCBA
+
+### Response definitions
+
+**Answering an offer**
+
+- Nothing is scored. The learner decides, and the answer is honored.
+
+**Pictures and facts**
+
+- **Correct:** Gives the true answer without a prompt. *Looks like:* shown a dog and asked "Is this a cat?", shakes head.
+- **Incorrect:** Gives the wrong answer, no answer, or needs a model. *Looks like:* says "yes" to "Is this a cat?"
+
+Any accepted form counts. Not wanting to take part is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

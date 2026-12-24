@@ -128,8 +128,8 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-22
-reviewedContentHash: "dbbc764c6a6e69ea"
+reviewedDate: 2026-12-23
+reviewedContentHash: "7050c83ec7d732ef"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
@@ -143,7 +143,11 @@ reviewHistory:
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-19"
   note: "Covers version 0.3 only. Version 0.4 adds what happens after teaching stops (essential-care follow-up to the new assent wording)."
-version: "0.4"
+- version: "0.4"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-22"
+  note: "Covers version 0.4 only. Version 0.5 adds what a correct and an incorrect response look like."
+version: "0.5"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -255,6 +259,15 @@ The learner uses a picture schedule (or a tablet or watch) to do a routine, like
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when the learner follows the whole schedule without any help for 5 sessions in a row, and still does it when the pictures are in a new order.
+
+## For the BCBA
+
+### Response definitions
+
+- **Correct:** Moves to the next activity in order without a reminder. *Looks like:* checks the picture, then gets the backpack.
+- **Incorrect:** Skips a picture, goes out of order, stops, or needs a reminder. *Looks like:* goes from breakfast to toys and misses "brush teeth".
+
+Score each step. Asking for help or a break is not incorrect. Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

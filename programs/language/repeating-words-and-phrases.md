@@ -99,14 +99,18 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-19
-reviewedContentHash: "89a3d988b6fc7ff0"
+reviewedDate: 2026-12-23
+reviewedContentHash: "50b567e9db153088"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-13"
   note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
-version: "0.2"
+- version: "0.2"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-19"
+  note: "Covers version 0.2 only. Version 0.3 adds what a correct and an incorrect response look like."
+version: "0.3"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -212,6 +216,15 @@ The learner repeats words, then short phrases, clearly and right after you say t
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when each word matches its "counts as right" version on about 8 of 10 tries, and untaught words from the same set do too.
+
+## For the BCBA
+
+### Response definitions
+
+- **Correct:** Repeats the word at the learner's target form. *Looks like:* says "top" when "top" is the accepted form of "stop".
+- **Incorrect:** Says something that doesn't meet the target form, or doesn't repeat. *Looks like:* says "ah" for "stop".
+
+Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

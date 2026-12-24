@@ -86,14 +86,18 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-19
-reviewedContentHash: "19c6a462daf0273f"
+reviewedDate: 2026-12-23
+reviewedContentHash: "275c02a76b913adb"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-13"
   note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
-version: "0.2"
+- version: "0.2"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-19"
+  note: "Covers version 0.2 only. Version 0.3 adds what a correct and an incorrect response look like."
+version: "0.3"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -201,6 +205,15 @@ The learner takes turns in games: gives the turn ("Your turn"), waits and watche
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when the learner does about 90% of game steps without help for 3 sessions, then takes turns with new peers at recess or free play.
+
+## For the BCBA
+
+### Response definitions
+
+- **Correct:** Does the step on their own: gives the turn, waits or takes a turn. *Looks like:* rolls, then passes the dice.
+- **Incorrect:** Misses the step, grabs, or needs a prompt. *Looks like:* rolls again during the other person's turn.
+
+Any accepted form counts. Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

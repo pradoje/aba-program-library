@@ -139,9 +139,14 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-22
-reviewedContentHash: "2cf03b3b7fb641ef"
-version: "0.1"
+reviewedDate: 2026-12-23
+reviewedContentHash: "6a1b67215b86f6ed"
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-22"
+  note: "Covers version 0.1 only. Version 0.2 adds what a correct and an incorrect response look like."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -246,6 +251,15 @@ The learner picks the item that fits a clue: what it does ("the one that flies")
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when they get at least 13 of 15 right without help, 3 blocks in a row, and whether it works with new pictures. A talking goal is checked separately.
+
+## For the BCBA
+
+### Response definitions
+
+- **Correct:** Picks any item that fits the clue. *Looks like:* hears "the one that flies" and picks the bird.
+- **Incorrect:** Picks one that doesn't fit, doesn't choose, or needs help. *Looks like:* picks the car.
+
+Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

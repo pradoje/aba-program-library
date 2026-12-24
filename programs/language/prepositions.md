@@ -188,9 +188,14 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-22
-reviewedContentHash: "f829894c5d42d715"
-version: "0.1"
+reviewedDate: 2026-12-23
+reviewedContentHash: "30f8d72055cca93d"
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-22"
+  note: "Covers version 0.1 only. Version 0.2 adds what a correct and an incorrect response look like."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -307,6 +312,22 @@ The learner follows directions with place words ("Put the ball **on** the box") 
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when taught pairs are at least 8 of 9 right on their own in 2 blocks in a row, counted separately for placing and for saying, how many untaught pairs are right, and whether it works with a new person and place.
+
+## For the BCBA
+
+### Response definitions
+
+**Placing things**
+
+- **Correct:** Puts the item in the right place. *Looks like:* puts the ball under the box.
+- **Incorrect:** Puts it somewhere else, doesn't place it, or needs help. *Looks like:* puts the ball in the box.
+
+**Saying**
+
+- **Correct:** Says where it is, with the words in the right order. *Looks like:* "Ball under box."
+- **Incorrect:** Wrong place word or order, no answer in 10 seconds, or needs a model. *Looks like:* "Ball in box."
+
+Any accepted form counts. Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

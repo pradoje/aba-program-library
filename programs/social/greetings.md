@@ -99,14 +99,18 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-19
-reviewedContentHash: "350414b557013d43"
+reviewedDate: 2026-12-23
+reviewedContentHash: "cb9ae50714073df4"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-13"
   note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
-version: "0.2"
+- version: "0.2"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-19"
+  note: "Covers version 0.2 only. Version 0.3 adds what a correct and an incorrect response look like."
+version: "0.3"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -214,6 +218,15 @@ A wave, nod, word, sign or device message all count. A handshake is never requir
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when the learner greets without help (any way: wave, nod, word, sign or device) on about 85% of the times they noticed someone and didn't say no, for 2 days, then with 2 new adults in 2 places.
+
+## For the BCBA
+
+### Response definitions
+
+- **Correct:** Notices the person and greets them within 10 seconds, without a prompt. *Looks like:* waves, nods or says "Hi".
+- **Incorrect:** Notices the person, hasn't declined, and doesn't greet without a prompt. *Looks like:* waves only after the adult models it.
+
+Any accepted form counts. Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

@@ -100,14 +100,18 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-19
-reviewedContentHash: "3c6594aecd550759"
+reviewedDate: 2026-12-23
+reviewedContentHash: "62268190b46c9c78"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-13"
   note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
-version: "0.2"
+- version: "0.2"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-19"
+  note: "Covers version 0.2 only. Version 0.3 adds what a correct and an incorrect response look like."
+version: "0.3"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -225,6 +229,15 @@ The learner asks for things they want (by word, sign or picture, as your BCBA ch
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when the learner asks on their own about 18 of 20 times, then in a new place, with a new adult and new items.
+
+## For the BCBA
+
+### Response definitions
+
+- **Correct:** Asks for a wanted item before the adult models it. *Looks like:* sees bubbles and signs "bubbles".
+- **Incorrect:** Doesn't ask, or asks only after the model. *Looks like:* says "bubbles" only after the adult says it.
+
+Any accepted form counts. Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 
