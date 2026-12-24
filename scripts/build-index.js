@@ -27,6 +27,7 @@
 //                   reviewers.yml entry matching reviewedBy), goal, teachingProcedure, promptingStrategy,
 //                   errorCorrection, reinforcement, generalization,
 //                   simplifiedProtocol (optional: plain-language version, "### " parts),
+//                   beingReReviewed (only when true: approved before reReviewStarted in library.yml),
 //                   forBCBA (optional: scoring, measurement and fidelity, "### " parts),
 //                   teachFirst, teachNext (optional: [ {slug, title, reason, note} ] from
 //                   teaching-order.yml; no slug when that program is not published) ]

@@ -25,6 +25,7 @@ struct ProgramCard: View {
                         FlowLayout(spacing: 10) {
                             StudiesLabel(program: program)
                             ReviewBadge(program: program)
+                            ReReviewBadge(program: program)
                         }
                         .padding(.top, 2)
                     }

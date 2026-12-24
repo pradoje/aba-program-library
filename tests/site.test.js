@@ -52,6 +52,7 @@ test("earlier approvals are shown with the version they covered, never as curren
   const page = b.read("programs/accepting-no-and-waiting.html");
   assert.match(page, /BCBA review pending/);
   assert.match(page, /Earlier reviews covered earlier versions only/);
+  assert.match(page, /href="\.\.\/how-programs-are-made\.html#early-approvals"/);
   assert.match(page, /<strong>Version 1\.0<\/strong>, reviewed by BCBA on 2026-12-10/);
   // The later version is still waiting, so the history says so instead of "addressed".
   assert.match(page, /Version 1\.1 is awaiting review\./);
@@ -116,7 +117,7 @@ test("the public build has SEO files, canonical links and a root-relative 404 pa
   const methods = b.read("how-programs-are-made.html");
   assert.match(methods, /no independent or peer review/);
   assert.match(methods, /Use of AI tools/);
-  assert.match(methods, /personally reviews every program before it is published/);
+  assert.match(methods, /approves every program before it is published/);
   assert.doesNotMatch(methods, /Claude|Anthropic/);
   assert.match(methods, /\d+ different sources/);
   assert.match(sitemap, /how-programs-are-made\.html/);

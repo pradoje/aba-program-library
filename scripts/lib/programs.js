@@ -9,6 +9,7 @@ import { loadReviewers, findReviewer } from "./reviewers.js";
 import { evidenceSummary } from "./evidence.js";
 import { loadDefaults, substitute, tokensIn } from "./defaults.js";
 import { contentHash } from "./review.js";
+import { loadLibrarySettings } from "./library.js";
 import { loadTeachingOrder, teachingOrderFor } from "./teaching-order.js";
 import { mentionIndex, labelUnpublished, IN_DEVELOPMENT } from "./mentions.js";
 
@@ -109,6 +110,11 @@ export function parseProgram(file) {
 
 /// Adds the build-time card line ("3 studies: 2 single-case, 1 randomized trial, 44 participants").
 const withEvidence = (p) => ({ ...p, evidenceSummary: evidenceSummary(p) });
+
+/// Marks a reviewed program that has not been re-read since the re-review began (reReviewStarted in
+/// library.yml), as `beingReReviewed`. Only a new approval, with its own date, clears it.
+const withReReview = (p, started) =>
+  started && p.status === "reviewed" && p.reviewedDate < started ? { ...p, beingReReviewed: true } : p;
 
 /// Which programs a build publishes. This is the only place that decides it, so the website,
 /// programs.json and the app's bundled copy always agree.
@@ -233,6 +239,7 @@ export function loadInDevelopment({ includeDrafts = false, includeBacklog = fals
 export function loadPrograms({ includeDrafts = false, includeBacklog = false, withFile = false, markPendingDefaults = false, onWarning = null } = {}) {
   const { reviewers } = loadReviewers(ROOT);
   const defaults = loadDefaults(ROOT);
+  const { reReviewStarted } = loadLibrarySettings(ROOT).settings;
   const all = walk(join(ROOT, "programs")).map((file) => {
     let p = parseProgram(file);
     const problem = approvalProblem(file, reviewers, defaults);
@@ -249,7 +256,7 @@ export function loadPrograms({ includeDrafts = false, includeBacklog = false, wi
   const shown = all
     .filter((p) => isPublished(p, { includeDrafts, includeBacklog }))
     .map((p) => withDefaults(p, defaults, { markPending: markPendingDefaults }))
-    .map((p) => withEvidence(withReviewer(p, reviewers)));
+    .map((p) => withReReview(withEvidence(withReviewer(p, reviewers)), reReviewStarted));
   const allSlugs = new Set(all.map((p) => p.slug));
   const publishedSlugs = new Set(shown.map((p) => p.slug));
   const index = mentionIndex(all);

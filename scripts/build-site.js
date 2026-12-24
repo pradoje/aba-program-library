@@ -250,6 +250,10 @@ const reviewBadge = (p) =>
     ? `<span class="badge badge-reviewed">${ICON.seal}${reviewedLabel(p)}</span>`
     : `<span class="badge badge-pending">${ICON.clock}BCBA review pending</span>`;
 
+/// Second badge on cards. The program page shows the full notice instead (programParts).
+const reReviewBadge = (p) =>
+  isReviewed(p) && p.beingReReviewed ? `<span class="badge badge-pending">${ICON.clock}Being re-reviewed</span>` : "";
+
 /// "Jane Doe, BCBA (BACB certification 1-00-00000)", from reviewers.yml via loadPrograms.
 const reviewedByText = (p) => (p.reviewer ? reviewerWithCertification(p.reviewer) : p.reviewedBy);
 
@@ -281,7 +285,7 @@ const compareVersions = (a, b) => {
 /// review") are shown as what they were, a dated note from that time, followed by what happened
 /// later, so a past request never reads like a task that is still open. The records themselves
 /// are never edited.
-function reviewRecord(p) {
+function reviewRecord(p, base = "") {
   const now = isReviewed(p)
     ? `Reviewed by ${esc(reviewedByText(p))} on ${esc(p.reviewedDate)}. Covers version ${esc(p.version)}.`
     : `Version ${esc(p.version)}. BCBA review pending.`;
@@ -305,7 +309,7 @@ function reviewRecord(p) {
     .join("");
   return `<div class="reviewed-line"><p><strong>Review status:</strong> ${now}</p>${
     items
-      ? `<details class="review-history"><summary>Review history (${earlier.length} earlier ${earlier.length === 1 ? "version" : "versions"})</summary><p class="fine">Earlier reviews covered earlier versions only. Shown oldest first.</p><ol class="history">${items}</ol></details>`
+      ? `<details class="review-history"><summary>Review history (${earlier.length} earlier ${earlier.length === 1 ? "version" : "versions"})</summary><p class="fine">Earlier reviews covered earlier versions only. Shown oldest first. <a href="${base}how-programs-are-made.html#early-approvals">About the December 2026 approvals</a></p><ol class="history">${items}</ol></details>`
       : ""
   }</div>`;
 }
@@ -328,7 +332,7 @@ function card(p, base) {
     <h3>${esc(p.title)}</h3>
     <p class="meta">${esc(metaLine(p))}</p>
     <p class="summary clamp">${inline(p.summary)}</p>
-    <p class="card-foot">${studies(p)}${reviewBadge(p)}</p>
+    <p class="card-foot">${studies(p)}${reviewBadge(p)}${reReviewBadge(p)}</p>
   </a>
   ${bookmarkButton(p)}
 </article>`;
@@ -842,6 +846,9 @@ function simplifiedHTML(p, prefix = "") {
     .join("\n");
 }
 
+// Keep in step with Program.reReviewNote in the app (ProgramKit).
+const RE_REVIEW_NOTE = "Our BCBA reviewer is re-reading every program in full, one at a time. This is the last approved version.";
+
 /// Pieces of a program page, shared by the program page and the Program Sets page.
 /// `prefix` keeps section ids unique when several programs share one page.
 function programParts(program, prefix = "") {
@@ -856,7 +863,9 @@ function programParts(program, prefix = "") {
     : "";
 
   const draftBanner = isReviewed(p)
-    ? ""
+    ? p.beingReReviewed
+      ? `<div class="draft-banner re-review" role="note">${ICON.clock}<div><strong>Being re-reviewed.</strong> ${RE_REVIEW_NOTE} <a href="${prefix ? "" : "../"}how-programs-are-made.html#early-approvals">Read why</a></div></div>`
+      : ""
     : `<div class="draft-banner" role="note">${ICON.clock}<div><strong>Draft · BCBA review pending</strong><br>This version has not been reviewed by a BCBA yet. Wording may change. Items marked ⚑ are clinical decisions still waiting for BCBA approval.${p.pendingDefaults?.length ? ` <mark class="default-pending">Highlighted text</mark> is shared clinical wording, used by several programs, that is also waiting for BCBA approval.` : ""}</div></div>`;
 
   const sectionTitles = ["Goal", ...(p.whenNotToUse ? ["When not to use this"] : []), "Prerequisites", "Materials",
@@ -1046,7 +1055,7 @@ function programPage(p) {
 
   const { tags, draftBanner, sectionTitles, protocol, simplified, simplifiedTitles, sources } = programParts(p);
 
-  const reviewed = reviewRecord(p);
+  const reviewed = reviewRecord(p, base);
   const protocolTitles = hasTeachingOrder(p) ? [...sectionTitles, TEACHING_ORDER_TITLE] : sectionTitles;
 
   const navBar = `<div class="nav-bar">
@@ -1275,6 +1284,10 @@ function withdrawnNotes(programs) {
   }).join("\n");
 }
 
+/// Said plainly next to the dates, because the first approvals were recorded many at a time.
+const EARLY_APPROVALS =
+  "Our first approvals, in December 2026, were done in large groups. We are now re-reading every program one at a time. A program gets a new review date only when that reading is finished. Earlier dates stay listed so the record is complete.";
+
 /// Which current approvals are first reviews and which are re-reviews, from each program's
 /// reviewedDate and reviewHistory only. It says nothing about how long a review took, because
 /// that is not recorded.
@@ -1295,8 +1308,9 @@ function reviewDatesSection(programs) {
       .map((h) => `${esc(h.version)} on ${esc(h.reviewedDate)}`).join(", ");
     return `<li>${link(p)}: version ${past}; now ${esc(p.version)} on ${esc(p.reviewedDate)}</li>`;
   };
-  return `<h2 class="group-header">When programs were reviewed</h2>
-<div class="grouped-card">${bulletList([
+  return `<h2 class="group-header" id="early-approvals">When programs were reviewed</h2>
+<div class="grouped-card"><p>${EARLY_APPROVALS}</p>
+${bulletList([
     "The date on a program is the date its **current version** was approved.",
     ...byDate,
     ...(again.length ? [`**${count(again.length)}** had an earlier version reviewed before the current one. When a program changes, it needs a new approval, and that replaces the date shown. The earlier dates stay in its review history.`] : []),
@@ -1320,7 +1334,7 @@ function methodsPage(programs) {
 
 <h2 class="group-header">What "${ONE_REVIEWER}" means here</h2>
 <div class="grouped-card">${bulletList([
-    `**One reviewer.** Every published program has been read and approved by the BCBA listed below. Right now that is the only reviewer, and it is also the person who runs the library. No second BCBA, outside expert or peer-review process has checked the programs yet. The badge changes to **Independently reviewed** only when a qualified reviewer who did not develop the program has also reviewed that version.`,
+    `**One reviewer.** Every published program has been approved by the BCBA listed below. The first approvals were done in large groups, so every program is now being re-read in full. A program loses its **Being re-reviewed** notice only when that reading is finished. Right now that is the only reviewer, and it is also the person who runs the library. No second BCBA, outside expert or peer-review process has checked the programs yet. The badge changes to **Independently reviewed** only when a qualified reviewer who did not develop the program has also reviewed that version.`,
     "**What the review checks:** that the steps are clinically sound and safe for the skill; that each study summary and its details (design, number of participants, ages) agree with what we could read of the cited paper; that citations and links are correct; that the text is original; that the safety sections fit the skill; and that every clinical choice not taken directly from a study (a prompt delay, a mastery criterion, a stopping rule) is acceptable as written.",
     "**What it could not always check:** when only an abstract could be read, some study details could not be compared with the paper itself. Those details are marked **not confirmed from the full text**. A program can be approved and published with details marked that way.",
     "**What it does not do:** it is not a formal rating of each study's methodological quality, it is not a systematic review, and it is not a review of any learner's individual plan.",
@@ -1367,7 +1381,7 @@ ${reviewDatesSection(programs)}<h2 class="group-header">Who reviews</h2>
 <h2 class="group-header">Use of AI tools</h2>
 <div class="grouped-card">${bulletList([
     "AI-assisted tools were used while drafting the programs and during the literature review, for example to help find studies and write first drafts of protocols and summaries.",
-    "The maintaining BCBA personally reviews every program before it is published and takes responsibility for what is published.",
+    "The maintaining BCBA approves every program before it is published and takes responsibility for what is published.",
     "AI-assisted content has its own limits, especially around accuracy and the interpretation of research. That is another reason independent review is wanted.",
   ])}</div>
 

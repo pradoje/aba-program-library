@@ -18,6 +18,22 @@ struct ReviewBadge: View {
     }
 }
 
+/// Second badge on cards while a program waits to be re-read. The program screen shows the full note.
+struct ReReviewBadge: View {
+    let program: Program
+
+    var body: some View {
+        if program.reReviewNote != nil {
+            Label("Being re-reviewed", systemImage: "clock")
+                .font(.caption.weight(.semibold))
+                .padding(.horizontal, 8)
+                .padding(.vertical, 3)
+                .foregroundStyle(Theme.pendingForeground)
+                .background(Theme.pendingBackground, in: Capsule())
+        }
+    }
+}
+
 struct StudiesLabel: View {
     let program: Program
 

@@ -5,6 +5,7 @@
 import { readFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
 import { load as yamlLoad } from "js-yaml";
+import { isIsoDate } from "./reviewers.js";
 
 export const LIBRARY_FILE = "library.yml";
 const EMAIL_RE = /^[^\s@<>()[\]]+@[^\s@<>()[\]]+\.[a-z]{2,}$/i;
@@ -15,7 +16,7 @@ export const CREDIT_TEXT =
   "Adapted from the ABA Program Library, licensed under CC BY 4.0. Name the program and its version, " +
   "say what you changed, and keep the line \"Run under the supervision of a BCBA.\"";
 
-/// Returns { settings, errors }. settings: { repositoryPublic, repositoryURL, contactEmail, siteURL, donateURL }.
+/// Returns { settings, errors }. settings: { repositoryPublic, repositoryURL, contactEmail, siteURL, donateURL, reReviewStarted }.
 /// SITE_CONTACT_EMAIL and SITE_URL (environment) override contactEmail and siteUrl for the website.
 export function loadLibrarySettings(root, env = process.env) {
   const errors = [];
@@ -53,7 +54,9 @@ export function loadLibrarySettings(root, env = process.env) {
     if (/^https:\/\/[^\s"'<>]+$/i.test(rawDonate)) donateURL = rawDonate;
     else errors.push(`${LIBRARY_FILE}: donateUrl "${rawDonate}" must be an https:// address`);
   }
-  return { settings: { repositoryPublic, repositoryURL: repositoryPublic ? repositoryURL : null, contactEmail, siteURL, donateURL }, errors };
+  const reReviewStarted = data.reReviewStarted || null;
+  if (reReviewStarted && !isIsoDate(reReviewStarted)) errors.push(`${LIBRARY_FILE}: reReviewStarted must be a quoted YYYY-MM-DD date`);
+  return { settings: { repositoryPublic, repositoryURL: repositoryPublic ? repositoryURL : null, contactEmail, siteURL, donateURL, reReviewStarted }, errors };
 }
 
 /// A mailto: link with a subject and an optional body.
