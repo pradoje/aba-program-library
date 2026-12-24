@@ -586,6 +586,11 @@ public enum SkillFilter {
     public struct Group: Hashable, Sendable {
         public let title: String
         public let skills: [Skill]
+
+        public init(title: String, skills: [Skill]) {
+            self.title = title
+            self.skills = skills
+        }
     }
 
     public static let groups: [Group] = [

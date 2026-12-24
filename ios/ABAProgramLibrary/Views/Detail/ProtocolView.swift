@@ -52,7 +52,7 @@ struct TeachingOrderCard: View {
             ForEach(links, id: \.self) { link in
                 VStack(alignment: .leading, spacing: 2) {
                     if let slug = link.slug, let target = store.programs.first(where: { $0.slug == slug }) {
-                        ProgramLink(program: target) { Text(link.displayTitle) }
+                        ProgramLink(program: target) { Text(link.displayTitle).multilineTextAlignment(.leading) }
                     } else {
                         Text(link.displayTitle)
                     }
@@ -90,7 +90,7 @@ struct BCBASections: View {
                 Text("For the BCBA").font(.headline)
                 Text(summary)
                     .font(.footnote)
-                    .foregroundStyle(.secondary)
+                    .foregroundStyle(Color.secondary)   // .secondary here is a pale tint, hard to read
             }
         }
         .card()
