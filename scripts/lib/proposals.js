@@ -8,7 +8,7 @@ import { DEFAULTS_FILE, DEFAULT_TOKEN } from "./defaults.js";
 import { programFile } from "./approval.js";
 
 export const PROPOSALS_DIR = "proposals";
-const STATUSES = ["proposed", "accepted", "accepted-with-changes", "declined", "applied"];
+const STATUSES = ["proposed", "accepted", "accepted-with-changes", "declined", "applied", "withdrawn"];
 const KINDS = ["substantive", "presentation"];
 const REQUIRED = ["id", "title", "kind", "target", "baseVersion", "original", "proposed", "rationale", "basis", "decisionNeeded", "status"];
 

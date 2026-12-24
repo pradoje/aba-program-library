@@ -106,8 +106,8 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-23
-reviewedContentHash: "66d051ca82e22f12"
+reviewedDate: 2026-12-19
+reviewedContentHash: "bafb3b713b5e810b"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
@@ -117,11 +117,7 @@ reviewHistory:
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-19"
   note: "Covers version 0.2 only. Version 0.3 applies accepted proposals from the December 19, 2026 review packet (answering-wh-questions-vocal-scope)."
-- version: "0.3"
-  reviewedBy: "Juan Prado, BCBA"
-  reviewedDate: "2026-12-19"
-  note: "Covers version 0.3 only. Version 0.4 adds what a correct and an incorrect response look like."
-version: "0.4"
+version: "0.3"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -221,15 +217,6 @@ The learner answers what, where, when, who, why and how questions out loud, with
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when the learner answers right on the first try, without pictures or help, across sessions. Each question type is checked on its own; one strong type doesn't make up for a weak one.
-
-## For the BCBA
-
-### Response definitions
-
-- **Correct:** First answer is accurate, without a prompt. *Looks like:* "Where do you sleep?" "My room."
-- **Incorrect:** Answer doesn't fit the question, no answer in 5 seconds, or needs a prompt. *Looks like:* "Where do you sleep?" "At night."
-
-Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

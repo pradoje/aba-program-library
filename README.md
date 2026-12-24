@@ -37,6 +37,7 @@ reviewers.yml             BCBA reviewers who can approve programs (name, credent
 clinical-defaults.yml     shared clinical wording used by many programs, approved once
 library.yml               public/private repository setting, website address, contact address and donation link
 search-terms.yml          everyday names and abbreviations that search understands
+withdrawn-versions.yml    record of versions that were published, then withdrawn
 teaching-order.yml        suggested "teach first" and "teach next" links between programs
 proposals/                proposed clinical wording changes, never published until approved (see proposals/README.md)
 docs/                     working notes, audits and the roadmap

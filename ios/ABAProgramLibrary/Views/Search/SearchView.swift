@@ -59,6 +59,8 @@ struct SearchScreen: View {
                     InDevelopmentNote(titles: result.development).font(.subheadline).card()
                 } else if !result.planned.isEmpty {
                     PlannedTopicNote(topic: result.planned).font(.subheadline).card()
+                } else if !result.message.isEmpty {
+                    Text(result.message).font(.subheadline).foregroundStyle(.secondary).card()
                 }
                 ForEach(result.matches) { program in
                     ProgramCard(program: program)
@@ -77,7 +79,7 @@ struct SearchScreen: View {
                         ProgramCard(program: program)
                     }
                 }
-                if result.matches.isEmpty && result.related.isEmpty && result.planned.isEmpty && result.development.isEmpty {
+                if result.matches.isEmpty && result.related.isEmpty && result.planned.isEmpty && result.message.isEmpty && result.development.isEmpty {
                     Text(emptyText)
                         .font(.subheadline)
                         .foregroundStyle(.secondary)

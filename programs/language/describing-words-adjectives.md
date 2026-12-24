@@ -117,14 +117,9 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-23
-reviewedContentHash: "155c8b134f686b21"
-reviewHistory:
-- version: "0.1"
-  reviewedBy: "Juan Prado, BCBA"
-  reviewedDate: "2026-12-19"
-  note: "Covers version 0.1 only. Version 0.2 adds what a correct and an incorrect response look like."
-version: "0.2"
+reviewedDate: 2026-12-19
+reviewedContentHash: "5ccbbeac13ffe73b"
+version: "0.1"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -223,15 +218,6 @@ The learner describes things with describing words (big, soft, wet, cold, broken
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when taught pairs are about 80% right without help for 2 sessions and untaught pairs are right.
-
-## For the BCBA
-
-### Response definitions
-
-- **Correct:** Uses a describing word that fits. *Looks like:* touches a pillow and says "soft".
-- **Incorrect:** The word doesn't fit, no answer, or needs a model. *Looks like:* says "hard" for a pillow.
-
-Any accepted form counts. Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

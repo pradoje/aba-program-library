@@ -17,6 +17,7 @@
 //      is a real YYYY-MM-DD date. reviewers.yml itself is checked too.
 //   4b. no program (draft or reviewed) has a [PLACEHOLDER] or [REVIEW] marker in anything that is
 //      published (front matter or body, except the unpublished "Notes for reviewers")
+//   4c. no program uses a version number that was withdrawn (withdrawn-versions.yml)
 //   5. no PDF files anywhere in the repository
 //   6. every DOI resolves at doi.org
 
@@ -29,6 +30,7 @@ import { contentHash, publishedBody, PLACEHOLDER_RE } from "./lib/review.js";
 import { loadReviewers, findReviewer, reviewerLabel, isIsoDate, REVIEWERS_FILE } from "./lib/reviewers.js";
 import { loadLibrarySettings } from "./lib/library.js";
 import { loadDefaults, tokensIn, DEFAULTS_FILE } from "./lib/defaults.js";
+import { loadWithdrawn, isWithdrawn, WITHDRAWN_FILE } from "./lib/withdrawn.js";
 import { BCBA_HEADING, BCBA_PARTS } from "./lib/programs.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -106,6 +108,7 @@ const validateSchema = ajv.compile(schema);
 const allFiles = walk(ROOT);
 
 const { reviewers, errors: reviewerErrors } = loadReviewers(ROOT);
+const withdrawn = loadWithdrawn(ROOT);
 for (const e of reviewerErrors) errors.push(e);
 for (const e of loadLibrarySettings(ROOT).errors) errors.push(e);
 const defaults = loadDefaults(ROOT);
@@ -223,6 +226,11 @@ for (const file of [...programFiles, templateFile]) {
     }
   }
 
+  // 4c. A withdrawn version number is never used again.
+  if (!isTemplate && isWithdrawn(withdrawn.withdrawals, data.slug, data.version)) {
+    fail(rel, `version ${data.version} was withdrawn (${WITHDRAWN_FILE}). Give the new version the next unused number.`);
+  }
+
   // 4. Reviewed programs must be clean.
   if (data.status === "reviewed") {
     const whole = parts.header + "\n" + parts.body;
@@ -298,6 +306,7 @@ async function checkDoi(doi) {
 }
 
 // 7. Curated search terms name real programs.
+for (const e of loadWithdrawn(ROOT, new Set(seenSlugs.keys())).errors) errors.push(e);
 for (const e of loadSearchTerms(ROOT, new Set(seenSlugs.keys())).errors) errors.push(e);
 
 // 8. The suggested teaching order names real programs, gives a reason and has no loops.

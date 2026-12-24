@@ -109,6 +109,17 @@ final class SearchTests: XCTestCase {
         }
         XCTAssertEqual(search.search("toothbrushing").corrected, "")
         XCTAssertTrue(search.search("xylophone quartet").isEmpty)
+        // Not covered by design: says so, never corrected to a program or matched by a mention.
+        for q in ["shaping", "prompting", "token economy", "behavior reduction", "private parts"] {
+            let result = search.search(q)
+            XCTAssertFalse(result.message.isEmpty, q)
+            XCTAssertTrue(result.matches.isEmpty && result.related.isEmpty && result.corrected.isEmpty, q)
+            XCTAssertEqual(search.matchLine(q), .message(result.message), q)
+        }
+        XCTAssertEqual(search.search("sharring").corrected, "sharing")
+        XCTAssertEqual(search.search("stranger danger").development, ["Strangers"])
+        guard case .suggest(let feelings, _, _) = search.matchLine("Tacting emotions") else { return XCTFail("Tacting emotions") }
+        XCTAssertEqual(feelings.first?.slug, "emotions")
     }
 
     func testWholeWordsOnly() {

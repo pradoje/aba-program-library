@@ -39,4 +39,4 @@ it**. Plan those as one batch.
 | `basis` | The source, or "clinical judgment" |
 | `decisionNeeded` | The question for the reviewer |
 | `flags` | Program-specific situations the reviewer should look at one by one |
-| `status` | `proposed`, `accepted`, `accepted-with-changes`, `declined`, `applied` |
+| `status` | `proposed`, `accepted`, `accepted-with-changes`, `declined`, `applied`, `withdrawn` (was applied, then taken out again; see `withdrawn-versions.yml`) |

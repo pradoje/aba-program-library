@@ -103,14 +103,9 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-23
-reviewedContentHash: "dcea85db5eb3eb5c"
-reviewHistory:
-- version: "0.1"
-  reviewedBy: "Juan Prado, BCBA"
-  reviewedDate: "2026-12-22"
-  note: "Covers version 0.1 only. Version 0.2 adds what a correct and an incorrect response look like."
-version: "0.2"
+reviewedDate: 2026-12-22
+reviewedContentHash: "dc5c509c3fb7daf7"
+version: "0.1"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -213,15 +208,6 @@ The learner names what makes a sound ("dog", "doorbell") when they hear it, even
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when the learner names every sound alone, with no help, for 3 sessions in a row, and still names the objects.
-
-## For the BCBA
-
-### Response definitions
-
-- **Correct:** Names the sound without seeing the source. *Looks like:* hears a bark and says "dog".
-- **Incorrect:** Wrong name, no answer in 3 seconds, or needs a model. *Looks like:* says "cat" after a bark.
-
-Any accepted form counts. Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

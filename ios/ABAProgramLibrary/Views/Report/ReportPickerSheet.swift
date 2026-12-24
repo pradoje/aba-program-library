@@ -38,6 +38,8 @@ struct ReportPickerSheet: View {
                 } else if results.isEmpty && result.related.isEmpty {
                     if !result.development.isEmpty {
                         InDevelopmentNote(titles: result.development)
+                    } else if !result.message.isEmpty {
+                        Text(result.message).foregroundStyle(.secondary)
                     } else if result.planned.isEmpty {
                         ContentUnavailableView.search(text: query)
                     } else {
@@ -211,6 +213,8 @@ struct ReportPasteSheet: View {
             InDevelopmentNote(titles: titles)
         case .planned(let topic):
             PlannedTopicNote(topic: topic)
+        case .message(let text):
+            Text("\(text) Left out.").foregroundStyle(.secondary)
         case .none, .empty:
             Text("No program found. Left out.").foregroundStyle(.secondary)
         }

@@ -24,11 +24,12 @@ export function loadSearchTerms(root, knownSlugs) {
   const errors = [];
   const terms = (data?.terms || []).map((t, i) => {
     const where = `${SEARCH_TERMS_FILE} entry ${i + 1}`;
+    if (t.message && (t.programs?.length || t.related?.length || t.planned)) errors.push(`${where}: "message" is only for topics without programs`);
     if (!Array.isArray(t.terms) || !t.terms.length) errors.push(`${where}: needs a "terms" list`);
     for (const s of [...(t.programs || []), ...(t.related || [])]) {
       if (knownSlugs && !knownSlugs.has(s)) errors.push(`${where}: unknown program "${s}"`);
     }
-    return { terms: (t.terms || []).map(String), programs: t.programs || [], related: t.related || [], note: t.note || "", planned: t.planned || "" };
+    return { terms: (t.terms || []).map(String), programs: t.programs || [], related: t.related || [], note: t.note || "", planned: t.planned || "", message: t.message || "" };
   });
   return { terms, errors };
 }
@@ -49,7 +50,7 @@ export function searchData(programs, terms, inDevelopment = []) {
       const development = [...t.programs, ...t.related].filter((s) => waiting.has(s)).map((s) => waiting.get(s));
       return { ...t, programs: published, related, note: related.length ? t.note : "", planned: published.length || related.length ? "" : t.planned, development };
     })
-    .filter((t) => t.programs.length || t.related.length || t.planned || t.development.length);
+    .filter((t) => t.programs.length || t.related.length || t.planned || t.message || t.development.length);
   const byTitle = [...waiting.values()].map((title) => ({
     terms: [...new Set([title, title.replace(/\s*\([^)]*\)/g, ""), ...[...title.matchAll(/\(([^)]*)\)/g)].map((m) => m[1])])],
     programs: [], related: [], note: "", planned: "", development: [title],

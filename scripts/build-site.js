@@ -31,6 +31,7 @@ import { SKILL_GROUPS } from "./lib/skills.js";
 import { PLACEHOLDER_RE } from "./lib/review.js";
 import { loadSearchTerms, searchData } from "./lib/search.js";
 import { PENDING_OPEN, PENDING_CLOSE, stripPending, DEFAULT_TOKEN } from "./lib/defaults.js";
+import { loadWithdrawn } from "./lib/withdrawn.js";
 import { loadLibrarySettings, libraryIndexBlock, licenseText, mailto, CREDIT_TEXT } from "./lib/library.js";
 
 const args = process.argv.slice(2);
@@ -1260,6 +1261,20 @@ function methodStats(programs) {
 const longDate = (iso) =>
   new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-US", { timeZone: "UTC", year: "numeric", month: "long", day: "numeric" });
 
+/// Versions that were published and then withdrawn (withdrawn-versions.yml), for the methods page.
+function withdrawnNotes(programs) {
+  const bySlug = new Map(programs.map((p) => [p.slug, p]));
+  return loadWithdrawn(ROOT).withdrawals.map((w) => {
+    const rows = (w.programs || []).filter((x) => bySlug.has(x.slug))
+      .map((x) => ({ ...x, p: bySlug.get(x.slug) }))
+      .sort((a, b) => a.p.title.localeCompare(b.p.title, "en"))
+      .map((x) => `<li><a href="programs/${x.slug}.html">${esc(x.p.title)}</a>: version ${esc(x.version)}, approved ${esc(x.approved)}</li>`);
+    if (!rows.length) return "";
+    return `<p class="withdrawn-note">${esc(w.note)}</p>
+<details class="review-history"><summary>Withdrawn on ${esc(longDate(w.date))} (${rows.length})</summary><ul class="history">${rows.join("")}</ul></details>`;
+  }).join("\n");
+}
+
 /// Which current approvals are first reviews and which are re-reviews, from each program's
 /// reviewedDate and reviewHistory only. It says nothing about how long a review took, because
 /// that is not recorded.
@@ -1288,7 +1303,8 @@ function reviewDatesSection(programs) {
     "These dates show when an approval was recorded. How long each review took is not recorded, so we don't state it.",
   ])}
 ${again.length ? `<details class="review-history"><summary>Reviewed again after a change (${again.length})</summary><ul class="history">${again.sort(byTitle).map(historyRow).join("")}</ul></details>` : ""}
-${first.length ? `<details class="review-history"><summary>Reviewed once so far (${first.length})</summary><ul class="history">${first.sort(byTitle).map((p) => `<li>${link(p)}: version ${esc(p.version)} on ${esc(p.reviewedDate)}</li>`).join("")}</ul></details>` : ""}</div>
+${first.length ? `<details class="review-history"><summary>Reviewed once so far (${first.length})</summary><ul class="history">${first.sort(byTitle).map((p) => `<li>${link(p)}: version ${esc(p.version)} on ${esc(p.reviewedDate)}</li>`).join("")}</ul></details>` : ""}
+${withdrawnNotes(programs)}</div>
 
 `;
 }
