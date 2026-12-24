@@ -16,17 +16,18 @@ function pageWith(started) {
   writeFileSync(join(root, "library.yml"), `reReviewStarted: "${started(reviewed)}"\n`);
   const r = run(root, "build-site.js", ["--out", "site"]);
   assert.equal(r.code, 0, r.out);
-  return readFileSync(join(root, `site/programs/${SLUG}.html`), "utf8");
+  return readFileSync(join(root, `site/programs/${SLUG}.html`), "utf8") + readFileSync(join(root, "site/index.html"), "utf8");
 }
 
 test("a program approved before the re-review began shows the notice", () => {
   const html = pageWith(() => "2999-01-01");
   assert.match(html, /Being re-reviewed\./);
+  assert.match(html, /<\/svg>Being re-reviewed<\/span>/, "the card has the badge");
   assert.match(html, /href="\.\.\/how-programs-are-made\.html#early-approvals">Read why</);
 });
 
 test("a program approved on or after that day has no notice", () => {
-  assert.doesNotMatch(pageWith((reviewed) => reviewed), /Being re-reviewed\./);
+  assert.doesNotMatch(pageWith((reviewed) => reviewed), /Being re-reviewed(\.|<\/span>)/);
 });
 
 test("the start date must be a real date", () => {

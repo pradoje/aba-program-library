@@ -42,7 +42,7 @@ struct AboutScreen: View {
                     "A BCBA review covers one version of a program: its regular protocol, its simplified protocol and its sources. It is not a review of any individual learner's plan.",
                     "Right now one BCBA, who also runs the library, reviews every program. There has been no independent or peer review yet, so the badge reads \"BCBA reviewed · 1 reviewer\". It changes to \"Independently reviewed\" only after a second, outside reviewer approves that version.",
                     "Some study details could not be confirmed from the full text. They are marked \"not confirmed\" in the program's sources.",
-                    "AI-assisted tools were used while drafting the programs and during the literature review. The maintaining BCBA personally reviews every program before it is published.",
+                    "AI-assisted tools were used while drafting the programs and during the literature review. The maintaining BCBA approves every program before it is published.",
                 ])
                 Link("How programs are made, and known limits", destination: LibrarySettings.page("how-programs-are-made.html"))
             }

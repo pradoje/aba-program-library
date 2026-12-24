@@ -117,7 +117,7 @@ test("the public build has SEO files, canonical links and a root-relative 404 pa
   const methods = b.read("how-programs-are-made.html");
   assert.match(methods, /no independent or peer review/);
   assert.match(methods, /Use of AI tools/);
-  assert.match(methods, /personally reviews every program before it is published/);
+  assert.match(methods, /approves every program before it is published/);
   assert.doesNotMatch(methods, /Claude|Anthropic/);
   assert.match(methods, /\d+ different sources/);
   assert.match(sitemap, /how-programs-are-made\.html/);

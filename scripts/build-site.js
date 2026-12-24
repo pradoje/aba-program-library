@@ -250,6 +250,10 @@ const reviewBadge = (p) =>
     ? `<span class="badge badge-reviewed">${ICON.seal}${reviewedLabel(p)}</span>`
     : `<span class="badge badge-pending">${ICON.clock}BCBA review pending</span>`;
 
+/// Second badge on cards. The program page shows the full notice instead (programParts).
+const reReviewBadge = (p) =>
+  isReviewed(p) && p.beingReReviewed ? `<span class="badge badge-pending">${ICON.clock}Being re-reviewed</span>` : "";
+
 /// "Jane Doe, BCBA (BACB certification 1-00-00000)", from reviewers.yml via loadPrograms.
 const reviewedByText = (p) => (p.reviewer ? reviewerWithCertification(p.reviewer) : p.reviewedBy);
 
@@ -328,7 +332,7 @@ function card(p, base) {
     <h3>${esc(p.title)}</h3>
     <p class="meta">${esc(metaLine(p))}</p>
     <p class="summary clamp">${inline(p.summary)}</p>
-    <p class="card-foot">${studies(p)}${reviewBadge(p)}</p>
+    <p class="card-foot">${studies(p)}${reviewBadge(p)}${reReviewBadge(p)}</p>
   </a>
   ${bookmarkButton(p)}
 </article>`;
@@ -1330,7 +1334,7 @@ function methodsPage(programs) {
 
 <h2 class="group-header">What "${ONE_REVIEWER}" means here</h2>
 <div class="grouped-card">${bulletList([
-    `**One reviewer.** Every published program has been read and approved by the BCBA listed below. Right now that is the only reviewer, and it is also the person who runs the library. No second BCBA, outside expert or peer-review process has checked the programs yet. The badge changes to **Independently reviewed** only when a qualified reviewer who did not develop the program has also reviewed that version.`,
+    `**One reviewer.** Every published program has been approved by the BCBA listed below. The first approvals were done in large groups, so every program is now being re-read in full. A program loses its **Being re-reviewed** notice only when that reading is finished. Right now that is the only reviewer, and it is also the person who runs the library. No second BCBA, outside expert or peer-review process has checked the programs yet. The badge changes to **Independently reviewed** only when a qualified reviewer who did not develop the program has also reviewed that version.`,
     "**What the review checks:** that the steps are clinically sound and safe for the skill; that each study summary and its details (design, number of participants, ages) agree with what we could read of the cited paper; that citations and links are correct; that the text is original; that the safety sections fit the skill; and that every clinical choice not taken directly from a study (a prompt delay, a mastery criterion, a stopping rule) is acceptable as written.",
     "**What it could not always check:** when only an abstract could be read, some study details could not be compared with the paper itself. Those details are marked **not confirmed from the full text**. A program can be approved and published with details marked that way.",
     "**What it does not do:** it is not a formal rating of each study's methodological quality, it is not a systematic review, and it is not a review of any learner's individual plan.",
@@ -1377,7 +1381,7 @@ ${reviewDatesSection(programs)}<h2 class="group-header">Who reviews</h2>
 <h2 class="group-header">Use of AI tools</h2>
 <div class="grouped-card">${bulletList([
     "AI-assisted tools were used while drafting the programs and during the literature review, for example to help find studies and write first drafts of protocols and summaries.",
-    "The maintaining BCBA personally reviews every program before it is published and takes responsibility for what is published.",
+    "The maintaining BCBA approves every program before it is published and takes responsibility for what is published.",
     "AI-assisted content has its own limits, especially around accuracy and the interpretation of research. That is another reason independent review is wanted.",
   ])}</div>
 
