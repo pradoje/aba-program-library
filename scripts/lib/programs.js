@@ -31,6 +31,11 @@ export const SAFETY_SECTIONS = {
 // Optional plain-language version for behavior technicians ("## Simplified protocol", with fixed
 // "### " parts). Kept as one Markdown string under `simplifiedProtocol`; left out when a program has none.
 export const SIMPLIFIED_HEADING = "Simplified protocol";
+// Optional sections for the supervising BCBA ("## For the BCBA", with fixed "### " parts): how to score,
+// measure, adjust and check the program. Kept as one Markdown string under `forBCBA`. Shown collapsed
+// at the end of the regular protocol, never in the simplified version or the short handout.
+export const BCBA_HEADING = "For the BCBA";
+export const BCBA_PARTS = ["Response definitions", "Measurement", "If progress stalls", "Sample goals", "Fidelity checklist", "Adaptations"];
 export const DOMAIN_ORDER = ["Language", "Social", "Daily Living", "Play", "Academic"];
 
 function walk(dir, out = []) {
@@ -56,6 +61,7 @@ export function parseProgram(file) {
     const key = SECTIONS[parts[i]] ?? SAFETY_SECTIONS[parts[i]];
     if (key) sections[key] = parts[i + 1].trim();
     if (parts[i] === SIMPLIFIED_HEADING) sections.simplifiedProtocol = parts[i + 1].trim();
+    if (parts[i] === BCBA_HEADING) sections.forBCBA = parts[i + 1].trim();
   }
   for (const [heading, key] of Object.entries(SECTIONS)) {
     if (!sections[key]) throw new Error(`${relative(ROOT, file)}: missing "## ${heading}" (run npm run validate)`);
@@ -116,7 +122,7 @@ export function isPublished(p, { includeDrafts = false, includeBacklog = false }
   return p.release === "launch" && (includeDrafts || p.status === "reviewed");
 }
 
-const BODY_KEYS = [...Object.values(SECTIONS), ...Object.values(SAFETY_SECTIONS), "simplifiedProtocol"];
+const BODY_KEYS = [...Object.values(SECTIONS), ...Object.values(SAFETY_SECTIONS), "simplifiedProtocol", "forBCBA"];
 // A Markdown link to another program's page: [text](slug.html), (programs/slug.html) or (../programs/slug.html).
 const PROGRAM_LINK = /\[([^\]]+)\]\((?:\.\.\/)?(?:programs\/)?([a-z0-9]+(?:-[a-z0-9]+)*)\.html\)/g;
 

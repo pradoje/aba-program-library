@@ -1,0 +1,146 @@
+# Proposed new section for asking-for-help. Not published. See proposals/README.md.
+# The text goes after the simplified protocol, so the excerpt below is that version's last paragraph.
+id: asking-for-help-for-the-bcba
+title: "Asking for Help: add a \"For the BCBA\" section (scoring, measurement, fidelity, adaptations)"
+kind: substantive
+target:
+  program: asking-for-help
+  section: When it's learned
+baseVersion: '0.3'
+original: |-
+  Your BCBA sets the exact rule. Tell your BCBA when, over two sessions, the learner asks for help on at least 11 of the 12 "can't do it" tries, and does at least 80% of the "can do it" tries on their own (10 of 12), then does the same with new tasks. The two are scored separately.
+proposed: |-
+  Your BCBA sets the exact rule. Tell your BCBA when, over two sessions, the learner asks for help on at least 11 of the 12 "can't do it" tries, and does at least 80% of the "can do it" tries on their own (10 of 12), then does the same with new tasks. The two are scored separately.
+
+  ## For the BCBA
+
+  These sections help the supervising BCBA score, measure, adjust and check this program. Numbers for mastery come from the mastery criteria above. A line with no source named is the reviewing BCBA's clinical judgment, not a study finding.
+
+  ### Response definitions
+
+  Score asking on "can't do it" trials only, and doing the task alone on "can do it" trials only.
+
+  **Asking for help ("can't do it" trials)**
+
+  - **Correct (I):** asks for help in an accepted form, before any prompt. A try is not required first. *Example:* tugs a tight lid, then says "Help, please", or presses the "help" button as soon as the jar is on the table. *Not this:* says "Help" after the adult says "Say 'help, please'" (prompted).
+  - **Prompted (prompt code):** asks after a model, gesture, written card or physical prompt. *Example:* repeats "Help, please" after the adult. *Not this:* asks during the 2-second wait, before the prompt (correct).
+  - **Incorrect (✗):** gives a different response in place of asking. ⚑ *Example:* starts playing with the jar, or picks up the device without pressing the button (scored incorrect in Thompson & Hanson, 2024). *Not this:* says "No" or pushes the task away (declined).
+  - **No response (–):** doesn't ask within the planned wait and gives no other message. ⚑ *Example:* keeps pulling at the lid, or looks at it and waits. *Not this:* asks 1 second after the try (correct).
+  - **Declined (D):** shows they don't want to go on. Pause and follow "Assent and stopping". This is not an error. *Example:* says "stop", turns away or leaves the table. *Not this:* pushes the jar toward the adult and says "Help" (correct).
+  - **Excluded (X):** the trial wasn't a fair chance to ask. Write why. ⚑ *Example:* the "tight" lid came off, or the learner got upset and the adult helped at once. *Not this:* the learner didn't ask (no response).
+
+  **Three scoring rules** ⚑
+
+  - **Still trying:** score it as no response. Persisting isn't a mistake, and the program shouldn't discourage it. Thompson & Hanson (2024) counted carrying on without asking as an error.
+  - **Handing over the item without a word:** count it only if the BCBA lists it as an accepted form.
+  - **A specific request, such as "Open, please":** count it as correct, because it tells the adult what is needed.
+
+  **Doing the task alone ("can do it" trials)**
+
+  - **Correct (I):** finishes the task with no help and no prompt. *Example:* opens the loose lid and gets the crayon. *Not this:* opens it after the adult starts it (helped).
+  - **Asked, helped (AH):** asks for help, and the adult helps a little and lets the learner finish. This is not an error. *Example:* says "Help" with the loose lid, the adult starts the turn, and the learner finishes. *Not this:* asks on a "can't do it" trial (scored above).
+  - **Prompted (prompt code):** finishes after a prompt, without having asked. *Example:* finishes after the adult points to the lid. *Not this:* finishes after hearing only "Give it a try" (correct). ⚑
+  - **Incorrect (✗):** starts, but doesn't finish the task as instructed. ⚑ *Example:* opens the jar but doesn't color the circle. *Not this:* asks for help partway through (asked, helped).
+  - **No response (–):** doesn't start within 5 seconds of the instruction. ⚑ *Example:* looks at the jar and doesn't touch it. *Not this:* starts at 4 seconds.
+  - **Declined (D) and excluded (X):** same as above.
+
+  ### Measurement
+
+  Record each trial right after it ends: the task, the trial type ("can't" or "can"), the score, the form used (word, sign, card, device or button), and a note for any D or X. Use your own organization's data sheet.
+
+  - **Asking when stuck:** correct (I) ÷ "can't do it" trials, leaving out D and X. Prompted requests don't count as correct. ⚑ Mastery is at least 11 of 12, pooled across two sessions.
+  - **Doing it alone:** correct (I) ÷ "can do it" trials, leaving out D and X. Mastery is at least 80% (10 of 12).
+  - **Declined and excluded:** count each one, for each trial type, and show both counts beside the percentages. If the learner often says no, look at that before calling the skill mastered. ⚑
+  - **Asked on "can do it" trials:** count AH. It is information, not an error.
+
+  **Example (made-up numbers).** Session 1: 5 of 6 asked, 5 of 6 alone. Session 2: 6 of 6 asked, 5 of 6 alone. Pooled: 11 of 12 asked (meets the rule) and 10 of 12 alone (83%, meets the rule). Also report 1 declined trial, made up the next day, and 0 excluded. Next, check a set of tasks never taught.
+
+  - **Graph** the two percentages as separate lines, with a mark at each change in prompting. ⚑
+  - **If a trial is declined or excluded,** make it up on another day, until there are 12 valid trials of each type. Never add trials after the learner has said no. ⚑
+  - **A second observer** scoring some sessions shows whether these definitions are clear. The BCBA sets how often. ⚑
+
+  ### If progress stalls
+
+  The BCBA decides what counts as stalled: no gain after ____ sessions. No cited source gives a number for this program. ⚑
+
+  **Check these first** ⚑
+
+  1. Were the steps run as written? Use the fidelity checklist below.
+  2. Is the learner well, willing and rested?
+  3. Is the device, card or button within reach and working?
+  4. Are the "can't do it" tasks truly stuck, and the "can do it" tasks truly doable?
+
+  **Then look at what the data show**
+
+  - **Asks only after a prompt (change the prompt):** go back to prompting right after the try, then return to the 2-second wait (Rodriguez et al., 2017). Or lengthen the wait in smaller steps of 1, 2, then 3 seconds (Thompson & Hanson, 2024).
+  - **Doesn't copy the prompt (change the prompt):** try a written card for readers, a model on the device, or physical help only if the learner accepts it. ⚑
+  - **Asks, but doesn't care about finishing the task (change the reinforcer):** choose tasks that lead to something the learner wants now. Recheck preferences. ⚑
+  - **Asks on most "can do it" trials (change the mix and step size):** keep the mix even. Two of three children did this at first, and it dropped with more mixed practice (Rodriguez et al., 2017). Keep honoring every request, but help with the first step only.
+  - **Doesn't finish "can do it" tasks, and doesn't ask (change the step size):** test the task by itself. If it's too hard, replace it or teach it separately. ⚑
+  - **Asks with one adult or one task only (change the step size):** change one thing at a time: a new item, then a new adult, then a new room. ⚑
+  - **Often declines or gets upset (stop):** tell the BCBA the same day. Review whether the tasks, or this program, are right for the learner now.
+
+  Change one thing at a time, and mark the change on the graph. ⚑
+
+  **Never** make the learner wait longer for help as a penalty, take away their way of communicating, or hold back help to get a response.
+
+  ### Sample goals
+
+  These are starting points. The supervising BCBA changes every part in brackets.
+
+  - **Asking:** during mixed practice with [3] tasks, when [learner code] can't finish a task alone, they will ask a nearby adult for help with [word, sign, card, device or button], without a prompt, on at least [11 of 12] opportunities pooled across [2] sessions, and then with [a set of tasks never taught] and [a second adult]. ⚑
+  - **Doing it alone:** during the same sessions, [learner code] will finish tasks they can already do, without help, on at least [80%] of opportunities across [2] sessions. Asking for help on these tasks is honored and is not counted as an error.
+
+  ### Fidelity checklist
+
+  This scores the adult, not the learner. Mark yes, no or N/A for each step after watching a session. Steps marked **(S)** are safety and assent steps. ⚑
+
+  RBT initials ____ · Observer initials ____ · Date ____ · Trials watched ____
+
+  1. Set up matching "can't" and "can" tasks out of the learner's sight.
+  2. **(S)** Kept the learner's way of asking, and of saying no, within reach.
+  3. Mixed the trials: 3 tasks, half "can't" and half "can", in random order.
+  4. Gave the instruction and allowed 5 seconds to start.
+  5. Invited a try, but didn't require one before helping.
+  6. **(S)** Helped right away for any request, or for pain, uncertainty, tiredness, frustration or danger.
+  7. Prompted the request with the planned prompt and wait.
+  8. On "can't do it" trials, did only the stuck step, then let the learner finish.
+  9. On "can do it" trials, honored any request with a little help.
+  10. Gave praise and the planned reward on both trial types.
+  11. **(S)** Never guided a learner who was pulling away.
+  12. **(S)** Paused at any sign of "no", and ended if the learner didn't want to return.
+  13. Recorded asking and doing it alone separately, right after each trial.
+  14. **(S)** Told the BCBA the same day about pain, distress or frequent "no".
+
+  Steps done ____ ÷ steps that applied ____ = ____ % · **(S)** steps missed: ____
+
+  - Any missed **(S)** step is discussed that day, whatever the percentage, because an overall score can hide an important error. ⚑
+  - The BCBA sets the passing score and how often to observe: ____ ⚑
+
+  ### Adaptations
+
+  **Learners who use AAC, signs, cards or a call button**
+
+  - Any accepted form counts the same as speech. The BCBA lists the forms before teaching starts.
+  - Keep the device, card or button within reach and working all day, not only in sessions (Communication Bill of Rights, 2016).
+  - Show the request on the learner's own system when you prompt. ⚑
+  - For a button, Thompson & Hanson (2024) moved from full physical help to touch cues, then used waits of 1, 2 and 3 seconds. Use physical help only if the learner accepts it.
+  - Add messages that say what is needed, such as "Open" or "Too heavy".
+
+  **Teens and adults**
+
+  - Use the learner's real routines. Thompson & Hanson (2024) taught a 65-year-old man during meals, dressing and bathroom routines.
+  - Choose tasks and items that fit the person's age and daily life, such as a stuck zipper, a can opener, a phone that won't turn on or a work task. ⚑
+  - Use words the person would choose, such as "Can you give me a hand?" ⚑
+  - Ask permission and protect privacy before practicing in a bathroom or bedroom. ⚑
+
+  **Home language**
+
+  - Ask the family which words, signs or gestures they use for "help", and list them as accepted forms. ⚑
+  - Plan to teach and check the request in each language the learner needs. ⚑
+  - Families don't need to drop a language. A study of 388 toddlers with autism or other delays found no link between hearing two languages and weaker language skills. It tested the children in English only (Dai et al., 2018, doi 10.1016/j.rasd.2018.08.001).
+  - Make sure at least one adult in each setting understands the learner's request. ⚑
+rationale: "The approved program explains how to teach, but not how to score each response, what to do when progress stalls, or how to check the adult's steps. Nothing already approved is reworded."
+basis: "Rodriguez et al. (2017), Thompson & Hanson (2024) and the Communication Bill of Rights (2016), all already cited in the program, and Dai et al. (2018) for the home-language line. Lines marked ⚑ are clinical judgment."
+decisionNeeded: "Accept the section as written? Accepting it settles every ⚑ line, and the marks are taken out when it is applied. The program then needs a fresh approval as a new version."
+status: proposed

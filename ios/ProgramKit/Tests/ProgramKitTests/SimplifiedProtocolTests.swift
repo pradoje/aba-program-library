@@ -148,6 +148,22 @@ final class SimplifiedProtocolTests: XCTestCase {
         XCTAssertEqual(ProtocolDocument.html(for: p, exportDate: Date(timeIntervalSince1970: 0)), before)
     }
 
+    func testBCBASectionsAreInTheRegularDocumentOnly() throws {
+        let with = TestData.programJSON(id: "a", extra: ", \"forBCBA\": \"Intro.\\n\\n### Measurement\\n- Count each trial.\"")
+        let index = try ProgramIndexDecoder.decode(TestData.indexJSON(programs: [with, TestData.programJSON(id: "b")].joined(separator: ",")))
+        XCTAssertEqual(index.programs[0].bcbaParts.map(\.title), ["", "Measurement"])
+        XCTAssertTrue(index.programs[1].bcbaParts.isEmpty)
+
+        var p = TestData.program()
+        XCTAssertFalse(ProtocolDocument.html(for: p, exportDate: Date()).contains("For the BCBA"))
+        p.simplifiedProtocol = Self.sample
+        p.forBCBA = "### Measurement\n- Count each trial."
+        XCTAssertTrue(ProtocolDocument.html(for: p, exportDate: Date()).contains("Count each trial."))
+        for version in [ProtocolVersion.simplified, .handout] {
+            XCTAssertFalse(ProtocolDocument.html(for: p, exportDate: Date(), version: version).contains("Count each trial."))
+        }
+    }
+
     func testCombinedSimplifiedReport() {
         var a = TestData.program(id: "a", title: "Alpha")
         a.simplifiedProtocol = Self.sample

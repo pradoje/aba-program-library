@@ -121,6 +121,12 @@ public enum ProtocolDocument {
         body += section("Reinforcement", blocks(p.reinforcement))
         body += section("Mastery criteria", paragraph(p.masteryCriteria))
         body += section("Generalization", blocks(p.generalization))
+        if !p.bcbaParts.isEmpty {
+            body += "<h2 class=\"bcba\">For the BCBA</h2>"
+            for part in p.bcbaParts {
+                body += (part.title.isEmpty ? "" : "<h3>\(e(part.title))</h3>") + blocks(part.markdown)
+            }
+        }
 
         body += section("Sources", references(p))
         body += footer(p, date: date)
@@ -228,6 +234,8 @@ public enum ProtocolDocument {
            border-bottom: 1px solid #0B6B70; padding-bottom: 4pt; }
     h1 { font-size: 19pt; margin: 10pt 0 2pt; }
     h2 { font-size: 11.5pt; color: #0B6B70; margin: 12pt 0 3pt; page-break-after: avoid; }
+    h3 { font-size: 10.5pt; margin: 9pt 0 3pt; page-break-after: avoid; }
+    .bcba { page-break-before: always; }
     .meta { color: #555; margin: 0 0 8pt; }
     .disclaimer { font-weight: 600; border: 1px solid #0B6B70; border-radius: 4pt; padding: 5pt 8pt; background: #E4F1F1; }
     .pending { font-weight: 600; color: #7A4B00; background: #FFF4D6; border-radius: 4pt; padding: 5pt 8pt; }
