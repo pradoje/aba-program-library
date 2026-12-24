@@ -164,6 +164,17 @@ final class SimplifiedProtocolTests: XCTestCase {
         }
     }
 
+    func testResponseDefinitionsAloneGetTheirOwnSummaryAndNoPageBreak() {
+        var p = TestData.program()
+        p.forBCBA = "### Response definitions\n- **Correct:** Names it."
+        XCTAssertEqual(p.bcbaSummary, "What a correct and an incorrect response look like")
+        let short = ProtocolDocument.html(for: p, exportDate: Date())
+        XCTAssertTrue(short.contains("<h2>For the BCBA</h2>"))
+        p.forBCBA = "### Response definitions\n- A\n\n### Measurement\n- B"
+        XCTAssertEqual(p.bcbaSummary, "Scoring, measurement, goals and a fidelity checklist")
+        XCTAssertTrue(ProtocolDocument.html(for: p, exportDate: Date()).contains("<h2 class=\"bcba\">For the BCBA</h2>"))
+    }
+
     func testCombinedSimplifiedReport() {
         var a = TestData.program(id: "a", title: "Alpha")
         a.simplifiedProtocol = Self.sample

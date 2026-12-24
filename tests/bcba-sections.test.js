@@ -39,6 +39,15 @@ test("its parts must be complete and in order, and it must follow the simplified
   assert.match(early.out, /"For the BCBA" must come right after Simplified protocol/);
 });
 
+test("it may have only the response definitions, with a matching subtitle on the site", () => {
+  const root = fixtureWith(section(["Response definitions"]));
+  assert.equal(validate(root).code, 0);
+  assert.equal(run(root, "build-site.js", ["--include-drafts", "--out", "site"]).code, 0);
+  const page = readFileSync(join(root, `site/programs/${SLUG}.html`), "utf8");
+  assert.ok(page.includes("What a correct and an incorrect response look like"));
+  assert.ok(!page.includes("fidelity checklist"));
+});
+
 test("the site shows it collapsed in the Protocol tab only, and programs.json carries it", () => {
   const root = fixtureWith(section());
   const r = run(root, "build-site.js", ["--include-drafts", "--out", "site"]);

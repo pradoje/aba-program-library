@@ -35,6 +35,7 @@ export const SIMPLIFIED_HEADING = "Simplified protocol";
 // measure, adjust and check the program. Kept as one Markdown string under `forBCBA`. Shown collapsed
 // at the end of the regular protocol, never in the simplified version or the short handout.
 export const BCBA_HEADING = "For the BCBA";
+// A program has either all of these parts, in order, or only the first one.
 export const BCBA_PARTS = ["Response definitions", "Measurement", "If progress stalls", "Sample goals", "Fidelity checklist", "Adaptations"];
 export const DOMAIN_ORDER = ["Language", "Social", "Daily Living", "Play", "Academic"];
 

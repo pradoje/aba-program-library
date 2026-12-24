@@ -523,6 +523,15 @@ public extension Program {
     /// The "For the BCBA" sections split into their parts, or [] when there are none.
     var bcbaParts: [SimplifiedProtocol.Part] { forBCBA.map(SimplifiedProtocol.parts) ?? [] }
 
+    /// True when the section has only what a correct and an incorrect response look like.
+    var hasOnlyResponseDefinitions: Bool { bcbaParts.map(\.title) == ["Response definitions"] }
+
+    /// One line under the "For the BCBA" heading, matching the website.
+    var bcbaSummary: String {
+        hasOnlyResponseDefinitions ? "What a correct and an incorrect response look like"
+            : "Scoring, measurement, goals and a fidelity checklist"
+    }
+
     /// The name used for the exported file in the chosen version.
     func pdfFileName(_ version: ProtocolVersion) -> String {
         switch version {

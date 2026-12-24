@@ -25,7 +25,7 @@ struct ProtocolView: View {
             ProtocolSection("Example targets") {
                 FlowLayout { ForEach(program.targets, id: \.self) { Chip(text: $0) } }
             }
-            if !program.bcbaParts.isEmpty { BCBASections(parts: program.bcbaParts) }
+            if !program.bcbaParts.isEmpty { BCBASections(parts: program.bcbaParts, summary: program.bcbaSummary) }
             ReviewedLine(program: program)
         }
     }
@@ -34,6 +34,7 @@ struct ProtocolView: View {
 /// The optional "For the BCBA" sections, closed until someone opens them.
 struct BCBASections: View {
     let parts: [SimplifiedProtocol.Part]
+    let summary: String
 
     var body: some View {
         DisclosureGroup {
@@ -55,7 +56,7 @@ struct BCBASections: View {
         } label: {
             VStack(alignment: .leading, spacing: 4) {
                 Text("For the BCBA").font(.headline)
-                Text("Scoring, measurement, goals and a fidelity checklist")
+                Text(summary)
                     .font(.footnote)
                     .foregroundStyle(.secondary)
             }

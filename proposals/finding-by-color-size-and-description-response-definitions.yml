@@ -1,0 +1,26 @@
+# Proposed new section for finding-by-color-size-and-description. Not published. See proposals/README.md.
+# The text goes after the simplified protocol, so the excerpt below is that version's last line.
+id: finding-by-color-size-and-description-response-definitions
+title: "Finding by Color, Size and Description: add what correct and incorrect responses look like"
+kind: substantive
+target:
+  program: finding-by-color-size-and-description
+  section: When it's learned
+baseVersion: '0.1'
+original: |-
+  Your BCBA sets the exact rule. Tell your BCBA when they get at least 13 of 15 right without help, 3 blocks in a row, and whether it works with new items.
+proposed: |-
+  Your BCBA sets the exact rule. Tell your BCBA when they get at least 13 of 15 right without help, 3 blocks in a row, and whether it works with new items.
+
+  ## For the BCBA
+
+  ### Response definitions
+
+  - **Correct:** Picks the item that matches the word. *Looks like:* hears "the big one" and picks the big ball. ⚑
+  - **Incorrect:** Picks one that doesn't match, doesn't choose, or needs help. *Looks like:* picks the small ball. ⚑
+
+  Saying no is never incorrect: stop, and don't score that trial.
+rationale: "The approved program explains how to teach, but doesn't show side by side what a correct and an incorrect response look like. Nothing already approved is reworded."
+basis: "Scoring rules and wait times are from the approved program. The examples, marked ⚑, are clinical judgment."
+decisionNeeded: "Accept the definitions as written? Accepting settles the ⚑ marks, which are taken out when the text is applied. The program then needs a fresh approval as a new version."
+status: proposed

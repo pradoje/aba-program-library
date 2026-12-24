@@ -871,7 +871,8 @@ main p a, main .bullets a { text-decoration: underline; text-decoration-thicknes
 /* Short handout: the simplified protocol on one or two pages, without the source list. */
 .handout-only { display: none; }
 @media print {
-  .bcba-sections { break-before: page; break-inside: auto !important; }
+  .bcba-sections { break-inside: auto !important; }
+  .bcba-sections:not(.bcba-short) { break-before: page; }
   .bcba-sections h4 { font-size: 12pt; margin: 10pt 0 3pt; break-after: avoid; }
   .jump-links, .review-details summary, .research-note summary { display: none !important; }
   html.print-handout .handout-only { display: block; }

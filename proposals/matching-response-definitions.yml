@@ -1,0 +1,26 @@
+# Proposed new section for matching. Not published. See proposals/README.md.
+# The text goes after the simplified protocol, so the excerpt below is that version's last line.
+id: matching-response-definitions
+title: "Matching (Identical, then Similar Items): add what correct and incorrect responses look like"
+kind: substantive
+target:
+  program: matching
+  section: When it's learned
+baseVersion: '0.2'
+original: |-
+  Your BCBA sets the exact rule. Tell your BCBA when the learner gets about 9 of 10 right on their own with 3 or more choices for 2–3 sessions with 2 adults, and matches new items on the first try. Same-item matching and similar-item matching are checked separately.
+proposed: |-
+  Your BCBA sets the exact rule. Tell your BCBA when the learner gets about 9 of 10 right on their own with 3 or more choices for 2–3 sessions with 2 adults, and matches new items on the first try. Same-item matching and similar-item matching are checked separately.
+
+  ## For the BCBA
+
+  ### Response definitions
+
+  - **Correct:** Puts the item with its match without help. *Looks like:* puts the cup picture on the same cup picture. ⚑
+  - **Incorrect:** Picks the wrong match, doesn't respond in 5 seconds, or needs help. *Looks like:* puts the cup picture on the shoe. ⚑
+
+  Saying no is never incorrect: stop, and don't score that trial.
+rationale: "The approved program explains how to teach, but doesn't show side by side what a correct and an incorrect response look like. Nothing already approved is reworded."
+basis: "Scoring rules and wait times are from the approved program. The examples, marked ⚑, are clinical judgment."
+decisionNeeded: "Accept the definitions as written? Accepting settles the ⚑ marks, which are taken out when the text is applied. The program then needs a fresh approval as a new version."
+status: proposed

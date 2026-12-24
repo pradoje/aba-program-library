@@ -770,7 +770,8 @@ function goalHTML(markdown) {
 /// until someone opens them. Printing the regular protocol opens them (site.js).
 function bcbaHTML(markdown, prefix = "") {
   const parts = simplifiedParts(markdown).map((part) => `${part.title ? `<h4>${esc(part.title)}</h4>` : ""}${blocksHTML(part.markdown)}`).join("");
-  return `<details class="card section bcba-sections" id="${prefix}${sectionId(BCBA_HEADING)}"><summary><h3>${BCBA_HEADING}</h3><span class="fine">Scoring, measurement, goals and a fidelity checklist</span></summary>${parts}</details>`;
+  const full = /^### Measurement$/m.test(markdown);
+  return `<details class="card section bcba-sections${full ? "" : " bcba-short"}" id="${prefix}${sectionId(BCBA_HEADING)}"><summary><h3>${BCBA_HEADING}</h3><span class="fine">${full ? "Scoring, measurement, goals and a fidelity checklist" : "What a correct and an incorrect response look like"}</span></summary>${parts}</details>`;
 }
 
 /// A row of links to the parts people look for most, under the tabs on phones. Wide screens have

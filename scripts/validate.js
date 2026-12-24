@@ -203,8 +203,8 @@ for (const file of [...programFiles, templateFile]) {
   if (headings.includes(BCBA_HEADING)) {
     if (headings[headings.indexOf(BCBA_HEADING) - 1] !== SIMPLIFIED_SECTION) fail(rel, `"${BCBA_HEADING}" must come right after ${SIMPLIFIED_SECTION}`);
     const subs = [...sectionText(parts.body, BCBA_HEADING).matchAll(/^### (.+?)\s*$/gm)].map((m) => m[1]);
-    if (subs.join("|") !== BCBA_PARTS.join("|")) {
-      fail(rel, `"${BCBA_HEADING}" must have these ### parts, in this order: ${BCBA_PARTS.join(", ")}. Found: ${subs.join(", ") || "none"}`);
+    if (subs.join("|") !== BCBA_PARTS.join("|") && subs.join("|") !== BCBA_PARTS[0]) {
+      fail(rel, `"${BCBA_HEADING}" must have these ### parts, in this order: ${BCBA_PARTS.join(", ")} (or only ${BCBA_PARTS[0]}). Found: ${subs.join(", ") || "none"}`);
     }
   }
   if (!parts.body.includes(DISCLAIMER)) {

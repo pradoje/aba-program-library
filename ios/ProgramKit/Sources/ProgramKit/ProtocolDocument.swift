@@ -122,7 +122,7 @@ public enum ProtocolDocument {
         body += section("Mastery criteria", paragraph(p.masteryCriteria))
         body += section("Generalization", blocks(p.generalization))
         if !p.bcbaParts.isEmpty {
-            body += "<h2 class=\"bcba\">For the BCBA</h2>"
+            body += "<h2\(p.hasOnlyResponseDefinitions ? "" : " class=\"bcba\"")>For the BCBA</h2>"
             for part in p.bcbaParts {
                 body += (part.title.isEmpty ? "" : "<h3>\(e(part.title))</h3>") + blocks(part.markdown)
             }
