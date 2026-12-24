@@ -8,10 +8,10 @@ name: Website
 
 on:
   pull_request:
-    paths: ["programs/**", "website/**", "scripts/**", "package*.json", ".github/workflows/pages.yml"]
+    paths: ["programs/**", "teaching-order.yml", "website/**", "scripts/**", "package*.json", ".github/workflows/pages.yml"]
   push:
     branches: [main]
-    paths: ["programs/**", "website/**", "scripts/**", "package*.json", ".github/workflows/pages.yml"]
+    paths: ["programs/**", "teaching-order.yml", "website/**", "scripts/**", "package*.json", ".github/workflows/pages.yml"]
   workflow_dispatch:
 
 permissions:

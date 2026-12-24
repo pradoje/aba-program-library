@@ -98,6 +98,7 @@ function splitFrontMatter(text) {
 }
 
 import { loadSearchTerms } from "./lib/search.js";
+import { loadTeachingOrder } from "./lib/teaching-order.js";
 const schema = JSON.parse(readFileSync(join(ROOT, "schema/program.schema.json"), "utf8"));
 const ajv = new Ajv2020({ allErrors: true, strict: false });
 const validateSchema = ajv.compile(schema);
@@ -298,6 +299,9 @@ async function checkDoi(doi) {
 
 // 7. Curated search terms name real programs.
 for (const e of loadSearchTerms(ROOT, new Set(seenSlugs.keys())).errors) errors.push(e);
+
+// 8. The suggested teaching order names real programs, gives a reason and has no loops.
+for (const e of loadTeachingOrder(ROOT, new Set(seenSlugs.keys())).errors) errors.push(e);
 
 if (OFFLINE) {
   console.log(`Skipped online DOI check for ${dois.size} DOI(s) (--offline).`);

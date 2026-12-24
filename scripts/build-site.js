@@ -23,6 +23,7 @@ import { writeFileSync, mkdirSync, rmSync, cpSync, readdirSync, readFileSync, st
 import { join, resolve } from "node:path";
 import { createHash } from "node:crypto";
 import { ROOT, BCBA_HEADING, DOMAIN_ORDER, loadPrograms, loadInDevelopment, loadPublicReviewers, mapProgramText } from "./lib/programs.js";
+import { TEACHING_ORDER_NOTE } from "./lib/teaching-order.js";
 import { mentionIndex, linkPublished, withoutLabels, IN_DEVELOPMENT } from "./lib/mentions.js";
 import { reviewerWithCertification } from "./lib/reviewers.js";
 import { sourceEvidenceLine, sourceKind } from "./lib/evidence.js";
@@ -774,10 +775,22 @@ function bcbaHTML(markdown, prefix = "") {
   return `<details class="card section bcba-sections${full ? "" : " bcba-short"}" id="${prefix}${sectionId(BCBA_HEADING)}"><summary><h3>${BCBA_HEADING}</h3><span class="fine">${full ? "Scoring, measurement, goals and a fidelity checklist" : "What a correct and an incorrect response look like"}</span></summary>${parts}</details>`;
 }
 
+/// "Teach first" and "Teach next" (teaching-order.yml), at the end of the Protocol tab on a program's
+/// own page. Not printed and not on the Program Sets page: it helps pick a program, not run one.
+const TEACHING_ORDER_TITLE = "What to teach first and next";
+const hasTeachingOrder = (p) => Boolean(p.teachFirst || p.teachNext);
+function teachingOrderHTML(p) {
+  if (!hasTeachingOrder(p)) return "";
+  const list = (heading, items) => items
+    ? `<h4>${heading}</h4><ul>${items.map((x) => `<li>${x.slug ? `<a href="${x.slug}.html">${esc(x.title)}</a>` : `${esc(x.title)} ${IN_DEVELOPMENT}`}<span class="fine">${esc([x.reason, x.note].filter(Boolean).map((t) => t.replace(/\.?$/, ".")).join(" "))}</span></li>`).join("")}</ul>`
+    : "";
+  return `<section class="card section teaching-order" id="${sectionId(TEACHING_ORDER_TITLE)}"><h3>${TEACHING_ORDER_TITLE}</h3><p class="fine">${TEACHING_ORDER_NOTE}</p>${list("Teach first", p.teachFirst)}${list("Teach next", p.teachNext)}</section>`;
+}
+
 /// A row of links to the parts people look for most, under the tabs on phones. Wide screens have
 /// the "On this page" sidebar instead. `labels`: [section title, short label].
 const JUMP_PROTOCOL = [["Teaching procedure", "Teaching steps"], ["Prompting strategy", "Prompting"], ["Error correction", "Errors"],
-  ["Assent and stopping", "When to stop"], ["Reinforcement", "Rewards"], ["Mastery criteria", "Mastery"], ["Example targets", "Targets"], [BCBA_HEADING, BCBA_HEADING]];
+  ["Assent and stopping", "When to stop"], ["Reinforcement", "Rewards"], ["Mastery criteria", "Mastery"], ["Example targets", "Targets"], [BCBA_HEADING, BCBA_HEADING], [TEACHING_ORDER_TITLE, "Teach next"]];
 const JUMP_SIMPLIFIED = [["Steps", "Steps"], ["If they get it wrong or don't respond", "Errors"], ["When to stop and tell your BCBA", "When to stop"],
   ["Rewards", "Rewards"], ["When it's learned", "Mastery"]];
 function jumpLinks(tab, labels, titles) {
@@ -1033,6 +1046,7 @@ function programPage(p) {
   const { tags, draftBanner, sectionTitles, protocol, simplified, simplifiedTitles, sources } = programParts(p);
 
   const reviewed = reviewRecord(p);
+  const protocolTitles = hasTeachingOrder(p) ? [...sectionTitles, TEACHING_ORDER_TITLE] : sectionTitles;
 
   const navBar = `<div class="nav-bar">
   <a class="back" href="${base}index.html">${ICON.chevronLeft}<span>Programs</span></a>
@@ -1046,7 +1060,7 @@ function programPage(p) {
   const aside = `<aside class="program-aside" aria-label="On this page">
   <div class="card aside-card">
     <p class="small-heading">Protocol</p>
-    <ul class="toc">${sectionTitles.map((t) => `<li><a href="#${sectionId(t)}" data-tab="protocol">${esc(t)}</a></li>`).join("")}</ul>
+    <ul class="toc">${protocolTitles.map((t) => `<li><a href="#${sectionId(t)}" data-tab="protocol">${esc(t)}</a></li>`).join("")}</ul>
     <p class="small-heading toc-gap">Simplified</p>
     <ul class="toc">${
       simplifiedTitles.length
@@ -1090,8 +1104,9 @@ function programPage(p) {
 </div>
 
 <div id="protocol" role="tabpanel" aria-labelledby="tab-protocol" class="panel${p.simplifiedProtocol ? " version-regular" : ""}">
-${jumpLinks("protocol", JUMP_PROTOCOL, sectionTitles)}
+${jumpLinks("protocol", JUMP_PROTOCOL, protocolTitles)}
 ${protocol}
+${teachingOrderHTML(p)}
 ${reviewed}
 </div>
 

@@ -2,6 +2,17 @@ import XCTest
 @testable import ProgramKit
 
 final class DecodingTests: XCTestCase {
+    func testTeachingOrderLinks() throws {
+        let extra = ", \"teachFirst\": [{\"slug\": \"b\", \"title\": \"B\", \"reason\": \"Matches first\", \"note\": \"Helpful, not required\"}, {\"title\": \"C\", \"reason\": \"Why\"}, {\"slug\": \"bad\"}]"
+        let programs = [TestData.programJSON(id: "a", extra: extra), TestData.programJSON(id: "b")].joined(separator: ",")
+        let index = try ProgramIndexDecoder.decode(TestData.indexJSON(programs: programs))
+        let first = index.programs[0].teachFirst
+        XCTAssertEqual(first.map(\.displayTitle), ["B", "C [in development]"])
+        XCTAssertEqual(first[0].detail, "Matches first. Helpful, not required.")
+        XCTAssertTrue(index.programs[0].teachNext.isEmpty)
+        XCTAssertTrue(index.programs[1].teachFirst.isEmpty, "older files have no links")
+    }
+
     func testBundledFileDecodes() throws {
         let index = try ProgramIndexDecoder.decode(TestData.bundledData())
         XCTAssertEqual(index.formatVersion, 1)

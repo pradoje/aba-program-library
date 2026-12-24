@@ -9,6 +9,7 @@ import { loadReviewers, findReviewer } from "./reviewers.js";
 import { evidenceSummary } from "./evidence.js";
 import { loadDefaults, substitute, tokensIn } from "./defaults.js";
 import { contentHash } from "./review.js";
+import { loadTeachingOrder, teachingOrderFor } from "./teaching-order.js";
 import { mentionIndex, labelUnpublished, IN_DEVELOPMENT } from "./mentions.js";
 
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), "../..");
@@ -252,8 +253,11 @@ export function loadPrograms({ includeDrafts = false, includeBacklog = false, wi
   const allSlugs = new Set(all.map((p) => p.slug));
   const publishedSlugs = new Set(shown.map((p) => p.slug));
   const index = mentionIndex(all);
+  const titles = new Map(all.map((p) => [p.slug, p.title]));
+  const { links } = loadTeachingOrder(ROOT);
   return shown
     .map((p) => markUnpublished(p, publishedSlugs, allSlugs, index))
+    .map((p) => ({ ...p, ...teachingOrderFor(p.slug, links, titles, publishedSlugs) }))
     .sort(
       (a, b) =>
         DOMAIN_ORDER.indexOf(a.domain) - DOMAIN_ORDER.indexOf(b.domain) ||
