@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": "3e55b1825ec6",
+  "contentVersion": "2015ec650abb",
   "reviewers": [
     {
       "name": "Juan Prado",
@@ -1934,6 +1934,7 @@
         "maintainer": true
       },
       "evidenceSummary": "3 single-case studies (7 participants) · 1 systematic review",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "naming-objects-and-pictures",
@@ -2128,7 +2129,8 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "2 single-case studies (5 participants) · 1 systematic review · 2 guidance sources"
+      "evidenceSummary": "2 single-case studies (5 participants) · 1 systematic review · 2 guidance sources",
+      "beingReReviewed": true
     },
     {
       "id": "prog-asking-for-attention-001",
@@ -2287,6 +2289,7 @@
         "maintainer": true
       },
       "evidenceSummary": "3 single-case studies (11 participants) · 1 systematic review",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "requesting-favorite-items",
@@ -2412,6 +2415,7 @@
         "maintainer": true
       },
       "evidenceSummary": "2 single-case studies (8 participants)",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "answering-wh-questions",
@@ -2588,6 +2592,7 @@
         "maintainer": true
       },
       "evidenceSummary": "2 single-case studies (4 participants) · 1 systematic review · 1 guidance source",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "requesting-favorite-items",
@@ -2700,6 +2705,7 @@
         "maintainer": true
       },
       "evidenceSummary": "1 single-case study (3 participants) · 1 systematic review",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "requesting-favorite-items",
@@ -2851,6 +2857,7 @@
         "maintainer": true
       },
       "evidenceSummary": "2 single-case studies (6 participants) · 1 systematic review",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "asking-for-missing-items",
@@ -3039,6 +3046,7 @@
         "maintainer": true
       },
       "evidenceSummary": "4 single-case studies (14 participants) · 2 systematic reviews",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "naming-objects-and-pictures",
@@ -3211,6 +3219,7 @@
         "maintainer": true
       },
       "evidenceSummary": "3 single-case studies (9 participants) · 2 systematic reviews",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "naming-objects-and-pictures",
@@ -3386,6 +3395,7 @@
         "maintainer": true
       },
       "evidenceSummary": "3 single-case studies (16 participants) · 1 narrative review · 1 systematic review",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "finding-items",
@@ -3582,6 +3592,7 @@
         "maintainer": true
       },
       "evidenceSummary": "5 single-case studies (14 participants) · 1 narrative review",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "finding-items",
@@ -3724,6 +3735,7 @@
         "maintainer": true
       },
       "evidenceSummary": "1 single-case study (4 participants) · 1 narrative review · 1 systematic review",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "matching",
@@ -3941,6 +3953,7 @@
         "maintainer": true
       },
       "evidenceSummary": "4 single-case studies (21 participants) · 1 narrative review · 1 systematic review",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "following-one-step-directions",
@@ -4103,6 +4116,7 @@
         "maintainer": true
       },
       "evidenceSummary": "1 single-case study (2 participants) · 1 narrative review · 1 systematic review · 1 guidance source",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "imitating-actions",
@@ -4283,6 +4297,7 @@
         "maintainer": true
       },
       "evidenceSummary": "2 single-case studies (8 participants) · 2 systematic reviews",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "naming-objects-and-pictures",
@@ -4461,6 +4476,7 @@
         "maintainer": true
       },
       "evidenceSummary": "3 single-case studies (9 participants) · 1 systematic review · 1 guidance source",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "naming-objects-and-pictures",
@@ -4647,6 +4663,7 @@
         "maintainer": true
       },
       "evidenceSummary": "4 single-case studies (10 participants) · 1 systematic review",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "naming-objects-and-pictures",
@@ -4802,6 +4819,7 @@
         "maintainer": true
       },
       "evidenceSummary": "2 single-case studies (9 participants) · 2 systematic reviews",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "naming-objects-and-pictures",
@@ -4975,6 +4993,7 @@
         "maintainer": true
       },
       "evidenceSummary": "3 single-case studies (10 participants) · 1 systematic review",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "repeating-words-and-phrases",
@@ -5164,6 +5183,7 @@
         "maintainer": true
       },
       "evidenceSummary": "2 single-case studies (6 participants) · 1 systematic review",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "naming-objects-and-pictures",
@@ -5325,6 +5345,7 @@
         "maintainer": true
       },
       "evidenceSummary": "3 single-case studies (6 participants) · 1 systematic review",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "naming-objects-and-pictures",
@@ -5573,6 +5594,7 @@
         "maintainer": true
       },
       "evidenceSummary": "7 single-case studies (23 participants) · 1 systematic review",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "following-one-step-directions",
@@ -5785,6 +5807,7 @@
         "maintainer": true
       },
       "evidenceSummary": "4 single-case studies (6 participants) · 1 narrative review · 1 systematic review",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "following-one-step-directions",
@@ -5945,6 +5968,7 @@
         "maintainer": true
       },
       "evidenceSummary": "2 single-case studies (7 participants) · 1 systematic review · 1 guidance source",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "imitating-actions",
@@ -6111,6 +6135,7 @@
         "maintainer": true
       },
       "evidenceSummary": "2 single-case studies (8 participants) · 1 systematic review · 1 guidance source",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "requesting-favorite-items",
@@ -6267,6 +6292,7 @@
         "maintainer": true
       },
       "evidenceSummary": "2 single-case studies (10 participants) · 1 systematic review · 1 guidance source",
+      "beingReReviewed": true,
       "teachNext": [
         {
           "slug": "asking-for-attention",
@@ -6438,6 +6464,7 @@
         "maintainer": true
       },
       "evidenceSummary": "2 single-case studies (6 participants) · 1 systematic review · 1 guidance source",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "requesting-favorite-items",
@@ -6607,6 +6634,7 @@
         "maintainer": true
       },
       "evidenceSummary": "4 single-case studies (26 participants) · 1 narrative review",
+      "beingReReviewed": true,
       "teachNext": [
         {
           "slug": "following-one-step-directions",
@@ -6796,6 +6824,7 @@
         "maintainer": true
       },
       "evidenceSummary": "3 single-case studies (8 participants) · 2 systematic reviews · 1 guidance source",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "naming-body-parts",
@@ -6940,6 +6969,7 @@
         "maintainer": true
       },
       "evidenceSummary": "1 single-case study (3 participants) · 1 systematic review · 1 guidance source",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "requesting-favorite-items",
@@ -7109,6 +7139,7 @@
         "maintainer": true
       },
       "evidenceSummary": "3 single-case studies (8 participants) · 1 systematic review",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "greetings",
@@ -7250,7 +7281,8 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "2 single-case studies (6 participants) · 1 systematic review"
+      "evidenceSummary": "2 single-case studies (6 participants) · 1 systematic review",
+      "beingReReviewed": true
     },
     {
       "id": "prog-following-a-point-or-look-001",
@@ -7379,6 +7411,7 @@
         "maintainer": true
       },
       "evidenceSummary": "2 single-case studies (6 participants) · 1 systematic review",
+      "beingReReviewed": true,
       "teachNext": [
         {
           "slug": "asking-for-attention",
@@ -7539,6 +7572,7 @@
         "maintainer": true
       },
       "evidenceSummary": "2 single-case studies (7 participants) · 1 systematic review · 1 guidance source",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "imitating-actions",
@@ -7692,6 +7726,7 @@
         "maintainer": true
       },
       "evidenceSummary": "2 primary studies (1 group comparison, 1 single-case; 36 participants) · 1 systematic review",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "taking-turns-and-waiting",
@@ -7836,6 +7871,7 @@
         "maintainer": true
       },
       "evidenceSummary": "2 single-case studies (5 participants) · 1 systematic review",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "title": "Accepting \"No\" and Waiting (Delay and Denial Tolerance)",
@@ -8011,6 +8047,7 @@
         "maintainer": true
       },
       "evidenceSummary": "3 single-case studies (12 participants) · 1 systematic review",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "following-one-step-directions",
@@ -8216,6 +8253,7 @@
         "maintainer": true
       },
       "evidenceSummary": "3 single-case studies (12 participants) · 1 systematic review · 2 guidance sources",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "playing-independently-with-activity-schedules",
@@ -8441,6 +8479,7 @@
         "maintainer": true
       },
       "evidenceSummary": "5 primary studies (3 single-case, 2 case study; 19 participants) · 1 systematic review",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "following-one-step-directions",
@@ -8604,7 +8643,8 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "1 single-case study (3 participants) · 2 narrative reviews"
+      "evidenceSummary": "1 single-case study (3 participants) · 2 narrative reviews",
+      "beingReReviewed": true
     },
     {
       "id": "prog-handwashing-001",
@@ -8782,6 +8822,7 @@
         "maintainer": true
       },
       "evidenceSummary": "3 single-case studies (15 participants) · 1 systematic review · 1 guidance source",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "imitating-actions",
@@ -8979,6 +9020,7 @@
         "maintainer": true
       },
       "evidenceSummary": "3 primary studies (1 other, 1 randomized trial, 1 single-case; 34 participants) · 1 systematic review · 1 guidance source",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "handwashing",
@@ -9162,6 +9204,7 @@
         "maintainer": true
       },
       "evidenceSummary": "3 single-case studies (6 participants) · 1 systematic review",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "imitating-actions",
@@ -9332,6 +9375,7 @@
         "maintainer": true
       },
       "evidenceSummary": "2 single-case studies (7 participants) · 1 systematic review · 1 guidance source",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "matching",
@@ -9524,6 +9568,7 @@
         "maintainer": true
       },
       "evidenceSummary": "4 primary studies (3 single-case, 1 other; 17 participants) · 1 systematic review",
+      "beingReReviewed": true,
       "teachFirst": [
         {
           "slug": "using-toys-the-right-way",
@@ -9681,6 +9726,7 @@
         "maintainer": true
       },
       "evidenceSummary": "3 single-case studies (10 participants) · 1 systematic review",
+      "beingReReviewed": true,
       "teachNext": [
         {
           "slug": "following-one-step-directions",
@@ -9859,6 +9905,7 @@
         "maintainer": true
       },
       "evidenceSummary": "2 primary studies (1 case study, 1 single-case; 2 participants) · 1 systematic review",
+      "beingReReviewed": true,
       "teachNext": [
         {
           "slug": "finding-items",

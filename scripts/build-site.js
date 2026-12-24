@@ -842,6 +842,9 @@ function simplifiedHTML(p, prefix = "") {
     .join("\n");
 }
 
+// Keep in step with Program.reReviewNote in the app (ProgramKit).
+const RE_REVIEW_NOTE = "Our BCBA reviewer is re-reading every program in full, one at a time. This is the last approved version.";
+
 /// Pieces of a program page, shared by the program page and the Program Sets page.
 /// `prefix` keeps section ids unique when several programs share one page.
 function programParts(program, prefix = "") {
@@ -856,7 +859,9 @@ function programParts(program, prefix = "") {
     : "";
 
   const draftBanner = isReviewed(p)
-    ? ""
+    ? p.beingReReviewed
+      ? `<div class="draft-banner re-review" role="note">${ICON.clock}<div><strong>Being re-reviewed.</strong> ${RE_REVIEW_NOTE} <a href="${prefix ? "" : "../"}how-programs-are-made.html#early-approvals">Read why</a></div></div>`
+      : ""
     : `<div class="draft-banner" role="note">${ICON.clock}<div><strong>Draft · BCBA review pending</strong><br>This version has not been reviewed by a BCBA yet. Wording may change. Items marked ⚑ are clinical decisions still waiting for BCBA approval.${p.pendingDefaults?.length ? ` <mark class="default-pending">Highlighted text</mark> is shared clinical wording, used by several programs, that is also waiting for BCBA approval.` : ""}</div></div>`;
 
   const sectionTitles = ["Goal", ...(p.whenNotToUse ? ["When not to use this"] : []), "Prerequisites", "Materials",

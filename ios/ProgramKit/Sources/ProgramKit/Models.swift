@@ -336,6 +336,8 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
     /// Earlier approvals, each for the version it covered.
     public var reviewHistory: [EarlierReview]
     public var independentReviews: [IndependentReview]
+    /// Approved before the one-at-a-time re-review began and not re-read yet. False in older files.
+    public var beingReReviewed: Bool
 
     // Body sections, as Markdown. See MarkdownBlocks for how they are split up.
     public var goal: String
@@ -371,7 +373,8 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
                 whenNotToUse: String? = nil, assentAndStopping: String? = nil, pendingDefaults: [String] = [],
                 formerTitles: [String] = [], reviewHistory: [EarlierReview] = [],
                 independentReviews: [IndependentReview] = [], forBCBA: String? = nil,
-                teachFirst: [TeachingOrderLink] = [], teachNext: [TeachingOrderLink] = []) {
+                teachFirst: [TeachingOrderLink] = [], teachNext: [TeachingOrderLink] = [],
+                beingReReviewed: Bool = false) {
         self.id = id
         self.title = title
         self.slug = slug
@@ -409,6 +412,7 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
         self.forBCBA = forBCBA
         self.teachFirst = teachFirst
         self.teachNext = teachNext
+        self.beingReReviewed = beingReReviewed
     }
 
     private enum CodingKeys: String, CodingKey {
@@ -416,7 +420,7 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
              materials, masteryCriteria, targets, sources, contributors, status, reviewedBy, reviewedDate, version,
              goal, teachingProcedure, promptingStrategy, errorCorrection, reinforcement, generalization,
              simplifiedProtocol, reviewer, evidenceSummary, whenNotToUse, assentAndStopping, pendingDefaults,
-             formerTitles, reviewHistory, independentReviews, forBCBA, teachFirst, teachNext
+             formerTitles, reviewHistory, independentReviews, forBCBA, teachFirst, teachNext, beingReReviewed
     }
 
     public init(from decoder: Decoder) throws {
@@ -459,6 +463,7 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
         formerTitles = (try? c.decodeIfPresent([String].self, forKey: .formerTitles)) ?? []
         reviewHistory = (try? c.decodeIfPresent([Lossy<EarlierReview>].self, forKey: .reviewHistory))?.compactMap(\.value) ?? []
         independentReviews = (try? c.decodeIfPresent([Lossy<IndependentReview>].self, forKey: .independentReviews))?.compactMap(\.value) ?? []
+        beingReReviewed = (try? c.decodeIfPresent(Bool.self, forKey: .beingReReviewed)) ?? false
         teachFirst = (try? c.decodeIfPresent([Lossy<TeachingOrderLink>].self, forKey: .teachFirst))?.compactMap(\.value) ?? []
         teachNext = (try? c.decodeIfPresent([Lossy<TeachingOrderLink>].self, forKey: .teachNext))?.compactMap(\.value) ?? []
     }
@@ -485,6 +490,13 @@ public extension Program {
     var reviewBadgeLabel: String {
         guard isReviewed else { return "BCBA review pending" }
         return independentReviews.isEmpty ? "BCBA reviewed · 1 reviewer" : "Independently reviewed"
+    }
+
+    /// Shown while the program waits for its re-review, in the website's words; nil otherwise.
+    var reReviewNote: String? {
+        isReviewed && beingReReviewed
+            ? "Being re-reviewed. Our BCBA reviewer is re-reading every program in full, one at a time. This is the last approved version."
+            : nil
     }
 
     /// "Jane Doe, BCBA (BACB certification 1-00-00000)", or reviewedBy when the file has no reviewer details.

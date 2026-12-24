@@ -107,6 +107,7 @@ public enum ProtocolDocument {
             body += "<p class=\"pending\">BCBA review pending. This protocol is a draft and has not been approved for clinical use.</p>"
             if let note = p.pendingDefaultsNote { body += "<p class=\"pending\">\(e(note))</p>" }
         }
+        if let note = p.reReviewNote { body += "<p class=\"pending\">\(e(note))</p>" }
         body += "<p class=\"disclaimer\">\(e(p.disclaimer))</p>"
 
         body += section("Summary", paragraph(p.summary))
@@ -145,6 +146,7 @@ public enum ProtocolDocument {
             body += "<p class=\"pending\">BCBA review pending. This protocol is a draft and has not been approved for clinical use.</p>"
             if let note = p.pendingDefaultsNote { body += "<p class=\"pending\">\(e(note))</p>" }
         }
+        if let note = p.reReviewNote { body += "<p class=\"pending\">\(e(note))</p>" }
         body += "<p class=\"disclaimer\">\(e(p.disclaimer)) Ask your BCBA before changing any step.</p>"
         for part in p.simplifiedParts {
             let content = blocks(part.markdown)
@@ -165,6 +167,7 @@ public enum ProtocolDocument {
             body += "<p class=\"pending\">BCBA review pending. This protocol is a draft and has not been approved for clinical use.</p>"
             if let note = p.pendingDefaultsNote { body += "<p class=\"pending\">\(e(note))</p>" }
         }
+        if let note = p.reReviewNote { body += "<p class=\"pending\">\(e(note))</p>" }
         body += "<p class=\"disclaimer\">\(e(p.disclaimer)) Ask your BCBA before changing any step.</p>"
         if let text = p.whenNotToUse { body += section("When not to use this", blocks(text)) }
         for part in p.simplifiedParts {

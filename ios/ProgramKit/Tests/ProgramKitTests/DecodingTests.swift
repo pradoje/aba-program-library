@@ -81,6 +81,16 @@ final class DecodingTests: XCTestCase {
         XCTAssertTrue(try XCTUnwrap(index.library.correctionURL(for: p)).absoluteString.contains("/issues/new?template=correction.md&title="))
     }
 
+    func testReReviewNote() throws {
+        var p = try XCTUnwrap(ProgramIndexDecoder.decode(TestData.bundledData()).programs.first)
+        p.beingReReviewed = true
+        XCTAssertTrue(try XCTUnwrap(p.reReviewNote).hasPrefix("Being re-reviewed."))
+        p.beingReReviewed = false
+        XCTAssertNil(p.reReviewNote)
+        let old = try ProgramIndexDecoder.decode(TestData.indexJSON(programs: TestData.programJSON()))
+        XCTAssertFalse(try XCTUnwrap(old.programs.first).beingReReviewed, "older files have no notice")
+    }
+
     func testOptionalFieldsAndOldShapes() throws {
         // skillType as a single string, year as a number, no assessmentTags or contributors.
         let data = TestData.indexJSON(programs: TestData.programJSON(skillType: "\"Mand\"", year: "2002"))

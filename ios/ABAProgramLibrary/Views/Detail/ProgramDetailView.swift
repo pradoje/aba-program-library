@@ -96,6 +96,15 @@ struct ProgramHeader: View {
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .background(Theme.reviewedBackground, in: RoundedRectangle(cornerRadius: 10, style: .continuous))
 
+            if let note = program.reReviewNote {
+                VStack(alignment: .leading, spacing: 6) {
+                    Label(note, systemImage: "clock")
+                    Link("Read why", destination: LibrarySettings.page("how-programs-are-made.html"))
+                }
+                .font(.footnote)
+                .foregroundStyle(.secondary)
+            }
+
             if let note = program.pendingDefaultsNote {
                 Label(note, systemImage: "clock")
                     .font(.footnote)

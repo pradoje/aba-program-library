@@ -405,6 +405,7 @@ h2.group-header { margin-top: 24px; }
   color: var(--pending-fg);
   font-size: 15px;
 }
+.draft-banner a { color: inherit; text-decoration: underline; }
 .draft-banner .icon { width: 20px; height: 20px; margin-top: 1px; }
 
 /* Assessment tags: hidden unless the For BCBAs switch on About is on. */
@@ -884,6 +885,8 @@ main p a, main .bullets a { text-decoration: underline; text-decoration-thicknes
   .bcba-sections h4 { font-size: 12pt; margin: 10pt 0 3pt; break-after: avoid; }
   .jump-links, .review-details summary, .research-note summary { display: none !important; }
   html.print-handout .handout-only { display: block; }
+  .re-review a { display: none; }
+  html.print-handout .draft-banner { padding: 3pt 6pt; font-size: 9pt; }
   html.print-handout body { font-size: 9.5pt; line-height: 1.28; }
   html.print-handout #sources, html.print-handout .report-sources, html.print-handout .reviewed-line,
   html.print-handout .program-header .meta, html.print-handout .program-header .summary, html.print-handout .review-details,

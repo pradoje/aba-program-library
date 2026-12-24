@@ -18,6 +18,11 @@ siteUrl: https://www.abaprogramlibrary.com
 # The app's address is set separately in ios/ABAProgramLibrary/App/AppConfig.swift (contactEmail).
 contactEmail: abaprogramlibrary@gmail.com
 
+# The day the one-at-a-time re-review of every program began. A program whose review date is earlier
+# shows a "Being re-reviewed" notice on the website and in the app. The notice goes away by itself
+# when that program gets a new approval, and never any other way. Leave it empty to show no notices.
+reReviewStarted: "2026-12-24"
+
 # Donation page, shown as "Support the library" in the website footer and on the About page.
 # Leave it empty to show no donation link.
 donateUrl: https://buymeacoffee.com/ABAprogramlibrary
