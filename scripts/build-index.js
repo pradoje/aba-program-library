@@ -27,7 +27,9 @@
 //                   reviewers.yml entry matching reviewedBy), goal, teachingProcedure, promptingStrategy,
 //                   errorCorrection, reinforcement, generalization,
 //                   simplifiedProtocol (optional: plain-language version, "### " parts),
-//                   forBCBA (optional: scoring, measurement and fidelity, "### " parts) ]
+//                   forBCBA (optional: scoring, measurement and fidelity, "### " parts),
+//                   teachFirst, teachNext (optional: [ {slug, title, reason, note} ] from
+//                   teaching-order.yml; no slug when that program is not published) ]
 //   }
 // Body sections are kept as Markdown strings so no wording is lost; the app splits them into
 // paragraphs, numbered steps and bullets. "Notes for reviewers" is never included.

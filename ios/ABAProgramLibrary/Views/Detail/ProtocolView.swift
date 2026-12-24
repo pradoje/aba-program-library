@@ -31,6 +31,38 @@ struct ProtocolView: View {
     }
 }
 
+/// "Teach first" and "Teach next": links to other programs in a suggested order. Not in the PDF, as on
+/// the website. Programs that are not published are listed without a link.
+struct TeachingOrderCard: View {
+    @Environment(ProgramStore.self) private var store
+    let program: Program
+
+    var body: some View {
+        ProtocolSection("What to teach first and next") {
+            Text(TeachingOrderLink.note).font(.footnote).foregroundStyle(.secondary)
+            list("Teach first", program.teachFirst)
+            list("Teach next", program.teachNext)
+        }
+    }
+
+    @ViewBuilder
+    private func list(_ heading: String, _ links: [TeachingOrderLink]) -> some View {
+        if !links.isEmpty {
+            Text(heading).font(.subheadline.weight(.semibold)).accessibilityAddTraits(.isHeader)
+            ForEach(links, id: \.self) { link in
+                VStack(alignment: .leading, spacing: 2) {
+                    if let slug = link.slug, let target = store.programs.first(where: { $0.slug == slug }) {
+                        ProgramLink(program: target) { Text(link.displayTitle) }
+                    } else {
+                        Text(link.displayTitle)
+                    }
+                    Text(link.detail).font(.footnote).foregroundStyle(.secondary)
+                }
+            }
+        }
+    }
+}
+
 /// The optional "For the BCBA" sections, closed until someone opens them.
 struct BCBASections: View {
     let parts: [SimplifiedProtocol.Part]

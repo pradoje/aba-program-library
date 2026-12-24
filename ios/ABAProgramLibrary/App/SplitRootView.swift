@@ -27,9 +27,7 @@ struct SplitRootView: View {
                 }
             }
             .navigationSplitViewColumnWidth(min: 320, ideal: 380, max: 480)
-            .environment(\.openProgram, OpenProgramAction(selectedID: selectedProgram?.id) { program in
-                selectedProgram = program
-            })
+            .environment(\.openProgram, openInDetail)
         } detail: {
             NavigationStack {
                 if section == .report {
@@ -41,6 +39,7 @@ struct SplitRootView: View {
                 } else if let selectedProgram {
                     ProgramDetailView(program: selectedProgram)
                         .id(selectedProgram.id)
+                        .environment(\.openProgram, openInDetail)   // links to other programs replace this one
                 } else {
                     ContentUnavailableView("Choose a program", systemImage: "doc.text",
                                            description: Text("Pick a program from the list to see its protocol and sources."))
@@ -50,6 +49,10 @@ struct SplitRootView: View {
             }
         }
         .navigationSplitViewStyle(.balanced)
+    }
+
+    private var openInDetail: OpenProgramAction {
+        OpenProgramAction(selectedID: selectedProgram?.id) { selectedProgram = $0 }
     }
 
     /// The sidebar List needs an optional selection; ignore deselection so a section stays chosen.

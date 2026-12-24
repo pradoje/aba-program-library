@@ -102,6 +102,30 @@ public struct IndependentReview: Codable, Hashable, Sendable {
     public var reviewedDate: String
 }
 
+/// One "Teach first" or "Teach next" entry, from teaching-order.yml.
+public struct TeachingOrderLink: Codable, Hashable, Sendable {
+    public static let note = "A suggested order. The supervising BCBA decides."
+
+    /// Nil when that program is not published yet.
+    public var slug: String?
+    public var title: String
+    public var reason: String
+    /// A condition, such as "For spoken answers only".
+    public var note: String?
+
+    public init(slug: String?, title: String, reason: String, note: String? = nil) {
+        self.slug = slug
+        self.title = title
+        self.reason = reason
+        self.note = note
+    }
+
+    /// The title, labeled when the program is not published, as on the website.
+    public var displayTitle: String { slug == nil ? "\(title) [in development]" : title }
+    /// The reason, then the condition when there is one.
+    public var detail: String { [reason, note].compactMap { $0 }.map { $0.hasSuffix(".") ? $0 : $0 + "." }.joined(separator: " ") }
+}
+
 /// How a source is counted, as sourceKind() in scripts/lib/evidence.js.
 public enum SourceKind: CaseIterable, Sendable {
     case primary, review, guidance
@@ -332,6 +356,9 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
     /// Optional sections for the supervising BCBA ("### " parts): response definitions, measurement, what
     /// to do if progress stalls, sample goals, a fidelity checklist and adaptations. Nil for most programs.
     public var forBCBA: String?
+    /// Suggested programs to teach before and after this one. Empty when there are none and in older files.
+    public var teachFirst: [TeachingOrderLink]
+    public var teachNext: [TeachingOrderLink]
 
     public init(id: String, title: String, slug: String, domain: Domain, subsection: String, skillType: [String],
                 assessmentTags: [AssessmentTag] = [], summary: String,
@@ -343,7 +370,8 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
                 reviewer: Reviewer? = nil, evidenceSummary: String? = nil,
                 whenNotToUse: String? = nil, assentAndStopping: String? = nil, pendingDefaults: [String] = [],
                 formerTitles: [String] = [], reviewHistory: [EarlierReview] = [],
-                independentReviews: [IndependentReview] = [], forBCBA: String? = nil) {
+                independentReviews: [IndependentReview] = [], forBCBA: String? = nil,
+                teachFirst: [TeachingOrderLink] = [], teachNext: [TeachingOrderLink] = []) {
         self.id = id
         self.title = title
         self.slug = slug
@@ -379,6 +407,8 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
         self.reviewHistory = reviewHistory
         self.independentReviews = independentReviews
         self.forBCBA = forBCBA
+        self.teachFirst = teachFirst
+        self.teachNext = teachNext
     }
 
     private enum CodingKeys: String, CodingKey {
@@ -386,7 +416,7 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
              materials, masteryCriteria, targets, sources, contributors, status, reviewedBy, reviewedDate, version,
              goal, teachingProcedure, promptingStrategy, errorCorrection, reinforcement, generalization,
              simplifiedProtocol, reviewer, evidenceSummary, whenNotToUse, assentAndStopping, pendingDefaults,
-             formerTitles, reviewHistory, independentReviews, forBCBA
+             formerTitles, reviewHistory, independentReviews, forBCBA, teachFirst, teachNext
     }
 
     public init(from decoder: Decoder) throws {
@@ -429,6 +459,8 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
         formerTitles = (try? c.decodeIfPresent([String].self, forKey: .formerTitles)) ?? []
         reviewHistory = (try? c.decodeIfPresent([Lossy<EarlierReview>].self, forKey: .reviewHistory))?.compactMap(\.value) ?? []
         independentReviews = (try? c.decodeIfPresent([Lossy<IndependentReview>].self, forKey: .independentReviews))?.compactMap(\.value) ?? []
+        teachFirst = (try? c.decodeIfPresent([Lossy<TeachingOrderLink>].self, forKey: .teachFirst))?.compactMap(\.value) ?? []
+        teachNext = (try? c.decodeIfPresent([Lossy<TeachingOrderLink>].self, forKey: .teachNext))?.compactMap(\.value) ?? []
     }
 
     /// An optional Markdown section: nil when missing, not a string, or blank.

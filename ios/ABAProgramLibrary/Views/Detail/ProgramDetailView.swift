@@ -34,7 +34,9 @@ struct ProgramDetailView: View {
                 }
 
                 switch tab {
-                case .protocolSteps: ProtocolView(program: program)
+                case .protocolSteps:
+                    ProtocolView(program: program)
+                    if !program.teachFirst.isEmpty || !program.teachNext.isEmpty { TeachingOrderCard(program: program) }
                 case .simplified: SimplifiedProtocolView(program: program)
                 case .sources: SourcesView(program: program)
                 }

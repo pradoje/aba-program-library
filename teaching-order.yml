@@ -1,0 +1,323 @@
+# Suggested teaching order: which program to teach before which. Shown on each program page and in the
+# app as "Teach first" and "Teach next", with the line "A suggested order. The supervising BCBA decides."
+# Kept outside the program files, so changing a link never changes approved text or an approval.
+# The reviewing BCBA approves each link before it is published.
+#
+#   first / next   program slugs: teach `first`, then `next`
+#   reason         one short line, shown on both programs' pages
+#   note           optional condition, such as "For spoken answers only"
+#   basis          why the link is here:
+#                    named      the approved program names the other program
+#                    skill      the approved program asks for the skill the other program teaches
+#                    suggested  no approved text says it; the reviewing BCBA accepted it on 2026-12-23
+#
+# A program that is not published is shown as "in development", without a link.
+
+links:
+
+  # Suggestions the reviewing BCBA accepted
+  - first: requesting-favorite-items
+    next: asking-for-attention
+    reason: "Asking for things usually pays off sooner than asking for attention"
+    basis: suggested
+  - first: greetings
+    next: back-and-forth-conversation
+    reason: "A greeting is the shortest exchange with another person"
+    basis: suggested
+  - first: taking-turns-and-waiting
+    next: sharing
+    reason: "In turn-taking the item comes back, which may be easier to accept"
+    basis: suggested
+  - first: playing-independently-with-activity-schedules
+    next: following-a-schedule
+    reason: "Both use picture schedules, and play is a lower-demand place to learn them"
+    basis: suggested
+  - first: handwashing
+    next: toothbrushing
+    reason: "Both are step-by-step sink routines, and handwashing puts nothing in the mouth"
+    basis: suggested
+
+  # Early learning skills
+  - first: imitating-actions
+    next: following-one-step-directions
+    reason: "The learner already copies some actions"
+    basis: named
+  - first: responding-to-name
+    next: following-one-step-directions
+    reason: "The learner attends when called"
+    basis: named
+  - first: imitating-actions
+    next: repeating-words-and-phrases
+    reason: "Copying actions comes before copying sounds"
+    basis: skill
+  - first: matching
+    next: finding-items
+    reason: "Matching identical pictures shows the learner can tell them apart"
+    basis: named
+
+  # Asking for things
+  - first: requesting-favorite-items
+    next: asking-for-missing-items
+    reason: "Asks for items in view before items that are missing"
+    basis: named
+  - first: requesting-favorite-items
+    next: requesting-actions
+    reason: "Has 10 to 15 requests for items first"
+    basis: named
+  - first: requesting-favorite-items
+    next: requesting-with-sentences-and-describing-words
+    reason: "Uses single words before longer requests"
+    basis: named
+  - first: requesting-favorite-items
+    next: asking-for-help
+    reason: "Already asks for wanted items"
+    basis: skill
+  - first: asking-for-missing-items
+    next: asking-questions
+    reason: "Asks for a missing item before asking where it is"
+    basis: named
+
+  # Naming
+  - first: repeating-words-and-phrases
+    next: naming-objects-and-pictures
+    reason: "Spoken names are prompted by having the learner copy the word"
+    note: "For spoken answers only"
+    basis: skill
+  - first: naming-objects-and-pictures
+    next: naming-actions
+    reason: "Names objects and people before what they do"
+    basis: named
+  - first: imitating-actions
+    next: naming-actions
+    reason: "Copies simple actions with toys"
+    basis: skill
+  - first: naming-objects-and-pictures
+    next: naming-body-parts
+    reason: "Names some common objects first"
+    basis: named
+  - first: naming-objects-and-pictures
+    next: naming-categories
+    reason: "Names the items before their group"
+    basis: named
+  - first: matching
+    next: naming-categories
+    reason: "Matches identical pictures"
+    basis: named
+  - first: naming-objects-and-pictures
+    next: naming-colors-and-shapes
+    reason: "Names the object before its color"
+    basis: named
+  - first: matching
+    next: naming-colors-and-shapes
+    reason: "Matches colors and shapes before naming them"
+    basis: named
+  - first: naming-objects-and-pictures
+    next: naming-sounds
+    reason: "Names what makes the sound"
+    basis: named
+  - first: naming-objects-and-pictures
+    next: naming-parts-and-features
+    reason: "Names the whole before its parts"
+    basis: named
+  - first: naming-body-parts
+    next: naming-parts-and-features
+    reason: "Already names parts of a body"
+    basis: named
+  - first: naming-objects-and-pictures
+    next: describing-words-adjectives
+    reason: "Names the object being described"
+    basis: named
+  - first: naming-colors-and-shapes
+    next: describing-words-adjectives
+    reason: "Colors are the first describing words"
+    basis: named
+  - first: naming-objects-and-pictures
+    next: describing-pictures
+    reason: "Names what is in the picture"
+    basis: named
+  - first: naming-actions
+    next: describing-pictures
+    reason: "Names what is happening"
+    basis: named
+
+  # Understanding and following directions
+  - first: finding-items
+    next: finding-by-color-size-and-description
+    reason: "Finds items by name before by description"
+    basis: named
+  - first: matching
+    next: finding-by-color-size-and-description
+    reason: "Matches by color and shape"
+    basis: named
+  - first: finding-items
+    next: finding-by-function-parts-or-group
+    reason: "Finds items by name before by clue"
+    basis: named
+  - first: following-one-step-directions
+    next: following-multi-step-directions
+    reason: "One step before several"
+    basis: named
+  - first: finding-items
+    next: following-multi-step-directions
+    reason: "Finds the objects used in the steps"
+    basis: named
+  - first: naming-objects-and-pictures
+    next: following-multi-step-directions
+    reason: "Names the objects used in the steps"
+    basis: named
+  - first: following-one-step-directions
+    next: prepositions
+    reason: "Follows simple directions with objects"
+    basis: named
+  - first: finding-items
+    next: prepositions
+    reason: "Finds the objects being placed"
+    basis: named
+  - first: following-one-step-directions
+    next: pronouns
+    reason: "Follows directions with body parts and objects"
+    basis: skill
+  - first: naming-body-parts
+    next: pronouns
+    reason: "Names the body parts used in teaching"
+    basis: skill
+
+  # Questions, feelings and conversation
+  - first: requesting-favorite-items
+    next: yes-and-no
+    reason: "Asks for items by name"
+    basis: skill
+  - first: naming-objects-and-pictures
+    next: yes-and-no
+    reason: "Names common pictures"
+    basis: skill
+  - first: naming-objects-and-pictures
+    next: answering-wh-questions
+    reason: "Names objects and places used as answers"
+    basis: skill
+  - first: naming-actions
+    next: answering-wh-questions
+    reason: "Names actions used as answers"
+    basis: skill
+  - first: finding-items
+    next: answering-wh-questions
+    reason: "Points to pictures when named"
+    basis: skill
+  - first: answering-wh-questions
+    next: asking-for-clarification
+    reason: "Answers some simple questions"
+    basis: named
+  - first: answering-wh-questions
+    next: back-and-forth-conversation
+    reason: "Answers simple social questions"
+    basis: named
+  - first: naming-body-parts
+    next: telling-how-they-feel
+    reason: "Names where it hurts"
+    basis: named
+  - first: imitating-actions
+    next: greetings
+    reason: "Copies a wave"
+    basis: named
+
+  # Daily living and play
+  - first: imitating-actions
+    next: handwashing
+    reason: "Copies simple actions such as rubbing hands"
+    basis: skill
+  - first: imitating-actions
+    next: toothbrushing
+    reason: "Copies simple actions"
+    basis: skill
+  - first: following-one-step-directions
+    next: getting-dressed
+    reason: "Follows a simple instruction or picture cue"
+    basis: skill
+  - first: following-one-step-directions
+    next: cleaning-up
+    reason: "Follows \"Put it in\""
+    basis: skill
+  - first: matching
+    next: cleaning-up
+    reason: "Matches an object to its picture or bin"
+    basis: skill
+  - first: matching
+    next: following-a-schedule
+    reason: "Matches a picture to the real object or place"
+    basis: skill
+  - first: toothbrushing
+    next: following-a-schedule
+    reason: "Can do an activity before it goes on the schedule"
+    note: "One example activity"
+    basis: named
+  - first: getting-dressed
+    next: following-a-schedule
+    reason: "Can do an activity before it goes on the schedule"
+    note: "One example activity"
+    basis: named
+  - first: imitating-actions
+    next: using-toys-the-right-way
+    reason: "Copies a one-step action with an object"
+    basis: skill
+  - first: matching
+    next: playing-independently-with-activity-schedules
+    reason: "Matches pictures to objects"
+    note: "Helpful, not required"
+    basis: skill
+  - first: using-toys-the-right-way
+    next: simple-pretend-play
+    reason: "Plays with some toys as intended"
+    basis: skill
+  - first: imitating-actions
+    next: simple-pretend-play
+    reason: "Copies actions with objects"
+    basis: skill
+
+  # The first program is not published yet, so it shows as "in development"
+  - first: accepting-no-and-waiting
+    next: sharing
+    reason: "Hands over an item when asked"
+    basis: named
+  - first: accepting-no-and-waiting
+    next: taking-turns-and-waiting
+    reason: "Hands over an item when asked"
+    basis: named
+  - first: following-a-point-or-look
+    next: asking-for-attention
+    reason: "Looks toward an object when an adult points to it"
+    basis: named
+  - first: following-a-point-or-look
+    next: naming-parts-and-features
+    reason: "Follows a point"
+    basis: named
+  - first: personal-information
+    next: asking-for-clarification
+    reason: "Answers some simple questions"
+    basis: named
+  - first: personal-information
+    next: back-and-forth-conversation
+    reason: "Answers simple social questions"
+    basis: named
+  - first: undressing
+    next: getting-dressed
+    reason: "Takes off simple clothing with little help"
+    basis: named
+  - first: early-sounds-and-babbling
+    next: repeating-words-and-phrases
+    reason: "Copies some sounds and syllables"
+    basis: named
+  - first: exploring-toys
+    next: using-toys-the-right-way
+    reason: "Shows some interest in at least a few toys"
+    note: "Only if the learner shows little interest in toys"
+    basis: named
+  - first: haircuts-nails-and-doctor-visits
+    next: toothbrushing
+    reason: "Accepts a toothbrush in the mouth for a few seconds"
+    note: "Only if the learner can't yet accept a brush"
+    basis: named
+  - first: simple-chores
+    next: following-a-schedule
+    reason: "Can do an activity before it goes on the schedule"
+    note: "One example activity"
+    basis: named

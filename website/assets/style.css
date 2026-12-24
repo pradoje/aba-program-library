@@ -865,6 +865,14 @@ main p a, main .bullets a { text-decoration: underline; text-decoration-thicknes
 .bcba-sections[open] summary { margin-bottom: 12px; }
 .jump-links { display: flex; gap: 8px; overflow-x: auto; margin: -4px -16px 0; padding: 0 16px 2px; scrollbar-width: none; }
 .jump-links::-webkit-scrollbar { display: none; }
+/* "Teach first" and "Teach next" links at the end of the Protocol tab. */
+.teaching-order h3 { margin-bottom: 2px; }
+.teaching-order h4 { font-size: 15px; margin: 16px 0 6px; }
+.teaching-order ul { list-style: none; margin: 0; padding: 0; }
+.teaching-order li + li { margin-top: 10px; }
+.teaching-order li .fine { display: block; }
+@media print { .teaching-order { display: none; } }
+
 .jump-links a { flex: none; font-size: 14px; font-weight: 600; padding: 8px 12px; border-radius: 999px; background: var(--card); }
 @media (min-width: 1000px) { .jump-links { display: none; } }
 

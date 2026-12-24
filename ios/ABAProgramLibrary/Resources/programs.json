@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": "a77500a2f897",
+  "contentVersion": "a192ef3b274e",
   "reviewers": [
     {
       "name": "Juan Prado",
@@ -1836,7 +1836,36 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "3 single-case studies (7 participants) · 1 systematic review"
+      "evidenceSummary": "3 single-case studies (7 participants) · 1 systematic review",
+      "teachFirst": [
+        {
+          "slug": "naming-objects-and-pictures",
+          "title": "Naming Objects and Pictures (Early Tacts)",
+          "reason": "Names objects and places used as answers"
+        },
+        {
+          "slug": "naming-actions",
+          "title": "Naming Actions",
+          "reason": "Names actions used as answers"
+        },
+        {
+          "slug": "finding-items",
+          "title": "Finding Items (Receptive Identification)",
+          "reason": "Points to pictures when named"
+        }
+      ],
+      "teachNext": [
+        {
+          "slug": "asking-for-clarification",
+          "title": "Asking for Clarification (\"I don't know, please tell me\")",
+          "reason": "Answers some simple questions"
+        },
+        {
+          "slug": "back-and-forth-conversation",
+          "title": "Back-and-forth conversation",
+          "reason": "Answers simple social questions"
+        }
+      ]
     },
     {
       "id": "prog-asking-for-a-break-or-saying-no-001",
@@ -2174,7 +2203,18 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "3 single-case studies (11 participants) · 1 systematic review"
+      "evidenceSummary": "3 single-case studies (11 participants) · 1 systematic review",
+      "teachFirst": [
+        {
+          "slug": "requesting-favorite-items",
+          "title": "Requesting Favorite Items (Early Mands)",
+          "reason": "Asking for things usually pays off sooner than asking for attention"
+        },
+        {
+          "title": "Following a Point or Look (Responding to Joint Attention)",
+          "reason": "Looks toward an object when an adult points to it"
+        }
+      ]
     },
     {
       "id": "prog-asking-for-clarification-001",
@@ -2296,7 +2336,18 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "2 single-case studies (8 participants)"
+      "evidenceSummary": "2 single-case studies (8 participants)",
+      "teachFirst": [
+        {
+          "slug": "answering-wh-questions",
+          "title": "Answering WH Questions",
+          "reason": "Answers some simple questions"
+        },
+        {
+          "title": "Personal Information",
+          "reason": "Answers some simple questions"
+        }
+      ]
     },
     {
       "id": "prog-asking-for-help-001",
@@ -2461,7 +2512,14 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "2 single-case studies (4 participants) · 1 systematic review · 1 guidance source"
+      "evidenceSummary": "2 single-case studies (4 participants) · 1 systematic review · 1 guidance source",
+      "teachFirst": [
+        {
+          "slug": "requesting-favorite-items",
+          "title": "Requesting Favorite Items (Early Mands)",
+          "reason": "Already asks for wanted items"
+        }
+      ]
     },
     {
       "id": "prog-asking-for-missing-items-001",
@@ -2575,7 +2633,21 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "1 single-case study (3 participants) · 1 systematic review"
+      "evidenceSummary": "1 single-case study (3 participants) · 1 systematic review",
+      "teachFirst": [
+        {
+          "slug": "requesting-favorite-items",
+          "title": "Requesting Favorite Items (Early Mands)",
+          "reason": "Asks for items in view before items that are missing"
+        }
+      ],
+      "teachNext": [
+        {
+          "slug": "asking-questions",
+          "title": "Asking Questions",
+          "reason": "Asks for a missing item before asking where it is"
+        }
+      ]
     },
     {
       "id": "prog-asking-questions-001",
@@ -2719,7 +2791,14 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "2 single-case studies (6 participants) · 1 systematic review"
+      "evidenceSummary": "2 single-case studies (6 participants) · 1 systematic review",
+      "teachFirst": [
+        {
+          "slug": "asking-for-missing-items",
+          "title": "Asking for Missing Items",
+          "reason": "Asks for a missing item before asking where it is"
+        }
+      ]
     },
     {
       "id": "prog-describing-pictures-001",
@@ -2909,7 +2988,19 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "4 single-case studies (14 participants) · 2 systematic reviews"
+      "evidenceSummary": "4 single-case studies (14 participants) · 2 systematic reviews",
+      "teachFirst": [
+        {
+          "slug": "naming-objects-and-pictures",
+          "title": "Naming Objects and Pictures (Early Tacts)",
+          "reason": "Names what is in the picture"
+        },
+        {
+          "slug": "naming-actions",
+          "title": "Naming Actions",
+          "reason": "Names what is happening"
+        }
+      ]
     },
     {
       "id": "prog-describing-words-adjectives-001",
@@ -3078,7 +3169,19 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "3 single-case studies (9 participants) · 2 systematic reviews"
+      "evidenceSummary": "3 single-case studies (9 participants) · 2 systematic reviews",
+      "teachFirst": [
+        {
+          "slug": "naming-objects-and-pictures",
+          "title": "Naming Objects and Pictures (Early Tacts)",
+          "reason": "Names the object being described"
+        },
+        {
+          "slug": "naming-colors-and-shapes",
+          "title": "Naming Colors and Shapes",
+          "reason": "Colors are the first describing words"
+        }
+      ]
     },
     {
       "id": "prog-finding-by-color-size-and-description-001",
@@ -3250,7 +3353,19 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "3 single-case studies (16 participants) · 1 narrative review · 1 systematic review"
+      "evidenceSummary": "3 single-case studies (16 participants) · 1 narrative review · 1 systematic review",
+      "teachFirst": [
+        {
+          "slug": "finding-items",
+          "title": "Finding Items (Receptive Identification)",
+          "reason": "Finds items by name before by description"
+        },
+        {
+          "slug": "matching",
+          "title": "Matching (Identical, then Similar Items)",
+          "reason": "Matches by color and shape"
+        }
+      ]
     },
     {
       "id": "prog-finding-by-function-parts-or-group-001",
@@ -3443,7 +3558,14 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "5 single-case studies (14 participants) · 1 narrative review"
+      "evidenceSummary": "5 single-case studies (14 participants) · 1 narrative review",
+      "teachFirst": [
+        {
+          "slug": "finding-items",
+          "title": "Finding Items (Receptive Identification)",
+          "reason": "Finds items by name before by clue"
+        }
+      ]
     },
     {
       "id": "prog-finding-items-001",
@@ -3585,7 +3707,41 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "1 single-case study (4 participants) · 1 narrative review · 1 systematic review"
+      "evidenceSummary": "1 single-case study (4 participants) · 1 narrative review · 1 systematic review",
+      "teachFirst": [
+        {
+          "slug": "matching",
+          "title": "Matching (Identical, then Similar Items)",
+          "reason": "Matching identical pictures shows the learner can tell them apart"
+        }
+      ],
+      "teachNext": [
+        {
+          "slug": "finding-by-color-size-and-description",
+          "title": "Finding by Color, Size and Description",
+          "reason": "Finds items by name before by description"
+        },
+        {
+          "slug": "finding-by-function-parts-or-group",
+          "title": "Finding by What It Does, Its Parts, or Its Group",
+          "reason": "Finds items by name before by clue"
+        },
+        {
+          "slug": "following-multi-step-directions",
+          "title": "Following Multi-Step Directions",
+          "reason": "Finds the objects used in the steps"
+        },
+        {
+          "slug": "prepositions",
+          "title": "Prepositions (Spatial Relations)",
+          "reason": "Finds the objects being placed"
+        },
+        {
+          "slug": "answering-wh-questions",
+          "title": "Answering WH Questions",
+          "reason": "Points to pictures when named"
+        }
+      ]
     },
     {
       "id": "prog-following-multi-step-directions-001",
@@ -3777,7 +3933,24 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "4 single-case studies (21 participants) · 1 narrative review · 1 systematic review"
+      "evidenceSummary": "4 single-case studies (21 participants) · 1 narrative review · 1 systematic review",
+      "teachFirst": [
+        {
+          "slug": "following-one-step-directions",
+          "title": "Following One-Step Directions",
+          "reason": "One step before several"
+        },
+        {
+          "slug": "finding-items",
+          "title": "Finding Items (Receptive Identification)",
+          "reason": "Finds the objects used in the steps"
+        },
+        {
+          "slug": "naming-objects-and-pictures",
+          "title": "Naming Objects and Pictures (Early Tacts)",
+          "reason": "Names the objects used in the steps"
+        }
+      ]
     },
     {
       "id": "prog-following-one-step-directions-001",
@@ -3929,7 +4102,46 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "1 single-case study (2 participants) · 1 narrative review · 1 systematic review · 1 guidance source"
+      "evidenceSummary": "1 single-case study (2 participants) · 1 narrative review · 1 systematic review · 1 guidance source",
+      "teachFirst": [
+        {
+          "slug": "imitating-actions",
+          "title": "Imitating Actions (Motor and Object Imitation)",
+          "reason": "The learner already copies some actions"
+        },
+        {
+          "slug": "responding-to-name",
+          "title": "Responding to Name",
+          "reason": "The learner attends when called"
+        }
+      ],
+      "teachNext": [
+        {
+          "slug": "following-multi-step-directions",
+          "title": "Following Multi-Step Directions",
+          "reason": "One step before several"
+        },
+        {
+          "slug": "prepositions",
+          "title": "Prepositions (Spatial Relations)",
+          "reason": "Follows simple directions with objects"
+        },
+        {
+          "slug": "pronouns",
+          "title": "Pronouns (Personal and Possessive)",
+          "reason": "Follows directions with body parts and objects"
+        },
+        {
+          "slug": "getting-dressed",
+          "title": "Getting dressed",
+          "reason": "Follows a simple instruction or picture cue"
+        },
+        {
+          "slug": "cleaning-up",
+          "title": "Cleaning up",
+          "reason": "Follows \"Put it in\""
+        }
+      ]
     },
     {
       "id": "prog-naming-actions-001",
@@ -4079,7 +4291,31 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "2 single-case studies (8 participants) · 2 systematic reviews"
+      "evidenceSummary": "2 single-case studies (8 participants) · 2 systematic reviews",
+      "teachFirst": [
+        {
+          "slug": "naming-objects-and-pictures",
+          "title": "Naming Objects and Pictures (Early Tacts)",
+          "reason": "Names objects and people before what they do"
+        },
+        {
+          "slug": "imitating-actions",
+          "title": "Imitating Actions (Motor and Object Imitation)",
+          "reason": "Copies simple actions with toys"
+        }
+      ],
+      "teachNext": [
+        {
+          "slug": "describing-pictures",
+          "title": "Describing Pictures and Scenes",
+          "reason": "Names what is happening"
+        },
+        {
+          "slug": "answering-wh-questions",
+          "title": "Answering WH Questions",
+          "reason": "Names actions used as answers"
+        }
+      ]
     },
     {
       "id": "prog-naming-body-parts-001",
@@ -4242,7 +4478,31 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "3 single-case studies (9 participants) · 1 systematic review · 1 guidance source"
+      "evidenceSummary": "3 single-case studies (9 participants) · 1 systematic review · 1 guidance source",
+      "teachFirst": [
+        {
+          "slug": "naming-objects-and-pictures",
+          "title": "Naming Objects and Pictures (Early Tacts)",
+          "reason": "Names some common objects first"
+        }
+      ],
+      "teachNext": [
+        {
+          "slug": "naming-parts-and-features",
+          "title": "Naming Parts and Features of Things",
+          "reason": "Already names parts of a body"
+        },
+        {
+          "slug": "pronouns",
+          "title": "Pronouns (Personal and Possessive)",
+          "reason": "Names the body parts used in teaching"
+        },
+        {
+          "slug": "telling-how-they-feel",
+          "title": "Telling How They Feel (Body Sensations and Pain)",
+          "reason": "Names where it hurts"
+        }
+      ]
     },
     {
       "id": "prog-naming-categories-001",
@@ -4413,7 +4673,19 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "4 single-case studies (10 participants) · 1 systematic review"
+      "evidenceSummary": "4 single-case studies (10 participants) · 1 systematic review",
+      "teachFirst": [
+        {
+          "slug": "naming-objects-and-pictures",
+          "title": "Naming Objects and Pictures (Early Tacts)",
+          "reason": "Names the items before their group"
+        },
+        {
+          "slug": "matching",
+          "title": "Matching (Identical, then Similar Items)",
+          "reason": "Matches identical pictures"
+        }
+      ]
     },
     {
       "id": "prog-naming-colors-and-shapes-001",
@@ -4565,7 +4837,26 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "2 single-case studies (9 participants) · 2 systematic reviews"
+      "evidenceSummary": "2 single-case studies (9 participants) · 2 systematic reviews",
+      "teachFirst": [
+        {
+          "slug": "naming-objects-and-pictures",
+          "title": "Naming Objects and Pictures (Early Tacts)",
+          "reason": "Names the object before its color"
+        },
+        {
+          "slug": "matching",
+          "title": "Matching (Identical, then Similar Items)",
+          "reason": "Matches colors and shapes before naming them"
+        }
+      ],
+      "teachNext": [
+        {
+          "slug": "describing-words-adjectives",
+          "title": "Describing Words (Adjectives)",
+          "reason": "Colors are the first describing words"
+        }
+      ]
     },
     {
       "id": "prog-naming-objects-and-pictures-001",
@@ -4726,7 +5017,72 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "3 single-case studies (10 participants) · 1 systematic review"
+      "evidenceSummary": "3 single-case studies (10 participants) · 1 systematic review",
+      "teachFirst": [
+        {
+          "slug": "repeating-words-and-phrases",
+          "title": "Repeating Words and Phrases",
+          "reason": "Spoken names are prompted by having the learner copy the word",
+          "note": "For spoken answers only"
+        }
+      ],
+      "teachNext": [
+        {
+          "slug": "naming-actions",
+          "title": "Naming Actions",
+          "reason": "Names objects and people before what they do"
+        },
+        {
+          "slug": "naming-body-parts",
+          "title": "Naming Body Parts",
+          "reason": "Names some common objects first"
+        },
+        {
+          "slug": "naming-categories",
+          "title": "Naming Categories",
+          "reason": "Names the items before their group"
+        },
+        {
+          "slug": "naming-colors-and-shapes",
+          "title": "Naming Colors and Shapes",
+          "reason": "Names the object before its color"
+        },
+        {
+          "slug": "naming-sounds",
+          "title": "Naming Sounds",
+          "reason": "Names what makes the sound"
+        },
+        {
+          "slug": "naming-parts-and-features",
+          "title": "Naming Parts and Features of Things",
+          "reason": "Names the whole before its parts"
+        },
+        {
+          "slug": "describing-words-adjectives",
+          "title": "Describing Words (Adjectives)",
+          "reason": "Names the object being described"
+        },
+        {
+          "slug": "describing-pictures",
+          "title": "Describing Pictures and Scenes",
+          "reason": "Names what is in the picture"
+        },
+        {
+          "slug": "following-multi-step-directions",
+          "title": "Following Multi-Step Directions",
+          "reason": "Names the objects used in the steps"
+        },
+        {
+          "slug": "yes-and-no",
+          "title": "Yes and No",
+          "reason": "Names common pictures"
+        },
+        {
+          "slug": "answering-wh-questions",
+          "title": "Answering WH Questions",
+          "reason": "Names objects and places used as answers"
+        }
+      ]
     },
     {
       "id": "prog-naming-parts-and-features-001",
@@ -4859,7 +5215,23 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "2 single-case studies (6 participants) · 1 systematic review"
+      "evidenceSummary": "2 single-case studies (6 participants) · 1 systematic review",
+      "teachFirst": [
+        {
+          "slug": "naming-objects-and-pictures",
+          "title": "Naming Objects and Pictures (Early Tacts)",
+          "reason": "Names the whole before its parts"
+        },
+        {
+          "slug": "naming-body-parts",
+          "title": "Naming Body Parts",
+          "reason": "Already names parts of a body"
+        },
+        {
+          "title": "Following a Point or Look (Responding to Joint Attention)",
+          "reason": "Follows a point"
+        }
+      ]
     },
     {
       "id": "prog-naming-sounds-001",
@@ -5012,7 +5384,14 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "3 single-case studies (6 participants) · 1 systematic review"
+      "evidenceSummary": "3 single-case studies (6 participants) · 1 systematic review",
+      "teachFirst": [
+        {
+          "slug": "naming-objects-and-pictures",
+          "title": "Naming Objects and Pictures (Early Tacts)",
+          "reason": "Names what makes the sound"
+        }
+      ]
     },
     {
       "id": "prog-prepositions-001",
@@ -5262,7 +5641,19 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "7 single-case studies (23 participants) · 1 systematic review"
+      "evidenceSummary": "7 single-case studies (23 participants) · 1 systematic review",
+      "teachFirst": [
+        {
+          "slug": "following-one-step-directions",
+          "title": "Following One-Step Directions",
+          "reason": "Follows simple directions with objects"
+        },
+        {
+          "slug": "finding-items",
+          "title": "Finding Items (Receptive Identification)",
+          "reason": "Finds the objects being placed"
+        }
+      ]
     },
     {
       "id": "prog-pronouns-001",
@@ -5471,7 +5862,19 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "4 single-case studies (6 participants) · 1 narrative review · 1 systematic review"
+      "evidenceSummary": "4 single-case studies (6 participants) · 1 narrative review · 1 systematic review",
+      "teachFirst": [
+        {
+          "slug": "following-one-step-directions",
+          "title": "Following One-Step Directions",
+          "reason": "Follows directions with body parts and objects"
+        },
+        {
+          "slug": "naming-body-parts",
+          "title": "Naming Body Parts",
+          "reason": "Names the body parts used in teaching"
+        }
+      ]
     },
     {
       "id": "prog-repeating-words-and-phrases-001",
@@ -5626,7 +6029,26 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "2 single-case studies (7 participants) · 1 systematic review · 1 guidance source"
+      "evidenceSummary": "2 single-case studies (7 participants) · 1 systematic review · 1 guidance source",
+      "teachFirst": [
+        {
+          "slug": "imitating-actions",
+          "title": "Imitating Actions (Motor and Object Imitation)",
+          "reason": "Copying actions comes before copying sounds"
+        },
+        {
+          "title": "Early Sounds and Babbling",
+          "reason": "Copies some sounds and syllables"
+        }
+      ],
+      "teachNext": [
+        {
+          "slug": "naming-objects-and-pictures",
+          "title": "Naming Objects and Pictures (Early Tacts)",
+          "reason": "Spoken names are prompted by having the learner copy the word",
+          "note": "For spoken answers only"
+        }
+      ]
     },
     {
       "id": "prog-requesting-actions-001",
@@ -5780,7 +6202,14 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "2 single-case studies (8 participants) · 1 systematic review · 1 guidance source"
+      "evidenceSummary": "2 single-case studies (8 participants) · 1 systematic review · 1 guidance source",
+      "teachFirst": [
+        {
+          "slug": "requesting-favorite-items",
+          "title": "Requesting Favorite Items (Early Mands)",
+          "reason": "Has 10 to 15 requests for items first"
+        }
+      ]
     },
     {
       "id": "prog-requesting-favorite-items-001",
@@ -5936,7 +6365,39 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "2 single-case studies (10 participants) · 1 systematic review · 1 guidance source"
+      "evidenceSummary": "2 single-case studies (10 participants) · 1 systematic review · 1 guidance source",
+      "teachNext": [
+        {
+          "slug": "asking-for-attention",
+          "title": "Asking for Attention",
+          "reason": "Asking for things usually pays off sooner than asking for attention"
+        },
+        {
+          "slug": "asking-for-missing-items",
+          "title": "Asking for Missing Items",
+          "reason": "Asks for items in view before items that are missing"
+        },
+        {
+          "slug": "requesting-actions",
+          "title": "Requesting Actions",
+          "reason": "Has 10 to 15 requests for items first"
+        },
+        {
+          "slug": "requesting-with-sentences-and-describing-words",
+          "title": "Requesting with Sentences and Describing Words",
+          "reason": "Uses single words before longer requests"
+        },
+        {
+          "slug": "asking-for-help",
+          "title": "Asking for Help",
+          "reason": "Already asks for wanted items"
+        },
+        {
+          "slug": "yes-and-no",
+          "title": "Yes and No",
+          "reason": "Asks for items by name"
+        }
+      ]
     },
     {
       "id": "prog-requesting-with-sentences-and-describing-words-001",
@@ -6084,7 +6545,14 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "2 single-case studies (6 participants) · 1 systematic review · 1 guidance source"
+      "evidenceSummary": "2 single-case studies (6 participants) · 1 systematic review · 1 guidance source",
+      "teachFirst": [
+        {
+          "slug": "requesting-favorite-items",
+          "title": "Requesting Favorite Items (Early Mands)",
+          "reason": "Uses single words before longer requests"
+        }
+      ]
     },
     {
       "id": "prog-responding-to-name-001",
@@ -6255,7 +6723,14 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "4 single-case studies (26 participants) · 1 narrative review"
+      "evidenceSummary": "4 single-case studies (26 participants) · 1 narrative review",
+      "teachNext": [
+        {
+          "slug": "following-one-step-directions",
+          "title": "Following One-Step Directions",
+          "reason": "The learner attends when called"
+        }
+      ]
     },
     {
       "id": "prog-telling-how-they-feel-001",
@@ -6446,7 +6921,14 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "3 single-case studies (8 participants) · 2 systematic reviews · 1 guidance source"
+      "evidenceSummary": "3 single-case studies (8 participants) · 2 systematic reviews · 1 guidance source",
+      "teachFirst": [
+        {
+          "slug": "naming-body-parts",
+          "title": "Naming Body Parts",
+          "reason": "Names where it hurts"
+        }
+      ]
     },
     {
       "id": "prog-yes-and-no-001",
@@ -6590,7 +7072,19 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "1 single-case study (3 participants) · 1 systematic review · 1 guidance source"
+      "evidenceSummary": "1 single-case study (3 participants) · 1 systematic review · 1 guidance source",
+      "teachFirst": [
+        {
+          "slug": "requesting-favorite-items",
+          "title": "Requesting Favorite Items (Early Mands)",
+          "reason": "Asks for items by name"
+        },
+        {
+          "slug": "naming-objects-and-pictures",
+          "title": "Naming Objects and Pictures (Early Tacts)",
+          "reason": "Names common pictures"
+        }
+      ]
     },
     {
       "id": "prog-back-and-forth-conversation-001",
@@ -6754,7 +7248,23 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "3 single-case studies (8 participants) · 1 systematic review"
+      "evidenceSummary": "3 single-case studies (8 participants) · 1 systematic review",
+      "teachFirst": [
+        {
+          "slug": "greetings",
+          "title": "Greetings",
+          "reason": "A greeting is the shortest exchange with another person"
+        },
+        {
+          "slug": "answering-wh-questions",
+          "title": "Answering WH Questions",
+          "reason": "Answers simple social questions"
+        },
+        {
+          "title": "Personal Information",
+          "reason": "Answers simple social questions"
+        }
+      ]
     },
     {
       "id": "prog-greetings-001",
@@ -6909,7 +7419,21 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "2 single-case studies (7 participants) · 1 systematic review · 1 guidance source"
+      "evidenceSummary": "2 single-case studies (7 participants) · 1 systematic review · 1 guidance source",
+      "teachFirst": [
+        {
+          "slug": "imitating-actions",
+          "title": "Imitating Actions (Motor and Object Imitation)",
+          "reason": "Copies a wave"
+        }
+      ],
+      "teachNext": [
+        {
+          "slug": "back-and-forth-conversation",
+          "title": "Back-and-forth conversation",
+          "reason": "A greeting is the shortest exchange with another person"
+        }
+      ]
     },
     {
       "id": "prog-sharing-001",
@@ -7055,7 +7579,18 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "2 primary studies (1 group comparison, 1 single-case; 36 participants) · 1 systematic review"
+      "evidenceSummary": "2 primary studies (1 group comparison, 1 single-case; 36 participants) · 1 systematic review",
+      "teachFirst": [
+        {
+          "slug": "taking-turns-and-waiting",
+          "title": "Taking turns and waiting",
+          "reason": "In turn-taking the item comes back, which may be easier to accept"
+        },
+        {
+          "title": "Accepting \"No\" and Waiting (Delay and Denial Tolerance)",
+          "reason": "Hands over an item when asked"
+        }
+      ]
     },
     {
       "id": "prog-taking-turns-and-waiting-001",
@@ -7195,7 +7730,20 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "2 single-case studies (5 participants) · 1 systematic review"
+      "evidenceSummary": "2 single-case studies (5 participants) · 1 systematic review",
+      "teachFirst": [
+        {
+          "title": "Accepting \"No\" and Waiting (Delay and Denial Tolerance)",
+          "reason": "Hands over an item when asked"
+        }
+      ],
+      "teachNext": [
+        {
+          "slug": "sharing",
+          "title": "Sharing",
+          "reason": "In turn-taking the item comes back, which may be easier to accept"
+        }
+      ]
     },
     {
       "id": "prog-cleaning-up-001",
@@ -7364,7 +7912,19 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "3 single-case studies (12 participants) · 1 systematic review"
+      "evidenceSummary": "3 single-case studies (12 participants) · 1 systematic review",
+      "teachFirst": [
+        {
+          "slug": "following-one-step-directions",
+          "title": "Following One-Step Directions",
+          "reason": "Follows \"Put it in\""
+        },
+        {
+          "slug": "matching",
+          "title": "Matching (Identical, then Similar Items)",
+          "reason": "Matches an object to its picture or bin"
+        }
+      ]
     },
     {
       "id": "prog-following-a-schedule-001",
@@ -7564,7 +8124,36 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "3 single-case studies (12 participants) · 1 systematic review · 2 guidance sources"
+      "evidenceSummary": "3 single-case studies (12 participants) · 1 systematic review · 2 guidance sources",
+      "teachFirst": [
+        {
+          "slug": "playing-independently-with-activity-schedules",
+          "title": "Playing on Their Own Longer (Activity Schedules)",
+          "reason": "Both use picture schedules, and play is a lower-demand place to learn them"
+        },
+        {
+          "slug": "matching",
+          "title": "Matching (Identical, then Similar Items)",
+          "reason": "Matches a picture to the real object or place"
+        },
+        {
+          "slug": "toothbrushing",
+          "title": "Toothbrushing",
+          "reason": "Can do an activity before it goes on the schedule",
+          "note": "One example activity"
+        },
+        {
+          "slug": "getting-dressed",
+          "title": "Getting dressed",
+          "reason": "Can do an activity before it goes on the schedule",
+          "note": "One example activity"
+        },
+        {
+          "title": "Simple Chores",
+          "reason": "Can do an activity before it goes on the schedule",
+          "note": "One example activity"
+        }
+      ]
     },
     {
       "id": "prog-getting-dressed-001",
@@ -7767,7 +8356,26 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "5 primary studies (3 single-case, 2 case study; 19 participants) · 1 systematic review"
+      "evidenceSummary": "5 primary studies (3 single-case, 2 case study; 19 participants) · 1 systematic review",
+      "teachFirst": [
+        {
+          "slug": "following-one-step-directions",
+          "title": "Following One-Step Directions",
+          "reason": "Follows a simple instruction or picture cue"
+        },
+        {
+          "title": "Undressing",
+          "reason": "Takes off simple clothing with little help"
+        }
+      ],
+      "teachNext": [
+        {
+          "slug": "following-a-schedule",
+          "title": "Following a schedule",
+          "reason": "Can do an activity before it goes on the schedule",
+          "note": "One example activity"
+        }
+      ]
     },
     {
       "id": "prog-getting-lost-001",
@@ -8103,7 +8711,21 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "3 single-case studies (15 participants) · 1 systematic review · 1 guidance source"
+      "evidenceSummary": "3 single-case studies (15 participants) · 1 systematic review · 1 guidance source",
+      "teachFirst": [
+        {
+          "slug": "imitating-actions",
+          "title": "Imitating Actions (Motor and Object Imitation)",
+          "reason": "Copies simple actions such as rubbing hands"
+        }
+      ],
+      "teachNext": [
+        {
+          "slug": "toothbrushing",
+          "title": "Toothbrushing",
+          "reason": "Both are step-by-step sink routines, and handwashing puts nothing in the mouth"
+        }
+      ]
     },
     {
       "id": "prog-toothbrushing-001",
@@ -8293,7 +8915,32 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "3 primary studies (1 other, 1 randomized trial, 1 single-case; 34 participants) · 1 systematic review · 1 guidance source"
+      "evidenceSummary": "3 primary studies (1 other, 1 randomized trial, 1 single-case; 34 participants) · 1 systematic review · 1 guidance source",
+      "teachFirst": [
+        {
+          "slug": "handwashing",
+          "title": "Handwashing",
+          "reason": "Both are step-by-step sink routines, and handwashing puts nothing in the mouth"
+        },
+        {
+          "slug": "imitating-actions",
+          "title": "Imitating Actions (Motor and Object Imitation)",
+          "reason": "Copies simple actions"
+        },
+        {
+          "title": "Haircuts, Nails and Doctor Visits",
+          "reason": "Accepts a toothbrush in the mouth for a few seconds",
+          "note": "Only if the learner can't yet accept a brush"
+        }
+      ],
+      "teachNext": [
+        {
+          "slug": "following-a-schedule",
+          "title": "Following a schedule",
+          "reason": "Can do an activity before it goes on the schedule",
+          "note": "One example activity"
+        }
+      ]
     },
     {
       "id": "prog-using-toys-the-right-way-001",
@@ -8458,7 +9105,26 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "3 single-case studies (6 participants) · 1 systematic review"
+      "evidenceSummary": "3 single-case studies (6 participants) · 1 systematic review",
+      "teachFirst": [
+        {
+          "slug": "imitating-actions",
+          "title": "Imitating Actions (Motor and Object Imitation)",
+          "reason": "Copies a one-step action with an object"
+        },
+        {
+          "title": "Exploring Toys",
+          "reason": "Shows some interest in at least a few toys",
+          "note": "Only if the learner shows little interest in toys"
+        }
+      ],
+      "teachNext": [
+        {
+          "slug": "simple-pretend-play",
+          "title": "Simple Pretend Play",
+          "reason": "Plays with some toys as intended"
+        }
+      ]
     },
     {
       "id": "prog-playing-independently-with-activity-schedules-001",
@@ -8616,7 +9282,22 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "2 single-case studies (7 participants) · 1 systematic review · 1 guidance source"
+      "evidenceSummary": "2 single-case studies (7 participants) · 1 systematic review · 1 guidance source",
+      "teachFirst": [
+        {
+          "slug": "matching",
+          "title": "Matching (Identical, then Similar Items)",
+          "reason": "Matches pictures to objects",
+          "note": "Helpful, not required"
+        }
+      ],
+      "teachNext": [
+        {
+          "slug": "following-a-schedule",
+          "title": "Following a schedule",
+          "reason": "Both use picture schedules, and play is a lower-demand place to learn them"
+        }
+      ]
     },
     {
       "id": "prog-simple-pretend-play-001",
@@ -8800,7 +9481,19 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "4 primary studies (3 single-case, 1 other; 17 participants) · 1 systematic review"
+      "evidenceSummary": "4 primary studies (3 single-case, 1 other; 17 participants) · 1 systematic review",
+      "teachFirst": [
+        {
+          "slug": "using-toys-the-right-way",
+          "title": "Exploring new ways to play",
+          "reason": "Plays with some toys as intended"
+        },
+        {
+          "slug": "imitating-actions",
+          "title": "Imitating Actions (Motor and Object Imitation)",
+          "reason": "Copies actions with objects"
+        }
+      ]
     },
     {
       "id": "prog-imitating-actions-001",
@@ -8952,7 +9645,49 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "3 single-case studies (10 participants) · 1 systematic review"
+      "evidenceSummary": "3 single-case studies (10 participants) · 1 systematic review",
+      "teachNext": [
+        {
+          "slug": "following-one-step-directions",
+          "title": "Following One-Step Directions",
+          "reason": "The learner already copies some actions"
+        },
+        {
+          "slug": "repeating-words-and-phrases",
+          "title": "Repeating Words and Phrases",
+          "reason": "Copying actions comes before copying sounds"
+        },
+        {
+          "slug": "naming-actions",
+          "title": "Naming Actions",
+          "reason": "Copies simple actions with toys"
+        },
+        {
+          "slug": "greetings",
+          "title": "Greetings",
+          "reason": "Copies a wave"
+        },
+        {
+          "slug": "handwashing",
+          "title": "Handwashing",
+          "reason": "Copies simple actions such as rubbing hands"
+        },
+        {
+          "slug": "toothbrushing",
+          "title": "Toothbrushing",
+          "reason": "Copies simple actions"
+        },
+        {
+          "slug": "using-toys-the-right-way",
+          "title": "Exploring new ways to play",
+          "reason": "Copies a one-step action with an object"
+        },
+        {
+          "slug": "simple-pretend-play",
+          "title": "Simple Pretend Play",
+          "reason": "Copies actions with objects"
+        }
+      ]
     },
     {
       "id": "prog-matching-001",
@@ -9095,7 +9830,45 @@
         "certificationNumber": "1-20-42600",
         "maintainer": true
       },
-      "evidenceSummary": "2 primary studies (1 case study, 1 single-case; 2 participants) · 1 systematic review"
+      "evidenceSummary": "2 primary studies (1 case study, 1 single-case; 2 participants) · 1 systematic review",
+      "teachNext": [
+        {
+          "slug": "finding-items",
+          "title": "Finding Items (Receptive Identification)",
+          "reason": "Matching identical pictures shows the learner can tell them apart"
+        },
+        {
+          "slug": "naming-categories",
+          "title": "Naming Categories",
+          "reason": "Matches identical pictures"
+        },
+        {
+          "slug": "naming-colors-and-shapes",
+          "title": "Naming Colors and Shapes",
+          "reason": "Matches colors and shapes before naming them"
+        },
+        {
+          "slug": "finding-by-color-size-and-description",
+          "title": "Finding by Color, Size and Description",
+          "reason": "Matches by color and shape"
+        },
+        {
+          "slug": "cleaning-up",
+          "title": "Cleaning up",
+          "reason": "Matches an object to its picture or bin"
+        },
+        {
+          "slug": "following-a-schedule",
+          "title": "Following a schedule",
+          "reason": "Matches a picture to the real object or place"
+        },
+        {
+          "slug": "playing-independently-with-activity-schedules",
+          "title": "Playing on Their Own Longer (Activity Schedules)",
+          "reason": "Matches pictures to objects",
+          "note": "Helpful, not required"
+        }
+      ]
     }
   ]
 }
