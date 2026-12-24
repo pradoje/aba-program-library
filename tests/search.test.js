@@ -95,7 +95,7 @@ const titles = (r) => plain(r.development);
 test("everyday names of programs in development say so, and never list them as available", () => {
   const shown = new Set(index.programs.map((p) => p.slug));
   for (const [q, title] of [
-    ["emotions", "Emotions"], ["feelings", "Emotions"], ["transitions", "Transitions and Changes"],
+    ["transitions", "Transitions and Changes"],
     ["accepting no", 'Accepting "No" and Waiting (Delay and Denial Tolerance)'],
     ["tolerance", 'Accepting "No" and Waiting (Delay and Denial Tolerance)'],
     ["denied access", 'Accepting "No" and Waiting (Delay and Denial Tolerance)'],
@@ -117,8 +117,17 @@ test("every program in development is found by its own title, as in development 
   }
 });
 
+test("feelings finds Emotions first, and tells it apart from Telling How They Feel", () => {
+  for (const q of ["emotions", "feelings", "emotoins"]) {
+    const r = S.search(index, q);
+    assert.equal(r.matches[0]?.slug, "emotions", q);
+    assert.deepEqual(plain(r.related), ["telling-how-they-feel"], q);
+    assert.match(r.note, /how someone else might feel/, q);
+  }
+});
+
 test("an unfinished word finds a program in development when nothing published matches", () => {
-  assert.deepEqual(titles(S.search(index, "emot")), ["Emotions"]);
+  assert.deepEqual(titles(S.search(index, "transiti")), ["Transitions and Changes"]);
 });
 
 test("method abbreviations: DTT explains itself, MFI finds asking questions", () => {
@@ -136,7 +145,7 @@ test("small typos are corrected, and the search says what it looked for", () => 
     assert.equal(r.matches[0]?.slug, slug, q);
     assert.equal(r.corrected, corrected, q);
   }
-  assert.deepEqual(titles(S.search(index, "emotoins")), ["Emotions"]);
+  assert.deepEqual(titles(S.search(index, "transitoins")), ["Transitions and Changes"]);
   assert.equal(S.search(index, "toothbrushing").corrected, "", "a real match is never replaced");
   const nothing = S.search(index, "xylophone quartet");
   assert.equal(nothing.matches.length + nothing.related.length + nothing.development.length, 0);
@@ -157,10 +166,10 @@ test("paste a list: a program in development is named, not offered", () => {
   const r = S.matchLine(index, "Shoe tying");
   assert.equal(r.status, "development");
   assert.deepEqual(plain(r.development), ["Fasteners"]);
-  const mixed = S.matchLine(index, "Feelings");
+  const mixed = S.matchLine(index, "Joint attention");
   assert.equal(mixed.status, "suggest");
-  assert.deepEqual(plain(mixed.slugs), ["telling-how-they-feel"]);
-  assert.deepEqual(plain(mixed.development), ["Emotions"]);
+  assert.deepEqual(plain(mixed.slugs), ["asking-for-attention", "following-a-point-or-look"]);
+  assert.deepEqual(plain(mixed.development), ["Showing and Sharing Interest (Starting Joint Attention)"]);
 });
 
 test("a term flips from in development to available when its program is published", () => {

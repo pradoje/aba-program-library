@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": "a192ef3b274e",
+  "contentVersion": "9550518fb36a",
   "reviewers": [
     {
       "name": "Juan Prado",
@@ -544,12 +544,12 @@
       ],
       "programs": [],
       "related": [
-        "asking-for-attention"
+        "asking-for-attention",
+        "following-a-point-or-look"
       ],
       "note": "",
       "planned": "",
       "development": [
-        "Following a Point or Look (Responding to Joint Attention)",
         "Showing and Sharing Interest (Starting Joint Attention)"
       ]
     },
@@ -713,15 +713,15 @@
         "identifying emotions",
         "labeling emotions"
       ],
-      "programs": [],
+      "programs": [
+        "emotions"
+      ],
       "related": [
         "telling-how-they-feel"
       ],
-      "note": "This program teaches telling others about body sensations and pain. It does not teach naming emotions.",
+      "note": "Emotions teaches naming how someone else might feel. Telling How They Feel teaches telling others about body sensations and pain.",
       "planned": "",
-      "development": [
-        "Emotions"
-      ]
+      "development": []
     },
     {
       "terms": [
@@ -1038,18 +1038,6 @@
     },
     {
       "terms": [
-        "Emotions"
-      ],
-      "programs": [],
-      "related": [],
-      "note": "",
-      "planned": "",
-      "development": [
-        "Emotions"
-      ]
-    },
-    {
-      "terms": [
         "Exploring Toys"
       ],
       "programs": [],
@@ -1094,20 +1082,6 @@
       "planned": "",
       "development": [
         "Finding from Several Clues"
-      ]
-    },
-    {
-      "terms": [
-        "Following a Point or Look (Responding to Joint Attention)",
-        "Following a Point or Look",
-        "Responding to Joint Attention"
-      ],
-      "programs": [],
-      "related": [],
-      "note": "",
-      "planned": "",
-      "development": [
-        "Following a Point or Look (Responding to Joint Attention)"
       ]
     },
     {
@@ -2070,7 +2044,7 @@
       "summary": "Teaches the learner to get someone's attention in an appropriate way (\"Look!\", \"Watch me\", saying the person's name, tapping a shoulder) and to check that the person is looking before going on.",
       "disclaimer": "Run under the supervision of a BCBA.",
       "prerequisites": [
-        "Looks toward an object when an adult points to it (see Following a Point or Look [in development])",
+        "Looks toward an object when an adult points to it (see Following a Point or Look)",
         "Has some way to get attention: short words (\"Look!\", \"Wow!\"), a wave or gesture, a sign, or a device message",
         "Enjoys adult attention, praise or physical play (tickles, high fives)"
       ],
@@ -2211,6 +2185,7 @@
           "reason": "Asking for things usually pays off sooner than asking for attention"
         },
         {
+          "slug": "following-a-point-or-look",
           "title": "Following a Point or Look (Responding to Joint Attention)",
           "reason": "Looks toward an object when an adult points to it"
         }
@@ -5199,7 +5174,7 @@
         }
       ],
       "goal": "The learner will name the parts of objects, animals and places when shown or pointed to, across many examples of each object.\n\n**How this fits the research.** Teaching learners to name the parts of objects and animals is common practice in ABA language programs, using the same steps as other naming programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: no study was found that taught part names as the main skill. The general naming steps come from 2 small single-case studies with 6 participants in total (children with autism). A review of 51 tact-teaching studies with 215 children with autism (Bak et al., 2021) found high or excellent effects for most naming procedures, though few studies planned for generalization.",
-      "whenNotToUse": "- The learner does not yet name the whole objects (start with Naming Objects and Pictures).\n- The learner does not yet follow a point (start with Following a Point or Look [in development]).\n- Do not use objects with sharp or hot parts, or real animals the learner is afraid of; use toys or pictures instead.",
+      "whenNotToUse": "- The learner does not yet name the whole objects (start with Naming Objects and Pictures).\n- The learner does not yet follow a point (start with Following a Point or Look).\n- Do not use objects with sharp or hot parts, or real animals the learner is afraid of; use toys or pictures instead.",
       "teachingProcedure": "1. **Choose 3–5 parts per set,** from objects the learner already names.\n2. **Baseline.** Point to each part and ask \"What's this?\" Record with no feedback.\n3. **Teach in short mixed blocks** (about 12 trials), using the general naming steps from Naming Objects and Pictures (LaLonde et al., 2020; Leaf et al., 2016).\n4. **Point clearly** to the part, and use several examples of the same part (different cars' wheels, a toy wheel, a picture).\n5. **Mix parts of the same object** (wheel, door, window on one car) so the learner attends to the point, not just the object.\n6. **Probe the part on something new**. Pointing to a car's wheel and getting \"wheel\" shows naming of that pointed part. Check that it carries over: probe the same part on a different kind of object (a bike wheel, a wheelbarrow wheel, a wheel on a toy train) and from a different viewpoint (the car seen from the front or from above, a photo instead of the toy). Record these probes separately.\n7. **Use an acceptable-word list**. Before teaching, list every word that correctly names each part for this learner's family and region (tire or tyre and wheel for a car wheel; trunk or boot; faucet or tap). Any word on the list counts as correct when it fits the part pointed to, in speech, sign or device. A word that names a nearby part (saying \"tire\" for the hubcap) is recorded as not yet.\n8. **Add new sets,** keeping earlier parts in the mix.",
       "promptingStrategy": "- Spoken model of the part name, faded with a growing delay (LaLonde et al., 2020).\n- Choice prompt (\"Is it a wheel, a door or a window?\") as an alternative (Leaf et al., 2016).",
       "errorCorrection": "- Point again and model the name; have the learner repeat it, then present the next trial.\n- Re-present the missed part later without a prompt.",
@@ -5228,6 +5203,7 @@
           "reason": "Already names parts of a body"
         },
         {
+          "slug": "following-a-point-or-look",
           "title": "Following a Point or Look (Responding to Joint Attention)",
           "reason": "Follows a point"
         }
@@ -7263,6 +7239,272 @@
         {
           "title": "Personal Information",
           "reason": "Answers simple social questions"
+        }
+      ]
+    },
+    {
+      "id": "prog-emotions-001",
+      "title": "Emotions",
+      "slug": "emotions",
+      "domain": "Social",
+      "subsection": "Understanding others",
+      "skillType": [
+        "Tact",
+        "Social"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Tact",
+          "level": "3"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Interpersonal Relationships"
+        }
+      ],
+      "summary": "Teaches the learner to name how someone else might feel from what they can see (a bandage, tears, a pillow, knocked-down blocks) and from the situation. The learner's own feelings are never scored.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Names common objects and actions (see Naming objects and pictures, Naming actions)",
+        "Repeats single words (see Repeating words and phrases)",
+        "Answers simple what questions"
+      ],
+      "materials": [
+        "Everyday items that go with feelings: a pillow (tired), a bandage (hurt), eye drops for pretend tears (sad), blocks to knock down (mad) (Belisle et al., 2020)",
+        "Short video clips or role plays of feelings in context (a person crying at a wedding, a coach shouting at a game) for older learners (Schmick et al., 2018)",
+        "Photos and picture books with clear feelings",
+        "Token board and backup rewards",
+        "Data sheet or app"
+      ],
+      "masteryCriteria": "Set by the supervising BCBA for each learner: gives an answer that fits the cue without prompts on at least 80% of trials (7 of 8 in an 8-trial block) for 3 blocks in a row (Schmick et al., 2018), then does the same with new items, situations and people. Answers about the learner's own feelings are not counted.",
+      "targets": [
+        "Names happy, sad, mad and tired from clear cues (a person or a picture)",
+        "Names a feeling from what goes with it (bandage = hurt, pillow = tired) (Belisle et al., 2020)",
+        "Names feelings in context, such as happy tears at a wedding or an excited shout at a game (Schmick et al., 2018)",
+        "Names more feelings (scared, excited, surprised, frustrated)"
+      ],
+      "sources": [
+        {
+          "authors": "Belisle, J., Dixon, M. R., Alholai, A., Ellenberger, L., Stanley, C., & Galliford, M.",
+          "year": "2020",
+          "title": "Teaching children with autism to tact the private events of others",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "13",
+          "issue": "1",
+          "pages": "169–173",
+          "doi": "10.1007/s40617-019-00334-9",
+          "pmid": "32231977",
+          "pmcid": "PMC7070128",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7070128/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 3,
+          "ages": "5–10 years",
+          "population": "autism",
+          "summary": "Three autistic boys (5 to 10 years) who could name objects and repeat words were shown an adult with a visible cue, such as a bandage on the hand, head on a pillow, pretend tears, or knocking down blocks, and asked \"How might I be feeling right now?\" Correct answers (hurt, tired, sad, mad) earned praise and a token. Misses got a full spoken model, then only the first sound on later trials. All three went from almost no correct answers to mastery in 6 to 8 blocks of 8 trials."
+        },
+        {
+          "authors": "Schmick, A. M., Stanley, C. R., & Dixon, M. R.",
+          "year": "2018",
+          "title": "Teaching children with autism to identify private events of others in context",
+          "journal": "Behavior Analysis in Practice",
+          "volume": "11",
+          "issue": "4",
+          "pages": "400–405",
+          "doi": "10.1007/s40617-018-0214-3",
+          "pmid": "30538915",
+          "pmcid": "PMC6269396",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6269396/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 3,
+          "ages": "13–17 years",
+          "population": "autism",
+          "summary": "Three autistic teenagers (13 to 17 years) watched short video clips where the same action means different feelings in different places, such as crying at a wedding (happy) versus crying at a game (angry). They were taught to describe what was happening and how someone in that situation might feel, with praise for correct answers and a model to repeat after errors. Untaught questions, such as naming the feeling straight from the clip or saying where someone was from a feeling and action, then also improved. One teen needed teaching with extra clips. Gains mostly held at a 2-week check."
+        },
+        {
+          "authors": "Zhang, Q., Wu, R., Zhu, S., Le, J., Chen, Y., Lan, C., Yao, S., Zhao, W., & Kendrick, K. M.",
+          "year": "2021",
+          "title": "Facial emotion training as an intervention in autism spectrum disorder: A meta-analysis of randomized controlled trials",
+          "journal": "Autism Research",
+          "volume": "14",
+          "issue": "10",
+          "pages": "2169–2182",
+          "doi": "10.1002/aur.2565",
+          "pmid": "34286900",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34286900/",
+          "role": "Review",
+          "design": "systematic review or meta-analysis",
+          "participants": "not applicable",
+          "ages": "not applicable",
+          "population": "randomized trials with 595 autistic people in total",
+          "summary": "A meta-analysis of randomized trials of training, much of it on computers, in recognizing feelings from faces. Training improved recognition compared with control groups. The few studies that followed people up found the gains did not last, and there was no evidence that social skills improved in general. Cited for the wider research on teaching emotion recognition, not as a test of this protocol."
+        }
+      ],
+      "contributors": [],
+      "release": "launch",
+      "status": "reviewed",
+      "reviewedBy": "Juan Prado, BCBA",
+      "reviewedDate": "2026-12-23",
+      "version": "0.2",
+      "goal": "The learner will name how someone else might feel from what they can see and from the situation, with people, pictures and real events. This program does not teach or score the learner's own feelings.\n\n**How this fits the research.** Teaching learners to name feelings from clear cues and situations is common practice in ABA programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 2 small single-case studies with 6 autistic participants in total, aged 5 to 17. A meta-analysis of randomized trials with 595 autistic people (Zhang et al., 2021) found that training helped people recognize feelings from faces, but the few follow-ups did not show lasting gains, and social skills did not improve in general.",
+      "whenNotToUse": "- Pretend injury, crying or anger upsets the learner. Use pictures or a doll instead, or choose another program.\n- The aim is to make the learner show feelings in a certain way, or to correct how they feel.",
+      "teachingProcedure": "1. **Pick feelings and cues.** Start with 4 feelings that have clear, visible cues (tired, hurt, sad, mad). Choose one everyday cue for each (Belisle et al., 2020).\n2. **Write the accepted answers for each cue before teaching**. Most cues fit more than one feeling: a bandage can mean hurt, sad or scared. List every answer that fits, plus the main word the adult models. Accept an answer that gives the cue as a reason (\"hurt, because you have a bandage\") and an honest guess (\"maybe tired\").\n3. **Say it is pretend.** Before the first trial, tell or show the learner that you are only pretending. Knock down only blocks that you built, not the learner's.\n4. **Baseline.** Show the cue (put on a bandage, rest your head on a pillow) without saying \"ouch\" or acting it out, and ask \"How might I be feeling right now?\" Wait 3–5 s. Mix all four cues, two of each per 8-trial block. No prompts or feedback (Belisle et al., 2020).\n5. **Teach with most-to-least prompts.** Show the cue, ask, and wait 5 s. If the answer doesn't fit or there is no answer, model the full word and invite the learner to repeat it. On the next misses, give only the first sound (\"ti...\"), and go back to the full word if needed. Give a token and praise only for unprompted answers (Belisle et al., 2020).\n6. **Add pictures and real moments.** Once the learner meets mastery with the adult, use photos, books and real events (a classmate who fell, a sibling who is laughing). Say that people show feelings in different ways, and that autistic people may not show a feeling on their face the way a picture does.\n7. **Teach feelings in context (older or advanced learners).** Show short clips or role plays where the same action means different feelings in different places. First teach \"What is happening?\", then \"If someone is (crying at a wedding), how might they feel?\" (Schmick et al., 2018).\n8. **Test untaught questions.** Without teaching, check whether the learner can name the feeling straight from the clip, and answer \"I felt happy and I was crying, where was I?\" If these stay low, teach a few new clips with other feelings (scared, excited), then test again (Schmick et al., 2018).\n9. **Leave the learner's own feelings to them.** If the learner shares how they feel, listen and thank them. Never correct, score, prompt or reward it as right or wrong, and never tell a learner what they feel. For body sensations and pain, see Telling How They Feel.",
+      "promptingStrategy": "- Most-to-least spoken prompts: full word, then first sound (Belisle et al., 2020).\n- In context clips: state the answer and invite the learner to repeat it after an error (Schmick et al., 2018).\n- Keep the cue clear and silent at first. Do not add \"ouch\" or acted faces until the learner names the cue alone (Belisle et al., 2020).",
+      "errorCorrection": "- **No answer, or an answer that doesn't fit, within 5 s:** give the prompt and invite a repeat. Praise it without a token (Belisle et al., 2020).\n- **Repeated errors on one feeling:** go back to the full model on the next trial (Belisle et al., 2020).\n- **An answer that fits but isn't the modeled word:** count it as correct and write down the word. Belisle et al. (2020) scored several feelings in a row, or an answer given as a question, as incorrect. This program is more flexible on purpose.",
+      "assentAndStopping": "- Watch for signs the learner does not want to go on: saying or signing \"no\" or \"stop\", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness.\n- When you see one, pause. Acknowledge it (\"OK, you want a break\"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach.\n- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response.\n- If the learner declines to return after a break, end this teaching activity without requiring another response. Acknowledge their communication, support the transition, and document what happened. If the learner independently chooses to return, offer an easy or preferred activity.\n- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness.\n- If the learner looks worried, tries to comfort you or gets upset during a pretend cue, stop pretending, say you are OK, and switch to pictures or end the activity.",
+      "reinforcement": "- Praise and a token for each unprompted answer; 8 tokens buy 5 minutes with a liked toy (Belisle et al., 2020).\n- In context clips, praise for correct answers and a chosen item after each block (Schmick et al., 2018).\n- If the learner loses interest, offer a break first. The BCBA then checks whether the rewards and materials still suit them.",
+      "generalization": "- New items and cues for the same feeling\n- New clips, places and feelings (Schmick et al., 2018)\n- Real people and real events at home and school\n- Maintenance probes after mastery, at intervals the BCBA sets for each learner (for example, 2, 4 and 8 weeks; for longer routines, 1, 3 and 6 months)",
+      "simplifiedProtocol": "### What you're teaching\n\nThe learner names how someone else might feel from what they see and what is happening.\n\n### Get ready\n\n- Everyday items that go with feelings: pillow (tired), bandage (hurt), pretend tears (sad), blocks to knock down (mad)\n- Your BCBA's list of answers that fit each cue\n- Photos and picture books, and short video clips or role plays for older learners\n- Token board and rewards, data sheet\n\n### Steps\n\n1. Tell the learner you are only pretending.\n2. Show one cue silently (put on a bandage, rest your head on a pillow). Don't say \"ouch\" or make a face yet.\n3. Ask \"How might I be feeling right now?\" Wait 5 seconds.\n4. Any answer on your BCBA's list, without help: praise and a token. A guess like \"maybe tired\" also counts.\n5. An answer that doesn't fit, or no answer: say the word (\"Tired\") and invite them to say it. Next time, help with just the first sound (\"Ti…\").\n6. Mix the feelings: two of each in a block of 8.\n7. Later, use photos, books and real moments (a classmate who fell). Say that people show feelings in different ways.\n8. Older learners: show clips where the same action means different feelings (crying at a wedding). First ask \"What's happening?\", then \"How might they feel?\"\n9. If they tell you how they feel, listen. Never mark it wrong, correct it, or tell them what they feel.\n\n### If they get it wrong or don't respond\n\n1. Say the answer and invite them to repeat it. Praise, but no token.\n2. Keeps missing one feeling: say the full word next time.\n3. Names a different feeling that fits: that counts as right.\n\n### When to stop and tell your BCBA\n\n- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.\n- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their AAC to get them to answer.\n- If they say no to coming back after a break, stop this activity. Don't ask for one more try. Tell them you heard them, help them move to the next thing, and write down what happened. If they choose to come back on their own, start with something easy or something they like.\n- If your pretending worries or upsets them, stop, say you're OK, and tell your BCBA.\n\n### Rewards\n\n- Praise and a token for each answer without help; 8 tokens = 5 minutes with a favorite toy\n- Losing interest: offer a break, and tell your BCBA.\n\n### When it's learned\n\nYour BCBA sets the exact rule. Tell your BCBA when the learner gets 7 of 8 right without help for 3 blocks in a row, then does it with new items, situations and people.",
+      "forBCBA": "### Response definitions\n\n- **Correct:** Without a prompt, names a feeling that fits the cue or situation. *Looks like:* sees a bandage and says \"hurt\" or \"maybe sad.\"\n- **Incorrect:** Names a feeling that doesn't fit, needs a prompt, or doesn't answer. *Looks like:* sees a head resting on a pillow and says \"mad.\"\n\nAny accepted form counts. What the learner says about their own feelings is never scored. Saying no is never incorrect: stop, and don't score that trial.",
+      "reviewer": {
+        "name": "Juan Prado",
+        "credential": "BCBA",
+        "certifyingBody": "BACB",
+        "certificationNumber": "1-20-42600",
+        "maintainer": true
+      },
+      "evidenceSummary": "2 single-case studies (6 participants) · 1 systematic review"
+    },
+    {
+      "id": "prog-following-a-point-or-look-001",
+      "title": "Following a Point or Look (Responding to Joint Attention)",
+      "slug": "following-a-point-or-look",
+      "domain": "Social",
+      "subsection": "Greetings & shared attention",
+      "skillType": [
+        "Listener",
+        "Social"
+      ],
+      "assessmentTags": [
+        {
+          "tool": "VB-MAPP",
+          "area": "Social Behavior & Social Play",
+          "level": "1"
+        },
+        {
+          "tool": "Vineland-3",
+          "domain": "Socialization",
+          "subdomain": "Interpersonal Relationships"
+        }
+      ],
+      "summary": "Teaches the learner to find what another person is pointing to or looking at, so they can share attention to things in the world. Commenting and looking back at the person are optional extra goals.",
+      "disclaimer": "Run under the supervision of a BCBA.",
+      "prerequisites": [
+        "Attends to a familiar adult for a few seconds at a time",
+        "Tracks a moving object with their eyes",
+        "Is comfortable with an adult sitting or standing nearby during play",
+        "Any hearing or vision concern has been checked by a health professional"
+      ],
+      "materials": [
+        "Interesting toys or objects that can be placed around the room (e.g., light-up toys, bubbles, a favorite figure)",
+        "Surprising set-ups that change often, such as new items, oversized items, or familiar items placed somewhere odd (e.g., a doll hanging from the ceiling, a bike upside down, a toy wearing a wig)",
+        "Pictures or posters on walls for later, at-a-distance targets",
+        "Data sheet (trial-by-trial and probe), pen or app",
+        "Reinforcers identified by a recent preference assessment"
+      ],
+      "masteryCriteria": "Set by the supervising BCBA for each learner: in probe sessions without teaching (about 6 bids each), finds the item within 5 s on at least 5 of 6 bids in 2 sessions in a row, with at least two adults, for each bid type (point and look, look only). Looking at it, pointing to it, going to it or naming it all count. Commenting and looking back are recorded separately and are not required.",
+      "targets": [
+        "Follows a point plus spoken cue (\"Look!\") to a nearby object",
+        "Follows a point to an object across the room",
+        "Follows an adult's head turn and eye gaze alone, with no point",
+        "Optional: comments on the object after finding it (e.g., \"Car!\")",
+        "Optional: looks back at the adult after finding the object"
+      ],
+      "sources": [
+        {
+          "authors": "Taylor, B. A., & Hoch, H.",
+          "year": "2008",
+          "title": "Teaching children with autism to respond to and initiate bids for joint attention",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "41",
+          "issue": "3",
+          "pages": "377–391",
+          "doi": "10.1901/jaba.2008.41-377",
+          "pmid": "18816976",
+          "pmcid": "PMC2521872",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18816976/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 3,
+          "ages": "3–8 years",
+          "population": "autism",
+          "summary": "Three children (3–8 years) learned to look where an adult pointed, comment on the item and look back at the adult, using least-to-most prompts and only social consequences (enthusiastic comments, tickles). Looking back stayed the least consistent part. Learning to respond did not lead to starting bids, which needed its own teaching with a growing prompt delay."
+        },
+        {
+          "authors": "Kryzak, L. A., Bauer, S., Jones, E. A., & Sturmey, P.",
+          "year": "2013",
+          "title": "Increasing responding to others' joint attention directives using circumscribed interests",
+          "journal": "Journal of Applied Behavior Analysis",
+          "volume": "46",
+          "issue": "3",
+          "pages": "674–679",
+          "doi": "10.1002/jaba.73",
+          "pmid": "24114231",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24114231/",
+          "role": "Primary study",
+          "design": "single-case experimental design",
+          "participants": 3,
+          "ages": "3, 13 and 14 years",
+          "population": "autism",
+          "evidenceNote": "Single-case design; the specific design was not confirmed from the full text.",
+          "summary": "Three learners with autism (ages 3, 13 and 14) learned to follow an adult's point and look: shift gaze from their own activity, look at the adult, then look back at the item. Teaching happened during each learner's strongest interest (books, cars, trains). The prompt was the learner's name or \"look\", faded from the full word to its first sound, then given after a 4-s wait. All three met mastery in 19 to 29 ten-minute sessions, and the skill carried over to other preferred activities."
+        },
+        {
+          "authors": "Murza, K. A., Schwartz, J. B., Hahs-Vaughn, D. L., & Nye, C.",
+          "year": "2016",
+          "title": "Joint attention interventions for children with autism spectrum disorder: A systematic review and meta-analysis",
+          "journal": "International Journal of Language & Communication Disorders",
+          "volume": "51",
+          "issue": "3",
+          "pages": "236–251",
+          "doi": "10.1111/1460-6984.12212",
+          "pmid": "26952136",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26952136/",
+          "role": "Review",
+          "design": "systematic review or meta-analysis",
+          "participants": "not applicable",
+          "ages": "not applicable",
+          "population": "15 randomized studies of joint attention teaching for autistic children",
+          "summary": "A meta-analysis of 15 randomized studies that taught joint attention to autistic children. Every comparison favored teaching it directly. Who taught it and how much teaching was given did not clearly change the results, and the authors could not say which children do best with which approach. Cited for the wider research on joint attention, not as a test of this protocol."
+        }
+      ],
+      "contributors": [],
+      "release": "launch",
+      "status": "reviewed",
+      "reviewedBy": "Juan Prado, BCBA",
+      "reviewedDate": "2026-12-23",
+      "version": "0.2",
+      "goal": "When an adult points to or looks at something and says \"Look!\", the learner will find it, across different people, objects, distances and settings. Commenting on it and looking back at the adult are separate, optional goals that the team chooses with the family. Eye contact is never required.\n\n**How this fits the research.** Teaching learners to follow a point or a look is common practice in ABA programs for young children. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 2 small single-case studies with 6 autistic participants in total, aged 3 to 14. A meta-analysis of 15 randomized studies (Murza et al., 2016) supports teaching joint attention directly, but could not say which children do best with which approach.",
+      "whenNotToUse": "- There is an unchecked concern about the learner's hearing or vision. Ask the family to have it checked first.\n- The aim is to make the learner give eye contact.",
+      "teachingProcedure": "1. **Set up the room.** Place 2–3 interesting objects around the learner, first close by and in front, later farther away and to the side or behind. New, oversized or out-of-place things (a toy wearing a hat, a ball on the kitchen counter) are worth looking at. Change them often. Avoid anything scary or startling.\n2. **Pair each item with an exclamation** that fits it: \"Wow!\", \"Look!\", \"Uh oh!\", \"That's silly!\"\n3. **Baseline and probes.** Have a quiet activity going (book, puzzle). About every 30 s, point to one item and give its exclamation, for about 6 bids. Wait 5 s and record whether the learner finds the item. Respond warmly but give no prompts. Taylor and Hoch (2008) ran no more than one probe session a day, separate from teaching.\n4. **Start easy.** Begin with a point that nearly touches a close object, paired with an animated voice.\n5. **Teach finding the item.** Make the bid and wait 5 s. Finding counts in any clear form: looking at it, pointing to it, going to it, or naming it.\n6. **Respond with shared fun** as soon as the learner finds it: an enthusiastic reply (\"Yes, the doll is hanging upside down, that's so silly!\") (Taylor & Hoch, 2008). Add playful touch, such as tickles, only if the learner enjoys it.\n7. **Use the learner's strongest interest.** Kryzak et al. (2013) taught during each learner's favorite topic (trains, cars, books) in 10-bid, 10-minute sessions. Offer a choice of two interest activities at the start of each session. Then check that the skill carries over to other activities.\n8. **Make it harder in steps**: farther objects, then objects to the side or behind, then a point without words, then a head turn and look alone.\n9. **Practice in daily routines and many places early.** Taylor and Hoch (2008) found skills carried over to new places only partly.\n10. **Optional goals, only if the team chose them.** Record each one separately: (a) a comment about the item in any form (speech, sign or device), and (b) a look back toward the adult. A learner who finds the item but does neither is still correct.\n11. **Teach starting bids separately.** Learning to follow bids did not lead children to start their own in Taylor and Hoch (2008). See Showing and Sharing Interest [in development].",
+      "promptingStrategy": "- **Find the item: least-to-most** (Taylor & Hoch, 2008). Wait 5 s after the bid. If there is no response, make an exaggerated point that sweeps from the learner's line of sight to the item. If there is still none, move closer to the item, tap it or make it light up. Never turn the learner's head by hand.\n- **Comment (optional goal only).** Right after the learner finds the item, model a short comment to repeat. Fade to a partial model, then a pause.\n- **Look back (optional goal only).** Wait about 2 s, then move your finger in a big arc from the item toward your face (Taylor & Hoch, 2008). If there is no look back, carry on warmly and do not repeat the prompt.\n- **Name or \"Look\" as a prompt.** Kryzak et al. (2013) used the learner's name or \"look\" as the prompt, faded it from the full word to its first sound, and then gave it only after a 4-s wait. Each fading step came after 80% correct over 2 sessions on different days.",
+      "errorCorrection": "- **Doesn't find the item within 5 s:** move to the next prompt level instead of repeating the same bid.\n- **Finds it after a prompt:** still react warmly, and keep the biggest excitement for finding it without help.\n- **Next bid:** use a different object, then come back to the missed type of bid.\n- **Keep it light:** leave time for play between bids, so the activity does not become a string of demands.",
+      "assentAndStopping": "- Watch for signs the learner does not want to go on: saying or signing \"no\" or \"stop\", turning or pulling away, pushing materials away, leaving the area, covering ears or eyes, crying, or signs of pain, illness or tiredness.\n- When you see one, pause. Acknowledge it (\"OK, you want a break\"), offer a break or a choice, and make sure the learner's way of saying no or stop (word, sign, card or device) is within reach.\n- Never physically guide a learner who is pulling away, and never hold back food, water, the bathroom, comfort or the learner's communication system to get a response.\n- If the learner declines to return after a break, end this teaching activity without requiring another response. Acknowledge their communication, support the transition, and document what happened. If the learner independently chooses to return, offer an easy or preferred activity.\n- Tell the BCBA the same day if the learner often declines this program, seems distressed, or shows any sign of pain or illness.\n- Looking away, or not looking at your face, is not a problem to fix. If the learner turns away from the whole activity, treat it as a no.",
+      "reinforcement": "- Social reactions were enough in Taylor and Hoch (2008): a specific, enthusiastic reply about the item and playful interaction. Start there before adding other items.\n- Use the learner's own interests as the things to find. In Kryzak et al. (2013), the only consequences were a smile, praise and a comment about the item. After an error, the adult stopped commenting but kept playing.\n- Fade to the ordinary reactions people give when sharing something.",
+      "generalization": "- Different adults (parents, siblings, teachers) and peers making bids\n- Different settings (home, park, store, classroom), varied across teaching sessions rather than added at the end\n- New, unplanned items and real-world events (airplanes, animals, pictures in books)\n- Maintenance probes after mastery, at intervals the BCBA sets for each learner (for example, 2, 4 and 8 weeks; for longer routines, 1, 3 and 6 months)",
+      "simplifiedProtocol": "### What you're teaching\n\nWhen you point or look at something and say \"Look!\", the learner finds what you mean. Looking at it, pointing to it, going to it or naming it all count.\n\n### Get ready\n\n- Interesting toys and surprises around the room (a toy wearing a hat, a bike upside down). Change them often. Nothing scary.\n- Pictures on the walls for later\n- Things to do with their favorite interests (trains, cars), data sheet\n\n### Steps\n\n1. Have a quiet activity going. Point to an item and say something that fits (\"Wow!\", \"Uh oh!\", \"That's silly!\").\n2. Start easy: point almost touching a close object, with an excited voice.\n3. Wait 5 seconds for them to find it.\n4. When they find it, react with fun: \"Yes, the doll is upside down, so silly!\" Add tickles only if they like them.\n5. Use their favorite interests to make it worth looking.\n6. Make it harder step by step: farther away, to the side or behind, point with no words, then just turning your head and eyes.\n7. Practice in daily routines and different places.\n8. Only if your BCBA added an extra goal (commenting or looking back at you): write it down separately. Never insist on eye contact.\n\n### If they get it wrong or don't respond\n\n1. Doesn't find it: make a big sweeping point from in front of their eyes to the item.\n2. Still no: move closer to the item, tap it or make it light up. Never turn their head with your hand.\n3. After help, still react warmly, but save the biggest excitement for finding it on their own.\n4. Next time, use a different item. Leave time to play between tries.\n\n### When to stop and tell your BCBA\n\n- Stop and give a break if they say or sign no, pull or turn away, push things away, walk off, cry, or seem hurt, sick or tired.\n- Never use your hands to move them when they are pulling away. Never hold back food, water, the bathroom, comfort or their AAC to get them to answer.\n- If they say no to coming back after a break, stop this activity. Don't ask for one more try. Tell them you heard them, help them move to the next thing, and write down what happened. If they choose to come back on their own, start with something easy or something they like.\n- Tell your BCBA if they often don't seem to hear you or to see things far away.\n\n### Rewards\n\n- Your excited, specific reply\n- Their favorite interests as the things to find\n- Biggest reactions for finding it on their own\n\n### When it's learned\n\nYour BCBA sets the exact rule. Tell your BCBA when the learner finds what you mean on at least 5 of 6 tries without help, 2 sessions in a row, with at least 2 adults. Check pointing, and looking without pointing, separately.",
+      "forBCBA": "### Response definitions\n\n- **Correct:** Finds the item within 5 seconds without a prompt. *Looks like:* you point to a kite and say \"Look!\", and the learner looks at the kite, points to it, goes to it or names it.\n- **Incorrect:** Doesn't find the item within 5 seconds, or needs a prompt. *Looks like:* keeps looking at your finger, or finds the kite only after you tap it.\n\nNot commenting or not looking back is never incorrect. Saying no is never incorrect: stop, and don't score that trial.",
+      "reviewer": {
+        "name": "Juan Prado",
+        "credential": "BCBA",
+        "certifyingBody": "BACB",
+        "certificationNumber": "1-20-42600",
+        "maintainer": true
+      },
+      "evidenceSummary": "2 single-case studies (6 participants) · 1 systematic review",
+      "teachNext": [
+        {
+          "slug": "asking-for-attention",
+          "title": "Asking for Attention",
+          "reason": "Looks toward an object when an adult points to it"
+        },
+        {
+          "slug": "naming-parts-and-features",
+          "title": "Naming Parts and Features of Things",
+          "reason": "Follows a point"
         }
       ]
     },

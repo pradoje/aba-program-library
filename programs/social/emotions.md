@@ -23,15 +23,15 @@ prerequisites:
 materials:
 - "Everyday items that go with feelings: a pillow (tired), a bandage (hurt), eye drops for pretend tears (sad), blocks to knock down (mad) (Belisle et al., 2020)"
 - "Short video clips or role plays of feelings in context (a person crying at a wedding, a coach shouting at a game) for older learners (Schmick et al., 2018)"
-- Photos and picture books with clear feelings ⚑
+- Photos and picture books with clear feelings
 - Token board and backup rewards
 - Data sheet or app
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner: gives an answer that fits the cue without prompts on at least 80% of trials (7 of 8 in an 8-trial block) for 3 blocks in a row (Schmick et al., 2018), then does the same with new items, situations and people. Answers about the learner's own feelings are not counted."
+masteryCriteria: "Set by the supervising BCBA for each learner: gives an answer that fits the cue without prompts on at least 80% of trials (7 of 8 in an 8-trial block) for 3 blocks in a row (Schmick et al., 2018), then does the same with new items, situations and people. Answers about the learner's own feelings are not counted."
 targets:
 - Names happy, sad, mad and tired from clear cues (a person or a picture)
 - "Names a feeling from what goes with it (bandage = hurt, pillow = tired) (Belisle et al., 2020)"
 - "Names feelings in context, such as happy tears at a wedding or an excited shout at a game (Schmick et al., 2018)"
-- Names more feelings (scared, excited, surprised, frustrated) ⚑
+- Names more feelings (scared, excited, surprised, frustrated)
 sources:
 - authors: Belisle, J., Dixon, M. R., Alholai, A., Ellenberger, L., Stanley, C., & Galliford, M.
   year: 2020
@@ -83,10 +83,11 @@ sources:
   ages: "not applicable"
   population: "randomized trials with 595 autistic people in total"
   summary: "A meta-analysis of randomized trials of training, much of it on computers, in recognizing feelings from faces. Training improved recognition compared with control groups. The few studies that followed people up found the gains did not last, and there was no evidence that social skills improved in general. Cited for the wider research on teaching emotion recognition, not as a test of this protocol."
-release: backlog
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+release: launch
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-23
+reviewedContentHash: "48384f31c9c11c38"
 version: "0.2"
 ---
 
@@ -94,26 +95,26 @@ version: "0.2"
 
 ## Goal
 
-The learner will name how someone else might feel from what they can see and from the situation, with people, pictures and real events. This program does not teach or score the learner's own feelings ⚑.
+The learner will name how someone else might feel from what they can see and from the situation, with people, pictures and real events. This program does not teach or score the learner's own feelings.
 
 **How this fits the research.** Teaching learners to name feelings from clear cues and situations is common practice in ABA programs. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 2 small single-case studies with 6 autistic participants in total, aged 5 to 17. A meta-analysis of randomized trials with 595 autistic people (Zhang et al., 2021) found that training helped people recognize feelings from faces, but the few follow-ups did not show lasting gains, and social skills did not improve in general.
 
 ## When not to use this
 
-- Pretend injury, crying or anger upsets the learner. Use pictures or a doll instead, or choose another program ⚑.
-- The aim is to make the learner show feelings in a certain way, or to correct how they feel ⚑.
+- Pretend injury, crying or anger upsets the learner. Use pictures or a doll instead, or choose another program.
+- The aim is to make the learner show feelings in a certain way, or to correct how they feel.
 
 ## Teaching procedure
 
 1. **Pick feelings and cues.** Start with 4 feelings that have clear, visible cues (tired, hurt, sad, mad). Choose one everyday cue for each (Belisle et al., 2020).
-2. **Write the accepted answers for each cue before teaching** ⚑. Most cues fit more than one feeling: a bandage can mean hurt, sad or scared. List every answer that fits, plus the main word the adult models. Accept an answer that gives the cue as a reason ("hurt, because you have a bandage") and an honest guess ("maybe tired").
-3. **Say it is pretend.** Before the first trial, tell or show the learner that you are only pretending. Knock down only blocks that you built, not the learner's ⚑.
+2. **Write the accepted answers for each cue before teaching**. Most cues fit more than one feeling: a bandage can mean hurt, sad or scared. List every answer that fits, plus the main word the adult models. Accept an answer that gives the cue as a reason ("hurt, because you have a bandage") and an honest guess ("maybe tired").
+3. **Say it is pretend.** Before the first trial, tell or show the learner that you are only pretending. Knock down only blocks that you built, not the learner's.
 4. **Baseline.** Show the cue (put on a bandage, rest your head on a pillow) without saying "ouch" or acting it out, and ask "How might I be feeling right now?" Wait 3–5 s. Mix all four cues, two of each per 8-trial block. No prompts or feedback (Belisle et al., 2020).
 5. **Teach with most-to-least prompts.** Show the cue, ask, and wait 5 s. If the answer doesn't fit or there is no answer, model the full word and invite the learner to repeat it. On the next misses, give only the first sound ("ti..."), and go back to the full word if needed. Give a token and praise only for unprompted answers (Belisle et al., 2020).
-6. **Add pictures and real moments.** Once the learner meets mastery with the adult, use photos, books and real events (a classmate who fell, a sibling who is laughing). Say that people show feelings in different ways, and that autistic people may not show a feeling on their face the way a picture does ⚑.
+6. **Add pictures and real moments.** Once the learner meets mastery with the adult, use photos, books and real events (a classmate who fell, a sibling who is laughing). Say that people show feelings in different ways, and that autistic people may not show a feeling on their face the way a picture does.
 7. **Teach feelings in context (older or advanced learners).** Show short clips or role plays where the same action means different feelings in different places. First teach "What is happening?", then "If someone is (crying at a wedding), how might they feel?" (Schmick et al., 2018).
 8. **Test untaught questions.** Without teaching, check whether the learner can name the feeling straight from the clip, and answer "I felt happy and I was crying, where was I?" If these stay low, teach a few new clips with other feelings (scared, excited), then test again (Schmick et al., 2018).
-9. **Leave the learner's own feelings to them.** If the learner shares how they feel, listen and thank them. Never correct, score, prompt or reward it as right or wrong, and never tell a learner what they feel ⚑. For body sensations and pain, see Telling How They Feel.
+9. **Leave the learner's own feelings to them.** If the learner shares how they feel, listen and thank them. Never correct, score, prompt or reward it as right or wrong, and never tell a learner what they feel. For body sensations and pain, see Telling How They Feel.
 
 ## Prompting strategy
 
@@ -125,24 +126,24 @@ The learner will name how someone else might feel from what they can see and fro
 
 - **No answer, or an answer that doesn't fit, within 5 s:** give the prompt and invite a repeat. Praise it without a token (Belisle et al., 2020).
 - **Repeated errors on one feeling:** go back to the full model on the next trial (Belisle et al., 2020).
-- **An answer that fits but isn't the modeled word:** count it as correct and write down the word. Belisle et al. (2020) scored several feelings in a row, or an answer given as a question, as incorrect. This program is more flexible on purpose ⚑.
+- **An answer that fits but isn't the modeled word:** count it as correct and write down the word. Belisle et al. (2020) scored several feelings in a row, or an answer given as a question, as incorrect. This program is more flexible on purpose.
 
 ## Assent and stopping
 
 {{default:assent-core}}
-- If the learner looks worried, tries to comfort you or gets upset during a pretend cue, stop pretending, say you are OK, and switch to pictures or end the activity ⚑.
+- If the learner looks worried, tries to comfort you or gets upset during a pretend cue, stop pretending, say you are OK, and switch to pictures or end the activity.
 
 ## Reinforcement
 
 - Praise and a token for each unprompted answer; 8 tokens buy 5 minutes with a liked toy (Belisle et al., 2020).
 - In context clips, praise for correct answers and a chosen item after each block (Schmick et al., 2018).
-- If the learner loses interest, offer a break first. The BCBA then checks whether the rewards and materials still suit them ⚑.
+- If the learner loses interest, offer a break first. The BCBA then checks whether the rewards and materials still suit them.
 
 ## Generalization
 
-- New items and cues for the same feeling ⚑
+- New items and cues for the same feeling
 - New clips, places and feelings (Schmick et al., 2018)
-- Real people and real events at home and school ⚑
+- Real people and real events at home and school
 - {{default:maintenance-probes}}
 
 ## Simplified protocol
@@ -197,7 +198,7 @@ Your BCBA sets the exact rule. Tell your BCBA when the learner gets 7 of 8 right
 - **Correct:** Without a prompt, names a feeling that fits the cue or situation. *Looks like:* sees a bandage and says "hurt" or "maybe sad."
 - **Incorrect:** Names a feeling that doesn't fit, needs a prompt, or doesn't answer. *Looks like:* sees a head resting on a pillow and says "mad."
 
-Any accepted form counts. What the learner says about their own feelings is never scored. Saying no is never incorrect: stop, and don't score that trial ⚑.
+Any accepted form counts. What the learner says about their own feelings is never scored. Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 
@@ -210,3 +211,4 @@ _Not shown on the website or in the app. These drafting notes are kept as a reco
 - Belisle et al. (2020) had the learner repeat the modeled word. This program invites the repeat, to match the assent section.
 - **Changed in version 0.2 (2026-12-24):** the learner's own feelings came out of the goal, targets and mastery rule; a listener target that no step taught was removed; the safety sections, study details, research note, Zhang et al. (2021) and response definitions were added.
 - Candidates not read in full: Linnehan (2026, BAP, 10.1007/s40617-025-01129-x, teaching fear and anger with animations; read in part only); Gena et al. (1996, JABA, 10.1901/jaba.1996.29-291, showing fitting facial affect); Rajagopal et al. (2025, AVB, 10.1007/s40616-025-00222-0, tacting intensity).
+- The reviewing BCBA accepted every flagged line as written on 2026-12-23.

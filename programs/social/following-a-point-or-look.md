@@ -20,14 +20,14 @@ prerequisites:
 - Attends to a familiar adult for a few seconds at a time
 - Tracks a moving object with their eyes
 - Is comfortable with an adult sitting or standing nearby during play
-- "Any hearing or vision concern has been checked by a health professional ⚑"
+- "Any hearing or vision concern has been checked by a health professional"
 materials:
 - Interesting toys or objects that can be placed around the room (e.g., light-up toys, bubbles, a favorite figure)
 - "Surprising set-ups that change often, such as new items, oversized items, or familiar items placed somewhere odd (e.g., a doll hanging from the ceiling, a bike upside down, a toy wearing a wig)"
 - Pictures or posters on walls for later, at-a-distance targets
 - Data sheet (trial-by-trial and probe), pen or app
 - Reinforcers identified by a recent preference assessment
-masteryCriteria: "⚑ Set by the supervising BCBA for each learner: in probe sessions without teaching (about 6 bids each), finds the item within 5 s on at least 5 of 6 bids in 2 sessions in a row, with at least two adults, for each bid type (point and look, look only). Looking at it, pointing to it, going to it or naming it all count. Commenting and looking back are recorded separately and are not required."
+masteryCriteria: "Set by the supervising BCBA for each learner: in probe sessions without teaching (about 6 bids each), finds the item within 5 s on at least 5 of 6 bids in 2 sessions in a row, with at least two adults, for each bid type (point and look, look only). Looking at it, pointing to it, going to it or naming it all count. Commenting and looking back are recorded separately and are not required."
 targets:
 - Follows a point plus spoken cue ("Look!") to a nearby object
 - Follows a point to an object across the room
@@ -85,10 +85,11 @@ sources:
   ages: "not applicable"
   population: "15 randomized studies of joint attention teaching for autistic children"
   summary: "A meta-analysis of 15 randomized studies that taught joint attention to autistic children. Every comparison favored teaching it directly. Who taught it and how much teaching was given did not clearly change the results, and the authors could not say which children do best with which approach. Cited for the wider research on joint attention, not as a test of this protocol."
-release: backlog
-status: draft
-reviewedBy: pending
-reviewedDate: pending
+release: launch
+status: reviewed
+reviewedBy: "Juan Prado, BCBA"
+reviewedDate: 2026-12-23
+reviewedContentHash: "629e645a9a649920"
 version: "0.2"
 ---
 
@@ -96,53 +97,53 @@ version: "0.2"
 
 ## Goal
 
-When an adult points to or looks at something and says "Look!", the learner will find it, across different people, objects, distances and settings. Commenting on it and looking back at the adult are separate, optional goals that the team chooses with the family. Eye contact is never required ⚑.
+When an adult points to or looks at something and says "Look!", the learner will find it, across different people, objects, distances and settings. Commenting on it and looking back at the adult are separate, optional goals that the team chooses with the family. Eye contact is never required.
 
 **How this fits the research.** Teaching learners to follow a point or a look is common practice in ABA programs for young children. The studies cited are examples of that practice, not proof that this exact protocol works for every learner. Strength of evidence: 2 small single-case studies with 6 autistic participants in total, aged 3 to 14. A meta-analysis of 15 randomized studies (Murza et al., 2016) supports teaching joint attention directly, but could not say which children do best with which approach.
 
 ## When not to use this
 
-- There is an unchecked concern about the learner's hearing or vision. Ask the family to have it checked first ⚑.
-- The aim is to make the learner give eye contact ⚑.
+- There is an unchecked concern about the learner's hearing or vision. Ask the family to have it checked first.
+- The aim is to make the learner give eye contact.
 
 ## Teaching procedure
 
-1. **Set up the room.** Place 2–3 interesting objects around the learner, first close by and in front, later farther away and to the side or behind. New, oversized or out-of-place things (a toy wearing a hat, a ball on the kitchen counter) are worth looking at. Change them often. Avoid anything scary or startling ⚑.
+1. **Set up the room.** Place 2–3 interesting objects around the learner, first close by and in front, later farther away and to the side or behind. New, oversized or out-of-place things (a toy wearing a hat, a ball on the kitchen counter) are worth looking at. Change them often. Avoid anything scary or startling.
 2. **Pair each item with an exclamation** that fits it: "Wow!", "Look!", "Uh oh!", "That's silly!"
 3. **Baseline and probes.** Have a quiet activity going (book, puzzle). About every 30 s, point to one item and give its exclamation, for about 6 bids. Wait 5 s and record whether the learner finds the item. Respond warmly but give no prompts. Taylor and Hoch (2008) ran no more than one probe session a day, separate from teaching.
 4. **Start easy.** Begin with a point that nearly touches a close object, paired with an animated voice.
-5. **Teach finding the item.** Make the bid and wait 5 s. Finding counts in any clear form: looking at it, pointing to it, going to it, or naming it ⚑.
-6. **Respond with shared fun** as soon as the learner finds it: an enthusiastic reply ("Yes, the doll is hanging upside down, that's so silly!") (Taylor & Hoch, 2008). Add playful touch, such as tickles, only if the learner enjoys it ⚑.
+5. **Teach finding the item.** Make the bid and wait 5 s. Finding counts in any clear form: looking at it, pointing to it, going to it, or naming it.
+6. **Respond with shared fun** as soon as the learner finds it: an enthusiastic reply ("Yes, the doll is hanging upside down, that's so silly!") (Taylor & Hoch, 2008). Add playful touch, such as tickles, only if the learner enjoys it.
 7. **Use the learner's strongest interest.** Kryzak et al. (2013) taught during each learner's favorite topic (trains, cars, books) in 10-bid, 10-minute sessions. Offer a choice of two interest activities at the start of each session. Then check that the skill carries over to other activities.
-8. **Make it harder in steps** ⚑: farther objects, then objects to the side or behind, then a point without words, then a head turn and look alone.
+8. **Make it harder in steps**: farther objects, then objects to the side or behind, then a point without words, then a head turn and look alone.
 9. **Practice in daily routines and many places early.** Taylor and Hoch (2008) found skills carried over to new places only partly.
-10. **Optional goals, only if the team chose them.** Record each one separately: (a) a comment about the item in any form (speech, sign or device), and (b) a look back toward the adult. A learner who finds the item but does neither is still correct ⚑.
+10. **Optional goals, only if the team chose them.** Record each one separately: (a) a comment about the item in any form (speech, sign or device), and (b) a look back toward the adult. A learner who finds the item but does neither is still correct.
 11. **Teach starting bids separately.** Learning to follow bids did not lead children to start their own in Taylor and Hoch (2008). See Showing and Sharing Interest.
 
 ## Prompting strategy
 
-- **Find the item: least-to-most** (Taylor & Hoch, 2008). Wait 5 s after the bid. If there is no response, make an exaggerated point that sweeps from the learner's line of sight to the item. If there is still none, move closer to the item, tap it or make it light up. Never turn the learner's head by hand ⚑.
+- **Find the item: least-to-most** (Taylor & Hoch, 2008). Wait 5 s after the bid. If there is no response, make an exaggerated point that sweeps from the learner's line of sight to the item. If there is still none, move closer to the item, tap it or make it light up. Never turn the learner's head by hand.
 - **Comment (optional goal only).** Right after the learner finds the item, model a short comment to repeat. Fade to a partial model, then a pause.
-- **Look back (optional goal only).** Wait about 2 s, then move your finger in a big arc from the item toward your face (Taylor & Hoch, 2008). If there is no look back, carry on warmly and do not repeat the prompt ⚑.
+- **Look back (optional goal only).** Wait about 2 s, then move your finger in a big arc from the item toward your face (Taylor & Hoch, 2008). If there is no look back, carry on warmly and do not repeat the prompt.
 - **Name or "Look" as a prompt.** Kryzak et al. (2013) used the learner's name or "look" as the prompt, faded it from the full word to its first sound, and then gave it only after a 4-s wait. Each fading step came after 80% correct over 2 sessions on different days.
 
 ## Error correction
 
 - **Doesn't find the item within 5 s:** move to the next prompt level instead of repeating the same bid.
-- **Finds it after a prompt:** still react warmly, and keep the biggest excitement for finding it without help ⚑.
+- **Finds it after a prompt:** still react warmly, and keep the biggest excitement for finding it without help.
 - **Next bid:** use a different object, then come back to the missed type of bid.
-- **Keep it light:** leave time for play between bids, so the activity does not become a string of demands ⚑.
+- **Keep it light:** leave time for play between bids, so the activity does not become a string of demands.
 
 ## Assent and stopping
 
 {{default:assent-core}}
-- Looking away, or not looking at your face, is not a problem to fix. If the learner turns away from the whole activity, treat it as a no ⚑.
+- Looking away, or not looking at your face, is not a problem to fix. If the learner turns away from the whole activity, treat it as a no.
 
 ## Reinforcement
 
-- Social reactions were enough in Taylor and Hoch (2008): a specific, enthusiastic reply about the item and playful interaction. Start there before adding other items ⚑.
+- Social reactions were enough in Taylor and Hoch (2008): a specific, enthusiastic reply about the item and playful interaction. Start there before adding other items.
 - Use the learner's own interests as the things to find. In Kryzak et al. (2013), the only consequences were a smile, praise and a comment about the item. After an error, the adult stopped commenting but kept playing.
-- Fade to the ordinary reactions people give when sharing something ⚑.
+- Fade to the ordinary reactions people give when sharing something.
 
 ## Generalization
 
@@ -203,7 +204,7 @@ Your BCBA sets the exact rule. Tell your BCBA when the learner finds what you me
 - **Correct:** Finds the item within 5 seconds without a prompt. *Looks like:* you point to a kite and say "Look!", and the learner looks at the kite, points to it, goes to it or names it.
 - **Incorrect:** Doesn't find the item within 5 seconds, or needs a prompt. *Looks like:* keeps looking at your finger, or finds the kite only after you tap it.
 
-Not commenting or not looking back is never incorrect. Saying no is never incorrect: stop, and don't score that trial ⚑.
+Not commenting or not looking back is never incorrect. Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 
@@ -216,3 +217,4 @@ _Not shown on the website or in the app. These drafting notes are kept as a reco
 - In Kryzak et al. (2013), one parent rated the child's special interest as slightly stronger afterward.
 - In Taylor & Hoch (2008), one learner only started bids after a written checklist and a tangible reward were added; that belongs in Showing and Sharing Interest.
 - **Changed in version 0.2 (2026-12-24):** the goal now matches the mastery rule; the mastery rule names one number of sessions; the hearing and vision line, safety sections, study details, research note, Murza et al. (2016) and response definitions were added.
+- The reviewing BCBA accepted every flagged line as written on 2026-12-23.

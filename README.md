@@ -4,7 +4,7 @@ A free, open library of ABA skill-acquisition programs. Each program is a plain-
 
 > **Every program here must be run under the supervision of a BCBA.** These protocols are general teaching guides, not individualized treatment plans or clinical advice.
 
-**Status (December 23, 2026):** the website is live at [www.abaprogramlibrary.com](https://www.abaprogramlibrary.com) with **45 published programs**. The other 69 programs in this repository are drafts still in development (`release: backlog`, `status: draft`) and are not published. The iOS app in `ios/` is built from the same files. For the current count, run `npm run review:status`.
+**Status (December 23, 2026):** the website is live at [www.abaprogramlibrary.com](https://www.abaprogramlibrary.com) with **47 published programs**. The other 67 programs in this repository are drafts still in development (`release: backlog`, `status: draft`) and are not published. The iOS app in `ios/` is built from the same files. For the current count, run `npm run review:status`.
 
 **Who reviews:** one BCBA, who also maintains the library, has approved every published program. No independent review has happened yet, so programs carry the badge "BCBA reviewed · 1 reviewer". [How programs are made](https://www.abaprogramlibrary.com/how-programs-are-made.html) explains the review, the research search and the known limits.
 
