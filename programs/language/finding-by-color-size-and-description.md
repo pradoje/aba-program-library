@@ -120,14 +120,9 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-23
-reviewedContentHash: "51a2da3066a0cb3f"
-reviewHistory:
-- version: "0.1"
-  reviewedBy: "Juan Prado, BCBA"
-  reviewedDate: "2026-12-22"
-  note: "Covers version 0.1 only. Version 0.2 adds what a correct and an incorrect response look like."
-version: "0.2"
+reviewedDate: 2026-12-22
+reviewedContentHash: "478f427976d16184"
+version: "0.1"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -234,15 +229,6 @@ The learner picks the item you describe by color, shape, size or a describing wo
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when they get at least 13 of 15 right without help, 3 blocks in a row, and whether it works with new items.
-
-## For the BCBA
-
-### Response definitions
-
-- **Correct:** Picks the item that matches the word. *Looks like:* hears "the big one" and picks the big ball.
-- **Incorrect:** Picks one that doesn't match, doesn't choose, or needs help. *Looks like:* picks the small ball.
-
-Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

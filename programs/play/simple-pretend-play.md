@@ -126,18 +126,14 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-23
-reviewedContentHash: "84c274bafecf24e6"
+reviewedDate: 2026-12-19
+reviewedContentHash: "bc2253dd8a706756"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-17"
   note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
-- version: "0.2"
-  reviewedBy: "Juan Prado, BCBA"
-  reviewedDate: "2026-12-19"
-  note: "Covers version 0.2 only. Version 0.3 adds what a correct and an incorrect response look like."
-version: "0.3"
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -273,15 +269,6 @@ The learner does simple pretend actions with toys, like feeding a doll, pouring 
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when the learner does the pretend actions with no help most of the time across several sessions, including with a new toy set.
-
-## For the BCBA
-
-### Response definitions
-
-- **Correct:** Does a pretend action without a prompt. *Looks like:* feeds the doll with a spoon.
-- **Incorrect:** Does it only after a prompt, or doesn't do it in the time given. Their own play idea is not incorrect. *Looks like:* holds the spoon and waits.
-
-Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

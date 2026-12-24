@@ -96,18 +96,14 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-23
-reviewedContentHash: "6f61ece7c2ccd9ae"
+reviewedDate: 2026-12-19
+reviewedContentHash: "dfe00bdb3357de3f"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-13"
   note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
-- version: "0.2"
-  reviewedBy: "Juan Prado, BCBA"
-  reviewedDate: "2026-12-19"
-  note: "Covers version 0.2 only. Version 0.3 adds what a correct and an incorrect response look like."
-version: "0.3"
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -216,15 +212,6 @@ The learner understands and follows simple one-step directions ("Clap", "Get you
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when the learner follows each direction within 10 seconds without help on about 80% of tries (not counting declines), 3 sessions in a row, with 2 adults.
-
-## For the BCBA
-
-### Response definitions
-
-- **Correct:** Follows the direction within 10 seconds without help. *Looks like:* hears "stand up" and stands.
-- **Incorrect:** Does something else, nothing, or needs to be shown. *Looks like:* claps after "stand up".
-
-Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

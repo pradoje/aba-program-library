@@ -113,18 +113,14 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-23
-reviewedContentHash: "99704773d424027d"
+reviewedDate: 2026-12-19
+reviewedContentHash: "8075fb540ff13491"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-15"
   note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
-- version: "0.2"
-  reviewedBy: "Juan Prado, BCBA"
-  reviewedDate: "2026-12-19"
-  note: "Covers version 0.2 only. Version 0.3 adds what a correct and an incorrect response look like."
-version: "0.3"
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -237,15 +233,6 @@ The learner puts toys and materials back where they go when an activity ends or 
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when the learner puts away all the agreed items after the one cue, with no more help, 3 times in a row. Saving unfinished work counts.
-
-## For the BCBA
-
-### Response definitions
-
-- **Correct:** Puts the item where it goes after the one cue, or saves unfinished work in its spot. *Looks like:* puts blocks in the block bin.
-- **Incorrect:** Leaves it, puts it in the wrong place, or needs another reminder. *Looks like:* walks away with blocks on the floor.
-
-Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

@@ -74,14 +74,9 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-23
-reviewedContentHash: "30de8ddb16fde115"
-reviewHistory:
-- version: "0.1"
-  reviewedBy: "Juan Prado, BCBA"
-  reviewedDate: "2026-12-19"
-  note: "Covers version 0.1 only. Version 0.2 adds what a correct and an incorrect response look like."
-version: "0.2"
+reviewedDate: 2026-12-19
+reviewedContentHash: "01b7871c9bf5a8f1"
+version: "0.1"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -193,15 +188,6 @@ When the learner doesn't know an answer, they say "I don't know, please tell me"
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when the learner asks for the answer after almost every unknown question, asks for a repeat or simpler words when they didn't hear or understand, still answers known ones, and does it with new questions and the teacher. Each kind of asking is scored on its own.
-
-## For the BCBA
-
-### Response definitions
-
-- **Correct:** Asks when they don't know, or didn't hear or understand. *Looks like:* "I don't know, please tell me" or "Say it again?"
-- **Incorrect:** Guesses, says nothing, or asks only after a prompt. *Looks like:* answers "blue" to a question they don't know.
-
-Any accepted form counts. Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

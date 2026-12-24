@@ -1,0 +1,59 @@
+# Versions that were approved and published, then withdrawn. This file is a public record: entries
+# are added, never edited away. "How programs are made" shows them, and validate.js refuses to use
+# a withdrawn version number again, so a later version can't be mistaken for a withdrawn one.
+#
+#   date       the day the versions were withdrawn
+#   note       one plain line, shown on the methods page
+#   commit     where the withdrawn text was published, so anyone can read it
+#   programs   slug: the program · version: the withdrawn version · approved: its approval date ·
+#              contentHash: the fingerprint recorded with that approval
+
+withdrawals:
+  - date: "2026-12-23"
+    note: "On December 23, 2026 we published scoring definitions for 44 programs, then withdrew them for a more careful review. They return program by program as each one is reviewed. Until then, each of those programs shows the version approved before that change."
+    commit: 3566204acd2cd2b1e7dbd7880334f2f14e435388
+    programs:
+      - { slug: answering-wh-questions, version: "0.4", approved: "2026-12-23", contentHash: "66d051ca82e22f12" }
+      - { slug: asking-for-a-break-or-saying-no, version: "0.3", approved: "2026-12-23", contentHash: "37243f6db5f9f3f2" }
+      - { slug: asking-for-attention, version: "0.3", approved: "2026-12-23", contentHash: "133b405e18aee512" }
+      - { slug: asking-for-clarification, version: "0.2", approved: "2026-12-23", contentHash: "30de8ddb16fde115" }
+      - { slug: asking-for-missing-items, version: "0.2", approved: "2026-12-23", contentHash: "68ee7667306a0b86" }
+      - { slug: asking-questions, version: "0.3", approved: "2026-12-23", contentHash: "04d493cf05d00e3b" }
+      - { slug: back-and-forth-conversation, version: "0.3", approved: "2026-12-23", contentHash: "36bb0a7f6416a862" }
+      - { slug: cleaning-up, version: "0.3", approved: "2026-12-23", contentHash: "99704773d424027d" }
+      - { slug: describing-pictures, version: "0.2", approved: "2026-12-23", contentHash: "8e3a9b7be79c318b" }
+      - { slug: describing-words-adjectives, version: "0.2", approved: "2026-12-23", contentHash: "155c8b134f686b21" }
+      - { slug: finding-by-color-size-and-description, version: "0.2", approved: "2026-12-23", contentHash: "51a2da3066a0cb3f" }
+      - { slug: finding-by-function-parts-or-group, version: "0.2", approved: "2026-12-23", contentHash: "6a1b67215b86f6ed" }
+      - { slug: finding-items, version: "0.3", approved: "2026-12-23", contentHash: "4c8c7c9d554254e2" }
+      - { slug: following-a-schedule, version: "0.5", approved: "2026-12-23", contentHash: "7050c83ec7d732ef" }
+      - { slug: following-multi-step-directions, version: "0.2", approved: "2026-12-23", contentHash: "cf45f818520502bc" }
+      - { slug: following-one-step-directions, version: "0.3", approved: "2026-12-23", contentHash: "6f61ece7c2ccd9ae" }
+      - { slug: getting-dressed, version: "0.4", approved: "2026-12-23", contentHash: "9532ba0c7bcf39de" }
+      - { slug: getting-lost, version: "0.5", approved: "2026-12-23", contentHash: "9c117c88370390e4" }
+      - { slug: greetings, version: "0.3", approved: "2026-12-23", contentHash: "cb9ae50714073df4" }
+      - { slug: handwashing, version: "0.5", approved: "2026-12-23", contentHash: "cef33b22a5e074ef" }
+      - { slug: imitating-actions, version: "0.3", approved: "2026-12-23", contentHash: "ba71de4edf5923b2" }
+      - { slug: matching, version: "0.3", approved: "2026-12-23", contentHash: "693f24931a55b65c" }
+      - { slug: naming-actions, version: "0.2", approved: "2026-12-23", contentHash: "eb2a7d713f14b38f" }
+      - { slug: naming-body-parts, version: "0.2", approved: "2026-12-23", contentHash: "caf91903df0fdbb9" }
+      - { slug: naming-categories, version: "0.2", approved: "2026-12-23", contentHash: "182f449775294d87" }
+      - { slug: naming-colors-and-shapes, version: "0.2", approved: "2026-12-23", contentHash: "3ea20775d32fa8b5" }
+      - { slug: naming-objects-and-pictures, version: "0.3", approved: "2026-12-23", contentHash: "ba7038081f33a26e" }
+      - { slug: naming-parts-and-features, version: "0.2", approved: "2026-12-23", contentHash: "5dbbb94bb7f7774a" }
+      - { slug: naming-sounds, version: "0.2", approved: "2026-12-23", contentHash: "dcea85db5eb3eb5c" }
+      - { slug: playing-independently-with-activity-schedules, version: "0.3", approved: "2026-12-23", contentHash: "5765095330b2336d" }
+      - { slug: prepositions, version: "0.2", approved: "2026-12-23", contentHash: "30f8d72055cca93d" }
+      - { slug: pronouns, version: "0.2", approved: "2026-12-23", contentHash: "5844ff1b81237c8e" }
+      - { slug: repeating-words-and-phrases, version: "0.3", approved: "2026-12-23", contentHash: "50b567e9db153088" }
+      - { slug: requesting-actions, version: "0.3", approved: "2026-12-23", contentHash: "5ad0c1a20f350b3b" }
+      - { slug: requesting-favorite-items, version: "0.3", approved: "2026-12-23", contentHash: "62268190b46c9c78" }
+      - { slug: requesting-with-sentences-and-describing-words, version: "0.2", approved: "2026-12-23", contentHash: "a33a5135df350495" }
+      - { slug: responding-to-name, version: "0.2", approved: "2026-12-23", contentHash: "e03d7c30fe74ad40" }
+      - { slug: sharing, version: "0.3", approved: "2026-12-23", contentHash: "1491b62fbfad3dfa" }
+      - { slug: simple-pretend-play, version: "0.3", approved: "2026-12-23", contentHash: "84c274bafecf24e6" }
+      - { slug: taking-turns-and-waiting, version: "0.3", approved: "2026-12-23", contentHash: "275c02a76b913adb" }
+      - { slug: telling-how-they-feel, version: "0.2", approved: "2026-12-23", contentHash: "fdd093f89162d969" }
+      - { slug: toothbrushing, version: "0.5", approved: "2026-12-23", contentHash: "af91aa06f3df88f5" }
+      - { slug: using-toys-the-right-way, version: "0.3", approved: "2026-12-23", contentHash: "9df4d74b3a566478" }
+      - { slug: yes-and-no, version: "0.4", approved: "2026-12-23", contentHash: "b05ca5e5c962ebc0" }

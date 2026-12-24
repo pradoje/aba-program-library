@@ -102,14 +102,9 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-23
-reviewedContentHash: "3ea20775d32fa8b5"
-reviewHistory:
-- version: "0.1"
-  reviewedBy: "Juan Prado, BCBA"
-  reviewedDate: "2026-12-19"
-  note: "Covers version 0.1 only. Version 0.2 adds what a correct and an incorrect response look like."
-version: "0.2"
+reviewedDate: 2026-12-19
+reviewedContentHash: "133ad8a25fd7f06b"
+version: "0.1"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -214,15 +209,6 @@ The learner names colors and shapes, and both together ("red triangle", "blue ca
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when taught cards are 8 of 9 right for 2 sessions and untaught cards are mostly right too.
-
-## For the BCBA
-
-### Response definitions
-
-- **Correct:** Names the color, the shape, or both when both are asked for. *Looks like:* "Green circle."
-- **Incorrect:** Wrong or missing part, no answer, or needs a model. *Looks like:* says "circle" when asked for color and shape.
-
-Any accepted form counts. Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

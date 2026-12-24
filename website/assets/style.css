@@ -902,3 +902,4 @@ main p a, main .bullets a { text-decoration: underline; text-decoration-thicknes
   html.print-handout .step-num { width: 12pt; height: 12pt; font-size: 8pt; }
   .handout-foot { border-top: 0.5pt solid #999; padding-top: 4pt; margin-top: 4pt; font-size: 8.5pt; break-inside: avoid; }
 }
+.withdrawn-note { margin: 14px 0 6px; }

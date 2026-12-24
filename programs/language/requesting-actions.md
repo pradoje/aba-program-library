@@ -98,18 +98,14 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-23
-reviewedContentHash: "5ad0c1a20f350b3b"
+reviewedDate: 2026-12-19
+reviewedContentHash: "855a994cf6203eee"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-19"
   note: "Covers version 0.1 only. Version 0.2 applies accepted proposals from the December 19, 2026 review packet (requesting-actions-unblocked-trials)."
-- version: "0.2"
-  reviewedBy: "Juan Prado, BCBA"
-  reviewedDate: "2026-12-19"
-  note: "Covers version 0.2 only. Version 0.3 adds what a correct and an incorrect response look like."
-version: "0.3"
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -217,15 +213,6 @@ When the learner needs someone to do something (open, unlock, turn on, push, mov
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when the learner asks on their own on about 9 of 10 chances, rarely asks when nothing is blocked, and does it with a new adult, place and item.
-
-## For the BCBA
-
-### Response definitions
-
-- **Correct:** Asks for the action that is needed. *Looks like:* hands over a locked tablet and says "unlock".
-- **Incorrect:** Doesn't ask, needs a prompt, or asks for the item instead. *Looks like:* says "TV!" when someone is blocking it.
-
-Any accepted form counts. Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

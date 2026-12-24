@@ -122,8 +122,8 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-23
-reviewedContentHash: "af91aa06f3df88f5"
+reviewedDate: 2026-12-22
+reviewedContentHash: "74140dd1c26f1d01"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
@@ -137,11 +137,7 @@ reviewHistory:
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-19"
   note: "Covers version 0.3 only. Version 0.4 adds what happens after teaching stops (essential-care follow-up to the new assent wording)."
-- version: "0.4"
-  reviewedBy: "Juan Prado, BCBA"
-  reviewedDate: "2026-12-22"
-  note: "Covers version 0.4 only. Version 0.5 adds what a correct and an incorrect response look like."
-version: "0.5"
+version: "0.4"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -264,15 +260,6 @@ The steps: water on, wet brush, cap off, toothpaste on, cap on, brush outsides, 
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when the learner does every step alone in 2 of 3 sessions in a row, or in 3 sessions in a row if that is the rule your BCBA picked, then at home with a caregiver.
-
-## For the BCBA
-
-### Response definitions
-
-- **Correct:** Does the step on their own. *Looks like:* brushes the top teeth on both sides.
-- **Incorrect:** Skips it, misses an area, doesn't start in about 5 seconds, or needs help. *Looks like:* brushes only the front teeth.
-
-Score each step. Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

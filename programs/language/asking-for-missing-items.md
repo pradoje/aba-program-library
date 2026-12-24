@@ -68,14 +68,9 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-23
-reviewedContentHash: "68ee7667306a0b86"
-reviewHistory:
-- version: "0.1"
-  reviewedBy: "Juan Prado, BCBA"
-  reviewedDate: "2026-12-19"
-  note: "Covers version 0.1 only. Version 0.2 adds what a correct and an incorrect response look like."
-version: "0.2"
+reviewedDate: 2026-12-19
+reviewedContentHash: "76e242f4e0f2ca68"
+version: "0.1"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -178,15 +173,6 @@ When something the learner needs for a fun activity is missing, they ask for it 
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when the learner asks on their own within 10 seconds across several sessions, then with a new adult, room and materials.
-
-## For the BCBA
-
-### Response definitions
-
-- **Correct:** Asks for the missing item within 10 seconds, or points to where it is kept. *Looks like:* has yogurt and no spoon, and says "spoon".
-- **Incorrect:** Doesn't ask within 10 seconds, or asks only after a model. *Looks like:* sits with the yogurt and waits.
-
-Any accepted form counts. Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

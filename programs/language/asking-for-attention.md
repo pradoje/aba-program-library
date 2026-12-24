@@ -107,18 +107,14 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-23
-reviewedContentHash: "133b405e18aee512"
+reviewedDate: 2026-12-19
+reviewedContentHash: "0e784af4bdb3bf44"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-13"
   note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
-- version: "0.2"
-  reviewedBy: "Juan Prado, BCBA"
-  reviewedDate: "2026-12-19"
-  note: "Covers version 0.2 only. Version 0.3 adds what a correct and an incorrect response look like."
-version: "0.3"
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -225,15 +221,6 @@ The learner gets someone's attention the right way ("Look!", saying their name, 
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when the learner gets your attention for almost every interesting item without help, in any way that works (word, name, wave, gesture or device), then with a new adult and room. Write down look-backs on a separate line.
-
-## For the BCBA
-
-### Response definitions
-
-- **Correct:** Gets the person's attention without a prompt. *Looks like:* says "Look!", waves, or taps a shoulder.
-- **Incorrect:** Doesn't try, needs a prompt, or grabs or yells. *Looks like:* pulls the adult's face toward the toy.
-
-Any accepted form counts. Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 
