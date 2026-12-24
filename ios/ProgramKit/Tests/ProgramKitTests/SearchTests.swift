@@ -89,16 +89,17 @@ final class SearchTests: XCTestCase {
         XCTAssertEqual(toileting.planned, "Toileting")
         XCTAssertTrue(toileting.matches.isEmpty && toileting.related.isEmpty)
         // In development: named by title, never listed as available.
-        for (q, title) in ["emotions": "Emotions", "feelings": "Emotions", "transitions": "Transitions and Changes",
+        for (q, title) in ["transitions": "Transitions and Changes",
                            "accepting no": "Accepting \"No\" and Waiting (Delay and Denial Tolerance)",
                            "tolerance": "Accepting \"No\" and Waiting (Delay and Denial Tolerance)",
                            "denied access": "Accepting \"No\" and Waiting (Delay and Denial Tolerance)",
                            "shoe tying": "Fasteners", "haircut": "Haircuts, Nails and Doctor Visits",
-                           "picky eating": "Trying New Foods", "emot": "Emotions", "emotoins": "Emotions"] {
+                           "picky eating": "Trying New Foods", "transiti": "Transitions and Changes", "transitoins": "Transitions and Changes"] {
             let result = search.search(q)
             XCTAssertTrue(result.development.contains(title), q)
             XCTAssertTrue(result.matches.isEmpty, q)
         }
+        for q in ["emotions", "feelings", "emotoins"] { XCTAssertEqual(top(q), "emotions", q) }
         XCTAssertTrue(search.search("DTT").note.contains("way of teaching"))
         XCTAssertEqual(top("MFI"), "asking-questions")
         // Small typos, only when nothing else was found.
@@ -138,9 +139,9 @@ final class SearchTests: XCTestCase {
         XCTAssertEqual(help.first?.slug, "asking-for-help")
         guard case .suggest(let typo, _, _) = search.matchLine("Toothbrsh") else { return XCTFail("a typo is never added by itself") }
         XCTAssertEqual(typo.map(\.slug), ["toothbrushing"])
-        guard case .suggest(let mixed, _, let waiting) = search.matchLine("Feelings") else { return XCTFail("Feelings") }
-        XCTAssertEqual(mixed.map(\.slug), ["telling-how-they-feel"])
-        XCTAssertEqual(waiting, ["Emotions"])
+        guard case .suggest(let mixed, _, let waiting) = search.matchLine("Joint attention") else { return XCTFail("Joint attention") }
+        XCTAssertEqual(mixed.map(\.slug), ["asking-for-attention", "following-a-point-or-look"])
+        XCTAssertEqual(waiting, ["Showing and Sharing Interest (Starting Joint Attention)"])
         XCTAssertEqual(search.matchLine("Client JD goal 3 baseline 20%"), .none)
     }
 }
