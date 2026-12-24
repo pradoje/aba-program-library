@@ -35,7 +35,7 @@ pages), a canonical link and social-preview tags on every page, using `siteUrl` 
 `noindex` and their `robots.txt` disallows everything. The site also has a **Privacy and terms** page,
 linked from every footer.
 
-`.github/workflows/pages.yml` builds the site on every pull request and push to `main` so a broken
+The `website` job in `.github/workflows/validate.yml` builds the site on every pull request and push to `main` so a broken
 page is caught early. It no longer deploys to GitHub Pages: the site lives on Vercel, and a second
 copy would compete with it in search results.
 

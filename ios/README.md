@@ -8,7 +8,7 @@ SwiftUI iPhone and iPad app for the ABA Program Library. iOS and iPadOS 17+, bui
 2. Pick an iPhone or iPad simulator and press Run (⌘R). The simulator needs no signing.
 3. To run on your own iPhone: select the **ABAProgramLibrary** target, then **Signing & Capabilities**, choose your Team, and change the bundle identifier to one you own (`com.abaprogramlibrary.app` belongs to the App Store app).
 
-Run the logic tests with `swift test` in `ios/ProgramKit`, or open the ProgramKit scheme in Xcode and press ⌘U. GitHub Actions runs them on every pull request that touches `ios/` or `programs/`.
+Run the logic tests with `swift test` in `ios/ProgramKit`, or open the ProgramKit scheme in Xcode and press ⌘U. GitHub Actions runs them on every pull request.
 
 ## Layout
 
