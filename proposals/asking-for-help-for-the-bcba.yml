@@ -18,40 +18,24 @@ proposed: |-
 
   ### Response definitions
 
-  Score asking on "can't do it" trials only, and doing the task alone on "can do it" trials only.
-
   **Asking for help ("can't do it" trials)**
 
-  - **Correct (I):** asks for help in an accepted form, before any prompt. A try is not required first. *Example:* tugs a tight lid, then says "Help, please", or presses the "help" button as soon as the jar is on the table. *Not this:* says "Help" after the adult says "Say 'help, please'" (prompted).
-  - **Prompted (prompt code):** asks after a model, gesture, written card or physical prompt. *Example:* repeats "Help, please" after the adult. *Not this:* asks during the 2-second wait, before the prompt (correct).
-  - **Incorrect (✗):** gives a different response in place of asking. ⚑ *Example:* starts playing with the jar, or picks up the device without pressing the button (scored incorrect in Thompson & Hanson, 2024). *Not this:* says "No" or pushes the task away (declined).
-  - **No response (–):** doesn't ask within the planned wait and gives no other message. ⚑ *Example:* keeps pulling at the lid, or looks at it and waits. *Not this:* asks 1 second after the try (correct).
-  - **Declined (D):** shows they don't want to go on. Pause and follow "Assent and stopping". This is not an error. *Example:* says "stop", turns away or leaves the table. *Not this:* pushes the jar toward the adult and says "Help" (correct).
-  - **Excluded (X):** the trial wasn't a fair chance to ask. Write why. ⚑ *Example:* the "tight" lid came off, or the learner got upset and the adult helped at once. *Not this:* the learner didn't ask (no response).
-
-  **Three scoring rules** ⚑
-
-  - **Still trying:** score it as no response. Persisting isn't a mistake, and the program shouldn't discourage it. Thompson & Hanson (2024) counted carrying on without asking as an error.
-  - **Handing over the item without a word:** count it only if the BCBA lists it as an accepted form.
-  - **A specific request, such as "Open, please":** count it as correct, because it tells the adult what is needed.
+  - **Correct:** asks for help on their own, in any accepted form. *Looks like:* tugs a tight lid, then says "Help, please" or presses the "help" button.
+  - **Incorrect:** doesn't ask, or asks only after a prompt. *Looks like:* keeps pulling at the lid, plays with the jar, or says "Help" only after the adult says it first. ⚑
 
   **Doing the task alone ("can do it" trials)**
 
-  - **Correct (I):** finishes the task with no help and no prompt. *Example:* opens the loose lid and gets the crayon. *Not this:* opens it after the adult starts it (helped).
-  - **Asked, helped (AH):** asks for help, and the adult helps a little and lets the learner finish. This is not an error. *Example:* says "Help" with the loose lid, the adult starts the turn, and the learner finishes. *Not this:* asks on a "can't do it" trial (scored above).
-  - **Prompted (prompt code):** finishes after a prompt, without having asked. *Example:* finishes after the adult points to the lid. *Not this:* finishes after hearing only "Give it a try" (correct). ⚑
-  - **Incorrect (✗):** starts, but doesn't finish the task as instructed. ⚑ *Example:* opens the jar but doesn't color the circle. *Not this:* asks for help partway through (asked, helped).
-  - **No response (–):** doesn't start within 5 seconds of the instruction. ⚑ *Example:* looks at the jar and doesn't touch it. *Not this:* starts at 4 seconds.
-  - **Declined (D) and excluded (X):** same as above.
+  - **Correct:** finishes the task with no help. *Looks like:* opens the loose lid and gets the crayon.
+  - **Incorrect:** doesn't start or finish the task. *Looks like:* looks at the jar and doesn't touch it, or opens it and stops there. ⚑
 
   ### Measurement
 
-  Record each trial right after it ends: the task, the trial type ("can't" or "can"), the score, the form used (word, sign, card, device or button), and a note for any D or X. Use your own organization's data sheet.
+  Record each trial right after it ends: the task, the trial type ("can't" or "can"), correct or incorrect, and any prompt used. Use your own organization's data sheet.
 
-  - **Asking when stuck:** correct (I) ÷ "can't do it" trials, leaving out D and X. Prompted requests don't count as correct. ⚑ Mastery is at least 11 of 12, pooled across two sessions.
-  - **Doing it alone:** correct (I) ÷ "can do it" trials, leaving out D and X. Mastery is at least 80% (10 of 12).
-  - **Declined and excluded:** count each one, for each trial type, and show both counts beside the percentages. If the learner often says no, look at that before calling the skill mastered. ⚑
-  - **Asked on "can do it" trials:** count AH. It is information, not an error.
+  - **Asking when stuck:** correct ÷ "can't do it" trials. Mastery is at least 11 of 12, pooled across two sessions.
+  - **Doing it alone:** correct ÷ "can do it" trials. Mastery is at least 80% (10 of 12).
+  - **Asking for help on a "can do it" trial** is not an error. Honor it and note it. It doesn't count as doing the task alone.
+  - **Saying no, or a trial that wasn't a fair chance,** is not scored correct or incorrect. Leave it out of the percentages, and show how many there were beside them. If the learner often says no, look at that before calling the skill mastered. ⚑
 
   **Example (made-up numbers).** Session 1: 5 of 6 asked, 5 of 6 alone. Session 2: 6 of 6 asked, 5 of 6 alone. Pooled: 11 of 12 asked (meets the rule) and 10 of 12 alone (83%, meets the rule). Also report 1 declined trial, made up the next day, and 0 excluded. Next, check a set of tasks never taught.
 
