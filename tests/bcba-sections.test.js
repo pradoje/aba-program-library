@@ -10,8 +10,15 @@ import { BCBA_HEADING, BCBA_PARTS } from "../scripts/lib/programs.js";
 
 const SLUG = "asking-for-help";
 const section = (parts = BCBA_PARTS) => `## ${BCBA_HEADING}\n\nMarker intro.\n\n${parts.map((t) => `### ${t}\n\n- Marker ${t}.`).join("\n\n")}\n\n`;
-function fixtureWith(text, before = "\n## Notes for reviewers\n") {
+// A copy of the program without the section, so these tests hold before and after it is published.
+function bareFixture() {
   const root = makeFixture([SLUG]);
+  const f = programPath(root, SLUG);
+  writeFileSync(f, readFileSync(f, "utf8").replace(/\n## For the BCBA\n[\s\S]*?(?=\n## Notes for reviewers\n)/, ""));
+  return root;
+}
+function fixtureWith(text, before = "\n## Notes for reviewers\n") {
+  const root = bareFixture();
   const f = programPath(root, SLUG);
   writeFileSync(f, readFileSync(f, "utf8").replace(before, () => `\n${text}${before.trimStart()}`));
   return root;
@@ -49,7 +56,7 @@ test("the site shows it collapsed in the Protocol tab only, and programs.json ca
 });
 
 test("a program without the section has no empty box or link", () => {
-  const root = makeFixture([SLUG]);
+  const root = bareFixture();
   assert.equal(run(root, "build-site.js", ["--include-drafts", "--out", "site"]).code, 0);
   assert.ok(!readFileSync(join(root, `site/programs/${SLUG}.html`), "utf8").includes("s-for-the-bcba"));
   assert.ok(!("forBCBA" in JSON.parse(readFileSync(join(root, "site/programs.json"), "utf8")).programs[0]));
