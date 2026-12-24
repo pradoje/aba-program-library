@@ -62,13 +62,38 @@ jobs:
         run: npm run build:site
 
   # ProgramKit (models, decoding, search, citations, PDF text, update check) has no UI code,
-  # so it builds and tests on Linux. The SwiftUI app itself is built on a Mac with Xcode.
+  # so it builds and tests on Linux. The SwiftUI app itself is built by the "app" job below.
   ios:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    outputs:
+      app: ${{ steps.changed.outputs.app }}
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 2
+      # The first parent is main before this change. Program changes count too, because they
+      # update the app's bundled programs.json.
+      - name: See whether the app needs a build
+        id: changed
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ] || ! git diff --quiet HEAD^1 HEAD -- ios .github/workflows/validate.yml; then
+            echo "app=true" >> "$GITHUB_OUTPUT"
+          fi
       - run: swift --version
       - name: Run ProgramKit tests
         working-directory: ios/ProgramKit
         run: swift test
+
+  # Compiles the whole app, which the ProgramKit tests don't do. Skipped when nothing in ios/ changed.
+  app:
+    needs: ios
+    if: needs.ios.outputs.app == 'true'
+    runs-on: xcode-27
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build the iPhone and iPad app
+        run: >
+          xcodebuild build -project ios/ABAProgramLibrary.xcodeproj -scheme ABAProgramLibrary
+          -destination 'generic/platform=iOS Simulator' ARCHS=arm64 CODE_SIGNING_ALLOWED=NO -quiet
