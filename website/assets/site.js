@@ -233,6 +233,7 @@
       var panel = linked && linked.closest('[role="tabpanel"]');
       if (!panel) return false;
       select(panel.id);
+      if (linked.tagName === "DETAILS") linked.open = true;
       if (linked !== panel) linked.scrollIntoView({ block: "start" });
       return true;
     }
@@ -247,6 +248,7 @@
         var target = document.querySelector(link.getAttribute("href"));
         var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
         if (link.dataset.tab === "sources") target = document.querySelector(".segmented");
+        if (target && target.tagName === "DETAILS") target.open = true;
         if (target) target.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
       });
     });
@@ -285,12 +287,13 @@
   }
 
   function setupActions() {
-    // Printing shows what the page keeps collapsed: review and research details, the research note,
+    // Printing shows what the page keeps collapsed: review and research details, the research note, the
+    // BCBA sections (regular protocol only),
     // and every program's sources in Program Sets.
     var opened = [];
     window.addEventListener("beforeprint", function () {
       opened = [];
-      document.querySelectorAll(".review-details:not([open]), .research-note:not([open]), #report-programs details:not([open])")
+      document.querySelectorAll(".review-details:not([open]), .research-note:not([open]), .bcba-sections:not([open]), #report-programs details:not([open])")
         .forEach(function (d) { d.open = true; opened.push(d); });
     });
     window.addEventListener("afterprint", function () { opened.forEach(function (d) { d.open = false; }); });

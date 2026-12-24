@@ -1,0 +1,26 @@
+# Proposed new section for responding-to-name. Not published. See proposals/README.md.
+# The text goes after the simplified protocol, so the excerpt below is that version's last line.
+id: responding-to-name-response-definitions
+title: "Responding to Name: add what correct and incorrect responses look like"
+kind: substantive
+target:
+  program: responding-to-name
+  section: When it's learned
+baseVersion: '0.1'
+original: |-
+  Your BCBA sets the exact rule. Tell your BCBA when they respond to their own name without help at least 4 of 6 times, 3 sessions in a row, and rarely respond to other names. Also say whether it works with another person, on another day and in another place.
+proposed: |-
+  Your BCBA sets the exact rule. Tell your BCBA when they respond to their own name without help at least 4 of 6 times, 3 sessions in a row, and rarely respond to other names. Also say whether it works with another person, on another day and in another place.
+
+  ## For the BCBA
+
+  ### Response definitions
+
+  - **Correct:** Looks toward the caller within 5 seconds, or gives the response the BCBA chose. *Looks like:* stops playing and looks over. ⚑
+  - **Incorrect:** Doesn't respond in 5 seconds, or needs a prompt. *Looks like:* keeps playing. ⚑
+
+  Saying no is never incorrect: stop, and don't score that trial.
+rationale: "The approved program explains how to teach, but doesn't show side by side what a correct and an incorrect response look like. Nothing already approved is reworded."
+basis: "Scoring rules and wait times are from the approved program. The examples, marked ⚑, are clinical judgment."
+decisionNeeded: "Accept the definitions as written? Accepting settles the ⚑ marks, which are taken out when the text is applied. The program then needs a fresh approval as a new version."
+status: proposed

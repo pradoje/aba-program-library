@@ -26,7 +26,8 @@
 //     "programs": [ ...front matter fields..., reviewer (reviewed programs only: the
 //                   reviewers.yml entry matching reviewedBy), goal, teachingProcedure, promptingStrategy,
 //                   errorCorrection, reinforcement, generalization,
-//                   simplifiedProtocol (optional: plain-language version, "### " parts) ]
+//                   simplifiedProtocol (optional: plain-language version, "### " parts),
+//                   forBCBA (optional: scoring, measurement and fidelity, "### " parts) ]
 //   }
 // Body sections are kept as Markdown strings so no wording is lost; the app splits them into
 // paragraphs, numbered steps and bullets. "Notes for reviewers" is never included.

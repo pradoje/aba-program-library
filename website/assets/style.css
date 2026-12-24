@@ -858,6 +858,11 @@ main p a, main .bullets a { text-decoration: underline; text-decoration-thicknes
 .review-details .review-note { margin: 0.25rem 0 0.5rem; }
 .review-details .studies { font-size: 13px; }
 .research-note { margin-top: 10px; }
+.bcba-sections summary { cursor: pointer; }
+.bcba-sections summary h3 { display: inline; color: var(--accent); }
+.bcba-sections summary .fine { display: block; margin: 4px 0 0; }
+.bcba-sections h4 { font-size: 17px; margin: 24px 0 8px; }
+.bcba-sections[open] summary { margin-bottom: 12px; }
 .jump-links { display: flex; gap: 8px; overflow-x: auto; margin: -4px -16px 0; padding: 0 16px 2px; scrollbar-width: none; }
 .jump-links::-webkit-scrollbar { display: none; }
 .jump-links a { flex: none; font-size: 14px; font-weight: 600; padding: 8px 12px; border-radius: 999px; background: var(--card); }
@@ -866,6 +871,9 @@ main p a, main .bullets a { text-decoration: underline; text-decoration-thicknes
 /* Short handout: the simplified protocol on one or two pages, without the source list. */
 .handout-only { display: none; }
 @media print {
+  .bcba-sections { break-inside: auto !important; }
+  .bcba-sections:not(.bcba-short) { break-before: page; }
+  .bcba-sections h4 { font-size: 12pt; margin: 10pt 0 3pt; break-after: avoid; }
   .jump-links, .review-details summary, .research-note summary { display: none !important; }
   html.print-handout .handout-only { display: block; }
   html.print-handout body { font-size: 9.5pt; line-height: 1.28; }

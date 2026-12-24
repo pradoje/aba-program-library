@@ -329,6 +329,9 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
     /// Plain-language version for behavior technicians ("### " parts; see `SimplifiedProtocol`).
     /// Nil until one is written for this program.
     public var simplifiedProtocol: String?
+    /// Optional sections for the supervising BCBA ("### " parts): response definitions, measurement, what
+    /// to do if progress stalls, sample goals, a fidelity checklist and adaptations. Nil for most programs.
+    public var forBCBA: String?
 
     public init(id: String, title: String, slug: String, domain: Domain, subsection: String, skillType: [String],
                 assessmentTags: [AssessmentTag] = [], summary: String,
@@ -340,7 +343,7 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
                 reviewer: Reviewer? = nil, evidenceSummary: String? = nil,
                 whenNotToUse: String? = nil, assentAndStopping: String? = nil, pendingDefaults: [String] = [],
                 formerTitles: [String] = [], reviewHistory: [EarlierReview] = [],
-                independentReviews: [IndependentReview] = []) {
+                independentReviews: [IndependentReview] = [], forBCBA: String? = nil) {
         self.id = id
         self.title = title
         self.slug = slug
@@ -375,6 +378,7 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
         self.formerTitles = formerTitles
         self.reviewHistory = reviewHistory
         self.independentReviews = independentReviews
+        self.forBCBA = forBCBA
     }
 
     private enum CodingKeys: String, CodingKey {
@@ -382,7 +386,7 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
              materials, masteryCriteria, targets, sources, contributors, status, reviewedBy, reviewedDate, version,
              goal, teachingProcedure, promptingStrategy, errorCorrection, reinforcement, generalization,
              simplifiedProtocol, reviewer, evidenceSummary, whenNotToUse, assentAndStopping, pendingDefaults,
-             formerTitles, reviewHistory, independentReviews
+             formerTitles, reviewHistory, independentReviews, forBCBA
     }
 
     public init(from decoder: Decoder) throws {
@@ -413,6 +417,7 @@ public struct Program: Codable, Identifiable, Hashable, Sendable {
         errorCorrection = try c.decode(String.self, forKey: .errorCorrection)
         whenNotToUse = Self.optionalText(c, .whenNotToUse)
         assentAndStopping = Self.optionalText(c, .assentAndStopping)
+        forBCBA = Self.optionalText(c, .forBCBA)
         pendingDefaults = (try? c.decodeIfPresent([String].self, forKey: .pendingDefaults)) ?? []
         reinforcement = try c.decode(String.self, forKey: .reinforcement)
         generalization = try c.decode(String.self, forKey: .generalization)
@@ -514,6 +519,18 @@ public extension Program {
 
     /// The simplified version split into its parts, or [] when there is none.
     var simplifiedParts: [SimplifiedProtocol.Part] { simplifiedProtocol.map(SimplifiedProtocol.parts) ?? [] }
+
+    /// The "For the BCBA" sections split into their parts, or [] when there are none.
+    var bcbaParts: [SimplifiedProtocol.Part] { forBCBA.map(SimplifiedProtocol.parts) ?? [] }
+
+    /// True when the section has only what a correct and an incorrect response look like.
+    var hasOnlyResponseDefinitions: Bool { bcbaParts.map(\.title) == ["Response definitions"] }
+
+    /// One line under the "For the BCBA" heading, matching the website.
+    var bcbaSummary: String {
+        hasOnlyResponseDefinitions ? "What a correct and an incorrect response look like"
+            : "Scoring, measurement, goals and a fidelity checklist"
+    }
 
     /// The name used for the exported file in the chosen version.
     func pdfFileName(_ version: ProtocolVersion) -> String {

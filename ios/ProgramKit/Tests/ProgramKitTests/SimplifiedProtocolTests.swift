@@ -148,6 +148,33 @@ final class SimplifiedProtocolTests: XCTestCase {
         XCTAssertEqual(ProtocolDocument.html(for: p, exportDate: Date(timeIntervalSince1970: 0)), before)
     }
 
+    func testBCBASectionsAreInTheRegularDocumentOnly() throws {
+        let with = TestData.programJSON(id: "a", extra: ", \"forBCBA\": \"Intro.\\n\\n### Measurement\\n- Count each trial.\"")
+        let index = try ProgramIndexDecoder.decode(TestData.indexJSON(programs: [with, TestData.programJSON(id: "b")].joined(separator: ",")))
+        XCTAssertEqual(index.programs[0].bcbaParts.map(\.title), ["", "Measurement"])
+        XCTAssertTrue(index.programs[1].bcbaParts.isEmpty)
+
+        var p = TestData.program()
+        XCTAssertFalse(ProtocolDocument.html(for: p, exportDate: Date()).contains("For the BCBA"))
+        p.simplifiedProtocol = Self.sample
+        p.forBCBA = "### Measurement\n- Count each trial."
+        XCTAssertTrue(ProtocolDocument.html(for: p, exportDate: Date()).contains("Count each trial."))
+        for version in [ProtocolVersion.simplified, .handout] {
+            XCTAssertFalse(ProtocolDocument.html(for: p, exportDate: Date(), version: version).contains("Count each trial."))
+        }
+    }
+
+    func testResponseDefinitionsAloneGetTheirOwnSummaryAndNoPageBreak() {
+        var p = TestData.program()
+        p.forBCBA = "### Response definitions\n- **Correct:** Names it."
+        XCTAssertEqual(p.bcbaSummary, "What a correct and an incorrect response look like")
+        let short = ProtocolDocument.html(for: p, exportDate: Date())
+        XCTAssertTrue(short.contains("<h2>For the BCBA</h2>"))
+        p.forBCBA = "### Response definitions\n- A\n\n### Measurement\n- B"
+        XCTAssertEqual(p.bcbaSummary, "Scoring, measurement, goals and a fidelity checklist")
+        XCTAssertTrue(ProtocolDocument.html(for: p, exportDate: Date()).contains("<h2 class=\"bcba\">For the BCBA</h2>"))
+    }
+
     func testCombinedSimplifiedReport() {
         var a = TestData.program(id: "a", title: "Alpha")
         a.simplifiedProtocol = Self.sample

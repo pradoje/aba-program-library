@@ -1,0 +1,32 @@
+# Proposed new section for yes-and-no. Not published. See proposals/README.md.
+# The text goes after the simplified protocol, so the excerpt below is that version's last line.
+id: yes-and-no-response-definitions
+title: "Yes and No: add what correct and incorrect responses look like"
+kind: substantive
+target:
+  program: yes-and-no
+  section: When it's learned
+baseVersion: '0.3'
+original: |-
+  Your BCBA sets the exact rule. Tell your BCBA when the learner answers at least 8 of 10 offers on their own across 2 sessions (any answer counts, and every answer is honored), and when picture and fact items are right on the first daily check for 3 days in a row, including untaught items. Report each kind separately.
+proposed: |-
+  Your BCBA sets the exact rule. Tell your BCBA when the learner answers at least 8 of 10 offers on their own across 2 sessions (any answer counts, and every answer is honored), and when picture and fact items are right on the first daily check for 3 days in a row, including untaught items. Report each kind separately.
+
+  ## For the BCBA
+
+  ### Response definitions
+
+  **Answering an offer**
+
+  - Nothing is scored. The learner decides, and the answer is honored.
+
+  **Pictures and facts**
+
+  - **Correct:** Gives the true answer without a prompt. *Looks like:* shown a dog and asked "Is this a cat?", shakes head. ⚑
+  - **Incorrect:** Gives the wrong answer, no answer, or needs a model. *Looks like:* says "yes" to "Is this a cat?" ⚑
+
+  Any accepted form counts. Not wanting to take part is never incorrect: stop, and don't score that trial.
+rationale: "The approved program explains how to teach, but doesn't show side by side what a correct and an incorrect response look like. Nothing already approved is reworded."
+basis: "Scoring rules and wait times are from the approved program. The examples, marked ⚑, are clinical judgment."
+decisionNeeded: "Accept the definitions as written? Accepting settles the ⚑ marks, which are taken out when the text is applied. The program then needs a fresh approval as a new version."
+status: proposed

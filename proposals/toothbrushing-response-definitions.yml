@@ -1,0 +1,26 @@
+# Proposed new section for toothbrushing. Not published. See proposals/README.md.
+# The text goes after the simplified protocol, so the excerpt below is that version's last line.
+id: toothbrushing-response-definitions
+title: "Toothbrushing: add what correct and incorrect responses look like"
+kind: substantive
+target:
+  program: toothbrushing
+  section: When it's learned
+baseVersion: '0.4'
+original: |-
+  Your BCBA sets the exact rule. Tell your BCBA when the learner does every step alone in 2 of 3 sessions in a row, or in 3 sessions in a row if that is the rule your BCBA picked, then at home with a caregiver.
+proposed: |-
+  Your BCBA sets the exact rule. Tell your BCBA when the learner does every step alone in 2 of 3 sessions in a row, or in 3 sessions in a row if that is the rule your BCBA picked, then at home with a caregiver.
+
+  ## For the BCBA
+
+  ### Response definitions
+
+  - **Correct:** Does the step on their own. *Looks like:* brushes the top teeth on both sides. ⚑
+  - **Incorrect:** Skips it, misses an area, doesn't start in about 5 seconds, or needs help. *Looks like:* brushes only the front teeth. ⚑
+
+  Score each step. Saying no is never incorrect: stop, and don't score that trial.
+rationale: "The approved program explains how to teach, but doesn't show side by side what a correct and an incorrect response look like. Nothing already approved is reworded."
+basis: "Scoring rules and wait times are from the approved program. The examples, marked ⚑, are clinical judgment."
+decisionNeeded: "Accept the definitions as written? Accepting settles the ⚑ marks, which are taken out when the text is applied. The program then needs a fresh approval as a new version."
+status: proposed

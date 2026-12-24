@@ -25,8 +25,43 @@ struct ProtocolView: View {
             ProtocolSection("Example targets") {
                 FlowLayout { ForEach(program.targets, id: \.self) { Chip(text: $0) } }
             }
+            if !program.bcbaParts.isEmpty { BCBASections(parts: program.bcbaParts, summary: program.bcbaSummary) }
             ReviewedLine(program: program)
         }
+    }
+}
+
+/// The optional "For the BCBA" sections, closed until someone opens them.
+struct BCBASections: View {
+    let parts: [SimplifiedProtocol.Part]
+    let summary: String
+
+    var body: some View {
+        DisclosureGroup {
+            VStack(alignment: .leading, spacing: 16) {
+                ForEach(Array(parts.enumerated()), id: \.offset) { _, part in
+                    VStack(alignment: .leading, spacing: 8) {
+                        if !part.title.isEmpty {
+                            Text(part.title)
+                                .font(.headline)
+                                .accessibilityAddTraits(.isHeader)
+                        }
+                        MarkdownBlocksView(part.markdown)
+                    }
+                }
+            }
+            .font(.body)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding(.top, 10)
+        } label: {
+            VStack(alignment: .leading, spacing: 4) {
+                Text("For the BCBA").font(.headline)
+                Text(summary)
+                    .font(.footnote)
+                    .foregroundStyle(.secondary)
+            }
+        }
+        .card()
     }
 }
 

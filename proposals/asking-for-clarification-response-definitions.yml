@@ -1,0 +1,26 @@
+# Proposed new section for asking-for-clarification. Not published. See proposals/README.md.
+# The text goes after the simplified protocol, so the excerpt below is that version's last line.
+id: asking-for-clarification-response-definitions
+title: "Asking for Clarification (\"I don't know, please tell me\"): add what correct and incorrect responses look like"
+kind: substantive
+target:
+  program: asking-for-clarification
+  section: When it's learned
+baseVersion: '0.1'
+original: |-
+  Your BCBA sets the exact rule. Tell your BCBA when the learner asks for the answer after almost every unknown question, asks for a repeat or simpler words when they didn't hear or understand, still answers known ones, and does it with new questions and the teacher. Each kind of asking is scored on its own.
+proposed: |-
+  Your BCBA sets the exact rule. Tell your BCBA when the learner asks for the answer after almost every unknown question, asks for a repeat or simpler words when they didn't hear or understand, still answers known ones, and does it with new questions and the teacher. Each kind of asking is scored on its own.
+
+  ## For the BCBA
+
+  ### Response definitions
+
+  - **Correct:** Asks when they don't know, or didn't hear or understand. *Looks like:* "I don't know, please tell me" or "Say it again?" ⚑
+  - **Incorrect:** Guesses, says nothing, or asks only after a prompt. *Looks like:* answers "blue" to a question they don't know. ⚑
+
+  Any accepted form counts. Saying no is never incorrect: stop, and don't score that trial.
+rationale: "The approved program explains how to teach, but doesn't show side by side what a correct and an incorrect response look like. Nothing already approved is reworded."
+basis: "Scoring rules and wait times are from the approved program. The examples, marked ⚑, are clinical judgment."
+decisionNeeded: "Accept the definitions as written? Accepting settles the ⚑ marks, which are taken out when the text is applied. The program then needs a fresh approval as a new version."
+status: proposed

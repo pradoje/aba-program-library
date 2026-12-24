@@ -22,7 +22,7 @@
 import { writeFileSync, mkdirSync, rmSync, cpSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { createHash } from "node:crypto";
-import { ROOT, DOMAIN_ORDER, loadPrograms, loadInDevelopment, loadPublicReviewers, mapProgramText } from "./lib/programs.js";
+import { ROOT, BCBA_HEADING, DOMAIN_ORDER, loadPrograms, loadInDevelopment, loadPublicReviewers, mapProgramText } from "./lib/programs.js";
 import { mentionIndex, linkPublished, withoutLabels, IN_DEVELOPMENT } from "./lib/mentions.js";
 import { reviewerWithCertification } from "./lib/reviewers.js";
 import { sourceEvidenceLine, sourceKind } from "./lib/evidence.js";
@@ -766,10 +766,18 @@ function goalHTML(markdown) {
   return `${blocksHTML(markdown.slice(0, at).trim())}<details class="research-note"><summary>How this fits the research</summary>${blocksHTML(markdown.slice(at + lead.length).trim())}</details>`;
 }
 
+/// The optional "For the BCBA" sections (response definitions, measurement, fidelity and so on), closed
+/// until someone opens them. Printing the regular protocol opens them (site.js).
+function bcbaHTML(markdown, prefix = "") {
+  const parts = simplifiedParts(markdown).map((part) => `${part.title ? `<h4>${esc(part.title)}</h4>` : ""}${blocksHTML(part.markdown)}`).join("");
+  const full = /^### Measurement$/m.test(markdown);
+  return `<details class="card section bcba-sections${full ? "" : " bcba-short"}" id="${prefix}${sectionId(BCBA_HEADING)}"><summary><h3>${BCBA_HEADING}</h3><span class="fine">${full ? "Scoring, measurement, goals and a fidelity checklist" : "What a correct and an incorrect response look like"}</span></summary>${parts}</details>`;
+}
+
 /// A row of links to the parts people look for most, under the tabs on phones. Wide screens have
 /// the "On this page" sidebar instead. `labels`: [section title, short label].
 const JUMP_PROTOCOL = [["Teaching procedure", "Teaching steps"], ["Prompting strategy", "Prompting"], ["Error correction", "Errors"],
-  ["Assent and stopping", "When to stop"], ["Reinforcement", "Rewards"], ["Mastery criteria", "Mastery"], ["Example targets", "Targets"]];
+  ["Assent and stopping", "When to stop"], ["Reinforcement", "Rewards"], ["Mastery criteria", "Mastery"], ["Example targets", "Targets"], [BCBA_HEADING, BCBA_HEADING]];
 const JUMP_SIMPLIFIED = [["Steps", "Steps"], ["If they get it wrong or don't respond", "Errors"], ["When to stop and tell your BCBA", "When to stop"],
   ["Rewards", "Rewards"], ["When it's learned", "Mastery"]];
 function jumpLinks(tab, labels, titles) {
@@ -838,7 +846,7 @@ function programParts(program, prefix = "") {
     : `<div class="draft-banner" role="note">${ICON.clock}<div><strong>Draft · BCBA review pending</strong><br>This version has not been reviewed by a BCBA yet. Wording may change. Items marked ⚑ are clinical decisions still waiting for BCBA approval.${p.pendingDefaults?.length ? ` <mark class="default-pending">Highlighted text</mark> is shared clinical wording, used by several programs, that is also waiting for BCBA approval.` : ""}</div></div>`;
 
   const sectionTitles = ["Goal", ...(p.whenNotToUse ? ["When not to use this"] : []), "Prerequisites", "Materials",
-    "Teaching procedure", "Prompting strategy", "Error correction", ...(p.assentAndStopping ? ["Assent and stopping"] : []), "Reinforcement", "Mastery criteria", "Generalization", "Example targets"];
+    "Teaching procedure", "Prompting strategy", "Error correction", ...(p.assentAndStopping ? ["Assent and stopping"] : []), "Reinforcement", "Mastery criteria", "Generalization", "Example targets", ...(p.forBCBA ? [BCBA_HEADING] : [])];
   const protocol = [
     protocolSection("Goal", goalHTML(p.goal), prefix),
     p.whenNotToUse ? protocolSection("When not to use this", blocksHTML(p.whenNotToUse), prefix) : "",
@@ -852,6 +860,7 @@ function programParts(program, prefix = "") {
     protocolSection("Mastery criteria", `<p>${inline(p.masteryCriteria)}</p>`, prefix),
     protocolSection("Generalization", blocksHTML(p.generalization), prefix),
     protocolSection("Example targets", `<div class="chip-flow">${p.targets.map((t) => `<span class="pill">${inline(t)}</span>`).join("")}</div>`, prefix),
+    p.forBCBA ? bcbaHTML(p.forBCBA, prefix) : "",
   ].filter(Boolean).join("\n");
 
   const sourceCard = (s) => {

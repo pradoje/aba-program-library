@@ -8,6 +8,7 @@
 //   1. YAML front matter matches schema/program.schema.json
 //   2. slug matches the file name, domain matches the folder, ids and slugs are unique
 //   3. body has the required sections, in order, and the supervision disclaimer; the optional
+//      "For the BCBA" section (scoring, measurement, fidelity) uses its fixed "### " parts; the
 //      "Simplified protocol" (plain-language version for behavior technicians) uses its fixed
 //      "### " parts and has numbered steps
 //   4. a program marked "reviewed" has no [PLACEHOLDER], ⚑ or [REVIEW] markers left, its
@@ -28,6 +29,7 @@ import { contentHash, publishedBody, PLACEHOLDER_RE } from "./lib/review.js";
 import { loadReviewers, findReviewer, reviewerLabel, isIsoDate, REVIEWERS_FILE } from "./lib/reviewers.js";
 import { loadLibrarySettings } from "./lib/library.js";
 import { loadDefaults, tokensIn, DEFAULTS_FILE } from "./lib/defaults.js";
+import { BCBA_HEADING, BCBA_PARTS } from "./lib/programs.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const OFFLINE = process.argv.includes("--offline");
@@ -173,13 +175,13 @@ for (const file of [...programFiles, templateFile]) {
   const headings = [...parts.body.matchAll(/^## (.+?)\s*$/gm)].map((m) => m[1]);
   const isLaunch = data.release === "launch";
   const expected = SECTIONS.filter((h) => isLaunch || !LAUNCH_ONLY_SECTIONS.has(h) || headings.includes(h));
-  const required = headings.filter((h) => h !== OPTIONAL_LAST_SECTION && h !== SIMPLIFIED_SECTION);
+  const required = headings.filter((h) => h !== OPTIONAL_LAST_SECTION && h !== SIMPLIFIED_SECTION && h !== BCBA_HEADING);
   const missing = expected.filter((s) => !headings.includes(s));
   if (missing.length) {
     const launchOnly = missing.filter((h) => LAUNCH_ONLY_SECTIONS.has(h));
     fail(rel, `missing body section(s): ${missing.join(", ")}${launchOnly.length ? " (required for release: launch)" : ""}`);
   } else if (required.join("|") !== expected.join("|")) {
-    fail(rel, `body sections must be, in this order: ${SECTIONS.join(", ")} (the safety sections "When not to use this" and "Assent and stopping" are optional only for backlog programs), optionally followed by ${SIMPLIFIED_SECTION} and ${OPTIONAL_LAST_SECTION}. Found: ${headings.join(", ")}`);
+    fail(rel, `body sections must be, in this order: ${SECTIONS.join(", ")} (the safety sections "When not to use this" and "Assent and stopping" are optional only for backlog programs), optionally followed by ${SIMPLIFIED_SECTION}, ${BCBA_HEADING} and ${OPTIONAL_LAST_SECTION}. Found: ${headings.join(", ")}`);
   }
   if (headings.includes(OPTIONAL_LAST_SECTION) && headings.at(-1) !== OPTIONAL_LAST_SECTION) {
     fail(rel, `"${OPTIONAL_LAST_SECTION}" must be the last section`);
@@ -197,6 +199,13 @@ for (const file of [...programFiles, templateFile]) {
     }
     const steps = sectionText(text, "Steps", "### ");
     if ((steps.match(/^\d+\. /gm) || []).length < 3) fail(rel, `"${SIMPLIFIED_SECTION}" > Steps needs at least 3 numbered steps`);
+  }
+  if (headings.includes(BCBA_HEADING)) {
+    if (headings[headings.indexOf(BCBA_HEADING) - 1] !== SIMPLIFIED_SECTION) fail(rel, `"${BCBA_HEADING}" must come right after ${SIMPLIFIED_SECTION}`);
+    const subs = [...sectionText(parts.body, BCBA_HEADING).matchAll(/^### (.+?)\s*$/gm)].map((m) => m[1]);
+    if (subs.join("|") !== BCBA_PARTS.join("|") && subs.join("|") !== BCBA_PARTS[0]) {
+      fail(rel, `"${BCBA_HEADING}" must have these ### parts, in this order: ${BCBA_PARTS.join(", ")} (or only ${BCBA_PARTS[0]}). Found: ${subs.join(", ") || "none"}`);
+    }
   }
   if (!parts.body.includes(DISCLAIMER)) {
     fail(rel, `body must include the disclaimer "${DISCLAIMER}"`);

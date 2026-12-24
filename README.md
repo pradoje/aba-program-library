@@ -59,7 +59,7 @@ website/                  website styles and script (see website/README.md)
 Each file has two parts:
 
 - **Data header (YAML front matter):** `id`, `title`, `slug`, `domain`, `subsection`, `skillType` (always a list), optional `assessmentTags`, `summary`, `disclaimer`, `prerequisites`, `materials`, `masteryCriteria`, `targets`, `sources` (each with its design, participants, ages and population), `release` (`launch` or `backlog`), `status`, `reviewedBy`, `reviewedDate`, `reviewedContentHash` (reviewed programs), `version`.
-- **Body (Markdown):** these sections, in this order: Goal, When not to use this, Teaching procedure, Prompting strategy, Error correction, Assent and stopping, Reinforcement, Generalization (the two safety sections are required for launch programs), then a Simplified protocol. An optional "Notes for reviewers" section at the end is not shown on the website or in the app, but anyone can read it here on GitHub.
+- **Body (Markdown):** these sections, in this order: Goal, When not to use this, Teaching procedure, Prompting strategy, Error correction, Assent and stopping, Reinforcement, Generalization (the two safety sections are required for launch programs), then a Simplified protocol. An optional "For the BCBA" section can follow it (response definitions, measurement, what to do if progress stalls, sample goals, a fidelity checklist and adaptations). An optional "Notes for reviewers" section at the end is not shown on the website or in the app, but anyone can read it here on GitHub.
 
 Start from [`templates/program-template.md`](templates/program-template.md).
 
