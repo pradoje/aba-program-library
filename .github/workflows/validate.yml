@@ -1,4 +1,10 @@
-name: Validate programs
+name: Checks
+
+# Every check runs as a job here, so a pull request update or a merge adds one entry to the
+# Actions tab instead of three. Nothing deploys from here: the site is hosted on Vercel (vercel.json).
+
+# "PR #12: Title" for pull requests. Left empty for the rest, so GitHub uses the commit message.
+run-name: "${{ github.event_name == 'pull_request' && format('PR #{0}: {1}', github.event.number, github.event.pull_request.title) || '' }}"
 
 on:
   pull_request:
@@ -9,7 +15,13 @@ on:
 permissions:
   contents: read
 
+# A new push to a pull request stops the run it replaces. Runs on main always finish.
+concurrency:
+  group: checks-${{ github.event_name == 'pull_request' && github.ref || github.run_id }}
+  cancel-in-progress: true
+
 jobs:
+  # Branch protection on main requires a check called "validate". Don't rename this job.
   validate:
     runs-on: ubuntu-latest
     timeout-minutes: 10
@@ -26,3 +38,37 @@ jobs:
         run: npm run check:index:ios
       - name: Regression tests (review approval, report status, placeholders, renamed programs)
         run: npm test
+
+  # Builds the public website so a broken page is caught before merge. The live site shows reviewed
+  # programs only. Drafts go into a separate preview artifact so they can be checked before review.
+  website:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Build the preview with drafts
+        run: npm run build:site:preview
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site-preview-with-drafts
+          path: dist/site-preview
+          retention-days: 14
+      - name: Build the site (reviewed programs only)
+        run: npm run build:site
+
+  # ProgramKit (models, decoding, search, citations, PDF text, update check) has no UI code,
+  # so it builds and tests on Linux. The SwiftUI app itself is built on a Mac with Xcode.
+  ios:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - run: swift --version
+      - name: Run ProgramKit tests
+        working-directory: ios/ProgramKit
+        run: swift test
