@@ -136,9 +136,14 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-22
-reviewedContentHash: "d4eb34206cbd815d"
-version: "0.1"
+reviewedDate: 2026-12-23
+reviewedContentHash: "8e3a9b7be79c318b"
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-22"
+  note: "Covers version 0.1 only. Version 0.2 adds what a correct and an incorrect response look like."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -243,6 +248,15 @@ The learner describes what's happening in pictures and scenes: who is there and 
 ### When it's learned
 
 Your BCBA sets the exact rule and tells you which count to use. Tell your BCBA when the taught pictures are right without help for 2 blocks in a row, and how many untaught and new pictures are right.
+
+## For the BCBA
+
+### Response definitions
+
+- **Correct:** Names the right who and action, in any words. *Looks like:* "Puppy having water."
+- **Incorrect:** Wrong or missing who or action, no answer, or needs a model. *Looks like:* says only "puppy".
+
+Any accepted form counts. Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

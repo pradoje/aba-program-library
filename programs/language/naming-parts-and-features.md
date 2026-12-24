@@ -85,9 +85,14 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-19
-reviewedContentHash: "1cdd56fe6bcea987"
-version: "0.1"
+reviewedDate: 2026-12-23
+reviewedContentHash: "5dbbb94bb7f7774a"
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-19"
+  note: "Covers version 0.1 only. Version 0.2 adds what a correct and an incorrect response look like."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -181,6 +186,15 @@ The learner names parts of things (wheel, tail, handle, roof) when you point to 
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when each part is named right on the first try for 3 sessions in a row, on at least 2 versions of the object.
+
+## For the BCBA
+
+### Response definitions
+
+- **Correct:** Names the part with any word on the accepted list. *Looks like:* adult points to a car's wheel, learner says "wheel" or "tire".
+- **Incorrect:** Names a different part or the whole object, gives no answer, or needs a model. *Looks like:* says "car" for the wheel.
+
+Any accepted form counts. Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

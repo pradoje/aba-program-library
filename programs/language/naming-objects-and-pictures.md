@@ -105,14 +105,18 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-19
-reviewedContentHash: "22bbbf1d90fcf04e"
+reviewedDate: 2026-12-23
+reviewedContentHash: "ba7038081f33a26e"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-13"
   note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
-version: "0.2"
+- version: "0.2"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-19"
+  note: "Covers version 0.2 only. Version 0.3 adds what a correct and an incorrect response look like."
+version: "0.3"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -230,6 +234,15 @@ The learner says (or signs) the names of everyday things, pictures and familiar 
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when the learner names all items right within their response time for 2 sessions, then with the item alone, a new adult and new versions.
+
+## For the BCBA
+
+### Response definitions
+
+- **Correct:** Names it without a model, within the learner's response time. *Looks like:* sees a ball and says "ball".
+- **Incorrect:** Wrong name, no answer, or needs a model. *Looks like:* says "apple" for a ball.
+
+Any accepted form counts. Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

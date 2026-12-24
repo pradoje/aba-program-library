@@ -90,14 +90,18 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-19
-reviewedContentHash: "3c48e6e7cb8055f2"
+reviewedDate: 2026-12-23
+reviewedContentHash: "693f24931a55b65c"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-13"
   note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
-version: "0.2"
+- version: "0.2"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-19"
+  note: "Covers version 0.2 only. Version 0.3 adds what a correct and an incorrect response look like."
+version: "0.3"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -208,6 +212,15 @@ The learner matches an object or picture to the same one from a group of choices
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when the learner gets about 9 of 10 right on their own with 3 or more choices for 2–3 sessions with 2 adults, and matches new items on the first try. Same-item matching and similar-item matching are checked separately.
+
+## For the BCBA
+
+### Response definitions
+
+- **Correct:** Puts the item with its match without help. *Looks like:* puts the cup picture on the same cup picture.
+- **Incorrect:** Picks the wrong match, doesn't respond in 5 seconds, or needs help. *Looks like:* puts the cup picture on the shoe.
+
+Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

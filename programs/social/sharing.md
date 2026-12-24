@@ -92,14 +92,18 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-19
-reviewedContentHash: "4bf97aabc02d4d4d"
+reviewedDate: 2026-12-23
+reviewedContentHash: "1491b62fbfad3dfa"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-13"
   note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
-version: "0.2"
+- version: "0.2"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-19"
+  note: "Covers version 0.2 only. Version 0.3 adds what a correct and an incorrect response look like."
+version: "0.3"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -208,6 +212,15 @@ Use only shared things (class toys, art supplies, group snacks). Their own thing
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when the learner offers shared things on at least 8 of 9 chances for 4 sessions, with untaught items, and then shares with peers in free play.
+
+## For the BCBA
+
+### Response definitions
+
+- **Correct:** Offers a shared item without a prompt, or answers with a respectful "later". *Looks like:* holds out the crayons and says "Want some?"
+- **Incorrect:** Doesn't offer when there's a chance, needs a prompt, or grabs. *Looks like:* pulls the crayons away without answering.
+
+Any accepted form counts. Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

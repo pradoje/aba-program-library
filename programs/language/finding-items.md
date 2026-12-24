@@ -88,14 +88,18 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-19
-reviewedContentHash: "fc66717d1bb7750f"
+reviewedDate: 2026-12-23
+reviewedContentHash: "4c8c7c9d554254e2"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-13"
   note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
-version: "0.2"
+- version: "0.2"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-19"
+  note: "Covers version 0.2 only. Version 0.3 adds what a correct and an incorrect response look like."
+version: "0.3"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -198,6 +202,15 @@ The learner touches, points to or gives you the item you name ("Cup") from a gro
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when the learner gets 8 of 9 right without help, 2 sessions in a row.
+
+## For the BCBA
+
+### Response definitions
+
+- **Correct:** Touches, points to or gives the named item without help. *Looks like:* hears "cup" and picks the cup from three pictures.
+- **Incorrect:** Picks another item, doesn't choose, or needs help. *Looks like:* hands over the shoe.
+
+Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

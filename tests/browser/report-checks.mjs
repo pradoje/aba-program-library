@@ -229,8 +229,9 @@ try {
   await k.evaluate(() => { window.print = () => {}; document.querySelector('.aside-actions [data-print="handout"]').click(); });
   await k.emulateMedia({ media: "print" });
   const handout = await k.evaluate(() => document.body.innerText);
+  const toothVersion = readFileSync(join(root, "programs/daily-living/toothbrushing.md"), "utf8").match(/^version: ["']?([^"'\n]+)/m)[1];
   check("handout keeps the safety and stopping rules, version and sources link, without the source list",
-    /When not to use this/.test(handout) && /When to stop and tell your BCBA/.test(handout) && /version 0\.4/.test(handout) && /toothbrushing\.html#sources/.test(handout) && !/Horner, R\. D\./.test(handout));
+    /When not to use this/.test(handout) && /When to stop and tell your BCBA/.test(handout) && handout.includes(`version ${toothVersion}`) && /toothbrushing\.html#sources/.test(handout) && !/Horner, R\. D\./.test(handout));
   await k.emulateMedia({ media: "screen" });
   await k.setViewportSize({ width: 1280, height: 720 });
   await k.goto(BASE + "index.html?q=handwash&domain=Language");

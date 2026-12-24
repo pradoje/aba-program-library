@@ -138,9 +138,14 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-22
-reviewedContentHash: "529acc5308ea4eb6"
-version: "0.1"
+reviewedDate: 2026-12-23
+reviewedContentHash: "cf45f818520502bc"
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-22"
+  note: "Covers version 0.1 only. Version 0.2 adds what a correct and an incorrect response look like."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -248,6 +253,15 @@ The learner follows 2-step directions in order ("Get your cup and put it in the 
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when about 80% of new 2-step directions are right and in order on the first try.
+
+## For the BCBA
+
+### Response definitions
+
+- **Correct:** Does both steps in order. *Looks like:* gets the cup, then puts it in the sink.
+- **Incorrect:** Misses a step, does them out of order, or needs help. *Looks like:* gets the cup and stops.
+
+Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

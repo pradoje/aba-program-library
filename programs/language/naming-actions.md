@@ -100,9 +100,14 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-19
-reviewedContentHash: "825b4d428a76f9dd"
-version: "0.1"
+reviewedDate: 2026-12-23
+reviewedContentHash: "eb2a7d713f14b38f"
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-19"
+  note: "Covers version 0.1 only. Version 0.2 adds what a correct and an incorrect response look like."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -204,6 +209,15 @@ The learner says what's happening ("dog running", "baby sleeping") when they see
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when taught pairs are at least 8 of 9 right on their own for 2 sessions in a row, and when the untaught pairs reach the count your BCBA wrote (for example, a number out of the 6 untaught pairs in a 3 × 3 grid).
+
+## For the BCBA
+
+### Response definitions
+
+- **Correct:** Names the action, and the who when it's taught. *Looks like:* "Dog running."
+- **Incorrect:** Wrong action, a missing part, no answer, or needs a model. *Looks like:* says only "dog".
+
+Any accepted form counts. Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

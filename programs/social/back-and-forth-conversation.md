@@ -108,14 +108,18 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-19
-reviewedContentHash: "850f205e0a377e28"
+reviewedDate: 2026-12-23
+reviewedContentHash: "36bb0a7f6416a862"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-13"
   note: "Covers version 0.1 only (main at commit 8ac4bb4). Version 0.2 adds the How this fits the research note and a review source, and needs a fresh review."
-version: "0.2"
+- version: "0.2"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-19"
+  note: "Covers version 0.2 only. Version 0.3 adds what a correct and an incorrect response look like."
+version: "0.3"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -234,6 +238,15 @@ The learner keeps a conversation going for several turns: answers, adds more, co
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when, with a new partner for 10 minutes and no card, for 3 sessions, the partner says they enjoyed it and understood the learner, the learner makes relevant comments and questions (not only questions), and the chat ends in a friendly way.
+
+## For the BCBA
+
+### Response definitions
+
+- **Correct:** Answers with detail, comments or asks a question on the same topic. *Looks like:* "I like pizza too. What kind do you get?"
+- **Incorrect:** Gives a short answer and stops, goes off topic, or needs a prompt. *Looks like:* "Yes," then silence.
+
+Any accepted form counts. Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

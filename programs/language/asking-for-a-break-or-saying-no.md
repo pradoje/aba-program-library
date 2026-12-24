@@ -113,14 +113,18 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-19
-reviewedContentHash: "8c1f1bb8543cf541"
+reviewedDate: 2026-12-23
+reviewedContentHash: "37243f6db5f9f3f2"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-19"
   note: "Covers version 0.1 only. Version 0.2 applies accepted proposals from the December 19, 2026 review packet (asking-for-a-break-simplified-numbers)."
-version: "0.2"
+- version: "0.2"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-19"
+  note: "Covers version 0.2 only. Version 0.3 adds what a correct and an incorrect response look like."
+version: "0.3"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -246,6 +250,22 @@ Two different things:
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when the learner asks for breaks on their own on at least 80% of chances (for example 8 of 10) in 2 sessions in a row. For Part B, write down each time they said no or stop, and that you stopped.
+
+## For the BCBA
+
+### Response definitions
+
+**Asking for a break**
+
+- **Correct:** Asks for a break without a prompt. *Looks like:* hands over the break card during work.
+- **Incorrect:** Doesn't ask, or asks only after a prompt. *Looks like:* hands over the card after the adult points to it.
+
+**Saying "No thanks" or "Stop"**
+
+- **Correct:** Any clear refusal. *Looks like:* shakes head at a snack.
+- **Incorrect:** None. Every refusal is honored.
+
+Any accepted form counts. Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

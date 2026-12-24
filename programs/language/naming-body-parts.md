@@ -111,9 +111,14 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-19
-reviewedContentHash: "768b038d1745d8f9"
-version: "0.1"
+reviewedDate: 2026-12-23
+reviewedContentHash: "caf91903df0fdbb9"
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-19"
+  note: "Covers version 0.1 only. Version 0.2 adds what a correct and an incorrect response look like."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -211,6 +216,15 @@ The learner names body parts when you point to them on themselves, others, dolls
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when each part is named right on the first try for 3 sessions in a row, on a doll and on a picture.
+
+## For the BCBA
+
+### Response definitions
+
+- **Correct:** Names the part pointed to without a model. *Looks like:* adult points to a doll's nose, learner says "nose".
+- **Incorrect:** Wrong part, no answer, or needs a model. *Looks like:* says "eye" for the nose.
+
+Any accepted form counts. Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

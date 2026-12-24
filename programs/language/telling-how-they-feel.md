@@ -137,9 +137,14 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-22
-reviewedContentHash: "9eb46e0abd0e30a9"
-version: "0.1"
+reviewedDate: 2026-12-23
+reviewedContentHash: "fdd093f89162d969"
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-22"
+  note: "Covers version 0.1 only. Version 0.2 adds what a correct and an incorrect response look like."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -250,6 +255,22 @@ The learner tells you what they feel and where ("That feels cold on my hand", "M
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when the learner is about 80% right on their own for 2 days with touch practice, when picture practice is right, and each time they tell someone about real pain.
+
+## For the BCBA
+
+### Response definitions
+
+**Practice**
+
+- **Correct:** Names the feeling or the place that fits, without a model. *Looks like:* touches a cold spoon and says "cold".
+- **Incorrect:** Doesn't fit, no answer, or needs a model. *Looks like:* says "soft" for a cold spoon.
+
+**Real pain**
+
+- **Correct:** Any report. Respond to it right away.
+- **Incorrect:** None. Never score or correct a real report of pain.
+
+Any accepted form counts. Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

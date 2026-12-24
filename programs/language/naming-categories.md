@@ -119,9 +119,14 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-22
-reviewedContentHash: "fc8b3d9b57810a80"
-version: "0.1"
+reviewedDate: 2026-12-23
+reviewedContentHash: "182f449775294d87"
+reviewHistory:
+- version: "0.1"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-22"
+  note: "Covers version 0.1 only. Version 0.2 adds what a correct and an incorrect response look like."
+version: "0.2"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -226,6 +231,15 @@ The learner says what group a thing belongs to ("animal") and can find and sort 
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when the learner gets at least 8 of 9 right on their own in 2 blocks in a row, and how many new pictures they get right.
+
+## For the BCBA
+
+### Response definitions
+
+- **Correct:** Says any group name on the BCBA's list. *Looks like:* sees an apple and says "food" or "fruit".
+- **Incorrect:** Says a name that isn't on the list, gives no answer, or needs a model. *Looks like:* says "apple" when asked what group it's in.
+
+Any accepted form counts. Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

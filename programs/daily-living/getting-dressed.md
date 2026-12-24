@@ -139,8 +139,8 @@ sources:
 release: launch
 status: reviewed
 reviewedBy: "Juan Prado, BCBA"
-reviewedDate: 2026-12-22
-reviewedContentHash: "9dd927180f702c17"
+reviewedDate: 2026-12-23
+reviewedContentHash: "9532ba0c7bcf39de"
 reviewHistory:
 - version: "0.1"
   reviewedBy: "Juan Prado, BCBA"
@@ -150,7 +150,11 @@ reviewHistory:
   reviewedBy: "Juan Prado, BCBA"
   reviewedDate: "2026-12-19"
   note: "Covers version 0.2 only. Version 0.3 adds what happens after teaching stops (essential-care follow-up to the new assent wording)."
-version: "0.3"
+- version: "0.3"
+  reviewedBy: "Juan Prado, BCBA"
+  reviewedDate: "2026-12-22"
+  note: "Covers version 0.3 only. Version 0.4 adds what a correct and an incorrect response look like."
+version: "0.4"
 ---
 
 > **Run under the supervision of a BCBA.**
@@ -271,6 +275,15 @@ The learner puts on their pants, shirt, socks, shoes and jacket on their own, th
 ### When it's learned
 
 Your BCBA sets the exact rule. Tell your BCBA when the learner gets dressed with no help 3 times in a row, then at home with a caregiver.
+
+## For the BCBA
+
+### Response definitions
+
+- **Correct:** Does the step on their own, the right way round. *Looks like:* puts one leg in each pant leg.
+- **Incorrect:** Does it the wrong way, skips it, or needs help. *Looks like:* puts both legs in one pant leg.
+
+Score each step. Saying no is never incorrect: stop, and don't score that trial.
 
 ## Notes for reviewers
 

@@ -13,6 +13,8 @@ markSyntheticReviewed(root, "toothbrushing");
 const built = run(root, "build-site.js", ["--include-drafts", "--out", "site"]);
 const read = (f) => readFileSync(join(root, "site", f), "utf8");
 const page = built.code === 0 ? read("programs/toothbrushing.html") : "";
+// The version comes from the program file, so approving a new version does not break these tests.
+const VERSION = readFileSync(join(root, "programs/daily-living/toothbrushing.md"), "utf8").match(/^version: ["']?([^"'\n]+)/m)[1];
 const between = (s, a, b) => s.slice(s.indexOf(a), s.indexOf(b, s.indexOf(a)));
 
 test("the build works", () => assert.equal(built.code, 0, built.out));
@@ -25,7 +27,7 @@ test("review and research details are collapsed; badge, version and supervision 
   assert.match(details, /class="studies"/);
   const open = header.replace(details, "");
   assert.match(open, /BCBA reviewed · 1 reviewer/);
-  assert.match(open, /v0\.4/);
+  assert.ok(open.includes(`>v${VERSION}<`));
   assert.match(open, /class="disclaimer".*Run under the supervision of a BCBA\./);
 });
 
@@ -52,7 +54,7 @@ test("the short handout keeps safety rules, version, review status, credit and a
   assert.match(simplified, /class="card section handout-only"[^>]*><h3>When not to use this<\/h3>/);
   assert.match(simplified, /<h3>When to stop and tell your BCBA<\/h3>/);
   const foot = between(simplified, '<div class="handout-only handout-foot">', "</div>");
-  assert.match(foot, /version 0\.4/);
+  assert.ok(foot.includes(`version ${VERSION} (`));
   assert.match(foot, /BCBA reviewed · 1 reviewer/);
   assert.match(foot, /https:\/\/www\.abaprogramlibrary\.com\/programs\/toothbrushing\.html#sources/);
   assert.match(foot, /CC BY 4\.0/);
