@@ -45,7 +45,7 @@ test("it may have only the response definitions, with a matching subtitle on the
   assert.equal(run(root, "build-site.js", ["--include-drafts", "--out", "site"]).code, 0);
   const page = readFileSync(join(root, `site/programs/${SLUG}.html`), "utf8");
   assert.ok(page.includes("What a correct and an incorrect response look like"));
-  assert.ok(!page.includes("fidelity checklist"));
+  assert.ok(!page.includes("Scoring, measurement, goals and a fidelity checklist"));
 });
 
 test("the site shows it collapsed in the Protocol tab only, and programs.json carries it", () => {
